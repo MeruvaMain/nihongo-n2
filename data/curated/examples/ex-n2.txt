@@ -1,0 +1,1715 @@
+# Câu ví dụ tự soạn cho từ vựng N2 (CC BY-SA 4.0). Dạng: id|câu|nghĩa tiếng Việt.
+v-n2-5001|週末は動物園に行った。|Cuối tuần tôi đi sở thú.
+v-n2-5002|兄は大学の工学科で学んでいる。|Anh tôi học ở khoa kỹ thuật của trường đại học.
+v-n2-5003|彼は日本画を描いている。|Anh ấy vẽ tranh Nhật.
+v-n2-5004|この部屋は開放感がある。|Căn phòng này mang lại cảm giác thoáng đãng.
+v-n2-5005|空港で旅客機を見た。|Tôi thấy máy bay chở khách ở sân bay.
+v-n2-5006|三行目から読んでください。|Hãy đọc từ dòng thứ ba.
+v-n2-5007|兄は製造業の会社に勤めている。|Anh tôi làm ở một công ty ngành sản xuất.
+v-n2-5008|彼は理系の大学に進んだ。|Anh ấy vào đại học khối tự nhiên.
+v-n2-5009|雑誌の最新号を買った。|Tôi mua số mới nhất của tạp chí.
+v-n2-5010|一時間ごとに休憩を取る。|Cứ mỗi giờ lại nghỉ giải lao.
+v-n2-5011|大学で日本史を専攻している。|Tôi chuyên ngành lịch sử Nhật Bản ở đại học.
+v-n2-5012|会議室は三階にあります。|Phòng họp ở tầng ba.
+v-n2-5013|この作家の短編集を読んだ。|Tôi đã đọc tuyển tập truyện ngắn của nhà văn này.
+v-n2-5014|この町は昔、商人の町だった。|Thị trấn này ngày xưa là thị trấn của thương nhân.
+v-n2-5015|雨の中を歩いて、靴が泥だらけになった。|Đi dưới mưa nên giày dính đầy bùn.
+v-n2-5016|彼はマラソンで三着に入った。|Anh ấy về đích thứ ba trong cuộc thi marathon.
+v-n2-5017|気象庁が大雨の情報を出した。|Cục Khí tượng đã đưa ra thông tin mưa lớn.
+v-n2-5018|国の借金は千兆円を超えている。|Nợ quốc gia vượt quá một triệu tỷ yên.
+v-n2-5019|彼女は市長に選ばれた。|Bà ấy được bầu làm thị trưởng.
+v-n2-5020|うちは駅前の二丁目にあります。|Nhà tôi ở khu phố số 2 trước ga.
+v-n2-5021|昨日、手紙を三通書いた。|Hôm qua tôi viết ba bức thư.
+v-n2-5022|この部屋は朝食付きです。|Phòng này có kèm bữa sáng.
+v-n2-5023|弟は小学三年生だ。|Em trai tôi học lớp ba.
+v-n2-5024|空に花火が何発も上がった。|Nhiều phát pháo hoa bắn lên trời.
+v-n2-5025|前から三番目の席に座った。|Tôi ngồi ở ghế thứ ba tính từ phía trước.
+v-n2-5026|毎月の交通費は会社が出す。|Chi phí đi lại hằng tháng do công ty chi trả.
+v-n2-5027|この映画は三部に分かれている。|Bộ phim này chia làm ba phần.
+v-n2-5028|祖母は大阪弁で話す。|Bà tôi nói giọng Osaka.
+v-n2-5029|あと一歩で優勝だった。|Chỉ còn một bước nữa là vô địch.
+v-n2-5030|この服は少し子どもっぽい。|Bộ quần áo này hơi trẻ con.
+v-n2-5031|まるで夢みたいだ。|Cứ như mơ vậy.
+v-n2-5032|これは子ども向けの本です。|Đây là sách dành cho trẻ em.
+v-n2-5033|五問中四問正解した。|Tôi trả lời đúng bốn trên năm câu.
+v-n2-5034|彼は自己流で料理を覚えた。|Anh ấy học nấu ăn theo kiểu tự mày mò.
+v-n2-5035|入場料は千円です。|Phí vào cửa là 1.000 yên.
+v-n2-5036|いいアイデアが浮かんだ。|Một ý tưởng hay đã nảy ra.
+v-n2-5037|暑いのでうちわで扇いだ。|Trời nóng nên tôi quạt bằng quạt giấy.
+v-n2-5038|彼は具合が悪そうで、顔が青白い。|Anh ấy có vẻ không khỏe, mặt xanh xao.
+v-n2-5039|彼のわがままには呆れてしまう。|Tôi ngán ngẩm với sự ích kỷ của anh ta.
+v-n2-5040|日本語のアクセントは難しい。|Ngữ điệu tiếng Nhật thật khó.
+v-n2-5041|明くる日、彼は東京へ発った。|Ngày hôm sau, anh ấy lên đường đi Tokyo.
+v-n2-5042|明け方に地震があった。|Có động đất vào lúc rạng sáng.
+v-n2-5043|子どものころから都会の生活に憧れていた。|Từ nhỏ tôi đã khao khát cuộc sống thành thị.
+v-n2-5044|朝寝坊して、学校に遅れた。|Tôi ngủ dậy muộn nên đi học trễ.
+v-n2-5045|雪の上に足跡が続いていた。|Những dấu chân nối dài trên tuyết.
+v-n2-5046|暗いので足元に気をつけてください。|Trời tối nên hãy cẩn thận dưới chân.
+v-n2-5047|ゆっくりと料理を味わった。|Tôi thong thả thưởng thức món ăn.
+v-n2-5048|厚かましいお願いですが、お金を貸してもらえませんか。|Thật mặt dày khi nhờ vả, nhưng anh có thể cho tôi mượn tiền không?
+v-n2-5049|大きなファイルを圧縮して送った。|Tôi nén tệp lớn rồi gửi đi.
+v-n2-5050|封筒に宛名を書いた。|Tôi ghi tên người nhận lên phong bì.
+v-n2-5051|この規則はすべての人に当てはまる。|Quy tắc này áp dụng cho tất cả mọi người.
+v-n2-5052|公式に数字を当てはめて計算した。|Tôi đưa số vào công thức để tính.
+v-n2-5053|子どもが店の中で暴れている。|Đứa trẻ đang quậy phá trong cửa hàng.
+v-n2-5054|台風が来るので雨戸を閉めた。|Bão sắp đến nên tôi đóng cửa chớp.
+v-n2-5055|子どもを甘やかしすぎるのはよくない。|Nuông chiều con quá mức là không tốt.
+v-n2-5056|料理が余ったので、隣の人にあげた。|Đồ ăn thừa nên tôi cho nhà hàng xóm.
+v-n2-5057|祖母の趣味は編み物だ。|Sở thích của bà là đan len.
+v-n2-5058|母がセーターを編んでくれた。|Mẹ đan áo len cho tôi.
+v-n2-5059|彼は危うく車にひかれるところだった。|Anh ấy suýt bị ô tô cán.
+v-n2-5060|家の前に怪しい人が立っている。|Có một người khả nghi đứng trước nhà.
+v-n2-5061|彼は言葉が荒いが、根は優しい。|Anh ấy ăn nói thô lỗ nhưng bản chất tốt bụng.
+v-n2-5062|この紙は目が粗い。|Giấy này thớ thô.
+v-n2-5063|映画の粗筋を教えてください。|Hãy kể tóm tắt nội dung bộ phim.
+v-n2-5064|改めてご連絡いたします。|Tôi sẽ liên lạc lại vào dịp khác.
+v-n2-5065|規則を改める必要がある。|Cần phải sửa đổi quy tắc.
+v-n2-5066|手伝ってもらえると有難い。|Được giúp đỡ thì quý quá.
+v-n2-5067|台風で海が荒れている。|Biển động vì bão.
+v-n2-5068|年末は慌ただしい。|Cuối năm thật bận rộn.
+v-n2-5069|安易に決めないほうがいい。|Không nên quyết định một cách dễ dãi.
+v-n2-5070|屋根にテレビのアンテナをつけた。|Tôi lắp ăng-ten tivi lên mái nhà.
+v-n2-5071|彼が急に会社を辞めると言い出した。|Anh ấy đột nhiên nói ra chuyện nghỉ việc.
+v-n2-5072|この研究には大きな意義がある。|Nghiên cứu này có ý nghĩa lớn.
+v-n2-5073|子どもたちは生き生きと遊んでいる。|Bọn trẻ đang chơi đùa thật sinh động.
+v-n2-5074|幾日も雨が続いた。|Mưa kéo dài mấy ngày liền.
+v-n2-5075|夫婦で育児を分担している。|Hai vợ chồng chia nhau việc nuôi con.
+v-n2-5076|今日は幾分暖かい。|Hôm nay ấm hơn phần nào.
+v-n2-5077|母は生け花を習っている。|Mẹ tôi đang học cắm hoa.
+v-n2-5078|十時以後は静かにしてください。|Sau 10 giờ hãy giữ yên lặng.
+v-n2-5079|一たす一イコール二。|Một cộng một bằng hai.
+v-n2-5080|五時以降なら時間があります。|Từ 5 giờ trở đi thì tôi có thời gian.
+v-n2-5081|兵士たちは勇ましく行進した。|Những người lính hùng dũng diễu hành.
+v-n2-5082|衣食住に困らない生活をしたい。|Tôi muốn có cuộc sống không lo cái ăn cái mặc chỗ ở.
+v-n2-5083|一応、確認しておきます。|Tôi sẽ kiểm tra lại cho chắc.
+v-n2-5084|彼は一流の料理人だ。|Anh ấy là đầu bếp hàng đầu.
+v-n2-5085|一昨年、日本に来ました。|Tôi đến Nhật vào năm kia.
+v-n2-5086|ベルが鳴ると、生徒たちは一斉に立ち上がった。|Chuông reo, học sinh đồng loạt đứng dậy.
+v-n2-5087|一旦家に帰ってから出かけます。|Tôi về nhà một lát rồi mới đi.
+v-n2-5088|部屋の温度を一定に保つ。|Giữ nhiệt độ phòng ở mức cố định.
+v-n2-5089|行ってらっしゃい。気をつけてね。|Đi nhé. Cẩn thận nha.
+v-n2-5090|事務所が駅前に移転した。|Văn phòng đã chuyển đến trước ga.
+v-n2-5091|昔はこの井戸の水を飲んでいた。|Ngày xưa người ta uống nước giếng này.
+v-n2-5092|地図で緯度を確かめた。|Tôi kiểm tra vĩ độ trên bản đồ.
+v-n2-5093|彼は部下にいつも威張っている。|Ông ta lúc nào cũng vênh váo với cấp dưới.
+v-n2-5094|子どもが歯医者に行くのを嫌がる。|Đứa trẻ không muốn đi nha sĩ.
+v-n2-5095|ごまを煎ると香りが出る。|Rang vừng thì tỏa mùi thơm.
+v-n2-5096|豆をフライパンで炒った。|Tôi rang đậu trên chảo.
+v-n2-5097|入れ物を持ってきてください。|Hãy mang đồ đựng đến.
+v-n2-5098|インキで名前を書いた。|Tôi viết tên bằng mực.
+v-n2-5099|月の引力で潮が満ちる。|Thủy triều dâng nhờ lực hấp dẫn của mặt trăng.
+v-n2-5100|彼女はキャリアウーマンだ。|Cô ấy là một phụ nữ thành đạt.
+v-n2-5101|ウールのセーターは暖かい。|Áo len lông cừu thật ấm.
+v-n2-5102|喫茶店でウエートレスのアルバイトをした。|Tôi làm thêm phục vụ bàn ở quán cà phê.
+v-n2-5103|庭の植木に水をやった。|Tôi tưới nước cho cây trong vườn.
+v-n2-5104|戦争中は多くの人が飢えていた。|Trong chiến tranh nhiều người đói khát.
+v-n2-5105|空に白い雲が浮かんでいる。|Mây trắng lơ lửng trên trời.
+v-n2-5106|彼女は目に涙を浮かべていた。|Cô ấy rưng rưng nước mắt.
+v-n2-5107|木は水に浮く。|Gỗ nổi trên nước.
+v-n2-5108|ご注文を承りました。|Chúng tôi đã nhận đơn đặt hàng của quý khách.
+v-n2-5109|荷物の受取にサインした。|Tôi ký vào biên nhận hàng.
+v-n2-5110|三年一組を受け持っている。|Tôi phụ trách lớp 3-1.
+v-n2-5111|薄暗い部屋で本を読むと目が悪くなる。|Đọc sách trong phòng tối mờ sẽ hại mắt.
+v-n2-5112|ジュースを水で薄めた。|Tôi pha loãng nước trái cây với nước.
+v-n2-5113|明日の打合せは十時からです。|Buổi họp bàn ngày mai bắt đầu lúc 10 giờ.
+v-n2-5114|彼はうわさを打ち消した。|Anh ấy đã bác bỏ tin đồn.
+v-n2-5115|お年寄りを敬う気持ちを忘れないで。|Đừng quên lòng kính trọng người cao tuổi.
+v-n2-5116|シャツを裏返して洗った。|Tôi lộn trái áo sơ mi rồi giặt.
+v-n2-5117|裏口から入ってください。|Hãy vào bằng cửa sau.
+v-n2-5118|占い師に将来を占ってもらった。|Tôi nhờ thầy bói đoán tương lai.
+v-n2-5119|彼に恨みはない。|Tôi không có hận thù gì với anh ấy.
+v-n2-5120|人を恨んでも何も変わらない。|Oán hận người khác cũng chẳng thay đổi được gì.
+v-n2-5121|今月の売り上げは目標を超えた。|Doanh thu tháng này vượt mục tiêu.
+v-n2-5122|人気の商品はすぐ売り切れになる。|Sản phẩm được ưa chuộng nhanh chóng hết hàng.
+v-n2-5123|チケットは一時間で売り切れた。|Vé đã bán hết trong một giờ.
+v-n2-5124|新商品の売行きは好調だ。|Tình hình bán sản phẩm mới rất tốt.
+v-n2-5125|夏はビールの売れ行きがいい。|Mùa hè bia bán chạy.
+v-n2-5126|知らない男が家の前をうろうろしている。|Một người đàn ông lạ lảng vảng trước nhà.
+v-n2-5127|パナマ運河を船で通った。|Tôi đi thuyền qua kênh đào Panama.
+v-n2-5128|この英文を日本語に訳してください。|Hãy dịch đoạn văn tiếng Anh này sang tiếng Nhật.
+v-n2-5129|英和辞典で単語を調べた。|Tôi tra từ bằng từ điển Anh – Nhật.
+v-n2-5130|ええと、何の話でしたっけ。|À ờ, chúng ta đang nói chuyện gì nhỉ?
+v-n2-5131|液体は飛行機に持ち込めない。|Không được mang chất lỏng lên máy bay.
+v-n2-5132|食事のエチケットを守りましょう。|Hãy giữ phép lịch sự khi ăn.
+v-n2-5133|絵の具で空の色を塗った。|Tôi tô màu bầu trời bằng màu vẽ.
+v-n2-5134|エプロンをして料理をした。|Tôi đeo tạp dề rồi nấu ăn.
+v-n2-5135|毎日練習を続けるなんて偉いね。|Ngày nào cũng tập luyện thì giỏi thật đấy.
+v-n2-5136|会社の宴会で歌を歌った。|Tôi hát ở bữa tiệc công ty.
+v-n2-5137|定年後、父は園芸を楽しんでいる。|Sau khi nghỉ hưu, bố tôi vui thú làm vườn.
+v-n2-5138|大学で演劇のサークルに入った。|Tôi tham gia câu lạc bộ kịch ở đại học.
+v-n2-5139|円周の長さを計算した。|Tôi tính chu vi hình tròn.
+v-n2-5140|小学校の遠足で山に登った。|Chuyến dã ngoại của trường tiểu học, chúng tôi leo núi.
+v-n2-5141|試合は延長戦になった。|Trận đấu bước vào hiệp phụ.
+v-n2-5142|工場の煙突から煙が出ている。|Khói bốc ra từ ống khói nhà máy.
+v-n2-5143|オーケストラの演奏に感動した。|Tôi xúc động trước màn trình diễn của dàn nhạc.
+v-n2-5144|工場のオートメーションが進んでいる。|Tự động hóa ở nhà máy đang tiến triển.
+v-n2-5145|警察官が泥棒を追いかけた。|Cảnh sát đuổi theo tên trộm.
+v-n2-5146|前の車を追い越した。|Tôi vượt xe phía trước.
+v-n2-5147|車のオイルを交換した。|Tôi thay dầu xe.
+v-n2-5148|王女は国民に人気がある。|Công chúa được người dân yêu mến.
+v-n2-5149|お客様の要望に応ずる。|Đáp ứng yêu cầu của khách hàng.
+v-n2-5150|お客さんを応接室に案内した。|Tôi dẫn khách vào phòng tiếp khách.
+v-n2-5151|電話の応対には気をつけよう。|Hãy chú ý cách ứng đối qua điện thoại.
+v-n2-5152|往復の切符を買った。|Tôi mua vé khứ hồi.
+v-n2-5153|欧米の文化に興味がある。|Tôi quan tâm đến văn hóa Âu Mỹ.
+v-n2-5154|習った知識を仕事に応用する。|Ứng dụng kiến thức đã học vào công việc.
+v-n2-5155|大通りに出ればタクシーがある。|Ra đường lớn thì có taxi.
+v-n2-5156|お帰り。今日はどうだった？|Mừng con về. Hôm nay thế nào?
+v-n2-5157|神社で手を合わせて拝んだ。|Tôi chắp tay khấn ở đền.
+v-n2-5158|ご飯のお代わりをください。|Cho tôi thêm một bát cơm nữa.
+v-n2-5159|足りない分は私が補います。|Phần thiếu tôi sẽ bù vào.
+v-n2-5160|屋外でのイベントは雨で中止になった。|Sự kiện ngoài trời bị hủy vì mưa.
+v-n2-5161|送り仮名を間違えた。|Tôi viết sai okurigana.
+v-n2-5162|努力を怠ると成功しない。|Lơ là nỗ lực thì sẽ không thành công.
+v-n2-5163|話のポイントを押さえておこう。|Hãy nắm chắc các điểm chính của câu chuyện.
+v-n2-5164|お先に失礼します。|Tôi xin phép về trước.
+v-n2-5165|叔父は大阪で店をやっている。|Chú tôi mở cửa hàng ở Osaka.
+v-n2-5166|あと少しで勝てたのに、惜しかった。|Chỉ chút nữa là thắng, tiếc thật.
+v-n2-5167|お邪魔します。|Xin phép làm phiền ạ.
+v-n2-5168|お大事に。早くよくなってね。|Giữ gìn sức khỏe nhé. Mau khỏe nha.
+v-n2-5169|深呼吸をしたら気持ちが落着いた。|Hít thở sâu xong tâm trạng đã bình tĩnh lại.
+v-n2-5170|お出掛けの際は、戸締まりをお忘れなく。|Khi ra ngoài, đừng quên khóa cửa.
+v-n2-5171|お手伝いさんが掃除をしてくれる。|Người giúp việc dọn dẹp cho chúng tôi.
+v-n2-5172|後ろから急に声をかけて脅かさないで。|Đừng gọi đột ngột từ phía sau làm tôi giật mình.
+v-n2-5173|駅で落し物を届けた。|Tôi nộp đồ đánh rơi ở ga.
+v-n2-5174|みんなを驚かすつもりはなかった。|Tôi không định làm mọi người giật mình.
+v-n2-5175|コーヒーを一つお願いします。|Cho tôi một cà phê.
+v-n2-5176|各々の意見を聞かせてください。|Xin cho nghe ý kiến của từng người.
+v-n2-5177|伯母が京都から遊びに来た。|Bác gái từ Kyoto đến chơi.
+v-n2-5178|叔母に赤ちゃんが生まれた。|Dì tôi đã sinh em bé.
+v-n2-5179|お正月に神社へお参りに行った。|Tết tôi đi lễ đền.
+v-n2-5180|お待たせしました。ご注文のコーヒーです。|Xin lỗi đã để quý khách chờ. Cà phê quý khách gọi đây ạ.
+v-n2-5181|思い掛けない人から電話があった。|Tôi nhận được điện thoại từ một người không ngờ tới.
+v-n2-5182|休みの日は思い切り遊びたい。|Ngày nghỉ tôi muốn chơi thỏa thích.
+v-n2-5183|彼は自分が正しいと思い込んでいる。|Anh ta đinh ninh rằng mình đúng.
+v-n2-5184|ボールを思いっ切り蹴った。|Tôi đá quả bóng hết sức.
+v-n2-5185|カラオケで思いっきり歌った。|Tôi hát thỏa thích ở karaoke.
+v-n2-5186|この辞書は重たい。|Cuốn từ điển này nặng.
+v-n2-5187|お休みなさい。また明日。|Chúc ngủ ngon. Hẹn mai gặp lại.
+v-n2-5188|親指をけがした。|Tôi bị thương ở ngón cái.
+v-n2-5189|教会でオルガンの音が聞こえた。|Tôi nghe thấy tiếng đàn organ trong nhà thờ.
+v-n2-5190|私たちは科学の恩恵を受けている。|Chúng ta đang hưởng lợi ích của khoa học.
+v-n2-5191|温室で野菜を育てている。|Tôi trồng rau trong nhà kính.
+v-n2-5192|週末に温泉に行った。|Cuối tuần tôi đi suối nước nóng.
+v-n2-5193|日本の大部分は温帯にある。|Phần lớn nước Nhật nằm trong vùng ôn đới.
+v-n2-5194|封筒に「営業部御中」と書いた。|Tôi ghi "Kính gửi phòng Kinh doanh" lên phong bì.
+v-n2-5195|受付に女の人がいる。|Có một người phụ nữ ở quầy lễ tân.
+v-n2-5196|この先は急なカーブがある。|Phía trước có khúc cua gấp.
+v-n2-5197|大会の開会式が行われた。|Lễ khai mạc giải đấu đã được tổ chức.
+v-n2-5198|市民会館でコンサートがある。|Có buổi hòa nhạc ở nhà văn hóa thành phố.
+v-n2-5199|改札の前で待ち合わせよう。|Hãy gặp nhau trước cửa soát vé.
+v-n2-5200|会議は五時に解散した。|Cuộc họp giải tán lúc 5 giờ.
+v-n2-5201|夏休みに家族で海水浴に行った。|Kỳ nghỉ hè cả nhà đi tắm biển.
+v-n2-5202|運動の回数を増やした。|Tôi tăng số lần tập thể dục.
+v-n2-5203|バスの回数券を買った。|Tôi mua vé xe buýt nhiều lượt.
+v-n2-5204|法律の改正が決まった。|Việc sửa đổi luật đã được quyết định.
+v-n2-5205|今日は快晴で、富士山がよく見える。|Hôm nay trời quang đãng, nhìn rõ núi Phú Sĩ.
+v-n2-5206|専門家がニュースを解説した。|Chuyên gia đã bình luận tin tức.
+v-n2-5207|古い倉庫をカフェに改造した。|Cải tạo nhà kho cũ thành quán cà phê.
+v-n2-5208|新しいトンネルが開通した。|Đường hầm mới đã thông xe.
+v-n2-5209|この店は客の回転が速い。|Quán này khách ra vào nhanh.
+v-n2-5210|問題の解答を確認した。|Tôi kiểm tra lời giải bài tập.
+v-n2-5211|アンケートに回答した。|Tôi đã trả lời bảng khảo sát.
+v-n2-5212|情報が外部に漏れた。|Thông tin bị rò rỉ ra bên ngoài.
+v-n2-5213|やっと試験から解放された。|Cuối cùng cũng được giải phóng khỏi kỳ thi.
+v-n2-5214|夏休み中は校庭を開放している。|Trong kỳ nghỉ hè, sân trường được mở cửa.
+v-n2-5215|海洋の汚染が問題になっている。|Ô nhiễm đại dương đang là vấn đề.
+v-n2-5216|経済学概論の授業を取った。|Tôi đăng ký môn Kinh tế học nhập môn.
+v-n2-5217|手伝ったつもりが、却って迷惑をかけた。|Tưởng là giúp, ai ngờ lại gây phiền.
+v-n2-5218|地震で多くの家屋が倒れた。|Nhiều nhà cửa bị sập do động đất.
+v-n2-5219|彼はその事件に係わっていない。|Anh ấy không dính líu tới vụ việc đó.
+v-n2-5220|大切な書類は書留で送った。|Tôi gửi giấy tờ quan trọng bằng thư bảo đảm.
+v-n2-5221|漢字の書取のテストがある。|Có bài kiểm tra viết chính tả chữ Hán.
+v-n2-5222|垣根の向こうから犬が吠えた。|Con chó sủa từ bên kia hàng rào.
+v-n2-5223|できる限り早く送ります。|Tôi sẽ gửi sớm nhất có thể.
+v-n2-5224|各クラスから代表を一人選ぶ。|Mỗi lớp chọn ra một đại diện.
+v-n2-5225|この話は架空の物語です。|Câu chuyện này là hư cấu.
+v-n2-5226|昼食は各自で用意してください。|Mỗi người hãy tự chuẩn bị bữa trưa.
+v-n2-5227|図書館の施設を拡充する。|Mở rộng và tăng cường cơ sở vật chất thư viện.
+v-n2-5228|この本は学術的な内容だ。|Cuốn sách này có nội dung học thuật.
+v-n2-5229|各地で桜が咲き始めた。|Hoa anh đào đã bắt đầu nở ở các nơi.
+v-n2-5230|道路を拡張する工事をしている。|Đang thi công mở rộng đường.
+v-n2-5231|角度を変えて写真を撮った。|Tôi đổi góc độ để chụp ảnh.
+v-n2-5232|学年が上がると勉強が難しくなる。|Lên lớp trên thì việc học khó hơn.
+v-n2-5233|仕事の後のビールは格別だ。|Bia sau giờ làm thật đặc biệt.
+v-n2-5234|明日雨が降る確率は七十パーセントだ。|Xác suất mai mưa là 70%.
+v-n2-5235|学力を上げるために塾に通っている。|Tôi học thêm để nâng cao học lực.
+v-n2-5236|掛け算の九九を覚えた。|Tôi đã thuộc bảng cửu chương phép nhân.
+v-n2-5237|議会で予算案が可決された。|Dự thảo ngân sách đã được thông qua tại nghị viện.
+v-n2-5238|飛行機が下降を始めた。|Máy bay bắt đầu hạ độ cao.
+v-n2-5239|日本には火山が多い。|Nhật Bản có nhiều núi lửa.
+v-n2-5240|本の貸し出しは二週間までです。|Mượn sách tối đa hai tuần.
+v-n2-5241|運転手の過失で事故が起きた。|Tai nạn xảy ra do sơ suất của tài xế.
+v-n2-5242|この木の果実は食べられる。|Quả của cây này ăn được.
+v-n2-5243|学生向けの貸間を探している。|Tôi đang tìm phòng cho thuê dành cho sinh viên.
+v-n2-5244|駅の近くに貸家を見つけた。|Tôi tìm được nhà cho thuê gần ga.
+v-n2-5245|間違っている箇所に線を引いた。|Tôi gạch dưới những chỗ sai.
+v-n2-5246|カロリーの過剰な摂取は体に悪い。|Nạp quá nhiều calo không tốt cho cơ thể.
+v-n2-5247|たばこへの課税が強化された。|Việc đánh thuế thuốc lá đã được siết chặt.
+v-n2-5248|昔はカセットで音楽を聞いていた。|Ngày xưa tôi nghe nhạc bằng băng cát-sét.
+v-n2-5249|車は坂道で加速した。|Chiếc xe tăng tốc trên đường dốc.
+v-n2-5250|ご飯の塊が残っている。|Còn sót lại một cục cơm.
+v-n2-5251|冷蔵庫に入れたらゼリーが固まった。|Cho vào tủ lạnh thì thạch đã đông lại.
+v-n2-5252|東京まで片道三時間かかる。|Đi Tokyo một chiều mất ba tiếng.
+v-n2-5253|地震で家が少し傾いた。|Ngôi nhà bị nghiêng một chút do động đất.
+v-n2-5254|栄養が片寄らないように気をつけている。|Tôi chú ý để dinh dưỡng không bị thiên lệch.
+v-n2-5255|大学の英文学科を卒業した。|Tôi tốt nghiệp khoa văn học Anh.
+v-n2-5256|教授は学会で研究を発表した。|Giáo sư đã công bố nghiên cứu tại hội nghị khoa học.
+v-n2-5257|風邪で学級閉鎖になった。|Lớp học bị đóng cửa tạm thời vì cảm cúm.
+v-n2-5258|お祭りでみこしを担いだ。|Tôi khiêng kiệu ở lễ hội.
+v-n2-5259|答えを括弧の中に書いてください。|Hãy viết đáp án vào trong ngoặc.
+v-n2-5260|最近の若者は活字を読まない。|Giới trẻ gần đây không đọc chữ in.
+v-n2-5261|朝ご飯は一日の活力のもとだ。|Bữa sáng là nguồn sức sống của một ngày.
+v-n2-5262|子どもは仮名から覚える。|Trẻ con học chữ kana trước.
+v-n2-5263|古い文章は仮名遣いが今と違う。|Văn bản cũ có cách viết kana khác bây giờ.
+v-n2-5264|電子レンジで二分加熱してください。|Hãy làm nóng bằng lò vi sóng hai phút.
+v-n2-5265|趣味と実益を兼ねてアルバイトをしている。|Tôi làm thêm vừa vì sở thích vừa có thu nhập.
+v-n2-5266|本にカバーをかけた。|Tôi bọc bìa cho cuốn sách.
+v-n2-5267|賛成が過半数を占めた。|Số phiếu tán thành chiếm quá bán.
+v-n2-5268|鍋にふたを被せた。|Tôi đậy nắp nồi.
+v-n2-5269|昔はご飯を釜で炊いていた。|Ngày xưa người ta nấu cơm bằng nồi gang.
+v-n2-5270|床に紙屑が落ちている。|Có giấy vụn rơi trên sàn.
+v-n2-5271|神様にお願いした。|Tôi cầu xin thần linh.
+v-n2-5272|剃刀でひげをそった。|Tôi cạo râu bằng dao cạo.
+v-n2-5273|授業中にガムをかんではいけない。|Không được nhai kẹo cao su trong giờ học.
+v-n2-5274|港で貨物を船に積んでいる。|Đang chất hàng hóa lên tàu ở cảng.
+v-n2-5275|この雑誌はカラーの写真が多い。|Tạp chí này có nhiều ảnh màu.
+v-n2-5276|冷蔵庫の中が空っぽだ。|Tủ lạnh trống rỗng.
+v-n2-5277|水をやらなかったので、花が枯れた。|Không tưới nước nên hoa đã héo.
+v-n2-5278|このケーキはカロリーが高い。|Chiếc bánh này nhiều calo.
+v-n2-5279|祖父は孫をとても可愛がっている。|Ông rất cưng chiều cháu.
+v-n2-5280|台風で屋根の瓦が飛んだ。|Ngói trên mái bị bão thổi bay.
+v-n2-5281|ときどき窓を開けて換気しよう。|Thỉnh thoảng hãy mở cửa sổ cho thông gió.
+v-n2-5282|彼の優しさに感激した。|Tôi xúc động trước sự tốt bụng của anh ấy.
+v-n2-5283|関西の人は話が面白い。|Người vùng Kansai nói chuyện thú vị.
+v-n2-5284|元日に家族で初詣に行った。|Ngày mùng 1 Tết cả nhà đi lễ đầu năm.
+v-n2-5285|趣味は映画鑑賞です。|Sở thích của tôi là xem phim.
+v-n2-5286|彼の言葉に誠意を感ずる。|Tôi cảm nhận được sự chân thành trong lời anh ấy.
+v-n2-5287|間接的に彼の話を聞いた。|Tôi nghe chuyện của anh ấy một cách gián tiếp.
+v-n2-5288|気象台で雨の量を観測している。|Đài khí tượng đang đo lượng mưa.
+v-n2-5289|約束の日を勘違いしていた。|Tôi đã nhầm ngày hẹn.
+v-n2-5290|官庁に書類を提出した。|Tôi đã nộp hồ sơ cho cơ quan nhà nước.
+v-n2-5291|災害に備えて缶詰を買っておく。|Mua sẵn đồ hộp phòng khi thiên tai.
+v-n2-5292|時計の乾電池を替えた。|Tôi thay pin đồng hồ.
+v-n2-5293|関東地方は明日、雪になるでしょう。|Vùng Kanto ngày mai có lẽ sẽ có tuyết.
+v-n2-5294|彼には時間の観念がない。|Anh ta không có khái niệm về thời gian.
+v-n2-5295|二人の結婚を祝って乾杯しよう。|Cùng cạn ly mừng hôn lễ của hai người nào.
+v-n2-5296|店の看板が新しくなった。|Biển hiệu cửa hàng đã được làm mới.
+v-n2-5297|母の看病をするために会社を休んだ。|Tôi nghỉ làm để chăm mẹ ốm.
+v-n2-5298|女王は冠をかぶっていた。|Nữ hoàng đội vương miện.
+v-n2-5299|漢和辞典で漢字の意味を調べた。|Tôi tra nghĩa chữ Hán bằng từ điển Hán – Nhật.
+v-n2-5300|気圧が下がると雨になりやすい。|Khi áp suất giảm thì dễ mưa.
+v-n2-5301|旅行に着替えを三日分持っていく。|Tôi mang theo đồ thay cho ba ngày đi du lịch.
+v-n2-5302|汗をかいたので着替えた。|Đổ mồ hôi nên tôi thay quần áo.
+v-n2-5303|昔の機関車は石炭で走った。|Đầu máy xe lửa ngày xưa chạy bằng than.
+v-n2-5304|その年は飢饉で多くの人が亡くなった。|Năm đó nhiều người chết vì nạn đói.
+v-n2-5305|ガス器具の点検があった。|Đã có buổi kiểm tra dụng cụ ga.
+v-n2-5306|地図の記号の意味を覚えた。|Tôi đã nhớ ý nghĩa các ký hiệu trên bản đồ.
+v-n2-5307|玉ねぎを細かく刻んでください。|Hãy thái hành tây thật nhỏ.
+v-n2-5308|結婚の儀式は神社で行われた。|Nghi lễ kết hôn được tổ chức ở đền.
+v-n2-5309|評価の規準を明らかにする。|Làm rõ tiêu chuẩn đánh giá.
+v-n2-5310|毎朝六時に起床する。|Sáng nào tôi cũng thức dậy lúc 6 giờ.
+v-n2-5311|子どもにパジャマを着せた。|Tôi mặc đồ ngủ cho con.
+v-n2-5312|まず基礎をしっかり固めよう。|Trước hết hãy củng cố vững nền tảng.
+v-n2-5313|島には軍の基地がある。|Trên đảo có căn cứ quân sự.
+v-n2-5314|この本が日本語を始める切っ掛けになった。|Cuốn sách này là cơ duyên để tôi bắt đầu học tiếng Nhật.
+v-n2-5315|箱にはりんごがぎっしり詰まっていた。|Thùng đầy ắp táo.
+v-n2-5316|生活の基盤を作ることが先だ。|Việc trước tiên là xây dựng nền tảng cuộc sống.
+v-n2-5317|客席から大きな拍手が起きた。|Tiếng vỗ tay lớn vang lên từ hàng ghế khán giả.
+v-n2-5318|お客様を客間にお通しした。|Tôi mời khách vào phòng khách.
+v-n2-5319|映画にはギャングが出てくる。|Trong phim có băng đảng xuất hiện.
+v-n2-5320|大学のキャンパスは緑が多い。|Khuôn viên trường đại học có nhiều cây xanh.
+v-n2-5321|本日は休業いたします。|Hôm nay chúng tôi nghỉ bán.
+v-n2-5322|今日の三限は休講だ。|Tiết thứ ba hôm nay được nghỉ.
+v-n2-5323|給与は毎月二十五日に支払われる。|Lương được trả vào ngày 25 hằng tháng.
+v-n2-5324|山の清い水で顔を洗った。|Tôi rửa mặt bằng nước suối trong trên núi.
+v-n2-5325|警察は夜の見回りを強化した。|Cảnh sát đã tăng cường tuần tra ban đêm.
+v-n2-5326|この川が二つの町の境界だ。|Con sông này là ranh giới giữa hai thị trấn.
+v-n2-5327|その国はかつて共産主義の国だった。|Nước đó từng là nước cộng sản.
+v-n2-5328|学校では一年中いろいろな行事がある。|Ở trường quanh năm có nhiều sự kiện.
+v-n2-5329|わざわざ来ていただいて恐縮です。|Thật ngại quá khi anh đã cất công đến.
+v-n2-5330|読書は教養を深める。|Đọc sách giúp nâng cao học vấn.
+v-n2-5331|人気の店の前に行列ができている。|Trước quán nổi tiếng có một hàng người dài.
+v-n2-5332|この町は漁業で栄えた。|Thị trấn này phát triển nhờ ngư nghiệp.
+v-n2-5333|グラフの曲線が上がっている。|Đường cong trên biểu đồ đang đi lên.
+v-n2-5334|学校の規律を守ってください。|Hãy tuân thủ kỷ luật của trường.
+v-n2-5335|武士が刀で敵を斬った。|Võ sĩ chém kẻ thù bằng kiếm.
+v-n2-5336|車に気を付けて帰ってね。|Về nhà nhớ cẩn thận xe cộ nhé.
+v-n2-5337|夏祭りで金魚すくいをした。|Tôi chơi vớt cá vàng ở lễ hội mùa hè.
+v-n2-5338|暑いのでクーラーをつけた。|Nóng quá nên tôi bật máy lạnh.
+v-n2-5339|この区域は立ち入り禁止です。|Khu vực này cấm vào.
+v-n2-5340|二、四、六は偶数だ。|Hai, bốn, sáu là số chẵn.
+v-n2-5341|子どものころは空想ばかりしていた。|Hồi nhỏ tôi suốt ngày mơ mộng.
+v-n2-5342|鳥が空中で止まっているように見えた。|Con chim trông như dừng lại giữa không trung.
+v-n2-5343|壁に釘を打って絵を掛けた。|Tôi đóng đinh lên tường để treo tranh.
+v-n2-5344|文章を三つの段落に区切った。|Tôi chia đoạn văn thành ba đoạn.
+v-n2-5345|櫛で髪をとかした。|Tôi chải tóc bằng lược.
+v-n2-5346|近所から騒音の苦情が来た。|Hàng xóm đến phàn nàn về tiếng ồn.
+v-n2-5347|彼は苦心して新しい機械を作った。|Anh ấy khổ công chế tạo cỗ máy mới.
+v-n2-5348|鉛筆を削った屑を捨てた。|Tôi vứt vụn bút chì sau khi gọt.
+v-n2-5349|一万円札を崩してもらえますか。|Đổi giúp tôi tờ 10.000 yên ra tiền lẻ được không?
+v-n2-5350|薬指に指輪をしている。|Tôi đeo nhẫn ở ngón áp út.
+v-n2-5351|大雨で山が崩れた。|Núi bị sạt lở vì mưa lớn.
+v-n2-5352|氷を砕いてジュースに入れた。|Tôi đập vụn đá rồi cho vào nước trái cây.
+v-n2-5353|波が岩に当たって砕けた。|Sóng đập vào đá vỡ tung.
+v-n2-5354|寒さで唇が乾燥している。|Môi bị khô vì lạnh.
+v-n2-5355|彼女は赤い口紅をつけている。|Cô ấy tô son đỏ.
+v-n2-5356|句読点を正しく使いましょう。|Hãy dùng dấu câu cho đúng.
+v-n2-5357|駅前でチラシを配った。|Tôi phát tờ rơi trước ga.
+v-n2-5358|工夫すれば、狭い部屋も広く使える。|Nếu có sáng kiến thì phòng hẹp cũng dùng rộng rãi được.
+v-n2-5359|ごみは種類ごとに区分して出してください。|Hãy phân loại rác theo từng loại rồi mới đổ.
+v-n2-5360|この服の色の組合せはおしゃれだ。|Cách kết hợp màu của bộ đồ này thật sành điệu.
+v-n2-5361|本棚を自分で組み立てた。|Tôi tự lắp ráp giá sách.
+v-n2-5362|過ぎたことを悔やんでも仕方がない。|Hối tiếc chuyện đã qua cũng chẳng ích gì.
+v-n2-5363|スーツをクリーニングに出した。|Tôi mang bộ vest đi giặt là.
+v-n2-5364|毎週、茶道の稽古に通っている。|Tuần nào tôi cũng đi luyện trà đạo.
+v-n2-5365|敬語の使い方は難しい。|Cách dùng kính ngữ rất khó.
+v-n2-5366|蛍光灯が切れたので交換した。|Đèn huỳnh quang bị cháy nên tôi thay.
+v-n2-5367|この報告書は決まった形式で書いてください。|Hãy viết báo cáo này theo hình thức đã định.
+v-n2-5368|練習を継続することが大切だ。|Điều quan trọng là tiếp tục luyện tập.
+v-n2-5369|毛糸で帽子を編んだ。|Tôi đan mũ bằng sợi len.
+v-n2-5370|東京の経度は約百四十度だ。|Kinh độ của Tokyo khoảng 140 độ.
+v-n2-5371|この電車は別の系統だ。|Tàu này thuộc tuyến khác.
+v-n2-5372|彼女は芸能界で活躍している。|Cô ấy đang hoạt động sôi nổi trong làng giải trí.
+v-n2-5373|父は週末に競馬を見に行く。|Cuối tuần bố đi xem đua ngựa.
+v-n2-5374|会場の警備を担当している。|Tôi phụ trách bảo vệ hội trường.
+v-n2-5375|「美しい」は形容詞です。|"Utsukushii" là tính từ.
+v-n2-5376|けがをして外科を受診した。|Tôi bị thương nên đi khám khoa ngoại.
+v-n2-5377|最近は毛皮のコートを着る人が減った。|Gần đây người mặc áo khoác lông thú đã giảm.
+v-n2-5378|途中の駅で下車して観光した。|Tôi xuống tàu ở ga giữa đường để tham quan.
+v-n2-5379|三月下旬に桜が咲いた。|Hoa anh đào nở vào cuối tháng ba.
+v-n2-5380|下水が詰まって水が流れない。|Cống bị tắc nên nước không chảy.
+v-n2-5381|予算を削らなければならない。|Phải cắt giảm ngân sách.
+v-n2-5382|一桁間違えて計算した。|Tôi tính nhầm một chữ số.
+v-n2-5383|浴衣を着て下駄をはいた。|Tôi mặc yukata và đi guốc gỗ.
+v-n2-5384|祖父は毎朝血圧を測っている。|Sáng nào ông cũng đo huyết áp.
+v-n2-5385|月給は二十五万円です。|Lương tháng là 250.000 yên.
+v-n2-5386|この絵は彼の最高の傑作だ。|Bức tranh này là kiệt tác xuất sắc nhất của ông ấy.
+v-n2-5387|家賃は月末に払う。|Tiền nhà trả vào cuối tháng.
+v-n2-5388|部屋に人の気配がした。|Tôi cảm thấy có người trong phòng.
+v-n2-5389|そんな下品な言葉を使ってはいけない。|Không được dùng lời lẽ thô tục như vậy.
+v-n2-5390|たき火の近くは煙い。|Gần đống lửa thì đầy khói cay.
+v-n2-5391|険しい山道を登った。|Tôi leo lên con đường núi hiểm trở.
+v-n2-5392|社会科の授業で工場を見学した。|Trong giờ xã hội, chúng tôi tham quan nhà máy.
+v-n2-5393|彼は成功しても謙虚だ。|Dù thành công anh ấy vẫn khiêm tốn.
+v-n2-5394|作家は原稿を締め切りに間に合わせた。|Nhà văn đã kịp hạn nộp bản thảo.
+v-n2-5395|このコーヒーはブラジル原産だ。|Cà phê này có xuất xứ từ Brazil.
+v-n2-5396|原始時代の人は狩りをして暮らした。|Người thời nguyên thủy sống bằng săn bắn.
+v-n2-5397|入社後、一か月の研修がある。|Sau khi vào công ty có một tháng đào tạo.
+v-n2-5398|会場は厳重に警備されていた。|Hội trường được canh gác nghiêm ngặt.
+v-n2-5399|彼は「大したことはない」と謙遜した。|Anh ấy khiêm tốn nói "không có gì to tát".
+v-n2-5400|県庁で手続きをした。|Tôi làm thủ tục ở văn phòng tỉnh.
+v-n2-5401|我慢にも限度がある。|Sự kiên nhẫn cũng có giới hạn.
+v-n2-5402|現に彼はそこにいた。|Thực tế là anh ấy đã có mặt ở đó.
+v-n2-5403|顕微鏡で細胞を観察した。|Tôi quan sát tế bào bằng kính hiển vi.
+v-n2-5404|彼は懸命に働いて家族を支えた。|Anh ấy làm việc hết sức để nuôi gia đình.
+v-n2-5405|この機械はてこの原理を使っている。|Cỗ máy này sử dụng nguyên lý đòn bẩy.
+v-n2-5406|料理教室の初級コースに申し込んだ。|Tôi đăng ký khóa sơ cấp lớp nấu ăn.
+v-n2-5407|学校のコーラス部に入っている。|Tôi tham gia câu lạc bộ hợp xướng ở trường.
+v-n2-5408|故郷の家族が恋しい。|Tôi nhớ gia đình ở quê.
+v-n2-5409|父は工場の工員だった。|Bố tôi từng là công nhân nhà máy.
+v-n2-5410|彼は強引に話を進めた。|Anh ta cưỡng ép đẩy câu chuyện đi tiếp.
+v-n2-5411|工場の煙が公害の原因になった。|Khói nhà máy trở thành nguyên nhân ô nhiễm.
+v-n2-5412|高級なレストランで食事をした。|Tôi ăn ở một nhà hàng cao cấp.
+v-n2-5413|公共の場所では静かにしよう。|Ở nơi công cộng hãy giữ trật tự.
+v-n2-5414|この町は伝統的な工芸品で有名だ。|Thị trấn này nổi tiếng với đồ thủ công mỹ nghệ truyền thống.
+v-n2-5415|親孝行をしたいと思っている。|Tôi muốn báo hiếu cha mẹ.
+v-n2-5416|二本の道が交差する所に店がある。|Ở chỗ hai con đường giao nhau có cửa hàng.
+v-n2-5417|彼は大学の講師をしている。|Anh ấy làm giảng viên đại học.
+v-n2-5418|家の前で道路工事をしている。|Đang thi công đường trước nhà.
+v-n2-5419|会社の公式な発表を待とう。|Hãy chờ thông báo chính thức của công ty.
+v-n2-5420|彼は病気を口実に会議を休んだ。|Anh ta lấy cớ ốm để nghỉ họp.
+v-n2-5421|駅の公衆電話を使った。|Tôi dùng điện thoại công cộng ở ga.
+v-n2-5422|彼女はいつもいい香水をつけている。|Cô ấy lúc nào cũng xức nước hoa thơm.
+v-n2-5423|彼の功績は高く評価された。|Công lao của ông ấy được đánh giá cao.
+v-n2-5424|窓から光線が差し込んだ。|Tia sáng chiếu vào từ cửa sổ.
+v-n2-5425|駅前に高層ビルが並んでいる。|Trước ga có những tòa nhà cao tầng san sát.
+v-n2-5426|この建物は地震に強い構造だ。|Tòa nhà này có cấu trúc chịu động đất tốt.
+v-n2-5427|二人で交替で運転した。|Hai người thay phiên nhau lái xe.
+v-n2-5428|後半に選手の交代があった。|Hiệp hai đã có thay người.
+v-n2-5429|この村の耕地は狭い。|Đất canh tác của làng này hẹp.
+v-n2-5430|大雪で交通機関が乱れた。|Các phương tiện giao thông bị rối loạn vì tuyết lớn.
+v-n2-5431|子どもたちが校庭で遊んでいる。|Bọn trẻ đang chơi trong sân trường.
+v-n2-5432|彼はその話を肯定も否定もしなかった。|Anh ấy không khẳng định cũng không phủ nhận chuyện đó.
+v-n2-5433|飛行機は高度一万メートルを飛んでいる。|Máy bay đang bay ở độ cao 10.000 mét.
+v-n2-5434|彼は高等な技術を持っている。|Anh ấy có kỹ thuật bậc cao.
+v-n2-5435|二つの学校が合同で運動会をした。|Hai trường cùng tổ chức chung hội thao.
+v-n2-5436|弟は今年、高等学校に入学した。|Năm nay em trai tôi vào trường cấp ba.
+v-n2-5437|調査の結果が公表された。|Kết quả điều tra đã được công bố.
+v-n2-5438|この山では珍しい鉱物がとれる。|Ở núi này có khoáng vật quý hiếm.
+v-n2-5439|彼は公務で海外へ出かけた。|Ông ấy ra nước ngoài vì công vụ.
+v-n2-5440|チェックする項目を確認してください。|Hãy kiểm tra các hạng mục cần xem.
+v-n2-5441|秋の山は紅葉がきれいだ。|Núi mùa thu lá đỏ thật đẹp.
+v-n2-5442|もっと合理的な方法を考えよう。|Hãy nghĩ cách hợp lý hơn.
+v-n2-5443|二つの川がここで合流する。|Hai con sông hợp lưu ở đây.
+v-n2-5444|この契約は来月から効力を持つ。|Hợp đồng này có hiệu lực từ tháng sau.
+v-n2-5445|魚を焼いていて、焦がしてしまった。|Tôi nướng cá mà để cháy mất.
+v-n2-5446|国王が国民に話しかけた。|Quốc vương đã phát biểu với người dân.
+v-n2-5447|国立の博物館を見学した。|Tôi tham quan bảo tàng quốc gia.
+v-n2-5448|遅くまでご苦労様でした。|Cảm ơn anh đã vất vả đến khuya.
+v-n2-5449|パンが焦げてしまった。|Bánh mì bị cháy khét rồi.
+v-n2-5450|外は凍えるほど寒い。|Bên ngoài lạnh cóng người.
+v-n2-5451|彼の行き先に心当たりはありますか。|Bạn có manh mối gì về nơi anh ấy đến không?
+v-n2-5452|彼は仕事のやり方を心得ている。|Anh ấy nắm vững cách làm việc.
+v-n2-5453|公園の腰掛けで休んだ。|Tôi nghỉ trên ghế ngồi trong công viên.
+v-n2-5454|窓のそばの腰掛に座った。|Tôi ngồi trên ghế cạnh cửa sổ.
+v-n2-5455|ベンチに腰掛けて話した。|Chúng tôi ngồi xuống ghế dài nói chuyện.
+v-n2-5456|名前は五十音順に並んでいる。|Tên được xếp theo thứ tự bảng 50 âm.
+v-n2-5457|同じ種類でも個体によって大きさが違う。|Cùng một loài nhưng mỗi cá thể có kích thước khác nhau.
+v-n2-5458|毎月お小遣いを三千円もらっている。|Mỗi tháng tôi được 3.000 yên tiền tiêu vặt.
+v-n2-5459|彼はホテルのコックだ。|Anh ấy là đầu bếp khách sạn.
+v-n2-5460|彼はこっそり部屋を出た。|Anh ấy lén ra khỏi phòng.
+v-n2-5461|古典を読むのは難しいが面白い。|Đọc tác phẩm cổ điển khó nhưng thú vị.
+v-n2-5462|言葉遣いに気をつけなさい。|Hãy chú ý cách ăn nói.
+v-n2-5463|御無沙汰しております。|Đã lâu không liên lạc với anh.
+v-n2-5464|御免、遅くなった。|Xin lỗi, tôi đến muộn.
+v-n2-5465|小指をドアに挟んだ。|Ngón út bị kẹp vào cửa.
+v-n2-5466|昔は娯楽が少なかった。|Ngày xưa ít trò giải trí.
+v-n2-5467|こちらの写真を御覧ください。|Xin mời xem tấm ảnh này.
+v-n2-5468|父の切手のコレクションはすごい。|Bộ sưu tập tem của bố thật đáng nể.
+v-n2-5469|ボールを転がして遊んだ。|Tôi lăn bóng để chơi.
+v-n2-5470|坂道をボールが転がっていった。|Quả bóng lăn xuống con dốc.
+v-n2-5471|紺のスーツを着ていった。|Tôi mặc bộ vest màu xanh đậm.
+v-n2-5472|ピアノのコンクールに出場した。|Tôi tham gia cuộc thi piano.
+v-n2-5473|二つの薬品を混合すると危険だ。|Trộn hai loại hóa chất này với nhau rất nguy hiểm.
+v-n2-5474|携帯の充電器をコンセントにさした。|Tôi cắm sạc điện thoại vào ổ điện.
+v-n2-5475|今晩の献立は何にしよう。|Thực đơn tối nay nấu gì đây?
+v-n2-5476|大学でテニスのサークルに入った。|Tôi tham gia câu lạc bộ tennis ở đại học.
+v-n2-5477|テストは来週再試験になった。|Bài kiểm tra phải thi lại vào tuần sau.
+v-n2-5478|兄は大学に在学中だ。|Anh tôi đang theo học đại học.
+v-n2-5479|再三注意したが、彼は聞かなかった。|Tôi đã nhắc nhiều lần nhưng anh ta không nghe.
+v-n2-5480|祭日には国旗を飾る家もある。|Vào ngày lễ có nhà treo quốc kỳ.
+v-n2-5481|返事を催促する手紙が来た。|Tôi nhận được thư hối thúc trả lời.
+v-n2-5482|先生は夜遅くまで試験の採点をしている。|Thầy chấm bài thi đến khuya.
+v-n2-5483|旅行中にとんだ災難にあった。|Tôi gặp tai họa bất ngờ trong chuyến đi.
+v-n2-5484|祖母は裁縫が上手だ。|Bà tôi may vá giỏi.
+v-n2-5485|山から材木を運び出した。|Người ta chở gỗ từ núi ra.
+v-n2-5486|救急車のサイレンが聞こえる。|Nghe thấy còi xe cứu thương.
+v-n2-5487|絵が逆さに掛かっている。|Bức tranh bị treo ngược.
+v-n2-5488|なくした指輪を捜している。|Tôi đang tìm chiếc nhẫn bị mất.
+v-n2-5489|川を遡って魚が泳いでいく。|Cá bơi ngược dòng sông.
+v-n2-5490|仕事帰りに酒場に寄った。|Tan làm tôi ghé quán rượu.
+v-n2-5491|先程お電話した山田です。|Tôi là Yamada, người vừa gọi điện lúc nãy.
+v-n2-5492|本の索引で言葉を探した。|Tôi tìm từ trong mục tra cứu của sách.
+v-n2-5493|この小説の作者は若い女性だ。|Tác giả cuốn tiểu thuyết này là một phụ nữ trẻ.
+v-n2-5494|間違えてファイルを削除してしまった。|Tôi lỡ tay xóa mất tệp.
+v-n2-5495|会議の資料を作成した。|Tôi đã soạn tài liệu cho cuộc họp.
+v-n2-5496|この人形は手作業で作製された。|Con búp bê này được chế tạo thủ công.
+v-n2-5497|相手の気持ちを探ってみた。|Tôi thử thăm dò tâm tư của đối phương.
+v-n2-5498|彼は私の耳元で囁いた。|Anh ấy thì thầm bên tai tôi.
+v-n2-5499|砂糖を匙一杯入れた。|Tôi cho một thìa đường.
+v-n2-5500|旅館の座敷で食事をした。|Chúng tôi ăn trong phòng tatami của lữ quán.
+v-n2-5501|差し支えなければ、お名前を教えてください。|Nếu không có gì trở ngại, xin cho biết tên của anh.
+v-n2-5502|給料から税金を差し引きされた。|Thuế đã được khấu trừ từ lương.
+v-n2-5503|新鮮な刺身を食べた。|Tôi đã ăn gỏi cá sống tươi ngon.
+v-n2-5504|流石プロだ、上手だね。|Quả là dân chuyên nghiệp, giỏi thật.
+v-n2-5505|ここでの撮影は禁止です。|Cấm quay phim chụp ảnh ở đây.
+v-n2-5506|ラジオに雑音が入る。|Radio bị lẫn tạp âm.
+v-n2-5507|さっさと宿題を済ませなさい。|Làm bài tập cho nhanh gọn đi.
+v-n2-5508|早速ですが、本題に入ります。|Xin đi thẳng vào vấn đề chính ngay.
+v-n2-5509|自転車に錆が出てきた。|Xe đạp bắt đầu bị gỉ.
+v-n2-5510|雨にぬれて、はさみが錆びてしまった。|Cây kéo bị ướt mưa nên gỉ mất.
+v-n2-5511|お客さんに座布団を出した。|Tôi đưa đệm ngồi cho khách.
+v-n2-5512|騒音が睡眠を妨げる。|Tiếng ồn cản trở giấc ngủ.
+v-n2-5513|父は普通のサラリーマンだ。|Bố tôi là một nhân viên văn phòng bình thường.
+v-n2-5514|隣の部屋が騒がしい。|Phòng bên cạnh ồn ào.
+v-n2-5515|紙を三角に折った。|Tôi gấp giấy thành hình tam giác.
+v-n2-5516|小学校で算数を教えている。|Tôi dạy số học ở trường tiểu học.
+v-n2-5517|この町はみかんの産地として有名だ。|Thị trấn này nổi tiếng là nơi sản xuất quýt.
+v-n2-5518|化粧品のサンプルをもらった。|Tôi nhận được mẫu thử mỹ phẩm.
+v-n2-5519|この辺りは山林が多い。|Vùng này nhiều rừng núi.
+v-n2-5520|スキーのシーズンが始まった。|Mùa trượt tuyết đã bắt đầu.
+v-n2-5521|ベッドのシーツを替えた。|Tôi thay ga trải giường.
+v-n2-5522|しあさってまでに返事をください。|Hãy trả lời tôi trước ngày kìa.
+v-n2-5523|京都には古い寺院がたくさんある。|Kyoto có rất nhiều chùa cổ.
+v-n2-5524|地震に備えて自衛の手段を考えておこう。|Hãy nghĩ sẵn cách tự vệ để phòng động đất.
+v-n2-5525|このスープは少し塩辛い。|Món súp này hơi mặn.
+v-n2-5526|結婚式の司会を頼まれた。|Tôi được nhờ dẫn chương trình đám cưới.
+v-n2-5527|四角い箱にプレゼントを入れた。|Tôi cho quà vào chiếc hộp vuông.
+v-n2-5528|雨だから仕方がない、家にいよう。|Mưa thì đành chịu, ở nhà thôi.
+v-n2-5529|新しい学期の時間割をもらった。|Tôi nhận thời khóa biểu học kỳ mới.
+v-n2-5530|学校の敷地内は禁煙です。|Trong khuôn viên trường cấm hút thuốc.
+v-n2-5531|床に布団を敷いて寝た。|Tôi trải chăn đệm xuống sàn rồi ngủ.
+v-n2-5532|夏になると庭の草が茂る。|Mùa hè cỏ trong vườn mọc um tùm.
+v-n2-5533|弁当を持参してください。|Hãy mang theo cơm hộp.
+v-n2-5534|磁石で鉄のくぎを集めた。|Tôi dùng nam châm hút đinh sắt.
+v-n2-5535|小数点以下を四捨五入してください。|Hãy làm tròn phần sau dấu thập phân.
+v-n2-5536|彼は始終文句を言っている。|Anh ta suốt ngày phàn nàn.
+v-n2-5537|先生が休みなので、自習になった。|Thầy nghỉ nên lớp tự học.
+v-n2-5538|夜になって町が静まった。|Về đêm thị trấn yên tĩnh lại.
+v-n2-5539|姿勢を正して座りなさい。|Hãy ngồi cho thẳng lưng.
+v-n2-5540|兄は自然科学の研究をしている。|Anh tôi nghiên cứu khoa học tự nhiên.
+v-n2-5541|新幹線は時速三百キロで走る。|Shinkansen chạy với tốc độ 300 km/giờ.
+v-n2-5542|この家は子孫に残したい。|Tôi muốn để lại ngôi nhà này cho con cháu.
+v-n2-5543|川で死体が見つかった。|Người ta phát hiện một xác chết dưới sông.
+v-n2-5544|作文の下書きを先生に見せた。|Tôi đưa bản nháp bài văn cho thầy xem.
+v-n2-5545|今日は自宅で仕事をする。|Hôm nay tôi làm việc ở nhà.
+v-n2-5546|下町には昔ながらの店が残っている。|Ở khu phố cổ vẫn còn những cửa hàng kiểu xưa.
+v-n2-5547|住民の自治で町を運営している。|Thị trấn được điều hành theo hình thức tự trị của cư dân.
+v-n2-5548|一人暮らしを始めて親のありがたさを実感した。|Bắt đầu sống một mình tôi mới thực sự cảm nhận được công ơn bố mẹ.
+v-n2-5549|病院で看護の実習をした。|Tôi thực tập điều dưỡng ở bệnh viện.
+v-n2-5550|彼は営業で実績を上げた。|Anh ấy đã đạt thành tích thực tế trong kinh doanh.
+v-n2-5551|先生は今、新しい本を執筆中だ。|Thầy đang viết cuốn sách mới.
+v-n2-5552|写真より実物のほうがきれいだ。|Vật thật đẹp hơn trong ảnh.
+v-n2-5553|このかばんは実用的だ。|Chiếc túi này rất thực dụng.
+v-n2-5554|実例を挙げて説明します。|Tôi sẽ nêu ví dụ thực tế để giải thích.
+v-n2-5555|彼は失恋して落ち込んでいる。|Anh ấy thất tình nên đang chán nản.
+v-n2-5556|指定された席に座ってください。|Hãy ngồi vào ghế được chỉ định.
+v-n2-5557|私鉄に乗り換えて行った。|Tôi đổi sang tuyến đường sắt tư nhân để đi.
+v-n2-5558|古新聞をひもで縛った。|Tôi buộc báo cũ bằng dây.
+v-n2-5559|この辺りは地盤が弱い。|Vùng này nền đất yếu.
+v-n2-5560|新しい紙幣が発行された。|Tiền giấy mới đã được phát hành.
+v-n2-5561|風船が萎んでしまった。|Quả bóng bay đã xẹp mất.
+v-n2-5562|ぬれたタオルを絞った。|Tôi vắt chiếc khăn ướt.
+v-n2-5563|縞のシャツを買った。|Tôi mua áo sơ mi kẻ sọc.
+v-n2-5564|ここに氏名と住所を書いてください。|Hãy ghi họ tên và địa chỉ vào đây.
+v-n2-5565|レポートの締切は明日だ。|Hạn chót nộp báo cáo là ngày mai.
+v-n2-5566|申し込みは昨日で締め切った。|Việc đăng ký đã đóng vào hôm qua.
+v-n2-5567|地面が雨でぬれている。|Mặt đất ướt vì mưa.
+v-n2-5568|彼女はジャーナリストとして世界中を回っている。|Cô ấy đi khắp thế giới với tư cách nhà báo.
+v-n2-5569|大学で社会科学を学んだ。|Tôi học khoa học xã hội ở đại học.
+v-n2-5570|子どもがしゃがんで花を見ている。|Đứa trẻ ngồi xổm ngắm hoa.
+v-n2-5571|蛇口から水が漏れている。|Nước rỉ ra từ vòi.
+v-n2-5572|自分の弱点を知ることが大切だ。|Biết điểm yếu của bản thân là điều quan trọng.
+v-n2-5573|車を車庫に入れた。|Tôi cho xe vào nhà để xe.
+v-n2-5574|車掌が切符を確認した。|Nhân viên soát vé đã kiểm tra vé.
+v-n2-5575|公園で花を写生した。|Tôi vẽ ký họa hoa trong công viên.
+v-n2-5576|新聞の社説を読んだ。|Tôi đọc bài xã luận trên báo.
+v-n2-5577|店のシャッターが閉まっていた。|Cửa cuốn của cửa hàng đã đóng.
+v-n2-5578|自転車の車輪がパンクした。|Bánh xe đạp bị thủng.
+v-n2-5579|彼は面白い洒落を言った。|Anh ấy nói một câu đùa chơi chữ thú vị.
+v-n2-5580|公民館で住民の集会が開かれた。|Cuộc họp cư dân được tổ chức ở nhà văn hóa.
+v-n2-5581|新しい住居を探している。|Tôi đang tìm nơi ở mới.
+v-n2-5582|新聞代の集金に来た。|Người ta đến thu tiền báo.
+v-n2-5583|朝九時に駅前に集合してください。|Hãy tập hợp trước ga lúc 9 giờ sáng.
+v-n2-5584|子どものころ習字を習っていた。|Hồi nhỏ tôi học viết chữ đẹp.
+v-n2-5585|古い家を修繕した。|Tôi đã sửa chữa ngôi nhà cũ.
+v-n2-5586|このバスの終点は駅です。|Bến cuối của xe buýt này là nhà ga.
+v-n2-5587|今年は安全に重点を置く。|Năm nay đặt trọng điểm vào an toàn.
+v-n2-5588|新しい社長が就任した。|Giám đốc mới đã nhậm chức.
+v-n2-5589|駅の周辺には店が多い。|Xung quanh ga có nhiều cửa hàng.
+v-n2-5590|父は会社の重役だ。|Bố tôi là thành viên ban giám đốc công ty.
+v-n2-5591|試験終了まであと十分です。|Còn mười phút nữa là hết giờ thi.
+v-n2-5592|荷物の重量を量った。|Tôi cân trọng lượng hành lý.
+v-n2-5593|宇宙では重力がない。|Trong vũ trụ không có trọng lực.
+v-n2-5594|四字熟語を覚えるのは難しい。|Học thành ngữ bốn chữ rất khó.
+v-n2-5595|今日は祝日なので、学校は休みだ。|Hôm nay là ngày lễ nên trường nghỉ.
+v-n2-5596|会社は事業を縮小した。|Công ty đã thu hẹp quy mô kinh doanh.
+v-n2-5597|来年、大学を受験する。|Năm sau tôi sẽ thi đại học.
+v-n2-5598|この文の主語は何ですか。|Chủ ngữ của câu này là gì?
+v-n2-5599|主人は今、出かけております。|Chồng tôi hiện đang ra ngoài.
+v-n2-5600|毎朝八時に出勤する。|Sáng nào tôi cũng đi làm lúc 8 giờ.
+v-n2-5601|日本人は寿命が長い。|Người Nhật có tuổi thọ cao.
+v-n2-5602|彼女は映画の主役に選ばれた。|Cô ấy được chọn đóng vai chính trong phim.
+v-n2-5603|受話器を取って番号を押した。|Tôi nhấc ống nghe lên và bấm số.
+v-n2-5604|運動すると血液の循環がよくなる。|Vận động giúp tuần hoàn máu tốt hơn.
+v-n2-5605|巡査が町を見回っている。|Cảnh sát tuần tra quanh thị trấn.
+v-n2-5606|順序を守って並んでください。|Hãy xếp hàng theo đúng thứ tự.
+v-n2-5607|彼は純情な青年だ。|Anh ấy là một chàng trai trong sáng.
+v-n2-5608|子どもの純粋な心を大切にしたい。|Tôi muốn trân trọng tâm hồn thuần khiết của trẻ con.
+v-n2-5609|アジア諸国の代表が集まった。|Đại diện các nước châu Á đã tụ họp.
+v-n2-5610|おかゆは消化がいい。|Cháo dễ tiêu hóa.
+v-n2-5611|小学生の娘がいます。|Tôi có con gái đang học tiểu học.
+v-n2-5612|祖父と将棋をした。|Tôi chơi cờ shogi với ông.
+v-n2-5613|やかんから蒸気が出ている。|Hơi nước bốc ra từ ấm.
+v-n2-5614|定規で線を引いた。|Tôi kẻ đường thẳng bằng thước.
+v-n2-5615|上級のクラスに進んだ。|Tôi đã lên lớp cao cấp.
+v-n2-5616|この地域は商業が盛んだ。|Khu vực này thương nghiệp phát triển.
+v-n2-5617|彼は何事にも消極的だ。|Anh ấy thụ động trong mọi việc.
+v-n2-5618|コンテストで賞金をもらった。|Tôi nhận được tiền thưởng trong cuộc thi.
+v-n2-5619|エレベーターが上下に動いている。|Thang máy đang lên xuống.
+v-n2-5620|和室の障子が破れた。|Cửa giấy shoji của phòng kiểu Nhật bị rách.
+v-n2-5621|兄は商社で働いている。|Anh tôi làm ở công ty thương mại.
+v-n2-5622|乗車の際は足元に注意してください。|Khi lên tàu xin chú ý dưới chân.
+v-n2-5623|四月上旬に入学式がある。|Lễ nhập học diễn ra vào đầu tháng tư.
+v-n2-5624|小数点以下は切り捨てます。|Bỏ phần sau dấu thập phân.
+v-n2-5625|問題が生ずる前に対策を立てよう。|Hãy lập biện pháp trước khi vấn đề phát sinh.
+v-n2-5626|商店街で買い物をした。|Tôi mua sắm ở khu phố mua sắm.
+v-n2-5627|話の焦点がずれている。|Câu chuyện đã lệch khỏi trọng tâm.
+v-n2-5628|傷口を消毒した。|Tôi khử trùng vết thương.
+v-n2-5629|勝敗は最後まで分からなかった。|Thắng bại không rõ cho đến phút cuối.
+v-n2-5630|水を温めると蒸発する。|Đun nóng thì nước bốc hơi.
+v-n2-5631|彼女は上品な話し方をする。|Cô ấy có cách nói chuyện thanh lịch.
+v-n2-5632|最後の一問で勝負が決まった。|Câu hỏi cuối cùng đã quyết định thắng thua.
+v-n2-5633|子どもが小便に行きたいと言った。|Đứa trẻ nói muốn đi tiểu.
+v-n2-5634|家の近くに消防署がある。|Gần nhà có trạm cứu hỏa.
+v-n2-5635|このお菓子は正味二百グラムだ。|Bánh này khối lượng tịnh 200 gam.
+v-n2-5636|ホテルの正面に車を止めた。|Tôi đỗ xe trước mặt chính khách sạn.
+v-n2-5637|長い会議で体力を消耗した。|Cuộc họp dài làm tôi hao tổn thể lực.
+v-n2-5638|初級の日本語クラスで勉強している。|Tôi đang học lớp tiếng Nhật sơ cấp.
+v-n2-5639|彼は大学の助教授になった。|Anh ấy trở thành phó giáo sư đại học.
+v-n2-5640|食塩を小さじ一杯入れる。|Cho một thìa nhỏ muối ăn.
+v-n2-5641|彼は腕のいい家具職人だ。|Anh ấy là thợ làm đồ gỗ tay nghề cao.
+v-n2-5642|職場の人間関係はいい。|Quan hệ ở nơi làm việc tốt.
+v-n2-5643|五月初旬に旅行に行く。|Đầu tháng năm tôi đi du lịch.
+v-n2-5644|この店は専門書籍が多い。|Cửa hàng này có nhiều sách chuyên ngành.
+v-n2-5645|食事の後、食器を洗った。|Sau bữa ăn tôi rửa bát đĩa.
+v-n2-5646|駅の中にコーヒーショップがある。|Trong ga có một quán cà phê.
+v-n2-5647|駅前の書店で雑誌を買った。|Tôi mua tạp chí ở hiệu sách trước ga.
+v-n2-5648|書道で「夢」という字を書いた。|Tôi viết chữ "Mộng" bằng thư pháp.
+v-n2-5649|初歩から日本語を学んだ。|Tôi học tiếng Nhật từ bước đầu.
+v-n2-5650|最近、白髪が増えた。|Gần đây tóc bạc tăng lên.
+v-n2-5651|この映画はシリーズの三作目だ。|Bộ phim này là phần thứ ba của loạt phim.
+v-n2-5652|彼女は大学時代の知り合いだ。|Cô ấy là người quen từ thời đại học.
+v-n2-5653|娘を私立の学校に入れた。|Tôi cho con gái vào trường tư thục.
+v-n2-5654|みそ汁の汁がこぼれた。|Nước canh miso bị đổ.
+v-n2-5655|素人には難しい仕事だ。|Đây là việc khó đối với người nghiệp dư.
+v-n2-5656|鉛筆の芯が折れた。|Ruột bút chì bị gãy.
+v-n2-5657|新幹線で大阪へ行った。|Tôi đi Osaka bằng Shinkansen.
+v-n2-5658|食品を真空のパックに入れた。|Tôi cho thực phẩm vào túi hút chân không.
+v-n2-5659|四月に人事の発表がある。|Tháng tư có công bố nhân sự.
+v-n2-5660|心身ともに健康でいたい。|Tôi muốn khỏe mạnh cả thân lẫn tâm.
+v-n2-5661|自分の力を信ずることが大切だ。|Tin vào sức mình là điều quan trọng.
+v-n2-5662|この湖は人造の湖だ。|Hồ này là hồ nhân tạo.
+v-n2-5663|寝台列車で北海道へ行った。|Tôi đi Hokkaido bằng tàu giường nằm.
+v-n2-5664|医者に胃の病気と診断された。|Tôi được bác sĩ chẩn đoán bị bệnh dạ dày.
+v-n2-5665|泥棒が窓から侵入した。|Tên trộm đã đột nhập qua cửa sổ.
+v-n2-5666|人文科学の分野に興味がある。|Tôi quan tâm đến lĩnh vực khoa học nhân văn.
+v-n2-5667|人命を救うことが第一だ。|Cứu sinh mạng con người là ưu tiên số một.
+v-n2-5668|深夜まで仕事をした。|Tôi làm việc đến đêm khuya.
+v-n2-5669|森林は動物たちのすみかだ。|Rừng là nơi sinh sống của các loài động vật.
+v-n2-5670|お盆に親類が集まった。|Dịp Obon họ hàng tụ họp.
+v-n2-5671|ギリシャ神話を読んだ。|Tôi đã đọc thần thoại Hy Lạp.
+v-n2-5672|この地方は水産業が盛んだ。|Vùng này ngành thủy sản phát triển.
+v-n2-5673|キャンプで炊事の係になった。|Tôi phụ trách nấu nướng khi cắm trại.
+v-n2-5674|空気中の水蒸気が雲になる。|Hơi nước trong không khí tạo thành mây.
+v-n2-5675|水素で走る車が開発された。|Đã phát triển xe chạy bằng hydro.
+v-n2-5676|壁に垂直に線を引いた。|Tôi kẻ đường thẳng vuông góc với tường.
+v-n2-5677|この木は推定五百歳だ。|Cây này ước tính 500 tuổi.
+v-n2-5678|窓に水滴がついている。|Có giọt nước đọng trên cửa sổ.
+v-n2-5679|ハイキングに水筒を持っていった。|Tôi mang theo bình nước khi đi bộ đường dài.
+v-n2-5680|彼女の随筆を読むのが好きだ。|Tôi thích đọc tùy bút của bà ấy.
+v-n2-5681|暑い日は水分をよくとろう。|Ngày nóng hãy uống nhiều nước.
+v-n2-5682|棚を水平に取り付けた。|Tôi lắp giá cho nằm ngang.
+v-n2-5683|水平線から朝日が昇った。|Mặt trời mọc lên từ đường chân trời trên biển.
+v-n2-5684|湖の水面に月が映っている。|Mặt trăng phản chiếu trên mặt hồ.
+v-n2-5685|水曜の午後は会議がある。|Chiều thứ Tư có cuộc họp.
+v-n2-5686|図々しく人の物を使うな。|Đừng có trơ tráo dùng đồ của người khác.
+v-n2-5687|ずうっと待っていたのに来なかった。|Tôi đợi mãi mà anh ấy không đến.
+v-n2-5688|私は三人兄弟の末っ子だ。|Tôi là con út trong ba anh em.
+v-n2-5689|首にスカーフを巻いた。|Tôi quấn khăn quanh cổ.
+v-n2-5690|子どもは動物の図鑑が好きだ。|Trẻ con thích sách tranh minh họa về động vật.
+v-n2-5691|相手の隙をついて点を取った。|Chúng tôi lợi dụng sơ hở của đối phương để ghi điểm.
+v-n2-5692|この山には杉の木が多い。|Núi này có nhiều cây tuyết tùng.
+v-n2-5693|子どもの好き嫌いが多くて困る。|Con tôi kén ăn quá nên khổ.
+v-n2-5694|どの色を選ぶかは好き好きだ。|Chọn màu nào là tùy sở thích.
+v-n2-5695|湖の水は透き通っている。|Nước hồ trong suốt.
+v-n2-5696|ドアの隙間から風が入る。|Gió lùa vào qua khe cửa.
+v-n2-5697|週末に料理スクールに通っている。|Cuối tuần tôi đi học ở trường dạy nấu ăn.
+v-n2-5698|少なくとも三日はかかる。|Ít nhất cũng mất ba ngày.
+v-n2-5699|この図形の面積を求めなさい。|Hãy tính diện tích hình này.
+v-n2-5700|猫の首に鈴をつけた。|Tôi đeo chuông nhỏ vào cổ mèo.
+v-n2-5701|夕方、縁側で涼んだ。|Chiều tối tôi ra hiên hóng mát.
+v-n2-5702|新しいプロジェクトがスタートした。|Dự án mới đã bắt đầu.
+v-n2-5703|姉はスチュワーデスとして働いている。|Chị tôi làm tiếp viên hàng không.
+v-n2-5704|部屋を片付けたら、すっきりした。|Dọn phòng xong thấy gọn gàng sảng khoái.
+v-n2-5705|歌手がステージに登場した。|Ca sĩ xuất hiện trên sân khấu.
+v-n2-5706|ストッキングが破れてしまった。|Tất da bị rách mất rồi.
+v-n2-5707|工事のため、作業がストップした。|Công việc phải dừng lại vì công trình.
+v-n2-5708|彼女は素直に謝った。|Cô ấy thẳng thắn xin lỗi.
+v-n2-5709|彼は優れた頭脳を持っている。|Anh ấy có trí tuệ xuất sắc.
+v-n2-5710|スピーカーから音楽が流れている。|Âm nhạc phát ra từ loa.
+v-n2-5711|データを図表にまとめた。|Tôi tổng hợp dữ liệu thành biểu đồ.
+v-n2-5712|彼はスマートな服装をしている。|Anh ấy ăn mặc sành điệu.
+v-n2-5713|新しい住まいは駅から近い。|Chỗ ở mới gần ga.
+v-n2-5714|テレビで相撲を見るのが好きだ。|Tôi thích xem sumo trên tivi.
+v-n2-5715|スライドを使って発表した。|Tôi thuyết trình bằng trang chiếu.
+v-n2-5716|会議の時間を一時間ずらした。|Tôi dời giờ họp lệch đi một tiếng.
+v-n2-5717|店の前に客がずらりと並んでいた。|Khách xếp thành hàng dài trước cửa hàng.
+v-n2-5718|家の中ではスリッパをはく。|Trong nhà thì đi dép.
+v-n2-5719|一人だけ休むなんて狡い。|Chỉ mình cậu được nghỉ thì không công bằng.
+v-n2-5720|家具の寸法を測った。|Tôi đo kích thước đồ nội thất.
+v-n2-5721|空港の税関で荷物を調べられた。|Hành lý bị kiểm tra ở hải quan sân bay.
+v-n2-5722|この工場では車の部品を製作している。|Nhà máy này sản xuất linh kiện ô tô.
+v-n2-5723|彼は映画を制作している。|Anh ấy đang sản xuất phim.
+v-n2-5724|下書きを清書して提出した。|Tôi chép sạch bản nháp rồi nộp.
+v-n2-5725|青少年の健全な育成を目指す。|Hướng tới sự phát triển lành mạnh của thanh thiếu niên.
+v-n2-5726|一、二、三は整数だ。|Một, hai, ba là số nguyên.
+v-n2-5727|毎朝、駅の清掃をしている人がいる。|Có người dọn vệ sinh nhà ga mỗi sáng.
+v-n2-5728|事故の生存者が見つかった。|Đã tìm thấy người sống sót trong vụ tai nạn.
+v-n2-5729|新しい政党ができた。|Một đảng chính trị mới đã ra đời.
+v-n2-5730|このカメラは性能がいい。|Máy ảnh này tính năng tốt.
+v-n2-5731|出発前に車を整備した。|Tôi bảo dưỡng xe trước khi khởi hành.
+v-n2-5732|この薬の成分を調べた。|Tôi tìm hiểu thành phần của thuốc này.
+v-n2-5733|性別に関係なく応募できる。|Có thể ứng tuyển không phân biệt giới tính.
+v-n2-5734|正方形の紙で鶴を折った。|Tôi gấp con hạc bằng tờ giấy hình vuông.
+v-n2-5735|学校の正門で待ち合わせた。|Chúng tôi hẹn gặp nhau ở cổng chính của trường.
+v-n2-5736|新しい法律が成立した。|Luật mới đã được thông qua.
+v-n2-5737|西暦二〇〇〇年に生まれた。|Tôi sinh năm 2000 dương lịch.
+v-n2-5738|彼は家族の生活を背負っている。|Anh ấy gánh vác cuộc sống của gia đình.
+v-n2-5739|赤道に近い国は一年中暑い。|Các nước gần xích đạo nóng quanh năm.
+v-n2-5740|折角来たのに、店が休みだった。|Mất công đến mà cửa hàng lại nghỉ.
+v-n2-5741|台風が九州に接近している。|Bão đang tiến gần Kyushu.
+v-n2-5742|お客様に接する仕事がしたい。|Tôi muốn làm công việc tiếp xúc với khách hàng.
+v-n2-5743|アリがせっせと餌を運んでいる。|Đàn kiến đang cần mẫn tha mồi.
+v-n2-5744|パソコンをインターネットに接続した。|Tôi kết nối máy tính với internet.
+v-n2-5745|棚に瀬戸物の皿が並んでいる。|Trên giá xếp những chiếc đĩa gốm sứ.
+v-n2-5746|締め切りが迫っている。|Hạn chót đang đến gần.
+v-n2-5747|大学のゼミで発表した。|Tôi thuyết trình ở lớp chuyên đề đại học.
+v-n2-5748|せめて一日だけでも休みたい。|Ít nhất tôi muốn được nghỉ một ngày.
+v-n2-5749|セメントで壁の穴を埋めた。|Tôi trát xi măng lấp lỗ trên tường.
+v-n2-5750|ワインの栓を抜いた。|Tôi mở nút chai rượu vang.
+v-n2-5751|食事の前後に手を洗う。|Rửa tay trước và sau bữa ăn.
+v-n2-5752|父は漱石の全集を持っている。|Bố tôi có toàn tập của Soseki.
+v-n2-5753|夏祭りに扇子を持っていった。|Tôi mang quạt xếp đến lễ hội mùa hè.
+v-n2-5754|昔、この国は専制の政治が行われていた。|Ngày xưa nước này theo chế độ chính trị chuyên chế.
+v-n2-5755|お盆には先祖のお墓参りをする。|Dịp Obon tôi đi viếng mộ tổ tiên.
+v-n2-5756|この会社は先端の技術を持っている。|Công ty này sở hữu công nghệ tiên tiến.
+v-n2-5757|身長が三センチ伸びた。|Chiều cao tôi tăng thêm 3 cm.
+v-n2-5758|彼は行列の先頭に立っていた。|Anh ấy đứng ở đầu hàng.
+v-n2-5759|日本の文化全般に興味がある。|Tôi quan tâm đến văn hóa Nhật nói chung.
+v-n2-5760|扇風機をつけて寝た。|Tôi bật quạt điện rồi ngủ.
+v-n2-5761|洗面所で歯を磨いた。|Tôi đánh răng ở bồn rửa mặt.
+v-n2-5762|試合では全力を出した。|Tôi đã dốc toàn lực trong trận đấu.
+v-n2-5763|線路の中に入らないでください。|Xin đừng đi vào đường ray.
+v-n2-5764|このビルの総工費は百億円だ。|Tổng chi phí xây tòa nhà này là 10 tỷ yên.
+v-n2-5765|二人の意見には大きな相違がある。|Ý kiến hai người có sự khác biệt lớn.
+v-n2-5766|雑巾で床をふいた。|Tôi lau sàn bằng giẻ.
+v-n2-5767|人口の増減を調べた。|Tôi tìm hiểu sự tăng giảm dân số.
+v-n2-5768|古い家具を倉庫にしまった。|Tôi cất đồ nội thất cũ vào nhà kho.
+v-n2-5769|相互の理解が大切だ。|Sự hiểu biết lẫn nhau là quan trọng.
+v-n2-5770|彼女は小説の創作を続けている。|Cô ấy tiếp tục sáng tác tiểu thuyết.
+v-n2-5771|祖父の葬式に出た。|Tôi dự đám tang ông.
+v-n2-5772|この町は造船業で有名だ。|Thị trấn này nổi tiếng với ngành đóng tàu.
+v-n2-5773|駅前はいつも騒々しい。|Trước ga lúc nào cũng ồn ào náo nhiệt.
+v-n2-5774|ネットの利用者が増大している。|Số người dùng mạng đang gia tăng.
+v-n2-5775|赤ちゃんが寝ているので、そうっとドアを閉めた。|Em bé đang ngủ nên tôi khẽ đóng cửa.
+v-n2-5776|先輩の送別会を開いた。|Chúng tôi tổ chức tiệc tiễn biệt đàn anh.
+v-n2-5777|着物に草履をはいた。|Tôi mặc kimono và đi dép zori.
+v-n2-5778|総理大臣が記者会見をした。|Thủ tướng đã họp báo.
+v-n2-5779|三千円以上買うと送料は無料です。|Mua từ 3.000 yên trở lên được miễn phí vận chuyển.
+v-n2-5780|彼はテニス部に属している。|Anh ấy thuộc câu lạc bộ tennis.
+v-n2-5781|会場に人が続々と集まってきた。|Mọi người lần lượt kéo đến hội trường.
+v-n2-5782|書類を速達で送った。|Tôi gửi giấy tờ bằng chuyển phát nhanh.
+v-n2-5783|体力測定を受けた。|Tôi tham gia đo thể lực.
+v-n2-5784|土地を測量してから家を建てる。|Đo đạc khu đất rồi mới xây nhà.
+v-n2-5785|船は速力を上げた。|Con tàu tăng tốc độ.
+v-n2-5786|彼には音楽の素質がある。|Cậu ấy có tố chất âm nhạc.
+v-n2-5787|私たちの祖先は海を渡ってきた。|Tổ tiên chúng tôi đã vượt biển đến đây.
+v-n2-5788|彼はそそっかしくて、よく忘れ物をする。|Anh ấy hấp tấp nên hay quên đồ.
+v-n2-5789|卒直な意見を聞かせてください。|Xin cho tôi nghe ý kiến thẳng thắn.
+v-n2-5790|率直に言って、その案には反対だ。|Nói thẳng thì tôi phản đối phương án đó.
+v-n2-5791|その他の質問はありますか。|Còn câu hỏi nào khác không?
+v-n2-5792|毎朝ひげを剃る。|Sáng nào tôi cũng cạo râu.
+v-n2-5793|一生懸命勉強した。それなのに不合格だった。|Tôi đã học hết sức. Thế mà vẫn trượt.
+v-n2-5794|話が本題から逸れてしまった。|Câu chuyện đã lạc khỏi chủ đề chính.
+v-n2-5795|昔は算盤で計算していた。|Ngày xưa người ta tính bằng bàn tính.
+v-n2-5796|その件は存じております。|Việc đó tôi có biết ạ.
+v-n2-5797|損得を考えずに人を助けた。|Anh ấy giúp người mà không tính toán được mất.
+v-n2-5798|第一回の会議は来週です。|Cuộc họp lần thứ nhất vào tuần sau.
+v-n2-5799|車のタイアを交換した。|Tôi thay lốp xe.
+v-n2-5800|大学院で経済を研究している。|Tôi nghiên cứu kinh tế ở cao học.
+v-n2-5801|大工さんが家を建てている。|Bác thợ mộc đang dựng nhà.
+v-n2-5802|日本語の文法を体系的に学ぶ。|Học ngữ pháp tiếng Nhật một cách có hệ thống.
+v-n2-5803|お祭りで太鼓をたたいた。|Tôi đánh trống ở lễ hội.
+v-n2-5804|地震の対策を考えよう。|Hãy nghĩ đối sách phòng động đất.
+v-n2-5805|今日は大して寒くない。|Hôm nay không lạnh lắm.
+v-n2-5806|大小さまざまな石が並んでいる。|Những hòn đá lớn nhỏ đủ cỡ được xếp hàng.
+v-n2-5807|会社の新しい体制が決まった。|Cơ cấu mới của công ty đã được quyết định.
+v-n2-5808|この箱の体積を求めなさい。|Hãy tính thể tích chiếc hộp này.
+v-n2-5809|彼は大層喜んでいた。|Anh ấy vô cùng vui mừng.
+v-n2-5810|毎朝ラジオ体操をしている。|Sáng nào tôi cũng tập thể dục theo radio.
+v-n2-5811|神社には大木がある。|Ở đền có một cây to.
+v-n2-5812|「これ」や「それ」は代名詞だ。|"Kore" và "sore" là đại từ.
+v-n2-5813|電車のダイヤグラムが変わった。|Biểu đồ lịch chạy tàu đã thay đổi.
+v-n2-5814|ダイヤモンドの指輪をもらった。|Tôi được tặng nhẫn kim cương.
+v-n2-5815|古い電話はダイヤルを回してかけた。|Điện thoại cũ phải quay số để gọi.
+v-n2-5816|二つの意見が対立している。|Hai ý kiến đang đối lập nhau.
+v-n2-5817|五月に田植えをする。|Tháng năm thì cấy lúa.
+v-n2-5818|川の水は絶えず流れている。|Nước sông chảy không ngừng.
+v-n2-5819|地球は楕円を描いて回っている。|Trái đất quay theo quỹ đạo hình elip.
+v-n2-5820|畑を耕して野菜の種をまいた。|Tôi cày ruộng rồi gieo hạt rau.
+v-n2-5821|山の奥に大きな滝がある。|Sâu trong núi có một thác nước lớn.
+v-n2-5822|将来のためにお金を蓄える。|Tích trữ tiền cho tương lai.
+v-n2-5823|竹で箸を作った。|Tôi làm đũa bằng tre.
+v-n2-5824|入場無料。但し、子どもは大人と一緒に来ること。|Vào cửa miễn phí. Tuy nhiên trẻ em phải đi cùng người lớn.
+v-n2-5825|名前を呼ばれて立ち止まった。|Nghe gọi tên, tôi đứng lại.
+v-n2-5826|電車が脱線する事故があった。|Đã có vụ tàu trật bánh.
+v-n2-5827|その判断は妥当だと思う。|Tôi nghĩ phán đoán đó là thỏa đáng.
+v-n2-5828|人生はよく旅に例えられる。|Đời người thường được ví như chuyến đi.
+v-n2-5829|彼はチームの頼もしいリーダーだ。|Anh ấy là trưởng nhóm đáng tin cậy.
+v-n2-5830|ダブルの部屋を予約した。|Tôi đặt phòng đôi.
+v-n2-5831|大きなダムが完成した。|Một con đập lớn đã hoàn thành.
+v-n2-5832|彼は大きな溜息をついた。|Anh ấy thở dài một tiếng.
+v-n2-5833|彼の話は信じるに足る。|Câu chuyện của anh ấy đáng tin.
+v-n2-5834|短期のアルバイトを探している。|Tôi đang tìm việc làm thêm ngắn hạn.
+v-n2-5835|この町は昔、炭鉱で栄えた。|Thị trấn này từng phát triển nhờ mỏ than.
+v-n2-5836|短気なのが私の短所だ。|Nóng tính là khuyết điểm của tôi.
+v-n2-5837|この魚は淡水に住んでいる。|Loài cá này sống ở nước ngọt.
+v-n2-5838|工事のため、明日は断水します。|Do thi công, ngày mai sẽ cúp nước.
+v-n2-5839|英語では単数と複数を区別する。|Tiếng Anh phân biệt số ít và số nhiều.
+v-n2-5840|郊外の団地に住んでいる。|Tôi sống ở khu chung cư ngoại ô.
+v-n2-5841|まだ犯人だと断定できない。|Chưa thể khẳng định đó là thủ phạm.
+v-n2-5842|彼は短編の小説を書いている。|Anh ấy viết truyện ngắn.
+v-n2-5843|田ぼでカエルが鳴いている。|Ếch kêu ngoài ruộng lúa.
+v-n2-5844|二度と遅刻しないと誓った。|Tôi thề sẽ không bao giờ đi muộn nữa.
+v-n2-5845|この町では地下水を飲み水にしている。|Thị trấn này dùng nước ngầm làm nước uống.
+v-n2-5846|近々お伺いします。|Sắp tới tôi sẽ đến thăm.
+v-n2-5847|本を目に近付けて読んではいけない。|Không được đưa sách sát mắt khi đọc.
+v-n2-5848|危ないから、あの犬に近寄らないで。|Nguy hiểm, đừng lại gần con chó đó.
+v-n2-5849|彼の力強い言葉に励まされた。|Tôi được khích lệ bởi lời nói mạnh mẽ của anh ấy.
+v-n2-5850|この辺りの地質を調査する。|Khảo sát địa chất vùng này.
+v-n2-5851|知人の紹介で今の会社に入った。|Tôi vào công ty hiện tại nhờ người quen giới thiệu.
+v-n2-5852|この地帯は雨が少ない。|Vùng này ít mưa.
+v-n2-5853|洗濯したらセーターが縮んだ。|Giặt xong thì áo len bị co lại.
+v-n2-5854|練習してタイムを二秒縮めた。|Tập luyện giúp rút ngắn thành tích hai giây.
+v-n2-5855|彼女の髪は生まれつき縮れている。|Tóc cô ấy xoăn bẩm sinh.
+v-n2-5856|日本ではチップを払う習慣がない。|Ở Nhật không có thói quen trả tiền boa.
+v-n2-5857|事故が起きた地点を確認した。|Tôi xác nhận địa điểm xảy ra tai nạn.
+v-n2-5858|この地名は読み方が難しい。|Địa danh này khó đọc.
+v-n2-5859|準備は着々と進んでいる。|Việc chuẩn bị đang tiến triển đều đặn.
+v-n2-5860|駅と学校の中間にコンビニがある。|Giữa ga và trường có cửa hàng tiện lợi.
+v-n2-5861|八月中旬にお盆休みがある。|Giữa tháng tám có kỳ nghỉ Obon.
+v-n2-5862|彼の説明は抽象的で分かりにくい。|Lời giải thích của anh ấy trừu tượng nên khó hiểu.
+v-n2-5863|ヨーロッパの中世の歴史を学ぶ。|Học lịch sử châu Âu thời trung cổ.
+v-n2-5864|この洗剤は中性だ。|Chất tẩy này có tính trung tính.
+v-n2-5865|彼は話を中途でやめた。|Anh ấy dừng câu chuyện giữa chừng.
+v-n2-5866|中年になって運動を始めた。|Đến tuổi trung niên tôi mới bắt đầu tập thể dục.
+v-n2-5867|先生がチョークで黒板に書いた。|Thầy giáo viết lên bảng bằng phấn.
+v-n2-5868|荷物が重量を超過した。|Hành lý vượt quá trọng lượng cho phép.
+v-n2-5869|公園に有名な彫刻がある。|Trong công viên có tác phẩm điêu khắc nổi tiếng.
+v-n2-5870|明るいところが彼女の長所だ。|Tính vui vẻ là ưu điểm của cô ấy.
+v-n2-5871|私は三人姉妹の長女です。|Tôi là con gái cả trong ba chị em.
+v-n2-5872|会議の日程を調整した。|Tôi đã điều chỉnh lịch họp.
+v-n2-5873|エアコンで室温を調節する。|Điều tiết nhiệt độ phòng bằng điều hòa.
+v-n2-5874|どの方法にも長短がある。|Phương pháp nào cũng có ưu nhược điểm.
+v-n2-5875|彼は人気の頂点にいる。|Anh ấy đang ở đỉnh cao danh vọng.
+v-n2-5876|長男が家を継いだ。|Con trai cả đã nối nghiệp gia đình.
+v-n2-5877|長方形の面積を計算した。|Tôi tính diện tích hình chữ nhật.
+v-n2-5878|調味料を入れて味を整えた。|Tôi cho gia vị vào để nêm nếm.
+v-n2-5879|地震の直後に電気が止まった。|Ngay sau động đất điện bị cắt.
+v-n2-5880|定規で直線を引いた。|Tôi kẻ đường thẳng bằng thước.
+v-n2-5881|出発の直前に雨が降り出した。|Ngay trước khi khởi hành trời đổ mưa.
+v-n2-5882|この電車は空港まで直通です。|Chuyến tàu này chạy thẳng đến sân bay.
+v-n2-5883|冬の間、野菜を地下に貯蔵する。|Trong mùa đông, rau được bảo quản dưới hầm.
+v-n2-5884|二本の線が直角に交わる。|Hai đường thẳng cắt nhau tạo góc vuông.
+v-n2-5885|この円の直径は十センチだ。|Đường kính hình tròn này là 10 cm.
+v-n2-5886|子どもがおもちゃを散らかした。|Đứa trẻ bày bừa đồ chơi.
+v-n2-5887|部屋が散らかっていて恥ずかしい。|Phòng bừa bộn quá, thật xấu hổ.
+v-n2-5888|塵紙で鼻をかんだ。|Tôi xì mũi bằng giấy vệ sinh.
+v-n2-5889|ビールを一本追加した。|Tôi gọi thêm một chai bia.
+v-n2-5890|合格の通知が届いた。|Thông báo đỗ đã đến.
+v-n2-5891|銀行で通帳に記入した。|Tôi in cập nhật sổ tài khoản ở ngân hàng.
+v-n2-5892|この方法は今では通用しない。|Cách này bây giờ không còn dùng được nữa.
+v-n2-5893|通路に荷物を置かないでください。|Xin đừng để hành lý ở lối đi.
+v-n2-5894|この道の突き当たりを右に曲がってください。|Đến cuối con đường này hãy rẽ phải.
+v-n2-5895|計画は大きな問題に突き当たった。|Kế hoạch đã gặp phải một vấn đề lớn.
+v-n2-5896|月日がたつのは早い。|Thời gian trôi thật nhanh.
+v-n2-5897|車が店に突っ込んだ。|Chiếc xe đâm vào cửa hàng.
+v-n2-5898|彼は会議の司会を務めた。|Anh ấy đảm nhiệm vai trò dẫn cuộc họp.
+v-n2-5899|毎日運動するように努めている。|Tôi cố gắng tập thể dục mỗi ngày.
+v-n2-5900|運動会で綱引きをした。|Chúng tôi chơi kéo co ở hội thao.
+v-n2-5901|人と人との繋がりを大切にしたい。|Tôi muốn trân trọng mối liên hệ giữa người với người.
+v-n2-5902|ご飯は一粒も残さず食べなさい。|Ăn hết cơm, đừng để sót hạt nào.
+v-n2-5903|じゃがいもを潰してサラダを作った。|Tôi nghiền khoai tây làm salad.
+v-n2-5904|不景気で会社が潰れた。|Công ty phá sản vì kinh tế suy thoái.
+v-n2-5905|石に躓いて転んだ。|Tôi vấp phải hòn đá và ngã.
+v-n2-5906|鼻が詰まって息がしにくい。|Mũi bị nghẹt nên khó thở.
+v-n2-5907|爪が伸びたので切った。|Móng tay dài nên tôi cắt.
+v-n2-5908|この靴は艶がある。|Đôi giày này bóng loáng.
+v-n2-5909|彼はいつも強気な態度をとる。|Anh ấy lúc nào cũng tỏ thái độ cứng rắn.
+v-n2-5910|この服と靴はよく釣り合っている。|Bộ đồ này và đôi giày rất hài hòa.
+v-n2-5911|軒下に風鈴を吊った。|Tôi treo chuông gió dưới mái hiên.
+v-n2-5912|窓にてるてる坊主を吊した。|Tôi treo búp bê cầu nắng lên cửa sổ.
+v-n2-5913|今日の討論のテーマは環境問題だ。|Chủ đề thảo luận hôm nay là vấn đề môi trường.
+v-n2-5914|お手洗いはどちらですか。|Nhà vệ sinh ở đâu ạ?
+v-n2-5915|このバスの定員は五十人だ。|Xe buýt này chở được tối đa 50 người.
+v-n2-5916|定価の三割引きで買った。|Tôi mua với giá giảm 30% so với giá niêm yết.
+v-n2-5917|最近、体力の低下を感じる。|Gần đây tôi cảm thấy thể lực giảm sút.
+v-n2-5918|通学のために定期券を買った。|Tôi mua vé tháng để đi học.
+v-n2-5919|この店の定休日は水曜日だ。|Ngày nghỉ định kỳ của quán này là thứ Tư.
+v-n2-5920|事故で電車の運転が停止した。|Tàu ngừng chạy do tai nạn.
+v-n2-5921|次の駅でしばらく停車します。|Tàu sẽ dừng một lúc ở ga tiếp theo.
+v-n2-5922|この建物は人の出入りが多い。|Tòa nhà này có nhiều người ra vào.
+v-n2-5923|出入口の前に物を置かないでください。|Đừng để đồ trước cửa ra vào.
+v-n2-5924|出入り口は二か所あります。|Có hai cửa ra vào.
+v-n2-5925|庭の手入れをするのが好きだ。|Tôi thích chăm sóc vườn.
+v-n2-5926|料理の出来上がりまで十分待ってください。|Hãy chờ mười phút để món ăn hoàn thành.
+v-n2-5927|やっと作品が出来上がった。|Cuối cùng tác phẩm cũng đã xong.
+v-n2-5928|彼は的確な判断をした。|Anh ấy đã đưa ra phán đoán chính xác.
+v-n2-5929|適確な指示を出してください。|Hãy đưa ra chỉ thị chính xác.
+v-n2-5930|テニスで手首を痛めた。|Tôi bị đau cổ tay khi chơi tennis.
+v-n2-5931|この道は凸凹で歩きにくい。|Con đường này gồ ghề khó đi.
+v-n2-5932|手頃な値段のアパートを探している。|Tôi đang tìm căn hộ có giá vừa phải.
+v-n2-5933|手ごろな大きさのかばんがほしい。|Tôi muốn có chiếc túi cỡ vừa phải.
+v-n2-5934|彼は有名な画家の弟子になった。|Anh ấy trở thành đệ tử của một họa sĩ nổi tiếng.
+v-n2-5935|予定を手帳に書き込んだ。|Tôi ghi lịch hẹn vào sổ tay.
+v-n2-5936|電車が鉄橋を渡っている。|Tàu đang chạy qua cầu sắt.
+v-n2-5937|昔の人は鉄砲で狩りをした。|Người xưa săn bắn bằng súng.
+v-n2-5938|週末はテニスコートを予約した。|Cuối tuần tôi đã đặt sân quần vợt.
+v-n2-5939|手拭いで汗をふいた。|Tôi lau mồ hôi bằng khăn tay.
+v-n2-5940|駅の手前で降りてください。|Hãy xuống ở trước ga.
+v-n2-5941|空港まで友達の出迎えに行った。|Tôi ra sân bay đón bạn.
+v-n2-5942|家族が駅で出迎えてくれた。|Gia đình đã ra ga đón tôi.
+v-n2-5943|月が夜道を照らしている。|Mặt trăng chiếu sáng con đường đêm.
+v-n2-5944|今日は日が照って暑い。|Hôm nay nắng chiếu nên nóng.
+v-n2-5945|ドラマは意外な展開になった。|Bộ phim truyền hình có diễn biến bất ngờ.
+v-n2-5946|エジソンの伝記を読んだ。|Tôi đã đọc tiểu sử của Edison.
+v-n2-5947|切れた電球を取り替えた。|Tôi thay bóng đèn bị cháy.
+v-n2-5948|テストの点数が上がった。|Điểm bài kiểm tra đã tăng.
+v-n2-5949|この病気は人に伝染する。|Bệnh này lây sang người.
+v-n2-5950|リモコンの電池が切れた。|Pin điều khiển từ xa hết rồi.
+v-n2-5951|車が電柱にぶつかった。|Chiếc xe đâm vào cột điện.
+v-n2-5952|彼は仕事を転々と変えた。|Anh ấy chuyển hết việc này sang việc khác.
+v-n2-5953|天皇の誕生日は祝日だ。|Sinh nhật Thiên hoàng là ngày lễ.
+v-n2-5954|山の中は電波が届かない。|Trong núi không có sóng.
+v-n2-5955|この曲はテンポが速い。|Bài hát này có nhịp độ nhanh.
+v-n2-5956|電流が流れると電球がつく。|Dòng điện chạy qua thì bóng đèn sáng.
+v-n2-5957|夏は電力の使用量が増える。|Mùa hè lượng điện năng tiêu thụ tăng.
+v-n2-5958|お問い合わせは電話でどうぞ。|Mọi thắc mắc xin liên hệ qua điện thoại.
+v-n2-5959|彼は大会で銅メダルを取った。|Anh ấy giành huy chương đồng tại giải đấu.
+v-n2-5960|同社の社長が記者会見をした。|Giám đốc của công ty đó đã họp báo.
+v-n2-5961|書き方を統一してください。|Hãy thống nhất cách viết.
+v-n2-5962|病気は峠を越えた。|Bệnh đã qua giai đoạn nguy kịch nhất.
+v-n2-5963|統計によると人口は減っている。|Theo thống kê, dân số đang giảm.
+v-n2-5964|ロボットの動作を確認した。|Tôi kiểm tra động tác của robot.
+v-n2-5965|東西に長い国だ。|Đó là đất nước trải dài theo hướng đông tây.
+v-n2-5966|チケットは当日も買えます。|Vé có thể mua cả vào ngày diễn ra.
+v-n2-5967|新聞に投書が載った。|Thư tôi gửi báo đã được đăng.
+v-n2-5968|主人公が舞台に登場した。|Nhân vật chính xuất hiện trên sân khấu.
+v-n2-5969|どうせ間に合わないから、ゆっくり行こう。|Đằng nào cũng không kịp, đi từ từ thôi.
+v-n2-5970|岬の先に灯台が立っている。|Ở mũi đất có ngọn hải đăng.
+v-n2-5971|自転車の盗難が増えている。|Nạn trộm xe đạp đang gia tăng.
+v-n2-5972|今日は掃除の当番だ。|Hôm nay đến phiên tôi trực dọn dẹp.
+v-n2-5973|ケーキを四等分した。|Tôi chia đều bánh làm bốn phần.
+v-n2-5974|透明なガラスのコップを買った。|Tôi mua cốc thủy tinh trong suốt.
+v-n2-5975|ストーブに灯油を入れた。|Tôi đổ dầu hỏa vào lò sưởi.
+v-n2-5976|寝る前に子どもに童話を読んだ。|Trước khi ngủ tôi đọc truyện cổ tích cho con.
+v-n2-5977|砂糖をお湯で溶かした。|Tôi hòa tan đường bằng nước nóng.
+v-n2-5978|鉛筆の先が尖っている。|Đầu bút chì nhọn.
+v-n2-5979|発表の前はどきどきした。|Trước buổi thuyết trình tôi hồi hộp.
+v-n2-5980|これは特殊な機械だ。|Đây là một cỗ máy đặc thù.
+v-n2-5981|この町の特色は古い建物だ。|Nét đặc sắc của thị trấn này là những tòa nhà cổ.
+v-n2-5982|原因を特定するのは難しい。|Rất khó xác định cụ thể nguyên nhân.
+v-n2-5983|スーパーで卵の特売をしている。|Siêu thị đang bán trứng giảm giá đặc biệt.
+v-n2-5984|彼はすぐに新しいクラスに溶け込んだ。|Cậu ấy nhanh chóng hòa nhập vào lớp mới.
+v-n2-5985|そこの荷物を退けてください。|Hãy dời đống hành lý ở đó đi.
+v-n2-5986|床の間に花を飾った。|Tôi bày hoa ở hốc tường tokonoma.
+v-n2-5987|壁の所々に傷がある。|Trên tường có vết xước chỗ này chỗ kia.
+v-n2-5988|都心のマンションは高い。|Căn hộ ở trung tâm thành phố rất đắt.
+v-n2-5989|戸棚に皿をしまった。|Tôi cất đĩa vào tủ.
+v-n2-5990|試合が終わると、観客がどっと出口に向かった。|Trận đấu kết thúc, khán giả ùa ra cửa.
+v-n2-5991|準備が整ったら出発しよう。|Chuẩn bị xong thì khởi hành nhé.
+v-n2-5992|彼は東京に留まることにした。|Anh ấy quyết định ở lại Tokyo.
+v-n2-5993|父に大きな声で怒鳴られた。|Tôi bị bố quát to.
+v-n2-5994|封筒に「山田太郎殿」と書いた。|Tôi ghi "Kính gửi ngài Yamada Taro" lên phong bì.
+v-n2-5995|子どもがプールに飛び込んだ。|Đứa trẻ nhảy xuống bể bơi.
+v-n2-5996|警察が犯人を捕えた。|Cảnh sát đã bắt được thủ phạm.
+v-n2-5997|新しい技術を取り入れる。|Tiếp thu kỹ thuật mới.
+v-n2-5998|ホテルの予約を取り消した。|Tôi đã hủy đặt phòng khách sạn.
+v-n2-5999|かばんから財布を取り出した。|Tôi lấy ví ra khỏi túi.
+v-n2-6000|会社は新しい方針を採ることにした。|Công ty quyết định áp dụng chính sách mới.
+v-n2-6001|子どものころ、川で魚を捕って遊んだ。|Hồi nhỏ tôi bắt cá dưới sông để chơi.
+v-n2-6002|昼ご飯に牛丼を食べた。|Bữa trưa tôi ăn cơm bò.
+v-n2-6003|熱が続くので内科を受診した。|Sốt mãi không hết nên tôi khám khoa nội.
+v-n2-6004|内線の二〇三番にかけてください。|Hãy gọi số máy lẻ 203.
+v-n2-6005|このかばんはナイロンでできている。|Chiếc túi này làm bằng nilông.
+v-n2-6006|けんかした友達と仲直りした。|Tôi làm lành với người bạn đã cãi nhau.
+v-n2-6007|会議が長引いて、帰りが遅くなった。|Cuộc họp kéo dài nên tôi về muộn.
+v-n2-6008|中指に指輪をしている。|Tôi đeo nhẫn ở ngón giữa.
+v-n2-6009|彼女とは小学校からの仲良しだ。|Cô ấy là bạn thân của tôi từ tiểu học.
+v-n2-6010|試験に落ちた友達を慰めた。|Tôi an ủi người bạn thi trượt.
+v-n2-6011|彼は何も為すことなく一日を過ごした。|Anh ấy trải qua một ngày mà chẳng làm gì.
+v-n2-6012|子どもたちと謎謎を出し合った。|Tôi cùng bọn trẻ đố nhau.
+v-n2-6013|この歌を聞くと学生時代が懐かしい。|Nghe bài hát này tôi lại nhớ thời sinh viên.
+v-n2-6014|猫の頭を撫でた。|Tôi vuốt đầu con mèo.
+v-n2-6015|道を斜めに渡ってはいけない。|Không được băng chéo qua đường.
+v-n2-6016|何しろ急いでいたので、財布を忘れた。|Bởi vội quá nên tôi quên ví.
+v-n2-6017|何分よろしくお願いいたします。|Xin vui lòng giúp đỡ cho.
+v-n2-6018|弟は最近生意気なことを言う。|Gần đây em trai tôi ăn nói xấc xược.
+v-n2-6019|駅まで桜の並木が続いている。|Hàng cây anh đào nối dài đến tận ga.
+v-n2-6020|先輩のやり方に倣って仕事をした。|Tôi làm việc theo cách của đàn anh.
+v-n2-6021|南極には多くのペンギンがいる。|Ở Nam Cực có nhiều chim cánh cụt.
+v-n2-6022|何とも言えない美しさだ。|Vẻ đẹp không thể nói thành lời.
+v-n2-6023|車のナンバーを覚えていますか。|Bạn có nhớ biển số xe không?
+v-n2-6024|南米を一か月旅行した。|Tôi du lịch Nam Mỹ một tháng.
+v-n2-6025|この国は南北に長い。|Đất nước này trải dài theo hướng nam bắc.
+v-n2-6026|庭の花がいい香りで匂っている。|Hoa trong vườn tỏa hương thơm.
+v-n2-6027|釣った魚を川に逃がした。|Tôi thả con cá câu được về sông.
+v-n2-6028|約束を破った彼が憎い。|Tôi ghét anh ta vì đã thất hứa.
+v-n2-6029|罪を憎んで人を憎まず。|Ghét tội chứ không ghét người.
+v-n2-6030|あの人の態度は本当に憎らしい。|Thái độ của người đó thật đáng ghét.
+v-n2-6031|赤ちゃんがにこにこ笑っている。|Em bé đang tủm tỉm cười.
+v-n2-6032|大雨で川の水が濁った。|Nước sông đục vì mưa lớn.
+v-n2-6033|雨の後、空に虹が出た。|Sau mưa, cầu vồng xuất hiện trên trời.
+v-n2-6034|会議の日時を知らせてください。|Hãy báo cho tôi ngày giờ cuộc họp.
+v-n2-6035|スーパーで日用品を買った。|Tôi mua đồ dùng hằng ngày ở siêu thị.
+v-n2-6036|朝の散歩が祖父の日課だ。|Đi dạo buổi sáng là việc làm hằng ngày của ông.
+v-n2-6037|旅行の日程が決まった。|Lịch trình chuyến du lịch đã được quyết định.
+v-n2-6038|このナイフは切れ味が鈍い。|Con dao này cùn.
+v-n2-6039|今年の春、この会社に入社した。|Mùa xuân năm nay tôi vào công ty này.
+v-n2-6040|女房には頭が上がらない。|Tôi không dám cãi lại vợ.
+v-n2-6041|先生に睨まれて、黙った。|Bị thầy lườm, tôi im bặt.
+v-n2-6042|俄に空が暗くなった。|Bầu trời đột ngột tối sầm.
+v-n2-6043|取れたボタンを縫いつけた。|Tôi khâu lại chiếc cúc bị tuột.
+v-n2-6044|誕生日にネックレスをもらった。|Tôi được tặng dây chuyền vào sinh nhật.
+v-n2-6045|鉄を熱すると赤くなる。|Đun nóng sắt thì nó đỏ lên.
+v-n2-6046|寝間着に着替えて布団に入った。|Tôi thay đồ ngủ rồi chui vào chăn.
+v-n2-6047|旅館で寝巻を借りた。|Tôi mượn đồ ngủ ở lữ quán.
+v-n2-6048|この計画の狙いは何ですか。|Mục tiêu của kế hoạch này là gì?
+v-n2-6049|猫がネズミを狙っている。|Con mèo đang nhắm con chuột.
+v-n2-6050|日本の年度は四月に始まる。|Năm tài chính của Nhật bắt đầu vào tháng tư.
+v-n2-6051|この地域の主な農産物は米だ。|Nông sản chính của vùng này là gạo.
+v-n2-6052|農村の人口が減っている。|Dân số nông thôn đang giảm.
+v-n2-6053|空気中の二酸化炭素の濃度を測る。|Đo nồng độ CO2 trong không khí.
+v-n2-6054|この野菜は農薬を使っていない。|Rau này không dùng thuốc trừ sâu.
+v-n2-6055|やり方を変えたら能率が上がった。|Đổi cách làm thì năng suất tăng lên.
+v-n2-6056|出された料理を残らず食べた。|Tôi ăn sạch không sót món nào được dọn ra.
+v-n2-6057|上りの電車は混んでいる。|Chuyến tàu đi lên trung tâm rất đông.
+v-n2-6058|封筒を糊で貼った。|Tôi dán phong bì bằng hồ.
+v-n2-6059|次の駅で乗換です。|Ga tiếp theo phải chuyển tàu.
+v-n2-6060|新宿で山手線に乗り換えをした。|Tôi chuyển sang tuyến Yamanote ở Shinjuku.
+v-n2-6061|寝てしまって乗り越しをした。|Ngủ quên nên tôi đi quá ga.
+v-n2-6062|渋滞で車がのろのろ進んでいる。|Do tắc đường, xe nhích đi chậm chạp.
+v-n2-6063|試験前なのに彼は呑気に遊んでいる。|Sắp thi rồi mà cậu ấy vẫn vô tư chơi.
+v-n2-6064|今日は空が灰色だ。|Hôm nay bầu trời màu xám.
+v-n2-6065|俳句は五七五の短い詩だ。|Haiku là bài thơ ngắn 5-7-5 âm tiết.
+v-n2-6066|駅の売店で新聞を買った。|Tôi mua báo ở quầy bán hàng trong ga.
+v-n2-6067|土地の売買には注意が必要だ。|Mua bán đất đai cần thận trọng.
+v-n2-6068|赤ちゃんが床を這っている。|Em bé đang bò trên sàn.
+v-n2-6069|壁のポスターを剥した。|Tôi bóc tấm áp phích trên tường.
+v-n2-6070|値札を剥がしてからプレゼントした。|Tôi bóc tem giá rồi mới tặng.
+v-n2-6071|秤で小麦粉を量った。|Tôi cân bột mì bằng cân.
+v-n2-6072|船に酔って吐き気がする。|Say sóng nên tôi buồn nôn.
+v-n2-6073|時計の中の歯車が回っている。|Bánh răng trong đồng hồ đang quay.
+v-n2-6074|歯の間に食べ物が挟まった。|Thức ăn bị kẹt giữa kẽ răng.
+v-n2-6075|本にしおりを挟んだ。|Tôi kẹp thẻ đánh dấu vào sách.
+v-n2-6076|梯子に上って窓をふいた。|Tôi trèo lên thang lau cửa sổ.
+v-n2-6077|始めに自己紹介をお願いします。|Trước hết, xin mời tự giới thiệu.
+v-n2-6078|初めに結論を言います。|Đầu tiên tôi xin nói kết luận.
+v-n2-6079|彼の行動にはいつも同じパターンがある。|Hành động của anh ấy luôn theo một kiểu.
+v-n2-6080|汗をかいたので肌着を替えた。|Đổ mồ hôi nên tôi thay đồ lót.
+v-n2-6081|果して彼は来るだろうか。|Liệu anh ấy có đến thật không nhỉ?
+v-n2-6082|天気予報の通り、果たして雨が降った。|Đúng như dự báo, quả nhiên trời mưa.
+v-n2-6083|玄関に花の鉢を置いた。|Tôi đặt chậu hoa ở lối vào.
+v-n2-6084|彼は試合で実力を発揮した。|Anh ấy phát huy thực lực trong trận đấu.
+v-n2-6085|車をバックさせて駐車場に入れた。|Tôi lùi xe vào bãi đỗ.
+v-n2-6086|子どもの発想は面白い。|Cách nghĩ của trẻ con thật thú vị.
+v-n2-6087|太陽の光で発電する。|Phát điện bằng ánh sáng mặt trời.
+v-n2-6088|新しいゲームが来月発売される。|Trò chơi mới sẽ được bán ra vào tháng sau.
+v-n2-6089|話合いで問題を解決した。|Chúng tôi giải quyết vấn đề bằng thảo luận.
+v-n2-6090|家族で話し合いをした。|Cả nhà đã cùng nhau bàn bạc.
+v-n2-6091|知らない人に話し掛けられた。|Tôi bị một người lạ bắt chuyện.
+v-n2-6092|彼の誤解は甚だしい。|Sự hiểu lầm của anh ta thật quá mức.
+v-n2-6093|夏の夜に花火を見た。|Tôi xem pháo hoa vào đêm hè.
+v-n2-6094|花嫁は白いドレスを着ていた。|Cô dâu mặc váy trắng.
+v-n2-6095|魚が水面で跳ねた。|Con cá nhảy lên mặt nước.
+v-n2-6096|割れたガラスの破片に気をつけて。|Cẩn thận mảnh kính vỡ.
+v-n2-6097|食後に歯磨きをする。|Tôi đánh răng sau bữa ăn.
+v-n2-6098|彼は早口で聞き取りにくい。|Anh ấy nói nhanh nên khó nghe.
+v-n2-6099|授業料を銀行に払い込んだ。|Tôi nộp học phí vào ngân hàng.
+v-n2-6100|中止になったので、チケット代が払い戻された。|Vì bị hủy nên tiền vé được hoàn lại.
+v-n2-6101|針金で棚を固定した。|Tôi cố định giá bằng dây kẽm.
+v-n2-6102|新入社員は張り切って働いている。|Nhân viên mới hăng hái làm việc.
+v-n2-6103|反政府のデモが起きた。|Đã xảy ra biểu tình chống chính phủ.
+v-n2-6104|国民の声を政治に反映させる。|Phản ánh tiếng nói người dân vào chính trị.
+v-n2-6105|この円の半径は五センチだ。|Bán kính hình tròn này là 5 cm.
+v-n2-6106|書類に判子を押してください。|Hãy đóng dấu vào giấy tờ.
+v-n2-6107|優勝が決まって、みんなで万歳をした。|Giành chức vô địch, mọi người cùng hô vạn tuế.
+v-n2-6108|判事が判決を言い渡した。|Thẩm phán đã tuyên án.
+v-n2-6109|住所の番地を間違えた。|Tôi ghi nhầm số nhà trong địa chỉ.
+v-n2-6110|新しいパンツを買った。|Tôi mua một chiếc quần mới.
+v-n2-6111|学生時代にバンドを組んでいた。|Thời sinh viên tôi lập ban nhạc.
+v-n2-6112|この半島は景色が美しい。|Bán đảo này có phong cảnh đẹp.
+v-n2-6113|車のハンドルを右に切った。|Tôi đánh tay lái sang phải.
+v-n2-6114|彼の行動は非常識だ。|Hành động của anh ta thật thiếu ý thức.
+v-n2-6115|この部屋は日当たりがいい。|Căn phòng này đón nắng tốt.
+v-n2-6116|日帰りで温泉に行った。|Tôi đi suối nước nóng về trong ngày.
+v-n2-6117|暑いので日陰で休んだ。|Trời nóng nên tôi nghỉ dưới bóng râm.
+v-n2-6118|床をぴかぴかに磨いた。|Tôi đánh bóng sàn sáng loáng.
+v-n2-6119|難しい仕事を引受ることになった。|Tôi phải nhận một công việc khó.
+v-n2-6120|忘れ物に気づいて家に引き返した。|Nhận ra quên đồ, tôi quay lại nhà.
+v-n2-6121|小学生で引算を習う。|Học phép trừ ở tiểu học.
+v-n2-6122|ATMでお金を引き出した。|Tôi rút tiền ở ATM.
+v-n2-6123|帰ろうとしたら、友達に引き止められた。|Định về thì bị bạn giữ lại.
+v-n2-6124|後ろから攻撃するなんて卑怯だ。|Tấn công từ phía sau thật hèn nhát.
+v-n2-6125|試合は引分けに終わった。|Trận đấu kết thúc với tỉ số hòa.
+v-n2-6126|一対一の引き分けだった。|Hòa 1–1.
+v-n2-6127|春の陽射が気持ちいい。|Nắng xuân thật dễ chịu.
+v-n2-6128|夏の日差しは強い。|Nắng mùa hè rất gắt.
+v-n2-6129|机に肘をつかないで。|Đừng chống khuỷu tay lên bàn.
+v-n2-6130|警官はピストルを持っていた。|Viên cảnh sát mang súng lục.
+v-n2-6131|果物にはビタミンが多い。|Trái cây có nhiều vitamin.
+v-n2-6132|音楽がぴたりと止まった。|Âm nhạc đột ngột dừng bặt.
+v-n2-6133|たこが木に引っ掛かった。|Con diều bị mắc trên cây.
+v-n2-6134|試験は筆記と面接がある。|Kỳ thi có phần viết và phỏng vấn.
+v-n2-6135|ボートが波で引っ繰り返った。|Con thuyền bị sóng lật nhào.
+v-n2-6136|週末に引っ越しをする。|Cuối tuần tôi chuyển nhà.
+v-n2-6137|彼は部屋に引っ込んで出てこない。|Anh ấy rút vào phòng không ra.
+v-n2-6138|筆者の考えを読み取ってください。|Hãy nắm bắt suy nghĩ của tác giả.
+v-n2-6139|災害に備えて必需品を準備した。|Tôi chuẩn bị nhu yếu phẩm phòng thiên tai.
+v-n2-6140|人差指で地図を指した。|Tôi chỉ vào bản đồ bằng ngón trỏ.
+v-n2-6141|資料に一通り目を通した。|Tôi đã đọc lướt qua tài liệu.
+v-n2-6142|この道は夜になると人通りが少ない。|Con đường này về đêm ít người qua lại.
+v-n2-6143|赤ちゃんの瞳はきれいだ。|Đôi mắt em bé thật đẹp.
+v-n2-6144|ここで一休みしよう。|Nghỉ một lát ở đây đi.
+v-n2-6145|彼はよく独り言を言う。|Anh ấy hay nói một mình.
+v-n2-6146|ビニールの袋に入れてください。|Hãy cho vào túi ni lông.
+v-n2-6147|彼の言葉には皮肉がこもっていた。|Lời anh ta đầy mỉa mai.
+v-n2-6148|出発まで日日がない。|Không còn mấy ngày nữa là khởi hành.
+v-n2-6149|会う日にちを決めよう。|Hãy chốt ngày gặp nhau.
+v-n2-6150|蛇口を捻って水を出した。|Tôi vặn vòi cho nước chảy.
+v-n2-6151|日の入りは午後六時ごろだ。|Mặt trời lặn khoảng 6 giờ chiều.
+v-n2-6152|山の上で日の出を見た。|Tôi ngắm mặt trời mọc trên núi.
+v-n2-6153|鐘の響きが聞こえる。|Nghe tiếng chuông ngân vang.
+v-n2-6154|教会に歌声が響いた。|Tiếng hát vang lên trong nhà thờ.
+v-n2-6155|赤ちゃんの皮膚は柔らかい。|Da em bé mềm mại.
+v-n2-6156|百科事典で調べた。|Tôi tra trong bách khoa toàn thư.
+v-n2-6157|美容のために野菜を食べる。|Ăn rau để làm đẹp.
+v-n2-6158|この本は表紙がきれいだ。|Cuốn sách này có bìa đẹp.
+v-n2-6159|道路標識をよく見て運転しよう。|Hãy chú ý biển báo khi lái xe.
+v-n2-6160|彼の身長は標準より高い。|Chiều cao của anh ấy cao hơn tiêu chuẩn.
+v-n2-6161|夏休みに昆虫の標本を作った。|Kỳ nghỉ hè tôi làm mẫu vật côn trùng.
+v-n2-6162|新聞に映画の評論が載った。|Bài phê bình phim được đăng trên báo.
+v-n2-6163|駅前に新しいビルディングが建った。|Một tòa nhà mới được xây trước ga.
+v-n2-6164|日曜日に昼寝をした。|Chủ nhật tôi ngủ trưa.
+v-n2-6165|部屋の広さはどのくらいですか。|Căn phòng rộng khoảng bao nhiêu?
+v-n2-6166|駅前の広場で待ち合わせた。|Chúng tôi hẹn gặp ở quảng trường trước ga.
+v-n2-6167|広々とした公園で遊んだ。|Chúng tôi chơi trong công viên rộng rãi.
+v-n2-6168|ピンクのシャツを買った。|Tôi mua áo sơ mi màu hồng.
+v-n2-6169|便箋に手紙を書いた。|Tôi viết thư trên giấy viết thư.
+v-n2-6170|母がジャムを瓶詰にした。|Mẹ đóng mứt vào lọ.
+v-n2-6171|かばんのファスナーが壊れた。|Khóa kéo của túi bị hỏng.
+v-n2-6172|子どもに風船をあげた。|Tôi cho đứa trẻ quả bóng bay.
+v-n2-6173|旅行中に財布をなくすなんて不運だった。|Mất ví khi đang du lịch, thật không may.
+v-n2-6174|不規則な生活は体に悪い。|Cuộc sống không đều đặn có hại cho sức khỏe.
+v-n2-6175|スマートフォンが急速に普及した。|Điện thoại thông minh đã phổ biến nhanh chóng.
+v-n2-6176|駅の付近に銀行がある。|Gần ga có ngân hàng.
+v-n2-6177|彼は副社長に就任した。|Ông ấy nhậm chức phó giám đốc.
+v-n2-6178|「とても」は副詞だ。|"Totemo" là phó từ.
+v-n2-6179|この資料の複写は禁止です。|Cấm sao chép tài liệu này.
+v-n2-6180|答えは複数あります。|Có nhiều đáp án.
+v-n2-6181|風船を膨らました。|Tôi thổi phồng quả bóng bay.
+v-n2-6182|春になって桜のつぼみが膨らんだ。|Xuân đến, nụ hoa anh đào đã căng phồng.
+v-n2-6183|不潔な手で食べてはいけない。|Không được ăn bằng tay bẩn.
+v-n2-6184|夜が更けるまで話し合った。|Chúng tôi bàn bạc đến khuya.
+v-n2-6185|プラスとマイナスの符号を間違えた。|Tôi nhầm dấu cộng và dấu trừ.
+v-n2-6186|田中夫妻を食事に招いた。|Tôi mời vợ chồng ông Tanaka dùng bữa.
+v-n2-6187|事故で道が塞がっている。|Đường bị chặn do tai nạn.
+v-n2-6188|うるさくて耳を塞いだ。|Ồn quá nên tôi bịt tai lại.
+v-n2-6189|昔、武士は刀を持っていた。|Ngày xưa võ sĩ mang kiếm.
+v-n2-6190|漢字の部首を覚えると便利だ。|Nhớ bộ thủ chữ Hán rất tiện.
+v-n2-6191|襖を開けて隣の部屋に入った。|Tôi mở cửa kéo fusuma vào phòng bên.
+v-n2-6192|大学附属の病院で診てもらった。|Tôi được khám ở bệnh viện trực thuộc đại học.
+v-n2-6193|カメラに付属のケーブルを使う。|Dùng dây cáp đi kèm máy ảnh.
+v-n2-6194|瓶の蓋が開かない。|Nắp chai không mở được.
+v-n2-6195|最近この辺りは物騒だ。|Gần đây khu này không an toàn.
+v-n2-6196|彼はぶつぶつ文句を言っている。|Anh ta đang lầm bầm phàn nàn.
+v-n2-6197|荷物を船便で送った。|Tôi gửi hành lý bằng đường biển.
+v-n2-6198|機械の部品を交換した。|Tôi thay linh kiện máy.
+v-n2-6199|吹雪で電車が止まった。|Tàu ngừng chạy do bão tuyết.
+v-n2-6200|父母会に出席した。|Tôi dự họp phụ huynh.
+v-n2-6201|踏切で電車が通るのを待った。|Tôi chờ tàu qua ở chỗ chắn tàu.
+v-n2-6202|山の麓に小さな村がある。|Dưới chân núi có một ngôi làng nhỏ.
+v-n2-6203|フライパンで卵を焼いた。|Tôi rán trứng bằng chảo.
+v-n2-6204|白いブラウスを着ていった。|Tôi mặc áo sơ mi trắng.
+v-n2-6205|ブラシで靴の汚れを落とした。|Tôi chải sạch bẩn trên giày bằng bàn chải.
+v-n2-6206|プラットホームで電車を待った。|Tôi chờ tàu ở sân ga.
+v-n2-6207|彼はフリーのカメラマンだ。|Anh ấy là nhiếp ảnh gia tự do.
+v-n2-6208|難しい漢字に振り仮名をつけた。|Tôi ghi furigana cho chữ Hán khó.
+v-n2-6209|名前を呼ばれて振り向いた。|Nghe gọi tên, tôi ngoảnh lại.
+v-n2-6210|先生がプリントを配った。|Thầy phát tài liệu.
+v-n2-6211|古里の山を思い出す。|Tôi nhớ núi non quê hương.
+v-n2-6212|彼は大人らしく振舞った。|Anh ấy cư xử như người lớn.
+v-n2-6213|コートにブローチをつけた。|Tôi cài trâm lên áo khoác.
+v-n2-6214|コンサートのプログラムを見た。|Tôi xem chương trình buổi hòa nhạc.
+v-n2-6215|お弁当を風呂敷で包んだ。|Tôi gói hộp cơm bằng khăn furoshiki.
+v-n2-6216|ふわふわのパンケーキを焼いた。|Tôi nướng bánh kếp mềm xốp.
+v-n2-6217|火山が噴火して、空港が閉鎖された。|Núi lửa phun trào, sân bay bị đóng cửa.
+v-n2-6218|時計を分解してみた。|Tôi thử tháo rời chiếc đồng hồ.
+v-n2-6219|雑誌の文芸欄を読んだ。|Tôi đọc mục văn nghệ trên tạp chí.
+v-n2-6220|論文を書くために文献を集めた。|Tôi thu thập tài liệu để viết luận văn.
+v-n2-6221|公園の噴水の前で写真を撮った。|Tôi chụp ảnh trước đài phun nước trong công viên.
+v-n2-6222|分数の計算は苦手だ。|Tôi kém tính phân số.
+v-n2-6223|この作家の文体は独特だ。|Văn phong của nhà văn này rất độc đáo.
+v-n2-6224|この植物は日本全国に分布している。|Loài cây này phân bố khắp nước Nhật.
+v-n2-6225|文房具屋でノートを買った。|Tôi mua vở ở cửa hàng văn phòng phẩm.
+v-n2-6226|文脈から意味を考えてください。|Hãy suy ra nghĩa từ ngữ cảnh.
+v-n2-6227|薬の分量を守って飲んでください。|Hãy uống thuốc đúng liều lượng.
+v-n2-6228|集めたデータを分類した。|Tôi phân loại dữ liệu đã thu thập.
+v-n2-6229|大会は無事に閉会した。|Giải đấu đã bế mạc suôn sẻ.
+v-n2-6230|少しぐらい寒くても平気だ。|Lạnh một chút cũng không sao.
+v-n2-6231|線路と道路が並行して走っている。|Đường ray và đường bộ chạy song song.
+v-n2-6232|平日は朝早く起きる。|Ngày thường tôi dậy sớm.
+v-n2-6233|兵隊が町を行進した。|Binh lính diễu hành qua thị trấn.
+v-n2-6234|平凡な毎日だが幸せだ。|Mỗi ngày bình thường nhưng hạnh phúc.
+v-n2-6235|この平野では米を作っている。|Đồng bằng này trồng lúa.
+v-n2-6236|車がぶつかってドアが凹んだ。|Bị xe đâm nên cửa bị lõm.
+v-n2-6237|川が二つの国を隔てている。|Con sông ngăn cách hai quốc gia.
+v-n2-6238|夏は山の別荘で過ごす。|Mùa hè tôi nghỉ ở biệt thự trên núi.
+v-n2-6239|会計は別々にお願いします。|Xin tính tiền riêng từng người.
+v-n2-6240|彼はこの道三十年のベテランだ。|Ông ấy là người kỳ cựu 30 năm trong nghề.
+v-n2-6241|ヘリコプターが空を飛んでいる。|Trực thăng đang bay trên trời.
+v-n2-6242|雑誌の編集の仕事をしている。|Tôi làm công việc biên tập tạp chí.
+v-n2-6243|公園の便所はきれいだった。|Nhà vệ sinh trong công viên sạch sẽ.
+v-n2-6244|ペンチで針金を切った。|Tôi cắt dây kẽm bằng kìm.
+v-n2-6245|ボーナスで旅行に行く。|Tôi dùng tiền thưởng đi du lịch.
+v-n2-6246|望遠鏡で星を見た。|Tôi ngắm sao bằng kính viễn vọng.
+v-n2-6247|駅はどちらの方角ですか。|Nhà ga ở hướng nào?
+v-n2-6248|箒で庭を掃いた。|Tôi quét sân bằng chổi.
+v-n2-6249|祖父は方言で話す。|Ông tôi nói tiếng địa phương.
+v-n2-6250|お寺の坊さんがお経を読んだ。|Nhà sư ở chùa tụng kinh.
+v-n2-6251|事故防止のため、スピードを落としてください。|Để phòng ngừa tai nạn, hãy giảm tốc độ.
+v-n2-6252|自然には一定の法則がある。|Tự nhiên có những quy luật nhất định.
+v-n2-6253|けがをした足に包帯を巻いた。|Tôi quấn băng vào chân bị thương.
+v-n2-6254|膨大な資料を整理した。|Tôi sắp xếp khối tài liệu khổng lồ.
+v-n2-6255|新しい包丁はよく切れる。|Con dao làm bếp mới cắt rất ngọt.
+v-n2-6256|数学の授業で方程式を解いた。|Trong giờ toán tôi giải phương trình.
+v-n2-6257|防犯のために家にカメラをつけた。|Tôi lắp camera ở nhà để phòng trộm.
+v-n2-6258|この電車は新宿方面行きです。|Chuyến tàu này đi hướng Shinjuku.
+v-n2-6259|ボールを高く放った。|Tôi ném quả bóng lên cao.
+v-n2-6260|彼女は朗らかな性格だ。|Cô ấy có tính cách vui vẻ.
+v-n2-6261|北海道の牧場で牛を見た。|Tôi xem bò ở trang trại tại Hokkaido.
+v-n2-6262|この地方では牧畜が盛んだ。|Vùng này chăn nuôi phát triển.
+v-n2-6263|気分が悪くなって保健室で休んだ。|Thấy mệt nên tôi nghỉ ở phòng y tế.
+v-n2-6264|アルバイトを募集している。|Đang tuyển người làm thêm.
+v-n2-6265|天気がいいので洗濯物を干した。|Trời đẹp nên tôi phơi quần áo.
+v-n2-6266|壁に映画のポスターを貼った。|Tôi dán áp phích phim lên tường.
+v-n2-6267|北極の氷が減っている。|Băng ở Bắc Cực đang giảm.
+v-n2-6268|お宅の坊っちゃんは元気ですね。|Cậu con trai nhà anh thật hiếu động.
+v-n2-6269|庭に穴を掘って木を植えた。|Tôi đào hố trong vườn để trồng cây.
+v-n2-6270|木に名前を彫った。|Tôi khắc tên lên cây.
+v-n2-6271|お盆には故郷に帰る。|Dịp Obon tôi về quê.
+v-n2-6272|京都は盆地なので夏は暑い。|Kyoto nằm trong lòng chảo nên mùa hè nóng.
+v-n2-6273|会社の本部は東京にある。|Trụ sở chính của công ty ở Tokyo.
+v-n2-6274|この道具は本来、料理に使うものだ。|Dụng cụ này vốn dĩ dùng để nấu ăn.
+v-n2-6275|テストの結果はまあまあだった。|Kết quả bài kiểm tra tàm tạm.
+v-n2-6276|レポートの枚数は五枚以内です。|Báo cáo không quá năm tờ.
+v-n2-6277|毎度ありがとうございます。|Cảm ơn quý khách đã luôn ủng hộ.
+v-n2-6278|枕が高くて眠れない。|Gối cao quá nên không ngủ được.
+v-n2-6279|針金を曲げて形を作った。|Tôi uốn cong dây kẽm để tạo hình.
+v-n2-6280|駅で道が分からなくてまごまごした。|Ở ga không biết đường nên tôi lúng túng.
+v-n2-6281|両国の間に貿易摩擦が起きた。|Giữa hai nước xảy ra xích mích thương mại.
+v-n2-6282|風邪をひいたのでマスクをしている。|Bị cảm nên tôi đeo khẩu trang.
+v-n2-6283|水たまりを跨いで歩いた。|Tôi bước qua vũng nước.
+v-n2-6284|病院の待合室で名前を呼ばれた。|Tôi được gọi tên ở phòng chờ bệnh viện.
+v-n2-6285|駅で友達と待ち合わせる。|Tôi hẹn gặp bạn ở ga.
+v-n2-6286|街角で昔の友達に会った。|Tôi gặp người bạn cũ ở góc phố.
+v-n2-6287|停電で部屋が真っ暗になった。|Mất điện nên phòng tối om.
+v-n2-6288|海で遊んで真っ黒に日焼けした。|Chơi ở biển nên tôi rám nắng đen kịt.
+v-n2-6289|彼は驚いて真っ青になった。|Anh ấy sợ đến tái mét mặt.
+v-n2-6290|彼は真っ先に手を挙げた。|Anh ấy giơ tay trước tiên.
+v-n2-6291|朝起きると外は真っ白だった。|Sáng dậy thì bên ngoài trắng xóa.
+v-n2-6292|この神社は海の神を祭っている。|Đền này thờ thần biển.
+v-n2-6293|銀行の窓口で手続きをした。|Tôi làm thủ tục ở quầy giao dịch ngân hàng.
+v-n2-6294|子どもは親の言葉を真似る。|Trẻ con bắt chước lời nói của cha mẹ.
+v-n2-6295|寒いのでマフラーを巻いた。|Lạnh nên tôi quàng khăn.
+v-n2-6296|間も無く電車が参ります。|Tàu sắp đến.
+v-n2-6297|間もなく会議が始まります。|Cuộc họp sắp bắt đầu.
+v-n2-6298|毎年、市民マラソンに参加している。|Năm nào tôi cũng tham gia giải marathon của thành phố.
+v-n2-6299|この地方で雪が降るのは稀だ。|Ở vùng này hiếm khi có tuyết.
+v-n2-6300|工事中なので回り道をした。|Đường đang thi công nên tôi đi đường vòng.
+v-n2-6301|朝の電車はいつも満員だ。|Tàu buổi sáng lúc nào cũng chật kín.
+v-n2-6302|駅の近くのマンションに住んでいる。|Tôi sống ở căn hộ chung cư gần ga.
+v-n2-6303|数学のテストで満点を取った。|Tôi đạt điểm tuyệt đối bài kiểm tra toán.
+v-n2-6304|この問題はまだ未解決だ。|Vấn đề này vẫn chưa được giải quyết.
+v-n2-6305|東京タワーを見上げた。|Tôi ngước nhìn tháp Tokyo.
+v-n2-6306|駅まで友達を見送った。|Tôi tiễn bạn ra ga.
+v-n2-6307|山の上から町を見下ろした。|Tôi nhìn xuống thị trấn từ trên núi.
+v-n2-6308|人は見掛けによらない。|Không nên đánh giá người qua vẻ bề ngoài.
+v-n2-6309|空に三日月が出ている。|Trăng lưỡi liềm đã lên.
+v-n2-6310|岬から海を眺めた。|Tôi ngắm biển từ mũi đất.
+v-n2-6311|母はミシンで服を作る。|Mẹ may quần áo bằng máy khâu.
+v-n2-6312|社長自ら説明した。|Chính giám đốc tự mình giải thích.
+v-n2-6313|新しい水着を買った。|Tôi mua đồ bơi mới.
+v-n2-6314|新聞の見出しだけ読んだ。|Tôi chỉ đọc tiêu đề trên báo.
+v-n2-6315|駅から会場までの道順を教えてください。|Hãy chỉ cho tôi lộ trình từ ga đến hội trường.
+v-n2-6316|彼女は窓の外をじっと見詰めていた。|Cô ấy nhìn chằm chằm ra ngoài cửa sổ.
+v-n2-6317|提出する前に答えを見直した。|Tôi xem lại đáp án trước khi nộp.
+v-n2-6318|見慣れた町も夜は違って見える。|Thị trấn quen mắt về đêm trông khác hẳn.
+v-n2-6319|醜い争いはやめよう。|Hãy dừng cuộc tranh giành xấu xí lại.
+v-n2-6320|努力が実って合格した。|Nỗ lực đã có kết quả, tôi thi đỗ.
+v-n2-6321|身分を証明するものを見せてください。|Xin cho xem giấy tờ chứng minh thân phận.
+v-n2-6322|商品の見本を送ってもらった。|Tôi được gửi hàng mẫu.
+v-n2-6323|入院中の友達を見舞った。|Tôi đi thăm người bạn đang nằm viện.
+v-n2-6324|十八歳未満は入場できません。|Dưới 18 tuổi không được vào.
+v-n2-6325|日本人の名字で一番多いのは「佐藤」だ。|Họ phổ biến nhất của người Nhật là "Sato".
+v-n2-6326|雨が五十ミリ降った。|Mưa 50 mm.
+v-n2-6327|民間の会社に就職した。|Tôi vào làm ở một công ty tư nhân.
+v-n2-6328|民主的な方法で決めよう。|Hãy quyết định bằng cách dân chủ.
+v-n2-6329|祖母は民謡を歌うのが好きだ。|Bà tôi thích hát dân ca.
+v-n2-6330|子どもには無限の可能性がある。|Trẻ em có khả năng vô hạn.
+v-n2-6331|無地のシャツを買った。|Tôi mua áo sơ mi trơn.
+v-n2-6332|彼の話は矛盾している。|Câu chuyện của anh ta mâu thuẫn.
+v-n2-6333|夜空に無数の星が光っている。|Vô số vì sao lấp lánh trên bầu trời đêm.
+v-n2-6334|紫の花が咲いている。|Hoa màu tím đang nở.
+v-n2-6335|羊の群れが草を食べている。|Đàn cừu đang gặm cỏ.
+v-n2-6336|姪の結婚式に出た。|Tôi dự đám cưới cháu gái.
+v-n2-6337|この映画は名作と言われている。|Bộ phim này được gọi là danh tác.
+v-n2-6338|京都の名所を回った。|Tôi đi thăm các danh lam thắng cảnh ở Kyoto.
+v-n2-6339|それはただの迷信だ。|Đó chỉ là mê tín.
+v-n2-6340|社長は彼に大阪への出張を命じた。|Giám đốc ra lệnh cho anh ấy đi công tác Osaka.
+v-n2-6341|この町の名物はうどんだ。|Đặc sản của thị trấn này là mì udon.
+v-n2-6342|銘々の皿に料理を分けた。|Tôi chia đồ ăn ra đĩa của mỗi người.
+v-n2-6343|私たちは天気に恵まれた。|Chúng tôi may mắn gặp thời tiết đẹp.
+v-n2-6344|お寺を巡る旅をした。|Tôi đi một chuyến tham quan vòng quanh các chùa.
+v-n2-6345|N1合格を目指して勉強している。|Tôi đang học với mục tiêu đỗ N1.
+v-n2-6346|目覚しを六時にセットした。|Tôi đặt báo thức lúc 6 giờ.
+v-n2-6347|目下、調査中です。|Hiện tại đang điều tra.
+v-n2-6348|赤い屋根の家が目印です。|Ngôi nhà mái đỏ là mốc để nhận ra.
+v-n2-6349|彼女は赤い服で目立っていた。|Cô ấy nổi bật với bộ đồ đỏ.
+v-n2-6350|最近めっきり寒くなった。|Gần đây trời lạnh hẳn đi rõ rệt.
+v-n2-6351|メニューを見て注文した。|Tôi xem thực đơn rồi gọi món.
+v-n2-6352|一日二リットルを目安に水を飲もう。|Hãy uống nước, lấy mốc tham khảo là 2 lít mỗi ngày.
+v-n2-6353|空港の免税店で買い物をした。|Tôi mua sắm ở cửa hàng miễn thuế sân bay.
+v-n2-6354|日本の面積は約三十八万平方キロだ。|Diện tích Nhật Bản khoảng 380.000 km².
+v-n2-6355|料理を作るのが面倒臭い。|Nấu ăn thật phiền phức.
+v-n2-6356|モーターの音がうるさい。|Tiếng động cơ ồn quá.
+v-n2-6357|この商売はよく儲かる。|Việc buôn bán này rất có lời.
+v-n2-6358|株で大金を儲けた。|Anh ấy kiếm được món tiền lớn nhờ chứng khoán.
+v-n2-6359|遅れて申し訳ない。|Thật có lỗi vì đến muộn.
+v-n2-6360|この家は国産の木材で建てた。|Ngôi nhà này xây bằng gỗ trong nước.
+v-n2-6361|本の目次を見て、読む章を決めた。|Tôi xem mục lục để chọn chương sẽ đọc.
+v-n2-6362|壁に凭れて休んだ。|Tôi dựa vào tường để nghỉ.
+v-n2-6363|モダンなデザインの家だ。|Đó là ngôi nhà thiết kế hiện đại.
+v-n2-6364|お正月に餅を食べた。|Tết tôi ăn bánh mochi.
+v-n2-6365|彼女は雑誌のモデルをしている。|Cô ấy làm người mẫu tạp chí.
+v-n2-6366|彼は元々静かな人だ。|Anh ấy vốn dĩ là người trầm lặng.
+v-n2-6367|使わない物を物置にしまった。|Tôi cất đồ không dùng vào nhà kho.
+v-n2-6368|このしわが彼の苦労を物語っている。|Những nếp nhăn này nói lên sự vất vả của ông ấy.
+v-n2-6369|物差しで長さを測った。|Tôi đo chiều dài bằng thước.
+v-n2-6370|外は物凄い風だ。|Bên ngoài gió dữ dội khủng khiếp.
+v-n2-6371|モノレールで空港へ行った。|Tôi đến sân bay bằng tàu một ray.
+v-n2-6372|母の肩を揉んであげた。|Tôi xoa bóp vai cho mẹ.
+v-n2-6373|週末に駅前で催しがある。|Cuối tuần có sự kiện trước ga.
+v-n2-6374|ご飯を茶碗に盛った。|Tôi xới cơm vào bát.
+v-n2-6375|先生と生徒の問答が続いた。|Cuộc hỏi đáp giữa thầy và trò tiếp diễn.
+v-n2-6376|工事の音が喧しい。|Tiếng thi công ồn ào quá.
+v-n2-6377|この入口は夜間は閉まっています。|Lối vào này đóng cửa vào ban đêm.
+v-n2-6378|彼は人気の役者だ。|Anh ấy là diễn viên được yêu thích.
+v-n2-6379|役所で住民票をもらった。|Tôi lấy giấy chứng nhận cư trú ở cơ quan hành chính.
+v-n2-6380|父は役人として働いていた。|Bố tôi từng làm công chức.
+v-n2-6381|この薬品は危険なので注意してください。|Hóa chất này nguy hiểm, hãy cẩn thận.
+v-n2-6382|子どもを守るのは親の役目だ。|Bảo vệ con cái là nhiệm vụ của cha mẹ.
+v-n2-6383|熱いお湯で手に火傷をした。|Tôi bị bỏng tay vì nước sôi.
+v-n2-6384|夜行バスで大阪へ行った。|Tôi đi Osaka bằng xe buýt đêm.
+v-n2-6385|矢印の方向に進んでください。|Hãy đi theo hướng mũi tên.
+v-n2-6386|家主に家賃を払った。|Tôi trả tiền nhà cho chủ nhà.
+v-n2-6387|この肉は軟らかくて食べやすい。|Thịt này mềm, dễ ăn.
+v-n2-6388|子どもを遊園地に連れて行った。|Tôi đưa con đi công viên giải trí.
+v-n2-6389|父は夕刊を読んでいる。|Bố đang đọc báo chiều.
+v-n2-6390|書類は郵送してください。|Hãy gửi giấy tờ qua bưu điện.
+v-n2-6391|夕立にあって、ぬれてしまった。|Gặp mưa rào chiều nên tôi bị ướt.
+v-n2-6392|海に沈む夕日がきれいだった。|Mặt trời lặn xuống biển thật đẹp.
+v-n2-6393|定年後、彼は悠々と暮らしている。|Sau khi nghỉ hưu ông ấy sống ung dung.
+v-n2-6394|この駐車場は有料です。|Bãi đỗ xe này mất phí.
+v-n2-6395|夏祭りに浴衣を着ていった。|Tôi mặc yukata đi lễ hội mùa hè.
+v-n2-6396|犯人の行方はまだ分からない。|Tung tích thủ phạm vẫn chưa rõ.
+v-n2-6397|お茶から湯気が立っている。|Hơi nước bốc lên từ tách trà.
+v-n2-6398|手術で輸血が必要になった。|Ca phẫu thuật cần truyền máu.
+v-n2-6399|トラックで荷物を輸送する。|Vận chuyển hàng bằng xe tải.
+v-n2-6400|湯飲みにお茶を入れた。|Tôi rót trà vào chén.
+v-n2-6401|祖父の湯飲を洗った。|Tôi rửa chén uống trà của ông.
+v-n2-6402|ズボンが緩くなった。|Quần bị lỏng ra.
+v-n2-6403|火山から溶岩が流れ出た。|Dung nham chảy ra từ núi lửa.
+v-n2-6404|医学の用語は難しい。|Thuật ngữ y học khó.
+v-n2-6405|文章の要旨をまとめなさい。|Hãy tóm tắt ý chính của đoạn văn.
+v-n2-6406|幼児向けの絵本を買った。|Tôi mua sách tranh dành cho trẻ nhỏ.
+v-n2-6407|このタンクの容積は百リットルだ。|Dung tích của bồn này là 100 lít.
+v-n2-6408|彼の考えは幼稚だ。|Suy nghĩ của anh ta ấu trĩ.
+v-n2-6409|娘は幼稚園に通っている。|Con gái tôi đi mẫu giáo.
+v-n2-6410|この道具は用途が広い。|Dụng cụ này có nhiều công dụng.
+v-n2-6411|羊毛のセーターは暖かい。|Áo len lông cừu thật ấm.
+v-n2-6412|漸く春が来た。|Cuối cùng mùa xuân cũng đến.
+v-n2-6413|彼は仕事の要領がいい。|Anh ấy nắm được cách làm việc rất khéo.
+v-n2-6414|欲張りな人は友達をなくす。|Người tham lam sẽ mất bạn.
+v-n2-6415|余計なことを言わないで。|Đừng nói những điều thừa thãi.
+v-n2-6416|余所の家のことに口を出すな。|Đừng xen vào chuyện nhà người khác.
+v-n2-6417|次の四つ角を左に曲がってください。|Hãy rẽ trái ở ngã tư tiếp theo.
+v-n2-6418|駅前に酔っ払いが寝ていた。|Có một người say rượu nằm ngủ trước ga.
+v-n2-6419|予備の電池を持っていく。|Tôi mang theo pin dự phòng.
+v-n2-6420|市は節水を呼び掛けている。|Thành phố đang kêu gọi tiết kiệm nước.
+v-n2-6421|先生に職員室に呼び出された。|Tôi bị thầy gọi lên phòng giáo viên.
+v-n2-6422|この写真を見ると昔の記憶が蘇る。|Nhìn tấm ảnh này ký ức xưa lại sống dậy.
+v-n2-6423|両親は私の合格を慶んでくれた。|Bố mẹ vui mừng vì tôi thi đỗ.
+v-n2-6424|アメリカの大統領が来日した。|Tổng thống Mỹ đã đến Nhật.
+v-n2-6425|勉強しなかったので落第した。|Vì không học nên tôi bị lưu ban.
+v-n2-6426|ラッシュアワーの電車は込んでいる。|Tàu giờ cao điểm rất đông.
+v-n2-6427|名前の欄に記入してください。|Hãy điền vào mục họ tên.
+v-n2-6428|会社の近くでランチを食べた。|Tôi ăn trưa gần công ty.
+v-n2-6429|毎朝ランニングをしている。|Sáng nào tôi cũng chạy bộ.
+v-n2-6430|物を乱暴に扱わないで。|Đừng đối xử thô bạo với đồ vật.
+v-n2-6431|理科の実験は楽しい。|Thí nghiệm môn khoa học rất vui.
+v-n2-6432|両国の利害が一致した。|Lợi ích của hai nước đã thống nhất.
+v-n2-6433|音楽のリズムに合わせて踊った。|Tôi nhảy theo nhịp điệu âm nhạc.
+v-n2-6434|一日に一リットルの牛乳を飲む。|Mỗi ngày tôi uống một lít sữa.
+v-n2-6435|週末までにリポートを書かなければならない。|Tôi phải viết báo cáo trước cuối tuần.
+v-n2-6436|プレゼントにリボンをかけた。|Tôi thắt ruy băng cho món quà.
+v-n2-6437|長い名前を略して呼ぶ。|Gọi tắt cái tên dài.
+v-n2-6438|この川の流域では米作りが盛んだ。|Lưu vực con sông này trồng lúa phát triển.
+v-n2-6439|両手で荷物を持った。|Tôi cầm hành lý bằng cả hai tay.
+v-n2-6440|道の両側に桜が咲いている。|Hoa anh đào nở hai bên đường.
+v-n2-6441|父は漁師で、毎朝海に出る。|Bố tôi là ngư dân, sáng nào cũng ra khơi.
+v-n2-6442|領事館でビザを申請した。|Tôi xin visa ở lãnh sự quán.
+v-n2-6443|代金を領収しました。|Chúng tôi đã nhận tiền.
+v-n2-6444|大雪のため、臨時の電車が出た。|Vì tuyết lớn nên có chuyến tàu lâm thời.
+v-n2-6445|子どもに留守番を頼んだ。|Tôi nhờ con trông nhà.
+v-n2-6446|テストで零点を取ってしまった。|Tôi bị điểm không bài kiểm tra.
+v-n2-6447|肉を冷凍しておいた。|Tôi để sẵn thịt đông lạnh.
+v-n2-6448|雨なのでレインコートを着た。|Trời mưa nên tôi mặc áo mưa.
+v-n2-6449|社員旅行でレクリェーションを楽しんだ。|Chúng tôi vui chơi giải trí trong chuyến du lịch công ty.
+v-n2-6450|週末はレジャーに出かける人が多い。|Cuối tuần nhiều người đi chơi giải trí.
+v-n2-6451|日本列島に台風が近づいている。|Bão đang tiến gần quần đảo Nhật Bản.
+v-n2-6452|この建物は煉瓦でできている。|Tòa nhà này xây bằng gạch.
+v-n2-6453|ヨーロッパ連合の会議が開かれた。|Hội nghị Liên minh châu Âu đã được tổ chức.
+v-n2-6454|カメラのレンズをふいた。|Tôi lau ống kính máy ảnh.
+v-n2-6455|名前をローマ字で書いてください。|Hãy viết tên bằng chữ romaji.
+v-n2-6456|授業を録音して復習した。|Tôi ghi âm bài giảng để ôn lại.
+v-n2-6457|駅のロッカーに荷物を預けた。|Tôi gửi hành lý ở tủ khóa nhà ga.
+v-n2-6458|ホテルのロビーで待っています。|Tôi đang đợi ở sảnh khách sạn.
+v-n2-6459|環境問題について論ずる。|Bàn luận về vấn đề môi trường.
+v-n2-6460|和食は体にいい。|Món ăn Nhật tốt cho sức khỏe.
+v-n2-6461|和英辞典で言葉を調べた。|Tôi tra từ bằng từ điển Nhật – Anh.
+v-n2-6462|我が家は駅から近い。|Nhà chúng tôi gần ga.
+v-n2-6463|祖母はいつも若々しい。|Bà tôi lúc nào cũng trẻ trung.
+v-n2-6464|彼は迷惑をかけたことを詫びた。|Anh ấy xin lỗi vì đã gây phiền.
+v-n2-6465|お正月に和服を着た。|Tết tôi mặc trang phục Nhật.
+v-n2-6466|今日は割合に暖かい。|Hôm nay tương đối ấm.
+v-n2-6467|割算の答えが合わない。|Kết quả phép chia không khớp.
+v-n2-6468|このレストランは割と安い。|Nhà hàng này tương đối rẻ.
+v-n2-6469|学生は二割引になります。|Sinh viên được giảm giá 20%.
+v-n2-6470|夏は涼しいワンピースを着る。|Mùa hè tôi mặc váy liền mát mẻ.
+v-n2-6471|りんごを皮ごと食べた。|Tôi ăn táo cả vỏ.
+v-n2-6472|雨なので傘をさした。|Trời mưa nên tôi che ô.
+v-n2-6473|ここは市内でいち番古い店だ。|Đây là cửa hàng lâu đời nhất thành phố.
+v-n2-6474|今日の授業はこれでおしまいです。|Buổi học hôm nay đến đây là kết thúc.
+v-n2-6475|この町は高齢化が進んでいる。|Thị trấn này đang già hóa dân số.
+v-n2-6476|彼の話は信じ難い。|Câu chuyện của anh ấy khó mà tin được.
+v-n2-6477|冬は風邪をひきがちだ。|Mùa đông hay bị cảm.
+v-n2-6478|この雑誌は月刊だ。|Tạp chí này ra hằng tháng.
+v-n2-6479|この漫画は全十巻だ。|Bộ truyện tranh này có tất cả mười tập.
+v-n2-6480|週末に美術館へ行った。|Cuối tuần tôi đến bảo tàng mỹ thuật.
+v-n2-6481|今は大切な成長期だ。|Bây giờ là thời kỳ phát triển quan trọng.
+v-n2-6482|新しい調理器を買った。|Tôi mua dụng cụ nấu ăn mới.
+v-n2-6483|日本には仏教の寺が多い。|Nhật Bản có nhiều chùa Phật giáo.
+v-n2-6484|一晩で本を読みきった。|Tôi đọc hết cuốn sách trong một đêm.
+v-n2-6485|首都圏の人口は増えている。|Dân số vùng thủ đô đang tăng.
+v-n2-6486|母校を訪ねた。|Tôi về thăm trường cũ.
+v-n2-6487|このワインはフランス産だ。|Rượu vang này sản xuất tại Pháp.
+v-n2-6488|三時間目は数学だ。|Tiết thứ ba là toán.
+v-n2-6489|兄は新聞社に勤めている。|Anh tôi làm ở tòa soạn báo.
+v-n2-6490|文部科学省が新しい方針を発表した。|Bộ Giáo dục đã công bố chính sách mới.
+v-n2-6491|チームは五勝一敗だ。|Đội có năm trận thắng một trận thua.
+v-n2-6492|憲法第九条について話し合った。|Chúng tôi thảo luận về Điều 9 Hiến pháp.
+v-n2-6493|この書類は確認済みです。|Giấy tờ này đã được kiểm tra xong.
+v-n2-6494|港から観光船が出ている。|Tàu du lịch xuất phát từ cảng.
+v-n2-6495|明日は決勝戦だ。|Ngày mai là trận chung kết.
+v-n2-6496|川沿いの道を散歩した。|Tôi đi dạo trên con đường dọc theo sông.
+v-n2-6497|港に三艘の船が止まっている。|Có ba chiếc thuyền đỗ ở cảng.
+v-n2-6498|海外から視察団が来た。|Một đoàn khảo sát từ nước ngoài đã đến.
+v-n2-6499|電話番号を手帳に書いた。|Tôi ghi số điện thoại vào sổ tay.
+v-n2-6500|彼は言葉遣いが丁寧だ。|Anh ấy có cách dùng từ lịch sự.
+v-n2-6501|目に一滴ずつ薬をさしてください。|Hãy nhỏ thuốc vào mắt mỗi lần một giọt.
+v-n2-6502|くじで一等が当たった。|Tôi trúng giải hạng nhất xổ số.
+v-n2-6503|今、出かけるところです。|Bây giờ tôi đang sắp ra ngoài.
+v-n2-6504|京都に二泊した。|Tôi ở Kyoto hai đêm.
+v-n2-6505|祖父は心臓病で入院している。|Ông tôi nằm viện vì bệnh tim.
+v-n2-6506|この本はもう三遍読んだ。|Cuốn sách này tôi đã đọc ba lần rồi.
+v-n2-6507|電車よりバスのほうが便利だ。|Xe buýt tiện hơn tàu điện.
+v-n2-6508|彼は力もちで、重い荷物も平気だ。|Anh ấy khỏe nên hành lý nặng cũng chẳng sao.
+v-n2-6509|この島は昔、外国の領土だった。|Hòn đảo này ngày xưa là lãnh thổ nước ngoài.
+v-n2-6510|大学で教育論を学んでいる。|Tôi học lý luận giáo dục ở đại học.
+v-n2-6511|彼の返事はあいまいだった。|Câu trả lời của anh ấy mơ hồ.
+v-n2-6512|授業中にあくびが出た。|Tôi ngáp trong giờ học.
+v-n2-6513|彼は飽くまで自分の意見を変えなかった。|Anh ấy giữ ý kiến của mình đến cùng.
+v-n2-6514|鍵をあちらこちら探した。|Tôi tìm chìa khóa khắp chỗ này chỗ kia.
+v-n2-6515|のりを火であぶって食べた。|Tôi hơ rong biển trên lửa rồi ăn.
+v-n2-6516|大雨で川の水があふれた。|Nước sông tràn ra vì mưa lớn.
+v-n2-6517|冬はあみものをして過ごす。|Mùa đông tôi đan len cho qua ngày.
+v-n2-6518|彼は旅の本をあらわした。|Anh ấy đã viết một cuốn sách về du lịch.
+v-n2-6519|あれこれ考えて眠れなかった。|Nghĩ hết cái này đến cái kia nên không ngủ được.
+v-n2-6520|母に買い物を言い付けられた。|Tôi được mẹ sai đi mua đồ.
+v-n2-6521|彼はいきなり怒り出した。|Anh ta đột ngột nổi giận.
+v-n2-6522|いちいち聞かないで、自分で考えなさい。|Đừng hỏi từng chút một, tự mình nghĩ đi.
+v-n2-6523|今朝は一段と寒い。|Sáng nay lạnh hơn hẳn.
+v-n2-6524|行っていらっしゃい。早く帰ってきてね。|Đi nhé. Về sớm nha.
+v-n2-6525|お母さん、いってきます。|Mẹ ơi, con đi đây.
+v-n2-6526|では、いってまいります。|Vậy tôi xin phép đi đây.
+v-n2-6527|いよいよ明日は試験だ。|Cuối cùng thì ngày mai là thi rồi.
+v-n2-6528|昼に温かいうどんを食べた。|Buổi trưa tôi ăn mì udon nóng.
+v-n2-6529|彼は黙ってうなずいた。|Anh ấy lặng lẽ gật đầu.
+v-n2-6530|他人の成功を羨むより、自分が努力しよう。|Thay vì ghen tị với thành công của người khác, hãy tự nỗ lực.
+v-n2-6531|うんと勉強して合格したい。|Tôi muốn học thật nhiều để thi đỗ.
+v-n2-6532|彼は仕事がおおざっぱだ。|Anh ấy làm việc qua loa.
+v-n2-6533|大凡の予算を教えてください。|Hãy cho tôi biết ngân sách đại khái.
+v-n2-6534|どうぞ、こちらにおかけください。|Xin mời ngồi đây.
+v-n2-6535|おかげさまで元気になりました。|Nhờ trời tôi đã khỏe lại.
+v-n2-6536|今日のおかずは焼き魚だ。|Thức ăn hôm nay là cá nướng.
+v-n2-6537|すぐ帰りますので、どうぞおかまいなく。|Tôi về ngay, xin đừng bận tâm.
+v-n2-6538|それはお気の毒にと思います。|Tôi thấy thật đáng tiếc cho anh.
+v-n2-6539|では、お元気で。|Vậy thì giữ gìn sức khỏe nhé.
+v-n2-6540|伯父さんは父の兄です。|Bác là anh của bố tôi.
+v-n2-6541|隣の小父さんが野菜をくれた。|Chú hàng xóm cho tôi rau.
+v-n2-6542|夏休みに叔父さんの家に泊まった。|Kỳ nghỉ hè tôi ở nhà chú.
+v-n2-6543|三年間、大変お世話になりました。|Cảm ơn anh chị đã giúp đỡ suốt ba năm qua.
+v-n2-6544|店の小母さんがおまけをくれた。|Cô bán hàng cho tôi thêm quà.
+v-n2-6545|おはよう。今日も暑いね。|Chào buổi sáng. Hôm nay lại nóng nhỉ.
+v-n2-6546|少々お待ちください。|Xin vui lòng chờ một chút.
+v-n2-6547|おまちどおさま。ラーメンです。|Xin lỗi đã để chờ. Mì ramen đây ạ.
+v-n2-6548|姉の結婚はおめでたい話だ。|Đám cưới của chị là chuyện đáng mừng.
+v-n2-6549|三時におやつを食べた。|Tôi ăn đồ ăn vặt lúc 3 giờ.
+v-n2-6550|かけざんの九九を覚えた。|Tôi đã thuộc bảng cửu chương phép nhân.
+v-n2-6551|山の上から火口をのぞいた。|Tôi nhìn xuống miệng núi lửa từ trên đỉnh.
+v-n2-6552|かしこまりました。すぐにお持ちします。|Vâng, tôi hiểu rồi. Tôi sẽ mang đến ngay.
+v-n2-6553|間違っているかしょを直してください。|Hãy sửa những chỗ sai.
+v-n2-6554|犬が骨をかじっている。|Con chó đang gặm xương.
+v-n2-6555|大切な言葉に下線を引いた。|Tôi gạch chân những từ quan trọng.
+v-n2-6556|物理の授業で加速度を学んだ。|Tôi học về gia tốc trong giờ vật lý.
+v-n2-6557|外来語はかたかなで書く。|Từ ngoại lai được viết bằng katakana.
+v-n2-6558|やっと仕事がかたづいた。|Cuối cùng công việc cũng được giải quyết xong.
+v-n2-6559|人の物を勝手に使わないで。|Đừng tự tiện dùng đồ của người khác.
+v-n2-6560|パンにかびが生えた。|Bánh mì bị mốc.
+v-n2-6561|窓を開けても構いませんか。|Tôi mở cửa sổ có được không?
+v-n2-6562|友達にからかわれて恥ずかしかった。|Bị bạn trêu, tôi thấy xấu hổ.
+v-n2-6563|お正月に家族でかるたをした。|Tết cả nhà chơi bài karuta.
+v-n2-6564|寒帯の地域は一年中寒い。|Vùng hàn đới lạnh quanh năm.
+v-n2-6565|旅行がきっかけで日本語を始めた。|Chuyến du lịch là cơ duyên để tôi bắt đầu học tiếng Nhật.
+v-n2-6566|花粉でくしゃみが止まらない。|Vì phấn hoa tôi hắt hơi không ngừng.
+v-n2-6567|一日中歩いてくたびれた。|Đi bộ cả ngày nên mệt rã rời.
+v-n2-6568|そんなくだらない話はやめよう。|Thôi nói chuyện vớ vẩn đó đi.
+v-n2-6569|ガムが靴の底にくっついた。|Kẹo cao su dính vào đế giày.
+v-n2-6570|二つの机をくっつけた。|Tôi ghép hai cái bàn lại với nhau.
+v-n2-6571|彼の説明はくどい。|Lời giải thích của anh ta dài dòng.
+v-n2-6572|赤ちゃんを毛布でくるんだ。|Tôi quấn em bé bằng chăn.
+v-n2-6573|くれぐれもお体を大切に。|Mong anh hết sức giữ gìn sức khỏe.
+v-n2-6574|「静か」は形容動詞だ。|"Shizuka" là tính từ đuôi na.
+v-n2-6575|観光客が激増している。|Lượng khách du lịch đang tăng vọt.
+v-n2-6576|現市長は来年引退する。|Thị trưởng đương nhiệm sẽ nghỉ hưu vào năm sau.
+v-n2-6577|彼は高収入の仕事についた。|Anh ấy có công việc thu nhập cao.
+v-n2-6578|こうして二人は友達になった。|Thế là hai người trở thành bạn bè.
+v-n2-6579|秋になってこうようもみじが赤くなった。|Sang thu cây phong đã chuyển đỏ.
+v-n2-6580|彼のこくせきはベトナムだ。|Quốc tịch của anh ấy là Việt Nam.
+v-n2-6581|母が弁当をこしらえてくれた。|Mẹ làm cơm hộp cho tôi.
+v-n2-6582|ごちそうさまでした。おいしかったです。|Cảm ơn vì bữa ăn. Ngon lắm ạ.
+v-n2-6583|こちらこそ、よろしくお願いします。|Chính tôi mới phải nhờ anh giúp đỡ.
+v-n2-6584|伝言を言付けておいた。|Tôi đã nhắn lại lời.
+v-n2-6585|こないだはありがとう。|Cảm ơn về hôm nọ nhé.
+v-n2-6586|ゴムで髪を結んだ。|Tôi buộc tóc bằng dây thun.
+v-n2-6587|ごめんください。どなたかいらっしゃいますか。|Xin lỗi, có ai ở nhà không ạ?
+v-n2-6588|涙を堪えて話を聞いた。|Tôi nén nước mắt lắng nghe câu chuyện.
+v-n2-6589|コンクリートの壁にひびが入った。|Bức tường bê tông bị nứt.
+v-n2-6590|こんばんは。いい夜ですね。|Chào buổi tối. Đêm đẹp nhỉ.
+v-n2-6591|これは最新のモデルです。|Đây là mẫu mới nhất.
+v-n2-6592|地図を逆様に持っていた。|Tôi cầm ngược bản đồ.
+v-n2-6593|一昨昨日から雨が続いている。|Mưa liên tục từ ba ngày trước.
+v-n2-6594|さようなら。また来週。|Tạm biệt. Hẹn tuần sau.
+v-n2-6595|朝の空気はさわやかだ。|Không khí buổi sáng thật sảng khoái.
+v-n2-6596|スーツが仕上がった。|Bộ vest đã may xong.
+v-n2-6597|教室はしいんと静まり返った。|Lớp học im phăng phắc.
+v-n2-6598|ご飯に塩辛をのせて食べた。|Tôi ăn cơm với mắm mực.
+v-n2-6599|しかくしかくい箱が並んでいる。|Những chiếc hộp vuông vức xếp hàng.
+v-n2-6600|しつこい勧誘に困っている。|Tôi khổ sở vì bị chào mời dai dẳng.
+v-n2-6601|犬がしっぽを振っている。|Con chó đang vẫy đuôi.
+v-n2-6602|しつれいしました。番号を間違えました。|Xin lỗi, tôi gọi nhầm số.
+v-n2-6603|正座をしていたら足がしびれた。|Ngồi quỳ một lúc thì chân bị tê.
+v-n2-6604|日が当たらなくて花がしぼんだ。|Không có nắng nên hoa héo.
+v-n2-6605|親のありがたさをしみじみ感じた。|Tôi cảm nhận thấm thía công ơn cha mẹ.
+v-n2-6606|しめた、まだ間に合う。|Tốt rồi, vẫn còn kịp.
+v-n2-6607|雨で洗濯物がしめっている。|Quần áo phơi bị ẩm vì mưa.
+v-n2-6608|しゃっくりが止まらない。|Tôi nấc cụt không ngừng.
+v-n2-6609|子どもがあめをしゃぶっている。|Đứa trẻ đang mút kẹo.
+v-n2-6610|じゃんけんで順番を決めた。|Chúng tôi oẳn tù tì để quyết định thứ tự.
+v-n2-6611|その事故で重傷を負った。|Tôi bị thương nặng trong vụ tai nạn đó.
+v-n2-6612|居間にじゅうたんを敷いた。|Tôi trải thảm ở phòng khách.
+v-n2-6613|この文の述語を見つけなさい。|Hãy tìm vị ngữ của câu này.
+v-n2-6614|順々に名前を呼びます。|Tôi sẽ lần lượt gọi tên.
+v-n2-6615|今日は初公演の日だ。|Hôm nay là ngày công diễn đầu tiên.
+v-n2-6616|雨ならしょうがない、中止にしよう。|Mưa thì đành chịu, hủy thôi.
+v-n2-6617|シャツのしわを伸ばした。|Tôi là phẳng nếp nhăn trên áo.
+v-n2-6618|船は針路を北に向けた。|Con tàu chuyển hướng đi về phía bắc.
+v-n2-6619|待たせてすまない。|Xin lỗi đã để cậu đợi.
+v-n2-6620|ぜひとも参加してください。|Nhất định hãy tham gia nhé.
+v-n2-6621|役者は台詞を覚えている。|Diễn viên đang học thuộc lời thoại.
+v-n2-6622|先々月に引っ越した。|Tôi chuyển nhà vào tháng trước nữa.
+v-n2-6623|先々週、京都へ行った。|Tuần trước nữa tôi đi Kyoto.
+v-n2-6624|そういえば、彼は元気かな。|Nói mới nhớ, anh ấy có khỏe không nhỉ.
+v-n2-6625|そのころ、私はまだ学生だった。|Hồi đó tôi vẫn còn là sinh viên.
+v-n2-6626|雪が降った。そのため、電車が遅れた。|Tuyết rơi. Vì vậy tàu bị trễ.
+v-n2-6627|それなら、明日にしましょう。|Nếu vậy thì để mai nhé.
+v-n2-6628|熱があるんですか。それはいけませんね。|Anh bị sốt à? Thế thì không được rồi.
+v-n2-6629|お元気のことと存ずる。|Tôi nghĩ hẳn anh vẫn khỏe.
+v-n2-6630|だいいち、お金がない。|Trước hết là không có tiền.
+v-n2-6631|ただいま。お腹がすいた。|Con về rồi. Đói bụng quá.
+v-n2-6632|ケーキはたちまち売り切れた。|Bánh ngọt bán hết ngay lập tức.
+v-n2-6633|彼女は返事をためらった。|Cô ấy do dự không trả lời.
+v-n2-6634|だらしない服装で面接に行ってはいけない。|Không được ăn mặc luộm thuộm khi đi phỏng vấn.
+v-n2-6635|短期間で日本語が上手になった。|Trong thời gian ngắn tiếng Nhật đã giỏi lên.
+v-n2-6636|服をたんすにしまった。|Tôi cất quần áo vào tủ ngăn kéo.
+v-n2-6637|パンをちぎって鳥にあげた。|Tôi xé nhỏ bánh mì cho chim ăn.
+v-n2-6638|茶色い犬が走っている。|Con chó màu nâu đang chạy.
+v-n2-6639|電池は直流の電気だ。|Pin là điện một chiều.
+v-n2-6640|散歩のついでに買い物をした。|Nhân tiện đi dạo tôi mua đồ.
+v-n2-6641|ユーロはヨーロッパのつうかだ。|Euro là tiền tệ của châu Âu.
+v-n2-6642|この道は駅に通ずる。|Con đường này dẫn tới ga.
+v-n2-6643|階段でつまずいた。|Tôi vấp ngã ở cầu thang.
+v-n2-6644|低価格の商品が人気だ。|Sản phẩm giá thấp được ưa chuộng.
+v-n2-6645|彼の話はでたらめだ。|Chuyện anh ta kể là bậy bạ.
+v-n2-6646|雪の上に足跡が点々と続いている。|Dấu chân rải rác nối dài trên tuyết.
+v-n2-6647|「ありがとう」「どういたしまして」|"Cảm ơn" – "Không có gì."
+v-n2-6648|二人は同格に扱われた。|Hai người được đối xử ngang hàng.
+v-n2-6649|通り掛かった人が助けてくれた。|Một người tình cờ đi ngang đã giúp tôi.
+v-n2-6650|宿題はとっくに終わった。|Bài tập tôi làm xong từ lâu rồi.
+v-n2-6651|ともかく一度やってみよう。|Dù sao đi nữa cũng thử làm một lần xem.
+v-n2-6652|傾らかな坂を上った。|Tôi đi lên con dốc thoai thoải.
+v-n2-6653|なにしろ時間がないので急ごう。|Dù sao cũng không có thời gian, nhanh lên thôi.
+v-n2-6654|何々、もう一度言って。|Gì cơ, nói lại lần nữa đi.
+v-n2-6655|生意気な口をきくな。|Đừng có ăn nói hỗn hào.
+v-n2-6656|なんとなく元気が出ない。|Không hiểu sao chẳng thấy hứng khởi.
+v-n2-6657|今のところなんとも言えない。|Hiện tại chưa thể nói gì cả.
+v-n2-6658|ねじが緩んでいる。|Đinh vít bị lỏng.
+v-n2-6659|ふたを捩って開けた。|Tôi vặn nắp để mở.
+v-n2-6660|のこぎりで木を切った。|Tôi cưa gỗ bằng cưa.
+v-n2-6661|バイバイ、また明日ね。|Bai bai, mai gặp nhé.
+v-n2-6662|そんなことで怒るのはばからしい。|Giận vì chuyện đó thật ngớ ngẩn.
+v-n2-6663|彼女ははきはきと答えた。|Cô ấy trả lời rõ ràng, lưu loát.
+v-n2-6664|バケツに水を入れた。|Tôi đổ nước vào xô.
+v-n2-6665|はじめまして、田中です。|Rất vui được gặp, tôi là Tanaka.
+v-n2-6666|紙を斜に切った。|Tôi cắt tờ giấy theo đường chéo.
+v-n2-6667|間違った答えにばつをつけた。|Tôi đánh dấu X vào đáp án sai.
+v-n2-6668|電話をかけたが、話中だった。|Tôi gọi điện nhưng máy bận.
+v-n2-6669|このベッドはばねがいい。|Chiếc giường này lò xo tốt.
+v-n2-6670|寒いので手袋をはめた。|Lạnh nên tôi đeo găng tay.
+v-n2-6671|テーブルを引っ繰り返して掃除した。|Tôi lật ngược bàn lên để lau dọn.
+v-n2-6672|ひとまず家に帰ろう。|Tạm thời về nhà đã.
+v-n2-6673|ドアがひとりでに閉まった。|Cửa tự động đóng lại.
+v-n2-6674|ひゃっかじてんで歴史を調べた。|Tôi tra lịch sử trong bách khoa toàn thư.
+v-n2-6675|料金は税金をふくめて千円です。|Giá là 1.000 yên bao gồm thuế.
+v-n2-6676|授業中にふざけてはいけない。|Không được đùa cợt trong giờ học.
+v-n2-6677|長い間ご無沙汰しています。|Đã lâu lắm tôi không liên lạc với anh.
+v-n2-6678|首からカメラをぶらさげている。|Anh ấy đeo máy ảnh lủng lẳng trên cổ.
+v-n2-6679|古新聞を回収に出した。|Tôi đem báo cũ đi thu gom.
+v-n2-6680|赤ちゃんのへそを消毒した。|Tôi khử trùng rốn cho em bé.
+v-n2-6681|この服は防水になっている。|Bộ quần áo này chống nước.
+v-n2-6682|坊や、名前は何ていうの？|Cậu bé, cháu tên là gì?
+v-n2-6683|古いシャツをぼろにして掃除に使う。|Dùng áo cũ làm giẻ lau nhà.
+v-n2-6684|ほんの気持ちですが、どうぞ。|Chỉ là chút lòng thành, xin nhận cho.
+v-n2-6685|首にタオルをまいた。|Tôi quấn khăn quanh cổ.
+v-n2-6686|お米に小石がまざっていた。|Có sỏi nhỏ lẫn trong gạo.
+v-n2-6687|人ごみにまじって歩いた。|Tôi đi lẫn vào đám đông.
+v-n2-6688|卵と砂糖をよくまぜる。|Trộn đều trứng và đường.
+v-n2-6689|寝ている犬をまたいで通った。|Tôi bước qua con chó đang ngủ.
+v-n2-6690|寝不足でまぶたが重い。|Thiếu ngủ nên mí mắt nặng trĩu.
+v-n2-6691|負けてみじめな気持ちになった。|Thua cuộc nên tôi thấy khổ sở.
+v-n2-6692|惨めな生活から抜け出したい。|Tôi muốn thoát khỏi cuộc sống thảm hại.
+v-n2-6693|この通りには店屋が多い。|Con phố này có nhiều cửa hàng.
+v-n2-6694|人前で泣くなんてみっともない。|Khóc trước mặt người khác thật đáng xấu hổ.
+v-n2-6695|部屋がめちゃくちゃに散らかっている。|Căn phòng bừa bộn lung tung.
+v-n2-6696|今日はめでたい日だ。|Hôm nay là ngày đáng chúc mừng.
+v-n2-6697|急に立ったらめまいがした。|Đứng dậy đột ngột thì bị chóng mặt.
+v-n2-6698|海に潜って魚を見た。|Tôi lặn xuống biển ngắm cá.
+v-n2-6699|もしかしたら明日は雨かもしれない。|Có lẽ ngày mai trời mưa.
+v-n2-6700|いすにもたれて眠ってしまった。|Tôi dựa vào ghế rồi ngủ quên.
+v-n2-6701|落ち葉をもやした。|Tôi đốt lá rụng.
+v-n2-6702|父は時間にやかましい。|Bố tôi khó tính về giờ giấc.
+v-n2-6703|やかんでお湯を沸かした。|Tôi đun nước bằng ấm.
+v-n2-6704|やたらに薬を飲まないほうがいい。|Không nên uống thuốc bừa bãi.
+v-n2-6705|宿題を一時間でやっつけた。|Tôi làm xong bài tập trong một giờ.
+v-n2-6706|やっぱり家が一番いい。|Rốt cuộc ở nhà vẫn là nhất.
+v-n2-6707|怒って手紙を破いた。|Tôi tức giận xé bức thư.
+v-n2-6708|雨で試合が中止になったのはやむをえない。|Trận đấu bị hủy vì mưa là điều bất đắc dĩ.
+v-n2-6709|駅前の洋品店でシャツを買った。|Tôi mua áo ở cửa hàng quần áo trước ga.
+v-n2-6710|植物は根から養分を吸う。|Thực vật hút chất dinh dưỡng qua rễ.
+v-n2-6711|翌朝、早く出発した。|Sáng hôm sau chúng tôi khởi hành sớm.
+v-n2-6712|兄が手紙をよこした。|Anh trai gửi thư cho tôi.
+v-n2-6713|服をよごさないように気をつけて。|Cẩn thận đừng làm bẩn quần áo.
+v-n2-6714|停電したので、ろうそくをつけた。|Mất điện nên tôi thắp nến.

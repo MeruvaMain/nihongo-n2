@@ -1,5 +1,5 @@
 // Ghép từ vựng: data/curated/vocab-vi/*.csv (+ JMdict nếu đã chạy npm run fetch) → data/build/vocab-<level>.json
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import type { Vocab } from '../app/src/lib/types';
 import { DATA_LICENSE, KANJI_RE, levelFromId, listFiles, p, readCsv, readJson, splitList, writeJson } from './common';
 
@@ -14,8 +14,21 @@ function loadJmdict(): Map<string, JmdictWord> | null {
   return map;
 }
 
+/** Câu ví dụ bổ sung: data/curated/examples/*.txt, mỗi dòng id|câu tiếng Nhật|nghĩa tiếng Việt. */
+function loadExamples(): Map<string, { ja: string; vi: string }> {
+  const m = new Map<string, { ja: string; vi: string }>();
+  for (const file of listFiles(p('data/curated/examples'), '.txt'))
+    for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
+      if (!line || line.startsWith('#')) continue;
+      const [id, ja, vi] = line.split('|');
+      if (id && ja && vi) m.set(id.trim(), { ja: ja.trim(), vi: vi.trim() });
+    }
+  return m;
+}
+
 export function buildVocab(): Vocab[] {
   const jm = loadJmdict();
+  const extra = loadExamples();
   const out: Vocab[] = [];
   for (const file of listFiles(p('data/curated/vocab-vi'), '.csv')) {
     for (const r of readCsv(file)) {
@@ -30,7 +43,11 @@ export function buildVocab(): Vocab[] {
         meaningEn: splitList(r.meaningEn),
         hanViet: r.hanViet || undefined,
         kanji: [...new Set(r.word.match(KANJI_RE) ?? [])],
-        examples: r.exampleJa ? [{ ja: r.exampleJa, vi: r.exampleVi, source: r.exampleSource || 'curated' }] : [],
+        examples: r.exampleJa
+          ? [{ ja: r.exampleJa, vi: r.exampleVi, source: r.exampleSource || 'curated' }]
+          : extra.has(r.id)
+            ? [{ ...extra.get(r.id)!, source: 'curated' }]
+            : [],
         topics: splitList(r.topics),
         week: Number(r.week),
         source: r.source || 'curated',
