@@ -8,6 +8,7 @@ import { useSettings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, LibraryPage, SearchPage, VocabDetail, VocabList } from './modules/library';
 import { MistakesPage } from './modules/mistakes';
+import { KanjiPopup } from './lib/kanji-popup';
 import { DrillPage } from './modules/drill';
 import { MockPage } from './modules/mock';
 import { ProgressPage } from './modules/progress';
@@ -130,6 +131,7 @@ export function App() {
       <main className={inBlock ? 'focus' : ''}>
         <Route path={path} />
       </main>
+      <KanjiPopup />
       {!inBlock && (
         <nav className="tabbar">
           {NAV.map(([to, icon, label]) => {

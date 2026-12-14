@@ -1,0 +1,215 @@
+# Nghĩa tiếng Việt cho Kanji N5–N4 (dùng cho popup). Dạng: chữ|nghĩa. Tự soạn, CC BY-SA 4.0.
+一|một
+二|hai
+九|chín
+七|bảy
+人|người
+入|vào
+八|tám
+十|mười
+三|ba
+上|trên; lên
+下|dưới; xuống
+口|miệng; cửa
+大|to, lớn
+女|nữ, phụ nữ
+山|núi
+川|sông
+工|công, thợ
+土|đất; thứ Bảy
+千|nghìn
+夕|chiều tối
+子|con, trẻ
+小|nhỏ
+中|giữa, trong
+五|năm (số)
+六|sáu
+円|yên (tiền); tròn
+天|trời
+文|văn, chữ
+日|ngày; mặt trời
+月|tháng; mặt trăng
+木|cây; thứ Năm
+水|nước; thứ Tư
+火|lửa; thứ Ba
+犬|chó
+出|ra
+右|phải
+四|bốn
+左|trái
+本|sách; gốc
+正|chính, đúng
+白|trắng
+立|đứng
+万|vạn
+今|bây giờ
+元|gốc, nguyên
+切|cắt; tha thiết
+午|trưa
+友|bạn
+少|ít
+心|tim, lòng
+方|phương, hướng; người
+牛|bò
+父|bố
+止|dừng
+兄|anh trai
+冬|mùa đông
+北|bắc
+半|nửa
+古|cũ
+台|bệ, đài; chiếc
+外|ngoài
+広|rộng
+母|mẹ
+写|chép, chụp
+去|qua, rời đi
+休|nghỉ
+先|trước
+名|tên
+字|chữ
+年|năm
+早|sớm
+気|khí, tinh thần
+百|trăm
+男|nam
+町|phố, thị trấn
+花|hoa
+見|nhìn
+赤|đỏ
+足|chân; đủ
+車|xe
+仕|làm việc, phục vụ
+会|gặp; hội
+同|giống, cùng
+多|nhiều
+毎|mỗi
+考|suy nghĩ
+肉|thịt
+自|tự, bản thân
+色|màu
+行|đi; hàng
+西|tây
+何|cái gì
+図|bản vẽ, đồ
+売|bán
+弟|em trai
+来|đến
+社|công ty; xã hội
+走|chạy
+近|gần
+学|học
+空|trời; trống
+金|vàng, tiền; thứ Sáu
+雨|mưa
+青|xanh
+音|âm thanh
+地|đất
+安|rẻ; yên ổn
+有|có
+死|chết
+国|nước, quốc gia
+夜|đêm
+妹|em gái
+姉|chị gái
+店|cửa hàng
+東|đông
+歩|đi bộ
+画|tranh, nét vẽ
+知|biết
+長|dài; trưởng
+前|trước
+南|nam
+室|phòng
+後|sau
+思|nghĩ
+海|biển
+茶|trà
+食|ăn
+以|bằng, từ
+校|trường
+夏|mùa hè
+家|nhà
+時|thời gian, giờ
+紙|giấy
+高|cao; đắt
+教|dạy
+週|tuần
+魚|cá
+鳥|chim
+黒|đen
+住|ở, sống
+医|y, chữa bệnh
+究|nghiên cứu kỹ
+者|người (làm việc gì)
+研|mài; nghiên cứu
+場|nơi, chỗ
+朝|buổi sáng
+答|trả lời
+買|mua
+道|đường
+間|khoảng, giữa
+楽|vui; nhạc
+話|nói chuyện
+電|điện
+事|việc
+使|dùng
+始|bắt đầu
+服|quần áo
+物|vật
+屋|nhà, tiệm
+待|đợi
+界|giới, thế giới
+送|gửi
+重|nặng; quan trọng
+起|dậy, khởi
+院|viện
+終|kết thúc
+習|học tập
+転|lăn, chuyển
+運|vận chuyển; vận may
+集|tập hợp
+飲|uống
+漢|Hán
+歌|bài hát
+聞|nghe
+語|ngữ, tiếng
+読|đọc
+親|bố mẹ; thân
+病|bệnh
+別|khác, riêng
+注|chú ý; rót
+洋|phương Tây; đại dương
+特|đặc biệt
+味|vị
+勉|cố gắng
+旅|du lịch
+員|nhân viên
+悪|xấu
+族|tộc, gia đình
+着|mặc; đến nơi
+野|cánh đồng
+生|sinh, sống
+風|gió
+新|mới
+銀|bạc
+館|tòa nhà, quán
+駅|nhà ga
+映|chiếu
+私|tôi; riêng tư
+帰|về
+春|mùa xuân
+昼|trưa
+秋|mùa thu
+計|đo, kế
+建|xây
+英|Anh; tài năng
+飯|cơm
+曜|ngày trong tuần
+書|viết; sách
+品|hàng, phẩm
+急|gấp
+真|thật
+堂|sảnh, gian
+試|thử
+質|chất lượng; hỏi

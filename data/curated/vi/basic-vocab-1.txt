@@ -1,0 +1,374 @@
+# Nghĩa tiếng Việt cho từ cơ bản N5–N4 (dùng cho popup tra Kanji). Dạng: từ|cách đọc|nghĩa. Tự soạn, CC BY-SA 4.0.
+会う|あう|gặp
+青|あお|màu xanh (lam)
+青い|あおい|xanh (lam); non nớt
+赤|あか|màu đỏ
+赤い|あかい|đỏ
+明るい|あかるい|sáng sủa; vui vẻ
+秋|あき|mùa thu
+開く|あく|(cửa…) mở
+開ける|あける|mở (cái gì)
+上げる|あげる|nâng lên; cho, tặng
+朝|あさ|buổi sáng
+朝御飯|あさごはん|bữa sáng
+朝ご飯|あさごはん|bữa sáng
+明後日|あさって|ngày kia
+足|あし|chân
+明日|あした|ngày mai
+明日|あす|ngày mai
+遊ぶ|あそぶ|chơi
+暖かい|あたたかい|ấm áp
+温かい|あたたかい|ấm (đồ ăn, tấm lòng)
+頭|あたま|đầu
+新しい|あたらしい|mới
+暑い|あつい|nóng (thời tiết)
+熱い|あつい|nóng (vật)
+厚い|あつい|dày
+後|あと|sau, sau đó
+兄|あに|anh trai (mình)
+姉|あね|chị gái (mình)
+浴びる|あびる|tắm (vòi sen); hứng chịu
+危ない|あぶない|nguy hiểm
+甘い|あまい|ngọt; dễ dãi
+余り|あまり|không… lắm; phần dư
+雨|あめ|mưa
+飴|あめ|kẹo
+洗う|あらう|rửa, giặt
+在る|ある|có, ở (đồ vật)
+有る|ある|có
+歩く|あるく|đi bộ
+言う|いう|nói
+家|いえ|nhà
+行く|いく|đi
+池|いけ|ao
+医者|いしゃ|bác sĩ
+椅子|いす|ghế
+忙しい|いそがしい|bận rộn
+痛い|いたい|đau
+一|いち|một
+一日|いちにち|một ngày; cả ngày
+一番|いちばん|nhất, số một
+五日|いつか|ngày mùng 5; 5 ngày
+一緒|いっしょ|cùng nhau
+五つ|いつつ|năm cái
+犬|いぬ|con chó
+今|いま|bây giờ
+意味|いみ|ý nghĩa
+妹|いもうと|em gái (mình)
+嫌|いや|ghét, không thích
+入口|いりぐち|lối vào
+入り口|いりぐち|lối vào
+居る|いる|có, ở (người, vật sống)
+要る|いる|cần
+入れる|いれる|cho vào, bỏ vào
+色|いろ|màu sắc
+色々|いろいろ|nhiều loại, đủ thứ
+上|うえ|trên
+後ろ|うしろ|phía sau
+薄い|うすい|mỏng; nhạt
+歌|うた|bài hát
+歌う|うたう|hát
+生まれる|うまれる|được sinh ra
+海|うみ|biển
+売る|うる|bán
+上着|うわぎ|áo khoác
+絵|え|bức tranh
+映画|えいが|phim
+映画館|えいがかん|rạp chiếu phim
+英語|えいご|tiếng Anh
+駅|えき|nhà ga
+円|えん|yên (tiền Nhật); hình tròn
+鉛筆|えんぴつ|bút chì
+美味しい|おいしい|ngon
+多い|おおい|nhiều
+大きい|おおきい|to, lớn
+大きな|おおきな|to, lớn
+大勢|おおぜい|đông người
+お母さん|おかあさん|mẹ
+お菓子|おかし|bánh kẹo
+お金|おかね|tiền
+起きる|おきる|thức dậy; xảy ra
+置く|おく|đặt, để
+奥さん|おくさん|vợ (người khác)
+お酒|おさけ|rượu
+お皿|おさら|đĩa
+伯父|おじ|bác, chú (anh của bố/mẹ)
+叔父|おじ|chú, cậu (em của bố/mẹ)
+教える|おしえる|dạy; chỉ cho
+押す|おす|ấn, đẩy
+遅い|おそい|chậm; muộn
+お茶|おちゃ|trà
+お手洗い|おてあらい|nhà vệ sinh
+お父さん|おとうさん|bố
+弟|おとうと|em trai (mình)
+男|おとこ|đàn ông, nam
+男の子|おとこのこ|bé trai
+一昨日|おととい|hôm kia
+一昨年|おととし|năm kia
+大人|おとな|người lớn
+お腹|おなか|bụng
+同じ|おなじ|giống nhau
+お兄さん|おにいさん|anh trai
+お姉さん|おねえさん|chị gái
+伯母|おば|bác gái
+叔母|おば|cô, dì
+お風呂|おふろ|bồn tắm, tắm
+お弁当|おべんとう|cơm hộp
+覚える|おぼえる|nhớ, ghi nhớ
+重い|おもい|nặng
+面白い|おもしろい|thú vị, buồn cười
+泳ぐ|およぐ|bơi
+降りる|おりる|xuống (xe…)
+終わる|おわる|kết thúc
+音楽|おんがく|âm nhạc
+女|おんな|phụ nữ, nữ
+女の子|おんなのこ|bé gái
+回|かい|lần
+階|かい|tầng
+外国|がいこく|nước ngoài
+外国人|がいこくじん|người nước ngoài
+会社|かいしゃ|công ty
+階段|かいだん|cầu thang
+買い物|かいもの|mua sắm
+買う|かう|mua
+返す|かえす|trả lại
+帰る|かえる|về
+顔|かお|khuôn mặt
+鍵|かぎ|chìa khóa
+書く|かく|viết
+学生|がくせい|học sinh, sinh viên
+掛ける|かける|treo; gọi (điện); đeo (kính)
+傘|かさ|cái ô
+貸す|かす|cho mượn
+風|かぜ|gió
+風邪|かぜ|cảm lạnh
+方|かた|vị, người (kính ngữ); cách
+家族|かぞく|gia đình
+片仮名|かたかな|chữ katakana
+学校|がっこう|trường học
+家庭|かてい|gia đình, gia đạo
+角|かど|góc (phố)
+花瓶|かびん|bình hoa
+紙|かみ|giấy
+火曜日|かようび|thứ Ba
+辛い|からい|cay
+体|からだ|cơ thể
+借りる|かりる|mượn
+軽い|かるい|nhẹ
+川|かわ|sông
+側|がわ|phía, bên
+可愛い|かわいい|dễ thương
+漢字|かんじ|chữ Hán
+木|き|cây
+黄色|きいろ|màu vàng
+黄色い|きいろい|vàng
+消える|きえる|tắt; biến mất
+聞く|きく|nghe; hỏi
+北|きた|phía bắc
+汚い|きたない|bẩn
+喫茶店|きっさてん|quán cà phê
+切手|きって|tem
+切符|きっぷ|vé
+昨日|きのう|hôm qua
+九|きゅう|chín
+牛肉|ぎゅうにく|thịt bò
+牛乳|ぎゅうにゅう|sữa bò
+今日|きょう|hôm nay
+教室|きょうしつ|phòng học
+兄弟|きょうだい|anh chị em
+去年|きょねん|năm ngoái
+嫌い|きらい|ghét
+切る|きる|cắt
+着る|きる|mặc (áo)
+綺麗|きれい|đẹp; sạch
+銀行|ぎんこう|ngân hàng
+金曜日|きんようび|thứ Sáu
+薬|くすり|thuốc
+下さい|ください|xin hãy…, cho tôi…
+果物|くだもの|hoa quả
+口|くち|miệng
+靴|くつ|giày
+靴下|くつした|tất
+国|くに|đất nước; quê
+曇り|くもり|trời nhiều mây
+曇る|くもる|(trời) có mây, u ám
+暗い|くらい|tối
+来る|くる|đến
+車|くるま|xe ô tô
+黒|くろ|màu đen
+黒い|くろい|đen
+警官|けいかん|cảnh sát
+今朝|けさ|sáng nay
+消す|けす|tắt; xóa
+結構|けっこう|khá; được rồi, không cần
+結婚|けっこん|kết hôn
+月曜日|げつようび|thứ Hai
+玄関|げんかん|lối vào nhà, tiền sảnh
+元気|げんき|khỏe; hăng hái
+個|こ|cái (đếm vật nhỏ)
+五|ご|năm (số 5)
+語|ご|tiếng, ngôn ngữ
+公園|こうえん|công viên
+交差点|こうさてん|ngã tư
+紅茶|こうちゃ|hồng trà
+交番|こうばん|đồn cảnh sát nhỏ
+声|こえ|giọng, tiếng
+午後|ごご|buổi chiều (p.m.)
+九日|ここのか|ngày mùng 9; 9 ngày
+九つ|ここのつ|chín cái
+午前|ごぜん|buổi sáng (a.m.)
+答える|こたえる|trả lời
+今年|ことし|năm nay
+言葉|ことば|từ ngữ, lời nói
+子供|こども|trẻ em
+子ども|こども|trẻ em
+御飯|ごはん|cơm, bữa ăn
+ご飯|ごはん|cơm, bữa ăn
+困る|こまる|khó xử, gặp rắc rối
+今月|こんげつ|tháng này
+今週|こんしゅう|tuần này
+今晩|こんばん|tối nay
+歳|さい|tuổi
+財布|さいふ|ví
+魚|さかな|cá
+先|さき|trước; phía trước
+咲く|さく|(hoa) nở
+作文|さくぶん|bài văn
+差す|さす|giương (ô)
+冊|さつ|quyển (đếm sách)
+雑誌|ざっし|tạp chí
+砂糖|さとう|đường
+寒い|さむい|lạnh (thời tiết)
+再来年|さらいねん|năm sau nữa
+三|さん|ba
+散歩|さんぽ|đi dạo
+四|し|bốn
+時|じ|giờ
+塩|しお|muối
+時間|じかん|thời gian; tiếng (giờ)
+仕事|しごと|công việc
+辞書|じしょ|từ điển
+静か|しずか|yên tĩnh
+下|した|dưới
+七|しち|bảy
+質問|しつもん|câu hỏi
+自転車|じてんしゃ|xe đạp
+自動車|じどうしゃ|ô tô
+死ぬ|しぬ|chết
+字引|じびき|từ điển
+自分|じぶん|bản thân
+閉まる|しまる|(cửa) đóng
+閉める|しめる|đóng (cái gì)
+締める|しめる|thắt (cà vạt, dây)
+写真|しゃしん|ảnh
+十|じゅう|mười
+中|じゅう|suốt, khắp (一日中)
+週間|しゅうかん|tuần (đếm)
+授業|じゅぎょう|giờ học, tiết học
+宿題|しゅくだい|bài tập về nhà
+上手|じょうず|giỏi
+丈夫|じょうぶ|chắc chắn, khỏe
+醤油|しょうゆ|nước tương
+食堂|しょくどう|nhà ăn
+知る|しる|biết
+白|しろ|màu trắng
+白い|しろい|trắng
+人|じん|người (quốc tịch)
+新聞|しんぶん|báo
+水曜日|すいようび|thứ Tư
+吸う|すう|hút; hít
+好き|すき|thích
+少ない|すくない|ít
+少し|すこし|một chút
+涼しい|すずしい|mát mẻ
+住む|すむ|sống, cư trú
+座る|すわる|ngồi
+背|せ|lưng; chiều cao
+生徒|せいと|học sinh
+石鹸|せっけん|xà phòng
+背広|せびろ|bộ com-lê
+狭い|せまい|hẹp, chật
+千|せん|nghìn
+先月|せんげつ|tháng trước
+先週|せんしゅう|tuần trước
+先生|せんせい|giáo viên; thầy, bác sĩ
+洗濯|せんたく|giặt giũ
+全部|ぜんぶ|toàn bộ
+掃除|そうじ|dọn dẹp
+外|そと|bên ngoài
+空|そら|bầu trời
+台|だい|chiếc (đếm máy, xe)
+大学|だいがく|đại học
+大使館|たいしかん|đại sứ quán
+大丈夫|だいじょうぶ|không sao, ổn
+大好き|だいすき|rất thích
+大切|たいせつ|quan trọng, quý
+台所|だいどころ|nhà bếp
+大変|たいへん|vất vả; rất
+高い|たかい|cao; đắt
+沢山|たくさん|nhiều
+出す|だす|lấy ra; nộp; gửi
+立つ|たつ|đứng
+建物|たてもの|tòa nhà
+楽しい|たのしい|vui
+頼む|たのむ|nhờ, gọi (món)
+多分|たぶん|có lẽ
+食べ物|たべもの|đồ ăn
+食べる|たべる|ăn
+卵|たまご|trứng
+誰|だれ|ai
+誰か|だれか|ai đó
+誕生日|たんじょうび|sinh nhật
+段々|だんだん|dần dần
+小さい|ちいさい|nhỏ
+小さな|ちいさな|nhỏ
+近い|ちかい|gần
+違う|ちがう|khác; sai
+近く|ちかく|gần đây, chỗ gần
+地下鉄|ちかてつ|tàu điện ngầm
+地図|ちず|bản đồ
+父|ちち|bố (mình)
+茶色|ちゃいろ|màu nâu
+茶碗|ちゃわん|bát cơm
+中|ちゅう|đang (trong lúc)
+丁度|ちょうど|vừa đúng
+一日|ついたち|ngày mùng 1
+使う|つかう|sử dụng
+疲れる|つかれる|mệt
+次|つぎ|tiếp theo
+着く|つく|đến nơi
+机|つくえ|bàn
+作る|つくる|làm, chế tạo
+勤める|つとめる|làm việc (cho công ty)
+冷たい|つめたい|lạnh (vật); lạnh lùng
+強い|つよい|mạnh
+手|て|tay
+出かける|でかける|ra ngoài
+手紙|てがみ|thư
+出口|でぐち|lối ra
+出る|でる|ra; xuất hiện
+天気|てんき|thời tiết
+電気|でんき|điện; đèn
+電車|でんしゃ|tàu điện
+電話|でんわ|điện thoại
+戸|と|cửa
+度|ど|độ; lần
+動物|どうぶつ|động vật
+十|とお|mười cái
+遠い|とおい|xa
+十日|とおか|ngày mùng 10; 10 ngày
+時|とき|khi, lúc
+時々|ときどき|thỉnh thoảng
+時計|とけい|đồng hồ
+所|ところ|nơi, chỗ
+年|とし|năm; tuổi
+図書館|としょかん|thư viện
+隣|となり|bên cạnh
+飛ぶ|とぶ|bay
+止まる|とまる|dừng lại
+友達|ともだち|bạn bè
+土曜日|どようび|thứ Bảy
+鳥|とり|chim
+鶏肉|とりにく|thịt gà
+取る|とる|lấy
+撮る|とる|chụp (ảnh)

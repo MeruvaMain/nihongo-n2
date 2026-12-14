@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "sync-plan": "tsx scripts/sync-plan.ts",
-    "data": "tsx scripts/sync-plan.ts && tsx scripts/build-vocab.ts && tsx scripts/build-kanji.ts && tsx scripts/build-content.ts && tsx scripts/validate.ts",
+    "data": "tsx scripts/sync-plan.ts && tsx scripts/build-vocab.ts && tsx scripts/build-kanji.ts && tsx scripts/build-dict.ts && tsx scripts/build-content.ts && tsx scripts/validate.ts",
     "fetch": "tsx scripts/fetch.ts",
     "import": "tsx scripts/import-inbox.ts",
     "bulk": "tsx scripts/import-bulk.ts",

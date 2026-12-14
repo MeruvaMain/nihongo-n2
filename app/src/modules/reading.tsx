@@ -115,7 +115,7 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
       </div>
       <h2 className="ja">{reading.title}</h2>
       {!submitted && <p className="small muted">Chế độ "đoán trước, tra sau": chạm vào từ không hiểu để đánh dấu. Nghĩa chỉ hiện sau khi nộp bài.</p>}
-      <div className="reading-body ja">
+      <div className="reading-body ja" data-nopop={submitted ? undefined : ''}>
         {spans.map((para, pi) => (
           <p key={pi}>
             {para.map((sp) => {
@@ -149,7 +149,7 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
 
       <h3>Câu hỏi</h3>
       {questions.map((q, qi) => (
-        <div key={q.id} className="card">
+        <div key={q.id} className="card" data-nopop={submitted ? undefined : ''}>
           <div className="ja">
             {qi + 1}. {plain(q.stem)}
           </div>
@@ -157,7 +157,7 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
             {q.options.map((o, i) => {
               const cls = submitted ? (i === q.answer ? 'right' : picks[q.id] === i ? 'wrong' : '') : picks[q.id] === i ? 'picked' : '';
               return (
-                <button key={i} className={`option ${cls}`} disabled={submitted} onClick={() => setPicks((p) => ({ ...p, [q.id]: i }))}>
+                <button key={i} className={`option ${cls}`} aria-disabled={submitted} onClick={() => !submitted && setPicks((p) => ({ ...p, [q.id]: i }))}>
                   <span className="num">{i + 1}</span> <span lang="ja">{o}</span>
                 </button>
               );

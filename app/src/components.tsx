@@ -87,17 +87,17 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
         </details>
       )}
       {(!q.audio || q.transcript || answered) && (
-        <div className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' ? 'big' : ''}`}>
+        <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' ? 'big' : ''}`}>
           <Ja text={q.stem} furigana={settings.furigana && q.format !== 'kanji-reading'} />
         </div>
       )}
-      <div className="options">
+      <div className="options" data-nopop={answered ? undefined : ''}>
         {q.options.map((o, i) => (
           <button
             key={i}
             className={`option ${answered && i === q.answer ? 'right' : ''} ${answered && i === picked && !correct ? 'wrong' : ''}`}
             onClick={() => choose(i)}
-            disabled={answered}
+            aria-disabled={answered}
           >
             <span className="num">{i + 1}</span> <span lang={/[\u3040-\u9fff]/.test(o) ? 'ja' : undefined}>{o}</span>
           </button>

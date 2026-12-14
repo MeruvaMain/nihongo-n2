@@ -1,0 +1,741 @@
+# Nghĩa tiếng Việt cho từ cơ bản N5–N4 (tiếp). Dạng: từ|cách đọc|nghĩa.
+中|なか|bên trong
+長い|ながい|dài
+鳴く|なく|(chim, thú) kêu
+泣く|なく|khóc
+無くす|なくす|làm mất
+夏|なつ|mùa hè
+夏休み|なつやすみ|nghỉ hè
+七つ|ななつ|bảy cái
+何|なに|cái gì
+何|なん|cái gì; mấy
+七日|なのか|ngày mùng 7; 7 ngày
+名前|なまえ|tên
+習う|ならう|học (từ ai)
+並ぶ|ならぶ|xếp hàng
+並べる|ならべる|xếp, bày
+二|に|hai
+肉|にく|thịt
+西|にし|phía tây
+日|にち|ngày
+日曜日|にちようび|Chủ nhật
+荷物|にもつ|hành lý
+庭|にわ|vườn
+人|にん|người (đếm)
+脱ぐ|ぬぐ|cởi
+温い|ぬるい|âm ấm, nguội
+猫|ねこ|con mèo
+寝る|ねる|ngủ; nằm
+年|ねん|năm
+登る|のぼる|leo, trèo
+飲み物|のみもの|đồ uống
+飲む|のむ|uống
+乗る|のる|lên (xe), đi (xe)
+歯|は|răng
+杯|はい|cốc, chén (đếm)
+灰皿|はいざら|gạt tàn
+入る|はいる|vào
+葉書|はがき|bưu thiếp
+箱|はこ|hộp
+橋|はし|cây cầu
+箸|はし|đũa
+始まる|はじまる|bắt đầu
+初め|はじめ|lúc đầu
+初めて|はじめて|lần đầu
+走る|はしる|chạy
+二十歳|はたち|hai mươi tuổi
+働く|はたらく|làm việc
+八|はち|tám
+二十日|はつか|ngày 20; 20 ngày
+花|はな|hoa
+鼻|はな|mũi
+話|はなし|câu chuyện
+話す|はなす|nói chuyện
+母|はは|mẹ (mình)
+早い|はやい|sớm
+速い|はやい|nhanh
+春|はる|mùa xuân
+貼る|はる|dán
+晴れ|はれ|trời nắng
+晴れる|はれる|trời quang, nắng
+半|はん|rưỡi, một nửa
+晩|ばん|buổi tối
+番|ばん|số; lượt
+番号|ばんごう|số (điện thoại…)
+晩御飯|ばんごはん|bữa tối
+晩ご飯|ばんごはん|bữa tối
+半分|はんぶん|một nửa
+東|ひがし|phía đông
+匹|ひき|con (đếm thú nhỏ)
+引く|ひく|kéo; tra (từ điển)
+弾く|ひく|chơi (đàn)
+低い|ひくい|thấp
+飛行機|ひこうき|máy bay
+左|ひだり|bên trái
+人|ひと|người
+一つ|ひとつ|một cái
+一月|ひとつき|một tháng
+一人|ひとり|một người
+暇|ひま|rảnh rỗi
+百|ひゃく|trăm
+病院|びょういん|bệnh viện
+病気|びょうき|bệnh
+平仮名|ひらがな|chữ hiragana
+昼|ひる|buổi trưa; ban ngày
+昼御飯|ひるごはん|bữa trưa
+昼ご飯|ひるごはん|bữa trưa
+広い|ひろい|rộng
+封筒|ふうとう|phong bì
+吹く|ふく|(gió) thổi
+服|ふく|quần áo
+二つ|ふたつ|hai cái
+豚肉|ぶたにく|thịt lợn
+二人|ふたり|hai người
+二日|ふつか|ngày mùng 2; 2 ngày
+太い|ふとい|to, mập
+冬|ふゆ|mùa đông
+降る|ふる|(mưa, tuyết) rơi
+古い|ふるい|cũ
+分|ふん|phút
+文章|ぶんしょう|đoạn văn, câu văn
+下手|へた|kém, vụng
+部屋|へや|căn phòng
+辺|へん|vùng, quanh
+勉強|べんきょう|học
+便利|べんり|tiện lợi
+帽子|ぼうし|mũ
+外|ほか|khác, ngoài ra
+欲しい|ほしい|muốn có
+細い|ほそい|mảnh, nhỏ
+本|ほん|sách
+本|ほん|cái (đếm vật dài)
+本棚|ほんだな|giá sách
+本当|ほんとう|thật
+枚|まい|tờ, tấm (đếm vật mỏng)
+毎朝|まいあさ|mỗi sáng
+毎月|まいつき|hằng tháng
+毎週|まいしゅう|hằng tuần
+毎日|まいにち|hằng ngày
+毎年|まいとし|hằng năm
+毎晩|まいばん|mỗi tối
+前|まえ|trước, phía trước
+曲がる|まがる|rẽ; cong
+町|まち|thị trấn, phố
+待つ|まつ|đợi
+窓|まど|cửa sổ
+丸い|まるい|tròn
+万|まん|vạn (mười nghìn)
+万年筆|まんねんひつ|bút máy
+磨く|みがく|đánh (răng), mài
+右|みぎ|bên phải
+短い|みじかい|ngắn
+水|みず|nước
+店|みせ|cửa hàng
+見せる|みせる|cho xem
+道|みち|đường
+三日|みっか|ngày mùng 3; 3 ngày
+三つ|みっつ|ba cái
+緑|みどり|màu xanh lá
+皆さん|みなさん|mọi người
+南|みなみ|phía nam
+耳|みみ|tai
+見る|みる|xem, nhìn
+六日|むいか|ngày mùng 6; 6 ngày
+向こう|むこう|phía bên kia
+難しい|むずかしい|khó
+六つ|むっつ|sáu cái
+村|むら|làng
+目|め|mắt
+眼鏡|めがね|kính mắt
+木曜日|もくようび|thứ Năm
+持つ|もつ|cầm, mang; có
+物|もの|đồ vật
+門|もん|cổng
+問題|もんだい|vấn đề; câu hỏi
+屋|や|cửa hàng, tiệm
+八百屋|やおや|cửa hàng rau quả
+野菜|やさい|rau
+易しい|やさしい|dễ
+安い|やすい|rẻ
+休み|やすみ|nghỉ
+休む|やすむ|nghỉ ngơi
+八つ|やっつ|tám cái
+山|やま|núi
+夕方|ゆうがた|chiều tối
+夕飯|ゆうはん|bữa tối
+郵便局|ゆうびんきょく|bưu điện
+昨夜|ゆうべ|tối qua
+有名|ゆうめい|nổi tiếng
+雪|ゆき|tuyết
+八日|ようか|ngày mùng 8; 8 ngày
+洋服|ようふく|quần áo (kiểu Âu)
+横|よこ|bên cạnh; chiều ngang
+四日|よっか|ngày mùng 4; 4 ngày
+四つ|よっつ|bốn cái
+呼ぶ|よぶ|gọi
+読む|よむ|đọc
+夜|よる|buổi tối, ban đêm
+弱い|よわい|yếu
+来月|らいげつ|tháng sau
+来週|らいしゅう|tuần sau
+来年|らいねん|năm sau
+留学生|りゅうがくせい|du học sinh
+両親|りょうしん|bố mẹ
+料理|りょうり|món ăn; nấu ăn
+旅行|りょこう|du lịch
+零|れい|số không
+冷蔵庫|れいぞうこ|tủ lạnh
+練習|れんしゅう|luyện tập
+廊下|ろうか|hành lang
+六|ろく|sáu
+若い|わかい|trẻ
+分かる|わかる|hiểu, biết
+忘れる|わすれる|quên
+私|わたし|tôi
+私|わたくし|tôi (trang trọng)
+渡す|わたす|đưa, trao
+渡る|わたる|băng qua
+悪い|わるい|xấu, tệ
+踏む|ふむ|giẫm
+区|く|quận
+盗む|ぬすむ|ăn trộm
+大抵|たいてい|thường thì, phần lớn
+鳴る|なる|kêu, reo
+生きる|いきる|sống
+苦い|にがい|đắng
+沸く|わく|(nước) sôi
+意見|いけん|ý kiến
+漫画|まんが|truyện tranh
+医学|いがく|y học
+月|つき|mặt trăng; tháng
+月|がつ|tháng
+折る|おる|bẻ, gập
+会|かい|buổi, hội
+聞こえる|きこえる|nghe thấy
+僕|ぼく|tôi (nam)
+必ず|かならず|nhất định
+壊す|こわす|làm hỏng
+怒る|おこる|giận
+床屋|とこや|tiệm cắt tóc
+運動|うんどう|vận động, thể dục
+止む|やむ|(mưa) tạnh
+表|おもて|mặt trước
+表|ひょう|bảng biểu
+大学生|だいがくせい|sinh viên đại học
+運転手|うんてんしゅ|tài xế
+予習|よしゅう|chuẩn bị bài
+心配|しんぱい|lo lắng
+別|べつ|khác, riêng
+非常に|ひじょうに|cực kỳ
+お宅|おたく|nhà (người khác)
+柔らかい|やわらかい|mềm
+拾う|ひろう|nhặt
+気|き|tâm trạng, tinh thần
+比べる|くらべる|so sánh
+郊外|こうがい|ngoại ô
+売り場|うりば|quầy bán
+正月|しょうがつ|Tết
+規則|きそく|quy tắc
+発音|はつおん|phát âm
+焼く|やく|nướng
+屋上|おくじょう|sân thượng
+失礼|しつれい|thất lễ
+点|てん|điểm
+一生懸命|いっしょうけんめい|chăm chỉ hết sức
+今度|こんど|lần này; lần tới
+機会|きかい|cơ hội
+建てる|たてる|xây
+複雑|ふくざつ|phức tạp
+彼|かれ|anh ấy
+彼女|かのじょ|cô ấy; bạn gái
+彼ら|かれら|họ
+布団|ふとん|chăn đệm
+大事|だいじ|quan trọng
+贈り物|おくりもの|quà tặng
+泥棒|どろぼう|kẻ trộm
+製|せい|sản xuất tại
+注意|ちゅうい|chú ý
+台風|たいふう|bão
+日|ひ|ngày; mặt trời
+軒|けん|căn (đếm nhà)
+通る|とおる|đi qua
+過ぎる|すぎる|quá; trôi qua
+葉|は|lá
+必要|ひつよう|cần thiết
+課長|かちょう|trưởng phòng
+地震|じしん|động đất
+止める|やめる|bỏ, thôi
+止める|とめる|dừng (cái gì)
+学部|がくぶ|khoa
+厳しい|きびしい|nghiêm khắc
+人口|じんこう|dân số
+絹|きぬ|lụa
+深い|ふかい|sâu
+壊れる|こわれる|bị hỏng
+揺れる|ゆれる|rung, lắc
+落ちる|おちる|rơi; trượt (thi)
+悲しい|かなしい|buồn
+中学校|ちゅうがっこう|trường trung học cơ sở
+祈る|いのる|cầu nguyện
+盛ん|さかん|thịnh vượng, sôi nổi
+起こす|おこす|đánh thức; gây ra
+致す|いたす|làm (khiêm nhường)
+噛む|かむ|cắn, nhai
+赤ちゃん|あかちゃん|em bé
+浅い|あさい|nông, cạn
+嘘|うそ|lời nói dối
+小説|しょうせつ|tiểu thuyết
+親|おや|cha mẹ
+西洋|せいよう|phương Tây
+思う|おもう|nghĩ
+時代|じだい|thời đại
+申し上げる|もうしあげる|nói (khiêm nhường)
+式|しき|lễ; công thức
+出席|しゅっせき|có mặt, tham dự
+家|か|nhà (chuyên gia: 作家)
+迎える|むかえる|đón
+触る|さわる|chạm
+社長|しゃちょう|giám đốc
+動物園|どうぶつえん|vườn thú
+捕まえる|つかまえる|bắt
+季節|きせつ|mùa
+寄る|よる|ghé qua
+決まる|きまる|được quyết định
+開く|ひらく|mở; tổ chức
+逃げる|にげる|chạy trốn
+残念|ざんねん|đáng tiếc
+畳|たたみ|chiếu tatami
+丁寧|ていねい|lịch sự; cẩn thận
+地理|ちり|địa lý
+怖い|こわい|sợ, đáng sợ
+包む|つつむ|gói, bọc
+無理|むり|quá sức, không thể
+会議室|かいぎしつ|phòng họp
+品物|しなもの|hàng hóa
+人形|にんぎょう|búp bê
+利用|りよう|sử dụng
+飾る|かざる|trang trí
+恥ずかしい|はずかしい|xấu hổ
+用事|ようじ|việc bận
+頑張る|がんばる|cố gắng
+投げる|なげる|ném
+故障|こしょう|hỏng hóc
+力|ちから|sức lực
+受ける|うける|nhận; dự (thi)
+気分|きぶん|tâm trạng, cảm giác
+間違える|まちがえる|nhầm
+星|ほし|ngôi sao
+場合|ばあい|trường hợp
+足りる|たりる|đủ
+行う|おこなう|tiến hành, tổ chức
+無くなる|なくなる|mất, hết
+亡くなる|なくなる|qua đời
+準備|じゅんび|chuẩn bị
+世界|せかい|thế giới
+住所|じゅうしょ|địa chỉ
+再来月|さらいげつ|tháng sau nữa
+林|はやし|rừng thưa
+倍|ばい|gấp (lần)
+痩せる|やせる|gầy đi
+線|せん|đường kẻ, tuyến
+戦争|せんそう|chiến tranh
+決める|きめる|quyết định
+調べる|しらべる|tra cứu, điều tra
+寝坊|ねぼう|ngủ quên, dậy muộn
+光る|ひかる|chiếu sáng, lấp lánh
+夫|おっと|chồng (mình)
+雲|くも|mây
+坂|さか|con dốc
+飛行場|ひこうじょう|sân bay
+柔道|じゅうどう|judo
+決して|けっして|tuyệt đối (không)
+事務所|じむしょ|văn phòng
+連絡|れんらく|liên lạc
+小学校|しょうがっこう|trường tiểu học
+客|きゃく|khách
+昔|むかし|ngày xưa
+美しい|うつくしい|đẹp
+捨てる|すてる|vứt
+事|こと|việc, điều
+試合|しあい|trận đấu
+適当|てきとう|thích hợp; qua loa
+素晴らしい|すばらしい|tuyệt vời
+美術館|びじゅつかん|bảo tàng mỹ thuật
+文法|ぶんぽう|ngữ pháp
+終わり|おわり|kết thúc
+壁|かべ|bức tường
+一度|いちど|một lần
+お礼|おれい|lời cảm ơn, quà cảm ơn
+親切|しんせつ|tốt bụng
+知らせる|しらせる|thông báo
+歯医者|はいしゃ|nha sĩ
+熱心|ねっしん|nhiệt tình
+始める|はじめる|bắt đầu (cái gì)
+治る|なおる|khỏi (bệnh)
+熱|ねつ|sốt; nhiệt
+お祭り|おまつり|lễ hội
+祭り|まつり|lễ hội
+水道|すいどう|nước máy
+匂い|におい|mùi
+赤ん坊|あかんぼう|em bé
+事故|じこ|tai nạn
+変|へん|lạ
+辞典|じてん|từ điển
+残る|のこる|còn lại
+立てる|たてる|dựng; lập (kế hoạch)
+員|いん|nhân viên
+原因|げんいん|nguyên nhân
+驚く|おどろく|ngạc nhiên
+祖母|そぼ|bà
+場所|ばしょ|địa điểm
+答え|こたえ|câu trả lời
+漬ける|つける|ngâm, muối
+受付|うけつけ|quầy lễ tân
+内|うち|bên trong; nhà
+増える|ふえる|tăng
+以下|いか|dưới, trở xuống
+選ぶ|えらぶ|chọn
+心|こころ|trái tim, tấm lòng
+届ける|とどける|giao, gửi đến
+挨拶|あいさつ|chào hỏi
+景色|けしき|phong cảnh
+確か|たしか|chắc chắn; hình như
+食料品|しょくりょうひん|thực phẩm
+森|もり|rừng
+以内|いない|trong vòng
+予定|よてい|dự định
+乾く|かわく|khô
+石|いし|hòn đá
+思い出す|おもいだす|nhớ ra
+踊る|おどる|nhảy múa
+細かい|こまかい|chi tiết, nhỏ
+塗る|ぬる|sơn, bôi
+主人|しゅじん|chồng; chủ
+珍しい|めずらしい|hiếm
+用|よう|việc
+公務員|こうむいん|công chức
+お嬢さん|おじょうさん|con gái (người khác); cô gái
+用意|ようい|chuẩn bị
+探す|さがす|tìm
+形|かたち|hình dạng
+運転|うんてん|lái xe
+お土産|おみやげ|quà lưu niệm
+土産|みやげ|quà lưu niệm
+旅館|りょかん|nhà trọ kiểu Nhật
+海岸|かいがん|bờ biển
+寂しい|さびしい|cô đơn, buồn
+火|ひ|lửa
+育てる|そだてる|nuôi dạy
+味噌|みそ|tương miso
+お祝い|おいわい|mừng, quà mừng
+乗り物|のりもの|phương tiện
+案内|あんない|hướng dẫn
+通う|かよう|đi lại (đều đặn)
+連れる|つれる|dẫn theo
+技術|ぎじゅつ|kỹ thuật
+小鳥|ことり|chim nhỏ
+下宿|げしゅく|nhà trọ
+招待|しょうたい|mời
+鏡|かがみ|gương
+法律|ほうりつ|pháp luật
+進む|すすむ|tiến lên
+楽しむ|たのしむ|thưởng thức, tận hưởng
+貿易|ぼうえき|thương mại, mậu dịch
+反対|はんたい|phản đối; ngược lại
+申す|もうす|nói, tên là (khiêm nhường)
+試験|しけん|kỳ thi
+真面目|まじめ|nghiêm túc
+店員|てんいん|nhân viên cửa hàng
+泊まる|とまる|trọ lại
+今夜|こんや|tối nay
+会話|かいわ|hội thoại
+空気|くうき|không khí
+交通|こうつう|giao thông
+喜ぶ|よろこぶ|vui mừng
+急行|きゅうこう|tàu nhanh
+皆|みな|mọi người
+皆|みんな|mọi người
+味|あじ|vị
+空港|くうこう|sân bay
+手袋|てぶくろ|găng tay
+校長|こうちょう|hiệu trưởng
+踊り|おどり|điệu nhảy
+興味|きょうみ|hứng thú
+引っ越す|ひっこす|chuyển nhà
+冷房|れいぼう|điều hòa (làm mát)
+都合|つごう|hoàn cảnh, sự thuận tiện
+遠慮|えんりょ|ngại, khách sáo
+科学|かがく|khoa học
+差し上げる|さしあげる|biếu, tặng (khiêm nhường)
+気持ち|きもち|cảm giác, tâm trạng
+祖父|そふ|ông
+港|みなと|cảng
+予約|よやく|đặt trước
+凄い|すごい|ghê gớm, tuyệt
+入学|にゅうがく|nhập học
+片付ける|かたづける|dọn dẹp
+写す|うつす|chép, chụp
+部長|ぶちょう|trưởng ban
+火事|かじ|hỏa hoạn
+足す|たす|thêm, cộng
+教会|きょうかい|nhà thờ
+一杯|いっぱい|đầy; một cốc
+男性|だんせい|nam giới
+理由|りゆう|lý do
+生産|せいさん|sản xuất
+着物|きもの|kimono
+暮れる|くれる|(trời) tối; hết (năm)
+釣る|つる|câu (cá)
+打つ|うつ|đánh, gõ
+謝る|あやまる|xin lỗi
+昼間|ひるま|ban ngày
+教育|きょういく|giáo dục
+女性|じょせい|nữ giới
+米|こめ|gạo
+邪魔|じゃま|làm phiền, cản trở
+国際|こくさい|quốc tế
+隅|すみ|góc
+伺う|うかがう|hỏi, thăm (khiêm nhường)
+再来週|さらいしゅう|tuần sau nữa
+夢|ゆめ|giấc mơ
+喉|のど|họng
+最近|さいきん|gần đây
+周り|まわり|xung quanh
+歴史|れきし|lịch sử
+不便|ふべん|bất tiện
+血|ち|máu
+続ける|つづける|tiếp tục
+毛|け|lông, tóc
+例えば|たとえば|ví dụ
+中々|なかなか|khá; mãi (không)
+随分|ずいぶん|khá là, rất
+押し入れ|おしいれ|tủ âm tường
+電灯|でんとう|đèn điện
+叱る|しかる|mắng
+変える|かえる|thay đổi (cái gì)
+講堂|こうどう|giảng đường
+子|こ|đứa trẻ
+沸かす|わかす|đun sôi
+特に|とくに|đặc biệt
+空く|あく|trống, rỗi
+空く|すく|vắng, đói (bụng)
+計画|けいかく|kế hoạch
+通り|とおり|con đường; theo như
+下着|したぎ|đồ lót
+経済|けいざい|kinh tế
+是非|ぜひ|nhất định
+裏|うら|mặt sau
+為|ため|vì, để
+変わる|かわる|thay đổi
+以外|いがい|ngoài ra
+済む|すむ|xong
+市|し|thành phố
+引き出し|ひきだし|ngăn kéo
+遊び|あそび|trò chơi, đi chơi
+支度|したく|chuẩn bị
+始める|はじめる|bắt đầu
+見える|みえる|nhìn thấy
+十分|じゅうぶん|đủ
+音|おと|âm thanh
+遠く|とおく|chỗ xa
+大体|だいたい|đại khái
+折れる|おれる|gãy
+正しい|ただしい|đúng
+輸入|ゆにゅう|nhập khẩu
+返事|へんじ|hồi âm, trả lời
+産業|さんぎょう|công nghiệp, ngành nghề
+伝える|つたえる|truyền đạt
+お金持ち|おかねもち|người giàu
+金持ち|かねもち|người giàu
+説明|せつめい|giải thích
+島|しま|đảo
+道具|どうぐ|dụng cụ
+滑る|すべる|trượt
+以上|いじょう|trở lên; trên đây
+特急|とっきゅう|tàu tốc hành đặc biệt
+妻|つま|vợ (mình)
+帰り|かえり|lúc về
+具合|ぐあい|tình trạng (sức khỏe)
+堅い|かたい|cứng
+硬い|かたい|cứng
+固い|かたい|cứng, chắc
+駐車場|ちゅうしゃじょう|bãi đỗ xe
+危険|きけん|nguy hiểm
+髪|かみ|tóc
+天気予報|てんきよほう|dự báo thời tiết
+間|あいだ|khoảng giữa; trong lúc
+卒業|そつぎょう|tốt nghiệp
+枝|えだ|cành cây
+専門|せんもん|chuyên môn
+送る|おくる|gửi; tiễn
+騒ぐ|さわぐ|làm ồn
+尋ねる|たずねる|hỏi
+訪ねる|たずねる|thăm
+放送|ほうそう|phát sóng
+政治|せいじ|chính trị
+市民|しみん|thị dân
+負ける|まける|thua
+指輪|ゆびわ|nhẫn
+田舎|いなか|nông thôn, quê
+見つける|みつける|tìm thấy
+高校生|こうこうせい|học sinh cấp 3
+講義|こうぎ|bài giảng
+昼休み|ひるやすみ|nghỉ trưa
+忘れ物|わすれもの|đồ để quên
+下りる|おりる|xuống
+腕|うで|cánh tay; tay nghề
+訳|わけ|lý do
+承知|しょうち|biết, đồng ý
+日記|にっき|nhật ký
+高校|こうこう|trường cấp 3
+似る|にる|giống
+暖房|だんぼう|lò sưởi
+留守|るす|vắng nhà
+割合|わりあい|tỷ lệ
+寺|てら|chùa
+慣れる|なれる|quen
+普通|ふつう|bình thường
+手伝う|てつだう|giúp đỡ
+息子|むすこ|con trai
+お子さん|おこさん|con (người khác)
+会場|かいじょう|hội trường
+笑う|わらう|cười
+運ぶ|はこぶ|vận chuyển, mang
+文学|ぶんがく|văn học
+光|ひかり|ánh sáng
+お見舞い|おみまい|thăm người ốm
+席|せき|chỗ ngồi
+様|さま|ngài (kính ngữ)
+存じる|ぞんじる|biết (khiêm nhường)
+下がる|さがる|giảm, hạ xuống
+字|じ|chữ
+褒める|ほめる|khen
+最も|もっとも|nhất
+合う|あう|hợp, vừa
+代|だい|thế hệ; tiền (phí)
+最後|さいご|cuối cùng
+値段|ねだん|giá
+退院|たいいん|ra viện
+展覧会|てんらんかい|triển lãm
+久しぶり|ひさしぶり|lâu rồi mới
+汽車|きしゃ|tàu hỏa (hơi nước)
+遅れる|おくれる|muộn, trễ
+見つかる|みつかる|được tìm thấy
+召し上がる|めしあがる|ăn, uống (tôn kính)
+太る|ふとる|béo lên
+注射|ちゅうしゃ|tiêm
+様|よう|giống như, kiểu
+最初|さいしょ|đầu tiên
+安心|あんしん|yên tâm
+直る|なおる|được sửa
+集める|あつめる|thu thập
+直す|なおす|sửa
+続く|つづく|tiếp diễn
+先輩|せんぱい|đàn anh, đàn chị
+約束|やくそく|lời hứa, cuộc hẹn
+世話|せわ|chăm sóc
+近所|きんじょ|hàng xóm, khu lân cận
+将来|しょうらい|tương lai
+億|おく|trăm triệu
+数学|すうがく|toán học
+文化|ぶんか|văn hóa
+払う|はらう|trả tiền
+習慣|しゅうかん|thói quen, tập quán
+焼ける|やける|được nướng, cháy
+君|きみ|cậu, em
+冷える|ひえる|lạnh đi
+点く|つく|(đèn) bật sáng
+格好|かっこう|dáng vẻ, ngoại hình
+落とす|おとす|đánh rơi
+出発|しゅっぱつ|xuất phát
+拝見|はいけん|xem (khiêm nhường)
+割れる|われる|vỡ
+背中|せなか|lưng
+新聞社|しんぶんしゃ|tòa soạn báo
+回る|まわる|quay; đi vòng quanh
+君|くん|cậu (gọi nam)
+眠い|ねむい|buồn ngủ
+濡れる|ぬれる|bị ướt
+倒れる|たおれる|đổ, ngã
+考える|かんがえる|suy nghĩ
+向かう|むかう|hướng tới
+自由|じゆう|tự do
+仕方|しかた|cách làm
+首|くび|cổ
+程|ほど|mức độ, khoảng
+代わり|かわり|thay thế
+失敗|しっぱい|thất bại
+工業|こうぎょう|công nghiệp
+移る|うつる|chuyển, di chuyển
+研究室|けんきゅうしつ|phòng nghiên cứu
+工場|こうじょう|nhà máy
+紹介|しょうかい|giới thiệu
+舟|ふね|thuyền
+船|ふね|tàu, thuyền
+動く|うごく|chuyển động
+虫|むし|côn trùng
+優しい|やさしい|hiền, tốt bụng
+植える|うえる|trồng
+両方|りょうほう|cả hai
+汚れる|よごれる|bị bẩn
+水泳|すいえい|bơi lội
+経験|けいけん|kinh nghiệm
+勝つ|かつ|thắng
+砂|すな|cát
+警察|けいさつ|cảnh sát
+取り替える|とりかえる|đổi, thay
+急ぐ|いそぐ|vội
+簡単|かんたん|đơn giản
+参る|まいる|đi, đến (khiêm nhường)
+全然|ぜんぜん|hoàn toàn (không)
+特別|とくべつ|đặc biệt
+復習|ふくしゅう|ôn tập
+間に合う|まにあう|kịp
+役に立つ|やくにたつ|có ích
+真ん中|まんなか|chính giữa
+戻る|もどる|quay lại
+研究|けんきゅう|nghiên cứu
+草|くさ|cỏ
+込む|こむ|đông đúc
+この頃|このごろ|dạo này
+下げる|さげる|hạ xuống
+花見|はなみ|ngắm hoa
+途中|とちゅう|giữa chừng
+入院|にゅういん|nhập viện
+乗り換える|のりかえる|chuyển (tàu, xe)
+別れる|わかれる|chia tay
+町|ちょう|phường, thị trấn
+安全|あんぜん|an toàn
+看護師|かんごし|y tá
+看護婦|かんごふ|y tá (nữ)
+見物|けんぶつ|tham quan
+相談|そうだん|bàn bạc, tư vấn
+眠る|ねむる|ngủ
+上がる|あがる|lên, tăng
+翻訳|ほんやく|biên dịch
+食事|しょくじ|bữa ăn
+お陰|おかげ|nhờ có
+娘|むすめ|con gái
+湯|ゆ|nước nóng
+競争|きょうそう|cạnh tranh
+会議|かいぎ|cuộc họp
+湖|みずうみ|hồ
+集まる|あつまる|tập trung
+生活|せいかつ|cuộc sống
+糸|いと|sợi chỉ
+関係|かんけい|quan hệ
+目|め|thứ (thứ tự: 二つ目)
+番組|ばんぐみ|chương trình (TV)
+急|きゅう|gấp; đột ngột
+棚|たな|kệ, giá
+木綿|もめん|vải bông
+輸出|ゆしゅつ|xuất khẩu
+嬉しい|うれしい|vui mừng
+神社|じんじゃ|đền thần đạo
+大分|だいぶ|khá nhiều
+楽しみ|たのしみ|mong chờ
+趣味|しゅみ|sở thích
+電報|でんぽう|điện báo
+家内|かない|vợ (mình)
+指|ゆび|ngón tay
+社会|しゃかい|xã hội

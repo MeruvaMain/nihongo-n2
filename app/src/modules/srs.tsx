@@ -246,7 +246,7 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
   }
 
   return (
-    <div className={`flashcard ${flipped ? 'flipped' : ''}`} onClick={onFlip}>
+    <div className={`flashcard ${flipped ? 'flipped' : ''}`} onClick={onFlip} data-nopop={flipped ? undefined : ''}>
       <div className="row small muted">
         <span className="tag">{TYPE_LABEL[c.type]}</span>
         {entry.isNew && <span className="tag new">MỚI</span>}
