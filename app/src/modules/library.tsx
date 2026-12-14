@@ -20,7 +20,7 @@ export function LibraryPage() {
     ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
     ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
     ['練', 'Luyện đề', 'từng dạng câu JLPT', '/drill'],
-    ['試', 'Thi thử', 'đề JLPT rút gọn', '/mock']
+    ['試', 'Thi thử', 'đề JLPT đầy đủ và rút gọn', '/mock']
   ];
   return (
     <Page title="Học">
@@ -194,6 +194,21 @@ export function KanjiDetail({ id }: { id: string }) {
           ) : null;
         })}
       </ul>
+      {!!k.basicWords?.length && (
+        <>
+          <h3>Từ cơ bản (N5–N4)</h3>
+          <ul className="list">
+            {k.basicWords.map((b) => (
+              <li key={b.word}>
+                <span className="ja">{b.word}</span>
+                <span className="ja muted">{b.reading}</span>
+                <span className="grow small">{b.meaningVi}</span>
+                <SpeakButton text={b.reading} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       <p className="small muted">Nguồn: {k.source} · {k.license}</p>
     </Page>
   );

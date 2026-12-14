@@ -1,4 +1,5 @@
-// Thi thử: đề soạn sẵn (câu hỏi có set "mock-…"), làm theo thứ tự phần thi như đề JLPT, bấm giờ và quy đổi điểm theo thang 60/phần.
+// Thi thử: đề rút gọn soạn sẵn (câu hỏi có set "mock-…") và đề đầy đủ ghép từ kho câu hỏi theo đúng số câu từng dạng của đề JLPT.
+// Làm theo thứ tự phần thi như đề thật, bấm giờ và quy đổi điểm theo thang 60/phần.
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { Empty, McqView, Page, mmss, useStopwatch } from '../components';
@@ -20,23 +21,87 @@ const minutesFor = (qs: Question[]) => Math.round(qs.reduce((s, q) => s + (secti
 /** Điểm đỗ theo cấp: tổng / tối thiểu mỗi phần (thang 180, 3 phần × 60). */
 const PASS: Record<string, { total: number; min: number }> = { N3: { total: 95, min: 19 }, N2: { total: 90, min: 19 }, N1: { total: 100, min: 19 } };
 
-function mockSets(questions: Iterable<Question>) {
+/** Thứ tự dạng câu trong đề JLPT. */
+const FORMAT_ORDER = [
+  'kanji-reading', 'kanji-write', 'word-formation', 'context', 'paraphrase', 'usage',
+  'grammar-select', 'grammar-order', 'grammar-passage',
+  'reading-short', 'reading-medium', 'reading-integrated', 'reading-long', 'reading-thematic', 'reading-info',
+  'listen-task', 'listen-point', 'listen-gist', 'listen-say', 'listen-reply', 'listen-integrated'
+];
+const fmtIndex = (f: string) => (FORMAT_ORDER.indexOf(f) + 1 || 99);
+/** Số câu mỗi dạng của đề JLPT (bản 2010–nay). */
+const BLUEPRINT: Record<string, [string, number][]> = {
+  N3: [
+    ['kanji-reading', 8], ['kanji-write', 6], ['context', 11], ['paraphrase', 5], ['usage', 5],
+    ['grammar-select', 13], ['grammar-order', 5], ['grammar-passage', 5],
+    ['reading-short', 4], ['reading-medium', 6], ['reading-long', 4], ['reading-info', 2],
+    ['listen-task', 6], ['listen-point', 6], ['listen-gist', 3], ['listen-say', 4], ['listen-reply', 9]
+  ],
+  N2: [
+    ['kanji-reading', 5], ['kanji-write', 5], ['word-formation', 5], ['context', 7], ['paraphrase', 5], ['usage', 5],
+    ['grammar-select', 12], ['grammar-order', 5], ['grammar-passage', 5],
+    ['reading-short', 5], ['reading-medium', 9], ['reading-integrated', 2], ['reading-thematic', 3], ['reading-info', 2],
+    ['listen-task', 5], ['listen-point', 6], ['listen-gist', 5], ['listen-reply', 12], ['listen-integrated', 4]
+  ]
+};
+/** Số đề đầy đủ mỗi cấp; câu hỏi chia luân phiên giữa các đề để ít trùng nhau. */
+const FULL_COUNT = 2;
+
+const hash = (s: string) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+/** Cấp của câu hỏi, cùng quy tắc với scripts/build-content.ts. */
+function levelOfQ(q: Question, store: ReturnType<typeof useApp>['store']) {
+  const m = q.id.match(/-(n\d)-/)?.[1] ?? q.set?.match(/^mock-(n\d)/)?.[1] ?? (q.id.match(/^q-m(\d)/) ? `n${q.id[3]}` : undefined);
+  if (m) return m.toUpperCase();
+  return (q.refId && (store.reading.get(q.refId)?.level ?? q.refId.match(/-(n\d)-/)?.[1]?.toUpperCase())) || 'N3';
+}
+
+/** Ghép đề đầy đủ số n cho một cấp: mỗi dạng lấy đủ số câu; bài đọc và đoạn văn ngữ pháp lấy trọn cả bài. */
+function fullMock(level: string, n: number, store: ReturnType<typeof useApp>['store']): Question[] {
+  const all = [...store.questions.values()].filter((q) => levelOfQ(q, store) === level);
+  const out: Question[] = [];
+  for (const [format, count] of BLUEPRINT[level] ?? []) {
+    const grouped = format.startsWith('reading-') || format === 'grammar-passage';
+    const units = new Map<string, Question[]>();
+    for (const q of all.filter((x) => x.format === format)) {
+      const key = grouped && q.refId ? q.refId : q.id;
+      units.set(key, [...(units.get(key) ?? []), q]);
+    }
+    const sorted = [...units.entries()].sort((a, b) => hash(a[0]) - hash(b[0]) || a[0].localeCompare(b[0]));
+    const mine = sorted.filter((_, i) => i % FULL_COUNT === n - 1);
+    const rest = sorted.filter((_, i) => i % FULL_COUNT !== n - 1);
+    let got = 0;
+    for (const [, qs] of [...mine, ...rest]) {
+      if (got >= count) break;
+      out.push(...qs);
+      got += qs.length;
+    }
+  }
+  return out;
+}
+
+function mockSets(store: ReturnType<typeof useApp>['store']) {
   const m = new Map<string, Question[]>();
-  for (const q of questions) if (q.set?.startsWith('mock-')) m.set(q.set, [...(m.get(q.set) ?? []), q]);
+  for (const level of Object.keys(BLUEPRINT))
+    for (let n = 1; n <= FULL_COUNT; n++) {
+      const qs = fullMock(level, n, store);
+      const need = BLUEPRINT[level].reduce((a, [, c]) => a + c, 0);
+      if (qs.length >= need * 0.8) m.set(`full-${level.toLowerCase()}-${n}`, qs);
+    }
+  for (const q of store.questions.values()) if (q.set?.startsWith('mock-')) m.set(q.set, [...(m.get(q.set) ?? []), q]);
   return m;
 }
-const levelOf = (set: string) => (set.match(/mock-(n\d)/)?.[1] ?? 'n3').toUpperCase();
-const setTitle = (set: string) => `Đề thi thử ${levelOf(set)} – số ${set.split('-').pop()}`;
+const levelOf = (set: string) => (set.match(/-(n\d)-/)?.[1] ?? 'n3').toUpperCase();
+const setTitle = (set: string) => `${set.startsWith('full-') ? 'Đề đầy đủ' : 'Đề rút gọn'} ${levelOf(set)} – số ${set.split('-').pop()}`;
 
 export function MockPage({ id }: { id?: string }) {
   const { store } = useApp();
-  const sets = useMemo(() => mockSets(store.questions.values()), [store]);
+  const sets = useMemo(() => mockSets(store), [store]);
   const attempts = useLiveQuery(() => db.attempts.where('kind').equals('mock').toArray(), []);
   if (id && sets.has(id)) return <MockRun set={id} questions={sets.get(id)!} />;
   return (
     <Page title="Thi thử" back="/library">
       <p className="small muted">
-        Đề rút gọn theo đúng thứ tự và dạng câu của đề JLPT. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
+        "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (N3 khoảng 100 câu, N2 khoảng 107 câu), ghép từ kho câu hỏi. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
       </p>
       {!sets.size && <Empty>Chưa có đề thi thử.</Empty>}
       <ul className="list">
@@ -61,9 +126,14 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
   const { store } = useApp();
   const items = useMemo(() => {
     const order = { lang: 0, read: 1, listen: 2 };
-    const skillOrder = { kanji: 0, vocab: 1, grammar: 2, reading: 3, listening: 4 };
     return [...questions]
-      .sort((a, b) => order[sectionOf(a)] - order[sectionOf(b)] || skillOrder[a.skill] - skillOrder[b.skill] || a.id.localeCompare(b.id))
+      .sort(
+        (a, b) =>
+          order[sectionOf(a)] - order[sectionOf(b)] ||
+          fmtIndex(a.format) - fmtIndex(b.format) ||
+          (a.refId ?? '').localeCompare(b.refId ?? '') ||
+          a.id.localeCompare(b.id)
+      )
       .map((q) => {
         const m: Mcq = shuffleOptions(fromQuestion(q));
         const r = (q.skill === 'reading' || q.format === 'grammar-passage') && q.refId ? store.reading.get(q.refId) : undefined;
@@ -104,7 +174,7 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
               ))}
             </tbody>
           </table>
-          <p className="small muted">Câu sai đã vào sổ lỗi sai. Đề rút gọn nên điểm chỉ mang tính tham khảo.</p>
+          <p className="small muted">Câu sai đã vào sổ lỗi sai. Điểm quy đổi theo tỉ lệ câu đúng nên chỉ mang tính tham khảo.</p>
         </div>
       </Page>
     );

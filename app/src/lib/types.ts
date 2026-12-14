@@ -38,6 +38,8 @@ export interface Kanji {
   jlpt: Level;
   strokeSvg: string;
   words: string[];
+  /** Từ cơ bản N5–N4 chứa chữ này (không thuộc kho từ vựng đang học) */
+  basicWords?: { word: string; reading: string; meaningVi: string }[];
   week: number;
   source: string;
   license?: string;

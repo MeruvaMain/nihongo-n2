@@ -53,9 +53,14 @@ for (const lvl of levels) {
 function safeRead(file: string): unknown[] {
   try { return readJson<unknown[]>(p('data/build', file)); } catch { return []; }
 }
+/** Cấp của câu hỏi: id có -n2-/-n3-, rồi đề thi thử (set mock-n2-…, id q-m2…), rồi mục được hỏi; mặc định N3. */
 function levelOfQuestion(q: Question): 'N3' | 'N2' | 'N1' {
+  const fromId = q.id.match(/-(n\d)-/)?.[1];
+  if (fromId) return fromId.toUpperCase() as 'N3' | 'N2' | 'N1';
+  const mock = q.set?.match(/^mock-(n\d)/)?.[1] ?? q.id.match(/^q-m(\d)/)?.[1]?.replace(/^/, 'n');
+  if (mock) return mock.toUpperCase() as 'N3' | 'N2' | 'N1';
   if (q.refId) return levelFromId(q.refId);
-  return levelFromId(q.id.replace(/^q-/, 'q-n3-'));
+  return 'N3';
 }
 
 const d = new Date();

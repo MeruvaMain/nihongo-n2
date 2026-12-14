@@ -17,6 +17,7 @@
    "v-n2-5564",
    "v-n3-5017"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -48,6 +49,7 @@
    "v-n3-6138",
    "v-n3-6310"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -83,6 +85,7 @@
    "v-n3-6776",
    "v-n3-0142"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -106,6 +109,7 @@
    "v-n2-6425",
    "v-n3-5040"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -145,6 +149,18 @@
    "v-n3-5861",
    "v-n3-0065"
   ],
+  "basicWords": [
+   {
+    "word": "結構",
+    "reading": "けっこう",
+    "meaningVi": "khá; được rồi, không cần"
+   },
+   {
+    "word": "結婚",
+    "reading": "けっこん",
+    "meaningVi": "kết hôn"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -168,6 +184,7 @@
    "v-n1-7277",
    "v-n3-6497"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -198,6 +215,7 @@
    "v-n3-6315",
    "v-n3-0185"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -221,6 +239,7 @@
    "v-n2-5804",
    "v-n3-6076"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -251,6 +270,7 @@
    "v-n3-5895",
    "v-n3-0017"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -280,6 +300,7 @@
    "v-n2-0029",
    "v-n3-6285"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -306,6 +327,7 @@
    "v-n3-6714",
    "v-n3-6816"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -344,6 +366,7 @@
    "v-n3-5390",
    "v-n3-5393"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -368,6 +391,7 @@
    "v-n1-5755",
    "v-n3-5566"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -394,6 +418,7 @@
    "v-n3-5716",
    "v-n3-0056"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -415,6 +440,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085e4.svg",
   "words": [],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -440,6 +466,13 @@
   "words": [
    "v-n1-5048",
    "v-n3-5222"
+  ],
+  "basicWords": [
+   {
+    "word": "沢山",
+    "reading": "たくさん",
+    "meaningVi": "nhiều"
+   }
   ],
   "week": 30,
   "source": "kanjidic-en",
@@ -469,6 +502,7 @@
    "v-n3-5801",
    "v-n3-6673"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -491,6 +525,7 @@
    "v-n3-5382",
    "v-n3-5390"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -517,6 +552,7 @@
    "v-n1-6844",
    "v-n2-0030"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -540,6 +576,7 @@
   "words": [
    "v-n2-5091"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -567,6 +604,18 @@
    "v-n1-7063",
    "v-n3-6775"
   ],
+  "basicWords": [
+   {
+    "word": "看護師",
+    "reading": "かんごし",
+    "meaningVi": "y tá"
+   },
+   {
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaningVi": "y tá (nữ)"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -591,6 +640,13 @@
    "v-n2-5945",
    "v-n3-6494"
   ],
+  "basicWords": [
+   {
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaningVi": "triển lãm"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -614,6 +670,7 @@
    "v-n1-5988",
    "v-n3-5158"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -643,6 +700,7 @@
    "v-n3-6676",
    "v-n3-6683"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -671,6 +729,7 @@
    "v-n2-0026",
    "v-n2-6492"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -696,6 +755,7 @@
    "v-n1-6903",
    "v-n2-5657"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -729,6 +789,7 @@
    "v-n3-6341",
    "v-n3-6537"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -754,6 +815,7 @@
    "v-n1-5813",
    "v-n1-7347"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -779,6 +841,7 @@
    "v-n2-5524",
    "v-n3-5374"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -814,6 +877,13 @@
    "v-n3-0122",
    "v-n3-0179"
   ],
+  "basicWords": [
+   {
+    "word": "頑張る",
+    "reading": "がんばる",
+    "meaningVi": "cố gắng"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -835,6 +905,7 @@
    "v-n1-5725",
    "v-n3-5556"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -861,6 +932,7 @@
    "v-n1-6708",
    "v-n3-5163"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -886,6 +958,13 @@
    "v-n3-5086",
    "v-n3-5595"
   ],
+  "basicWords": [
+   {
+    "word": "講義",
+    "reading": "こうぎ",
+    "meaningVi": "bài giảng"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -910,6 +989,7 @@
    "v-n1-6276",
    "v-n3-5355"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -934,6 +1014,7 @@
    "v-n2-0010",
    "v-n3-5521"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -957,6 +1038,7 @@
    "v-n2-5539",
    "v-n3-5181"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -977,6 +1059,7 @@
   "words": [
    "v-n1-5318"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1005,6 +1088,7 @@
    "v-n2-5421",
    "v-n3-6686"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1031,6 +1115,7 @@
    "v-n3-6546",
    "v-n3-6550"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1056,6 +1141,7 @@
    "v-n3-5372",
    "v-n3-5481"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1078,6 +1164,7 @@
   "words": [
    "v-n3-6664"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1105,6 +1192,7 @@
    "v-n3-5352",
    "v-n3-5732"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1123,6 +1211,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04f50.svg",
   "words": [],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1144,6 +1233,7 @@
    "v-n1-5212",
    "v-n3-6024"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1174,6 +1264,7 @@
    "v-n2-5991",
    "v-n3-5229"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1199,6 +1290,7 @@
    "v-n1-7041",
    "v-n3-5639"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1224,6 +1316,13 @@
    "v-n2-5722",
    "v-n3-0116"
   ],
+  "basicWords": [
+   {
+    "word": "製",
+    "reading": "せい",
+    "meaningVi": "sản xuất tại"
+   }
+  ],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1245,6 +1344,7 @@
    "v-n3-6322",
    "v-n3-6769"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1268,6 +1368,7 @@
    "v-n1-5729",
    "v-n2-0018"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1293,6 +1394,7 @@
    "v-n2-6154",
    "v-n3-5372"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1320,6 +1422,7 @@
    "v-n2-5677",
    "v-n3-5175"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1347,6 +1450,7 @@
    "v-n2-0027",
    "v-n3-5213"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1383,6 +1487,7 @@
    "v-n3-6564",
    "v-n3-6679"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1411,6 +1516,7 @@
    "v-n3-6464",
    "v-n3-6745"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1436,6 +1542,7 @@
    "v-n3-5351",
    "v-n3-5716"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1461,6 +1568,7 @@
    "v-n3-6079",
    "v-n3-6084"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1483,6 +1591,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05d0e.svg",
   "words": [],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1503,6 +1612,7 @@
   "words": [
    "v-n3-5556"
   ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1527,6 +1637,13 @@
    "v-n1-5158",
    "v-n2-5639",
    "v-n3-5615"
+  ],
+  "basicWords": [
+   {
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "meaningVi": "giờ học, tiết học"
+   }
   ],
   "week": 31,
   "source": "kanjidic-en",
@@ -1555,6 +1672,7 @@
    "v-n2-5481",
    "v-n2-6373"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1584,6 +1702,7 @@
    "v-n2-6175",
    "v-n3-5431"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1604,6 +1723,7 @@
   "words": [
    "v-n3-5718"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1630,6 +1750,7 @@
    "v-n3-6499",
    "v-n3-6501"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1657,6 +1778,7 @@
    "v-n3-5605",
    "v-n3-6474"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1680,6 +1802,7 @@
    "v-n1-6594",
    "v-n3-6734"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1702,6 +1825,7 @@
    "v-n2-5371",
    "v-n2-5802"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1723,6 +1847,7 @@
    "v-n3-6539",
    "v-n3-6540"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1744,6 +1869,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/090ce.svg",
   "words": [],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1765,6 +1891,7 @@
    "v-n1-5257",
    "v-n1-6523"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1796,6 +1923,7 @@
    "v-n3-5324",
    "v-n3-5325"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1830,6 +1958,7 @@
    "v-n3-5085",
    "v-n3-6919"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1852,6 +1981,7 @@
    "v-n3-5678",
    "v-n3-6921"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1879,6 +2009,7 @@
    "v-n3-6022",
    "v-n3-6104"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1907,6 +2038,7 @@
    "v-n2-5230",
    "v-n3-5478"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -1932,6 +2064,18 @@
    "v-n1-7231",
    "v-n3-5757",
    "v-n3-6071"
+  ],
+  "basicWords": [
+   {
+    "word": "故障",
+    "reading": "こしょう",
+    "meaningVi": "hỏng hóc"
+   },
+   {
+    "word": "事故",
+    "reading": "じこ",
+    "meaningVi": "tai nạn"
+   }
   ],
   "week": 31,
   "source": "kanjidic-en",
@@ -1968,6 +2112,7 @@
    "v-n3-6699",
    "v-n3-6773"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2001,6 +2146,13 @@
    "v-n2-5028",
    "v-n3-6613"
   ],
+  "basicWords": [
+   {
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "meaningVi": "cơm hộp"
+   }
+  ],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2028,6 +2180,7 @@
    "v-n3-6257",
    "v-n3-0097"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2060,6 +2213,7 @@
    "v-n3-6012",
    "v-n3-6867"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2085,6 +2239,7 @@
    "v-n2-6220",
    "v-n3-5733"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2113,6 +2268,13 @@
    "v-n1-5558",
    "v-n2-5398"
   ],
+  "basicWords": [
+   {
+    "word": "厳しい",
+    "reading": "きびしい",
+    "meaningVi": "nghiêm khắc"
+   }
+  ],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2134,6 +2296,7 @@
    "v-n1-6223",
    "v-n3-5300"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2157,6 +2320,7 @@
    "v-n1-7152",
    "v-n1-7153"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2180,6 +2344,7 @@
   "words": [
    "v-n1-6048"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2202,6 +2367,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05841.svg",
   "words": [],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2224,6 +2390,7 @@
   "words": [
    "v-n1-6522"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2261,6 +2428,13 @@
    "v-n3-5893",
    "v-n3-5939"
   ],
+  "basicWords": [
+   {
+    "word": "素晴らしい",
+    "reading": "すばらしい",
+    "meaningVi": "tuyệt vời"
+   }
+  ],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2291,6 +2465,7 @@
    "v-n2-5462",
    "v-n2-6500"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2317,6 +2492,7 @@
    "v-n3-6284",
    "v-n3-6515"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2343,6 +2519,7 @@
    "v-n1-7006",
    "v-n3-5901"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2368,6 +2545,7 @@
    "v-n1-5521",
    "v-n1-5567"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2392,6 +2570,7 @@
    "v-n1-5856",
    "v-n3-0179"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2420,6 +2599,7 @@
    "v-n2-6161",
    "v-n3-0063"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2444,6 +2624,7 @@
    "v-n1-7470",
    "v-n3-6095"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2462,6 +2643,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0662d.svg",
   "words": [],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2487,6 +2669,7 @@
    "v-n1-5432",
    "v-n3-6066"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2507,6 +2690,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06c5f.svg",
   "words": [],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2528,6 +2712,7 @@
    "v-n3-6038",
    "v-n3-6326"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2551,6 +2736,7 @@
   "words": [
    "v-n1-6691"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2583,6 +2769,13 @@
    "v-n2-6374",
    "v-n3-5806"
   ],
+  "basicWords": [
+   {
+    "word": "盛ん",
+    "reading": "さかん",
+    "meaningVi": "thịnh vượng, sôi nổi"
+   }
+  ],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2605,6 +2798,7 @@
    "v-n1-5024",
    "v-n2-5953"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2628,6 +2822,7 @@
    "v-n2-6444",
    "v-n3-6758"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2652,6 +2847,13 @@
    "v-n1-6729",
    "v-n1-7534",
    "v-n2-6201"
+  ],
+  "basicWords": [
+   {
+    "word": "踏む",
+    "reading": "ふむ",
+    "meaningVi": "giẫm"
+   }
   ],
   "week": 31,
   "source": "kanjidic-en",
@@ -2678,6 +2880,18 @@
   "words": [
    "v-n1-5445",
    "v-n1-6792"
+  ],
+  "basicWords": [
+   {
+    "word": "壊す",
+    "reading": "こわす",
+    "meaningVi": "làm hỏng"
+   },
+   {
+    "word": "壊れる",
+    "reading": "こわれる",
+    "meaningVi": "bị hỏng"
+   }
   ],
   "week": 31,
   "source": "kanjidic-en",
@@ -2709,6 +2923,13 @@
    "v-n3-6698",
    "v-n3-6699"
   ],
+  "basicWords": [
+   {
+    "word": "興味",
+    "reading": "きょうみ",
+    "meaningVi": "hứng thú"
+   }
+  ],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2732,6 +2953,7 @@
    "v-n3-5614",
    "v-n3-5972"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2762,6 +2984,7 @@
    "v-n2-5770",
    "v-n3-6723"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2787,6 +3010,13 @@
    "v-n2-5620",
    "v-n3-5105",
    "v-n3-6776"
+  ],
+  "basicWords": [
+   {
+    "word": "故障",
+    "reading": "こしょう",
+    "meaningVi": "hỏng hóc"
+   }
   ],
   "week": 31,
   "source": "kanjidic-en",
@@ -2816,6 +3046,7 @@
    "v-n2-5368",
    "v-n3-6733"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2842,6 +3073,7 @@
    "v-n3-5189",
    "v-n3-5638"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2866,6 +3098,7 @@
    "v-n1-6238",
    "v-n1-6754"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2889,6 +3122,7 @@
    "v-n1-6813",
    "v-n2-5771"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2913,6 +3147,7 @@
    "v-n1-7219",
    "v-n3-5814"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2938,6 +3173,7 @@
    "v-n2-5526",
    "v-n3-0124"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2968,6 +3204,7 @@
    "v-n2-0032",
    "v-n3-6081"
   ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -2988,6 +3225,7 @@
   "words": [
    "v-n3-6143"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3013,6 +3251,7 @@
    "v-n1-6549",
    "v-n2-5746"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3038,6 +3277,7 @@
    "v-n1-7048",
    "v-n3-5871"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3065,6 +3305,7 @@
    "v-n2-5349",
    "v-n2-5351"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3085,6 +3326,7 @@
   "words": [
    "v-n3-5212"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3111,6 +3353,7 @@
    "v-n1-6420",
    "v-n1-7496"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3136,6 +3379,13 @@
    "v-n1-6342",
    "v-n1-6344",
    "v-n2-5826"
+  ],
+  "basicWords": [
+   {
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "meaningVi": "cởi"
+   }
   ],
   "week": 32,
   "source": "kanjidic-en",
@@ -3164,6 +3414,7 @@
    "v-n2-5638",
    "v-n3-5601"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3186,6 +3437,7 @@
    "v-n3-6464",
    "v-n3-6473"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3216,6 +3468,13 @@
    "v-n2-5566",
    "v-n3-0120"
   ],
+  "basicWords": [
+   {
+    "word": "締める",
+    "reading": "しめる",
+    "meaningVi": "thắt (cà vạt, dây)"
+   }
+  ],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3242,6 +3501,7 @@
    "v-n3-5183",
    "v-n3-5607"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3266,6 +3526,7 @@
    "v-n1-6640",
    "v-n2-5551"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3289,6 +3550,18 @@
    "v-n2-6040",
    "v-n2-6225"
   ],
+  "basicWords": [
+   {
+    "word": "冷房",
+    "reading": "れいぼう",
+    "meaningVi": "điều hòa (làm mát)"
+   },
+   {
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaningVi": "lò sưởi"
+   }
+  ],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3307,6 +3580,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/064a4.svg",
   "words": [],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3333,6 +3607,7 @@
    "v-n2-5381",
    "v-n2-5494"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3363,6 +3638,7 @@
    "v-n3-6541",
    "v-n3-6855"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3385,6 +3661,7 @@
   "words": [
    "v-n1-6278"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3414,6 +3691,7 @@
    "v-n3-6685",
    "v-n3-6746"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3440,6 +3718,7 @@
    "v-n3-6437",
    "v-n3-6450"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3460,6 +3739,7 @@
   "words": [
    "v-n1-7443"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3489,6 +3769,7 @@
    "v-n3-0070",
    "v-n3-0237"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3518,6 +3799,13 @@
    "v-n3-5204",
    "v-n3-5210"
   ],
+  "basicWords": [
+   {
+    "word": "為",
+    "reading": "ため",
+    "meaningVi": "vì, để"
+   }
+  ],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3541,6 +3829,7 @@
    "v-n1-7076",
    "v-n1-7078"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3564,6 +3853,7 @@
   "words": [
    "v-n3-6650"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3587,6 +3877,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05948.svg",
   "words": [],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3617,6 +3908,7 @@
    "v-n3-5576",
    "v-n3-6009"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3640,6 +3932,7 @@
    "v-n1-5138",
    "v-n3-6094"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3662,6 +3955,7 @@
   "words": [
    "v-n3-5917"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3687,6 +3981,7 @@
    "v-n1-6421",
    "v-n3-6338"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3716,6 +4011,13 @@
    "v-n1-6566",
    "v-n3-6184"
   ],
+  "basicWords": [
+   {
+    "word": "弾く",
+    "reading": "ひく",
+    "meaningVi": "chơi (đàn)"
+   }
+  ],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3740,6 +4042,7 @@
    "v-n1-6780",
    "v-n3-6777"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3764,6 +4067,7 @@
    "v-n2-5423",
    "v-n3-0161"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3788,6 +4092,7 @@
    "v-n1-5111",
    "v-n1-6073"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3814,6 +4119,7 @@
    "v-n1-7199",
    "v-n3-6541"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3838,6 +4144,7 @@
    "v-n1-5844",
    "v-n1-5847"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3861,6 +4168,7 @@
    "v-n3-5687",
    "v-n3-6053"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3882,6 +4190,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0585a.svg",
   "words": [],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3904,6 +4213,13 @@
   "words": [
    "v-n1-5688",
    "v-n3-5320"
+  ],
+  "basicWords": [
+   {
+    "word": "致す",
+    "reading": "いたす",
+    "meaningVi": "làm (khiêm nhường)"
+   }
   ],
   "week": 32,
   "source": "kanjidic-en",
@@ -3929,6 +4245,7 @@
    "v-n2-6671",
    "v-n3-5664"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3951,6 +4268,7 @@
   "words": [
    "v-n3-6017"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3975,6 +4293,7 @@
    "v-n1-7226",
    "v-n3-5376"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -3998,6 +4317,7 @@
   "words": [
    "v-n2-5700"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4021,6 +4341,7 @@
    "v-n2-5559",
    "v-n2-5795"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4044,6 +4365,7 @@
    "v-n1-5951",
    "v-n2-5440"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4064,6 +4386,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/055aa.svg",
   "words": [],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4087,6 +4410,7 @@
   "words": [
    "v-n1-5299"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4111,6 +4435,13 @@
   "words": [
    "v-n1-5240",
    "v-n2-5404"
+  ],
+  "basicWords": [
+   {
+    "word": "一生懸命",
+    "reading": "いっしょうけんめい",
+    "meaningVi": "chăm chỉ hết sức"
+   }
   ],
   "week": 32,
   "source": "kanjidic-en",
@@ -4138,6 +4469,7 @@
    "v-n2-6286",
    "v-n3-6662"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4161,6 +4493,7 @@
    "v-n2-0016",
    "v-n3-6056"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4185,6 +4518,7 @@
    "v-n1-5898",
    "v-n3-5686"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4207,6 +4541,7 @@
   "words": [
    "v-n3-0089"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4231,6 +4566,7 @@
    "v-n1-5768",
    "v-n1-6547"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4253,6 +4589,7 @@
   "words": [
    "v-n1-6483"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4285,6 +4622,7 @@
    "v-n2-5854",
    "v-n2-5855"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4309,6 +4647,7 @@
    "v-n1-5751",
    "v-n1-6775"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4338,6 +4677,7 @@
    "v-n2-6193",
    "v-n3-5636"
   ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4362,6 +4702,13 @@
    "v-n1-5443",
    "v-n3-5746"
   ],
+  "basicWords": [
+   {
+    "word": "遠慮",
+    "reading": "えんりょ",
+    "meaningVi": "ngại, khách sáo"
+   }
+  ],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4382,6 +4729,7 @@
   "words": [
    "v-n3-6796"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4410,6 +4758,7 @@
    "v-n2-6343",
    "v-n3-6209"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4435,6 +4784,7 @@
    "v-n1-6555",
    "v-n3-6735"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4460,6 +4810,7 @@
   "words": [
    "v-n3-5400"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4489,6 +4840,7 @@
    "v-n1-7059",
    "v-n2-6402"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4517,6 +4869,7 @@
    "v-n3-0110",
    "v-n3-0224"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4538,6 +4891,7 @@
    "v-n2-0014",
    "v-n2-6139"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4567,6 +4921,13 @@
    "v-n3-5819",
    "v-n3-6491"
   ],
+  "basicWords": [
+   {
+    "word": "注射",
+    "reading": "ちゅうしゃ",
+    "meaningVi": "tiêm"
+   }
+  ],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4589,6 +4950,7 @@
    "v-n1-5053",
    "v-n1-5056"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4612,6 +4974,7 @@
    "v-n2-6084",
    "v-n3-6677"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4637,6 +5000,7 @@
    "v-n1-6834",
    "v-n2-5227"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4660,6 +5024,7 @@
   "words": [
    "v-n3-5733"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4683,6 +5048,7 @@
   "words": [
    "v-n3-6463"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4707,6 +5073,7 @@
   "words": [
    "v-n2-5217"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4736,6 +5103,7 @@
    "v-n3-6350",
    "v-n3-6476"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4758,6 +5126,7 @@
    "v-n1-6436",
    "v-n3-5905"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4782,6 +5151,7 @@
    "v-n1-5658",
    "v-n1-6820"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4804,6 +5174,7 @@
   "words": [
    "v-n3-5677"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4826,6 +5197,7 @@
   "words": [
    "v-n1-5693"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4848,6 +5220,7 @@
    "v-n3-6301",
    "v-n3-6303"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4875,6 +5248,7 @@
    "v-n1-5783",
    "v-n3-5579"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4898,6 +5272,7 @@
    "v-n1-6071",
    "v-n3-5117"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4927,6 +5302,7 @@
    "v-n2-5449",
    "v-n2-5627"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4950,6 +5326,7 @@
    "v-n1-7108",
    "v-n3-5358"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4976,6 +5353,7 @@
    "v-n2-5483",
    "v-n3-5488"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -4996,6 +5374,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06d66.svg",
   "words": [],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5016,6 +5395,7 @@
   "words": [
    "v-n3-6603"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5039,6 +5419,7 @@
    "v-n1-6085",
    "v-n3-5927"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5065,6 +5446,7 @@
    "v-n1-6076",
    "v-n1-6966"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5094,6 +5476,7 @@
    "v-n3-5407",
    "v-n3-6387"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5117,6 +5500,7 @@
    "v-n1-6061",
    "v-n1-6062"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5140,6 +5524,7 @@
    "v-n1-5464",
    "v-n3-6732"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5166,6 +5551,7 @@
    "v-n1-7048",
    "v-n3-5821"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5194,6 +5580,7 @@
    "v-n1-6873",
    "v-n1-6874"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5218,6 +5605,7 @@
    "v-n3-5028",
    "v-n3-5309"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5242,6 +5630,7 @@
    "v-n1-6624",
    "v-n3-5075"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5266,6 +5655,7 @@
    "v-n1-6269",
    "v-n2-5481"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5291,6 +5681,7 @@
   "words": [
    "v-n3-5162"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5316,6 +5707,7 @@
    "v-n1-7183",
    "v-n1-7184"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5340,6 +5732,7 @@
    "v-n3-5250",
    "v-n3-6404"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5361,6 +5754,7 @@
    "v-n1-6402",
    "v-n3-5350"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5379,6 +5773,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04fca.svg",
   "words": [],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5404,6 +5799,7 @@
    "v-n3-5635",
    "v-n3-6072"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5429,6 +5825,7 @@
   "words": [
    "v-n3-5080"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5451,6 +5848,7 @@
   "words": [
    "v-n3-5072"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5478,6 +5876,7 @@
    "v-n3-6098",
    "v-n3-6722"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5503,6 +5902,7 @@
    "v-n2-0019",
    "v-n3-6057"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5531,6 +5931,7 @@
    "v-n3-0192",
    "v-n3-0240"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5555,6 +5956,7 @@
   "words": [
    "v-n1-6050"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5579,6 +5981,13 @@
   "words": [
    "v-n2-5505"
   ],
+  "basicWords": [
+   {
+    "word": "撮る",
+    "reading": "とる",
+    "meaningVi": "chụp (ảnh)"
+   }
+  ],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5598,6 +6007,13 @@
   "strokeSvg": "kanjivg/08a95.svg",
   "words": [
    "v-n3-6199"
+  ],
+  "basicWords": [
+   {
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "meaningVi": "sinh nhật"
+   }
   ],
   "week": 33,
   "source": "kanjidic-en",
@@ -5623,6 +6039,7 @@
    "v-n1-6144",
    "v-n2-5665"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5646,6 +6063,7 @@
    "v-n1-5454",
    "v-n2-5259"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5669,6 +6087,13 @@
    "v-n1-5216",
    "v-n1-7529",
    "v-n3-5547"
+  ],
+  "basicWords": [
+   {
+    "word": "謝る",
+    "reading": "あやまる",
+    "meaningVi": "xin lỗi"
+   }
   ],
   "week": 33,
   "source": "kanjidic-en",
@@ -5695,6 +6120,7 @@
    "v-n1-5669",
    "v-n3-6027"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5721,6 +6147,7 @@
    "v-n2-5695",
    "v-n2-5974"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5743,6 +6170,7 @@
   "words": [
    "v-n1-6465"
   ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5763,6 +6191,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058c1.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "壁",
+    "reading": "かべ",
+    "meaningVi": "bức tường"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5788,6 +6223,7 @@
    "v-n1-7317",
    "v-n3-5326"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5814,6 +6250,18 @@
    "v-n2-5263",
    "v-n2-6208",
    "v-n3-5513"
+  ],
+  "basicWords": [
+   {
+    "word": "片仮名",
+    "reading": "かたかな",
+    "meaningVi": "chữ katakana"
+   },
+   {
+    "word": "平仮名",
+    "reading": "ひらがな",
+    "meaningVi": "chữ hiragana"
+   }
   ],
   "week": 34,
   "source": "kanjidic-en",
@@ -5842,6 +6290,7 @@
    "v-n3-5808",
    "v-n3-6672"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5864,6 +6313,7 @@
   "words": [
    "v-n1-6669"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5889,6 +6339,13 @@
   "words": [
    "v-n1-6209"
   ],
+  "basicWords": [
+   {
+    "word": "是非",
+    "reading": "ぜひ",
+    "meaningVi": "nhất định"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5910,6 +6367,7 @@
    "v-n1-5434",
    "v-n1-5436"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5930,6 +6388,7 @@
   "words": [
    "v-n3-5954"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5953,6 +6412,7 @@
   "words": [
    "v-n3-5501"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -5980,6 +6440,18 @@
    "v-n3-5904",
    "v-n3-6249"
   ],
+  "basicWords": [
+   {
+    "word": "訳",
+    "reading": "わけ",
+    "meaningVi": "lý do"
+   },
+   {
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaningVi": "biên dịch"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6004,6 +6476,7 @@
    "v-n3-5057",
    "v-n3-5058"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6027,6 +6500,7 @@
    "v-n1-7081",
    "v-n2-5900"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6051,6 +6525,13 @@
    "v-n2-6156",
    "v-n3-6306"
   ],
+  "basicWords": [
+   {
+    "word": "辞典",
+    "reading": "じてん",
+    "meaningVi": "từ điển"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6072,6 +6553,7 @@
    "v-n1-5400",
    "v-n1-6649"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6101,6 +6583,7 @@
    "v-n1-5994",
    "v-n3-5265"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6123,6 +6606,7 @@
   "words": [
    "v-n1-5644"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6147,6 +6631,18 @@
    "v-n2-5296",
    "v-n2-5297"
   ],
+  "basicWords": [
+   {
+    "word": "看護師",
+    "reading": "かんごし",
+    "meaningVi": "y tá"
+   },
+   {
+    "word": "看護婦",
+    "reading": "かんごふ",
+    "meaningVi": "y tá (nữ)"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6167,6 +6663,7 @@
   "words": [
    "v-n1-6276"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6189,6 +6686,7 @@
   "words": [
    "v-n1-5895"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6209,6 +6707,7 @@
   "words": [
    "v-n1-6695"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6232,6 +6731,7 @@
   "words": [
    "v-n1-6970"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6255,6 +6755,7 @@
    "v-n3-5544",
    "v-n3-6037"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6278,6 +6779,7 @@
    "v-n1-7446",
    "v-n3-5385"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6303,6 +6805,7 @@
    "v-n1-5745",
    "v-n3-5191"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6332,6 +6835,13 @@
    "v-n3-5012",
    "v-n3-6097"
   ],
+  "basicWords": [
+   {
+    "word": "騒ぐ",
+    "reading": "さわぐ",
+    "meaningVi": "làm ồn"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6350,6 +6860,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/095a5.svg",
   "words": [],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6374,6 +6885,7 @@
    "v-n1-5017",
    "v-n1-6038"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6397,6 +6909,7 @@
   "words": [
    "v-n3-6397"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6423,6 +6936,7 @@
    "v-n1-5839",
    "v-n3-5757"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6449,6 +6963,13 @@
    "v-n1-7050",
    "v-n1-7056",
    "v-n3-6748"
+  ],
+  "basicWords": [
+   {
+    "word": "揺れる",
+    "reading": "ゆれる",
+    "meaningVi": "rung, lắc"
+   }
   ],
   "week": 34,
   "source": "kanjidic-en",
@@ -6477,6 +6998,7 @@
    "v-n2-6353",
    "v-n3-5878"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6500,6 +7022,7 @@
    "v-n1-5769",
    "v-n3-5196"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6522,6 +7045,7 @@
   "words": [
    "v-n3-5175"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6543,6 +7067,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/096a3.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "隣",
+    "reading": "となり",
+    "meaningVi": "bên cạnh"
+   }
+  ],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6569,6 +7100,7 @@
    "v-n1-7382",
    "v-n3-5728"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6591,6 +7123,7 @@
    "v-n1-7005",
    "v-n3-6514"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6619,6 +7152,7 @@
    "v-n3-5477",
    "v-n3-5480"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6639,6 +7173,7 @@
   "words": [
    "v-n3-6321"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6662,6 +7197,7 @@
   "words": [
    "v-n3-6299"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6684,6 +7220,7 @@
   "words": [
    "v-n2-5692"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6709,6 +7246,7 @@
   "words": [
    "v-n3-5452"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6734,6 +7272,7 @@
   "words": [
    "v-n3-6680"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6756,6 +7295,7 @@
    "v-n1-6331",
    "v-n2-5827"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6782,6 +7322,7 @@
    "v-n1-5471",
    "v-n2-5093"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6805,6 +7346,7 @@
    "v-n1-6700",
    "v-n3-5728"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6825,6 +7367,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0718a.svg",
   "words": [],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6852,6 +7395,7 @@
    "v-n3-5080",
    "v-n3-0190"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6880,6 +7424,7 @@
    "v-n3-6542",
    "v-n3-6636"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6898,6 +7443,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09686.svg",
   "words": [],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6919,6 +7465,7 @@
    "v-n1-6065",
    "v-n3-0202"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6939,6 +7486,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/066ab.svg",
   "words": [],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6959,6 +7507,7 @@
   "words": [
    "v-n1-6404"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6981,6 +7530,7 @@
   "words": [
    "v-n2-5768"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7004,6 +7554,7 @@
    "v-n1-5732",
    "v-n1-5733"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7024,6 +7575,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0559a.svg",
   "words": [],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7050,6 +7602,7 @@
    "v-n2-6496",
    "v-n3-6717"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7076,6 +7629,7 @@
    "v-n3-5845",
    "v-n3-6542"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7099,6 +7653,7 @@
    "v-n1-5288",
    "v-n1-5686"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7121,6 +7676,7 @@
    "v-n1-7000",
    "v-n2-5492"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7145,6 +7701,7 @@
    "v-n1-6876",
    "v-n1-6877"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7169,6 +7726,7 @@
    "v-n1-5569",
    "v-n1-6631"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7189,6 +7747,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/061c7.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7210,6 +7769,7 @@
    "v-n2-6065",
    "v-n3-6459"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7239,6 +7799,7 @@
    "v-n1-7334",
    "v-n3-5369"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7263,6 +7824,13 @@
    "v-n1-5816",
    "v-n2-5174",
    "v-n3-6021"
+  ],
+  "basicWords": [
+   {
+    "word": "驚く",
+    "reading": "おどろく",
+    "meaningVi": "ngạc nhiên"
+   }
   ],
   "week": 35,
   "source": "kanjidic-en",
@@ -7289,6 +7857,7 @@
    "v-n1-6882",
    "v-n1-6891"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7314,6 +7883,7 @@
   "words": [
    "v-n3-6086"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7336,6 +7906,7 @@
   "words": [
    "v-n2-5745"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7360,6 +7931,13 @@
    "v-n1-5587",
    "v-n1-6654"
   ],
+  "basicWords": [
+   {
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaningVi": "sở thích"
+   }
+  ],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7383,6 +7961,7 @@
   "words": [
    "v-n3-5694"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7408,6 +7987,7 @@
   "words": [
    "v-n3-5134"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7433,6 +8013,7 @@
    "v-n1-6472",
    "v-n1-7373"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7452,6 +8033,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04ed9.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7475,6 +8057,7 @@
   "words": [
    "v-n2-6010"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7499,6 +8082,7 @@
    "v-n1-6390",
    "v-n2-5606"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7523,6 +8107,7 @@
    "v-n2-5643",
    "v-n2-5861"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7548,6 +8133,7 @@
    "v-n1-7230",
    "v-n2-5265"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7572,6 +8158,7 @@
    "v-n1-6129",
    "v-n1-6188"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7596,6 +8183,7 @@
    "v-n1-6654",
    "v-n2-6405"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7621,6 +8209,7 @@
    "v-n1-6268",
    "v-n1-6270"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7641,6 +8230,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/067f3.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7663,6 +8253,13 @@
   "strokeSvg": "kanjivg/0820e.svg",
   "words": [
    "v-n3-5736"
+  ],
+  "basicWords": [
+   {
+    "word": "田舎",
+    "reading": "いなか",
+    "meaningVi": "nông thôn, quê"
+   }
   ],
   "week": 35,
   "source": "kanjidic-en",
@@ -7689,6 +8286,7 @@
   "words": [
    "v-n1-5782"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7710,6 +8308,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08987.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7734,6 +8333,7 @@
    "v-n1-6074",
    "v-n3-5673"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7753,6 +8353,13 @@
   "strokeSvg": "kanjivg/062b5.svg",
   "words": [
    "v-n3-6284"
+  ],
+  "basicWords": [
+   {
+    "word": "大抵",
+    "reading": "たいてい",
+    "meaningVi": "thường thì, phần lớn"
+   }
   ],
   "week": 35,
   "source": "kanjidic-en",
@@ -7780,6 +8387,7 @@
    "v-n1-5836",
    "v-n2-5172"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7802,6 +8410,7 @@
   "words": [
    "v-n2-5532"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7825,6 +8434,7 @@
   "words": [
    "v-n1-5779"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7847,6 +8457,7 @@
   "words": [
    "v-n3-6482"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7868,6 +8479,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08ddd.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7888,6 +8500,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/096c5.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7915,6 +8528,13 @@
    "v-n3-5491",
    "v-n3-6919"
   ],
+  "basicWords": [
+   {
+    "word": "飾る",
+    "reading": "かざる",
+    "meaningVi": "trang trí"
+   }
+  ],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7937,6 +8557,7 @@
   "words": [
    "v-n1-6010"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7960,6 +8581,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07adc.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -7983,6 +8605,7 @@
    "v-n3-5018",
    "v-n3-5035"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8009,6 +8632,7 @@
    "v-n1-7170",
    "v-n1-7171"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8031,6 +8655,7 @@
   "words": [
    "v-n3-6271"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8052,6 +8677,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06f5f.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8077,6 +8703,7 @@
    "v-n1-7207",
    "v-n3-6290"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8097,6 +8724,7 @@
   "words": [
    "v-n3-5847"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8126,6 +8754,18 @@
    "v-n3-5569",
    "v-n3-5625"
   ],
+  "basicWords": [
+   {
+    "word": "嫌",
+    "reading": "いや",
+    "meaningVi": "ghét, không thích"
+   },
+   {
+    "word": "嫌い",
+    "reading": "きらい",
+    "meaningVi": "ghét"
+   }
+  ],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8152,6 +8792,7 @@
   "words": [
    "v-n2-5086"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8179,6 +8820,7 @@
    "v-n2-5531",
    "v-n2-6215"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8197,6 +8839,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/064c1.svg",
   "words": [],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8219,6 +8862,7 @@
   "words": [
    "v-n2-6485"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8244,6 +8888,7 @@
    "v-n3-5016",
    "v-n3-6674"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8271,6 +8916,7 @@
    "v-n1-6572",
    "v-n3-6492"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8300,6 +8946,7 @@
    "v-n3-5874",
    "v-n3-6078"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8322,6 +8969,7 @@
   "words": [
    "v-n2-5312"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8348,6 +8996,7 @@
    "v-n1-6725",
    "v-n3-5645"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8374,6 +9023,7 @@
    "v-n1-5802",
    "v-n1-6584"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8397,6 +9047,7 @@
   "words": [
    "v-n1-5194"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8421,6 +9072,7 @@
    "v-n3-5362",
    "v-n3-6276"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8448,6 +9100,7 @@
    "v-n1-6453",
    "v-n1-6454"
   ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8468,6 +9121,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/050d5.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "僕",
+    "reading": "ぼく",
+    "meaningVi": "tôi (nam)"
+   }
+  ],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8491,6 +9151,7 @@
   "words": [
    "v-n3-5811"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8517,6 +9178,13 @@
    "v-n1-5347",
    "v-n1-5527"
   ],
+  "basicWords": [
+   {
+    "word": "滑る",
+    "reading": "すべる",
+    "meaningVi": "trượt"
+   }
+  ],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8539,6 +9207,7 @@
    "v-n1-5096",
    "v-n1-5107"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8561,6 +9230,7 @@
   "words": [
    "v-n3-6634"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8581,6 +9251,7 @@
   "words": [
    "v-n1-5435"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8605,6 +9276,7 @@
    "v-n3-5902",
    "v-n3-6069"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8627,6 +9299,7 @@
   "words": [
    "v-n1-6500"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8649,6 +9322,13 @@
   "words": [
    "v-n1-5722",
    "v-n1-5730"
+  ],
+  "basicWords": [
+   {
+    "word": "頑張る",
+    "reading": "がんばる",
+    "meaningVi": "cố gắng"
+   }
   ],
   "week": 36,
   "source": "kanjidic-en",
@@ -8675,6 +9355,7 @@
    "v-n1-6763",
    "v-n3-5644"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8697,6 +9378,7 @@
   "words": [
    "v-n1-5200"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8722,6 +9404,7 @@
    "v-n1-7252",
    "v-n2-6281"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8748,6 +9431,7 @@
    "v-n1-6556",
    "v-n1-6557"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8770,6 +9454,7 @@
   "words": [
    "v-n3-6722"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8792,6 +9477,7 @@
   "words": [
    "v-n3-5465"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8816,6 +9502,7 @@
    "v-n1-6431",
    "v-n2-5822"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8836,6 +9523,7 @@
   "words": [
    "v-n1-5943"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8860,6 +9548,7 @@
    "v-n2-5605",
    "v-n2-6344"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8883,6 +9572,7 @@
    "v-n1-5298",
    "v-n3-5497"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8908,6 +9598,7 @@
    "v-n3-5098",
    "v-n3-5316"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8928,6 +9619,7 @@
   "words": [
    "v-n2-5937"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8952,6 +9644,7 @@
    "v-n2-6217",
    "v-n2-6221"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8976,6 +9669,7 @@
    "v-n1-6830",
    "v-n3-6627"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -8999,6 +9693,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07965.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9019,6 +9714,7 @@
   "words": [
    "v-n1-5779"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9039,6 +9735,7 @@
   "words": [
    "v-n1-6390"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9059,6 +9756,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05e1d.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9080,6 +9778,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05506.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9103,6 +9802,7 @@
    "v-n1-6275",
    "v-n1-7151"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9121,6 +9821,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06cf0.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9143,6 +9844,7 @@
   "words": [
    "v-n1-6872"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9163,6 +9865,7 @@
   "words": [
    "v-n2-5714"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9185,6 +9888,7 @@
   "words": [
    "v-n3-6637"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9203,6 +9907,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/083ca.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9227,6 +9932,7 @@
   "words": [
    "v-n2-5562"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9255,6 +9961,7 @@
    "v-n1-5536",
    "v-n3-6869"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9279,6 +9986,7 @@
    "v-n3-5913",
    "v-n3-6164"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9306,6 +10014,7 @@
    "v-n2-6182",
    "v-n2-6254"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9329,6 +10038,7 @@
    "v-n1-7014",
    "v-n2-6385"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9351,6 +10061,7 @@
   "words": [
    "v-n1-6324"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9371,6 +10082,7 @@
   "words": [
    "v-n1-6648"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9397,6 +10109,7 @@
    "v-n1-7011",
    "v-n1-7012"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9419,6 +10132,7 @@
   "words": [
    "v-n2-6423"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9439,6 +10153,7 @@
   "words": [
    "v-n1-6997"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9459,6 +10174,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/082b3.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9483,6 +10199,7 @@
   "words": [
    "v-n1-5108"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9505,6 +10222,7 @@
   "words": [
    "v-n3-5149"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9523,6 +10241,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f70.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9545,6 +10264,7 @@
   "words": [
    "v-n2-5612"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9570,6 +10290,18 @@
    "v-n2-5020",
    "v-n2-6255"
   ],
+  "basicWords": [
+   {
+    "word": "丁度",
+    "reading": "ちょうど",
+    "meaningVi": "vừa đúng"
+   },
+   {
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaningVi": "lịch sự; cẩn thận"
+   }
+  ],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9591,6 +10323,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06052.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9615,6 +10348,7 @@
   "words": [
    "v-n3-6815"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9638,6 +10372,7 @@
    "v-n1-6809",
    "v-n3-0144"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9656,6 +10391,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0502b.svg",
   "words": [],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9678,6 +10414,7 @@
   "words": [
    "v-n1-6439"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9698,6 +10435,7 @@
   "words": [
    "v-n3-5560"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9725,6 +10463,7 @@
    "v-n1-6239",
    "v-n2-6698"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9745,6 +10484,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/068a8.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9765,6 +10505,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04ec1.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9787,6 +10528,7 @@
   "words": [
    "v-n3-5762"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9809,6 +10551,7 @@
   "words": [
    "v-n1-5174"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9836,6 +10579,7 @@
    "v-n1-7353",
    "v-n2-5216"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9858,6 +10602,7 @@
   "words": [
    "v-n3-6065"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9881,6 +10626,7 @@
    "v-n1-6838",
    "v-n3-6462"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9906,6 +10652,7 @@
    "v-n1-6438",
    "v-n3-6188"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9930,6 +10677,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09808.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9952,6 +10700,7 @@
   "words": [
    "v-n1-6777"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9972,6 +10721,7 @@
   "words": [
    "v-n3-6602"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -9995,6 +10745,7 @@
    "v-n1-5821",
    "v-n1-6294"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10017,6 +10768,7 @@
   "words": [
    "v-n3-6761"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10041,6 +10793,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/072ed.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "狭い",
+    "reading": "せまい",
+    "meaningVi": "hẹp, chật"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10061,6 +10820,7 @@
   "words": [
    "v-n3-5128"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10083,6 +10843,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04e80.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10106,6 +10867,7 @@
   "words": [
    "v-n3-5133"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10126,6 +10888,7 @@
   "words": [
    "v-n1-6969"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10146,6 +10909,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07089.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10171,6 +10935,7 @@
    "v-n2-6261",
    "v-n2-6262"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10194,6 +10959,7 @@
    "v-n1-5097",
    "v-n2-5980"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10218,6 +10984,7 @@
    "v-n1-7171",
    "v-n3-6591"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10238,6 +11005,7 @@
   "words": [
    "v-n1-5885"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10263,6 +11031,13 @@
   "words": [
    "v-n3-5742"
   ],
+  "basicWords": [
+   {
+    "word": "先輩",
+    "reading": "せんぱい",
+    "meaningVi": "đàn anh, đàn chị"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10285,6 +11060,7 @@
   "words": [
    "v-n3-5269"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10310,6 +11086,7 @@
   "words": [
    "v-n3-5594"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10332,6 +11109,7 @@
    "v-n3-5063",
    "v-n3-0070"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10352,6 +11130,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09db4.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10375,6 +11154,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08b00.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10404,6 +11184,18 @@
    "v-n3-5436",
    "v-n3-0221"
   ],
+  "basicWords": [
+   {
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "meaningVi": "ấm áp"
+   },
+   {
+    "word": "暖房",
+    "reading": "だんぼう",
+    "meaningVi": "lò sưởi"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10425,6 +11217,7 @@
   "words": [
    "v-n3-6470"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10450,6 +11243,7 @@
    "v-n1-6972",
    "v-n2-6260"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10474,6 +11268,7 @@
   "words": [
    "v-n1-5747"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10500,6 +11295,7 @@
    "v-n1-6696",
    "v-n3-5397"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10520,6 +11316,7 @@
   "words": [
    "v-n1-5141"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10540,6 +11337,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06ce3.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "泣く",
+    "reading": "なく",
+    "meaningVi": "khóc"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10566,6 +11370,7 @@
    "v-n2-6237",
    "v-n3-5542"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10588,6 +11393,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06d44.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10615,6 +11421,7 @@
    "v-n1-6840",
    "v-n1-6843"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10639,6 +11446,13 @@
    "v-n1-7072",
    "v-n3-5603"
   ],
+  "basicWords": [
+   {
+    "word": "暇",
+    "reading": "ひま",
+    "meaningVi": "rảnh rỗi"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10659,6 +11473,7 @@
   "words": [
    "v-n3-6759"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10679,6 +11494,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08c9e.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10705,6 +11521,7 @@
    "v-n2-5690",
    "v-n3-6756"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10728,6 +11545,7 @@
    "v-n1-5189",
    "v-n3-5455"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10753,6 +11571,13 @@
    "v-n2-6117",
    "v-n3-5482"
   ],
+  "basicWords": [
+   {
+    "word": "お陰",
+    "reading": "おかげ",
+    "meaningVi": "nhờ có"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10773,6 +11598,7 @@
   "words": [
    "v-n2-6342"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10795,6 +11621,13 @@
   "strokeSvg": "kanjivg/0968f.svg",
   "words": [
    "v-n2-5680"
+  ],
+  "basicWords": [
+   {
+    "word": "随分",
+    "reading": "ずいぶん",
+    "meaningVi": "khá là, rất"
+   }
   ],
   "week": 37,
   "source": "kanjidic-en",
@@ -10819,6 +11652,7 @@
    "v-n1-5840",
    "v-n1-6997"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10840,6 +11674,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c0b.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "尋ねる",
+    "reading": "たずねる",
+    "meaningVi": "hỏi"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10863,6 +11704,7 @@
   "words": [
    "v-n2-5394"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10883,6 +11725,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04e39.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10906,6 +11749,7 @@
   "words": [
    "v-n1-5429"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10929,6 +11773,7 @@
    "v-n3-5399",
    "v-n3-6045"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10952,6 +11797,7 @@
   "words": [
    "v-n3-6924"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10972,6 +11818,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058cc.svg",
   "words": [],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -10993,6 +11840,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06f2b.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "漫画",
+    "reading": "まんが",
+    "meaningVi": "truyện tranh"
+   }
+  ],
   "week": 37,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11015,6 +11869,13 @@
   "strokeSvg": "kanjivg/07384.svg",
   "words": [
    "v-n1-5883"
+  ],
+  "basicWords": [
+   {
+    "word": "玄関",
+    "reading": "げんかん",
+    "meaningVi": "lối vào nhà, tiền sảnh"
+   }
   ],
   "week": 37,
   "source": "kanjidic-en",
@@ -11039,6 +11900,7 @@
    "v-n1-5393",
    "v-n1-5394"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11062,6 +11924,7 @@
    "v-n1-5167",
    "v-n3-5473"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11082,6 +11945,7 @@
   "words": [
    "v-n1-6836"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11106,6 +11970,7 @@
   "words": [
    "v-n1-5379"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11130,6 +11995,7 @@
    "v-n1-6907",
    "v-n2-5594"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11151,6 +12017,7 @@
    "v-n2-5190",
    "v-n3-5435"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11174,6 +12041,7 @@
   "words": [
    "v-n1-6720"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11200,6 +12068,7 @@
    "v-n1-5544",
    "v-n2-5152"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11223,6 +12092,7 @@
   "words": [
    "v-n3-5830"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11247,6 +12117,7 @@
    "v-n1-5275",
    "v-n3-6241"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11272,6 +12143,7 @@
    "v-n1-7387",
    "v-n3-5666"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11291,6 +12163,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c90.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11309,6 +12182,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0965b.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11333,6 +12207,7 @@
    "v-n2-5092",
    "v-n3-6054"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11355,6 +12230,7 @@
   "words": [
    "v-n1-5139"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11378,6 +12254,7 @@
    "v-n1-5580",
    "v-n1-6524"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11396,6 +12273,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08247.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11422,6 +12300,7 @@
    "v-n1-7100",
    "v-n3-6131"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11448,6 +12327,7 @@
    "v-n2-5885",
    "v-n2-6105"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11471,6 +12351,7 @@
    "v-n1-7133",
    "v-n2-5837"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11494,6 +12375,7 @@
    "v-n1-6407",
    "v-n2-5862"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11512,6 +12394,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062ab.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11532,6 +12415,7 @@
   "words": [
    "v-n1-6807"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11552,6 +12436,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09326.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11570,6 +12455,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/051c6.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11591,6 +12477,13 @@
   "strokeSvg": "kanjivg/06691.svg",
   "words": [
    "v-n3-5857"
+  ],
+  "basicWords": [
+   {
+    "word": "暑い",
+    "reading": "あつい",
+    "meaningVi": "nóng (thời tiết)"
+   }
   ],
   "week": 38,
   "source": "kanjidic-en",
@@ -11616,6 +12509,7 @@
    "v-n1-6089",
    "v-n3-5106"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11640,6 +12534,7 @@
   "words": [
    "v-n1-7202"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11664,6 +12559,7 @@
   "words": [
    "v-n2-5246"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11686,6 +12582,7 @@
   "words": [
    "v-n1-6304"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11707,6 +12604,7 @@
    "v-n1-5677",
    "v-n1-6223"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11727,6 +12625,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/099d2.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11751,6 +12650,7 @@
   "words": [
    "v-n2-5393"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11774,6 +12674,7 @@
   "words": [
    "v-n1-7047"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11799,6 +12700,7 @@
    "v-n2-5935",
    "v-n2-6499"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11825,6 +12727,7 @@
    "v-n3-5656",
    "v-n3-6063"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11845,6 +12748,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08aed.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11871,6 +12775,7 @@
    "v-n1-7195",
    "v-n2-6692"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11891,6 +12796,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08650.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11913,6 +12819,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07ffb.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "翻訳",
+    "reading": "ほんやく",
+    "meaningVi": "biên dịch"
+   }
+  ],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11936,6 +12849,7 @@
   "words": [
    "v-n1-6444"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11958,6 +12872,7 @@
   "words": [
    "v-n1-5385"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -11982,6 +12897,7 @@
    "v-n1-6152",
    "v-n1-6153"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12005,6 +12921,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/080a5.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12028,6 +12945,7 @@
    "v-n1-6097",
    "v-n3-5137"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12046,6 +12964,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07cd6.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "砂糖",
+    "reading": "さとう",
+    "meaningVi": "đường"
+   }
+  ],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12064,6 +12989,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0642d.svg",
   "words": [],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12087,6 +13013,7 @@
    "v-n2-6332",
    "v-n3-6729"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12111,6 +13038,7 @@
    "v-n1-6935",
    "v-n2-6226"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12134,6 +13062,7 @@
   "words": [
    "v-n2-5821"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12154,6 +13083,7 @@
   "words": [
    "v-n1-5792"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12176,6 +13106,7 @@
   "words": [
    "v-n1-5290"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12199,6 +13130,7 @@
    "v-n1-6793",
    "v-n2-5512"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12226,6 +13158,7 @@
    "v-n2-6281",
    "v-n3-6704"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12248,6 +13181,7 @@
   "words": [
    "v-n1-6826"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12273,6 +13207,7 @@
   "words": [
    "v-n2-6238"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12293,6 +13228,7 @@
   "words": [
    "v-n1-6079"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12317,6 +13253,7 @@
   "words": [
    "v-n3-5524"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12339,6 +13276,7 @@
   "words": [
    "v-n1-6336"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12366,6 +13304,7 @@
    "v-n1-7299",
    "v-n2-6013"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12389,6 +13328,7 @@
    "v-n3-5539",
    "v-n3-5549"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12409,6 +13349,7 @@
   "words": [
    "v-n1-5139"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12427,6 +13368,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062d0.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12451,6 +13393,7 @@
    "v-n2-5383",
    "v-n3-0246"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12475,6 +13418,7 @@
    "v-n1-6266",
    "v-n3-6718"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12497,6 +13441,7 @@
   "words": [
    "v-n2-5298"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12523,6 +13468,7 @@
    "v-n2-6015",
    "v-n2-6666"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12547,6 +13493,18 @@
    "v-n2-5403",
    "v-n2-6246"
   ],
+  "basicWords": [
+   {
+    "word": "眼鏡",
+    "reading": "めがね",
+    "meaningVi": "kính mắt"
+   },
+   {
+    "word": "鏡",
+    "reading": "かがみ",
+    "meaningVi": "gương"
+   }
+  ],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12567,6 +13525,7 @@
   "words": [
    "v-n1-6526"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12587,6 +13546,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04e9c.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12612,6 +13572,13 @@
    "v-n1-5749",
    "v-n2-5467"
   ],
+  "basicWords": [
+   {
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "meaningVi": "triển lãm"
+   }
+  ],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12634,6 +13601,7 @@
   "words": [
    "v-n1-5148"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12655,6 +13623,7 @@
   "words": [
    "v-n1-5682"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12675,6 +13644,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/052f2.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12695,6 +13665,13 @@
   "words": [
    "v-n2-5167",
    "v-n3-5251"
+  ],
+  "basicWords": [
+   {
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaningVi": "làm phiền, cản trở"
+   }
   ],
   "week": 39,
   "source": "kanjidic-en",
@@ -12720,6 +13697,7 @@
   "words": [
    "v-n1-6801"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12742,6 +13720,7 @@
   "words": [
    "v-n2-6334"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12760,6 +13739,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07d0b.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12784,6 +13764,7 @@
   "words": [
    "v-n3-5434"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12807,6 +13788,7 @@
    "v-n1-6754",
    "v-n3-6068"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12829,6 +13811,7 @@
   "words": [
    "v-n2-6427"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12853,6 +13836,7 @@
   "words": [
    "v-n2-5794"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12875,6 +13859,7 @@
   "words": [
    "v-n3-6691"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12897,6 +13882,7 @@
   "words": [
    "v-n1-5622"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12923,6 +13909,13 @@
    "v-n1-5855",
    "v-n1-7370"
   ],
+  "basicWords": [
+   {
+    "word": "眼鏡",
+    "reading": "めがね",
+    "meaningVi": "kính mắt"
+   }
+  ],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12943,6 +13936,7 @@
   "words": [
    "v-n1-5953"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12965,6 +13959,7 @@
   "words": [
    "v-n1-5037"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -12989,6 +13984,7 @@
    "v-n2-5869",
    "v-n2-6270"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13011,6 +14007,7 @@
   "words": [
    "v-n3-5416"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13034,6 +14031,7 @@
   "words": [
    "v-n2-5403"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13060,6 +14058,7 @@
    "v-n1-6328",
    "v-n3-6706"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13083,6 +14082,7 @@
   "words": [
    "v-n2-6332"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13105,6 +14105,7 @@
   "words": [
    "v-n2-5222"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13128,6 +14129,7 @@
    "v-n1-5148",
    "v-n1-5987"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13153,6 +14155,13 @@
    "v-n2-5910",
    "v-n3-6277"
   ],
+  "basicWords": [
+   {
+    "word": "釣る",
+    "reading": "つる",
+    "meaningVi": "câu (cá)"
+   }
+  ],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13174,6 +14183,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07c9b.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13197,6 +14207,7 @@
    "v-n1-5600",
    "v-n1-5872"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13221,6 +14232,7 @@
    "v-n1-6262",
    "v-n3-5244"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13245,6 +14257,7 @@
    "v-n1-6363",
    "v-n2-5225"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13267,6 +14280,7 @@
   "words": [
    "v-n3-5420"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13288,6 +14302,7 @@
    "v-n1-6109",
    "v-n1-6110"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13315,6 +14330,7 @@
    "v-n2-6408",
    "v-n2-6409"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13334,6 +14350,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06ecb.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13354,6 +14371,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05e7b.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13380,6 +14398,7 @@
    "v-n3-6402",
    "v-n3-6411"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13400,6 +14419,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/059eb.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13422,6 +14442,7 @@
   "words": [
    "v-n2-5844"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13443,6 +14464,7 @@
   "words": [
    "v-n1-5424"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13465,6 +14487,7 @@
   "words": [
    "v-n1-6589"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13485,6 +14508,7 @@
   "words": [
    "v-n1-6136"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13510,6 +14534,7 @@
   "words": [
    "v-n1-5678"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13537,6 +14562,7 @@
    "v-n1-5978",
    "v-n3-5150"
   ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13555,6 +14581,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0525b.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13575,6 +14602,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/075be.svg",
   "words": [],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13595,6 +14623,7 @@
   "words": [
    "v-n1-6197"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13619,6 +14648,7 @@
    "v-n2-5352",
    "v-n2-5353"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13644,6 +14674,7 @@
    "v-n3-5527",
    "v-n3-6325"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13670,6 +14701,7 @@
    "v-n2-6094",
    "v-n3-5953"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13693,6 +14725,7 @@
    "v-n2-5393",
    "v-n2-5399"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13714,6 +14747,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0540e.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13737,6 +14771,7 @@
   "words": [
    "v-n1-5330"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13759,6 +14794,7 @@
    "v-n1-5427",
    "v-n3-6050"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13780,6 +14816,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0938c.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13803,6 +14840,7 @@
   "words": [
    "v-n3-5171"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13825,6 +14863,7 @@
   "words": [
    "v-n1-6674"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13848,6 +14887,7 @@
   "words": [
    "v-n3-5774"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13868,6 +14908,7 @@
   "words": [
    "v-n3-6764"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13890,6 +14931,18 @@
   "strokeSvg": "kanjivg/068da.svg",
   "words": [
    "v-n2-5989"
+  ],
+  "basicWords": [
+   {
+    "word": "本棚",
+    "reading": "ほんだな",
+    "meaningVi": "giá sách"
+   },
+   {
+    "word": "棚",
+    "reading": "たな",
+    "meaningVi": "kệ, giá"
+   }
   ],
   "week": 40,
   "source": "kanjidic-en",
@@ -13915,6 +14968,7 @@
    "v-n2-6183",
    "v-n3-5214"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13938,6 +14992,7 @@
    "v-n1-5177",
    "v-n1-7131"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13956,6 +15011,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05bb0.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13974,6 +15030,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05eca.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "廊下",
+    "reading": "ろうか",
+    "meaningVi": "hành lang"
+   }
+  ],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -13998,6 +15061,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05bc2.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaningVi": "cô đơn, buồn"
+   }
+  ],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14022,6 +15092,7 @@
    "v-n1-5795",
    "v-n3-6067"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14043,6 +15114,7 @@
    "v-n1-5099",
    "v-n3-5720"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14064,6 +15136,7 @@
    "v-n1-6684",
    "v-n1-6941"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14085,6 +15158,7 @@
    "v-n1-6552",
    "v-n3-5827"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14108,6 +15182,18 @@
    "v-n1-6948",
    "v-n2-5167"
   ],
+  "basicWords": [
+   {
+    "word": "風邪",
+    "reading": "かぜ",
+    "meaningVi": "cảm lạnh"
+   },
+   {
+    "word": "邪魔",
+    "reading": "じゃま",
+    "meaningVi": "làm phiền, cản trở"
+   }
+  ],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14128,6 +15214,7 @@
   "words": [
    "v-n1-5218"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14150,6 +15237,7 @@
   "words": [
    "v-n3-5200"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14172,6 +15260,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/093ae.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14192,6 +15281,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06d1e.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14215,6 +15305,7 @@
    "v-n1-7124",
    "v-n2-5777"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14237,6 +15328,7 @@
   "words": [
    "v-n3-5419"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14262,6 +15354,7 @@
   "words": [
    "v-n1-6374"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14284,6 +15377,7 @@
   "words": [
    "v-n3-6384"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14304,6 +15398,7 @@
   "words": [
    "v-n1-5379"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14330,6 +15425,7 @@
    "v-n1-6797",
    "v-n1-7485"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14355,6 +15451,7 @@
   "words": [
    "v-n1-7032"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14379,6 +15476,7 @@
   "words": [
    "v-n1-6284"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14398,6 +15496,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04ead.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14424,6 +15523,7 @@
    "v-n2-5060",
    "v-n3-0237"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14450,6 +15550,7 @@
    "v-n2-6418",
    "v-n3-5932"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14474,6 +15575,7 @@
    "v-n1-5566",
    "v-n2-5166"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14494,6 +15596,7 @@
   "words": [
    "v-n3-5074"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14512,6 +15615,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04f73.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14537,6 +15641,7 @@
    "v-n1-5507",
    "v-n1-7102"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14557,6 +15662,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/060bc.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14583,6 +15689,7 @@
    "v-n1-5814",
    "v-n1-6675"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14603,6 +15710,7 @@
   "words": [
    "v-n1-5628"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14626,6 +15734,7 @@
    "v-n1-5588",
    "v-n1-6724"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14646,6 +15755,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06851.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14664,6 +15774,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09ac4.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14686,6 +15797,7 @@
   "words": [
    "v-n3-6360"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14707,6 +15819,7 @@
    "v-n2-6271",
    "v-n2-6272"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14729,6 +15842,7 @@
   "words": [
    "v-n1-6785"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14751,6 +15865,7 @@
   "words": [
    "v-n1-6260"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14773,6 +15888,7 @@
   "words": [
    "v-n1-6485"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14796,6 +15912,7 @@
    "v-n2-5104",
    "v-n2-5304"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14821,6 +15938,7 @@
   "words": [
    "v-n1-5681"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14840,6 +15958,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/075ab.svg",
   "words": [],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14858,6 +15977,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07d2f.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14881,6 +16001,7 @@
   "words": [
    "v-n1-5872"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14901,6 +16022,7 @@
   "words": [
    "v-n1-5514"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14923,6 +16045,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07652.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14943,6 +16066,7 @@
   "words": [
    "v-n2-5720"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14963,6 +16087,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/090ed.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -14988,6 +16113,7 @@
    "v-n1-5377",
    "v-n1-7527"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15008,6 +16134,7 @@
   "words": [
    "v-n1-5826"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15032,6 +16159,7 @@
    "v-n2-6072",
    "v-n3-6469"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15054,6 +16182,7 @@
   "words": [
    "v-n2-5136"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15072,6 +16201,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08cd3.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15096,6 +16226,7 @@
   "words": [
    "v-n1-6847"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15118,6 +16249,7 @@
   "words": [
    "v-n1-5926"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15141,6 +16273,7 @@
    "v-n1-7507",
    "v-n3-5519"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15161,6 +16294,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/061be.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15183,6 +16317,7 @@
    "v-n3-6678",
    "v-n3-6679"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15207,6 +16342,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f25.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15227,6 +16363,7 @@
   "words": [
    "v-n1-5114"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15253,6 +16390,7 @@
    "v-n3-6113",
    "v-n3-6818"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15276,6 +16414,7 @@
    "v-n1-5625",
    "v-n1-6481"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15299,6 +16438,7 @@
    "v-n1-6574",
    "v-n3-5864"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15319,6 +16459,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05098.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "傘",
+    "reading": "かさ",
+    "meaningVi": "cái ô"
+   }
+  ],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15337,6 +16484,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09a0e.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15359,6 +16507,13 @@
   "words": [
    "v-n3-5859"
   ],
+  "basicWords": [
+   {
+    "word": "丁寧",
+    "reading": "ていねい",
+    "meaningVi": "lịch sự; cẩn thận"
+   }
+  ],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15379,6 +16534,7 @@
   "words": [
    "v-n2-5604"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15400,6 +16556,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05fcd.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15425,6 +16582,7 @@
    "v-n2-5162",
    "v-n3-6390"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15448,6 +16606,7 @@
   "words": [
    "v-n1-5283"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15468,6 +16627,7 @@
   "words": [
    "v-n3-5969"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15489,6 +16649,13 @@
   "strokeSvg": "kanjivg/0925b.svg",
   "words": [
    "v-n1-5346"
+  ],
+  "basicWords": [
+   {
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "meaningVi": "bút chì"
+   }
   ],
   "week": 41,
   "source": "kanjidic-en",
@@ -15512,6 +16679,7 @@
   "words": [
    "v-n1-6125"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15538,6 +16706,7 @@
    "v-n1-5109",
    "v-n1-7248"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15562,6 +16731,7 @@
   "words": [
    "v-n1-5327"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15586,6 +16756,7 @@
    "v-n1-5209",
    "v-n1-5616"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15610,6 +16781,7 @@
   "words": [
    "v-n3-5286"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15634,6 +16806,7 @@
   "words": [
    "v-n2-6095"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15654,6 +16827,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05320.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15680,6 +16854,7 @@
    "v-n1-6358",
    "v-n2-5676"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15704,6 +16879,7 @@
   "words": [
    "v-n2-5571"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15728,6 +16904,7 @@
    "v-n1-6169",
    "v-n3-5201"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15751,6 +16928,7 @@
    "v-n2-5484",
    "v-n2-6043"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15771,6 +16949,7 @@
   "words": [
    "v-n3-6719"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15794,6 +16973,7 @@
    "v-n3-6380",
    "v-n3-6381"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15815,6 +16995,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05449.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15841,6 +17022,7 @@
    "v-n2-6234",
    "v-n2-6533"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15864,6 +17046,7 @@
   "words": [
    "v-n3-5604"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15884,6 +17067,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05a9b.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15906,6 +17090,7 @@
   "words": [
    "v-n1-5292"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15926,6 +17111,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0606d.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15949,6 +17135,7 @@
   "words": [
    "v-n3-5529"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15972,6 +17159,7 @@
   "words": [
    "v-n3-0231"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -15993,6 +17181,7 @@
   "words": [
    "v-n1-5150"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16014,6 +17203,13 @@
    "v-n2-5177",
    "v-n2-6540"
   ],
+  "basicWords": [
+   {
+    "word": "伯父",
+    "reading": "おじ",
+    "meaningVi": "bác, chú (anh của bố/mẹ)"
+   }
+  ],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16034,6 +17230,7 @@
   "words": [
    "v-n3-5764"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16056,6 +17253,7 @@
   "words": [
    "v-n3-6045"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16080,6 +17278,7 @@
   "words": [
    "v-n3-5626"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16103,6 +17302,7 @@
   "words": [
    "v-n1-6354"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16121,6 +17321,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f0a.svg",
   "words": [],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16141,6 +17342,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05983.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16161,6 +17363,7 @@
   "words": [
    "v-n1-6240"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16181,6 +17384,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09913.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16208,6 +17412,7 @@
    "v-n1-5809",
    "v-n1-5814"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16232,6 +17437,7 @@
    "v-n1-6505",
    "v-n2-5574"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16253,6 +17459,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09e97.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "綺麗",
+    "reading": "きれい",
+    "meaningVi": "đẹp; sạch"
+   }
+  ],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16279,6 +17492,7 @@
    "v-n2-6355",
    "v-n3-5643"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16300,6 +17514,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/060a6.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16325,6 +17540,7 @@
   "words": [
    "v-n1-5421"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16348,6 +17564,7 @@
    "v-n1-6271",
    "v-n2-5558"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16373,6 +17590,7 @@
    "v-n1-5751",
    "v-n2-5737"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16397,6 +17615,7 @@
    "v-n1-6493",
    "v-n1-6776"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16419,6 +17638,7 @@
   "words": [
    "v-n1-6996"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16442,6 +17662,7 @@
    "v-n2-5608",
    "v-n3-6006"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16464,6 +17685,7 @@
   "words": [
    "v-n1-6707"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16484,6 +17706,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08f44.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16506,6 +17729,7 @@
   "words": [
    "v-n3-5011"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16526,6 +17750,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f26.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16546,6 +17771,7 @@
   "words": [
    "v-n1-6391"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16570,6 +17796,7 @@
    "v-n2-5673",
    "v-n3-6157"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16590,6 +17817,7 @@
   "words": [
    "v-n1-5042"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16613,6 +17841,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06442.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16639,6 +17868,7 @@
    "v-n2-6513",
    "v-n3-5249"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16659,6 +17889,7 @@
   "words": [
    "v-n3-0036"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16679,6 +17910,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06843.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16703,6 +17935,7 @@
   "words": [
    "v-n3-6032"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16723,6 +17956,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06731.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16745,6 +17979,7 @@
   "words": [
    "v-n3-6014"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16765,6 +18000,7 @@
   "words": [
    "v-n1-6122"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16789,6 +18025,7 @@
   "words": [
    "v-n1-6406"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16811,6 +18048,7 @@
   "words": [
    "v-n3-6767"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16833,6 +18071,7 @@
   "words": [
    "v-n1-5785"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16857,6 +18096,7 @@
    "v-n2-5272",
    "v-n3-5505"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16879,6 +18119,7 @@
   "words": [
    "v-n2-5803"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16902,6 +18143,7 @@
    "v-n1-6568",
    "v-n3-6484"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16923,6 +18165,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07336.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16947,6 +18190,7 @@
   "words": [
    "v-n2-5250"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16970,6 +18214,7 @@
   "words": [
    "v-n1-5996"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -16992,6 +18237,7 @@
   "words": [
    "v-n1-7055"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17015,6 +18261,7 @@
    "v-n1-5702",
    "v-n2-5560"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17035,6 +18282,7 @@
   "words": [
    "v-n3-6780"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17060,6 +18308,7 @@
    "v-n2-5753",
    "v-n2-5760"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17083,6 +18332,7 @@
   "words": [
    "v-n1-6414"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17103,6 +18353,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/069fd.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17123,6 +18374,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06148.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17147,6 +18399,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04f10.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17170,6 +18423,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06f2c.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "漬ける",
+    "reading": "つける",
+    "meaningVi": "ngâm, muối"
+   }
+  ],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17190,6 +18450,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07cfe.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17208,6 +18469,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058b3.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17228,6 +18490,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0576a.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17248,6 +18511,7 @@
   "words": [
    "v-n2-5471"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17268,6 +18532,7 @@
   "words": [
    "v-n2-5466"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17290,6 +18555,7 @@
   "words": [
    "v-n3-5039"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17310,6 +18576,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07f85.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17333,6 +18600,7 @@
   "words": [
    "v-n1-5610"
   ],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17351,6 +18619,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04ff8.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17369,6 +18638,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05398.svg",
   "words": [],
+  "basicWords": [],
   "week": 42,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17392,6 +18662,7 @@
   "words": [
    "v-n1-6929"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17412,6 +18683,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/091b8.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17433,6 +18705,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f14.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17457,6 +18730,7 @@
   "words": [
    "v-n1-5574"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17480,6 +18754,7 @@
   "words": [
    "v-n2-5654"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17500,6 +18775,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c3c.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17523,6 +18799,7 @@
    "v-n1-6728",
    "v-n2-6506"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17543,6 +18820,7 @@
   "words": [
    "v-n1-5858"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17563,6 +18841,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085ab.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17584,6 +18863,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0731f.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17606,6 +18886,7 @@
   "words": [
    "v-n2-6411"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17624,6 +18905,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06b3e.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17646,6 +18928,7 @@
   "words": [
    "v-n1-5523"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17664,6 +18947,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05075.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17682,6 +18966,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0559d.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17707,6 +18992,7 @@
    "v-n1-5977",
    "v-n1-7034"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17725,6 +19011,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/080ce.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17743,6 +19030,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09175.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17765,6 +19053,7 @@
   "words": [
    "v-n1-6743"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17785,6 +19074,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08c5a.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "豚肉",
+    "reading": "ぶたにく",
+    "meaningVi": "thịt lợn"
+   }
+  ],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17807,6 +19103,7 @@
   "words": [
    "v-n1-5142"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17829,6 +19126,7 @@
   "words": [
    "v-n1-5291"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17847,6 +19145,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0786b.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17865,6 +19164,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08d66.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17886,6 +19186,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07a83.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17908,6 +19209,7 @@
   "words": [
    "v-n3-5283"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17929,6 +19231,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/053c8.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17949,6 +19252,7 @@
   "words": [
    "v-n1-6743"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17971,6 +19275,7 @@
   "words": [
    "v-n1-6804"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -17995,6 +19300,7 @@
    "v-n2-5119",
    "v-n2-5120"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18015,6 +19321,7 @@
   "words": [
    "v-n3-6684"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18037,6 +19344,7 @@
   "words": [
    "v-n1-6732"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18062,6 +19370,7 @@
   "words": [
    "v-n1-5764"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18084,6 +19393,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05fcc.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18109,6 +19419,7 @@
    "v-n1-7463",
    "v-n2-6032"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18129,6 +19440,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05954.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18148,6 +19460,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06597.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18168,6 +19481,7 @@
   "words": [
    "v-n1-6132"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18188,6 +19502,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08096.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18209,6 +19524,7 @@
   "words": [
    "v-n2-6083"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18231,6 +19547,7 @@
   "words": [
    "v-n1-7399"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18257,6 +19574,7 @@
    "v-n1-5607",
    "v-n3-5528"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18280,6 +19598,7 @@
   "words": [
    "v-n3-6047"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18298,6 +19617,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085e9.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18323,6 +19643,7 @@
    "v-n2-5463",
    "v-n2-6677"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18343,6 +19664,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05a92.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18364,6 +19686,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09d8f.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "鶏肉",
+    "reading": "とりにく",
+    "meaningVi": "thịt gà"
+   }
+  ],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18388,6 +19717,7 @@
   "words": [
    "v-n3-6713"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18409,6 +19739,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05631.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18429,6 +19760,7 @@
   "words": [
    "v-n1-5922"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18447,6 +19779,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08fed.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18470,6 +19803,7 @@
   "words": [
    "v-n3-6852"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18492,6 +19826,7 @@
   "words": [
    "v-n3-5273"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18514,6 +19849,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0690e.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18534,6 +19870,13 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07d79.svg",
   "words": [],
+  "basicWords": [
+   {
+    "word": "絹",
+    "reading": "きぬ",
+    "meaningVi": "lụa"
+   }
+  ],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18552,6 +19895,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0966a.svg",
   "words": [],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18572,6 +19916,7 @@
   "words": [
    "v-n1-5635"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18592,6 +19937,7 @@
   "words": [
    "v-n1-5659"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18612,6 +19958,7 @@
   "words": [
    "v-n2-6393"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18634,6 +19981,7 @@
   "words": [
    "v-n1-6595"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18654,6 +20002,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05e06.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18676,6 +20025,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06681.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18698,6 +20048,7 @@
   "words": [
    "v-n2-5386"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18720,6 +20071,7 @@
   "words": [
    "v-n3-6561"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18743,6 +20095,7 @@
   "words": [
    "v-n1-7025"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18763,6 +20116,7 @@
   "words": [
    "v-n1-6497"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18784,6 +20138,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062f3.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18808,6 +20163,7 @@
   "words": [
    "v-n1-6781"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18828,6 +20184,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062d9.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18852,6 +20209,7 @@
   "words": [
    "v-n1-5170"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18870,6 +20228,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c3a.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18890,6 +20249,7 @@
   "words": [
    "v-n2-5962"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18910,6 +20270,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07be4.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18932,6 +20293,7 @@
   "words": [
    "v-n3-5536"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18954,6 +20316,7 @@
    "v-n2-5178",
    "v-n2-6542"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -18978,6 +20341,7 @@
   "words": [
    "v-n1-6980"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19004,6 +20368,7 @@
   "words": [
    "v-n2-6588"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19025,6 +20390,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/053d9.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19047,6 +20413,7 @@
   "words": [
    "v-n3-5172"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19068,6 +20435,7 @@
    "v-n1-5861",
    "v-n1-7398"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19089,6 +20457,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09013.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19113,6 +20482,7 @@
    "v-n1-7147",
    "v-n2-6092"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19135,6 +20505,7 @@
   "words": [
    "v-n1-6151"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19155,6 +20526,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06f06.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19177,6 +20549,7 @@
   "words": [
    "v-n2-6310"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19200,6 +20573,7 @@
   "words": [
    "v-n3-5646"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19223,6 +20597,7 @@
   "words": [
    "v-n3-5926"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19241,6 +20616,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07901.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19261,6 +20637,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c6f.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19279,6 +20656,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/059fb.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19300,6 +20678,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/064ec.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19321,6 +20700,7 @@
   "words": [
    "v-n3-6606"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19343,6 +20723,7 @@
   "words": [
    "v-n2-5354"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19366,6 +20747,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07766.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19384,6 +20766,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09591.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19409,6 +20792,7 @@
   "words": [
    "v-n1-7047"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19428,6 +20812,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/066f9.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19449,6 +20834,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08a60.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19474,6 +20860,7 @@
    "v-n1-5469",
    "v-n2-6124"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19497,6 +20884,7 @@
   "words": [
    "v-n1-6707"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19519,6 +20907,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/092f3.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19537,6 +20926,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062b9.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19556,6 +20946,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c09.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19577,6 +20968,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/096b7.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19597,6 +20989,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0798d.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19617,6 +21010,7 @@
   "words": [
    "v-n1-7094"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19640,6 +21034,7 @@
   "words": [
    "v-n1-5870"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19658,6 +21053,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05e25.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19679,6 +21075,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0901d.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19698,6 +21095,13 @@
   "strokeSvg": "kanjivg/06c7d.svg",
   "words": [
    "v-n1-5780"
+  ],
+  "basicWords": [
+   {
+    "word": "汽車",
+    "reading": "きしゃ",
+    "meaningVi": "tàu hỏa (hơi nước)"
+   }
   ],
   "week": 44,
   "source": "kanjidic-en",
@@ -19719,6 +21123,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0533f.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19741,6 +21146,7 @@
   "words": [
    "v-n1-5525"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19763,6 +21169,7 @@
   "words": [
    "v-n2-5366"
   ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19781,6 +21188,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05be1.svg",
   "words": [],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19801,6 +21209,7 @@
   "words": [
    "v-n1-5227"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19819,6 +21228,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05eb8.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19837,6 +21247,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05751.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19857,6 +21268,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085cd.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19875,6 +21287,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08cca.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19895,6 +21308,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0643e.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19917,6 +21331,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07554.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19938,6 +21353,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05504.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19959,6 +21375,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05b54.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -19982,6 +21399,13 @@
   "words": [
    "v-n2-6215"
   ],
+  "basicWords": [
+   {
+    "word": "お風呂",
+    "reading": "おふろ",
+    "meaningVi": "bồn tắm, tắm"
+   }
+  ],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20000,6 +21424,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062f7.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20022,6 +21447,13 @@
   "words": [
    "v-n1-6066"
   ],
+  "basicWords": [
+   {
+    "word": "お嬢さん",
+    "reading": "おじょうさん",
+    "meaningVi": "con gái (người khác); cô gái"
+   }
+  ],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20043,6 +21475,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06e13.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20063,6 +21496,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07fc1.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20081,6 +21515,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05ec9.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20103,6 +21538,7 @@
   "words": [
    "v-n1-6461"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20126,6 +21562,7 @@
   "words": [
    "v-n2-6143"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20150,6 +21587,7 @@
   "words": [
    "v-n3-5990"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20170,6 +21608,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07aaf.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20191,6 +21630,13 @@
   "strokeSvg": "kanjivg/08912.svg",
   "words": [
    "v-n1-6811"
+  ],
+  "basicWords": [
+   {
+    "word": "褒める",
+    "reading": "ほめる",
+    "meaningVi": "khen"
+   }
   ],
   "week": 45,
   "source": "kanjidic-en",
@@ -20215,6 +21661,7 @@
   "words": [
    "v-n2-6319"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20235,6 +21682,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05347.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20253,6 +21701,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06b89.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20279,6 +21728,7 @@
   "words": [
    "v-n1-6536"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20297,6 +21747,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/052be.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20319,6 +21770,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05815.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20337,6 +21789,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/079df.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20360,6 +21813,7 @@
   "words": [
    "v-n1-5181"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20382,6 +21836,7 @@
   "words": [
    "v-n1-6945"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20404,6 +21859,7 @@
   "words": [
    "v-n1-5970"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20425,6 +21881,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07f77.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20445,6 +21902,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/077ef.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20466,6 +21924,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/067d0.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20486,6 +21945,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/056da.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20508,6 +21968,7 @@
   "words": [
    "v-n2-6033"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20527,6 +21988,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06ccc.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20552,6 +22014,7 @@
   "words": [
    "v-n2-6412"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20574,6 +22037,7 @@
   "words": [
    "v-n3-5439"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20594,6 +22058,7 @@
   "words": [
    "v-n3-5906"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20614,6 +22079,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085fb.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20633,6 +22099,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05ae1.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20653,6 +22120,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05687.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20675,6 +22143,7 @@
   "words": [
    "v-n2-5931"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20693,6 +22162,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/097fb.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20715,6 +22185,7 @@
   "words": [
    "v-n3-5068"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20733,6 +22204,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0785d.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20754,6 +22226,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/052c5.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20772,6 +22245,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/068fa.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20790,6 +22264,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05112.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20813,6 +22288,7 @@
   "words": [
    "v-n1-5829"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20833,6 +22309,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0697c.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20856,6 +22333,7 @@
   "words": [
    "v-n1-6892"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20877,6 +22355,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/085aa.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20895,6 +22374,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08910.svg",
   "words": [],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20919,6 +22399,7 @@
   "words": [
    "v-n1-7490"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20942,6 +22423,7 @@
    "v-n1-6457",
    "v-n2-5585"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20962,6 +22444,7 @@
   "words": [
    "v-n2-5750"
   ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -20987,6 +22470,7 @@
    "v-n2-5931",
    "v-n2-6236"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21012,6 +22496,7 @@
   "words": [
    "v-n2-5908"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21032,6 +22517,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0932c.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21052,6 +22538,7 @@
   "words": [
    "v-n1-6215"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21070,6 +22557,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09010.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21090,6 +22578,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/065a5.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21110,6 +22599,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08a54.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21135,6 +22625,7 @@
    "v-n1-5985",
    "v-n2-5043"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21155,6 +22646,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05bb5.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21176,6 +22668,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05984.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21198,6 +22691,7 @@
   "words": [
    "v-n3-6843"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21220,6 +22714,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08695.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21240,6 +22735,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09812.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21258,6 +22754,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/080a2.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21276,6 +22773,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08b04.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21294,6 +22792,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/055e3.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21317,6 +22816,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0755d.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21335,6 +22835,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06284.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21357,6 +22858,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0723d.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21375,6 +22877,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/060f0.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21395,6 +22898,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/086ee.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21419,6 +22923,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/065fa.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21440,6 +22945,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058f1.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21459,6 +22965,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07460.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21477,6 +22984,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04faf.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21497,6 +23005,7 @@
   "words": [
    "v-n2-5259"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21520,6 +23029,7 @@
   "words": [
    "v-n2-6192"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21542,6 +23052,7 @@
   "words": [
    "v-n2-5824"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21562,6 +23073,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0828b.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21583,6 +23095,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05a46.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21606,6 +23119,7 @@
    "v-n1-7006",
    "v-n2-6020"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21629,6 +23143,7 @@
   "words": [
    "v-n1-5011"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21650,6 +23165,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07e6d.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21672,6 +23188,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04f0e.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21694,6 +23211,7 @@
   "words": [
    "v-n1-6971"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21718,6 +23236,7 @@
   "words": [
    "v-n1-5684"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21745,6 +23264,7 @@
    "v-n1-6374",
    "v-n2-5087"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21763,6 +23283,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07483.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21789,6 +23310,7 @@
    "v-n2-5463",
    "v-n2-6677"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21807,6 +23329,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08b01.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21829,6 +23352,7 @@
    "v-n1-7361",
    "v-n2-5245"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21847,6 +23371,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/065a4.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21870,6 +23395,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0865e.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21891,6 +23417,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058be.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21912,6 +23439,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/091c7.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21930,6 +23458,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07235.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21948,6 +23477,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09075.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21968,6 +23498,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05851.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -21986,6 +23517,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06715.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22004,6 +23536,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/075d8.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22026,6 +23559,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f10.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22047,6 +23581,7 @@
   "words": [
    "v-n1-5222"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22067,6 +23602,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/04e19.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22088,6 +23624,7 @@
   "words": [
    "v-n2-5637"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22108,6 +23645,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/051b6.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22132,6 +23670,7 @@
    "v-n1-7098",
    "v-n1-7181"
   ],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -22150,6 +23689,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0540f.svg",
   "words": [],
+  "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",

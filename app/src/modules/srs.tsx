@@ -209,7 +209,10 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
     reviewed = k.reviewed;
     if (c.type === 'kanji') front = <div className="card-kanji ja">{k.char}</div>;
     else {
-      const w = k.words.map((id) => store.vocab.get(id)).find(Boolean);
+      const b = k.basicWords?.[0];
+      const w =
+        k.words.map((id) => store.vocab.get(id)).find(Boolean) ??
+        (b ? { word: b.word, reading: b.reading, meaningVi: [b.meaningVi] } : undefined);
       front = w ? (
         <div className="card-word ja">
           {[...w.word].map((ch, i) => (

@@ -1,0 +1,367 @@
+# Câu nghe bổ sung để đề thi thử đầy đủ có đủ số câu mỗi dạng (tự soạn, CC BY-SA 4.0).
+- id: q-l-n2-036
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：この資料[しりょう]、明日[あした]の会議[かいぎ]までに目[め]を通[とお]しておいてもらえる？
+  options:
+    - はい、今日中[きょうじゅう]に読[よ]んでおきます
+    - はい、明日[あした]の会議[かいぎ]で配[くば]ります
+    - いいえ、目[め]は悪[わる]くないです
+    - はい、会議室[かいぎしつ]を通[とお]っておきます
+  answer: 0
+  explanationVi: '目を通す = đọc lướt qua. Trả lời: sẽ đọc trong hôm nay.'
+  week: 21
+  source: curated
+  reviewed: false
+- id: q-l-n2-037
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：田中[たなか]さんって、何[なに]をやらせても手際[てぎわ]がいいよね。
+  options:
+    - うん、仕事[しごと]が早[はや]くて正確[せいかく]だよね
+    - うん、手[て]が大[おお]きくて器用[きよう]だよね
+    - うん、何[なに]もやらせないほうがいいね
+    - うん、いつも手[て]を洗[あら]っているよね
+  answer: 0
+  explanationVi: '手際がいい = khéo léo, làm việc nhanh gọn.'
+  week: 21
+  source: curated
+  reviewed: false
+- id: q-l-n2-038
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：あの店[みせ]、安[やす]いだけあって、いつも込[こ]んでるね。
+  options:
+    - そうだね、だから人気[にんき]があるんだろうね
+    - そうだね、安[やす]いのに誰[だれ]も来[こ]ないね
+    - そうだね、高[たか]いから込[こ]んでいるんだね
+    - そうだね、込[こ]んでいないから安[やす]いんだね
+  answer: 0
+  explanationVi: '〜だけあって = đúng là vì… nên. Rẻ nên đông khách.'
+  week: 22
+  source: curated
+  reviewed: false
+- id: q-l-n2-039
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：すみません、さっきの説明[せつめい]、もう一度[いちど]お願[ねが]いできますか。
+  options:
+    - ええ、では最初[さいしょ]からもう一度[いちど]説明[せつめい]しますね
+    - ええ、では説明[せつめい]はもう終[お]わりにしますね
+    - ええ、さっきお願[ねが]いしたばかりですよね
+    - ええ、一度[いちど]だけなら私[わたし]が聞[き]きますよ
+  answer: 0
+  explanationVi: 'Xin giải thích lại → đồng ý giải thích lại từ đầu.'
+  week: 22
+  source: curated
+  reviewed: false
+- id: q-l-n2-040
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：今度[こんど]の企画[きかく]、部長[ぶちょう]に反対[はんたい]されるかと思[おも]いきや、あっさり通[とお]ったよ。
+  options:
+    - それはよかったね。心配[しんぱい]して損[そん]したね
+    - それは残念[ざんねん]だったね。また出[だ]し直[なお]そう
+    - 部長[ぶちょう]、やっぱり反対[はんたい]したんだね
+    - じゃあ、もう一度[いちど]部長[ぶちょう]を説得[せっとく]しないとね
+  answer: 0
+  explanationVi: '〜かと思いきや = tưởng là… ai ngờ. Kế hoạch được duyệt dễ dàng.'
+  week: 23
+  source: curated
+  reviewed: false
+- id: q-l-n2-041
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：山田[やまだ]さん、例[れい]の件[けん]、その後[ご]どうなりました？
+  options:
+    - 先方[せんぽう]から、まだ返事[へんじ]が来[き]ていないんです
+    - その後[ご]は、山田[やまだ]さんに聞[き]いてください
+    - 例[れい]がないので、よくわかりません
+    - はい、その件[けん]は後[あと]でどうにかなります
+  answer: 0
+  explanationVi: 'Hỏi tiến triển việc đã nói → trả lời tình hình (bên kia chưa trả lời).'
+  week: 23
+  source: curated
+  reviewed: false
+- id: q-l-n2-042
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：この荷物[にもつ]、一人[ひとり]で運[はこ]べないこともないけど、ちょっと手伝[てつだ]ってくれる？
+  options:
+    - いいよ。じゃあ、そっち側[がわ]を持[も]つね
+    - そう。じゃあ、一人[ひとり]で運[はこ]んでね
+    - うん、荷物[にもつ]は運[はこ]ばなくてもいいよ
+    - いいよ。じゃあ、手[て]を伝[つた]えておくね
+  answer: 0
+  explanationVi: '〜ないこともない = không phải là không thể; vẫn nhờ giúp → đồng ý khiêng cùng.'
+  week: 24
+  source: curated
+  reviewed: false
+- id: q-l-n2-043
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：課長[かちょう]、明日[あした]の打[う]ち合[あ]わせ、午後[ごご]にずらしていただくわけにはいかないでしょうか。
+  options:
+    - 午後[ごご]か。三時[さんじ]からなら大丈夫[だいじょうぶ]だよ
+    - 午後[ごご]か。じゃあ、午前[ごぜん]にずらそう
+    - いや、打[う]ち合[あ]わせには行[い]かないよ
+    - わけがわからないから、もう一度[いちど]言[い]って
+  answer: 0
+  explanationVi: '〜わけにはいかないでしょうか = có thể … được không (xin phép lịch sự).'
+  week: 24
+  source: curated
+  reviewed: false
+- id: q-l-n2-044
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：あれ、まだ残[のこ]ってたの？もう八時[はちじ]だよ。
+  options:
+    - ええ、この報告書[ほうこくしょ]だけ終[お]わらせたくて
+    - ええ、八時[はちじ]までには来[き]ますよ
+    - いいえ、まだ残[のこ]っていませんでした
+    - ええ、もう全部[ぜんぶ]食[た]べてしまいました
+  answer: 0
+  explanationVi: 'Vẫn còn ở lại công ty à? → giải thích lý do ở lại.'
+  week: 25
+  source: curated
+  reviewed: false
+- id: q-l-n2-045
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：先週[せんしゅう]お貸[か]しした本[ほん]、お役[やく]に立[た]ちましたか。
+  options:
+    - ええ、とても参考[さんこう]になりました
+    - ええ、来週[らいしゅう]お貸[か]ししますね
+    - いいえ、役[やく]に立[た]ててよかったです
+    - ええ、本[ほん]が立[た]っていました
+  answer: 0
+  explanationVi: 'お役に立つ = có ích. Trả lời: rất có ích, tham khảo được nhiều.'
+  week: 25
+  source: curated
+  reviewed: false
+- id: q-l-n2-046
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：新[あたら]しいシステム、使[つか]いにくいったらないよ。
+  options:
+    - そうだね、慣[な]れるまで大変[たいへん]そうだね
+    - そうだね、とても使[つか]いやすいね
+    - そう？使[つか]いにくいことはないんだね
+    - うん、システムを使[つか]ったことはないよ
+  answer: 0
+  explanationVi: '〜ったらない = cực kỳ, hết sức (khó dùng).'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-l-n2-047
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：会議[かいぎ]の資料[しりょう]、念[ねん]のため、もう一部[いちぶ]印刷[いんさつ]しておいてくれる？
+  options:
+    - わかりました。予備[よび]を用意[ようい]しておきます
+    - わかりました。一部[いちぶ]だけ捨[す]てておきます
+    - いいえ、念[ねん]のためなら必要[ひつよう]ありません
+    - わかりました。全部[ぜんぶ]読[よ]んでおきます
+  answer: 0
+  explanationVi: '念のため = để phòng. Chuẩn bị thêm một bản dự phòng.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-l-n3-030
+  skill: listening
+  format: listen-task
+  stem: 男[おとこ]の人[ひと]はこのあとまず何[なに]をしますか。
+  script: |-
+    女：佐藤[さとう]さん、来週[らいしゅう]のお客様[きゃくさま]の会議[かいぎ]、準備[じゅんび]お願[ねが]いできる？
+    男：はい。会議室[かいぎしつ]の予約[よやく]と、資料[しりょう]のコピーですね。
+    女：会議室[かいぎしつ]はもう取[と]ってあるの。それより、お客様[きゃくさま]の人数[にんずう]がまだわからないから、まず先方[せんぽう]にメールで聞[き]いてくれる？コピーは人数[にんずう]がわかってからでいいから。
+    男：わかりました。すぐ連絡[れんらく]します。
+  options:
+    - お客様にメールで人数を聞く
+    - 会議室を予約する
+    - 資料をコピーする
+    - 女の人に資料を見せる
+  answer: 0
+  explanationVi: 'Phòng họp đã đặt; trước hết hỏi số người qua email, copy sau.'
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-031
+  skill: listening
+  format: listen-task
+  stem: 女[おんな]の人[ひと]は何[なに]を買[か]って帰[かえ]りますか。
+  script: |-
+    女：もしもし、今[いま]スーパーにいるんだけど、何[なに]か要[い]るものある？
+    男：あ、牛乳[ぎゅうにゅう]がもうないよ。それと卵[たまご]も。
+    女：卵[たまご]は昨日[きのう]買[か]ったよ。冷蔵庫[れいぞうこ]の下[した]の段[だん]に入[い]ってるはず。
+    男：あ、本当[ほんとう]だ。じゃあ牛乳[ぎゅうにゅう]だけでいいや。あ、パンも明日[あした]の朝[あさ]の分[ぶん]がないな。
+    女：わかった。じゃあ、その二[ふた]つね。
+  options:
+    - 牛乳とパン
+    - 牛乳と卵
+    - 卵とパン
+    - 牛乳と卵とパン
+  answer: 0
+  explanationVi: 'Trứng đã mua hôm qua → chỉ mua sữa và bánh mì.'
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-032
+  skill: listening
+  format: listen-point
+  stem: 男[おとこ]の人[ひと]はどうして遅[おく]れましたか。
+  script: |-
+    女：どうしたの？三十分[さんじゅっぷん]も遅[おく]れて。電車[でんしゃ]が止[と]まってたの？
+    男：ううん、電車[でんしゃ]は大丈夫[だいじょうぶ]だったんだけど。
+    女：じゃあ、寝坊[ねぼう]？
+    男：違[ちが]うよ。駅[えき]に着[つ]いてから、家[いえ]に財布[さいふ]を忘[わす]れたことに気[き]がついて、取[と]りに帰[かえ]ったんだ。
+  options:
+    - 財布を取りに家に帰ったから
+    - 電車が止まっていたから
+    - 朝、寝坊したから
+    - 駅で道に迷ったから
+  answer: 0
+  explanationVi: 'Quên ví ở nhà nên quay về lấy.'
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-033
+  skill: listening
+  format: listen-point
+  stem: 女[おんな]の人[ひと]は、新[あたら]しい部屋[へや]のどこが一番[いちばん]気[き]に入[い]っていますか。
+  script: |-
+    男：引[ひ]っ越[こ]し、終[お]わったんだって？新[あたら]しい部屋[へや]はどう？
+    女：前[まえ]より少[すこ]し狭[せま]いけど、駅[えき]から近[ちか]いし、家賃[やちん]も安[やす]くなったよ。
+    男：へえ、よかったね。
+    女：でも一番[いちばん]うれしいのは、窓[まど]から海[うみ]が見[み]えることかな。朝[あさ]起[お]きて海[うみ]を見[み]ると、気持[きも]ちがいいんだ。
+  options:
+    - 窓から海が見えるところ
+    - 前の部屋より広いところ
+    - 駅から近いところ
+    - 家賃が安くなったところ
+  answer: 0
+  explanationVi: 'Thích nhất là nhìn thấy biển từ cửa sổ.'
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-034
+  skill: listening
+  format: listen-point
+  stem: 男[おとこ]の人[ひと]は、何[なに]が一番[いちばん]大変[たいへん]だと言[い]っていますか。
+  script: |-
+    女：アルバイト、始[はじ]めたんだって？レストランだっけ。
+    男：うん。料理[りょうり]を運[はこ]ぶのは慣[な]れたし、立[た]ちっぱなしもそんなに疲[つか]れないんだ。
+    女：じゃあ、楽[らく]なんだ。
+    男：いや、一番[いちばん]大変[たいへん]なのは、メニューを全部[ぜんぶ]覚[おぼ]えることだよ。百種類[ひゃくしゅるい]以上[いじょう]あるからね。
+  options:
+    - メニューを全部覚えること
+    - 料理を運ぶこと
+    - ずっと立っていること
+    - お客さんと話すこと
+  answer: 0
+  explanationVi: 'Vất vả nhất là phải nhớ toàn bộ thực đơn (hơn 100 món).'
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-035
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：この傘[かさ]、借[か]りてもいい？
+  options:
+    - うん、どうぞ使[つか]って
+    - うん、借[か]りてもいいよ。ありがとう
+    - ううん、貸[か]してもらったよ
+    - うん、傘[かさ]を返[かえ]したよ
+  answer: 0
+  explanationVi: 'Mượn ô được không → được, cứ dùng.'
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-036
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：お先[さき]にどうぞ。
+  options:
+    - すみません、じゃあ、お先[さき]に
+    - いいえ、お先[さき]に失礼[しつれい]しました
+    - はい、どうぞお先[さき]に
+    - どういたしまして
+  answer: 0
+  explanationVi: 'Được nhường đi trước → すみません、じゃあ、お先に.'
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-037
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：顔色[かおいろ]が悪[わる]いけど、大丈夫[だいじょうぶ]？
+  options:
+    - ちょっと熱[ねつ]があるみたいなんです
+    - はい、顔[かお]を洗[あら]ってきました
+    - いいえ、色[いろ]はいいと思[おも]います
+    - はい、大丈夫[だいじょうぶ]じゃないといいですね
+  answer: 0
+  explanationVi: 'Sắc mặt kém → giải thích: hình như bị sốt.'
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-038
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：この書類[しょるい]、どこに出[だ]せばいいですか。
+  options:
+    - 二階[にかい]の受付[うけつけ]に出[だ]してください
+    - はい、出[だ]してもいいですよ
+    - 書類[しょるい]はもう出[で]ました
+    - 明日[あした]までに書[か]いてください
+  answer: 0
+  explanationVi: 'Hỏi nộp ở đâu → chỉ nơi nộp.'
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-039
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：週末[しゅうまつ]、よかったら一緒[いっしょ]に映画[えいが]でもどう？
+  options:
+    - いいね。何[なに]を見[み]ようか
+    - うん、映画[えいが]を見[み]たことがあるよ
+    - いいえ、週末[しゅうまつ]でもいいですよ
+    - うん、一緒[いっしょ]に行[い]ってくれたね
+  answer: 0
+  explanationVi: 'Rủ đi xem phim → nhận lời: xem phim gì nhỉ.'
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-040
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：すみません、ここ、空[あ]いていますか。
+  options:
+    - ええ、どうぞ
+    - ええ、空[あ]けておきました
+    - いいえ、すいていません
+    - ええ、もう座[すわ]りました
+  answer: 0
+  explanationVi: 'Chỗ này trống không? → Vâng, mời ngồi.'
+  week: 10
+  source: curated
+  reviewed: false

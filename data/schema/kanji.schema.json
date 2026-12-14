@@ -14,6 +14,15 @@
     "jlpt": { "$ref": "common.schema.json#/$defs/level" },
     "strokeSvg": { "type": "string" },
     "words": { "type": "array", "items": { "type": "string" } },
+    "basicWords": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["word", "reading", "meaningVi"],
+        "properties": { "word": { "type": "string" }, "reading": { "type": "string" }, "meaningVi": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
     "week": { "$ref": "common.schema.json#/$defs/week" },
     "source": { "type": "string", "minLength": 1 },
     "license": { "type": "string" },
