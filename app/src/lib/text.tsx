@@ -16,11 +16,21 @@ export function parseFurigana(s: string): Seg[] {
   return out;
 }
 
-export const plain = (s: string) => s.replace(/\[[^\]]*\]/g, '');
+export const plain = (s: string) => s.replace(/\[[^\]]*\]/g, '').replace(/<\/?u>/g, '');
 
+/** Đoạn có gạch chân (<u>…</u>, như từ được hỏi trong đề JLPT) và furigana. */
 export function Ja({ text, furigana = true, className = '' }: { text: string; furigana?: boolean; className?: string }) {
+  const parts = text.split(/<u>(.*?)<\/u>/);
   return (
     <span className={`ja ${className}`} lang="ja">
+      {parts.map((p, i) => (i % 2 ? <u key={i}><Furi text={p} furigana={furigana} /></u> : <Furi key={i} text={p} furigana={furigana} />))}
+    </span>
+  );
+}
+
+function Furi({ text, furigana }: { text: string; furigana: boolean }) {
+  return (
+    <>
       {parseFurigana(text).map((s, i) =>
         s.rt && furigana ? (
           <ruby key={i}>
@@ -31,6 +41,6 @@ export function Ja({ text, furigana = true, className = '' }: { text: string; fu
           <Fragment key={i}>{s.t}</Fragment>
         )
       )}
-    </span>
+    </>
   );
 }

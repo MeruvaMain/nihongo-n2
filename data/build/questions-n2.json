@@ -2592,6 +2592,276 @@
   "reviewed": false
  },
  {
+  "id": "q-gp-n2-001",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-028",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "ほど",
+   "より",
+   "だけ",
+   "くらいに"
+  ],
+  "answer": 0,
+  "explanationVi": "Không dễ như đã nghĩ → 思っていたほど簡単ではない.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-002",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-028",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "かといって",
+   "それどころか",
+   "そのうえ",
+   "したがって"
+  ],
+  "answer": 0,
+  "explanationVi": "Tưới nhiều thì thối rễ, nhưng không vì thế mà ít đi được → かといって.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-003",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-028",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "しかし",
+   "そのため",
+   "つまり",
+   "なぜなら"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước: vất vả; sau: chính vì vất vả nên vui → đảo chiều しかし.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-004",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-028",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "うちに",
+   "とたんに",
+   "あげくに",
+   "最中に"
+  ],
+  "answer": 0,
+  "explanationVi": "Trong quá trình quan sát hằng ngày dần hiểu ra → 見ているうちに.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-005",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-028",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "になっている",
+   "にすぎない",
+   "かねない",
+   "にほかならなかった"
+  ],
+  "answer": 0,
+  "explanationVi": "Hiện tại đã trở thành khoảng nghỉ quý nhất → 息抜きになっている.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-006",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-029",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "として",
+   "にとって",
+   "に対して",
+   "について"
+  ],
+  "answer": 0,
+  "explanationVi": "Với tư cách là từ biểu thị... → 言葉として.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-007",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-029",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "言うのではない",
+   "言うにすぎない",
+   "言うに違いない",
+   "言うわけだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Phủ định rồi đưa ý đúng ở câu sau → 〜ことを言うのではない (không phải là...).",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-008",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-029",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "たとえば",
+   "ところが",
+   "それでも",
+   "いわば"
+  ],
+  "answer": 0,
+  "explanationVi": "Đưa ví dụ cụ thể → たとえば.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-009",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-029",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "によって",
+   "にしては",
+   "に反して",
+   "に沿って"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhờ/bởi sự tích lũy những quan tâm nhỏ → 積み重ねによって.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-010",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-029",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "こともある",
+   "ことはない",
+   "ものではない",
+   "わけがない"
+  ],
+  "answer": 0,
+  "explanationVi": "Đôi khi lại gây gánh nặng → こともある.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-011",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-030",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "によっては",
+   "にとっては",
+   "にしては",
+   "にかけては"
+  ],
+  "answer": 0,
+  "explanationVi": "Tùy cách nhìn mà có thể... → 見方によっては.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-012",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-030",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "だろう",
+   "ものか",
+   "まい",
+   "べきだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Suy đoán: chắc nhiều người sẽ nghĩ → 思うだろう.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-013",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-030",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "だけ",
+   "ばかり",
+   "まで",
+   "さえ"
+  ],
+  "answer": 0,
+  "explanationVi": "Chỉ là từ 1 lên 2 vụ thôi → 二件になっただけ.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-014",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-030",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "とでは",
+   "とも",
+   "にしろ",
+   "なら"
+  ],
+  "answer": 0,
+  "explanationVi": "So sánh A và B: AとBとでは〜が異なる.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n2-015",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n2-030",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "身につけたいものだ",
+   "身につけたにすぎない",
+   "身につけかねない",
+   "身につけるわけがない"
+  ],
+  "answer": 0,
+  "explanationVi": "Mong muốn của người viết → 〜たいものだ.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-m2c-01",
   "skill": "reading",
   "format": "reading-short",
@@ -2702,6 +2972,430 @@
   "answer": 0,
   "explanationVi": "Đồ uống trong cốc có nắp thì được; cần thẻ thư viện; ghế có ổ điện ưu tiên người dùng máy tính; rời ghế >30 phút phải mang đồ theo.",
   "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-p1",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n2-2",
+  "refId": "r-n2-040",
+  "stem": "（１）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "ことにしている",
+   "ことになっている",
+   "ことがある",
+   "ことはない"
+  ],
+  "answer": 0,
+  "explanationVi": "Thói quen tự quyết → ことにしている.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-p2",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n2-2",
+  "refId": "r-n2-040",
+  "stem": "（２）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "際",
+   "うちに",
+   "以来",
+   "とたんに"
+  ],
+  "answer": 0,
+  "explanationVi": "Khi (nhân dịp) đi du lịch Tohoku → 旅した際.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-p3",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n2-2",
+  "refId": "r-n2-040",
+  "stem": "（３）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "それがきっかけで",
+   "それにもかかわらず",
+   "それはさておき",
+   "それどころか"
+  ],
+  "answer": 0,
+  "explanationVi": "Chuyện trò là cơ duyên dẫn đến hôm sau được dẫn đi → それがきっかけで.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-p4",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n2-2",
+  "refId": "r-n2-040",
+  "stem": "（４）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "だからこそ",
+   "とはいえ",
+   "にしては",
+   "にかけては"
+  ],
+  "answer": 0,
+  "explanationVi": "Chính vì là sự cố ngoài dự kiến nên mới có cuộc gặp → だからこそ.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-p5",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n2-2",
+  "refId": "r-n2-040",
+  "stem": "（５）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "のではないだろうか",
+   "わけがない",
+   "にすぎない",
+   "ものか"
+  ],
+  "answer": 0,
+  "explanationVi": "Kết luận nhẹ nhàng của người viết → のではないだろうか.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2c2-01",
+  "skill": "reading",
+  "format": "reading-short",
+  "set": "mock-n2-2",
+  "refId": "r-n2-037",
+  "stem": "臨時総会に出席できない居住者がしなければならないことは何か。",
+  "options": [
+   "委任状に記入して、3月7日までに管理事務室のポストに入れる",
+   "工事の費用を管理組合に払う",
+   "3月9日に理事長に電話する",
+   "集会室で委任状を受け取る"
+  ],
+  "answer": 0,
+  "explanationVi": "Không dự được → điền giấy ủy quyền, bỏ vào hộp thư văn phòng quản lý trước 7/3.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2c2-02",
+  "skill": "reading",
+  "format": "reading-medium",
+  "set": "mock-n2-2",
+  "refId": "r-n2-038",
+  "stem": "職人が「道具は、自分の仕事を映す鏡」と言うのはなぜか。",
+  "options": [
+   "道具の傷み方から、自分の仕事の仕方を振り返ることができるから",
+   "道具をきれいにすると顔が映るから",
+   "いい道具を使えばいい作品ができるから",
+   "道具の手入れが作品を生み出すから"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn 3: nhìn dao mòn thế nào để xem lại mình dùng lực sai ở đâu.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2c2-03",
+  "skill": "reading",
+  "format": "reading-medium",
+  "set": "mock-n2-2",
+  "refId": "r-n2-038",
+  "stem": "筆者がこの文章で最も言いたいことは何か。",
+  "options": [
+   "道具を大切にする姿勢が仕事を丁寧にし、人を育てる",
+   "職人はいい道具を買うべきだ",
+   "道具の手入れは疲れていない日にすればよい",
+   "物を作る仕事は特別な仕事だ"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn cuối: thái độ trân trọng dụng cụ làm công việc cẩn thận, dần dần đào tạo nên người thợ.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2c2-04",
+  "skill": "reading",
+  "format": "reading-integrated",
+  "set": "mock-n2-2",
+  "refId": "r-n2-039",
+  "stem": "AとBが共通して認めていることは何か。",
+  "options": [
+   "知識を伝える講義はオンラインでも成り立つこと",
+   "大学の授業はすべてオンラインにすべきこと",
+   "学生同士の議論は必要ないこと",
+   "オンラインでは理解が深まらないこと"
+  ],
+  "answer": 0,
+  "explanationVi": "A: giờ giảng nên đưa lên mạng. B: giảng truyền đạt kiến thức thì online cũng đủ.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2c2-05",
+  "skill": "reading",
+  "format": "reading-integrated",
+  "set": "mock-n2-2",
+  "refId": "r-n2-039",
+  "stem": "Bの意見として最も適当なものはどれか。",
+  "options": [
+   "考える力は教室での議論や質問を通して育つので、オンライン化は一部にとどめるべきだ",
+   "オンライン化を積極的に進めるべきだ",
+   "アルバイトをしている学生を優先すべきだ",
+   "教員はオンラインで質問を受けるべきだ"
+  ],
+  "answer": 0,
+  "explanationVi": "B: năng lực suy nghĩ nảy nở qua thảo luận, hỏi đáp trực tiếp → chỉ nên online một phần.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-031-1",
+  "skill": "reading",
+  "format": "reading-short",
+  "refId": "r-n2-031",
+  "stem": "4月以降、経費精算をする社員がしなければならないことは何か。",
+  "options": [
+   "システムで申請し、領収書の原本を1か月保管する",
+   "紙の申請書と領収書を経理部に提出する",
+   "領収書の原本をシステムに登録する",
+   "説明会に参加してから紙で申請する"
+  ],
+  "answer": 0,
+  "explanationVi": "Từ 1/4 nộp qua hệ thống; ảnh hóa đơn đăng ký lên hệ thống, bản gốc tự giữ 1 tháng.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-032-1",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n2-032",
+  "stem": "「義務に変わってしまった」とあるが、どういうことか。",
+  "options": [
+   "楽しみでしていたことが、しなければならないことになった",
+   "絵を描く仕事が嫌いになり、やめてしまった",
+   "休みの日にも仕事の絵を描くようになった",
+   "絵の描き方を人に教える義務ができた"
+  ],
+  "answer": 0,
+  "explanationVi": "Việc làm vì thích trở thành việc buộc phải làm (hạn chót, yêu cầu khách).",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-032-2",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n2-032",
+  "stem": "筆者の考えに最も近いものはどれか。",
+  "options": [
+   "好きなことを趣味として残しておくのも、賢い生き方だ",
+   "好きなことは絶対に仕事にするべきではない",
+   "好きなことを仕事にすれば、毎日が楽しくなる",
+   "仕事は好きでなくても、収入が多ければよい"
+  ],
+  "answer": 0,
+  "explanationVi": "Không phải xấu, nhưng giữ sở thích làm thú vui cũng là lựa chọn khôn ngoan.",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-033-1",
+  "skill": "reading",
+  "format": "reading-integrated",
+  "refId": "r-n2-033",
+  "stem": "救急車の有料化について、AとBはどのような立場か。",
+  "options": [
+   "Aは一部有料化を検討すべきだと述べ、Bは慎重であるべきだと述べている",
+   "AもBも有料化に賛成している",
+   "AもBも有料化に反対している",
+   "Aは反対し、Bは全面的な有料化を求めている"
+  ],
+  "answer": 0,
+  "explanationVi": "A: nên cân nhắc thu phí một phần (ca nhẹ). B: nên thận trọng.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-033-2",
+  "skill": "reading",
+  "format": "reading-integrated",
+  "refId": "r-n2-033",
+  "stem": "Bが有料化の前にするべきだと述べていることは何か。",
+  "options": [
+   "迷ったときに相談できる電話窓口を広く知らせること",
+   "軽症の人を病院に入れないこと",
+   "タクシー代を安くすること",
+   "救急車の数を増やすこと"
+  ],
+  "answer": 0,
+  "explanationVi": "B: trước hết nên phổ biến đường dây tư vấn khi phân vân có nên gọi xe cấp cứu.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-034-1",
+  "skill": "reading",
+  "format": "reading-thematic",
+  "refId": "r-n2-034",
+  "stem": "筆者によると、「普通」とは多くの場合どのようなものか。",
+  "options": [
+   "自分が慣れ親しんできたやり方にすぎないもの",
+   "社会全体で決められた正しいルール",
+   "時代が変わっても変わらない基準",
+   "多くの人が話し合って決めたこと"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn 2: 'bình thường' phần lớn chỉ là cách làm mình quen thuộc.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-034-2",
+  "skill": "reading",
+  "format": "reading-thematic",
+  "refId": "r-n2-034",
+  "stem": "「普通はこうでしょう」という言葉について、筆者はどう述べているか。",
+  "options": [
+   "言われた人は自分が否定されたように感じることがある",
+   "相手に正しいやり方を教える便利な言葉だ",
+   "悪気がなければ問題にはならない",
+   "共通のルールを作るために必要な言葉だ"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn 3: người nghe có thể cảm thấy bị phủ định, tổn thương dù người nói không có ác ý.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-034-3",
+  "skill": "reading",
+  "format": "reading-thematic",
+  "refId": "r-n2-034",
+  "stem": "筆者が最も言いたいことは何か。",
+  "options": [
+   "自分の「普通」は数ある「普通」の一つにすぎないと自覚することが大切だ",
+   "社会には共通のルールは必要ない",
+   "他人の「普通」に合わせて生きるべきだ",
+   "「普通」という言葉は使ってはいけない"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn cuối: tự nhận thức 'bình thường' của mình chỉ là một trong nhiều cái 'bình thường'.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-035-1",
+  "skill": "reading",
+  "format": "reading-info",
+  "refId": "r-n2-035",
+  "stem": "大人1人が、昼行便の往復を同時に予約した。料金はいくらか。",
+  "options": [
+   "8,100円",
+   "9,000円",
+   "8,000円",
+   "9,900円"
+  ],
+  "answer": 0,
+  "explanationVi": "4.500 × 2 = 9.000; giảm 10% khi đặt khứ hồi → 8.100 yên.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-035-2",
+  "skill": "reading",
+  "format": "reading-info",
+  "refId": "r-n2-035",
+  "stem": "夜行便を予約していた大人が、出発当日の出発前にキャンセルした。いくら戻ってくるか。",
+  "options": [
+   "3,850円",
+   "5,300円",
+   "1,650円",
+   "戻らない"
+  ],
+  "answer": 0,
+  "explanationVi": "Hủy trong ngày trước giờ chạy: phí 30% của 5.500 = 1.650 → được hoàn 3.850 yên.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-036-1",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n2-036",
+  "stem": "雑談の時間を取り入れた会社では、どのような変化があったか。",
+  "options": [
+   "気軽に相談できるようになり、ミスが早く見つかるようになった",
+   "会議の時間が短くなった",
+   "社員が仕事の話をしなくなった",
+   "週末に出勤する社員が増えた"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn 3: hiểu nhau hơn, dễ hỏi ý kiến, phát hiện lỗi sớm, hợp tác liên phòng ban tăng.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-036-2",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n2-036",
+  "stem": "筆者は、雑談をどのようなものだと述べているか。",
+  "options": [
+   "信頼関係を築くための土台",
+   "仕事の効率を下げる原因",
+   "新入社員だけに必要なもの",
+   "会議の時間を延ばすもの"
+  ],
+  "answer": 0,
+  "explanationVi": "雑談は、信頼関係を築くための土台なのである.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n2-036-3",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n2-036",
+  "stem": "筆者の考えに最も近いものはどれか。",
+  "options": [
+   "効率だけを求めず、一見無駄に見えるものの価値も考えるべきだ",
+   "仕事中はできるだけ雑談をしたほうがいい",
+   "雑談は仕事が終わってからするべきだ",
+   "上司は部下のおしゃべりを注意するべきだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn cuối: chỉ theo đuổi hiệu suất mà xem nhẹ kết nối thì tổ chức yếu đi; trong cái tưởng vô ích có điều quan trọng.",
+  "week": 22,
   "source": "curated",
   "reviewed": false
  },

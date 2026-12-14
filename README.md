@@ -23,11 +23,14 @@ npm run icons      # (Windows) sinh lại icon PWA
 | M4 Đọc hiểu | Bài đọc hẹn giờ, "đoán trước, tra sau" (F-31, F-32), giải thích đáp án, một chạm thêm từ vào lịch ôn (F-33) |
 | M5 Nghe | Bài hội thoại soạn sẵn theo 5 dạng đề (課題理解, ポイント理解, 概要理解, 発話表現, 即時応答; N2 thêm 統合理解), đọc bằng Web Speech API với giọng nam/nữ, lời thoại hiện sau khi trả lời; nghe câu ví dụ 0.8x/1x (F-40, F-42) |
 | M6 Thi thử | Đề rút gọn theo cấu trúc JLPT (câu hỏi có `set: mock-…`), bấm giờ, quy đổi điểm 60/phần, so với điểm đỗ; câu trong đề không xuất hiện ở phần luyện tập |
+| Luyện đề | Luyện riêng từng dạng câu JLPT theo cấp độ (漢字読み, 表記, 語形成, 文脈規定, 言い換え, 用法, 文法 3 dạng, 6 dạng đọc, 6 dạng nghe), 10 câu/lượt, ưu tiên câu từng sai; không dùng câu của đề thi thử |
 | M7 Sổ lỗi sai | Câu sai tự vào sổ, theo kỹ năng, có ghi chú (F-60); khối ôn lỗi sai cho tuần 26, 28 (F-61) |
 | M8 Tiến độ | Bảng tuần 8 mục tự đo + đánh dấu tay (F-70), 5 cột mốc (F-71), nhật ký TikTok + giới hạn 28 ngày (F-72), chuỗi ngày "không bỏ quá 2 ngày" (F-73), thống kê (F-74) |
 | M9 Dữ liệu | Xuất/nhập JSON + nhắc sao lưu mỗi tuần (F-80), cập nhật gói dữ liệu giữ lịch sử nhờ khớp id (F-81), nhãn "nháp" + bật/tắt học nháp (F-82) |
 
-Chưa làm (theo lộ trình): nội dung N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử (N3, N2 đã đủ: N2 có 120 mẫu ngữ pháp, 24 bài đọc + 3 bài trong đề, 20 bài nghe, 1 đề thi thử 46 câu), phân tích điểm yếu (v1.0).
+Nội dung soạn sẵn: N3 – 110 mẫu ngữ pháp, 98 câu từ vựng dạng đề, 15 câu ngữ pháp đoạn văn, 22 bài đọc, 29 bài nghe, 2 đề thi thử; N2 – 120 mẫu ngữ pháp, 115 câu từ vựng dạng đề (có 語形成), 15 câu ngữ pháp đoạn văn, 30 bài đọc, 35 bài nghe, 2 đề thi thử.
+
+Chưa làm (theo lộ trình): nội dung N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử, phân tích điểm yếu (v1.0).
 
 ## Dữ liệu
 

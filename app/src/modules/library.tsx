@@ -19,6 +19,7 @@ export function LibraryPage() {
     ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading'],
     ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
     ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
+    ['練', 'Luyện đề', 'từng dạng câu JLPT', '/drill'],
     ['試', 'Thi thử', 'đề JLPT rút gọn', '/mock']
   ];
   return (

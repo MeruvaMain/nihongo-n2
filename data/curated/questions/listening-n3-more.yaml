@@ -1,0 +1,238 @@
+# Bài nghe N3 bổ sung (5 dạng đề N3).
+- id: q-l-n3-016
+  skill: listening
+  format: listen-task
+  stem: 女[おんな]の学生[がくせい]はこのあと何[なに]をしますか。
+  script: |-
+    男：林[はやし]さん、来週[らいしゅう]の発表[はっぴょう]の準備[じゅんび]はどう？
+    女：資料[しりょう]はできたんですが、まだ練習[れんしゅう]していなくて。
+    男：じゃあ、今日[きょう]の午後[ごご]、ゼミ室[しつ]で一度[いちど]やってみたら？僕[ぼく]が聞[き]いてあげるよ。
+    女：ありがとうございます。あ、でも、その前[まえ]に図書館[としょかん]に本[ほん]を返[かえ]さないと。今日[きょう]までなんです。
+    男：そう。じゃあ、それが終[お]わったら来[き]て。
+    女：はい、すぐ戻[もど]ります。
+  options:
+    - 図書館に本を返しに行く
+    - ゼミ室で発表の練習をする
+    - 資料を作り直す
+    - 男の人に資料を見せる
+  answer: 0
+  explanationVi: Trước khi tập thuyết trình phải trả sách cho thư viện (hạn hôm nay) → việc làm ngay là trả sách.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n3-017
+  skill: listening
+  format: listen-task
+  stem: 男[おとこ]の人[ひと]は何[なに]を買[か]っていきますか。
+  script: |-
+    女：もしもし、今日[きょう]のパーティーの飲[の]み物[もの]、買[か]ってきてくれる？
+    男：いいよ。ジュースとお茶[ちゃ]でいい？
+    女：お茶[ちゃ]はたくさんあるから、ジュースだけでいいよ。それから、紙[かみ]コップもお願[ねが]い。
+    男：わかった。お皿[さら]は？
+    女：お皿[さら]は田中[たなか]さんが持[も]ってきてくれるって。
+  options:
+    - ジュースと紙コップ
+    - ジュースとお茶
+    - お茶と紙コップ
+    - ジュースとお皿
+  answer: 0
+  explanationVi: Trà có nhiều rồi; đĩa Tanaka mang → mua nước trái cây và cốc giấy.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n3-018
+  skill: listening
+  format: listen-task
+  stem: 男[おとこ]の人[ひと]はまず何[なに]をしなければなりませんか。
+  script: |-
+    女：すみません、図書館[としょかん]のカードを作[つく]りたいんですが。
+    男：はい。では、この申込書[もうしこみしょ]に名前[なまえ]と住所[じゅうしょ]を書[か]いてください。
+    女：あ、私[わたし]じゃなくて、この人[ひと]が作[つく]りたいんです。
+    男：わかりました。では、まず住所[じゅうしょ]がわかるもの、運転免許証[うんてんめんきょしょう]か保険証[ほけんしょう]を見[み]せていただけますか。それを確認[かくにん]してから、申込書[もうしこみしょ]を書[か]いていただきます。
+  options:
+    - 住所がわかるものを見せる
+    - 申込書に名前を書く
+    - 写真を撮る
+    - カードを受け取る
+  answer: 0
+  explanationVi: Trước hết phải xuất trình giấy tờ có địa chỉ, sau đó mới điền đơn.
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-l-n3-019
+  skill: listening
+  format: listen-point
+  stem: 女[おんな]の人[ひと]はどうして昨日[きのう]のパーティーに行[い]きませんでしたか。
+  script: |-
+    男：昨日[きのう]のパーティー、来[こ]なかったね。かぜでもひいた？
+    女：ううん、元気[げんき]だよ。行[い]くつもりだったんだけど、急[きゅう]に国[くに]から母[はは]が電話[でんわ]してきてね。
+    男：何[なに]かあったの？
+    女：ううん、ただ話[はな]したかったみたい。でも、久[ひさ]しぶりだったから、二時間[にじかん]も話[はな]しちゃって、気[き]がついたらもう遅[おそ]かったの。
+  options:
+    - 母親と長い時間電話で話していたから
+    - かぜをひいたから
+    - 国に帰っていたから
+    - パーティーの場所がわからなかったから
+  answer: 0
+  explanationVi: Mẹ gọi điện, nói chuyện 2 tiếng, nhận ra thì đã muộn.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n3-020
+  skill: listening
+  format: listen-point
+  stem: 男[おとこ]の人[ひと]は新[あたら]しい部屋[へや]のどこが一番[いちばん]気[き]に入[い]っていますか。
+  script: |-
+    女：引[ひ]っ越[こ]したんだって？新[あたら]しい部屋[へや]、どう？
+    男：駅[えき]からちょっと遠[とお]くなったけど、広[ひろ]くて快適[かいてき]だよ。
+    女：へえ、いいね。
+    男：でも、一番[いちばん]いいのは窓[まど]からの景色[けしき]なんだ。毎朝[まいあさ]、遠[とお]くに山[やま]が見[み]えて、気持[きも]ちがいいんだよ。
+  options:
+    - 窓からの景色
+    - 部屋の広さ
+    - 駅に近いこと
+    - 家賃の安さ
+  answer: 0
+  explanationVi: 一番いいのは窓からの景色.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n3-021
+  skill: listening
+  format: listen-gist
+  stem: 男[おとこ]の人[ひと]は何[なに]について話[はな]していますか。
+  script: 男：皆[みな]さん、毎日[まいにち]水[みず]をどのくらい飲[の]んでいますか。人[ひと]の体[からだ]の半分[はんぶん]以上[いじょう]は水[みず]でできています。のどが渇[かわ]いたと感[かん]じたときには、もう体[からだ]の水[みず]が足[た]りなくなっていると言[い]われています。ですから、のどが渇[かわ]く前[まえ]に、少[すこ]しずつ水[みず]を飲[の]むことが大切[たいせつ]です。特[とく]に、寝[ね]る前[まえ]と起[お]きたあとに一杯[いっぱい]ずつ飲[の]む習慣[しゅうかん]をつけるといいでしょう。
+  options:
+    - 水の上手な飲み方
+    - 体が水でできている理由
+    - よく眠るための方法
+    - のどが渇く病気
+  answer: 0
+  explanationVi: 'Nói về cách uống nước: uống từng chút trước khi khát, nhất là trước khi ngủ và sau khi dậy.'
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-l-n3-022
+  skill: listening
+  format: listen-gist
+  stem: 女[おんな]の人[ひと]は、この町[まち]についてどう思[おも]っていますか。
+  script: |-
+    男：この町[まち]に住[す]んでもう五年[ごねん]だよね。どう？
+    女：うーん、最初[さいしょ]は店[みせ]が少[すく]なくて不便[ふべん]だと思[おも]ったけど、今[いま]は気[き]に入[い]ってるよ。
+    男：どんなところが？
+    女：近所[きんじょ]の人[ひと]がみんな親切[しんせつ]で、困[こま]ったときに助[たす]けてくれるの。買[か]い物[もの]はちょっと大変[たいへん]だけど、それより人[ひと]が温[あたた]かいほうが大事[だいじ]だなって。
+  options:
+    - 少し不便だが、人が親切なので気に入っている
+    - 不便なので引っ越したい
+    - 店が多くて便利だ
+    - 近所の人が冷たい
+  answer: 0
+  explanationVi: Bất tiện chuyện mua sắm nhưng người tốt bụng nên thích.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-l-n3-023
+  skill: listening
+  format: listen-say
+  stem: 友達[ともだち]が重[おも]そうな荷物[にもつ]を持[も]っています。何[なん]と言[い]いますか。
+  script: 友達[ともだち]が重[おも]そうな荷物[にもつ]を持[も]っています。何[なん]と言[い]いますか。
+  options:
+    - 一つ持とうか
+    - 一つ持ってくれる？
+    - 一つ持ってあげてください
+    - 一つ持たせようか
+  answer: 0
+  explanationVi: Đề nghị giúp → Vようか (一つ持とうか).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n3-024
+  skill: listening
+  format: listen-say
+  stem: 会議[かいぎ]に遅[おく]れて部屋[へや]に入[はい]ります。何[なん]と言[い]いますか。
+  script: 会議[かいぎ]に遅[おく]れて部屋[へや]に入[はい]ります。何[なん]と言[い]いますか。
+  options:
+    - 遅くなって申し訳ありません
+    - お先に失礼します
+    - お待たせしてもいいですか
+    - 遅れてくださいませんか
+  answer: 0
+  explanationVi: Xin lỗi vì đến muộn → 遅くなって申し訳ありません.
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-l-n3-025
+  skill: listening
+  format: listen-say
+  stem: 先生[せんせい]の部屋[へや]に入[はい]りたいです。ドアをノックして何[なん]と言[い]いますか。
+  script: 先生[せんせい]の部屋[へや]に入[はい]りたいです。ドアをノックして何[なん]と言[い]いますか。
+  options:
+    - 失礼します
+    - お疲れさまでした
+    - いらっしゃいませ
+    - お元気で
+  answer: 0
+  explanationVi: Vào phòng giáo viên → 失礼します.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-l-n3-026
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：この傘[かさ]、お借[か]りしてもいいですか。
+  options:
+    - ええ、どうぞ使ってください
+    - いいえ、借りてもいいです
+    - はい、お貸ししてください
+    - ええ、借りましょう
+  answer: 0
+  explanationVi: Được hỏi mượn ô → ええ、どうぞ使ってください.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n3-027
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：あれ、今日[きょう]は早[はや]いですね。
+  options:
+    - ええ、仕事が早く終わったので
+    - はい、早くしてください
+    - いいえ、早いですよ
+    - じゃ、早く行きましょう
+  answer: 0
+  explanationVi: Được nhận xét về sớm → giải thích lý do.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n3-028
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：田中[たなか]さん、そのかばん、すてきですね。
+  options:
+    - ありがとうございます。誕生日にもらったんです
+    - はい、すてきにしてください
+    - いいえ、すてきではありません
+    - じゃあ、買ってあげます
+  answer: 0
+  explanationVi: Đáp lời khen → cảm ơn + chuyện nhỏ.
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-l-n3-029
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：すみません、ちょっと手伝[てつだ]ってもらえませんか。
+  options:
+    - いいですよ。何をすればいいですか
+    - はい、手伝ってください
+    - いいえ、手伝いません
+    - ええ、手伝ってもらいます
+  answer: 0
+  explanationVi: Được nhờ giúp → いいですよ、何をすれば？
+  week: 6
+  source: curated
+  reviewed: false

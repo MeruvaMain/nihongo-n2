@@ -8,6 +8,7 @@ import { useSettings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, LibraryPage, SearchPage, VocabDetail, VocabList } from './modules/library';
 import { MistakesPage } from './modules/mistakes';
+import { DrillPage } from './modules/drill';
 import { MockPage } from './modules/mock';
 import { ProgressPage } from './modules/progress';
 import { ReadingList, ReadingPage } from './modules/reading';
@@ -62,6 +63,8 @@ function Route({ path }: { path: string }) {
       return b ? <ReadingPage id={b} /> : <ReadingList />;
     case 'mistakes':
       return <MistakesPage />;
+    case 'drill':
+      return <DrillPage />;
     case 'mock':
       return <MockPage id={b} />;
     case 'search':

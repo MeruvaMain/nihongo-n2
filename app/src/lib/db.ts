@@ -32,7 +32,7 @@ export interface MistakeRow {
 }
 export interface AttemptRow {
   id?: number;
-  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock';
+  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock' | 'drill';
   refId?: string;
   date: string;
   ts: number;

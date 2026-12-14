@@ -4,9 +4,11 @@ import type { Example, Skill } from '../lib/types';
 
 /** Câu hỏi thuộc đề thi thử: không đưa vào phần luyện tập để đề không bị lộ. */
 export const isMockQ = (q: { set?: string }) => !!q.set?.startsWith('mock-');
-/** Bài đọc chỉ dùng trong đề thi thử. */
+/** Bài đọc không hiện trong danh sách Đọc hiểu: bài chỉ dùng trong đề thi thử và đoạn văn của câu ngữ pháp đoạn văn. */
 export function mockReadingIds(store: AppCtx['store']) {
-  return new Set([...store.questions.values()].filter((q) => isMockQ(q) && q.skill === 'reading' && q.refId).map((q) => q.refId!));
+  return new Set(
+    [...store.questions.values()].filter((q) => q.refId && ((isMockQ(q) && q.skill === 'reading') || q.format === 'grammar-passage')).map((q) => q.refId!)
+  );
 }
 
 /** Nội dung của tuần (đã lọc nháp). Nếu tuần chưa có dữ liệu thì dùng mọi mục tới tuần hiện tại. */
@@ -52,7 +54,15 @@ export function mixedQuiz(ctx: AppCtx, n: number, introducedIds?: Set<string>): 
 }
 
 export function fileQuestions(ctx: AppCtx, filter: (q: import('../lib/types').Question) => boolean): Mcq[] {
-  return [...ctx.store.questions.values()].filter((q) => ctx.usable(q) && filter(q)).map((q) => shuffleOptions(fromQuestion(q)));
+  return [...ctx.store.questions.values()]
+    .filter((q) => ctx.usable(q) && filter(q))
+    .map((q) => {
+      const m = shuffleOptions(fromQuestion(q));
+      // Câu đọc hiểu / ngữ pháp đoạn văn làm ngoài trang bài đọc: kèm đoạn văn
+      const r = (q.skill === 'reading' || q.format === 'grammar-passage') && q.refId ? ctx.store.reading.get(q.refId) : undefined;
+      if (r) m.passage = { title: r.title, body: r.body };
+      return m;
+    });
 }
 
 /** Câu ví dụ để luyện nghe: từ vựng + ngữ pháp tới tuần hiện tại. */

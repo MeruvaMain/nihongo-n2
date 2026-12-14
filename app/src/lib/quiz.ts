@@ -41,6 +41,19 @@ export const LISTEN_FORMATS: Record<string, string> = {
   'listen-integrated': 'Hiểu tổng hợp (統合理解): nghe đoạn dài nhiều thông tin rồi so sánh, chọn'
 };
 
+/** Dòng hướng dẫn cho các dạng câu từ vựng / ngữ pháp theo đề JLPT. */
+export const EXAM_FORMATS: Record<string, string> = {
+  'kanji-reading': 'Đọc Kanji (漢字読み): chọn cách đọc của từ trong ｛ ｝',
+  'kanji-write': 'Viết Kanji (表記): chọn chữ Hán đúng cho từ trong ｛ ｝',
+  'word-formation': 'Cấu tạo từ (語形成): chọn tiền tố / hậu tố điền vào （　）',
+  context: 'Điền từ theo ngữ cảnh (文脈規定): chọn từ hợp nhất cho （　）',
+  paraphrase: 'Từ đồng nghĩa (言い換え類義): chọn câu có nghĩa gần nhất',
+  usage: 'Cách dùng từ (用法): chọn câu dùng từ đúng nhất',
+  'grammar-select': 'Chọn ngữ pháp đúng (文法形式の判断)',
+  'grammar-order': 'Chọn từ đặt vào ô ★',
+  'grammar-passage': 'Ngữ pháp đoạn văn (文章の文法): chọn từ điền vào ô trống của bài'
+};
+
 export const fromQuestion = (q: Question): Mcq => ({
   id: q.id,
   skill: q.skill,
@@ -48,7 +61,7 @@ export const fromQuestion = (q: Question): Mcq => ({
   stem: q.stem,
   audio: q.script,
   transcript: q.script,
-  prompt: q.format === 'grammar-order' ? 'Chọn từ đặt vào ô ★' : LISTEN_FORMATS[q.format],
+  prompt: LISTEN_FORMATS[q.format] ?? EXAM_FORMATS[q.format],
   options: q.options,
   answer: q.answer,
   explanationVi: q.explanationVi,

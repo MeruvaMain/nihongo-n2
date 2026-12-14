@@ -1584,6 +1584,276 @@
   "reviewed": false
  },
  {
+  "id": "q-gp-n3-001",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-019",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "売りに来る",
+   "売りに行く",
+   "買いに来る",
+   "売ってもらう"
+  ],
+  "answer": 0,
+  "explanationVi": "Nông dân mang rau đến bán (từ phía người viết là 'đến') → 売りに来る.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-002",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-019",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "より",
+   "ほど",
+   "ぐらい",
+   "だけ"
+  ],
+  "answer": 0,
+  "explanationVi": "So sánh: AよりずっとB → スーパーで買うよりずっと安い.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-003",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-019",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "でも",
+   "だから",
+   "それに",
+   "つまり"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước: lo lắng; sau: các bà vẫn vui vẻ lắng nghe → tương phản でも.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-004",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-019",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "くれた",
+   "あげた",
+   "もらった",
+   "やった"
+  ],
+  "answer": 0,
+  "explanationVi": "Người khác làm cho mình → 教えてくれた.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-005",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-019",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "ところ",
+   "もの",
+   "こと",
+   "わけ"
+  ],
+  "answer": 0,
+  "explanationVi": "Nơi để mua sắm → 買い物をするところ (song song với 大切な場所).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-006",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-020",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "とする",
+   "となる",
+   "とみる",
+   "といく"
+  ],
+  "answer": 0,
+  "explanationVi": "Vようとする = định làm, cố làm → 書こうとすると.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-007",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-020",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "しか",
+   "だけ",
+   "ばかり",
+   "ほど"
+  ],
+  "answer": 0,
+  "explanationVi": "〜しか〜ない = chỉ (đi với phủ định 書かない).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-008",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-020",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "そのおかげで",
+   "それなのに",
+   "そのかわりに",
+   "それとも"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhờ cách đó mà đã duy trì hơn 1 năm → そのおかげで.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-009",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-020",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "うちに",
+   "あいだ",
+   "まえに",
+   "とおりに"
+  ],
+  "answer": 0,
+  "explanationVi": "Trong lúc tiếp tục thì (tự nhiên) nhận ra → 続けているうちに.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-010",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-020",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "ことだ",
+   "ものだ",
+   "わけだ",
+   "はずだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Lời khuyên: Vないことだ = nên/không nên.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-011",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-021",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "たちました",
+   "かかりました",
+   "すぎました",
+   "なりました"
+  ],
+  "answer": 0,
+  "explanationVi": "Thời gian trôi qua → 三か月たちました.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-012",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-021",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "でも",
+   "だから",
+   "それで",
+   "そして"
+  ],
+  "answer": 0,
+  "explanationVi": "Lúc đầu không nói được; nhưng nhờ gia đình... → でも.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-013",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-021",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "おかげで",
+   "せいで",
+   "くせに",
+   "ように"
+  ],
+  "answer": 0,
+  "explanationVi": "Kết quả tốt nhờ ai đó → おかげで (せいで dùng cho kết quả xấu).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-014",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-021",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "いただいた",
+   "さしあげた",
+   "くださった",
+   "あげた"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình được mẹ chủ nhà dạy (khiêm nhường) → 教えていただいた.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-gp-n3-015",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n3-021",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "お会いしたい",
+   "お会いになりたい",
+   "会ってさしあげたい",
+   "会われたい"
+  ],
+  "answer": 0,
+  "explanationVi": "Khiêm nhường ngữ của 会う: お会いする → お会いしたい.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-g-n3-001",
   "skill": "grammar",
   "format": "grammar-select",
@@ -2394,6 +2664,276 @@
   "reviewed": false
  },
  {
+  "id": "q-l-n2-021",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]はこのあとまず何[なに]をしますか。",
+  "script": "女：佐々木[ささき]さん、明日[あした]のお客様[きゃくさま]向[む]けの工場[こうじょう]案内[あんない]だけど、準備[じゅんび]はどう？\n男：案内[あんない]のルートは決[き]めました。あとは、配[くば]る資料[しりょう]を印刷[いんさつ]するだけです。\n女：そう。ただ、さっき先方[せんぽう]から連絡[れんらく]があって、人数[にんずう]が三人[さんにん]増[ふ]えるそうなの。\n男：そうですか。じゃあ、資料[しりょう]を多[おお]めに印刷[いんさつ]します。\n女：それはいいんだけど、ヘルメットが足[た]りるかどうか、先[さき]に工場[こうじょう]に確認[かくにん]してくれる？足[た]りなかったら、今日中[きょうじゅう]に手配[てはい]しないといけないから。\n男：わかりました。すぐ電話[でんわ]します。",
+  "options": [
+   "工場にヘルメットの数を確認する",
+   "資料を印刷する",
+   "案内のルートを決める",
+   "先方に人数を確認する"
+  ],
+  "answer": 0,
+  "explanationVi": "Phải xác nhận số mũ bảo hộ với nhà máy trước (nếu thiếu cần đặt trong hôm nay).",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-022",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "女[おんな]の人[ひと]は何[なに]を持[も]っていきますか。",
+  "script": "女：明日[あした]からの研修[けんしゅう]、何[なに]を持[も]っていけばいいですか。\n男：ノートパソコンは会社[かいしゃ]のを持[も]っていってください。研修所[けんしゅうじょ]でネットにつなぐ設定[せってい]がしてあるから。\n女：はい。資料[しりょう]は印刷[いんさつ]して持[も]っていったほうがいいですか。\n男：資料[しりょう]は向[む]こうで配[くば]られるよ。それから、二日目[ふつかめ]は外[そと]で作業[さぎょう]があるから、動[うご]きやすい靴[くつ]を忘[わす]れずに。\n女：わかりました。",
+  "options": [
+   "会社のノートパソコンと動きやすい靴",
+   "会社のノートパソコンと印刷した資料",
+   "自分のパソコンと動きやすい靴",
+   "印刷した資料と動きやすい靴"
+  ],
+  "answer": 0,
+  "explanationVi": "Mang laptop công ty và giày dễ đi; tài liệu sẽ được phát tại chỗ.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-023",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の学生[がくせい]はレポートの何[なに]を直[なお]しますか。",
+  "script": "女：田村[たむら]くん、レポート読[よ]んだよ。\n男：ありがとうございます。どうでしたか。\n女：内容[ないよう]はよくまとまってる。ただ、アンケートの結果[けっか]を表[ひょう]にしてあるけど、数字[すうじ]が多[おお]くてわかりにくいね。グラフにしたほうがいいと思[おも]う。\n男：はい。結論[けつろん]の部分[ぶぶん]は大丈夫[だいじょうぶ]ですか。\n女：結論[けつろん]はそのままでいいよ。あと、参考文献[さんこうぶんけん]もちゃんと書[か]けてるね。",
+  "options": [
+   "アンケートの結果をグラフにする",
+   "結論を書き直す",
+   "参考文献を書き加える",
+   "アンケートをもう一度する"
+  ],
+  "answer": 0,
+  "explanationVi": "Bảng số liệu khó đọc → chuyển thành biểu đồ; kết luận, tài liệu tham khảo giữ nguyên.",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-024",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]がこの会社[かいしゃ]を選[えら]んだ一番[いちばん]の理由[りゆう]は何[なん]ですか。",
+  "script": "男：就職[しゅうしょく]決[き]まったんだって？おめでとう。大[おお]きい会社[かいしゃ]じゃないって聞[き]いたけど。\n女：うん、社員[しゃいん]は五十人[ごじゅうにん]ぐらい。給料[きゅうりょう]も、ほかに受[う]かった会社[かいしゃ]のほうが高[たか]かったんだ。\n男：じゃあ、どうしてそこにしたの？\n女：面接[めんせつ]のとき、入社[にゅうしゃ]一年目[いちねんめ]から海外[かいがい]の取引先[とりひきさき]を担当[たんとう]できるって言[い]われたの。若[わか]いうちにいろいろな経験[けいけん]をしたかったから、それが決[き]め手[て]だった。",
+  "options": [
+   "早くから海外の仕事を任せてもらえるから",
+   "給料が高いから",
+   "会社が大きいから",
+   "家から近いから"
+  ],
+  "answer": 0,
+  "explanationVi": "Quyết định vì năm đầu đã được phụ trách đối tác nước ngoài.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-025",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]はどうしてマラソン大会[たいかい]に出[で]ないことにしましたか。",
+  "script": "女：来月[らいげつ]のマラソン大会[たいかい]、出[で]るんでしょ？毎朝[まいあさ]走[はし]ってたもんね。\n男：それが、やめることにしたんだ。\n女：え、足[あし]でも痛[いた]めたの？\n男：ううん、体[からだ]は大丈夫[だいじょうぶ]。実[じつ]は、その日[ひ]に弟[おとうと]の結婚式[けっこんしき]が入[はい]っちゃってさ。日程[にってい]が決[き]まったのが先週[せんしゅう]で、大会[たいかい]の申[もう]し込[こ]みはもう済[す]ませてたんだけど。",
+  "options": [
+   "弟の結婚式と同じ日だから",
+   "足を痛めたから",
+   "練習が足りないから",
+   "申し込みが間に合わなかったから"
+  ],
+  "answer": 0,
+  "explanationVi": "Trùng ngày cưới em trai; sức khỏe vẫn ổn, đã đăng ký rồi.",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-026",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "店長[てんちょう]は、新[あたら]しいアルバイトに何[なに]が一番[いちばん]大切[たいせつ]だと言[い]っていますか。",
+  "script": "男：今日[きょう]から働[はたら]いてもらうけど、最初[さいしょ]は失敗[しっぱい]しても大丈夫[だいじょうぶ]だからね。\n女：はい、よろしくお願[ねが]いします。メニューは全部[ぜんぶ]覚[おぼ]えたほうがいいですか。\n男：メニューはそのうち覚[おぼ]えられるよ。レジの使[つか]い方[かた]も、すぐ慣[な]れる。それより大事[だいじ]なのは、わからないことをそのままにしないこと。迷[まよ]ったら、必[かなら]ず周[まわ]りの人[ひと]に聞[き]いてね。",
+  "options": [
+   "わからないことはすぐ周りの人に聞くこと",
+   "メニューを全部覚えること",
+   "レジの使い方に慣れること",
+   "失敗をしないこと"
+  ],
+  "answer": 0,
+  "explanationVi": "それより大事なのは、わからないことをそのままにしないこと.",
+  "week": 25,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-027",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "話[はな]している人[ひと]は何[なに]について話[はな]していますか。",
+  "script": "女：最近[さいきん]、「デジタルデトックス」という言葉[ことば]を耳[みみ]にするようになりました。一定[いってい]の時間[じかん]、スマートフォンやパソコンから離[はな]れて過[す]ごすことです。私[わたし]も週末[しゅうまつ]の半日[はんにち]だけ試[ため]してみました。最初[さいしょ]は落[お]ち着[つ]かなかったのですが、散歩[さんぽ]をしたり料理[りょうり]をしたりしているうちに、頭[あたま]がすっきりしてきました。画面[がめん]を見[み]ない時間[じかん]を意識的[いしきてき]に作[つく]ることは、心[こころ]の健康[けんこう]にとって大切[たいせつ]なのかもしれません。",
+  "options": [
+   "機器から離れる時間を持つことのよさ",
+   "スマートフォンの正しい使い方",
+   "週末に料理をする楽しさ",
+   "散歩が体にいい理由"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói về digital detox: chủ động tạo thời gian không nhìn màn hình tốt cho sức khỏe tinh thần.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-028",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "男[おとこ]の人[ひと]は、町[まち]の新[あたら]しい図書館[としょかん]についてどう思[おも]っていますか。",
+  "script": "女：駅前[えきまえ]の新[あたら]しい図書館[としょかん]、行[い]った？カフェもあって、おしゃれだよね。\n男：うん、行[い]ったよ。建物[たてもの]はきれいだし、夜[よる]遅[おそ]くまで開[あ]いてるのは便利[べんり]だね。\n女：でしょう？\n男：ただ、本[ほん]の数[かず]が前[まえ]の図書館[としょかん]より少[すく]ないんだよ。調[しら]べ物[もの]をしたくても、専門的[せんもんてき]な本[ほん]が全然[ぜんぜん]なくて。図書館[としょかん]なんだから、見[み]た目[め]より中身[なかみ]をもっと充実[じゅうじつ]させてほしいな。",
+  "options": [
+   "便利な点もあるが、本の充実が足りないと不満だ",
+   "建物がきれいなので満足している",
+   "カフェがあるのはよくないと思っている",
+   "夜遅くまで開いているのは不便だ"
+  ],
+  "answer": 0,
+  "explanationVi": "Khen tiện lợi nhưng chê sách chuyên môn ít → muốn nội dung phong phú hơn hình thức.",
+  "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-029",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "話[はな]している人[ひと]が一番[いちばん]言[い]いたいことは何[なん]ですか。",
+  "script": "男：仕事[しごと]で頼[たの]まれたことを断[ことわ]れずに、全部[ぜんぶ]引[ひ]き受[う]けてしまう人[ひと]がいます。周[まわ]りの役[やく]に立[た]ちたいという気持[きも]ちは大切[たいせつ]です。しかし、引[ひ]き受[う]けすぎて一[ひと]つ一[ひと]つの仕事[しごと]の質[しつ]が下[さ]がってしまっては、結局[けっきょく]周[まわ]りに迷惑[めいわく]をかけることになります。自分[じぶん]にできる量[りょう]を知[し]り、無理[むり]なときははっきり断[ことわ]る。それも、責任[せきにん]のある働[はたら]き方[かた]だと私[わたし]は思[おも]います。",
+  "options": [
+   "できないときは断ることも責任ある働き方だ",
+   "頼まれた仕事はすべて引き受けるべきだ",
+   "仕事の質より量のほうが大切だ",
+   "周りの人に仕事を頼むべきではない"
+  ],
+  "answer": 0,
+  "explanationVi": "Biết giới hạn của mình và từ chối rõ ràng khi quá sức cũng là cách làm việc có trách nhiệm.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-030",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：課長[かちょう]、この件[けん]、私[わたし]に任[まか]せていただけませんか。",
+  "options": [
+   "じゃあ、お願いするよ",
+   "うん、任せてもらうよ",
+   "いや、任されたくないな",
+   "それなら、私がお任せします"
+  ],
+  "answer": 0,
+  "explanationVi": "Cấp dưới xin được giao việc → cấp trên: じゃあ、お願いするよ.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-031",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：お先[さき]に失礼[しつれい]します。",
+  "options": [
+   "お疲れさまでした",
+   "いってらっしゃい",
+   "お待たせしました",
+   "ごちそうさまでした"
+  ],
+  "answer": 0,
+  "explanationVi": "Đồng nghiệp về trước → お疲れさまでした.",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-032",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：その資料[しりょう]、もしよかったら、お見[み]せしましょうか。",
+  "options": [
+   "助かります。ぜひお願いします",
+   "はい、お見せします",
+   "いいえ、見せてもいいですよ",
+   "じゃあ、見てあげます"
+  ],
+  "answer": 0,
+  "explanationVi": "Được đề nghị cho xem tài liệu → 助かります、ぜひお願いします.",
+  "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-033",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：昨日[きのう]の会議[かいぎ]、結局[けっきょく]何[なに]も決[き]まらなかったんだって？",
+  "options": [
+   "ええ、また来週話し合うことになりました",
+   "はい、決めておきます",
+   "いいえ、会議はありません",
+   "そうですか、決まったんですね"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi xác nhận cuộc họp không quyết được gì → đúng vậy, tuần sau bàn tiếp.",
+  "week": 25,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-034",
+  "skill": "listening",
+  "format": "listen-integrated",
+  "stem": "二人[ふたり]はどの引[ひ]っ越[こ]し会社[がいしゃ]に頼[たの]むことにしましたか。",
+  "script": "女：引[ひ]っ越[こ]し会社[がいしゃ]、四社[よんしゃ]から見積[みつ]もりが来[き]たよ。A社[しゃ]は六万円[ろくまんえん]、B社[しゃ]は五万円[ごまんえん]、C社[しゃ]は七万円[ななまんえん]、D社[しゃ]は四万五千円[よんまんごせんえん]。\n男：D社[しゃ]が一番[いちばん]安[やす]いね。\n女：うん。でも、D社[しゃ]は荷物[にもつ]を箱[はこ]に詰[つ]めるのは自分[じぶん]たちでやらないといけないの。A社[しゃ]とC社[しゃ]は箱詰[はこづ]めもしてくれる。B社[しゃ]もしてくれるけど、日曜日[にちようび]は無理[むり]なんだって。\n男：引[ひ]っ越[こ]しは日曜日[にちようび]だし、二人[ふたり]とも仕事[しごと]が忙[いそが]しいから、箱詰[はこづ]めはやってもらいたいな。\n女：じゃあ、安[やす]いほうにしよう。",
+  "options": [
+   "A社",
+   "B社",
+   "C社",
+   "D社"
+  ],
+  "answer": 0,
+  "explanationVi": "Cần đóng thùng hộ + chuyển vào Chủ nhật → loại D (tự đóng) và B (không làm Chủ nhật); giữa A (6 vạn) và C (7 vạn) chọn rẻ hơn → A.",
+  "week": 25,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n2-035",
+  "skill": "listening",
+  "format": "listen-integrated",
+  "stem": "女[おんな]の人[ひと]はどの料金[りょうきん]プランを選[えら]びますか。",
+  "script": "男：スマートフォンの料金[りょうきん]プランは四[よっ]つございます。一番[いちばん]は月[つき]二千円[にせんえん]でデータは三[さん]ギガ。二番[にばん]は月[つき]三千円[さんぜんえん]で十[じゅう]ギガ。三番[さんばん]は月[つき]五千円[ごせんえん]で使[つか]い放題[ほうだい]。四番[よんばん]は月[つき]二千五百円[にせんごひゃくえん]で五[ご]ギガですが、通話[つうわ]がかけ放題[ほうだい]です。\n女：電話[でんわ]はほとんどしないんです。家[いえ]ではWi-Fiを使[つか]うので、外[そと]で使[つか]うのは毎月[まいつき]七[なな]ギガぐらいでしょうか。\n男：それでしたら、こちらがよろしいかと思[おも]います。\n女：じゃあ、それにします。",
+  "options": [
+   "二番",
+   "一番",
+   "三番",
+   "四番"
+  ],
+  "answer": 0,
+  "explanationVi": "Không gọi điện, dùng khoảng 7GB/tháng → gói 10GB (số 2) là vừa và rẻ nhất.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-l-n2-001",
   "skill": "listening",
   "format": "listen-task",
@@ -2750,6 +3290,258 @@
   "answer": 0,
   "explanationVi": "Ngày thường về sau 8 giờ → chỉ còn lớp cuối tuần (tiếng Anh, thứ Bảy). Muốn yoga nhưng đành chịu.",
   "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-016",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "女[おんな]の学生[がくせい]はこのあと何[なに]をしますか。",
+  "script": "男：林[はやし]さん、来週[らいしゅう]の発表[はっぴょう]の準備[じゅんび]はどう？\n女：資料[しりょう]はできたんですが、まだ練習[れんしゅう]していなくて。\n男：じゃあ、今日[きょう]の午後[ごご]、ゼミ室[しつ]で一度[いちど]やってみたら？僕[ぼく]が聞[き]いてあげるよ。\n女：ありがとうございます。あ、でも、その前[まえ]に図書館[としょかん]に本[ほん]を返[かえ]さないと。今日[きょう]までなんです。\n男：そう。じゃあ、それが終[お]わったら来[き]て。\n女：はい、すぐ戻[もど]ります。",
+  "options": [
+   "図書館に本を返しに行く",
+   "ゼミ室で発表の練習をする",
+   "資料を作り直す",
+   "男の人に資料を見せる"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước khi tập thuyết trình phải trả sách cho thư viện (hạn hôm nay) → việc làm ngay là trả sách.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-017",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]は何[なに]を買[か]っていきますか。",
+  "script": "女：もしもし、今日[きょう]のパーティーの飲[の]み物[もの]、買[か]ってきてくれる？\n男：いいよ。ジュースとお茶[ちゃ]でいい？\n女：お茶[ちゃ]はたくさんあるから、ジュースだけでいいよ。それから、紙[かみ]コップもお願[ねが]い。\n男：わかった。お皿[さら]は？\n女：お皿[さら]は田中[たなか]さんが持[も]ってきてくれるって。",
+  "options": [
+   "ジュースと紙コップ",
+   "ジュースとお茶",
+   "お茶と紙コップ",
+   "ジュースとお皿"
+  ],
+  "answer": 0,
+  "explanationVi": "Trà có nhiều rồi; đĩa Tanaka mang → mua nước trái cây và cốc giấy.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-018",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]はまず何[なに]をしなければなりませんか。",
+  "script": "女：すみません、図書館[としょかん]のカードを作[つく]りたいんですが。\n男：はい。では、この申込書[もうしこみしょ]に名前[なまえ]と住所[じゅうしょ]を書[か]いてください。\n女：あ、私[わたし]じゃなくて、この人[ひと]が作[つく]りたいんです。\n男：わかりました。では、まず住所[じゅうしょ]がわかるもの、運転免許証[うんてんめんきょしょう]か保険証[ほけんしょう]を見[み]せていただけますか。それを確認[かくにん]してから、申込書[もうしこみしょ]を書[か]いていただきます。",
+  "options": [
+   "住所がわかるものを見せる",
+   "申込書に名前を書く",
+   "写真を撮る",
+   "カードを受け取る"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước hết phải xuất trình giấy tờ có địa chỉ, sau đó mới điền đơn.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-019",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]はどうして昨日[きのう]のパーティーに行[い]きませんでしたか。",
+  "script": "男：昨日[きのう]のパーティー、来[こ]なかったね。かぜでもひいた？\n女：ううん、元気[げんき]だよ。行[い]くつもりだったんだけど、急[きゅう]に国[くに]から母[はは]が電話[でんわ]してきてね。\n男：何[なに]かあったの？\n女：ううん、ただ話[はな]したかったみたい。でも、久[ひさ]しぶりだったから、二時間[にじかん]も話[はな]しちゃって、気[き]がついたらもう遅[おそ]かったの。",
+  "options": [
+   "母親と長い時間電話で話していたから",
+   "かぜをひいたから",
+   "国に帰っていたから",
+   "パーティーの場所がわからなかったから"
+  ],
+  "answer": 0,
+  "explanationVi": "Mẹ gọi điện, nói chuyện 2 tiếng, nhận ra thì đã muộn.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-020",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]は新[あたら]しい部屋[へや]のどこが一番[いちばん]気[き]に入[い]っていますか。",
+  "script": "女：引[ひ]っ越[こ]したんだって？新[あたら]しい部屋[へや]、どう？\n男：駅[えき]からちょっと遠[とお]くなったけど、広[ひろ]くて快適[かいてき]だよ。\n女：へえ、いいね。\n男：でも、一番[いちばん]いいのは窓[まど]からの景色[けしき]なんだ。毎朝[まいあさ]、遠[とお]くに山[やま]が見[み]えて、気持[きも]ちがいいんだよ。",
+  "options": [
+   "窓からの景色",
+   "部屋の広さ",
+   "駅に近いこと",
+   "家賃の安さ"
+  ],
+  "answer": 0,
+  "explanationVi": "一番いいのは窓からの景色.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-021",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "男[おとこ]の人[ひと]は何[なに]について話[はな]していますか。",
+  "script": "男：皆[みな]さん、毎日[まいにち]水[みず]をどのくらい飲[の]んでいますか。人[ひと]の体[からだ]の半分[はんぶん]以上[いじょう]は水[みず]でできています。のどが渇[かわ]いたと感[かん]じたときには、もう体[からだ]の水[みず]が足[た]りなくなっていると言[い]われています。ですから、のどが渇[かわ]く前[まえ]に、少[すこ]しずつ水[みず]を飲[の]むことが大切[たいせつ]です。特[とく]に、寝[ね]る前[まえ]と起[お]きたあとに一杯[いっぱい]ずつ飲[の]む習慣[しゅうかん]をつけるといいでしょう。",
+  "options": [
+   "水の上手な飲み方",
+   "体が水でできている理由",
+   "よく眠るための方法",
+   "のどが渇く病気"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói về cách uống nước: uống từng chút trước khi khát, nhất là trước khi ngủ và sau khi dậy.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-022",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "女[おんな]の人[ひと]は、この町[まち]についてどう思[おも]っていますか。",
+  "script": "男：この町[まち]に住[す]んでもう五年[ごねん]だよね。どう？\n女：うーん、最初[さいしょ]は店[みせ]が少[すく]なくて不便[ふべん]だと思[おも]ったけど、今[いま]は気[き]に入[い]ってるよ。\n男：どんなところが？\n女：近所[きんじょ]の人[ひと]がみんな親切[しんせつ]で、困[こま]ったときに助[たす]けてくれるの。買[か]い物[もの]はちょっと大変[たいへん]だけど、それより人[ひと]が温[あたた]かいほうが大事[だいじ]だなって。",
+  "options": [
+   "少し不便だが、人が親切なので気に入っている",
+   "不便なので引っ越したい",
+   "店が多くて便利だ",
+   "近所の人が冷たい"
+  ],
+  "answer": 0,
+  "explanationVi": "Bất tiện chuyện mua sắm nhưng người tốt bụng nên thích.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-023",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "友達[ともだち]が重[おも]そうな荷物[にもつ]を持[も]っています。何[なん]と言[い]いますか。",
+  "script": "友達[ともだち]が重[おも]そうな荷物[にもつ]を持[も]っています。何[なん]と言[い]いますか。",
+  "options": [
+   "一つ持とうか",
+   "一つ持ってくれる？",
+   "一つ持ってあげてください",
+   "一つ持たせようか"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị giúp → Vようか (一つ持とうか).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-024",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "会議[かいぎ]に遅[おく]れて部屋[へや]に入[はい]ります。何[なん]と言[い]いますか。",
+  "script": "会議[かいぎ]に遅[おく]れて部屋[へや]に入[はい]ります。何[なん]と言[い]いますか。",
+  "options": [
+   "遅くなって申し訳ありません",
+   "お先に失礼します",
+   "お待たせしてもいいですか",
+   "遅れてくださいませんか"
+  ],
+  "answer": 0,
+  "explanationVi": "Xin lỗi vì đến muộn → 遅くなって申し訳ありません.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-025",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "先生[せんせい]の部屋[へや]に入[はい]りたいです。ドアをノックして何[なん]と言[い]いますか。",
+  "script": "先生[せんせい]の部屋[へや]に入[はい]りたいです。ドアをノックして何[なん]と言[い]いますか。",
+  "options": [
+   "失礼します",
+   "お疲れさまでした",
+   "いらっしゃいませ",
+   "お元気で"
+  ],
+  "answer": 0,
+  "explanationVi": "Vào phòng giáo viên → 失礼します.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-026",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：この傘[かさ]、お借[か]りしてもいいですか。",
+  "options": [
+   "ええ、どうぞ使ってください",
+   "いいえ、借りてもいいです",
+   "はい、お貸ししてください",
+   "ええ、借りましょう"
+  ],
+  "answer": 0,
+  "explanationVi": "Được hỏi mượn ô → ええ、どうぞ使ってください.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-027",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：あれ、今日[きょう]は早[はや]いですね。",
+  "options": [
+   "ええ、仕事が早く終わったので",
+   "はい、早くしてください",
+   "いいえ、早いですよ",
+   "じゃ、早く行きましょう"
+  ],
+  "answer": 0,
+  "explanationVi": "Được nhận xét về sớm → giải thích lý do.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-028",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：田中[たなか]さん、そのかばん、すてきですね。",
+  "options": [
+   "ありがとうございます。誕生日にもらったんです",
+   "はい、すてきにしてください",
+   "いいえ、すてきではありません",
+   "じゃあ、買ってあげます"
+  ],
+  "answer": 0,
+  "explanationVi": "Đáp lời khen → cảm ơn + chuyện nhỏ.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n3-029",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：すみません、ちょっと手伝[てつだ]ってもらえませんか。",
+  "options": [
+   "いいですよ。何をすればいいですか",
+   "はい、手伝ってください",
+   "いいえ、手伝いません",
+   "ええ、手伝ってもらいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Được nhờ giúp → いいですよ、何をすれば？",
+  "week": 6,
   "source": "curated",
   "reviewed": false
  },
@@ -3756,6 +4548,628 @@
   "reviewed": false
  },
  {
+  "id": "q-m2a2-01",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n2-2",
+  "stem": "新[あたら]しい機械[きかい]の｛操作｝に慣[な]れた。",
+  "options": [
+   "そうさ",
+   "そうさく",
+   "しょうさ",
+   "そうざ"
+  ],
+  "answer": 0,
+  "explanationVi": "操作 = そうさ (thao tác).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-02",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n2-2",
+  "stem": "彼[かれ]は自分[じぶん]の意見[いけん]を｛主張｝した。",
+  "options": [
+   "しゅちょう",
+   "しゅうちょう",
+   "しゅちょ",
+   "じゅちょう"
+  ],
+  "answer": 0,
+  "explanationVi": "主張 = しゅちょう (chủ trương, khẳng định).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-03",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n2-2",
+  "stem": "荷物[にもつ]を棚[たな]に｛載せた｝。",
+  "options": [
+   "のせた",
+   "おせた",
+   "さいせた",
+   "もせた"
+  ],
+  "answer": 0,
+  "explanationVi": "載せる = のせる (đặt lên).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-04",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n2-2",
+  "stem": "この話[はなし]は｛極めて｝重要[じゅうよう]だ。",
+  "options": [
+   "きわめて",
+   "きょくめて",
+   "ごくめて",
+   "はなはだめて"
+  ],
+  "answer": 0,
+  "explanationVi": "極めて = きわめて (cực kỳ).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-05",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n2-2",
+  "stem": "両国[りょうこく]の｛貿易｝が拡大[かくだい]している。",
+  "options": [
+   "ぼうえき",
+   "ぼうやく",
+   "ぼえき",
+   "もうえき"
+  ],
+  "answer": 0,
+  "explanationVi": "貿易 = ぼうえき (mậu dịch).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-06",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n2-2",
+  "stem": "雨[あめ]で試合[しあい]が｛ちゅうだん｝された。",
+  "options": [
+   "中断",
+   "中段",
+   "注断",
+   "中団"
+  ],
+  "answer": 0,
+  "explanationVi": "ちゅうだん = 中断 (gián đoạn).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-07",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n2-2",
+  "stem": "毎朝[まいあさ]、植物[しょくぶつ]に水[みず]を｛あたえる｝。",
+  "options": [
+   "与える",
+   "写える",
+   "予える",
+   "輿える"
+  ],
+  "answer": 0,
+  "explanationVi": "あたえる = 与える.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-08",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n2-2",
+  "stem": "この地域[ちいき]は｛かんきょう｝に恵[めぐ]まれている。",
+  "options": [
+   "環境",
+   "還境",
+   "環鏡",
+   "観境"
+  ],
+  "answer": 0,
+  "explanationVi": "かんきょう = 環境.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-09",
+  "skill": "vocab",
+  "format": "word-formation",
+  "set": "mock-n2-2",
+  "stem": "この書類[しょるい]は（　）提出[ていしゅつ]なので、もう一度[いちど]確認[かくにん]してください。",
+  "options": [
+   "未",
+   "非",
+   "不",
+   "無"
+  ],
+  "answer": 0,
+  "explanationVi": "未提出 = chưa nộp.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-10",
+  "skill": "vocab",
+  "format": "word-formation",
+  "set": "mock-n2-2",
+  "stem": "このアプリは使[つか]い（　）がいい。",
+  "options": [
+   "勝手",
+   "方",
+   "心地",
+   "具合"
+  ],
+  "answer": 0,
+  "explanationVi": "使い勝手がいい = dễ sử dụng.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-11",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n2-2",
+  "stem": "新[あたら]しい企画[きかく]について、部長[ぶちょう]の（　）を得[え]た。",
+  "options": [
+   "了承",
+   "了見",
+   "承知",
+   "納得"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhận được sự chấp thuận → 了承を得る.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-12",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n2-2",
+  "stem": "台風[たいふう]が近[ちか]づいているため、イベントは（　）中止[ちゅうし]となった。",
+  "options": [
+   "やむを得ず",
+   "思わず",
+   "うっかり",
+   "たまたま"
+  ],
+  "answer": 0,
+  "explanationVi": "Bất đắc dĩ phải hủy → やむを得ず.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-13",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n2-2",
+  "stem": "彼[かれ]は細[こま]かいところまで（　）チェックする。",
+  "options": [
+   "念入りに",
+   "おおまかに",
+   "気軽に",
+   "ざっと"
+  ],
+  "answer": 0,
+  "explanationVi": "Kiểm tra kỹ lưỡng → 念入りに.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-14",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "set": "mock-n2-2",
+  "stem": "「彼女[かのじょ]の話[はなし]は<u>つじつまが合[あ]わない</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼女の話は筋が通っていない",
+   "彼女の話はおもしろくない",
+   "彼女の話は長すぎる",
+   "彼女の話は声が小さい"
+  ],
+  "answer": 0,
+  "explanationVi": "つじつまが合わない = không logic, mâu thuẫn.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-15",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "set": "mock-n2-2",
+  "stem": "「<u>あいにく</u>、その日[ひ]は予定[よてい]がある。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "残念ながら、その日は予定がある",
+   "幸い、その日は予定がある",
+   "たまたま、その日は予定がある",
+   "もちろん、その日は予定がある"
+  ],
+  "answer": 0,
+  "explanationVi": "あいにく ≈ 残念ながら.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2a2-16",
+  "skill": "vocab",
+  "format": "usage",
+  "set": "mock-n2-2",
+  "stem": "「見[み]合[あ]わせる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "強風のため、電車は運転を見合わせている",
+   "二枚の写真を見合わせて、違いを探した",
+   "駅で友達と見合わせて、一緒に帰った",
+   "この服は私に見合わせている"
+  ],
+  "answer": 0,
+  "explanationVi": "見合わせる = tạm ngừng (vận hành). (So sánh ảnh = 見比べる.)",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "彼[かれ]は医者[いしゃ]の注意[ちゅうい]（　）、毎晩[まいばん]お酒[さけ]を飲[の]んでいる。",
+  "options": [
+   "をよそに",
+   "をもとに",
+   "をこめて",
+   "を通じて"
+  ],
+  "answer": 0,
+  "explanationVi": "Phớt lờ lời nhắc → をよそに.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "この問題[もんだい]は、専門家[せんもんか]（　）解決[かいけつ]が難[むずか]しい。",
+  "options": [
+   "でさえ",
+   "だけに",
+   "ばかりか",
+   "ながら"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngay cả chuyên gia cũng khó → でさえ.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "一度[いちど]約束[やくそく]した（　）、守[まも]らなければならない。",
+  "options": [
+   "以上",
+   "一方",
+   "反面",
+   "末"
+  ],
+  "answer": 0,
+  "explanationVi": "Đã hứa thì phải giữ → 以上.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "彼女[かのじょ]は、悲[かな]しい（　）、涙[なみだ]一[ひと]つ見[み]せなかった。",
+  "options": [
+   "だろうに",
+   "ばかりに",
+   "あまり",
+   "からこそ"
+  ],
+  "answer": 0,
+  "explanationVi": "Chắc là buồn lắm vậy mà... → だろうに.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "試験[しけん]の結果[けっか]（　）、留学[りゅうがく]できるかどうかが決[き]まる。",
+  "options": [
+   "次第で",
+   "どころか",
+   "にしては",
+   "にもまして"
+  ],
+  "answer": 0,
+  "explanationVi": "Tùy vào kết quả → 次第で.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n2-2",
+  "stem": "「先生[せんせい]、明日[あした]の授業[じゅぎょう]の資料[しりょう]を（　）よろしいでしょうか。」",
+  "options": [
+   "拝見しても",
+   "ご覧になっても",
+   "見られても",
+   "お見えになっても"
+  ],
+  "answer": 0,
+  "explanationVi": "Khiêm nhường của 見る → 拝見する.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-07",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "set": "mock-n2-2",
+  "stem": "彼[かれ]は ＿＿ ＿＿ ★ ＿＿ 人[ひと]ではない。",
+  "options": [
+   "そんな",
+   "ことで",
+   "あきらめる",
+   "ような"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: そんな ことで あきらめる ような → ô ★ là あきらめる.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2b2-08",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "set": "mock-n2-2",
+  "stem": "この店[みせ]は ＿＿ ＿＿ ★ ＿＿ 人気[にんき]がある。",
+  "options": [
+   "味",
+   "もさることながら",
+   "店員の",
+   "サービスでも"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 味 もさることながら 店員の サービスでも → ô ★ là 店員の.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-01",
+  "skill": "listening",
+  "format": "listen-task",
+  "set": "mock-n2-2",
+  "script": "男：中村[なかむら]さん、来月[らいげつ]の展示会[てんじかい]のパンフレット、デザインはできた？\n女：はい、さっき完成[かんせい]しました。これから印刷[いんさつ]会社[がいしゃ]に送[おく]ろうと思[おも]います。\n男：送[おく]る前[まえ]に、営業部[えいぎょうぶ]に内容[ないよう]を確認[かくにん]してもらって。新[あたら]しい商品[しょうひん]の値段[ねだん]が変[か]わったって聞[き]いたから。\n女：わかりました。すぐ聞[き]いてみます。",
+  "stem": "女[おんな]の人[ひと]はこのあとまず何[なに]をしますか。",
+  "options": [
+   "営業部に内容を確認してもらう",
+   "印刷会社に送る",
+   "デザインを作り直す",
+   "展示会の会場を予約する"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước khi gửi in phải nhờ phòng kinh doanh xác nhận (giá có thể đổi).",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-02",
+  "skill": "listening",
+  "format": "listen-task",
+  "set": "mock-n2-2",
+  "script": "女：明日[あした]の新人[しんじん]研修[けんしゅう]、準備[じゅんび]を手伝[てつだ]ってもらえる？\n男：はい。何[なに]をすればいいですか。\n女：名札[なふだ]はもう作[つく]ってあるの。テキストは研修[けんしゅう]会社[がいしゃ]が持[も]ってくるって。\n男：じゃあ、飲[の]み物[もの]ですか。\n女：飲[の]み物[もの]は総務[そうむ]が用意[ようい]してくれるから、プロジェクターとマイクを会議室[かいぎしつ]にセットしておいて。",
+  "stem": "男[おとこ]の人[ひと]は何[なに]を準備[じゅんび]しますか。",
+  "options": [
+   "プロジェクターとマイク",
+   "名札とテキスト",
+   "飲み物",
+   "テキストとマイク"
+  ],
+  "answer": 0,
+  "explanationVi": "Bảng tên đã có, giáo trình bên đào tạo mang, nước tổng vụ lo → chuẩn bị máy chiếu + micro.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-03",
+  "skill": "listening",
+  "format": "listen-point",
+  "set": "mock-n2-2",
+  "script": "女：週末[しゅうまつ]に子[こ]どもに勉強[べんきょう]を教[おし]えるボランティアをしてるんだって？\n男：うん。退職[たいしょく]して時間[じかん]ができたっていうのもあるけど。\n女：教[おし]えるのが好[す]きなの？\n男：それもあるけど、一番[いちばん]は、自分[じぶん]が子[こ]どものころ、近所[きんじょ]の大学生[だいがくせい]に勉強[べんきょう]を見[み]てもらって、すごく助[たす]かったんだ。今度[こんど]は自分[じぶん]が返[かえ]す番[ばん]かなと思[おも]って。",
+  "stem": "男[おとこ]の人[ひと]がボランティアを始[はじ]めた一番[いちばん]の理由[りゆう]は何[なん]ですか。",
+  "options": [
+   "子どものころ助けてもらった恩を返したいから",
+   "退職して時間ができたから",
+   "教えるのが好きだから",
+   "大学生と知り合いたいから"
+  ],
+  "answer": 0,
+  "explanationVi": "一番は... 今度は自分が返す番.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-04",
+  "skill": "listening",
+  "format": "listen-point",
+  "set": "mock-n2-2",
+  "script": "男：新[あたら]しいカメラ、どう？\n女：画質[がしつ]は前[まえ]のよりずっといいし、軽[かる]いから持[も]ち歩[ある]きやすいよ。\n男：いいじゃない。\n女：ただ、電池[でんち]がすぐなくなっちゃうの。旅行[りょこう]のときは予備[よび]の電池[でんち]が二[ふた]つは必要[ひつよう]で、それが面倒[めんどう]で。",
+  "stem": "女[おんな]の人[ひと]は新[あたら]しいカメラの何[なに]が不満[ふまん]だと言[い]っていますか。",
+  "options": [
+   "電池が長く持たないこと",
+   "画質が悪いこと",
+   "重いこと",
+   "値段が高いこと"
+  ],
+  "answer": 0,
+  "explanationVi": "Pin nhanh hết, phải mang pin dự phòng.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-05",
+  "skill": "listening",
+  "format": "listen-gist",
+  "set": "mock-n2-2",
+  "script": "男：最近[さいきん]、商品[しょうひん]を買[か]う前[まえ]に、インターネットの口[くち]コミを参考[さんこう]にする人[ひと]が増[ふ]えています。実際[じっさい]に使[つか]った人[ひと]の意見[いけん]は役[やく]に立[た]ちますが、中[なか]には、店[みせ]が自分[じぶん]で書[か]いたものや、極端[きょくたん]な意見[いけん]も混[ま]じっています。一[ひと]つの意見[いけん]だけで判断[はんだん]せず、たくさんの意見[いけん]を比[くら]べてみることが大切[たいせつ]です。",
+  "stem": "話[はな]している人[ひと]は何[なに]について話[はな]していますか。",
+  "options": [
+   "口コミを参考にするときの注意",
+   "インターネットで買い物をする方法",
+   "口コミの書き方",
+   "店の選び方"
+  ],
+  "answer": 0,
+  "explanationVi": "Đánh giá trên mạng: hữu ích nhưng có đánh giá giả/cực đoan → so sánh nhiều ý kiến.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-06",
+  "skill": "listening",
+  "format": "listen-gist",
+  "set": "mock-n2-2",
+  "script": "男：在宅[ざいたく]勤務[きんむ]になって、もう一年[いちねん]だね。\n女：うん。通勤[つうきん]がないのは本当[ほんとう]に楽[らく]。\n男：じゃあ、ずっと在宅[ざいたく]がいい？\n女：うーん、それがそうでもないの。一人[ひとり]だと、仕事[しごと]と休[やす]みの区別[くべつ]がつきにくくて、つい夜[よる]遅[おそ]くまで働[はたら]いちゃう。週[しゅう]に二日[ふつか]ぐらいは会社[かいしゃ]に行[い]きたいな。",
+  "stem": "女[おんな]の人[ひと]は在宅[ざいたく]勤務[きんむ]についてどう考[かんが]えていますか。",
+  "options": [
+   "楽な面もあるが、ときどきは出社したい",
+   "すべて在宅勤務がいい",
+   "在宅勤務はやめたい",
+   "通勤がないので不便だ"
+  ],
+  "answer": 0,
+  "explanationVi": "Tiện nhưng khó tách việc/nghỉ → muốn đến công ty khoảng 2 ngày/tuần.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-07",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n2-2",
+  "script": "女：課長[かちょう]、例[れい]の件[けん]、先方[せんぽう]から返事[へんじ]がまだないんですが。",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "そうか。じゃあ、もう一度連絡してみて",
+   "うん、返事をしておいたよ",
+   "いや、例はないね",
+   "じゃあ、先に帰っていいよ"
+  ],
+  "answer": 0,
+  "explanationVi": "Đối tác chưa trả lời → bảo liên lạc lại.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-08",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n2-2",
+  "script": "男：これ、つまらないものですが、どうぞ。",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "まあ、ありがとうございます",
+   "いえ、つまらなくないです",
+   "はい、つまらないですね",
+   "じゃあ、遠慮します"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhận quà khiêm tốn → cảm ơn.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-09",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n2-2",
+  "script": "女：田中[たなか]さんにしては珍[めずら]しく、今日[きょう]は遅刻[ちこく]ですね。",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "ええ、何かあったんでしょうか",
+   "ええ、いつも遅刻していますね",
+   "はい、珍しいものを買いました",
+   "じゃあ、私も遅刻します"
+  ],
+  "answer": 0,
+  "explanationVi": "Hiếm khi trễ → lo có chuyện gì.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m2d2-10",
+  "skill": "listening",
+  "format": "listen-integrated",
+  "set": "mock-n2-2",
+  "script": "女：山田[やまだ]さんの送別会[そうべつかい]、候補[こうほ]の日[ひ]が四[よっ]つあるんだけど。二十日[はつか]の金曜[きんよう]、二十一日[にじゅういちにち]の土曜[どよう]、二十四日[にじゅうよっか]の火曜[かよう]、二十七日[にじゅうしちにち]の金曜[きんよう]。\n男1：二十七日[にじゅうしちにち]は山田[やまだ]さんがもう引[ひ]っ越[こ]しちゃってるよね。\n女：そう。だから、それはだめ。\n男2：土曜日[どようび]は休[やす]みの人[ひと]が多[おお]いから、集[あつ]まりにくいんじゃないかな。\n男1：二十日[はつか]は僕[ぼく]、大阪[おおさか]に出張[しゅっちょう]なんだ。\n女：じゃあ、残[のこ]った日[ひ]にしましょう。",
+  "stem": "三人[さんにん]はどの日[ひ]に送別会[そうべつかい]をしますか。",
+  "options": [
+   "24日",
+   "20日",
+   "21日",
+   "27日"
+  ],
+  "answer": 0,
+  "explanationVi": "27 Yamada đã chuyển đi; 21 thứ Bảy khó tập trung; 20 có người đi công tác → còn 24.",
+  "week": 26,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-m3a-01",
   "skill": "vocab",
   "format": "kanji-reading",
@@ -4473,6 +5887,1035 @@
   "reviewed": false
  },
  {
+  "id": "q-m3a2-01",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n3-2",
+  "stem": "この地域[ちいき]は｛農業｝がさかんだ。",
+  "options": [
+   "のうぎょう",
+   "のうぎょ",
+   "のうごう",
+   "どうぎょう"
+  ],
+  "answer": 0,
+  "explanationVi": "農業 = のうぎょう (nông nghiệp).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-02",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n3-2",
+  "stem": "友達[ともだち]に本[ほん]を｛貸した｝。",
+  "options": [
+   "かした",
+   "かえした",
+   "かりた",
+   "わたした"
+  ],
+  "answer": 0,
+  "explanationVi": "貸す = かす (cho mượn).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-03",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n3-2",
+  "stem": "明日[あした]の天気[てんき]を｛予想｝する。",
+  "options": [
+   "よそう",
+   "よぞう",
+   "ようそう",
+   "よしょう"
+  ],
+  "answer": 0,
+  "explanationVi": "予想 = よそう (dự đoán).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-04",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "set": "mock-n3-2",
+  "stem": "この箱[はこ]はとても｛軽い｝。",
+  "options": [
+   "かるい",
+   "かろい",
+   "けいい",
+   "よわい"
+  ],
+  "answer": 0,
+  "explanationVi": "軽い = かるい (nhẹ).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-05",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n3-2",
+  "stem": "この川[かわ]は｛ふかい｝ので、泳[およ]がないでください。",
+  "options": [
+   "深い",
+   "探い",
+   "深かい",
+   "沈い"
+  ],
+  "answer": 0,
+  "explanationVi": "ふかい = 深い (sâu).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-06",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n3-2",
+  "stem": "来週[らいしゅう]、新[あたら]しい｛しごと｝を始[はじ]める。",
+  "options": [
+   "仕事",
+   "仕亊",
+   "使事",
+   "仕字"
+  ],
+  "answer": 0,
+  "explanationVi": "しごと = 仕事.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-07",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "set": "mock-n3-2",
+  "stem": "毎日[まいにち]、日本語[にほんご]の｛れんしゅう｝をしている。",
+  "options": [
+   "練習",
+   "連習",
+   "練集",
+   "錬習"
+  ],
+  "answer": 0,
+  "explanationVi": "れんしゅう = 練習.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-08",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n3-2",
+  "stem": "このパソコンは古[ふる]いので、動[うご]きが（　）。",
+  "options": [
+   "遅い",
+   "低い",
+   "短い",
+   "細い"
+  ],
+  "answer": 0,
+  "explanationVi": "Máy chạy chậm → 動きが遅い.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-09",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n3-2",
+  "stem": "友達[ともだち]との約束[やくそく]を（　）忘[わす]れてしまった。",
+  "options": [
+   "すっかり",
+   "すっきり",
+   "しっかり",
+   "はっきり"
+  ],
+  "answer": 0,
+  "explanationVi": "Quên sạch → すっかり忘れる.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-10",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n3-2",
+  "stem": "会議[かいぎ]の（　）を全員[ぜんいん]にメールで送[おく]った。",
+  "options": [
+   "資料",
+   "材料",
+   "原料",
+   "食料"
+  ],
+  "answer": 0,
+  "explanationVi": "Tài liệu họp → 会議の資料.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-11",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n3-2",
+  "stem": "雨[あめ]の日[ひ]は、道[みち]が（　）やすいので気[き]をつけてください。",
+  "options": [
+   "すべり",
+   "ころび",
+   "まがり",
+   "ながれ"
+  ],
+  "answer": 0,
+  "explanationVi": "Đường trơn trượt → すべりやすい.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-12",
+  "skill": "vocab",
+  "format": "context",
+  "set": "mock-n3-2",
+  "stem": "この服[ふく]は、色[いろ]もデザインも私[わたし]の（　）だ。",
+  "options": [
+   "好み",
+   "趣味の",
+   "気持ち",
+   "様子"
+  ],
+  "answer": 0,
+  "explanationVi": "Hợp sở thích → 私の好み.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-13",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "set": "mock-n3-2",
+  "stem": "「この問題[もんだい]は<u>かんたん</u>には解決[かいけつ]できない。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この問題はすぐには解決できない",
+   "この問題は少しも解決できない",
+   "この問題は一人では解決できない",
+   "この問題はお金がないと解決できない"
+  ],
+  "answer": 0,
+  "explanationVi": "かんたんには〜ない ≈ không dễ/không thể ngay.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-14",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "set": "mock-n3-2",
+  "stem": "「彼[かれ]は<u>くたびれて</u>いるようだ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼は疲れているようだ",
+   "彼は怒っているようだ",
+   "彼は困っているようだ",
+   "彼は急いでいるようだ"
+  ],
+  "answer": 0,
+  "explanationVi": "くたびれる = mệt mỏi.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-15",
+  "skill": "vocab",
+  "format": "usage",
+  "set": "mock-n3-2",
+  "stem": "「なつかしい」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "子どものころの写真を見て、なつかしくなった",
+   "明日の旅行がなつかしくて、眠れない",
+   "この料理は初めて食べたが、なつかしい味だった",
+   "新しい家はなつかしくて、住みやすい"
+  ],
+  "answer": 0,
+  "explanationVi": "なつかしい = nhớ (điều đã trải qua trong quá khứ).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3a2-16",
+  "skill": "vocab",
+  "format": "usage",
+  "set": "mock-n3-2",
+  "stem": "「混[ま]ぜる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "卵と砂糖をよく混ぜてください",
+   "駅で友達と混ぜて、映画を見た",
+   "部屋の電気を混ぜてください",
+   "新しいシャツを混ぜて出かけた"
+  ],
+  "answer": 0,
+  "explanationVi": "混ぜる = trộn.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "このかばんは、安[やす]い（　）、とても丈夫[じょうぶ]だ。",
+  "options": [
+   "わりに",
+   "ために",
+   "うちに",
+   "ように"
+  ],
+  "answer": 0,
+  "explanationVi": "Rẻ mà lại bền (trái kỳ vọng) → わりに.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "電車[でんしゃ]が止[と]まった（　）、会社[かいしゃ]に遅[おく]れてしまった。",
+  "options": [
+   "せいで",
+   "おかげで",
+   "かわりに",
+   "とおりに"
+  ],
+  "answer": 0,
+  "explanationVi": "Nguyên nhân dẫn đến kết quả xấu → せいで.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "この本[ほん]は、子[こ]ども（　）書[か]かれているので、わかりやすい。",
+  "options": [
+   "向けに",
+   "向きに",
+   "について",
+   "として"
+  ],
+  "answer": 0,
+  "explanationVi": "Viết dành cho trẻ em → 子ども向けに.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "あの店[みせ]は、いつ行[い]っても込[こ]んでいる。おいしい（　）。",
+  "options": [
+   "からにちがいない",
+   "わけがない",
+   "はずがない",
+   "ことはない"
+  ],
+  "answer": 0,
+  "explanationVi": "Suy luận chắc chắn → ちがいない.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "A「この仕事[しごと]、明日[あした]までにできる？」B「はい、明日[あした]までに（　）。」",
+  "options": [
+   "やっておきます",
+   "やってあります",
+   "やってしまいました",
+   "やっています"
+  ],
+  "answer": 0,
+  "explanationVi": "Hứa làm sẵn trước hạn → やっておきます.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "set": "mock-n3-2",
+  "stem": "先生[せんせい]に（　）、もう一度[いちど]作文[さくぶん]を書[か]き直[なお]した。",
+  "options": [
+   "言われて",
+   "言わせて",
+   "言われさせて",
+   "言って"
+  ],
+  "answer": 0,
+  "explanationVi": "Bị thầy nói (bị động) → 言われて.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-07",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "set": "mock-n3-2",
+  "stem": "あの工事[こうじ]が ＿＿ ＿＿ ★ ＿＿ かかりそうだ。",
+  "options": [
+   "終わる",
+   "までには",
+   "まだ",
+   "時間が"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 終わる までには まだ 時間が → ô ★ là まだ.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-08",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "set": "mock-n3-2",
+  "stem": "母[はは]は ＿＿ ＿＿ ★ ＿＿ 、毎朝[まいあさ]散歩[さんぽ]している。",
+  "options": [
+   "健康の",
+   "ために",
+   "雨の日",
+   "でも"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 健康の ために 雨の日 でも → ô ★ là 雨の日.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-p1",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n3-2",
+  "refId": "r-n3-030",
+  "stem": "（１）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "だから",
+   "でも",
+   "それとも",
+   "ところで"
+  ],
+  "answer": 0,
+  "explanationVi": "Quê chỉ có 2 mùa → vì vậy mùa thu ở Nhật rất mới mẻ → だから.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-p2",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n3-2",
+  "refId": "r-n3-030",
+  "stem": "（２）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "よう",
+   "そう",
+   "らしい",
+   "みたい"
+  ],
+  "answer": 0,
+  "explanationVi": "まるで〜のようだ → まるで絵のようだった.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-p3",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n3-2",
+  "refId": "r-n3-030",
+  "stem": "（３）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "送った",
+   "送られた",
+   "送ってもらった",
+   "送らせた"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình gửi ảnh cho gia đình → 送った.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-p4",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n3-2",
+  "refId": "r-n3-030",
+  "stem": "（４）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "ことがない",
+   "ことにする",
+   "ことになる",
+   "ことができる"
+  ],
+  "answer": 0,
+  "explanationVi": "Ở quê chưa từng ăn → 食べたことがない.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3b2-p5",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "set": "mock-n3-2",
+  "refId": "r-n3-030",
+  "stem": "（５）に入[はい]るのに最[もっと]もよいものはどれか。",
+  "options": [
+   "しかたがない",
+   "はずがない",
+   "ほしい",
+   "いけない"
+  ],
+  "answer": 0,
+  "explanationVi": "Mong chờ không chịu nổi → 楽しみでしかたがない.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3c2-01",
+  "skill": "reading",
+  "format": "reading-short",
+  "set": "mock-n3-2",
+  "refId": "r-n3-028",
+  "stem": "11月22日の補講に出られない学生は、どうしなければならないか。",
+  "options": [
+   "19日までに教務課に連絡して、レポートの課題を受ける",
+   "12日にレポートを提出する",
+   "森先生に直接連絡する",
+   "別の授業に出席する"
+  ],
+  "answer": 0,
+  "explanationVi": "Không dự học bù → báo phòng giáo vụ trước 19/11, sẽ nhận bài báo cáo thay thế.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3c2-02",
+  "skill": "reading",
+  "format": "reading-short",
+  "set": "mock-n3-2",
+  "refId": "r-n3-028",
+  "stem": "12日が締め切りだったレポートはいつ出せばいいか。",
+  "options": [
+   "22日の補講の日",
+   "12日の授業の前",
+   "19日までに教務課へ",
+   "学会が終わった日"
+  ],
+  "answer": 0,
+  "explanationVi": "12日が締め切りだったレポートは、補講の日に提出.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3c2-03",
+  "skill": "reading",
+  "format": "reading-medium",
+  "set": "mock-n3-2",
+  "refId": "r-n3-029",
+  "stem": "一人暮らしを始めたころ、筆者が一人の食事を寂しく感じたのはなぜか。",
+  "options": [
+   "家族と話しながら食べるのが当たり前だったから",
+   "料理が下手だったから",
+   "友達がいなかったから",
+   "部屋がうるさかったから"
+  ],
+  "answer": 0,
+  "explanationVi": "Quen ăn cùng gia đình vừa ăn vừa nói chuyện.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3c2-04",
+  "skill": "reading",
+  "format": "reading-medium",
+  "set": "mock-n3-2",
+  "refId": "r-n3-029",
+  "stem": "筆者が気づいた「一人の食事のよさ」として合っているものはどれか。",
+  "options": [
+   "好きな時間に好きなものを食べられること",
+   "友達を呼べること",
+   "料理を作らなくていいこと",
+   "家族と電話で話せること"
+  ],
+  "answer": 0,
+  "explanationVi": "一人なら、好きな時間に好きなものを食べられる.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3c2-05",
+  "skill": "reading",
+  "format": "reading-medium",
+  "set": "mock-n3-2",
+  "refId": "r-n3-029",
+  "stem": "筆者の今の考えに最も近いものはどれか。",
+  "options": [
+   "一人の時間を楽しめるようになって、人と食べる時間も大切に思える",
+   "一人で食べるのは寂しいので、いつも友達と食べたい",
+   "みんなで食べるより一人で食べるほうがいい",
+   "食事は早く済ませたほうがいい"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu cuối: vì đã tận hưởng được thời gian một mình nên càng trân trọng bữa ăn cùng người khác.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-01",
+  "skill": "listening",
+  "format": "listen-task",
+  "set": "mock-n3-2",
+  "script": "男：鈴木[すずき]さん、お客[きゃく]さんが来[く]るまであと十分[じゅっぷん]だよ。会議室[かいぎしつ]の準備[じゅんび]できてる？\n女：はい、いすと机[つくえ]は並[なら]べました。これからお茶[ちゃ]を用意[ようい]します。\n男：お茶[ちゃ]はお客[きゃく]さんが来[き]てからでいいよ。それより、プロジェクターがつくかどうか、確認[かくにん]してくれる？さっき調子[ちょうし]が悪[わる]かったんだ。\n女：わかりました。すぐ見[み]ます。",
+  "stem": "女[おんな]の人[ひと]はこのあとまず何[なに]をしますか。",
+  "options": [
+   "プロジェクターを確認する",
+   "お茶を用意する",
+   "いすと机を並べる",
+   "お客さんを迎えに行く"
+  ],
+  "answer": 0,
+  "explanationVi": "Trà để sau; kiểm tra máy chiếu trước.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-02",
+  "skill": "listening",
+  "format": "listen-task",
+  "set": "mock-n3-2",
+  "script": "女：明日[あした]の山登[やまのぼ]り、持[も]ち物[もの]わかった？\n男：うん。水[みず]とお弁当[べんとう]と雨具[あまぐ]だよね。\n女：お弁当[べんとう]は山[やま]の上[うえ]の店[みせ]で食[た]べるから、いらないって。\n男：そうなんだ。じゃあ、そのかわりにお金[かね]を持[も]っていかないとね。\n女：うん。あと、雨具[あまぐ]は忘[わす]れないで。午後[ごご]から雨[あめ]らしいから。",
+  "stem": "男[おとこ]の学生[がくせい]は何[なに]を持[も]っていきますか。",
+  "options": [
+   "水と雨具とお金",
+   "水とお弁当と雨具",
+   "お弁当とお金",
+   "水とお弁当とお金"
+  ],
+  "answer": 0,
+  "explanationVi": "Cơm hộp không cần, thay bằng tiền; mang nước + áo mưa.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-03",
+  "skill": "listening",
+  "format": "listen-point",
+  "set": "mock-n3-2",
+  "script": "男：料理教室[りょうりきょうしつ]、やめたんだって？楽[たの]しいって言[い]ってたのに。\n女：うん、楽[たの]しかったし、先生[せんせい]もいい人[ひと]だったんだけど。\n男：お金[かね]がかかるとか？\n女：ううん、そうじゃなくて、仕事[しごと]の時間[じかん]が変[か]わって、教室[きょうしつ]の時間[じかん]に間[ま]に合[あ]わなくなっちゃったの。",
+  "stem": "女[おんな]の人[ひと]はどうして料理教室[りょうりきょうしつ]をやめましたか。",
+  "options": [
+   "仕事の時間が変わったから",
+   "つまらなかったから",
+   "先生が厳しかったから",
+   "お金がかかるから"
+  ],
+  "answer": 0,
+  "explanationVi": "Giờ làm thay đổi nên không kịp giờ lớp.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-04",
+  "skill": "listening",
+  "format": "listen-point",
+  "set": "mock-n3-2",
+  "script": "女：北海道[ほっかいどう]旅行[りょこう]、どうだった？\n男：最高[さいこう]だったよ。料理[りょうり]もおいしかったし、景色[けしき]もきれいだった。\n女：いいなあ。\n男：でも一番[いちばん]は、牧場[ぼくじょう]で牛[うし]の世話[せわ]を体験[たいけん]できたことかな。あんな経験[けいけん]、初[はじ]めてだったから。",
+  "stem": "男[おとこ]の人[ひと]は旅行[りょこう]で何[なに]が一番[いちばん]よかったと言[い]っていますか。",
+  "options": [
+   "牧場での体験",
+   "料理",
+   "景色",
+   "ホテル"
+  ],
+  "answer": 0,
+  "explanationVi": "一番は、牧場で牛の世話を体験できたこと.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-05",
+  "skill": "listening",
+  "format": "listen-gist",
+  "set": "mock-n3-2",
+  "script": "女：最近[さいきん]、自転車[じてんしゃ]で通勤[つうきん]する人[ひと]が増[ふ]えています。運動[うんどう]になるうえに、電車[でんしゃ]の混雑[こんざつ]も避[さ]けられるからです。ただ、自転車[じてんしゃ]の事故[じこ]も増[ふ]えています。スピードを出[だ]しすぎない、夜[よる]はライトをつけるなど、ルールを守[まも]って安全[あんぜん]に乗[の]ることが大切[たいせつ]です。",
+  "stem": "女[おんな]の人[ひと]は何[なに]について話[はな]していますか。",
+  "options": [
+   "自転車通勤のよさと注意点",
+   "電車が混む理由",
+   "自転車の選び方",
+   "夜の運動のよさ"
+  ],
+  "answer": 0,
+  "explanationVi": "Ưu điểm đạp xe đi làm và lưu ý an toàn.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-06",
+  "skill": "listening",
+  "format": "listen-gist",
+  "set": "mock-n3-2",
+  "script": "女：新[あたら]しい仕事[しごと]はどう？\n男：うーん、覚[おぼ]えることが多[おお]くて大変[たいへん]だよ。毎日[まいにち]帰[かえ]りも遅[おそ]いし。\n女：そうなんだ。\n男：でも、前[まえ]の仕事[しごと]よりずっとおもしろいんだ。お客[きゃく]さんに喜[よろこ]んでもらえるのがうれしくて。だから、続[つづ]けたいと思[おも]ってる。",
+  "stem": "男[おとこ]の人[ひと]は新[あたら]しい仕事[しごと]についてどう思[おも]っていますか。",
+  "options": [
+   "大変だが、おもしろいので続けたい",
+   "大変なのでやめたい",
+   "前の仕事のほうがいい",
+   "楽なので満足している"
+  ],
+  "answer": 0,
+  "explanationVi": "Vất vả nhưng thú vị → muốn tiếp tục.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-07",
+  "skill": "listening",
+  "format": "listen-say",
+  "set": "mock-n3-2",
+  "script": "友達[ともだち]のノートを借[か]りたいです。何[なん]と言[い]いますか。",
+  "stem": "友達[ともだち]のノートを借[か]りたいです。何[なん]と言[い]いますか。",
+  "options": [
+   "ノート、貸してくれない？",
+   "ノート、借りてくれない？",
+   "ノート、貸してあげようか",
+   "ノート、借りてもらえる？"
+  ],
+  "answer": 0,
+  "explanationVi": "Mượn của bạn → 貸してくれない？",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-08",
+  "skill": "listening",
+  "format": "listen-say",
+  "set": "mock-n3-2",
+  "script": "お客[きゃく]さんに、ここで少[すこ]し待[ま]ってほしいです。何[なん]と言[い]いますか。",
+  "stem": "お客[きゃく]さんに、ここで少[すこ]し待[ま]ってほしいです。何[なん]と言[い]いますか。",
+  "options": [
+   "こちらで少々お待ちください",
+   "こちらで少々お待ちします",
+   "こちらで少々待たせてください",
+   "こちらで少々お待たせしました"
+  ],
+  "answer": 0,
+  "explanationVi": "Lịch sự nhờ khách chờ → 少々お待ちください.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-09",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n3-2",
+  "script": "男：明日[あした]、もしよかったら、一緒[いっしょ]に映画[えいが]でもどう？",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "いいね、何時にする？",
+   "うん、映画だったよ",
+   "いいえ、行きませんでした",
+   "じゃあ、見てもらおうか"
+  ],
+  "answer": 0,
+  "explanationVi": "Được rủ → nhận lời + hỏi giờ.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-10",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n3-2",
+  "script": "女：あ、そこ、ペンキ塗[ぬ]りたてですよ。",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "あ、ありがとうございます。気をつけます",
+   "はい、塗ってください",
+   "いいえ、塗りたくないです",
+   "じゃあ、塗りましょうか"
+  ],
+  "answer": 0,
+  "explanationVi": "Được nhắc sơn mới → cảm ơn, sẽ cẩn thận.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-m3d2-11",
+  "skill": "listening",
+  "format": "listen-reply",
+  "set": "mock-n3-2",
+  "script": "男：今日[きょう]はごちそうさまでした。",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "いいえ、また来てくださいね",
+   "いただきます",
+   "はい、ごちそうします",
+   "おかげさまで"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách cảm ơn bữa ăn → いいえ、また来てくださいね.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-022-1",
+  "skill": "reading",
+  "format": "reading-short",
+  "refId": "r-n3-022",
+  "stem": "21日以降に働くアルバイトは、何をしなければならないか。",
+  "options": [
+   "19日か20日の研修に参加し、参加する日を今週中に店長に伝える",
+   "10日から20日まで毎日店に来る",
+   "19日と20日の両方の研修に参加する",
+   "21日に新しいメニューを考える"
+  ],
+  "answer": 0,
+  "explanationVi": "Người làm từ 21 trở đi phải dự 1 trong 2 buổi đào tạo (19 hoặc 20) và báo ngày cho cửa hàng trưởng trong tuần này.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-023-1",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n3-023",
+  "stem": "自転車屋の人は、筆者に何と言ったか。",
+  "options": [
+   "修理するより新しい自転車を買ったほうが安い",
+   "古い自転車は修理できない",
+   "自分で修理したほうがいい",
+   "一か月あれば修理できる"
+  ],
+  "answer": 0,
+  "explanationVi": "新しいのを買ったほうが安いですよ.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-023-2",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n3-023",
+  "stem": "筆者がこの文章で一番言いたいことは何か。",
+  "options": [
+   "自分で直したおかげで、祖父の大切な思い出話を聞くことができた",
+   "古い自転車は新しい自転車より丈夫だ",
+   "自転車の修理はインターネットで調べれば簡単だ",
+   "自転車屋の人の意見は正しかった"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu cuối: nếu mua xe mới thì đã không được nghe câu chuyện ấy.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-024-1",
+  "skill": "reading",
+  "format": "reading-info",
+  "refId": "r-n3-024",
+  "stem": "平日は毎日仕事で、土曜日の夜と日曜日の午前しか時間がない人が参加できる教室はどれか。",
+  "options": [
+   "CとD",
+   "AとC",
+   "BとD",
+   "AとB"
+  ],
+  "answer": 0,
+  "explanationVi": "Tối thứ Bảy → C (18:00); sáng Chủ nhật → D (10:00).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-024-2",
+  "skill": "reading",
+  "format": "reading-info",
+  "refId": "r-n3-024",
+  "stem": "この料理教室について、正しいものはどれか。",
+  "options": [
+   "材料費は教室の日に払う",
+   "Bは小学生だけで参加できる",
+   "申し込みはインターネットでする",
+   "持ち物はとくにない"
+  ],
+  "answer": 0,
+  "explanationVi": "材料費は当日お支払いください. B là cặp con + phụ huynh; đăng ký qua quầy hoặc điện thoại; phải mang tạp dề...",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-025-1",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n3-025",
+  "stem": "何かをしてもらったときの「すみません」は、どんな気持ちを表しているか。",
+  "options": [
+   "申し訳ないという気持ちと感謝の気持ち",
+   "怒っている気持ち",
+   "相手を呼びたいという気持ち",
+   "悲しいという気持ち"
+  ],
+  "answer": 0,
+  "explanationVi": "Kết hợp cảm giác áy náy vì làm phiền và lòng biết ơn.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-025-2",
+  "skill": "reading",
+  "format": "reading-medium",
+  "refId": "r-n3-025",
+  "stem": "筆者は、本当にうれしいときどうしたいと考えているか。",
+  "options": [
+   "「ありがとう」とはっきり言いたい",
+   "「すみません」と何度も言いたい",
+   "何も言わずに頭を下げたい",
+   "手紙を書いて気持ちを伝えたい"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu cuối: khi thật sự vui thì muốn nói rõ ありがとう.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-026-1",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n3-026",
+  "stem": "十年前、この店の客が減ったのはなぜか。",
+  "options": [
+   "大きな書店ができ、インターネットで本を買う人も増えたから",
+   "店の本の数が少なくなったから",
+   "店主が手書きのカードをやめたから",
+   "商店街に人が来なくなったから"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn 3: hiệu sách lớn mở gần đó và người mua sách online tăng.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-026-2",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n3-026",
+  "stem": "店主がカードを書き始めたのは、どう考えたからか。",
+  "options": [
+   "大きな店と同じことをせず、この店にしかできないことをしようと考えた",
+   "本の値段を安くすれば客が増えると考えた",
+   "客に本の感想を書いてもらおうと考えた",
+   "店を広くすれば大きな店に勝てると考えた"
+  ],
+  "answer": 0,
+  "explanationVi": "大きな店と同じことをしても勝てない。この店にしかできないことをしよう.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-026-3",
+  "skill": "reading",
+  "format": "reading-long",
+  "refId": "r-n3-026",
+  "stem": "この文章によると、小さな本屋が続いている理由は何か。",
+  "options": [
+   "本について人と話すという、人にしかできないことをしているから",
+   "本の数がとても多いから",
+   "本の値段がほかの店より安いから",
+   "駅から近くて便利だから"
+  ],
+  "answer": 0,
+  "explanationVi": "Đoạn cuối: bán sách thì máy cũng làm được, nói chuyện về sách thì chỉ con người làm được.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-r-n3-027-1",
+  "skill": "reading",
+  "format": "reading-short",
+  "refId": "r-n3-027",
+  "stem": "ケンさんは引っ越しの日、どうすればいいか。",
+  "options": [
+   "動きやすい服で、8時半ごろリンさんのアパートへ行く",
+   "軍手を持って、9時にリンさんのアパートへ行く",
+   "8時半に新しい部屋の近くのそば屋へ行く",
+   "金曜日までにリンさんに電話をする"
+  ],
+  "answer": 0,
+  "explanationVi": "Đến lúc 8:30, mặc đồ dễ vận động; găng tay Lin chuẩn bị; chỉ liên lạc nếu bận.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-r-n3-009-1",
   "skill": "reading",
   "format": "reading-short",
@@ -4495,7 +6938,7 @@
   "skill": "reading",
   "format": "reading-short",
   "refId": "r-n3-009",
-  "stem": "返却日[へんきゃくび]が2月[にがつ]12日[じゅうににち]の本[ほん]はどうなるか。",
+  "stem": "返却日[へんきゃくび]が2月12日の本[ほん]はどうなるか。",
   "options": [
    "2月23日まで自動的に延長される",
    "2月16日までに返さなければならない",
@@ -4801,7 +7244,7 @@
   "skill": "reading",
   "format": "reading-info",
   "refId": "r-n3-015",
-  "stem": "さくら市[し]の会社[かいしゃ]で働[はたら]くグエンさんは、平日[へいじつ]は夜[よる]8時[はちじ]まで仕事[しごと]がある。N3の試験[しけん]の準備[じゅんび]と会話[かいわ]の練習[れんしゅう]をしたい。グエンさんが選[えら]ぶクラスと、払[はら]うお金[かね]はどれか。",
+  "stem": "さくら市[し]の会社[かいしゃ]で働[はたら]くグエンさんは、平日[へいじつ]は夜[よる]8時まで仕事[しごと]がある。N3の試験[しけん]の準備[じゅんび]と会話[かいわ]の練習[れんしゅう]をしたい。グエンさんが選[えら]ぶクラスと、払[はら]うお金[かね]はどれか。",
   "options": [
    "会話クラスとJLPT対策クラスで2,000円",
    "中級クラスとJLPT対策クラスで3,000円",
@@ -4837,7 +7280,7 @@
   "skill": "reading",
   "format": "reading-info",
   "refId": "r-n3-016",
-  "stem": "大学生[だいがくせい]のリンさんは、水曜日[すいようび]の午後[ごご]2時[にじ]から5時[ごじ]までプールを利用[りよう]したい。料金[りょうきん]はいくらか。",
+  "stem": "大学生[だいがくせい]のリンさんは、水曜日[すいようび]の午後[ごご]2時から5時までプールを利用[りよう]したい。料金[りょうきん]はいくらか。",
   "options": [
    "400円",
    "300円",
@@ -5931,6 +8374,3627 @@
   "answer": 0,
   "explanationVi": "Chỉ cần có tiền → Nさえあれば.",
   "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-001",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この地域[ちいき]は雨[あめ]が多[おお]く、｛湿度｝が高[たか]い。",
+  "options": [
+   "しつど",
+   "しっど",
+   "じつど",
+   "しつどう"
+  ],
+  "answer": 0,
+  "explanationVi": "湿度 = しつど (độ ẩm).",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-002",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "新[あたら]しい制度[せいど]の｛導入｝が決[き]まった。",
+  "options": [
+   "どうにゅう",
+   "どうじゅう",
+   "とうにゅう",
+   "どうにゅ"
+  ],
+  "answer": 0,
+  "explanationVi": "導入 = どうにゅう (đưa vào áp dụng).",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-003",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "冷蔵庫[れいぞうこ]の中[なか]の野菜[やさい]が｛腐って｝しまった。",
+  "options": [
+   "くさって",
+   "けずって",
+   "こおって",
+   "かわって"
+  ],
+  "answer": 0,
+  "explanationVi": "腐る = くさる (thối, hỏng).",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-004",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]は自分[じぶん]の失敗[しっぱい]を｛素直｝に認[みと]めた。",
+  "options": [
+   "すなお",
+   "そちょく",
+   "すじき",
+   "すなおう"
+  ],
+  "answer": 0,
+  "explanationVi": "素直 = すなお (thẳng thắn, ngoan).",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-005",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "計画[けいかく]は｛順調｝に進[すす]んでいる。",
+  "options": [
+   "じゅんちょう",
+   "じゅんちょ",
+   "しゅんちょう",
+   "じゅんじょう"
+  ],
+  "answer": 0,
+  "explanationVi": "順調 = じゅんちょう (thuận lợi).",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-006",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "古[ふる]い建物[たてもの]を｛壊して｝駐車場[ちゅうしゃじょう]にした。",
+  "options": [
+   "こわして",
+   "つぶして",
+   "くずして",
+   "たおして"
+  ],
+  "answer": 0,
+  "explanationVi": "壊す = こわす (phá).",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-007",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "事故[じこ]の｛原因｝はまだわかっていない。",
+  "options": [
+   "げんいん",
+   "げいいん",
+   "げんにん",
+   "がんいん"
+  ],
+  "answer": 0,
+  "explanationVi": "原因 = げんいん (nguyên nhân).",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-008",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この薬[くすり]には｛副作用｝がほとんどない。",
+  "options": [
+   "ふくさよう",
+   "ふくさくよう",
+   "ふさよう",
+   "ふくしゃよう"
+  ],
+  "answer": 0,
+  "explanationVi": "副作用 = ふくさよう (tác dụng phụ).",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-009",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼女[かのじょ]は｛穏やか｝な性格[せいかく]だ。",
+  "options": [
+   "おだやか",
+   "なごやか",
+   "さわやか",
+   "ゆるやか"
+  ],
+  "answer": 0,
+  "explanationVi": "穏やか = おだやか (điềm đạm).",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-010",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "会社[かいしゃ]の｛方針｝が大[おお]きく変[か]わった。",
+  "options": [
+   "ほうしん",
+   "ほうじん",
+   "ほしん",
+   "ほうせん"
+  ],
+  "answer": 0,
+  "explanationVi": "方針 = ほうしん (phương châm).",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-011",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "部屋[へや]の中[なか]が｛散らかって｝いる。",
+  "options": [
+   "ちらかって",
+   "さんらかって",
+   "ちぢかって",
+   "ちらばって"
+  ],
+  "answer": 0,
+  "explanationVi": "散らかる = ちらかる (bừa bộn).",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-012",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この島[しま]には珍[めずら]しい植物[しょくぶつ]が｛豊富｝にある。",
+  "options": [
+   "ほうふ",
+   "ほうぶ",
+   "ぼうふ",
+   "ほふう"
+  ],
+  "answer": 0,
+  "explanationVi": "豊富 = ほうふ (phong phú).",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-013",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "二[ふた]つの会社[かいしゃ]が｛合併｝することになった。",
+  "options": [
+   "がっぺい",
+   "ごうへい",
+   "がっへい",
+   "ごうべい"
+  ],
+  "answer": 0,
+  "explanationVi": "合併 = がっぺい (sáp nhập).",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-014",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]は｛頼もしい｝リーダーだ。",
+  "options": [
+   "たのもしい",
+   "たよもしい",
+   "らいもしい",
+   "たのしもい"
+  ],
+  "answer": 0,
+  "explanationVi": "頼もしい = たのもしい (đáng tin cậy).",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-015",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "環境[かんきょう]問題[もんだい]に｛関心｝を持[も]つ若者[わかもの]が増[ふ]えた。",
+  "options": [
+   "かんしん",
+   "かんじん",
+   "けんしん",
+   "かいしん"
+  ],
+  "answer": 0,
+  "explanationVi": "関心 = かんしん (quan tâm).",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-016",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "社員[しゃいん]の｛不満｝が高[たか]まっている。",
+  "options": [
+   "ふまん",
+   "ぶまん",
+   "ふめん",
+   "ふまい"
+  ],
+  "answer": 0,
+  "explanationVi": "不満 = ふまん (bất mãn).",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-017",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "地震[じしん]に｛備えて｝水[みず]を買[か]っておいた。",
+  "options": [
+   "そなえて",
+   "ととのえて",
+   "かかえて",
+   "たくわえて"
+  ],
+  "answer": 0,
+  "explanationVi": "備える = そなえる (phòng bị).",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-018",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "試合[しあい]は｛延長｝戦[せん]になった。",
+  "options": [
+   "えんちょう",
+   "えんちょ",
+   "いんちょう",
+   "えんじょう"
+  ],
+  "answer": 0,
+  "explanationVi": "延長 = えんちょう (kéo dài, hiệp phụ).",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-019",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "国民[こくみん]の｛義務｝を果[は]たす。",
+  "options": [
+   "ぎむ",
+   "ぎも",
+   "ぎぶ",
+   "きむ"
+  ],
+  "answer": 0,
+  "explanationVi": "義務 = ぎむ (nghĩa vụ).",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-020",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]の話[はなし]は｛矛盾｝している。",
+  "options": [
+   "むじゅん",
+   "ほこじゅん",
+   "むしゅん",
+   "もじゅん"
+  ],
+  "answer": 0,
+  "explanationVi": "矛盾 = むじゅん (mâu thuẫn).",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-021",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "地面[じめん]が雨[あめ]で｛湿って｝いる。",
+  "options": [
+   "しめって",
+   "ぬれって",
+   "しつって",
+   "うるおって"
+  ],
+  "answer": 0,
+  "explanationVi": "湿る = しめる (ẩm).",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-022",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "今年[ことし]は米[こめ]が｛豊作｝だった。",
+  "options": [
+   "ほうさく",
+   "ほうさ",
+   "ぶさく",
+   "ほうざく"
+  ],
+  "answer": 0,
+  "explanationVi": "豊作 = ほうさく (được mùa).",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-023",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "国[くに]の｛財政｝が厳[きび]しくなっている。",
+  "options": [
+   "ざいせい",
+   "さいせい",
+   "ざいしょう",
+   "ざいぜい"
+  ],
+  "answer": 0,
+  "explanationVi": "財政 = ざいせい (tài chính).",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-024",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "犯人[はんにん]は警察[けいさつ]に｛捕まった｝。",
+  "options": [
+   "つかまった",
+   "とらまった",
+   "ほまった",
+   "つかった"
+  ],
+  "answer": 0,
+  "explanationVi": "捕まる = つかまる (bị bắt).",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-025",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]の作品[さくひん]は｛独特｝の雰囲気[ふんいき]がある。",
+  "options": [
+   "どくとく",
+   "どくどく",
+   "とくとく",
+   "どくと"
+  ],
+  "answer": 0,
+  "explanationVi": "独特 = どくとく (độc đáo).",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-031",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "注文[ちゅうもん]を｛うけたまわり｝ました。",
+  "options": [
+   "承り",
+   "受り",
+   "賜り",
+   "請り"
+  ],
+  "answer": 0,
+  "explanationVi": "うけたまわる = 承る (khiêm nhường: nhận).",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-032",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この町[まち]の｛じんこう｝は増[ふ]え続[つづ]けている。",
+  "options": [
+   "人口",
+   "人工",
+   "人校",
+   "仁口"
+  ],
+  "answer": 0,
+  "explanationVi": "じんこう (dân số) = 人口. 人工 = nhân tạo.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-033",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "あの選手[せんしゅ]は記録[きろく]を｛やぶった｝。",
+  "options": [
+   "破った",
+   "被った",
+   "波った",
+   "敗った"
+  ],
+  "answer": 0,
+  "explanationVi": "Phá kỷ lục = 記録を破る. 敗る cũng đọc やぶる nhưng nghĩa là đánh bại đối thủ.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-034",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "これは｛かくじつ｝な情報[じょうほう]だ。",
+  "options": [
+   "確実",
+   "確日",
+   "格実",
+   "隔実"
+  ],
+  "answer": 0,
+  "explanationVi": "かくじつ = 確実 (chắc chắn).",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-035",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "古[ふる]い習慣[しゅうかん]が今[いま]も｛のこって｝いる。",
+  "options": [
+   "残って",
+   "戻って",
+   "浅って",
+   "銭って"
+  ],
+  "answer": 0,
+  "explanationVi": "のこる = 残る (còn lại).",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-036",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "彼[かれ]の意見[いけん]には｛さんせい｝できない。",
+  "options": [
+   "賛成",
+   "賛正",
+   "参成",
+   "讃成"
+  ],
+  "answer": 0,
+  "explanationVi": "さんせい = 賛成 (tán thành).",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-037",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "社長[しゃちょう]の判断[はんだん]に｛したがう｝。",
+  "options": [
+   "従う",
+   "徒う",
+   "縦う",
+   "促う"
+  ],
+  "answer": 0,
+  "explanationVi": "したがう = 従う (tuân theo).",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-038",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この仕事[しごと]には｛せきにん｝がある。",
+  "options": [
+   "責任",
+   "積任",
+   "績任",
+   "責認"
+  ],
+  "answer": 0,
+  "explanationVi": "せきにん = 責任 (trách nhiệm).",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-039",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "お湯[ゆ]が｛さめない｝うちに飲[の]んでください。",
+  "options": [
+   "冷めない",
+   "覚めない",
+   "醒めない",
+   "寒めない"
+  ],
+  "answer": 0,
+  "explanationVi": "さめる (nguội) = 冷める. 覚める = tỉnh giấc.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-040",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "駅[えき]の｛かいさつ｝で待[ま]ち合[あ]わせた。",
+  "options": [
+   "改札",
+   "改冊",
+   "開札",
+   "解札"
+  ],
+  "answer": 0,
+  "explanationVi": "かいさつ = 改札 (cửa soát vé).",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-041",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "海外[かいがい]への｛ゆしゅつ｝が増[ふ]えている。",
+  "options": [
+   "輸出",
+   "輪出",
+   "諭出",
+   "愉出"
+  ],
+  "answer": 0,
+  "explanationVi": "ゆしゅつ = 輸出 (xuất khẩu).",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-042",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "目標[もくひょう]を｛たっせい｝するまで頑張[がんば]る。",
+  "options": [
+   "達成",
+   "達生",
+   "達性",
+   "遠成"
+  ],
+  "answer": 0,
+  "explanationVi": "たっせい = 達成 (đạt được).",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-043",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "彼[かれ]は約束[やくそく]を｛まもらない｝。",
+  "options": [
+   "守らない",
+   "護らない",
+   "衛らない",
+   "宇らない"
+  ],
+  "answer": 0,
+  "explanationVi": "まもる (giữ lời hứa) = 守る.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-044",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "参加者[さんかしゃ]を｛ぼしゅう｝している。",
+  "options": [
+   "募集",
+   "慕集",
+   "暮集",
+   "墓集"
+  ],
+  "answer": 0,
+  "explanationVi": "ぼしゅう = 募集 (tuyển, chiêu mộ).",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-045",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "あの店[みせ]はいつも｛にぎやか｝だ。",
+  "options": [
+   "賑やか",
+   "振やか",
+   "晴やか",
+   "和やか"
+  ],
+  "answer": 0,
+  "explanationVi": "にぎやか = 賑やか. 和やか = なごやか.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-046",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この書類[しょるい]に｛しょめい｝してください。",
+  "options": [
+   "署名",
+   "書名",
+   "暑名",
+   "緒名"
+  ],
+  "answer": 0,
+  "explanationVi": "しょめい (ký tên) = 署名. 書名 = tên sách.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-047",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "失敗[しっぱい]の原因[げんいん]を｛さぐる｝。",
+  "options": [
+   "探る",
+   "深る",
+   "採る",
+   "捜る"
+  ],
+  "answer": 0,
+  "explanationVi": "さぐる = 探る (dò tìm).",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-048",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "道路[どうろ]の｛ほそう｝工事[こうじ]が行[おこな]われている。",
+  "options": [
+   "舗装",
+   "補装",
+   "舗操",
+   "捕装"
+  ],
+  "answer": 0,
+  "explanationVi": "ほそう = 舗装 (rải mặt đường).",
+  "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-051",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この調査[ちょうさ]は（　）公式[こうしき]のものだ。",
+  "options": [
+   "非",
+   "不",
+   "未",
+   "無"
+  ],
+  "answer": 0,
+  "explanationVi": "非公式 = không chính thức.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-052",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この計画[けいかく]はまだ（　）完成[かんせい]だ。",
+  "options": [
+   "未",
+   "非",
+   "無",
+   "不"
+  ],
+  "answer": 0,
+  "explanationVi": "未完成 = chưa hoàn thành.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-053",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "最近[さいきん]、（　）責任[せきにん]な発言[はつげん]が多[おお]い。",
+  "options": [
+   "無",
+   "非",
+   "未",
+   "否"
+  ],
+  "answer": 0,
+  "explanationVi": "無責任 = vô trách nhiệm.",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-054",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この店[みせ]はサービスが（　）十分[じゅうぶん]だ。",
+  "options": [
+   "不",
+   "無",
+   "非",
+   "未"
+  ],
+  "answer": 0,
+  "explanationVi": "不十分 = không đủ.",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-055",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この書類[しょるい]はもう確認（　）です。",
+  "options": [
+   "済み",
+   "切り",
+   "付き",
+   "込み"
+  ],
+  "answer": 0,
+  "explanationVi": "確認済み = đã kiểm tra xong.",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-056",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この素材[そざい]は水[みず]を通[とお]さない。つまり、防水（　）が高[たか]い。",
+  "options": [
+   "性",
+   "化",
+   "感",
+   "観"
+  ],
+  "answer": 0,
+  "explanationVi": "防水性 = tính chống nước.",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-057",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "このビルは（　）高層[こうそう]ビルと呼[よ]ばれている。",
+  "options": [
+   "超",
+   "高",
+   "最",
+   "極"
+  ],
+  "answer": 0,
+  "explanationVi": "超高層ビル = tòa nhà siêu cao tầng.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-058",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この機械[きかい]は（　）性能[せいのう]で人気[にんき]がある。",
+  "options": [
+   "高",
+   "上",
+   "長",
+   "多"
+  ],
+  "answer": 0,
+  "explanationVi": "高性能 = hiệu năng cao.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-059",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "（　）校舎[こうしゃ]は取[と]り壊[こわ]され、新[あたら]しい校舎[こうしゃ]が建[た]った。",
+  "options": [
+   "旧",
+   "元",
+   "古",
+   "昔"
+  ],
+  "answer": 0,
+  "explanationVi": "旧校舎 = khu nhà trường cũ.",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-060",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "彼[かれ]は経済[けいざい]問題[もんだい]の専門（　）だ。",
+  "options": [
+   "家",
+   "者",
+   "員",
+   "士"
+  ],
+  "answer": 0,
+  "explanationVi": "専門家 = chuyên gia.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-061",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "外国人[がいこくじん]観光客[かんこうきゃく]の数[かず]は、昨年[さくねん]（　）で二倍[にばい]になった。",
+  "options": [
+   "比",
+   "対",
+   "当",
+   "前"
+  ],
+  "answer": 0,
+  "explanationVi": "昨年比 = so với năm ngoái.",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-062",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "このレストランは予約（　）なので、電話[でんわ]してから行[い]こう。",
+  "options": [
+   "制",
+   "式",
+   "法",
+   "型"
+  ],
+  "answer": 0,
+  "explanationVi": "予約制 = chế độ đặt trước.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-063",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この学校[がっこう]は（　）人数[にんずう]のクラスで、先生[せんせい]が一人一人[ひとりひとり]をよく見[み]てくれる。",
+  "options": [
+   "少",
+   "小",
+   "短",
+   "低"
+  ],
+  "answer": 0,
+  "explanationVi": "少人数 = số người ít.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-064",
+  "skill": "vocab",
+  "format": "word-formation",
+  "stem": "この会社[かいしゃ]は（　）年度[ねんど]から新[あたら]しい制度[せいど]を始[はじ]める。",
+  "options": [
+   "来",
+   "次",
+   "翌",
+   "後"
+  ],
+  "answer": 0,
+  "explanationVi": "来年度 = năm tài chính tới.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-071",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "新商品[しんしょうひん]の（　）を広[ひろ]げるため、テレビで宣伝[せんでん]した。",
+  "options": [
+   "知名度",
+   "好感度",
+   "満足度",
+   "難易度"
+  ],
+  "answer": 0,
+  "explanationVi": "Tăng độ nhận biết → 知名度.",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-072",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "長時間[ちょうじかん]パソコンを使[つか]ったので、目[め]が（　）してきた。",
+  "options": [
+   "しょぼしょぼ",
+   "ぼろぼろ",
+   "ぺらぺら",
+   "ごろごろ"
+  ],
+  "answer": 0,
+  "explanationVi": "Mắt mỏi, díp lại → 目がしょぼしょぼする.",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-073",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このプロジェクトの（　）は木村[きむら]さんにお願[ねが]いした。",
+  "options": [
+   "取りまとめ",
+   "取り消し",
+   "取り替え",
+   "取り扱い"
+  ],
+  "answer": 0,
+  "explanationVi": "Phụ trách tổng hợp, điều phối → 取りまとめ.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-074",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼[かれ]は失敗[しっぱい]しても（　）にめげず、何度[なんど]も挑戦[ちょうせん]した。",
+  "options": [
+   "いっこう",
+   "とうてい",
+   "まるで",
+   "さっぱり"
+  ],
+  "answer": 0,
+  "explanationVi": "Chẳng hề nản → いっこうにめげず.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-075",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "お客様[きゃくさま]の（　）に応[こた]えられるよう、サービスを改善[かいぜん]した。",
+  "options": [
+   "ニーズ",
+   "ルーズ",
+   "ペース",
+   "ブーム"
+  ],
+  "answer": 0,
+  "explanationVi": "Đáp ứng nhu cầu → ニーズに応える.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-076",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "会議[かいぎ]で反対[はんたい]意見[いけん]が出[で]て、議論[ぎろん]が（　）した。",
+  "options": [
+   "白熱",
+   "熱中",
+   "発熱",
+   "加熱"
+  ],
+  "answer": 0,
+  "explanationVi": "Tranh luận nóng lên → 議論が白熱する.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-077",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼女[かのじょ]はいつも（　）な服装[ふくそう]で、目立[めだ]たない。",
+  "options": [
+   "地味",
+   "派手",
+   "素朴",
+   "上品"
+  ],
+  "answer": 0,
+  "explanationVi": "Không nổi bật → 地味 (giản dị, nhạt).",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-078",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "予算[よさん]が足[た]りないため、計画[けいかく]を大幅[おおはば]に（　）することになった。",
+  "options": [
+   "縮小",
+   "縮図",
+   "短縮",
+   "削減"
+  ],
+  "answer": 0,
+  "explanationVi": "Thu nhỏ quy mô kế hoạch → 計画を縮小する. (削減 dùng với chi phí/số lượng.)",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-079",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "夜中[よなか]に何度[なんど]も目[め]が覚[さ]めて、（　）眠[ねむ]れなかった。",
+  "options": [
+   "ろくに",
+   "まさに",
+   "とっくに",
+   "じかに"
+  ],
+  "answer": 0,
+  "explanationVi": "Không ngủ được tử tế → ろくに〜ない.",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-080",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この地域[ちいき]は交通[こうつう]の（　）がよく、住[す]みやすい。",
+  "options": [
+   "便",
+   "面",
+   "点",
+   "際"
+  ],
+  "answer": 0,
+  "explanationVi": "Giao thông thuận tiện → 交通の便がいい.",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-081",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "急[きゅう]な仕事[しごと]が入[はい]り、旅行[りょこう]を（　）した。",
+  "options": [
+   "断念",
+   "失望",
+   "放置",
+   "拒否"
+  ],
+  "answer": 0,
+  "explanationVi": "Đành từ bỏ (kế hoạch) → 断念する.",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-082",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "社長[しゃちょう]は新[あたら]しい事業[じぎょう]に（　）な姿勢[しせい]を見[み]せている。",
+  "options": [
+   "積極的",
+   "消極的",
+   "部分的",
+   "一時的"
+  ],
+  "answer": 0,
+  "explanationVi": "Thái độ tích cực với dự án mới → 積極的.",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-083",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この料理[りょうり]は材料[ざいりょう]の味[あじ]を（　）ために、調味料[ちょうみりょう]を少[すく]なくしている。",
+  "options": [
+   "生かす",
+   "生える",
+   "生む",
+   "生きる"
+  ],
+  "answer": 0,
+  "explanationVi": "Phát huy vị nguyên liệu → 味を生かす.",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-084",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼[かれ]はけがをしていたが、（　）試合[しあい]に出場[しゅつじょう]した。",
+  "options": [
+   "あえて",
+   "かえって",
+   "せめて",
+   "どうせ"
+  ],
+  "answer": 0,
+  "explanationVi": "Dù bị thương vẫn cố tình ra sân → あえて (dám, cố ý làm).",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-085",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "長[なが]い交渉[こうしょう]の末[すえ]、ようやく両社[りょうしゃ]の意見[いけん]が（　）した。",
+  "options": [
+   "一致",
+   "一定",
+   "一律",
+   "統一"
+  ],
+  "answer": 0,
+  "explanationVi": "Ý kiến thống nhất → 意見が一致する.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-086",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "最近[さいきん]は物価[ぶっか]が上[あ]がり、生活[せいかつ]が（　）なってきた。",
+  "options": [
+   "苦しく",
+   "痛く",
+   "重く",
+   "細く"
+  ],
+  "answer": 0,
+  "explanationVi": "Cuộc sống chật vật (về tiền) → 生活が苦しい.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-087",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このドラマは（　）が予想[よそう]できず、毎週[まいしゅう]楽[たの]しみだ。",
+  "options": [
+   "展開",
+   "開発",
+   "発展",
+   "展示"
+  ],
+  "answer": 0,
+  "explanationVi": "Diễn biến (phim) → 展開.",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-088",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "書類[しょるい]に記入[きにゅう]漏[も]れがないか、（　）確認[かくにん]してください。",
+  "options": [
+   "念のため",
+   "思わず",
+   "案外",
+   "いきなり"
+  ],
+  "answer": 0,
+  "explanationVi": "Để cho chắc → 念のため.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-089",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼[かれ]の提案[ていあん]は（　）的[てき]で、すぐには実現[じつげん]できない。",
+  "options": [
+   "理想",
+   "現実",
+   "具体",
+   "実用"
+  ],
+  "answer": 0,
+  "explanationVi": "Lý tưởng nên khó thực hiện ngay → 理想的.",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-090",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "台風[たいふう]の影響[えいきょう]で、野菜[やさい]の価格[かかく]が（　）している。",
+  "options": [
+   "高騰",
+   "上達",
+   "増進",
+   "向上"
+  ],
+  "answer": 0,
+  "explanationVi": "Giá tăng vọt → 価格が高騰する.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-091",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このアパートは駅[えき]から遠[とお]いが、その（　）家賃[やちん]が安[やす]い。",
+  "options": [
+   "分",
+   "上",
+   "末",
+   "際"
+  ],
+  "answer": 0,
+  "explanationVi": "Bù lại → その分.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-092",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "社員[しゃいん]の意見[いけん]を（　）、新[あたら]しいルールが作[つく]られた。",
+  "options": [
+   "踏まえて",
+   "控えて",
+   "抱えて",
+   "構えて"
+  ],
+  "answer": 0,
+  "explanationVi": "Dựa trên ý kiến → 意見を踏まえて.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-093",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼女[かのじょ]は人前[ひとまえ]で話[はな]すのが苦手[にがて]で、いつも（　）してしまう。",
+  "options": [
+   "おどおど",
+   "いきいき",
+   "わくわく",
+   "のびのび"
+  ],
+  "answer": 0,
+  "explanationVi": "Rụt rè, lúng túng → おどおど.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-094",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "契約[けいやく]の内容[ないよう]を（　）に理解[りかい]してからサインしてください。",
+  "options": [
+   "十分",
+   "存分",
+   "充実",
+   "満足"
+  ],
+  "answer": 0,
+  "explanationVi": "Hiểu đầy đủ → 十分に理解する.",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-095",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "新[あたら]しい薬[くすり]の効果[こうか]はまだ（　）されていない。",
+  "options": [
+   "実証",
+   "実施",
+   "実行",
+   "実現"
+  ],
+  "answer": 0,
+  "explanationVi": "Chưa được chứng minh thực nghiệm → 実証.",
+  "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-101",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この案[あん]は<u>ひとまず</u>保留[ほりゅう]にしよう。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この案はとりあえず保留にしよう",
+   "この案はずっと保留にしよう",
+   "この案はすぐに保留にしよう",
+   "この案は必ず保留にしよう"
+  ],
+  "answer": 0,
+  "explanationVi": "ひとまず ≈ とりあえず (tạm thời).",
+  "week": 7,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-102",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]の説明[せつめい]は<u>あいまい</u>だった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼の説明ははっきりしなかった",
+   "彼の説明は長かった",
+   "彼の説明は正しかった",
+   "彼の説明はおもしろかった"
+  ],
+  "answer": 0,
+  "explanationVi": "あいまい = mơ hồ ≈ はっきりしない.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-103",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この仕事[しごと]は<u>手[て]が空[あ]いて</u>いる人[ひと]に頼[たの]もう。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この仕事はひまな人に頼もう",
+   "この仕事は器用な人に頼もう",
+   "この仕事は経験がある人に頼もう",
+   "この仕事は力がある人に頼もう"
+  ],
+  "answer": 0,
+  "explanationVi": "手が空く = rảnh tay ≈ ひま.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-104",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>たちまち</u>商品[しょうひん]が売[う]り切[き]れた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "あっという間に商品が売り切れた",
+   "少しずつ商品が売り切れた",
+   "ようやく商品が売り切れた",
+   "予想どおり商品が売り切れた"
+  ],
+  "answer": 0,
+  "explanationVi": "たちまち ≈ あっという間に.",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-105",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]は<u>ありふれた</u>話[はなし]しかしない。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼はどこにでもある話しかしない",
+   "彼は珍しい話しかしない",
+   "彼は怖い話しかしない",
+   "彼は長い話しかしない"
+  ],
+  "answer": 0,
+  "explanationVi": "ありふれた = tầm thường, ở đâu cũng có.",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-106",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「会議[かいぎ]は<u>速[すみ]やかに</u>終[お]わった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "会議はすぐに終わった",
+   "会議は静かに終わった",
+   "会議は無事に終わった",
+   "会議はやっと終わった"
+  ],
+  "answer": 0,
+  "explanationVi": "速やかに ≈ すぐに (nhanh chóng).",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-107",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>くたくた</u>になって家[いえ]に帰[かえ]った。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "とても疲れて家に帰った",
+   "とても怒って家に帰った",
+   "とても喜んで家に帰った",
+   "とても急いで家に帰った"
+  ],
+  "answer": 0,
+  "explanationVi": "くたくた = mệt rã rời.",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-108",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この方法[ほうほう]は<u>効率[こうりつ]がいい</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この方法はむだが少ない",
+   "この方法は新しい",
+   "この方法は人気がある",
+   "この方法は安全だ"
+  ],
+  "answer": 0,
+  "explanationVi": "効率がいい = hiệu quả ≈ ít lãng phí.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-109",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼女[かのじょ]は<u>しきりに</u>時計[とけい]を見[み]ていた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼女は何度も時計を見ていた",
+   "彼女はじっと時計を見ていた",
+   "彼女はときどき時計を見ていた",
+   "彼女はちらっと時計を見ていた"
+  ],
+  "answer": 0,
+  "explanationVi": "しきりに = liên tục, nhiều lần.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-110",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この地域[ちいき]は<u>物騒[ぶっそう]</u>だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この地域は安全ではない",
+   "この地域はうるさい",
+   "この地域は不便だ",
+   "この地域は物価が高い"
+  ],
+  "answer": 0,
+  "explanationVi": "物騒 = nguy hiểm, mất an ninh.",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-111",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]は<u>ぶっきらぼう</u>に答[こた]えた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼は愛想なく答えた",
+   "彼は丁寧に答えた",
+   "彼は小さい声で答えた",
+   "彼はすぐに答えた"
+  ],
+  "answer": 0,
+  "explanationVi": "ぶっきらぼう = cộc lốc ≈ 愛想がない.",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-112",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>かねて</u>から留学[りゅうがく]したいと思[おも]っていた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "以前から留学したいと思っていた",
+   "最近留学したいと思っていた",
+   "急に留学したいと思った",
+   "少しだけ留学したいと思っていた"
+  ],
+  "answer": 0,
+  "explanationVi": "かねて ≈ 以前から (từ trước).",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-113",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この件[けん]は<u>見合[みあ]わせる</u>ことになった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この件はしばらく行わないことになった",
+   "この件はすぐ行うことになった",
+   "この件は別の人が行うことになった",
+   "この件は内容を変えることになった"
+  ],
+  "answer": 0,
+  "explanationVi": "見合わせる = tạm hoãn.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-114",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]の態度[たいど]は<u>ずうずうしい</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼の態度は遠慮がない",
+   "彼の態度は礼儀正しい",
+   "彼の態度は冷たい",
+   "彼の態度は弱々しい"
+  ],
+  "answer": 0,
+  "explanationVi": "ずうずうしい = trơ trẽn ≈ 遠慮がない.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-115",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>案[あん]の定[じょう]</u>、彼[かれ]は遅刻[ちこく]してきた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "思ったとおり、彼は遅刻してきた",
+   "意外にも、彼は遅刻してきた",
+   "珍しく、彼は遅刻してきた",
+   "残念ながら、彼は遅刻してきた"
+  ],
+  "answer": 0,
+  "explanationVi": "案の定 = đúng như dự đoán.",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-116",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「その知[し]らせを聞[き]いて<u>うろたえた</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "その知らせを聞いて慌てた",
+   "その知らせを聞いて喜んだ",
+   "その知らせを聞いて安心した",
+   "その知らせを聞いて怒った"
+  ],
+  "answer": 0,
+  "explanationVi": "うろたえる = cuống, hoảng ≈ 慌てる.",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-117",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この規則[きそく]は<u>およそ</u>五十年前[ごじゅうねんまえ]に作[つく]られた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この規則はだいたい五十年前に作られた",
+   "この規則はちょうど五十年前に作られた",
+   "この規則は五十年以上前に作られた",
+   "この規則は五十年もかけて作られた"
+  ],
+  "answer": 0,
+  "explanationVi": "およそ ≈ だいたい (khoảng).",
+  "week": 23,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-118",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼女[かのじょ]は<u>無口[むくち]</u>な人[ひと]だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼女はあまり話さない人だ",
+   "彼女はよく笑う人だ",
+   "彼女は怒りやすい人だ",
+   "彼女は嘘をつかない人だ"
+  ],
+  "answer": 0,
+  "explanationVi": "無口 = ít nói.",
+  "week": 24,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-121",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「手軽[てがる]」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "このレシピなら、忙しい朝でも手軽に作れる",
+   "彼は手軽な性格で、友達が多い",
+   "この荷物は手軽なので、一人では運べない",
+   "手軽な雨が一日中降っていた"
+  ],
+  "answer": 0,
+  "explanationVi": "手軽 = đơn giản, dễ làm.",
+  "week": 8,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-122",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「見落[みお]とす」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "確認したつもりだったが、大事な間違いを見落としていた",
+   "屋上から下の町を見落とした",
+   "久しぶりに会った友達を見落として、あいさつした",
+   "窓から花火を見落として楽しんだ"
+  ],
+  "answer": 0,
+  "explanationVi": "見落とす = bỏ sót.",
+  "week": 9,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-123",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「さしつかえない」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "さしつかえなければ、お名前を教えていただけますか",
+   "この道はさしつかえないので、通れません",
+   "彼はさしつかえない人で、すぐ怒る",
+   "雨がさしつかえなく降っている"
+  ],
+  "answer": 0,
+  "explanationVi": "さしつかえない = không có trở ngại (lịch sự: nếu không phiền).",
+  "week": 10,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-124",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「生[い]かす」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "留学の経験を生かして、通訳の仕事をしている",
+   "毎日水をやって、花を生かしている",
+   "冷たい料理を電子レンジで生かした",
+   "先生の話を生かして、静かに聞いた"
+  ],
+  "answer": 0,
+  "explanationVi": "生かす = tận dụng, phát huy (kinh nghiệm).",
+  "week": 11,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-125",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「目覚[めざ]ましい」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "この十年で、この国の経済は目覚ましい発展をとげた",
+   "毎朝、目覚ましい時計の音で起きる",
+   "夜中に目覚ましい音がして、眠れなかった",
+   "彼は目覚ましいので、朝早く起きられる"
+  ],
+  "answer": 0,
+  "explanationVi": "目覚ましい = đáng kinh ngạc (tiến bộ, phát triển).",
+  "week": 12,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-126",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「取[と]り組[く]む」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "市は、ごみを減らす活動に積極的に取り組んでいる",
+   "二人は駅で取り組んで、いっしょに帰った",
+   "洗濯物を外に取り組んだ",
+   "彼の意見を取り組んで、計画を変えた"
+  ],
+  "answer": 0,
+  "explanationVi": "取り組む = nỗ lực giải quyết, bắt tay vào.",
+  "week": 13,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-127",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「ゆとり」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "時間にゆとりを持って、家を出た",
+   "この服はゆとりなので、すぐ破れた",
+   "彼はゆとりに走って、電車に間に合った",
+   "スープがゆとりで、少し冷たい"
+  ],
+  "answer": 0,
+  "explanationVi": "ゆとり = dư dả, thong thả.",
+  "week": 14,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-128",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「はかどる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "静かな図書館だと、勉強がはかどる",
+   "体重がはかどって、服が着られなくなった",
+   "雨がはかどって、川があふれた",
+   "新しい店がはかどって、町が便利になった"
+  ],
+  "answer": 0,
+  "explanationVi": "はかどる = (công việc) tiến triển nhanh.",
+  "week": 15,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-129",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「ふさわしい」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "面接には、その場にふさわしい服装で行くべきだ",
+   "彼の帰りがふさわしくて、心配した",
+   "このかばんはふさわしいので、たくさん入る",
+   "今日はふさわしい天気で、暑い"
+  ],
+  "answer": 0,
+  "explanationVi": "ふさわしい = phù hợp, xứng.",
+  "week": 16,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-130",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「打[う]ち明[あ]ける」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "ずっと隠していた悩みを、親友に打ち明けた",
+   "朝になって、空がだんだん打ち明けてきた",
+   "店の窓を打ち明けて、空気を入れた",
+   "会議の結果を全員に打ち明けて、メールで送った"
+  ],
+  "answer": 0,
+  "explanationVi": "打ち明ける = thổ lộ (bí mật, tâm sự).",
+  "week": 17,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-131",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「心当[こころあ]たり」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "財布をなくした場所に心当たりはありませんか",
+   "彼は心当たりの優しい人だ",
+   "試験に合格して、心当たりした",
+   "心当たりに友達の家へ遊びに行った"
+  ],
+  "answer": 0,
+  "explanationVi": "心当たり = manh mối, điều nghĩ ra được.",
+  "week": 18,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-132",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「まちまち」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "この問題については、人によって意見がまちまちだ",
+   "駅の前に店がまちまち並んでいる",
+   "彼はまちまち遅刻してくる",
+   "雨がまちまち降り続いている"
+  ],
+  "answer": 0,
+  "explanationVi": "まちまち = mỗi nơi/người một khác.",
+  "week": 19,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-133",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「にわかに」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "晴れていた空が、にわかに暗くなった",
+   "毎日にわかに運動を続けている",
+   "にわかに準備をして、時間をかけて作った",
+   "彼はにわかな性格で、いつも落ち着いている"
+  ],
+  "answer": 0,
+  "explanationVi": "にわかに = đột nhiên.",
+  "week": 20,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-134",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「受[う]け入[い]れる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "その町は、毎年多くの留学生を受け入れている",
+   "かばんに本を受け入れて、出かけた",
+   "新しい薬を受け入れて、かぜが治った",
+   "冷蔵庫に牛乳を受け入れた"
+  ],
+  "answer": 0,
+  "explanationVi": "受け入れる = tiếp nhận (người, ý kiến).",
+  "week": 21,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n2-135",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「いたって」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "手術のあと、祖父はいたって元気に過ごしている",
+   "彼はいたって会議に遅れてきた",
+   "駅までいたって十分かかる",
+   "いたって明日は雨が降るでしょう"
+  ],
+  "answer": 0,
+  "explanationVi": "いたって = vô cùng, hết sức (trang trọng).",
+  "week": 22,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-001",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この店[みせ]は｛営業｝時間[じかん]が長[なが]い。",
+  "options": [
+   "えいぎょう",
+   "えいごう",
+   "えいきょう",
+   "えぎょう"
+  ],
+  "answer": 0,
+  "explanationVi": "営業 = えいぎょう (kinh doanh, mở cửa).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-002",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "毎日[まいにち]｛規則｝正[ただ]しい生活[せいかつ]をしている。",
+  "options": [
+   "きそく",
+   "きぞく",
+   "きそっく",
+   "きしょく"
+  ],
+  "answer": 0,
+  "explanationVi": "規則 = きそく (quy tắc).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-003",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]の意見[いけん]に｛反対｝する人[ひと]は少[すく]なかった。",
+  "options": [
+   "はんたい",
+   "はんだい",
+   "ほんたい",
+   "はんてい"
+  ],
+  "answer": 0,
+  "explanationVi": "反対 = はんたい (phản đối).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-004",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "電車[でんしゃ]の中[なか]で財布[さいふ]を｛拾った｝。",
+  "options": [
+   "ひろった",
+   "はらった",
+   "ひらった",
+   "すくった"
+  ],
+  "answer": 0,
+  "explanationVi": "拾う = ひろう (nhặt).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-005",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この道[みち]は夜[よる]になると｛危険｝だ。",
+  "options": [
+   "きけん",
+   "きげん",
+   "ぎけん",
+   "きっけん"
+  ],
+  "answer": 0,
+  "explanationVi": "危険 = きけん (nguy hiểm). 機嫌 mới là きげん.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-006",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "テストの｛結果｝を先生[せんせい]に聞[き]いた。",
+  "options": [
+   "けっか",
+   "けつか",
+   "けっが",
+   "けいか"
+  ],
+  "answer": 0,
+  "explanationVi": "結果 = けっか (kết quả).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-007",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "大切[たいせつ]な書類[しょるい]を｛机｝の引[ひ]き出[だ]しに入[い]れた。",
+  "options": [
+   "つくえ",
+   "いす",
+   "たな",
+   "はこ"
+  ],
+  "answer": 0,
+  "explanationVi": "机 = つくえ (bàn).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-008",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "犬[いぬ]が急[きゅう]に｛吠え｝始[はじ]めた。",
+  "options": [
+   "ほえ",
+   "なき",
+   "さけび",
+   "うなり"
+  ],
+  "answer": 0,
+  "explanationVi": "吠える = ほえる (sủa).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-009",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼女[かのじょ]は｛熱心｝に日本語[にほんご]を勉強[べんきょう]している。",
+  "options": [
+   "ねっしん",
+   "ねつしん",
+   "ねっじん",
+   "ねいしん"
+  ],
+  "answer": 0,
+  "explanationVi": "熱心 = ねっしん (nhiệt tình, chăm chỉ).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-010",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "荷物[にもつ]を駅[えき]まで｛運んで｝もらった。",
+  "options": [
+   "はこんで",
+   "はごんで",
+   "うんで",
+   "まわんで"
+  ],
+  "answer": 0,
+  "explanationVi": "運ぶ = はこぶ (chở, mang).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-011",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この町[まち]は｛治安｝がいい。",
+  "options": [
+   "ちあん",
+   "じあん",
+   "ちわん",
+   "しあん"
+  ],
+  "answer": 0,
+  "explanationVi": "治安 = ちあん (an ninh, trật tự).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-012",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "会議[かいぎ]の｛準備｝はもうできている。",
+  "options": [
+   "じゅんび",
+   "じゅんぴ",
+   "しゅんび",
+   "じゅうび"
+  ],
+  "answer": 0,
+  "explanationVi": "準備 = じゅんび (chuẩn bị).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-013",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "庭[にわ]の木[き]が大[おお]きく｛育った｝。",
+  "options": [
+   "そだった",
+   "いだった",
+   "はぐった",
+   "のびった"
+  ],
+  "answer": 0,
+  "explanationVi": "育つ = そだつ (lớn lên).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-014",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "新[あたら]しい｛商品｝が来月[らいげつ]発売[はつばい]される。",
+  "options": [
+   "しょうひん",
+   "しょひん",
+   "しょうびん",
+   "そうひん"
+  ],
+  "answer": 0,
+  "explanationVi": "商品 = しょうひん (sản phẩm).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-015",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "遠[とお]くに富士山[ふじさん]が｛浮かんで｝見[み]える。",
+  "options": [
+   "うかんで",
+   "ふかんで",
+   "うがんで",
+   "しずかんで"
+  ],
+  "answer": 0,
+  "explanationVi": "浮かぶ = うかぶ (nổi lên, hiện lên).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-016",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "車[くるま]の｛事故｝で道[みち]が混[こ]んでいる。",
+  "options": [
+   "じこ",
+   "じこう",
+   "しこ",
+   "じっこ"
+  ],
+  "answer": 0,
+  "explanationVi": "事故 = じこ (tai nạn).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-017",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この服[ふく]はサイズが｛合わない｝。",
+  "options": [
+   "あわない",
+   "かわない",
+   "にあわない",
+   "まわない"
+  ],
+  "answer": 0,
+  "explanationVi": "合う = あう (vừa, hợp).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-018",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "台風[たいふう]で電車[でんしゃ]が｛停止｝した。",
+  "options": [
+   "ていし",
+   "ていじ",
+   "てんし",
+   "ちょうし"
+  ],
+  "answer": 0,
+  "explanationVi": "停止 = ていし (dừng).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-019",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼[かれ]はいつも｛笑顔｝であいさつする。",
+  "options": [
+   "えがお",
+   "わらいがお",
+   "えかお",
+   "しょうがん"
+  ],
+  "answer": 0,
+  "explanationVi": "笑顔 = えがお (khuôn mặt tươi cười).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-020",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "空港[くうこう]で荷物[にもつ]の重[おも]さを｛量った｝。",
+  "options": [
+   "はかった",
+   "かかった",
+   "はった",
+   "けいった"
+  ],
+  "answer": 0,
+  "explanationVi": "量る = はかる (cân, đo).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-021",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この地方[ちほう]は冬[ふゆ]の｛寒さ｝が厳[きび]しい。",
+  "options": [
+   "さむさ",
+   "かんさ",
+   "つめたさ",
+   "さぶさ"
+  ],
+  "answer": 0,
+  "explanationVi": "寒さ = さむさ (cái lạnh).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-022",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "工場[こうじょう]では多[おお]くの機械[きかい]が｛動いて｝いる。",
+  "options": [
+   "うごいて",
+   "どういて",
+   "はたらいて",
+   "ゆれいて"
+  ],
+  "answer": 0,
+  "explanationVi": "動く = うごく (chuyển động, chạy).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-023",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "両親[りょうしん]に留学[りゅうがく]のことを｛相談｝した。",
+  "options": [
+   "そうだん",
+   "そうたん",
+   "しょうだん",
+   "そだん"
+  ],
+  "answer": 0,
+  "explanationVi": "相談 = そうだん (bàn bạc, hỏi ý kiến).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-024",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この川[かわ]は流[なが]れが｛速い｝。",
+  "options": [
+   "はやい",
+   "そくい",
+   "すばやい",
+   "おそい"
+  ],
+  "answer": 0,
+  "explanationVi": "速い = はやい (nhanh).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-025",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "毎月[まいつき]の｛収入｝は多[おお]くない。",
+  "options": [
+   "しゅうにゅう",
+   "しゅにゅう",
+   "しゅうにゅ",
+   "しゅうりゅう"
+  ],
+  "answer": 0,
+  "explanationVi": "収入 = しゅうにゅう (thu nhập).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-031",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "駅[えき]の前[まえ]で友達[ともだち]を｛まって｝いる。",
+  "options": [
+   "待って",
+   "持って",
+   "侍って",
+   "特って"
+  ],
+  "answer": 0,
+  "explanationVi": "まつ = 待つ (đợi). 持つ = もつ.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-032",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この料理[りょうり]は｛あじ｝が薄[うす]い。",
+  "options": [
+   "味",
+   "未",
+   "妹",
+   "昧"
+  ],
+  "answer": 0,
+  "explanationVi": "あじ = 味 (vị).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-033",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "夏休[なつやす]みに｛かいがい｝旅行[りょこう]をした。",
+  "options": [
+   "海外",
+   "毎外",
+   "海害",
+   "界外"
+  ],
+  "answer": 0,
+  "explanationVi": "かいがい = 海外 (nước ngoài).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-034",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "部屋[へや]の電気[でんき]を｛けして｝ください。",
+  "options": [
+   "消して",
+   "決して",
+   "削して",
+   "化して"
+  ],
+  "answer": 0,
+  "explanationVi": "けす = 消す (tắt). 決して = けっして (tuyệt đối không).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-035",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "二[ふた]つの絵[え]を｛くらべて｝みた。",
+  "options": [
+   "比べて",
+   "較べて",
+   "並べて",
+   "北べて"
+  ],
+  "answer": 0,
+  "explanationVi": "くらべる = 比べる (so sánh). 並べる = ならべる.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-036",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "毎朝[まいあさ]、｛しんぶん｝を読[よ]む。",
+  "options": [
+   "新聞",
+   "新問",
+   "親聞",
+   "新間"
+  ],
+  "answer": 0,
+  "explanationVi": "しんぶん = 新聞 (báo).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-037",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "試験[しけん]に｛ごうかく｝した。",
+  "options": [
+   "合格",
+   "合各",
+   "会格",
+   "合確"
+  ],
+  "answer": 0,
+  "explanationVi": "ごうかく = 合格 (đỗ).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-038",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "シャツを｛あらって｝干[ほ]した。",
+  "options": [
+   "洗って",
+   "流って",
+   "汚って",
+   "浅って"
+  ],
+  "answer": 0,
+  "explanationVi": "あらう = 洗う (giặt, rửa).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-039",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この問題[もんだい]の｛こたえ｝がわからない。",
+  "options": [
+   "答え",
+   "応え",
+   "筈え",
+   "回え"
+  ],
+  "answer": 0,
+  "explanationVi": "こたえ (đáp án) = 答え.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-040",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "彼[かれ]は｛ちから｝が強[つよ]い。",
+  "options": [
+   "力",
+   "刀",
+   "方",
+   "万"
+  ],
+  "answer": 0,
+  "explanationVi": "ちから = 力 (sức).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-041",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "コンサートの｛せき｝を予約[よやく]した。",
+  "options": [
+   "席",
+   "度",
+   "庫",
+   "帯"
+  ],
+  "answer": 0,
+  "explanationVi": "せき = 席 (chỗ ngồi).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-042",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "電車[でんしゃ]がなかなか｛すすまない｝。",
+  "options": [
+   "進まない",
+   "追まない",
+   "道まない",
+   "送まない"
+  ],
+  "answer": 0,
+  "explanationVi": "すすむ = 進む (tiến lên).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-043",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "この町[まち]の｛れきし｝を調[しら]べた。",
+  "options": [
+   "歴史",
+   "暦史",
+   "歴始",
+   "歴使"
+  ],
+  "answer": 0,
+  "explanationVi": "れきし = 歴史 (lịch sử).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-044",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "壁[かべ]にカレンダーを｛かけた｝。",
+  "options": [
+   "掛けた",
+   "欠けた",
+   "駆けた",
+   "書けた"
+  ],
+  "answer": 0,
+  "explanationVi": "treo = 掛ける. 欠ける = thiếu; 駆ける = chạy.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-045",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "道[みち]が｛せまくて｝車[くるま]が通[とお]れない。",
+  "options": [
+   "狭くて",
+   "峡くて",
+   "挟くて",
+   "細くて"
+  ],
+  "answer": 0,
+  "explanationVi": "せまい = 狭い (hẹp). 細い = ほそい.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-046",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "来週[らいしゅう]の会議[かいぎ]に｛しゅっせき｝する。",
+  "options": [
+   "出席",
+   "出度",
+   "出籍",
+   "主席"
+  ],
+  "answer": 0,
+  "explanationVi": "しゅっせき = 出席 (có mặt).",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-047",
+  "skill": "vocab",
+  "format": "kanji-write",
+  "stem": "朝[あさ]は道[みち]がとても｛こんで｝いる。",
+  "options": [
+   "混んで",
+   "困んで",
+   "婚んで",
+   "根んで"
+  ],
+  "answer": 0,
+  "explanationVi": "こむ (đông đúc) = 混む.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-051",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "朝[あさ]から何[なに]も食[た]べていないので、おなかが（　）だ。",
+  "options": [
+   "ぺこぺこ",
+   "ぴかぴか",
+   "ふらふら",
+   "どきどき"
+  ],
+  "answer": 0,
+  "explanationVi": "Đói meo → おなかがぺこぺこ.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-052",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この映画[えいが]は（　）が多[おお]くて、子[こ]どもにはわかりにくい。",
+  "options": [
+   "場面",
+   "場所",
+   "場合",
+   "立場"
+  ],
+  "answer": 0,
+  "explanationVi": "Phim có nhiều cảnh → 場面 (cảnh).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-053",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "雨[あめ]がやんだので、傘[かさ]を（　）歩[ある]いた。",
+  "options": [
+   "たたんで",
+   "しめて",
+   "とじて",
+   "おって"
+  ],
+  "answer": 0,
+  "explanationVi": "Gấp ô → 傘をたたむ.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-054",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "時間[じかん]に（　）な人[ひと]は、いつも約束[やくそく]より早[はや]く来[く]る。",
+  "options": [
+   "正確",
+   "丁寧",
+   "確実",
+   "正直"
+  ],
+  "answer": 0,
+  "explanationVi": "Đúng giờ → 時間に正確.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-055",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "大事[だいじ]な試験[しけん]の前[まえ]なので、（　）して眠[ねむ]れない。",
+  "options": [
+   "緊張",
+   "感動",
+   "安心",
+   "満足"
+  ],
+  "answer": 0,
+  "explanationVi": "Hồi hộp trước kỳ thi → 緊張.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-056",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "レポートの（　）は来週[らいしゅう]の金曜日[きんようび]です。",
+  "options": [
+   "締め切り",
+   "終わり",
+   "最後",
+   "期間"
+  ],
+  "answer": 0,
+  "explanationVi": "Hạn nộp báo cáo → 締め切り.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-057",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この本[ほん]は難[むずか]しくて、（　）しか読[よ]めなかった。",
+  "options": [
+   "半分",
+   "半年",
+   "半日",
+   "前半"
+  ],
+  "answer": 0,
+  "explanationVi": "Chỉ đọc được một nửa → 半分.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-058",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "友達[ともだち]に借[か]りた本[ほん]を（　）しまった。",
+  "options": [
+   "なくして",
+   "なおして",
+   "わすれて",
+   "こわして"
+  ],
+  "answer": 0,
+  "explanationVi": "Làm mất sách đã mượn → なくす.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-059",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "新[あたら]しい仕事[しごと]にはもう（　）ましたか。",
+  "options": [
+   "慣れ",
+   "習い",
+   "覚え",
+   "知り"
+  ],
+  "answer": 0,
+  "explanationVi": "Quen với công việc mới → 仕事に慣れる.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-060",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼[かれ]は（　）で、いつも冗談[じょうだん]を言[い]ってみんなを笑[わら]わせる。",
+  "options": [
+   "ユーモアがあって",
+   "マナーがよくて",
+   "スピードがあって",
+   "バランスがよくて"
+  ],
+  "answer": 0,
+  "explanationVi": "Hay nói đùa làm mọi người cười → ユーモアがある.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-061",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "道[みち]に迷[まよ]ったので、交番[こうばん]で（　）を聞[き]いた。",
+  "options": [
+   "行き方",
+   "考え方",
+   "使い方",
+   "読み方"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi đường đi → 行き方.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-062",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このスープは少[すこ]し（　）ので、水[みず]を足[た]した。",
+  "options": [
+   "しょっぱい",
+   "すっぱい",
+   "にがい",
+   "あまい"
+  ],
+  "answer": 0,
+  "explanationVi": "Mặn quá nên thêm nước → しょっぱい.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-063",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "ドアに指[ゆび]を（　）、けがをしてしまった。",
+  "options": [
+   "はさんで",
+   "つかんで",
+   "にぎって",
+   "たたいて"
+  ],
+  "answer": 0,
+  "explanationVi": "Kẹp ngón tay vào cửa → はさむ.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-064",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "パーティーの料理[りょうり]が（　）しまい、足[た]りなくなった。",
+  "options": [
+   "なくなって",
+   "かわって",
+   "おわって",
+   "きれて"
+  ],
+  "answer": 0,
+  "explanationVi": "Đồ ăn hết sạch → なくなる.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-065",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "引[ひ]っ越[こ]しの（　）に近所[きんじょ]の人[ひと]へタオルを配[くば]った。",
+  "options": [
+   "あいさつ",
+   "おれい",
+   "おいわい",
+   "おみまい"
+  ],
+  "answer": 0,
+  "explanationVi": "Chào hàng xóm khi chuyển đến → 引っ越しのあいさつ.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-066",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このカメラは（　）が簡単[かんたん]で、だれでも使[つか]える。",
+  "options": [
+   "操作",
+   "作業",
+   "動作",
+   "工作"
+  ],
+  "answer": 0,
+  "explanationVi": "Thao tác máy dễ → 操作.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-067",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "山田[やまだ]さんは（　）なので、約束[やくそく]を必[かなら]ず守[まも]る。",
+  "options": [
+   "まじめ",
+   "わがまま",
+   "のんき",
+   "いいかげん"
+  ],
+  "answer": 0,
+  "explanationVi": "Nghiêm túc nên luôn giữ hẹn → まじめ.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-068",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "かぜをひいたので、会社[かいしゃ]を（　）。",
+  "options": [
+   "休んだ",
+   "止めた",
+   "欠けた",
+   "抜けた"
+  ],
+  "answer": 0,
+  "explanationVi": "Nghỉ làm → 会社を休む.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-069",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "お客[きゃく]さんが来[く]るので、部屋[へや]を（　）片付[かたづ]けた。",
+  "options": [
+   "きちんと",
+   "ぐっすり",
+   "ゆっくり",
+   "うっかり"
+  ],
+  "answer": 0,
+  "explanationVi": "Dọn dẹp gọn gàng → きちんと片付ける.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-070",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "このアパートは駅[えき]から近[ちか]いが、家賃[やちん]が（　）高[たか]い。",
+  "options": [
+   "かなり",
+   "なかなか",
+   "ちっとも",
+   "まったく"
+  ],
+  "answer": 0,
+  "explanationVi": "Khá đắt → かなり高い. (まったく đi với phủ định.)",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-071",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "注文[ちゅうもん]した品物[しなもの]が（　）届[とど]かない。",
+  "options": [
+   "なかなか",
+   "そろそろ",
+   "たまたま",
+   "ときどき"
+  ],
+  "answer": 0,
+  "explanationVi": "Mãi không đến → なかなか + phủ định.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-072",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "会議[かいぎ]の時間[じかん]が3時から4時に（　）になった。",
+  "options": [
+   "変更",
+   "交換",
+   "交代",
+   "変化"
+  ],
+  "answer": 0,
+  "explanationVi": "Đổi giờ họp → 変更.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-073",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "試合[しあい]に負[ま]けて、とても（　）。",
+  "options": [
+   "くやしい",
+   "うらやましい",
+   "はずかしい",
+   "なつかしい"
+  ],
+  "answer": 0,
+  "explanationVi": "Thua trận → cay cú, tiếc → くやしい.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-074",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この地域[ちいき]では、ごみを出[だ]す日[ひ]が（　）決[き]まっている。",
+  "options": [
+   "曜日ごとに",
+   "一日中",
+   "毎年",
+   "いつの間にか"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngày đổ rác cố định theo thứ → 曜日ごとに.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-075",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "パソコンが急[きゅう]に（　）、作[つく]っていた資料[しりょう]が消[き]えてしまった。",
+  "options": [
+   "固まって",
+   "曲がって",
+   "閉まって",
+   "決まって"
+  ],
+  "answer": 0,
+  "explanationVi": "Máy tính bị đơ → パソコンが固まる.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-081",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この部屋[へや]はとても<u>静[しず]か</u>だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この部屋は音がほとんどしない",
+   "この部屋はとても広い",
+   "この部屋はとてもきれいだ",
+   "この部屋には人が多い"
+  ],
+  "answer": 0,
+  "explanationVi": "静か = yên tĩnh ≈ 音がほとんどしない.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-082",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]は<u>うそをついた</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼は本当ではないことを言った",
+   "彼は大きな声で言った",
+   "彼は何も言わなかった",
+   "彼は秘密を話した"
+  ],
+  "answer": 0,
+  "explanationVi": "うそをつく = nói dối.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-083",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>さっき</u>田中[たなか]さんから電話[でんわ]があった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "少し前に田中さんから電話があった",
+   "昨日田中さんから電話があった",
+   "何度も田中さんから電話があった",
+   "朝早く田中さんから電話があった"
+  ],
+  "answer": 0,
+  "explanationVi": "さっき = lúc nãy ≈ 少し前に.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-084",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この仕事[しごと]は<u>たいくつ</u>だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この仕事はつまらない",
+   "この仕事は難しい",
+   "この仕事は忙しい",
+   "この仕事は危ない"
+  ],
+  "answer": 0,
+  "explanationVi": "退屈 = chán ≈ つまらない.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-085",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>あらゆる</u>方法[ほうほう]を試[ため]した。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "すべての方法を試した",
+   "新しい方法を試した",
+   "簡単な方法を試した",
+   "いくつかの方法を試した"
+  ],
+  "answer": 0,
+  "explanationVi": "あらゆる = mọi ≈ すべての.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-086",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼女[かのじょ]は<u>ぜんぜん</u>疲[つか]れていないようだ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼女は少しも疲れていないようだ",
+   "彼女はとても疲れているようだ",
+   "彼女は少し疲れているようだ",
+   "彼女はもう疲れたようだ"
+  ],
+  "answer": 0,
+  "explanationVi": "ぜんぜん〜ない ≈ 少しも〜ない.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-087",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この問題[もんだい]は<u>やさしい</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この問題は簡単だ",
+   "この問題は大切だ",
+   "この問題は古い",
+   "この問題は長い"
+  ],
+  "answer": 0,
+  "explanationVi": "易しい = dễ ≈ 簡単.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-088",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「明日[あした]の会議[かいぎ]は<u>中止</u>になった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "明日の会議はなくなった",
+   "明日の会議は遅くなった",
+   "明日の会議は場所が変わった",
+   "明日の会議は短くなった"
+  ],
+  "answer": 0,
+  "explanationVi": "中止 = hủy ≈ なくなる.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-089",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「駅[えき]で<u>偶然[ぐうぜん]</u>先生[せんせい]に会[あ]った。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "駅でたまたま先生に会った",
+   "駅で約束して先生に会った",
+   "駅で久しぶりに先生に会った",
+   "駅で毎日先生に会った"
+  ],
+  "answer": 0,
+  "explanationVi": "偶然 = tình cờ ≈ たまたま.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-090",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この店[みせ]は<u>いつも</u>こんでいる。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この店はつねにこんでいる",
+   "この店はときどきこんでいる",
+   "この店はたまにこんでいる",
+   "この店は週末だけこんでいる"
+  ],
+  "answer": 0,
+  "explanationVi": "いつも ≈ つねに (luôn luôn).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-091",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]の話[はなし]は<u>大げさ</u>だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼は実際より大きく話す",
+   "彼は話すのが上手だ",
+   "彼の話は長い",
+   "彼の話は声が大きい"
+  ],
+  "answer": 0,
+  "explanationVi": "大げさ = phóng đại.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-092",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「荷物[にもつ]を<u>あずかって</u>もらえますか。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "しばらく荷物を置かせてもらえますか",
+   "荷物を運んでもらえますか",
+   "荷物を送ってもらえますか",
+   "荷物を買ってもらえますか"
+  ],
+  "answer": 0,
+  "explanationVi": "預かる = giữ hộ ≈ cho gửi đồ một lúc.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-093",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>そろそろ</u>帰[かえ]りましょう。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "もうすぐ帰る時間です、帰りましょう",
+   "急いで帰りましょう",
+   "いっしょに帰りましょう",
+   "ゆっくり帰りましょう"
+  ],
+  "answer": 0,
+  "explanationVi": "そろそろ = sắp đến lúc.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-094",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この料理[りょうり]は<u>手間[てま]がかかる</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この料理は作るのに時間と労力が必要だ",
+   "この料理はお金がかかる",
+   "この料理は手で食べる",
+   "この料理はすぐできる"
+  ],
+  "answer": 0,
+  "explanationVi": "手間がかかる = tốn công sức.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-095",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼[かれ]は<u>がっかりした</u>顔[かお]をしていた。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "彼は残念そうな顔をしていた",
+   "彼はうれしそうな顔をしていた",
+   "彼は怒った顔をしていた",
+   "彼は眠そうな顔をしていた"
+  ],
+  "answer": 0,
+  "explanationVi": "がっかり = thất vọng ≈ 残念そう.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-096",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「この服[ふく]は<u>派手[はで]</u>だ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "この服は色や形が目立つ",
+   "この服は地味だ",
+   "この服は安い",
+   "この服は古い"
+  ],
+  "answer": 0,
+  "explanationVi": "派手 = sặc sỡ, nổi bật.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-097",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「会議[かいぎ]は<u>予定[よてい]どおり</u>終[お]わった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。",
+  "options": [
+   "会議は決めていた時間に終わった",
+   "会議は早く終わった",
+   "会議は遅れて終わった",
+   "会議は途中で終わった"
+  ],
+  "answer": 0,
+  "explanationVi": "予定どおり = đúng như dự định.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-101",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「さっそく」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "新しいパソコンが届いたので、さっそく使ってみた",
+   "さっそく雨が降ってきたので、傘をさした",
+   "彼はさっそく遅刻する人だ",
+   "昨日はさっそく寝てしまった"
+  ],
+  "answer": 0,
+  "explanationVi": "さっそく = ngay (chủ động làm ngay khi có dịp).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-102",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「通[かよ]う」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "毎週土曜日に料理教室に通っている",
+   "道を渡るとき、車が通った",
+   "昨日、友達の家に一度通った",
+   "手紙が友達に通った"
+  ],
+  "answer": 0,
+  "explanationVi": "通う = đi đều đặn (học, làm).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-103",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「似合[にあ]う」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "その帽子、あなたによく似合っていますね",
+   "兄と私は顔がよく似合っている",
+   "二人の意見が似合って、すぐに決まった",
+   "この鍵はドアに似合わない"
+  ],
+  "answer": 0,
+  "explanationVi": "似合う = hợp (trang phục với người). Giống mặt = 似ている.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-104",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「うっかり」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "うっかりして、宿題を家に忘れてきた",
+   "うっかり勉強したので、試験に合格した",
+   "毎朝うっかり起きている",
+   "うっかり準備したので、うまくいった"
+  ],
+  "answer": 0,
+  "explanationVi": "うっかり = lơ đễnh, sơ ý.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-105",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「片付[かたづ]ける」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "食事のあと、テーブルの上を片付けた",
+   "友達に本を片付けてもらった",
+   "新しい服を片付けて出かけた",
+   "駅までバスで片付けた"
+  ],
+  "answer": 0,
+  "explanationVi": "片付ける = dọn dẹp.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-106",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「ぴったり」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "このくつは私の足にぴったりだ",
+   "雨がぴったり降っている",
+   "彼はぴったり笑った",
+   "ぴったり疲れたので休んだ"
+  ],
+  "answer": 0,
+  "explanationVi": "ぴったり = vừa khít.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-107",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「間[ま]に合[あ]う」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "走ったので、電車に間に合った",
+   "この服はサイズがよく間に合う",
+   "二人の考えが間に合った",
+   "先生の説明が間に合って、よくわかった"
+  ],
+  "answer": 0,
+  "explanationVi": "間に合う = kịp (giờ).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-108",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「むだ」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "使わない物を買うのはお金のむだだ",
+   "この料理はむだでおいしい",
+   "彼はむだな人で、みんなに好かれている",
+   "むだに着いたので、少し待った"
+  ],
+  "answer": 0,
+  "explanationVi": "むだ = lãng phí.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-109",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「取[と]り消[け]す」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "都合が悪くなったので、ホテルの予約を取り消した",
+   "黒板の字を取り消した",
+   "部屋の電気を取り消した",
+   "かばんから財布を取り消した"
+  ],
+  "answer": 0,
+  "explanationVi": "取り消す = hủy (đặt chỗ, lời nói). Xóa bảng = 消す.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-110",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「たまる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "忙しくて、仕事がたまってしまった",
+   "雨がたまって、試合が中止になった",
+   "毎朝、駅で友達とたまる",
+   "新しい店がたまって、町がにぎやかだ"
+  ],
+  "answer": 0,
+  "explanationVi": "たまる = dồn lại, tích tụ.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-111",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「必死[ひっし]」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "電車に乗り遅れないように、必死で走った",
+   "必死な天気で、外に出られない",
+   "この料理は必死においしい",
+   "彼は必死な性格で、いつも笑っている"
+  ],
+  "answer": 0,
+  "explanationVi": "必死 = dốc hết sức.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-112",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「交換[こうかん]」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "買ったシャツが小さかったので、大きいサイズと交換してもらった",
+   "駅で電車を交換した",
+   "先生の意見が交換して、驚いた",
+   "夏から秋に季節が交換した"
+  ],
+  "answer": 0,
+  "explanationVi": "交換 = đổi (vật này lấy vật kia). Đổi tàu = 乗り換える.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-113",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「つまり」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "彼は母の兄の息子、つまり私のいとこだ",
+   "雨が降った。つまり、試合は行われた",
+   "つまり、明日は晴れるでしょうか",
+   "おなかがすいた。つまり、もう少し待とう"
+  ],
+  "answer": 0,
+  "explanationVi": "つまり = nói cách khác, tức là.",
+  "week": 6,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-v-n3-114",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「通[つう]じる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。",
+  "options": [
+   "下手な英語だったが、なんとか意味が通じた",
+   "毎日、学校に通じている",
+   "彼女とは昨日、駅で通じた",
+   "窓を開けると、風がよく通じて寒い"
+  ],
+  "answer": 0,
+  "explanationVi": "通じる = (ý) được hiểu, thông suốt.",
+  "week": 6,
   "source": "curated",
   "reviewed": false
  }

@@ -66,7 +66,7 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
       .sort((a, b) => order[sectionOf(a)] - order[sectionOf(b)] || skillOrder[a.skill] - skillOrder[b.skill] || a.id.localeCompare(b.id))
       .map((q) => {
         const m: Mcq = shuffleOptions(fromQuestion(q));
-        const r = q.skill === 'reading' && q.refId ? store.reading.get(q.refId) : undefined;
+        const r = (q.skill === 'reading' || q.format === 'grammar-passage') && q.refId ? store.reading.get(q.refId) : undefined;
         if (r) m.passage = { title: r.title, body: r.body };
         return { q, m };
       });

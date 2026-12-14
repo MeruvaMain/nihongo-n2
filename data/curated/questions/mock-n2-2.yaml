@@ -1,0 +1,708 @@
+# Đề thi thử N2 số 2 (rút gọn). Chỉ dùng trong mục Thi thử.
+- id: q-m2a2-01
+  skill: vocab
+  format: kanji-reading
+  set: mock-n2-2
+  stem: 新[あたら]しい機械[きかい]の｛操作｝に慣[な]れた。
+  options:
+    - そうさ
+    - そうさく
+    - しょうさ
+    - そうざ
+  answer: 0
+  explanationVi: 操作 = そうさ (thao tác).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-02
+  skill: vocab
+  format: kanji-reading
+  set: mock-n2-2
+  stem: 彼[かれ]は自分[じぶん]の意見[いけん]を｛主張｝した。
+  options:
+    - しゅちょう
+    - しゅうちょう
+    - しゅちょ
+    - じゅちょう
+  answer: 0
+  explanationVi: 主張 = しゅちょう (chủ trương, khẳng định).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-03
+  skill: vocab
+  format: kanji-reading
+  set: mock-n2-2
+  stem: 荷物[にもつ]を棚[たな]に｛載せた｝。
+  options:
+    - のせた
+    - おせた
+    - さいせた
+    - もせた
+  answer: 0
+  explanationVi: 載せる = のせる (đặt lên).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-04
+  skill: vocab
+  format: kanji-reading
+  set: mock-n2-2
+  stem: この話[はなし]は｛極めて｝重要[じゅうよう]だ。
+  options:
+    - きわめて
+    - きょくめて
+    - ごくめて
+    - はなはだめて
+  answer: 0
+  explanationVi: 極めて = きわめて (cực kỳ).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-05
+  skill: vocab
+  format: kanji-reading
+  set: mock-n2-2
+  stem: 両国[りょうこく]の｛貿易｝が拡大[かくだい]している。
+  options:
+    - ぼうえき
+    - ぼうやく
+    - ぼえき
+    - もうえき
+  answer: 0
+  explanationVi: 貿易 = ぼうえき (mậu dịch).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-06
+  skill: vocab
+  format: kanji-write
+  set: mock-n2-2
+  stem: 雨[あめ]で試合[しあい]が｛ちゅうだん｝された。
+  options:
+    - 中断
+    - 中段
+    - 注断
+    - 中団
+  answer: 0
+  explanationVi: ちゅうだん = 中断 (gián đoạn).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-07
+  skill: vocab
+  format: kanji-write
+  set: mock-n2-2
+  stem: 毎朝[まいあさ]、植物[しょくぶつ]に水[みず]を｛あたえる｝。
+  options:
+    - 与える
+    - 写える
+    - 予える
+    - 輿える
+  answer: 0
+  explanationVi: あたえる = 与える.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-08
+  skill: vocab
+  format: kanji-write
+  set: mock-n2-2
+  stem: この地域[ちいき]は｛かんきょう｝に恵[めぐ]まれている。
+  options:
+    - 環境
+    - 還境
+    - 環鏡
+    - 観境
+  answer: 0
+  explanationVi: かんきょう = 環境.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-09
+  skill: vocab
+  format: word-formation
+  set: mock-n2-2
+  stem: この書類[しょるい]は（　）提出[ていしゅつ]なので、もう一度[いちど]確認[かくにん]してください。
+  options:
+    - 未
+    - 非
+    - 不
+    - 無
+  answer: 0
+  explanationVi: 未提出 = chưa nộp.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-10
+  skill: vocab
+  format: word-formation
+  set: mock-n2-2
+  stem: このアプリは使[つか]い（　）がいい。
+  options:
+    - 勝手
+    - 方
+    - 心地
+    - 具合
+  answer: 0
+  explanationVi: 使い勝手がいい = dễ sử dụng.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-11
+  skill: vocab
+  format: context
+  set: mock-n2-2
+  stem: 新[あたら]しい企画[きかく]について、部長[ぶちょう]の（　）を得[え]た。
+  options:
+    - 了承
+    - 了見
+    - 承知
+    - 納得
+  answer: 0
+  explanationVi: Nhận được sự chấp thuận → 了承を得る.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-12
+  skill: vocab
+  format: context
+  set: mock-n2-2
+  stem: 台風[たいふう]が近[ちか]づいているため、イベントは（　）中止[ちゅうし]となった。
+  options:
+    - やむを得ず
+    - 思わず
+    - うっかり
+    - たまたま
+  answer: 0
+  explanationVi: Bất đắc dĩ phải hủy → やむを得ず.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-13
+  skill: vocab
+  format: context
+  set: mock-n2-2
+  stem: 彼[かれ]は細[こま]かいところまで（　）チェックする。
+  options:
+    - 念入りに
+    - おおまかに
+    - 気軽に
+    - ざっと
+  answer: 0
+  explanationVi: Kiểm tra kỹ lưỡng → 念入りに.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-14
+  skill: vocab
+  format: paraphrase
+  set: mock-n2-2
+  stem: 「彼女[かのじょ]の話[はなし]は<u>つじつまが合[あ]わない</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。
+  options:
+    - 彼女の話は筋が通っていない
+    - 彼女の話はおもしろくない
+    - 彼女の話は長すぎる
+    - 彼女の話は声が小さい
+  answer: 0
+  explanationVi: つじつまが合わない = không logic, mâu thuẫn.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-15
+  skill: vocab
+  format: paraphrase
+  set: mock-n2-2
+  stem: 「<u>あいにく</u>、その日[ひ]は予定[よてい]がある。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。
+  options:
+    - 残念ながら、その日は予定がある
+    - 幸い、その日は予定がある
+    - たまたま、その日は予定がある
+    - もちろん、その日は予定がある
+  answer: 0
+  explanationVi: あいにく ≈ 残念ながら.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2a2-16
+  skill: vocab
+  format: usage
+  set: mock-n2-2
+  stem: 「見[み]合[あ]わせる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。
+  options:
+    - 強風のため、電車は運転を見合わせている
+    - 二枚の写真を見合わせて、違いを探した
+    - 駅で友達と見合わせて、一緒に帰った
+    - この服は私に見合わせている
+  answer: 0
+  explanationVi: 見合わせる = tạm ngừng (vận hành). (So sánh ảnh = 見比べる.)
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-01
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: 彼[かれ]は医者[いしゃ]の注意[ちゅうい]（　）、毎晩[まいばん]お酒[さけ]を飲[の]んでいる。
+  options:
+    - をよそに
+    - をもとに
+    - をこめて
+    - を通じて
+  answer: 0
+  explanationVi: Phớt lờ lời nhắc → をよそに.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-02
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: この問題[もんだい]は、専門家[せんもんか]（　）解決[かいけつ]が難[むずか]しい。
+  options:
+    - でさえ
+    - だけに
+    - ばかりか
+    - ながら
+  answer: 0
+  explanationVi: Ngay cả chuyên gia cũng khó → でさえ.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-03
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: 一度[いちど]約束[やくそく]した（　）、守[まも]らなければならない。
+  options:
+    - 以上
+    - 一方
+    - 反面
+    - 末
+  answer: 0
+  explanationVi: Đã hứa thì phải giữ → 以上.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-04
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: 彼女[かのじょ]は、悲[かな]しい（　）、涙[なみだ]一[ひと]つ見[み]せなかった。
+  options:
+    - だろうに
+    - ばかりに
+    - あまり
+    - からこそ
+  answer: 0
+  explanationVi: Chắc là buồn lắm vậy mà... → だろうに.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-05
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: 試験[しけん]の結果[けっか]（　）、留学[りゅうがく]できるかどうかが決[き]まる。
+  options:
+    - 次第で
+    - どころか
+    - にしては
+    - にもまして
+  answer: 0
+  explanationVi: Tùy vào kết quả → 次第で.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-06
+  skill: grammar
+  format: grammar-select
+  set: mock-n2-2
+  stem: 「先生[せんせい]、明日[あした]の授業[じゅぎょう]の資料[しりょう]を（　）よろしいでしょうか。」
+  options:
+    - 拝見しても
+    - ご覧になっても
+    - 見られても
+    - お見えになっても
+  answer: 0
+  explanationVi: Khiêm nhường của 見る → 拝見する.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-07
+  skill: grammar
+  format: grammar-order
+  set: mock-n2-2
+  stem: 彼[かれ]は ＿＿ ＿＿ ★ ＿＿ 人[ひと]ではない。
+  options:
+    - そんな
+    - ことで
+    - あきらめる
+    - ような
+  answer: 2
+  explanationVi: 'Thứ tự đúng: そんな ことで あきらめる ような → ô ★ là あきらめる.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-08
+  skill: grammar
+  format: grammar-order
+  set: mock-n2-2
+  stem: この店[みせ]は ＿＿ ＿＿ ★ ＿＿ 人気[にんき]がある。
+  options:
+    - 味
+    - もさることながら
+    - 店員の
+    - サービスでも
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 味 もさることながら 店員の サービスでも → ô ★ là 店員の.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-p1
+  skill: grammar
+  format: grammar-passage
+  set: mock-n2-2
+  refId: r-n2-040
+  stem: （１）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - ことにしている
+    - ことになっている
+    - ことがある
+    - ことはない
+  answer: 0
+  explanationVi: Thói quen tự quyết → ことにしている.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-p2
+  skill: grammar
+  format: grammar-passage
+  set: mock-n2-2
+  refId: r-n2-040
+  stem: （２）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - 際
+    - うちに
+    - 以来
+    - とたんに
+  answer: 0
+  explanationVi: Khi (nhân dịp) đi du lịch Tohoku → 旅した際.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-p3
+  skill: grammar
+  format: grammar-passage
+  set: mock-n2-2
+  refId: r-n2-040
+  stem: （３）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - それがきっかけで
+    - それにもかかわらず
+    - それはさておき
+    - それどころか
+  answer: 0
+  explanationVi: Chuyện trò là cơ duyên dẫn đến hôm sau được dẫn đi → それがきっかけで.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-p4
+  skill: grammar
+  format: grammar-passage
+  set: mock-n2-2
+  refId: r-n2-040
+  stem: （４）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - だからこそ
+    - とはいえ
+    - にしては
+    - にかけては
+  answer: 0
+  explanationVi: Chính vì là sự cố ngoài dự kiến nên mới có cuộc gặp → だからこそ.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2b2-p5
+  skill: grammar
+  format: grammar-passage
+  set: mock-n2-2
+  refId: r-n2-040
+  stem: （５）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - のではないだろうか
+    - わけがない
+    - にすぎない
+    - ものか
+  answer: 0
+  explanationVi: Kết luận nhẹ nhàng của người viết → のではないだろうか.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2c2-01
+  skill: reading
+  format: reading-short
+  set: mock-n2-2
+  refId: r-n2-037
+  stem: 臨時総会に出席できない居住者がしなければならないことは何か。
+  options:
+    - 委任状に記入して、3月7日までに管理事務室のポストに入れる
+    - 工事の費用を管理組合に払う
+    - 3月9日に理事長に電話する
+    - 集会室で委任状を受け取る
+  answer: 0
+  explanationVi: Không dự được → điền giấy ủy quyền, bỏ vào hộp thư văn phòng quản lý trước 7/3.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2c2-02
+  skill: reading
+  format: reading-medium
+  set: mock-n2-2
+  refId: r-n2-038
+  stem: 職人が「道具は、自分の仕事を映す鏡」と言うのはなぜか。
+  options:
+    - 道具の傷み方から、自分の仕事の仕方を振り返ることができるから
+    - 道具をきれいにすると顔が映るから
+    - いい道具を使えばいい作品ができるから
+    - 道具の手入れが作品を生み出すから
+  answer: 0
+  explanationVi: 'Đoạn 3: nhìn dao mòn thế nào để xem lại mình dùng lực sai ở đâu.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2c2-03
+  skill: reading
+  format: reading-medium
+  set: mock-n2-2
+  refId: r-n2-038
+  stem: 筆者がこの文章で最も言いたいことは何か。
+  options:
+    - 道具を大切にする姿勢が仕事を丁寧にし、人を育てる
+    - 職人はいい道具を買うべきだ
+    - 道具の手入れは疲れていない日にすればよい
+    - 物を作る仕事は特別な仕事だ
+  answer: 0
+  explanationVi: 'Đoạn cuối: thái độ trân trọng dụng cụ làm công việc cẩn thận, dần dần đào tạo nên người thợ.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2c2-04
+  skill: reading
+  format: reading-integrated
+  set: mock-n2-2
+  refId: r-n2-039
+  stem: AとBが共通して認めていることは何か。
+  options:
+    - 知識を伝える講義はオンラインでも成り立つこと
+    - 大学の授業はすべてオンラインにすべきこと
+    - 学生同士の議論は必要ないこと
+    - オンラインでは理解が深まらないこと
+  answer: 0
+  explanationVi: 'A: giờ giảng nên đưa lên mạng. B: giảng truyền đạt kiến thức thì online cũng đủ.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2c2-05
+  skill: reading
+  format: reading-integrated
+  set: mock-n2-2
+  refId: r-n2-039
+  stem: Bの意見として最も適当なものはどれか。
+  options:
+    - 考える力は教室での議論や質問を通して育つので、オンライン化は一部にとどめるべきだ
+    - オンライン化を積極的に進めるべきだ
+    - アルバイトをしている学生を優先すべきだ
+    - 教員はオンラインで質問を受けるべきだ
+  answer: 0
+  explanationVi: 'B: năng lực suy nghĩ nảy nở qua thảo luận, hỏi đáp trực tiếp → chỉ nên online một phần.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-01
+  skill: listening
+  format: listen-task
+  set: mock-n2-2
+  script: |-
+    男：中村[なかむら]さん、来月[らいげつ]の展示会[てんじかい]のパンフレット、デザインはできた？
+    女：はい、さっき完成[かんせい]しました。これから印刷[いんさつ]会社[がいしゃ]に送[おく]ろうと思[おも]います。
+    男：送[おく]る前[まえ]に、営業部[えいぎょうぶ]に内容[ないよう]を確認[かくにん]してもらって。新[あたら]しい商品[しょうひん]の値段[ねだん]が変[か]わったって聞[き]いたから。
+    女：わかりました。すぐ聞[き]いてみます。
+  stem: 女[おんな]の人[ひと]はこのあとまず何[なに]をしますか。
+  options:
+    - 営業部に内容を確認してもらう
+    - 印刷会社に送る
+    - デザインを作り直す
+    - 展示会の会場を予約する
+  answer: 0
+  explanationVi: Trước khi gửi in phải nhờ phòng kinh doanh xác nhận (giá có thể đổi).
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-02
+  skill: listening
+  format: listen-task
+  set: mock-n2-2
+  script: |-
+    女：明日[あした]の新人[しんじん]研修[けんしゅう]、準備[じゅんび]を手伝[てつだ]ってもらえる？
+    男：はい。何[なに]をすればいいですか。
+    女：名札[なふだ]はもう作[つく]ってあるの。テキストは研修[けんしゅう]会社[がいしゃ]が持[も]ってくるって。
+    男：じゃあ、飲[の]み物[もの]ですか。
+    女：飲[の]み物[もの]は総務[そうむ]が用意[ようい]してくれるから、プロジェクターとマイクを会議室[かいぎしつ]にセットしておいて。
+  stem: 男[おとこ]の人[ひと]は何[なに]を準備[じゅんび]しますか。
+  options:
+    - プロジェクターとマイク
+    - 名札とテキスト
+    - 飲み物
+    - テキストとマイク
+  answer: 0
+  explanationVi: Bảng tên đã có, giáo trình bên đào tạo mang, nước tổng vụ lo → chuẩn bị máy chiếu + micro.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-03
+  skill: listening
+  format: listen-point
+  set: mock-n2-2
+  script: |-
+    女：週末[しゅうまつ]に子[こ]どもに勉強[べんきょう]を教[おし]えるボランティアをしてるんだって？
+    男：うん。退職[たいしょく]して時間[じかん]ができたっていうのもあるけど。
+    女：教[おし]えるのが好[す]きなの？
+    男：それもあるけど、一番[いちばん]は、自分[じぶん]が子[こ]どものころ、近所[きんじょ]の大学生[だいがくせい]に勉強[べんきょう]を見[み]てもらって、すごく助[たす]かったんだ。今度[こんど]は自分[じぶん]が返[かえ]す番[ばん]かなと思[おも]って。
+  stem: 男[おとこ]の人[ひと]がボランティアを始[はじ]めた一番[いちばん]の理由[りゆう]は何[なん]ですか。
+  options:
+    - 子どものころ助けてもらった恩を返したいから
+    - 退職して時間ができたから
+    - 教えるのが好きだから
+    - 大学生と知り合いたいから
+  answer: 0
+  explanationVi: 一番は... 今度は自分が返す番.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-04
+  skill: listening
+  format: listen-point
+  set: mock-n2-2
+  script: |-
+    男：新[あたら]しいカメラ、どう？
+    女：画質[がしつ]は前[まえ]のよりずっといいし、軽[かる]いから持[も]ち歩[ある]きやすいよ。
+    男：いいじゃない。
+    女：ただ、電池[でんち]がすぐなくなっちゃうの。旅行[りょこう]のときは予備[よび]の電池[でんち]が二[ふた]つは必要[ひつよう]で、それが面倒[めんどう]で。
+  stem: 女[おんな]の人[ひと]は新[あたら]しいカメラの何[なに]が不満[ふまん]だと言[い]っていますか。
+  options:
+    - 電池が長く持たないこと
+    - 画質が悪いこと
+    - 重いこと
+    - 値段が高いこと
+  answer: 0
+  explanationVi: Pin nhanh hết, phải mang pin dự phòng.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-05
+  skill: listening
+  format: listen-gist
+  set: mock-n2-2
+  script: 男：最近[さいきん]、商品[しょうひん]を買[か]う前[まえ]に、インターネットの口[くち]コミを参考[さんこう]にする人[ひと]が増[ふ]えています。実際[じっさい]に使[つか]った人[ひと]の意見[いけん]は役[やく]に立[た]ちますが、中[なか]には、店[みせ]が自分[じぶん]で書[か]いたものや、極端[きょくたん]な意見[いけん]も混[ま]じっています。一[ひと]つの意見[いけん]だけで判断[はんだん]せず、たくさんの意見[いけん]を比[くら]べてみることが大切[たいせつ]です。
+  stem: 話[はな]している人[ひと]は何[なに]について話[はな]していますか。
+  options:
+    - 口コミを参考にするときの注意
+    - インターネットで買い物をする方法
+    - 口コミの書き方
+    - 店の選び方
+  answer: 0
+  explanationVi: 'Đánh giá trên mạng: hữu ích nhưng có đánh giá giả/cực đoan → so sánh nhiều ý kiến.'
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-06
+  skill: listening
+  format: listen-gist
+  set: mock-n2-2
+  script: |-
+    男：在宅[ざいたく]勤務[きんむ]になって、もう一年[いちねん]だね。
+    女：うん。通勤[つうきん]がないのは本当[ほんとう]に楽[らく]。
+    男：じゃあ、ずっと在宅[ざいたく]がいい？
+    女：うーん、それがそうでもないの。一人[ひとり]だと、仕事[しごと]と休[やす]みの区別[くべつ]がつきにくくて、つい夜[よる]遅[おそ]くまで働[はたら]いちゃう。週[しゅう]に二日[ふつか]ぐらいは会社[かいしゃ]に行[い]きたいな。
+  stem: 女[おんな]の人[ひと]は在宅[ざいたく]勤務[きんむ]についてどう考[かんが]えていますか。
+  options:
+    - 楽な面もあるが、ときどきは出社したい
+    - すべて在宅勤務がいい
+    - 在宅勤務はやめたい
+    - 通勤がないので不便だ
+  answer: 0
+  explanationVi: Tiện nhưng khó tách việc/nghỉ → muốn đến công ty khoảng 2 ngày/tuần.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-07
+  skill: listening
+  format: listen-reply
+  set: mock-n2-2
+  script: 女：課長[かちょう]、例[れい]の件[けん]、先方[せんぽう]から返事[へんじ]がまだないんですが。
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - そうか。じゃあ、もう一度連絡してみて
+    - うん、返事をしておいたよ
+    - いや、例はないね
+    - じゃあ、先に帰っていいよ
+  answer: 0
+  explanationVi: Đối tác chưa trả lời → bảo liên lạc lại.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-08
+  skill: listening
+  format: listen-reply
+  set: mock-n2-2
+  script: 男：これ、つまらないものですが、どうぞ。
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - まあ、ありがとうございます
+    - いえ、つまらなくないです
+    - はい、つまらないですね
+    - じゃあ、遠慮します
+  answer: 0
+  explanationVi: Nhận quà khiêm tốn → cảm ơn.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-09
+  skill: listening
+  format: listen-reply
+  set: mock-n2-2
+  script: 女：田中[たなか]さんにしては珍[めずら]しく、今日[きょう]は遅刻[ちこく]ですね。
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - ええ、何かあったんでしょうか
+    - ええ、いつも遅刻していますね
+    - はい、珍しいものを買いました
+    - じゃあ、私も遅刻します
+  answer: 0
+  explanationVi: Hiếm khi trễ → lo có chuyện gì.
+  week: 26
+  source: curated
+  reviewed: false
+- id: q-m2d2-10
+  skill: listening
+  format: listen-integrated
+  set: mock-n2-2
+  script: |-
+    女：山田[やまだ]さんの送別会[そうべつかい]、候補[こうほ]の日[ひ]が四[よっ]つあるんだけど。二十日[はつか]の金曜[きんよう]、二十一日[にじゅういちにち]の土曜[どよう]、二十四日[にじゅうよっか]の火曜[かよう]、二十七日[にじゅうしちにち]の金曜[きんよう]。
+    男1：二十七日[にじゅうしちにち]は山田[やまだ]さんがもう引[ひ]っ越[こ]しちゃってるよね。
+    女：そう。だから、それはだめ。
+    男2：土曜日[どようび]は休[やす]みの人[ひと]が多[おお]いから、集[あつ]まりにくいんじゃないかな。
+    男1：二十日[はつか]は僕[ぼく]、大阪[おおさか]に出張[しゅっちょう]なんだ。
+    女：じゃあ、残[のこ]った日[ひ]にしましょう。
+  stem: 三人[さんにん]はどの日[ひ]に送別会[そうべつかい]をしますか。
+  options:
+    - 24日
+    - 20日
+    - 21日
+    - 27日
+  answer: 0
+  explanationVi: 27 Yamada đã chuyển đi; 21 thứ Bảy khó tập trung; 20 có người đi công tác → còn 24.
+  week: 26
+  source: curated
+  reviewed: false

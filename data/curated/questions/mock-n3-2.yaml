@@ -1,0 +1,718 @@
+# Đề thi thử N3 số 2 (rút gọn). Chỉ dùng trong mục Thi thử.
+- id: q-m3a2-01
+  skill: vocab
+  format: kanji-reading
+  set: mock-n3-2
+  stem: この地域[ちいき]は｛農業｝がさかんだ。
+  options:
+    - のうぎょう
+    - のうぎょ
+    - のうごう
+    - どうぎょう
+  answer: 0
+  explanationVi: 農業 = のうぎょう (nông nghiệp).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-02
+  skill: vocab
+  format: kanji-reading
+  set: mock-n3-2
+  stem: 友達[ともだち]に本[ほん]を｛貸した｝。
+  options:
+    - かした
+    - かえした
+    - かりた
+    - わたした
+  answer: 0
+  explanationVi: 貸す = かす (cho mượn).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-03
+  skill: vocab
+  format: kanji-reading
+  set: mock-n3-2
+  stem: 明日[あした]の天気[てんき]を｛予想｝する。
+  options:
+    - よそう
+    - よぞう
+    - ようそう
+    - よしょう
+  answer: 0
+  explanationVi: 予想 = よそう (dự đoán).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-04
+  skill: vocab
+  format: kanji-reading
+  set: mock-n3-2
+  stem: この箱[はこ]はとても｛軽い｝。
+  options:
+    - かるい
+    - かろい
+    - けいい
+    - よわい
+  answer: 0
+  explanationVi: 軽い = かるい (nhẹ).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-05
+  skill: vocab
+  format: kanji-write
+  set: mock-n3-2
+  stem: この川[かわ]は｛ふかい｝ので、泳[およ]がないでください。
+  options:
+    - 深い
+    - 探い
+    - 深かい
+    - 沈い
+  answer: 0
+  explanationVi: ふかい = 深い (sâu).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-06
+  skill: vocab
+  format: kanji-write
+  set: mock-n3-2
+  stem: 来週[らいしゅう]、新[あたら]しい｛しごと｝を始[はじ]める。
+  options:
+    - 仕事
+    - 仕亊
+    - 使事
+    - 仕字
+  answer: 0
+  explanationVi: しごと = 仕事.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-07
+  skill: vocab
+  format: kanji-write
+  set: mock-n3-2
+  stem: 毎日[まいにち]、日本語[にほんご]の｛れんしゅう｝をしている。
+  options:
+    - 練習
+    - 連習
+    - 練集
+    - 錬習
+  answer: 0
+  explanationVi: れんしゅう = 練習.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-08
+  skill: vocab
+  format: context
+  set: mock-n3-2
+  stem: このパソコンは古[ふる]いので、動[うご]きが（　）。
+  options:
+    - 遅い
+    - 低い
+    - 短い
+    - 細い
+  answer: 0
+  explanationVi: Máy chạy chậm → 動きが遅い.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-09
+  skill: vocab
+  format: context
+  set: mock-n3-2
+  stem: 友達[ともだち]との約束[やくそく]を（　）忘[わす]れてしまった。
+  options:
+    - すっかり
+    - すっきり
+    - しっかり
+    - はっきり
+  answer: 0
+  explanationVi: Quên sạch → すっかり忘れる.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-10
+  skill: vocab
+  format: context
+  set: mock-n3-2
+  stem: 会議[かいぎ]の（　）を全員[ぜんいん]にメールで送[おく]った。
+  options:
+    - 資料
+    - 材料
+    - 原料
+    - 食料
+  answer: 0
+  explanationVi: Tài liệu họp → 会議の資料.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-11
+  skill: vocab
+  format: context
+  set: mock-n3-2
+  stem: 雨[あめ]の日[ひ]は、道[みち]が（　）やすいので気[き]をつけてください。
+  options:
+    - すべり
+    - ころび
+    - まがり
+    - ながれ
+  answer: 0
+  explanationVi: Đường trơn trượt → すべりやすい.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-12
+  skill: vocab
+  format: context
+  set: mock-n3-2
+  stem: この服[ふく]は、色[いろ]もデザインも私[わたし]の（　）だ。
+  options:
+    - 好み
+    - 趣味の
+    - 気持ち
+    - 様子
+  answer: 0
+  explanationVi: Hợp sở thích → 私の好み.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-13
+  skill: vocab
+  format: paraphrase
+  set: mock-n3-2
+  stem: 「この問題[もんだい]は<u>かんたん</u>には解決[かいけつ]できない。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。
+  options:
+    - この問題はすぐには解決できない
+    - この問題は少しも解決できない
+    - この問題は一人では解決できない
+    - この問題はお金がないと解決できない
+  answer: 0
+  explanationVi: かんたんには〜ない ≈ không dễ/không thể ngay.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-14
+  skill: vocab
+  format: paraphrase
+  set: mock-n3-2
+  stem: 「彼[かれ]は<u>くたびれて</u>いるようだ。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。
+  options:
+    - 彼は疲れているようだ
+    - 彼は怒っているようだ
+    - 彼は困っているようだ
+    - 彼は急いでいるようだ
+  answer: 0
+  explanationVi: くたびれる = mệt mỏi.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-15
+  skill: vocab
+  format: usage
+  set: mock-n3-2
+  stem: 「なつかしい」の使[つか]い方[かた]として最[もっと]もよいものはどれか。
+  options:
+    - 子どものころの写真を見て、なつかしくなった
+    - 明日の旅行がなつかしくて、眠れない
+    - この料理は初めて食べたが、なつかしい味だった
+    - 新しい家はなつかしくて、住みやすい
+  answer: 0
+  explanationVi: なつかしい = nhớ (điều đã trải qua trong quá khứ).
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3a2-16
+  skill: vocab
+  format: usage
+  set: mock-n3-2
+  stem: 「混[ま]ぜる」の使[つか]い方[かた]として最[もっと]もよいものはどれか。
+  options:
+    - 卵と砂糖をよく混ぜてください
+    - 駅で友達と混ぜて、映画を見た
+    - 部屋の電気を混ぜてください
+    - 新しいシャツを混ぜて出かけた
+  answer: 0
+  explanationVi: 混ぜる = trộn.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-01
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: このかばんは、安[やす]い（　）、とても丈夫[じょうぶ]だ。
+  options:
+    - わりに
+    - ために
+    - うちに
+    - ように
+  answer: 0
+  explanationVi: Rẻ mà lại bền (trái kỳ vọng) → わりに.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-02
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: 電車[でんしゃ]が止[と]まった（　）、会社[かいしゃ]に遅[おく]れてしまった。
+  options:
+    - せいで
+    - おかげで
+    - かわりに
+    - とおりに
+  answer: 0
+  explanationVi: Nguyên nhân dẫn đến kết quả xấu → せいで.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-03
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: この本[ほん]は、子[こ]ども（　）書[か]かれているので、わかりやすい。
+  options:
+    - 向けに
+    - 向きに
+    - について
+    - として
+  answer: 0
+  explanationVi: Viết dành cho trẻ em → 子ども向けに.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-04
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: あの店[みせ]は、いつ行[い]っても込[こ]んでいる。おいしい（　）。
+  options:
+    - からにちがいない
+    - わけがない
+    - はずがない
+    - ことはない
+  answer: 0
+  explanationVi: Suy luận chắc chắn → ちがいない.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-05
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: A「この仕事[しごと]、明日[あした]までにできる？」B「はい、明日[あした]までに（　）。」
+  options:
+    - やっておきます
+    - やってあります
+    - やってしまいました
+    - やっています
+  answer: 0
+  explanationVi: Hứa làm sẵn trước hạn → やっておきます.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-06
+  skill: grammar
+  format: grammar-select
+  set: mock-n3-2
+  stem: 先生[せんせい]に（　）、もう一度[いちど]作文[さくぶん]を書[か]き直[なお]した。
+  options:
+    - 言われて
+    - 言わせて
+    - 言われさせて
+    - 言って
+  answer: 0
+  explanationVi: Bị thầy nói (bị động) → 言われて.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-07
+  skill: grammar
+  format: grammar-order
+  set: mock-n3-2
+  stem: あの工事[こうじ]が ＿＿ ＿＿ ★ ＿＿ かかりそうだ。
+  options:
+    - 終わる
+    - までには
+    - まだ
+    - 時間が
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 終わる までには まだ 時間が → ô ★ là まだ.'
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-08
+  skill: grammar
+  format: grammar-order
+  set: mock-n3-2
+  stem: 母[はは]は ＿＿ ＿＿ ★ ＿＿ 、毎朝[まいあさ]散歩[さんぽ]している。
+  options:
+    - 健康の
+    - ために
+    - 雨の日
+    - でも
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 健康の ために 雨の日 でも → ô ★ là 雨の日.'
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-p1
+  skill: grammar
+  format: grammar-passage
+  set: mock-n3-2
+  refId: r-n3-030
+  stem: （１）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - だから
+    - でも
+    - それとも
+    - ところで
+  answer: 0
+  explanationVi: Quê chỉ có 2 mùa → vì vậy mùa thu ở Nhật rất mới mẻ → だから.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-p2
+  skill: grammar
+  format: grammar-passage
+  set: mock-n3-2
+  refId: r-n3-030
+  stem: （２）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - よう
+    - そう
+    - らしい
+    - みたい
+  answer: 0
+  explanationVi: まるで〜のようだ → まるで絵のようだった.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-p3
+  skill: grammar
+  format: grammar-passage
+  set: mock-n3-2
+  refId: r-n3-030
+  stem: （３）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - 送った
+    - 送られた
+    - 送ってもらった
+    - 送らせた
+  answer: 0
+  explanationVi: Mình gửi ảnh cho gia đình → 送った.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-p4
+  skill: grammar
+  format: grammar-passage
+  set: mock-n3-2
+  refId: r-n3-030
+  stem: （４）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - ことがない
+    - ことにする
+    - ことになる
+    - ことができる
+  answer: 0
+  explanationVi: Ở quê chưa từng ăn → 食べたことがない.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3b2-p5
+  skill: grammar
+  format: grammar-passage
+  set: mock-n3-2
+  refId: r-n3-030
+  stem: （５）に入[はい]るのに最[もっと]もよいものはどれか。
+  options:
+    - しかたがない
+    - はずがない
+    - ほしい
+    - いけない
+  answer: 0
+  explanationVi: Mong chờ không chịu nổi → 楽しみでしかたがない.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3c2-01
+  skill: reading
+  format: reading-short
+  set: mock-n3-2
+  refId: r-n3-028
+  stem: 11月22日の補講に出られない学生は、どうしなければならないか。
+  options:
+    - 19日までに教務課に連絡して、レポートの課題を受ける
+    - 12日にレポートを提出する
+    - 森先生に直接連絡する
+    - 別の授業に出席する
+  answer: 0
+  explanationVi: Không dự học bù → báo phòng giáo vụ trước 19/11, sẽ nhận bài báo cáo thay thế.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3c2-02
+  skill: reading
+  format: reading-short
+  set: mock-n3-2
+  refId: r-n3-028
+  stem: 12日が締め切りだったレポートはいつ出せばいいか。
+  options:
+    - 22日の補講の日
+    - 12日の授業の前
+    - 19日までに教務課へ
+    - 学会が終わった日
+  answer: 0
+  explanationVi: 12日が締め切りだったレポートは、補講の日に提出.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3c2-03
+  skill: reading
+  format: reading-medium
+  set: mock-n3-2
+  refId: r-n3-029
+  stem: 一人暮らしを始めたころ、筆者が一人の食事を寂しく感じたのはなぜか。
+  options:
+    - 家族と話しながら食べるのが当たり前だったから
+    - 料理が下手だったから
+    - 友達がいなかったから
+    - 部屋がうるさかったから
+  answer: 0
+  explanationVi: Quen ăn cùng gia đình vừa ăn vừa nói chuyện.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3c2-04
+  skill: reading
+  format: reading-medium
+  set: mock-n3-2
+  refId: r-n3-029
+  stem: 筆者が気づいた「一人の食事のよさ」として合っているものはどれか。
+  options:
+    - 好きな時間に好きなものを食べられること
+    - 友達を呼べること
+    - 料理を作らなくていいこと
+    - 家族と電話で話せること
+  answer: 0
+  explanationVi: 一人なら、好きな時間に好きなものを食べられる.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3c2-05
+  skill: reading
+  format: reading-medium
+  set: mock-n3-2
+  refId: r-n3-029
+  stem: 筆者の今の考えに最も近いものはどれか。
+  options:
+    - 一人の時間を楽しめるようになって、人と食べる時間も大切に思える
+    - 一人で食べるのは寂しいので、いつも友達と食べたい
+    - みんなで食べるより一人で食べるほうがいい
+    - 食事は早く済ませたほうがいい
+  answer: 0
+  explanationVi: 'Câu cuối: vì đã tận hưởng được thời gian một mình nên càng trân trọng bữa ăn cùng người khác.'
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-01
+  skill: listening
+  format: listen-task
+  set: mock-n3-2
+  script: |-
+    男：鈴木[すずき]さん、お客[きゃく]さんが来[く]るまであと十分[じゅっぷん]だよ。会議室[かいぎしつ]の準備[じゅんび]できてる？
+    女：はい、いすと机[つくえ]は並[なら]べました。これからお茶[ちゃ]を用意[ようい]します。
+    男：お茶[ちゃ]はお客[きゃく]さんが来[き]てからでいいよ。それより、プロジェクターがつくかどうか、確認[かくにん]してくれる？さっき調子[ちょうし]が悪[わる]かったんだ。
+    女：わかりました。すぐ見[み]ます。
+  stem: 女[おんな]の人[ひと]はこのあとまず何[なに]をしますか。
+  options:
+    - プロジェクターを確認する
+    - お茶を用意する
+    - いすと机を並べる
+    - お客さんを迎えに行く
+  answer: 0
+  explanationVi: Trà để sau; kiểm tra máy chiếu trước.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-02
+  skill: listening
+  format: listen-task
+  set: mock-n3-2
+  script: |-
+    女：明日[あした]の山登[やまのぼ]り、持[も]ち物[もの]わかった？
+    男：うん。水[みず]とお弁当[べんとう]と雨具[あまぐ]だよね。
+    女：お弁当[べんとう]は山[やま]の上[うえ]の店[みせ]で食[た]べるから、いらないって。
+    男：そうなんだ。じゃあ、そのかわりにお金[かね]を持[も]っていかないとね。
+    女：うん。あと、雨具[あまぐ]は忘[わす]れないで。午後[ごご]から雨[あめ]らしいから。
+  stem: 男[おとこ]の学生[がくせい]は何[なに]を持[も]っていきますか。
+  options:
+    - 水と雨具とお金
+    - 水とお弁当と雨具
+    - お弁当とお金
+    - 水とお弁当とお金
+  answer: 0
+  explanationVi: Cơm hộp không cần, thay bằng tiền; mang nước + áo mưa.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-03
+  skill: listening
+  format: listen-point
+  set: mock-n3-2
+  script: |-
+    男：料理教室[りょうりきょうしつ]、やめたんだって？楽[たの]しいって言[い]ってたのに。
+    女：うん、楽[たの]しかったし、先生[せんせい]もいい人[ひと]だったんだけど。
+    男：お金[かね]がかかるとか？
+    女：ううん、そうじゃなくて、仕事[しごと]の時間[じかん]が変[か]わって、教室[きょうしつ]の時間[じかん]に間[ま]に合[あ]わなくなっちゃったの。
+  stem: 女[おんな]の人[ひと]はどうして料理教室[りょうりきょうしつ]をやめましたか。
+  options:
+    - 仕事の時間が変わったから
+    - つまらなかったから
+    - 先生が厳しかったから
+    - お金がかかるから
+  answer: 0
+  explanationVi: Giờ làm thay đổi nên không kịp giờ lớp.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-04
+  skill: listening
+  format: listen-point
+  set: mock-n3-2
+  script: |-
+    女：北海道[ほっかいどう]旅行[りょこう]、どうだった？
+    男：最高[さいこう]だったよ。料理[りょうり]もおいしかったし、景色[けしき]もきれいだった。
+    女：いいなあ。
+    男：でも一番[いちばん]は、牧場[ぼくじょう]で牛[うし]の世話[せわ]を体験[たいけん]できたことかな。あんな経験[けいけん]、初[はじ]めてだったから。
+  stem: 男[おとこ]の人[ひと]は旅行[りょこう]で何[なに]が一番[いちばん]よかったと言[い]っていますか。
+  options:
+    - 牧場での体験
+    - 料理
+    - 景色
+    - ホテル
+  answer: 0
+  explanationVi: 一番は、牧場で牛の世話を体験できたこと.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-05
+  skill: listening
+  format: listen-gist
+  set: mock-n3-2
+  script: 女：最近[さいきん]、自転車[じてんしゃ]で通勤[つうきん]する人[ひと]が増[ふ]えています。運動[うんどう]になるうえに、電車[でんしゃ]の混雑[こんざつ]も避[さ]けられるからです。ただ、自転車[じてんしゃ]の事故[じこ]も増[ふ]えています。スピードを出[だ]しすぎない、夜[よる]はライトをつけるなど、ルールを守[まも]って安全[あんぜん]に乗[の]ることが大切[たいせつ]です。
+  stem: 女[おんな]の人[ひと]は何[なに]について話[はな]していますか。
+  options:
+    - 自転車通勤のよさと注意点
+    - 電車が混む理由
+    - 自転車の選び方
+    - 夜の運動のよさ
+  answer: 0
+  explanationVi: Ưu điểm đạp xe đi làm và lưu ý an toàn.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-06
+  skill: listening
+  format: listen-gist
+  set: mock-n3-2
+  script: |-
+    女：新[あたら]しい仕事[しごと]はどう？
+    男：うーん、覚[おぼ]えることが多[おお]くて大変[たいへん]だよ。毎日[まいにち]帰[かえ]りも遅[おそ]いし。
+    女：そうなんだ。
+    男：でも、前[まえ]の仕事[しごと]よりずっとおもしろいんだ。お客[きゃく]さんに喜[よろこ]んでもらえるのがうれしくて。だから、続[つづ]けたいと思[おも]ってる。
+  stem: 男[おとこ]の人[ひと]は新[あたら]しい仕事[しごと]についてどう思[おも]っていますか。
+  options:
+    - 大変だが、おもしろいので続けたい
+    - 大変なのでやめたい
+    - 前の仕事のほうがいい
+    - 楽なので満足している
+  answer: 0
+  explanationVi: Vất vả nhưng thú vị → muốn tiếp tục.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-07
+  skill: listening
+  format: listen-say
+  set: mock-n3-2
+  script: 友達[ともだち]のノートを借[か]りたいです。何[なん]と言[い]いますか。
+  stem: 友達[ともだち]のノートを借[か]りたいです。何[なん]と言[い]いますか。
+  options:
+    - ノート、貸してくれない？
+    - ノート、借りてくれない？
+    - ノート、貸してあげようか
+    - ノート、借りてもらえる？
+  answer: 0
+  explanationVi: Mượn của bạn → 貸してくれない？
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-08
+  skill: listening
+  format: listen-say
+  set: mock-n3-2
+  script: お客[きゃく]さんに、ここで少[すこ]し待[ま]ってほしいです。何[なん]と言[い]いますか。
+  stem: お客[きゃく]さんに、ここで少[すこ]し待[ま]ってほしいです。何[なん]と言[い]いますか。
+  options:
+    - こちらで少々お待ちください
+    - こちらで少々お待ちします
+    - こちらで少々待たせてください
+    - こちらで少々お待たせしました
+  answer: 0
+  explanationVi: Lịch sự nhờ khách chờ → 少々お待ちください.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-09
+  skill: listening
+  format: listen-reply
+  set: mock-n3-2
+  script: 男：明日[あした]、もしよかったら、一緒[いっしょ]に映画[えいが]でもどう？
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - いいね、何時にする？
+    - うん、映画だったよ
+    - いいえ、行きませんでした
+    - じゃあ、見てもらおうか
+  answer: 0
+  explanationVi: Được rủ → nhận lời + hỏi giờ.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-10
+  skill: listening
+  format: listen-reply
+  set: mock-n3-2
+  script: 女：あ、そこ、ペンキ塗[ぬ]りたてですよ。
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - あ、ありがとうございます。気をつけます
+    - はい、塗ってください
+    - いいえ、塗りたくないです
+    - じゃあ、塗りましょうか
+  answer: 0
+  explanationVi: Được nhắc sơn mới → cảm ơn, sẽ cẩn thận.
+  week: 6
+  source: curated
+  reviewed: false
+- id: q-m3d2-11
+  skill: listening
+  format: listen-reply
+  set: mock-n3-2
+  script: 男：今日[きょう]はごちそうさまでした。
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  options:
+    - いいえ、また来てくださいね
+    - いただきます
+    - はい、ごちそうします
+    - おかげさまで
+  answer: 0
+  explanationVi: Khách cảm ơn bữa ăn → いいえ、また来てくださいね.
+  week: 6
+  source: curated
+  reviewed: false
