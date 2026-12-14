@@ -1,6 +1,7 @@
 // Ghép từ vựng: data/curated/vocab-vi/*.csv (+ JMdict nếu đã chạy npm run fetch) → data/build/vocab-<level>.json
 import { existsSync, readFileSync } from 'node:fs';
 import type { Vocab } from '../app/src/lib/types';
+import { applyVocabFixes, guessTopics, plainExample } from './vocab-fixes';
 import { DATA_LICENSE, KANJI_RE, levelFromId, listFiles, p, readCsv, readJson, splitList, writeJson } from './common';
 
 type JmdictWord = { id: string; kanji: { text: string }[]; kana: { text: string }[]; sense: { gloss: { text: string }[] }[] };
@@ -44,7 +45,7 @@ export function buildVocab(): Vocab[] {
         hanViet: r.hanViet || undefined,
         kanji: [...new Set(r.word.match(KANJI_RE) ?? [])],
         examples: r.exampleJa
-          ? [{ ja: r.exampleJa, vi: r.exampleVi, source: r.exampleSource || 'curated' }]
+          ? [{ ja: plainExample(r.exampleJa), vi: r.exampleVi, source: r.exampleSource || 'curated' }]
           : extra.has(r.id)
             ? [{ ...extra.get(r.id)!, source: 'curated' }]
             : [],
@@ -63,7 +64,9 @@ export function buildVocab(): Vocab[] {
       out.push(v);
     }
   }
-  return out;
+  const fixed = applyVocabFixes(out);
+  for (const v of fixed) if (!v.topics.length && v.jlpt !== 'N1') v.topics = guessTopics(v);
+  return fixed;
 }
 
 const vocab = buildVocab();

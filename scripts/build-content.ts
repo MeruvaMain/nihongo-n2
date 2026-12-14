@@ -16,7 +16,10 @@ const reading: Reading[] = listFiles(p('data/curated/reading'), '.md').map((f) =
   return { ...meta, glossary: meta.glossary ?? [], charCount: stripFurigana(body).replace(/\s/g, '').length, body };
 });
 
-const questions = listFiles(p('data/curated/questions'), '.yaml').flatMap((f) => readYaml<Question[]>(f));
+// Lời thoại bài nghe để chữ trơn (cách đọc xem qua popup kanji), cho đồng nhất giữa các bài.
+const questions = listFiles(p('data/curated/questions'), '.yaml')
+  .flatMap((f) => readYaml<Question[]>(f))
+  .map((q) => (q.script && q.format.startsWith('listen') ? { ...q, script: stripFurigana(q.script) } : q));
 const curriculum = readYaml<Curriculum>(p('curriculum/plan.yaml'));
 
 const levels = ['n3', 'n2', 'n1'];

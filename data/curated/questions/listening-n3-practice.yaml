@@ -1,0 +1,568 @@
+# Câu nghe luyện tập N3 bổ sung, rải tuần 7–12 (tự soạn, CC BY-SA 4.0).
+- id: q-l-n3-041
+  skill: listening
+  format: listen-task
+  stem: 女の人はこのあとまず何をしますか。
+  script: |-
+    男：山本さん、来週の歓迎会の準備、手伝ってもらえる？
+    女：はい、もちろんです。何をすればいいですか。お店の予約ですか。
+    男：店はもう決めて、予約もしてあるんだ。駅前の中華料理の店。
+    女：じゃあ、参加する人の人数を確認しましょうか。
+    男：うん、それをお願いしたいんだけど、その前に、新しく入った二人の好きな食べ物を聞いてきてくれる？食べられないものがあったら、店に言わないといけないから。人数は、そのあとでいいよ。
+    女：わかりました。じゃあ、今から聞いてきます。
+  options:
+    - 新しく入った人に好きな食べ物を聞く
+    - 店に電話して予約をする
+    - 参加する人の人数を確認する
+    - 駅前の店を見に行く
+  answer: 0
+  explanationVi: Nhà hàng đã đặt; trước khi xác nhận số người phải hỏi 2 người mới thích/không ăn được gì (その前に).
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-042
+  skill: listening
+  format: listen-task
+  stem: 男の学生は何を持っていきますか。
+  script: |-
+    女：明日のテスト、持ち物は大丈夫？
+    男：はい。えんぴつと消しゴムと、辞書ですよね。
+    女：辞書は使っちゃいけないテストだから、持ってこなくていいよ。
+    男：え、そうなんですか。じゃあ、時計は持っていったほうがいいですか。教室に時計がないので。
+    女：そうね、時計はあったほうがいいね。携帯電話は時計の代わりに使えないから、気をつけて。
+    男：わかりました。学生証はいりますか。
+    女：学生証は机の上に置いてもらうから、必ず持ってきてね。
+  options:
+    - えんぴつと消しゴムと時計と学生証
+    - えんぴつと消しゴムと辞書と時計
+    - えんぴつと消しゴムと携帯電話と学生証
+    - えんぴつと辞書と時計と学生証
+  answer: 0
+  explanationVi: Không được dùng từ điển; điện thoại không thay đồng hồ → mang bút chì, tẩy, đồng hồ, thẻ sinh viên.
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-043
+  skill: listening
+  format: listen-task
+  stem: 女の人はどのバスに乗りますか。
+  script: |-
+    女：すみません、市立病院に行きたいんですが、どのバスに乗ればいいですか。
+    男：市立病院ですね。三番のバスと五番のバスが行きますよ。
+    女：どちらが早いですか。
+    男：三番は駅の前をまわるので、三十分ぐらいかかります。五番はまっすぐ行くので、十五分ぐらいです。
+    女：じゃあ、五番ですね。
+    男：あ、でも、五番は午前中しか走っていないんですよ。今はもう二時ですから……。
+    女：そうですか。じゃあ、時間はかかっても仕方ないですね。
+  options:
+    - 三番のバス
+    - 五番のバス
+    - 駅の前から出るバス
+    - タクシー
+  answer: 0
+  explanationVi: Số 5 nhanh nhưng chỉ chạy buổi sáng; giờ đã 2 giờ chiều → đi số 3.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-044
+  skill: listening
+  format: listen-task
+  stem: 男の人は、このあとどこへ行きますか。
+  script: |-
+    女：田中さん、悪いけど、この書類を三階の総務部に持っていってくれる？今日の三時までに出さなきゃいけないの。
+    男：はい、わかりました。すぐ行きます。
+    女：あ、待って。その前に、二階のコピー機で一枚コピーしてから持っていって。私も同じものを持っていたいから。コピーは私の机の上に置いておいてね。
+    男：はい。コピーしたら、先に総務部に行けばいいですか。三時まであまり時間がないので。
+    女：ううん、コピーは私がすぐ使うから、先に机に置いて。総務部はそれからで間に合うわ。
+    男：わかりました。じゃあ、行ってきます。
+  options:
+    - 二階のコピー機のところ
+    - 三階の総務部
+    - 女の人の机のところ
+    - 一階の受付のところ
+  answer: 0
+  explanationVi: Trước tiên xuống máy photo tầng 2 để photo, sau đó để bản sao lên bàn, rồi mới lên tầng 3.
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-045
+  skill: listening
+  format: listen-task
+  stem: 男の人は、まず何をしますか。
+  script: |-
+    男：すみません、この自転車、ブレーキの調子が悪いんですが、直してもらえますか。
+    女：はい。ちょっと見せてください。……ああ、これは部品を取り替えないといけませんね。一時間ぐらいかかりますが、よろしいですか。
+    男：一時間ですか。じゃあ、その間に買い物をしてきます。
+    女：はい。では、お名前と電話番号をこの紙に書いていただけますか。終わったらお電話しますので。
+    男：わかりました。代金は今払いますか。
+    女：お代は、自転車を取りに来られたときで結構です。
+  options:
+    - 紙に名前と電話番号を書く
+    - 代金を払う
+    - 買い物に行く
+    - ブレーキを自分で直す
+  answer: 0
+  explanationVi: Trước khi đi mua sắm phải ghi tên và số điện thoại; tiền trả khi lấy xe.
+  week: 11
+  source: curated
+  reviewed: false
+- id: q-l-n3-046
+  skill: listening
+  format: listen-task
+  stem: 男の学生は、レポートをいつまでに出しますか。
+  script: |-
+    男：先生、レポートの締め切りは、今週の金曜日でしたよね。
+    女：そうだったんだけど、金曜日は学校の行事で授業が休みになったから、一日早くして、木曜日にしてください。
+    男：え、木曜日ですか。
+    女：ええ。みんなにはもう言ってあるわ。あ、ごめんなさい、あなたは確か、木曜日は病院の実習で、一日学校に来ないのよね。
+    男：はい、そうなんです。水曜日までに出すのは、ちょっと難しくて。
+    女：じゃあ、あなたは来週の月曜日でいいわ。ほかの人には言わないでね。
+    男：ありがとうございます。
+  options:
+    - 来週の月曜日
+    - 今週の木曜日
+    - 今週の金曜日
+    - 今週の水曜日
+  answer: 0
+  explanationVi: Hạn chung đổi sang thứ Năm, nhưng bạn này thứ Năm đi thực tập → được nộp thứ Hai tuần sau.
+  week: 12
+  source: curated
+  reviewed: false
+- id: q-l-n3-047
+  skill: listening
+  format: listen-point
+  stem: 女の人はどうして料理教室に通っていますか。
+  script: |-
+    男：最近、毎週土曜日に料理教室に通ってるんだって？結婚するの？
+    女：違うよ。そういう予定は全然ないよ。
+    男：じゃあ、料理が好きなの？
+    女：うーん、好きってほどでもないかな。作るより食べるほうが好き。
+    男：じゃあ、友達に誘われたとか？
+    女：ううん、一人で通ってるの。実は、去年、健康診断で、太りすぎだって言われてね。仕事が忙しくて、毎日外で食べてばかりいたから。自分で体にいいものを作れるようになりたいと思ったの。
+    男：そうなんだ。
+  options:
+    - 体にいい料理を作れるようになりたいから
+    - もうすぐ結婚する予定があるから
+    - 料理を作ることが大好きだから
+    - 友達に一緒に行こうと誘われたから
+  answer: 0
+  explanationVi: Khám sức khỏe bị nói thừa cân → muốn tự nấu món tốt cho sức khỏe.
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-048
+  skill: listening
+  format: listen-point
+  stem: 男の人は、どうして昨日の授業を休みましたか。
+  script: |-
+    女：昨日、授業に来なかったね。かぜ？
+    男：ううん、元気だったよ。朝、ちゃんと家も出たんだ。
+    女：じゃあ、寝坊でもないんだね。
+    男：うん。駅に行く途中で、おばあさんが道で倒れているのを見つけて。救急車を呼んで、病院までついて行ったんだ。そしたら、もう授業が終わる時間になってて。
+    女：そうだったの。おばあさんは大丈夫だった？
+    男：うん、軽いけがだったって。
+  options:
+    - 倒れていたおばあさんを助けていたから
+    - かぜをひいて、熱が出てしまったから
+    - 朝、寝坊して、遅れてしまったから
+    - 電車が事故で止まってしまったから
+  answer: 0
+  explanationVi: Gặp bà cụ ngã trên đường, gọi cấp cứu và đi theo đến bệnh viện.
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-049
+  skill: listening
+  format: listen-point
+  stem: 女の人は、このホテルのどこが一番よかったと言っていますか。
+  script: |-
+    男：旅行、どうだった？ホテルは海の近くだったんだよね。
+    女：うん。部屋から海が見えて、きれいだったよ。部屋もとても広かったし。
+    男：いいね。料理は？
+    女：料理もおいしかった。特に、朝ご飯の魚がね。
+    男：じゃあ、また行きたいね。
+    女：うん。でも、一番よかったのは、ホテルの人がとても親切だったことかな。二日目に私がかぜをひいたとき、薬を買ってきてくれたり、温かいスープを作ってくれたりしたの。
+    男：へえ、それはうれしいね。
+  options:
+    - ホテルの人が親切だったこと
+    - 部屋から海が見えたこと
+    - 料理がおいしかったこと
+    - 部屋が広かったこと
+  answer: 0
+  explanationVi: 一番よかったのはホテルの人がとても親切だったこと.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-050
+  skill: listening
+  format: listen-point
+  stem: 男の人は、何が一番心配だと言っていますか。
+  script: |-
+    女：来月から一人暮らしを始めるんだって？
+    男：うん。会社の近くにアパートを見つけたんだ。歩いて十分だから、朝も楽になるよ。
+    女：料理とか洗濯とか、大丈夫？
+    男：料理は簡単なものなら作れるよ。カレーとか、野菜いためとか。洗濯は機械がやってくれるから大丈夫。
+    女：掃除は？
+    男：掃除は、週末にまとめてやるつもり。
+    女：じゃあ、何も心配ないね。
+    男：それが、一番心配なのは朝なんだ。今まで、毎朝母に起こしてもらってたから、一人で起きられるかどうか……。目覚まし時計を三つ買ったよ。
+  options:
+    - 一人で朝起きられるかどうか
+    - 料理が作れるかどうか
+    - 洗濯ができるかどうか
+    - 会社に近いかどうか
+  answer: 0
+  explanationVi: 一番心配なのは朝 — trước giờ mẹ đánh thức, không biết tự dậy được không.
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-051
+  skill: listening
+  format: listen-point
+  stem: 女の人は、どうしてこのアパートに決めましたか。
+  script: |-
+    男：新しいアパート、決まったんだって？どこにしたの？
+    女：駅から歩いて二十分のところ。ちょっと遠いんだけど。
+    男：二十分は遠いね。雨の日は大変でしょう。家賃が安いの？
+    女：ううん、家賃は前と同じくらい。部屋もそんなに広くないよ。建物も古いし。
+    男：じゃあ、どうしてそこにしたの？
+    女：すぐ近くに大きい公園があるの。池のまわりを一周すると、ちょうど三キロなんだって。毎朝そこを走りたいと思って。それが決めた一番の理由かな。
+  options:
+    - 近くに走れる公園があるから
+    - 家賃がとても安いから
+    - 部屋がとても広いから
+    - 駅から近くて便利だから
+  answer: 0
+  explanationVi: Gần công viên lớn để chạy bộ mỗi sáng — lý do chính.
+  week: 11
+  source: curated
+  reviewed: false
+- id: q-l-n3-052
+  skill: listening
+  format: listen-point
+  stem: 男の人は、どうしてアルバイトをやめましたか。
+  script: |-
+    女：あれ、駅前のコンビニのアルバイト、やめたの？
+    男：うん、先週やめたんだ。一年続けたんだけどね。
+    女：店長が厳しかったとか？
+    男：ううん、店長はやさしかったし、仕事も楽しかったよ。
+    女：じゃあ、給料が安かったの？
+    男：給料も悪くなかったよ。来月、大学に入るための大事な試験があるんだ。夜遅くまで働くと、勉強する時間がなくなっちゃうから。試験が終わったら、また始めようと思ってる。店長も待ってるって言ってくれたし。
+  options:
+    - 試験の勉強をする時間がほしいから
+    - 店長が厳しかったから
+    - 仕事がつまらなかったから
+    - 給料が安かったから
+  answer: 0
+  explanationVi: Tháng sau có kỳ thi quan trọng, cần thời gian học.
+  week: 12
+  source: curated
+  reviewed: false
+- id: q-l-n3-053
+  skill: listening
+  format: listen-gist
+  stem: 男の人は何について話していますか。
+  script: 男：皆さんは、一日にどのくらい歩いていますか。最近は、車や電車を使うことが多くて、あまり歩かない人が増えています。一日に三千歩も歩かない人もいるそうです。でも、歩くことは、体にとてもいい運動です。特別な道具もいらないし、お金もかかりません。走るのと違って、お年寄りでも無理なく続けられます。例えば、エレベーターではなく階段を使う、一つ前の駅で降りて歩く、などの小さな工夫で、毎日の歩く量を増やすことができます。今日から始めてみませんか。
+  options:
+    - 生活の中で歩く量を増やす工夫
+    - 車や電車を使わない理由
+    - 階段とエレベーターの違い
+    - 歩くために必要な道具
+  answer: 0
+  explanationVi: Đi bộ là vận động tốt; mẹo nhỏ để tăng lượng đi bộ hằng ngày.
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-054
+  skill: listening
+  format: listen-gist
+  stem: 女の人は、新しい携帯電話についてどう思っていますか。
+  script: |-
+    男：新しい携帯電話、買ったんだね。どう？
+    女：うーん、画面が大きくて見やすいし、写真もきれいに撮れるよ。ほら、この花の写真。
+    男：本当だ、きれいだね。いいじゃない。高かったんでしょう。
+    女：うん、前のより二万円も高かった。でも、前のより重くて、ポケットに入れるとちょっと大変。それに、ボタンが多くて、使い方が難しくて、まだよくわからないの。電話に出るのも失敗しちゃったし。写真はあまり撮らないから、前のほうが私には合ってたかな。
+  options:
+    - いいところもあるが、前の電話のほうがよかった
+    - 画面が大きくて、とても満足している
+    - 重いが、使い方が簡単なのでいい
+    - 写真がきれいなので、ずっと使いたい
+  answer: 0
+  explanationVi: Màn hình to, ảnh đẹp nhưng nặng, khó dùng → điện thoại cũ hợp hơn.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-055
+  skill: listening
+  format: listen-gist
+  stem: 話している人は何について話していますか。
+  script: 女：皆さん、市立図書館からのお知らせです。来月から、図書館の開いている時間が変わります。これまでは、毎日夜六時まででしたが、来月からは、平日は夜八時まで開けることになりました。仕事や学校の帰りにも、ゆっくり本を選んでいただけます。ただし、土曜日と日曜日は、これまでどおり六時までです。また、毎週月曜日のお休みも変わりません。本を借りられる数や期間も、これまでと同じです。どうぞご利用ください。
+  options:
+    - 図書館が開いている時間の変更
+    - 図書館の休みの日の変更
+    - 新しく入った本の紹介
+    - 本を借りるときのルール
+  answer: 0
+  explanationVi: 'Thông báo đổi giờ mở cửa: ngày thường đến 8 giờ tối; cuối tuần và ngày nghỉ không đổi.'
+  week: 11
+  source: curated
+  reviewed: false
+- id: q-l-n3-056
+  skill: listening
+  format: listen-gist
+  stem: 男の人は、新しい仕事についてどう思っていますか。
+  script: |-
+    女：会社が変わって、もう三か月だね。どう？
+    男：うん、前の会社より、給料は少し下がったんだ。ボーナスも少ないし。
+    女：そうなんだ。残念だね。仕事は大変？
+    男：仕事の量は、前とあまり変わらないよ。でも、家から近くなったから、毎日家族と夕ご飯が食べられるようになったんだ。前は、帰りが毎日十時過ぎで、子どもの寝顔しか見られなかったからね。今は、子どもと話す時間もできたし、給料より、そっちのほうがずっと大事だと思うよ。
+  options:
+    - 給料は下がったが、家族との時間が増えたのでよかった
+    - 給料が下がったので、前の会社に戻りたい
+    - 帰りが遅くなったので、大変だ
+    - 給料も上がって、家族の時間も増えた
+  answer: 0
+  explanationVi: Lương giảm nhưng gần nhà, được ăn tối cùng gia đình → quan trọng hơn lương.
+  week: 12
+  source: curated
+  reviewed: false
+- id: q-l-n3-057
+  skill: listening
+  format: listen-say
+  stem: 友達の家で、トイレを使いたいです。何と言いますか。
+  script: 友達の家で、トイレを使いたいです。何と言いますか。
+  options:
+    - すみません、トイレをお借りしてもいいですか
+    - すみません、トイレを貸してあげましょうか
+    - すみません、トイレに行ってもらえますか
+    - すみません、トイレを使ってください
+  answer: 0
+  explanationVi: Xin phép mượn nhà vệ sinh → お借りしてもいいですか.
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-058
+  skill: listening
+  format: listen-say
+  stem: 先生の荷物が重そうです。何と言いますか。
+  script: 先生の荷物が重そうです。何と言いますか。
+  options:
+    - 先生、お持ちしましょうか
+    - 先生、持っていただけますか
+    - 先生、持ってもいいですよ
+    - 先生、持ってくださいませんか
+  answer: 0
+  explanationVi: Đề nghị giúp mang đồ (khiêm nhường) → お持ちしましょうか.
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-059
+  skill: listening
+  format: listen-say
+  stem: 店で、セーターのほかの色を見たいです。何と言いますか。
+  script: 店で、セーターのほかの色を見たいです。何と言いますか。
+  options:
+    - すみません、ほかの色はありますか
+    - すみません、ほかの色にしましょうか
+    - すみません、この色をください
+    - すみません、ほかの色を見せましょうか
+  answer: 0
+  explanationVi: Hỏi màu khác ở cửa hàng → ほかの色はありますか.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-060
+  skill: listening
+  format: listen-say
+  stem: 会社で、先に帰ります。何と言いますか。
+  script: 会社で、先に帰ります。何と言いますか。
+  options:
+    - お先に失礼します
+    - お疲れさまでした
+    - いってまいります
+    - お待たせしました
+  answer: 0
+  explanationVi: Về trước đồng nghiệp → お先に失礼します.
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-061
+  skill: listening
+  format: listen-say
+  stem: 友達に借りた本を返します。何と言いますか。
+  script: 友達に借りた本を返します。何と言いますか。
+  options:
+    - この本、ありがとう。おもしろかったよ
+    - この本、貸してくれてもいいよ
+    - この本、読んでみたらどう？
+    - この本、借りてもいい？
+  answer: 0
+  explanationVi: Trả sách + cảm ơn → ありがとう。おもしろかったよ.
+  week: 11
+  source: curated
+  reviewed: false
+- id: q-l-n3-062
+  skill: listening
+  format: listen-say
+  stem: 電車で、おばあさんに席をゆずります。何と言いますか。
+  script: 電車で、おばあさんに席をゆずります。何と言いますか。
+  options:
+    - どうぞ、座ってください
+    - どうぞ、座らせてください
+    - すみません、座ってもいいですか
+    - 座っていただけませんでした
+  answer: 0
+  explanationVi: Nhường ghế → どうぞ、座ってください.
+  week: 12
+  source: curated
+  reviewed: false
+- id: q-l-n3-063
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：この荷物、ちょっと持っててくれる？
+  options:
+    - うん、いいよ
+    - うん、持っててあげたよ
+    - ううん、持ってなかったよ
+    - じゃあ、持っていくね
+  answer: 0
+  explanationVi: Nhờ cầm giúp → うん、いいよ.
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-064
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：あ、雨が降ってきた。かさ、持ってる？
+  options:
+    - うん、一緒に入る？
+    - うん、雨が好きなんだ
+    - ううん、降ってないよ
+    - じゃあ、かさを買ってあげたよ
+  answer: 0
+  explanationVi: Hỏi có ô không → có, che chung nhé.
+  week: 7
+  source: curated
+  reviewed: false
+- id: q-l-n3-065
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：昨日の試合、見た？すごかったね。
+  options:
+    - うん、最後まで目が離せなかったよ
+    - ううん、すごかったよね
+    - うん、明日見に行くつもりだよ
+    - じゃあ、一緒に試合をしよう
+  answer: 0
+  explanationVi: Hỏi đã xem trận đấu chưa → có, hấp dẫn đến phút cuối.
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-066
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：すみません、この席、空いていますか。
+  options:
+    - ええ、どうぞ
+    - ええ、空いていました
+    - いいえ、どうぞ
+    - はい、座ってもいいですか
+  answer: 0
+  explanationVi: Hỏi ghế trống → ええ、どうぞ.
+  week: 8
+  source: curated
+  reviewed: false
+- id: q-l-n3-067
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：今度の日曜日、一緒に映画でもどう？
+  options:
+    - いいね。何を見る？
+    - うん、映画を見たよ
+    - 日曜日は映画だったね
+    - じゃあ、見てあげるね
+  answer: 0
+  explanationVi: Rủ đi xem phim → nhận lời, hỏi xem phim gì.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-068
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：田中さん、顔色が悪いけど、大丈夫？
+  options:
+    - ちょっと熱があるみたいなんです
+    - ええ、顔を洗ってきました
+    - はい、色が好きなんです
+    - いいえ、大丈夫じゃないですね
+  answer: 0
+  explanationVi: Hỏi sắc mặt kém → hình như hơi sốt.
+  week: 9
+  source: curated
+  reviewed: false
+- id: q-l-n3-069
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：このケーキ、私が作ったんだけど、食べてみて。
+  options:
+    - わあ、おいしそう。いただきます
+    - じゃあ、作ってみますね
+    - ええ、私も食べてほしいです
+    - どうぞ、召し上がってください
+  answer: 0
+  explanationVi: Mời ăn bánh tự làm → いただきます.
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-070
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：すみません、駅はどちらですか。
+  options:
+    - この道をまっすぐ行って、右ですよ
+    - 駅はとても大きいですよ
+    - ええ、さっき駅に行きました
+    - じゃあ、駅まで行ってください
+  answer: 0
+  explanationVi: Hỏi đường → chỉ đường.
+  week: 10
+  source: curated
+  reviewed: false
+- id: q-l-n3-071
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：来週の会議、時間が変わったの、知ってる？
+  options:
+    - え、知らなかった。何時になったの？
+    - うん、変わったら教えてね
+    - ええ、会議はありませんでした
+    - 来週は時間がないよ
+  answer: 0
+  explanationVi: Hỏi có biết giờ họp đổi chưa → không biết, đổi thành mấy giờ?
+  week: 11
+  source: curated
+  reviewed: false
+- id: q-l-n3-072
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：今日は遅くまで手伝ってくれて、ありがとう。
+  options:
+    - いえ、また何かあったら言ってください
+    - ええ、遅くなってすみません
+    - いえ、手伝ってもらってよかったです
+    - はい、ありがとうございました
+  answer: 0
+  explanationVi: Được cảm ơn → không có gì, cần thì cứ nói.
+  week: 12
+  source: curated
+  reviewed: false

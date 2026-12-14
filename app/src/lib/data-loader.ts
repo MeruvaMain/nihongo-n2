@@ -88,5 +88,40 @@ export async function loadContent(week: number): Promise<ContentStore> {
     const map = (row.kind === 'question' ? store.questions : store[row.kind]) as Map<string, unknown>;
     map.set(row.id, row.data);
   }
+  await moveMergedVocab(store);
   return store;
+}
+
+/** Từ trùng đã gộp: chuyển thẻ ôn, lịch sử ôn và lỗi sai của id cũ sang id được giữ (không mất tiến độ). */
+async function moveMergedVocab(store: ContentStore) {
+  const to = new Map<string, string>();
+  for (const v of store.vocab.values()) for (const old of v.formerIds ?? []) if (!store.vocab.has(old)) to.set(old, v.id);
+  if (!to.size) return;
+  const olds = [...to.keys()];
+  const cards = await db.cards.where('itemId').anyOf(olds).toArray();
+  const mistakes = (await db.mistakes.toArray()).filter((m) => m.skill === 'vocab' && to.has(m.refId));
+  const reviews = await db.reviews.where('itemId').anyOf(olds).count();
+  if (!cards.length && !mistakes.length && !reviews) return;
+  await db.transaction('rw', db.cards, db.reviews, db.mistakes, async () => {
+    for (const c of cards) {
+      const itemId = to.get(c.itemId)!;
+      const id = itemId + c.id.slice(c.itemId.length);
+      await db.cards.delete(c.id);
+      if (!(await db.cards.get(id))) await db.cards.put({ ...c, id, itemId });
+    }
+    await db.reviews
+      .where('itemId')
+      .anyOf(olds)
+      .modify((r) => {
+        const itemId = to.get(r.itemId)!;
+        r.cardId = itemId + r.cardId.slice(r.itemId.length);
+        r.itemId = itemId;
+      });
+    for (const m of mistakes) {
+      const refId = to.get(m.refId)!;
+      const id = 'vocab:' + refId;
+      await db.mistakes.delete(m.id);
+      if (!(await db.mistakes.get(id))) await db.mistakes.put({ ...m, id, refId });
+    }
+  });
 }

@@ -3464,7 +3464,6 @@
    "v-n1-5277",
    "v-n1-5308",
    "v-n1-5309",
-   "v-n2-5565",
    "v-n2-5566",
    "v-n3-0120"
   ],
@@ -4673,7 +4672,6 @@
   "words": [
    "v-n1-6100",
    "v-n2-5780",
-   "v-n2-6192",
    "v-n2-6193",
    "v-n3-5636"
   ],
@@ -4917,7 +4915,6 @@
    "v-n1-6799",
    "v-n1-6800",
    "v-n1-7169",
-   "v-n2-6127",
    "v-n3-5819",
    "v-n3-6491"
   ],
@@ -9983,8 +9980,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0552f.svg",
   "words": [
-   "v-n3-5913",
-   "v-n3-6164"
+   "v-n3-5913"
   ],
   "basicWords": [],
   "week": 36,
@@ -12772,8 +12768,7 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/060e8.svg",
   "words": [
-   "v-n1-7195",
-   "v-n2-6692"
+   "v-n1-7195"
   ],
   "basicWords": [],
   "week": 38,
@@ -23026,9 +23021,7 @@
   "meaningVi": "Affixed; Attach; Refer To; Append",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09644.svg",
-  "words": [
-   "v-n2-6192"
-  ],
+  "words": [],
   "basicWords": [],
   "week": 46,
   "source": "kanjidic-en",

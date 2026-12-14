@@ -13,6 +13,8 @@
     "meaningVi": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
     "meaningEn": { "type": "array", "items": { "type": "string" } },
     "hanViet": { "type": "string" },
+    "variants": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "formerIds": { "type": "array", "items": { "type": "string", "pattern": "^v-n[1-5]-\\d{4}$" } },
     "kanji": { "type": "array", "items": { "type": "string", "maxLength": 1 } },
     "examples": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/example" }, "minItems": 0 },
     "topics": { "type": "array", "items": { "type": "string" } },

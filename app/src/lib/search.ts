@@ -19,6 +19,7 @@ export function search(store: ContentStore, raw: string): Hit[] {
   for (const v of store.vocab.values()) {
     let s = 0;
     if (v.word.includes(q)) s = Math.max(s, score(v.word === q, v.word.startsWith(q)) + 1);
+    for (const w of v.variants ?? []) if (w.includes(q)) s = Math.max(s, score(w === q, w.startsWith(q)));
     if (kana && toHira(v.reading).includes(kana)) s = Math.max(s, score(toHira(v.reading) === kana, toHira(v.reading).startsWith(kana)));
     if (v.hanViet && normVi(v.hanViet).includes(nq)) s = Math.max(s, score(normVi(v.hanViet) === nq, false));
     if (v.meaningVi.some((m) => normVi(m).includes(nq))) s = Math.max(s, v.meaningVi.some((m) => normVi(m) === nq) ? 3 : 1);

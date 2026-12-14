@@ -1,0 +1,114 @@
+# Sửa dữ liệu từ vựng lúc build (scripts/build-vocab.ts), không đụng vào file CSV gốc.
+#   merge|id bỏ|id giữ    → từ bị bỏ thành "cách viết khác" của từ giữ; thẻ ôn của id bỏ được chuyển sang id giữ
+#   drop|id|lý do         → bỏ hẳn (mục lỗi trong danh sách gốc)
+#   set|id|trường=giá trị → sửa một trường (word, reading, meaningVi, hanViet, pos)
+
+# --- Cùng một từ, chỉ khác cách viết ---
+merge|v-n2-6607|v-n3-5067
+merge|v-n2-5652|v-n3-5144
+set|v-n3-5144|word=知り合い
+merge|v-n2-6518|v-n3-5278
+merge|v-n2-6558|v-n3-5504
+merge|v-n2-6580|v-n3-5760
+merge|v-n3-5780|v-n3-0243
+merge|v-n2-6701|v-n3-5900
+merge|v-n2-6713|v-n3-5944
+merge|v-n3-6163|v-n3-6884
+merge|v-n3-6164|v-n3-6884
+merge|v-n2-6641|v-n3-6243
+merge|v-n3-6281|v-n3-6280
+merge|v-n3-6379|v-n3-6378
+merge|v-n2-6136|v-n3-6528
+set|v-n3-6528|word=引っ越し
+merge|v-n2-6685|v-n3-6647
+merge|v-n2-6686|v-n3-6653
+merge|v-n3-6654|v-n3-6653
+merge|v-n2-6687|v-n3-6655
+merge|v-n3-6656|v-n3-6655
+merge|v-n2-6688|v-n3-6660
+merge|v-n3-6661|v-n3-6660
+set|v-n3-6730|meaningVi=ví dụ; sự ví von
+merge|v-n2-5698|v-n3-6805
+set|v-n3-6805|word=少なくとも
+merge|v-n3-6883|v-n3-0027
+merge|v-n2-5309|v-n3-0017
+merge|v-n2-5565|v-n3-0120
+merge|v-n2-5163|v-n3-5404
+set|v-n3-5404|word=押さえる
+merge|v-n3-5202|v-n3-5201
+set|v-n3-5537|word=代わる
+merge|v-n3-6110|v-n3-0018
+merge|v-n3-6638|v-n3-6637
+merge|v-n2-5121|v-n2-0005
+merge|v-n2-5184|v-n2-5185
+merge|v-n2-6550|v-n2-5236
+merge|v-n2-6553|v-n2-5245
+merge|v-n2-5314|v-n2-6565
+merge|v-n2-5454|v-n2-5453
+merge|v-n2-5561|v-n2-6604
+merge|v-n2-5789|v-n2-5790
+merge|v-n2-5905|v-n2-6643
+merge|v-n2-5923|v-n2-5924
+merge|v-n2-5929|v-n2-5928
+merge|v-n2-5933|v-n2-5932
+merge|v-n2-6653|v-n2-6016
+merge|v-n2-6657|v-n2-6022
+merge|v-n2-6047|v-n2-6046
+merge|v-n2-6059|v-n2-6060
+merge|v-n2-6069|v-n2-6070
+merge|v-n2-6081|v-n2-6082
+merge|v-n2-6089|v-n2-6090
+merge|v-n2-6125|v-n2-6126
+merge|v-n2-6127|v-n2-6128
+merge|v-n2-6148|v-n2-6149
+merge|v-n2-6674|v-n2-6156
+merge|v-n2-6192|v-n2-6193
+merge|v-n2-6283|v-n2-6689
+merge|v-n2-6296|v-n2-6297
+merge|v-n2-6362|v-n2-6700
+merge|v-n2-6376|v-n2-6702
+merge|v-n2-6401|v-n2-6400
+merge|v-n2-6655|v-n2-6018
+merge|v-n2-6692|v-n2-6691
+set|v-n2-6691|word=惨め
+merge|v-n2-6517|v-n2-5057
+merge|v-n2-5124|v-n2-5125
+merge|v-n2-6077|v-n2-6078
+merge|v-n2-5427|v-n2-5428
+
+# --- Mục lỗi hoặc viết sai trong danh sách gốc ---
+drop|v-n2-6599|しかくしかくい không phải từ; đã có 四角い
+drop|v-n2-6579|こうようもみじ là hai cách đọc của 紅葉 dính nhau; đã có 紅葉
+drop|v-n2-6473|いち (số một ~) là mục rác trong danh sách gốc
+set|v-n2-5843|word=田んぼ
+set|v-n2-6119|word=引き受ける
+set|v-n2-5799|word=タイヤ
+set|v-n2-5799|reading=タイヤ
+set|v-n2-6449|word=レクリエーション
+set|v-n2-6449|reading=レクリエーション
+set|v-n2-6652|word=なだらか
+set|v-n2-6472|word=差す
+set|v-n2-6472|pos=v5s;vt
+set|v-n2-6484|word=〜きる
+set|v-n2-6484|pos=suf;v5r
+
+# --- Hán Việt cho từ có chữ Nhật tự tạo (quốc tự) hoặc chữ ít gặp ---
+set|v-n3-5367|hanViet=TỖN
+set|v-n3-5882|hanViet=THÂN + 込 (quốc tự)
+set|v-n3-6438|hanViet=TÝ
+set|v-n3-6485|hanViet=畑 (quốc tự)
+set|v-n3-6535|hanViet=NHÂN + 込 (quốc tự)
+set|v-n3-6796|hanViet=枠 (quốc tự)
+set|v-n3-6844|hanViet=HÍ
+set|v-n2-5183|hanViet=TƯ + 込 (quốc tự)
+set|v-n2-5509|hanViet=THƯƠNG
+set|v-n2-5510|hanViet=THƯƠNG
+set|v-n2-5897|hanViet=ĐỘT + 込 (quốc tự)
+set|v-n2-5962|hanViet=峠 (quốc tự)
+set|v-n2-5984|hanViet=DUNG + 込 (quốc tự)
+set|v-n2-5995|hanViet=PHI + 込 (quốc tự)
+set|v-n2-6002|hanViet=ĐẢM
+set|v-n2-6026|hanViet=匂 (quốc tự)
+set|v-n2-6099|hanViet=PHẤT + 込 (quốc tự)
+set|v-n2-6137|hanViet=DẪN + 込 (quốc tự)
+set|v-n2-6472|hanViet=SAI

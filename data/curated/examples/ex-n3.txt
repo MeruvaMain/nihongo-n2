@@ -1526,7 +1526,7 @@ v-n3-6524|転んで膝をすりむいた。|Tôi ngã và trầy đầu gối.
 v-n3-6525|非常の際は、このドアから出てください。|Khi khẩn cấp, hãy ra bằng cửa này.
 v-n3-6526|彼女は町で評判の美人だ。|Cô ấy là người đẹp nổi tiếng trong thị trấn.
 v-n3-6527|書類に今日の日付を書いてください。|Hãy ghi ngày hôm nay vào giấy tờ.
-v-n3-6528|来週、引越しをする予定だ。|Tuần sau tôi dự định chuyển nhà.
+v-n3-6528|来週、引っ越しをする予定だ。|Tuần sau tôi dự định chuyển nhà.
 v-n3-6529|彼は必死に走って電車に間に合った。|Anh ấy chạy hết sức và kịp chuyến tàu.
 v-n3-6530|この靴はサイズがぴったりだ。|Đôi giày này vừa khít cỡ chân.
 v-n3-6531|子どもが私の服を引っ張った。|Đứa trẻ kéo áo tôi.

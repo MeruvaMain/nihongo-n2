@@ -18,6 +18,10 @@ export interface Vocab {
   meaningVi: string[];
   meaningEn: string[];
   hanViet?: string;
+  /** Cách viết khác của cùng từ (đã gộp). */
+  variants?: string[];
+  /** Id cũ đã gộp vào từ này: thẻ ôn của id cũ được chuyển sang id này. */
+  formerIds?: string[];
   kanji: string[];
   examples: Example[];
   topics: string[];

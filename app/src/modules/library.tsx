@@ -93,7 +93,7 @@ function AddToSrs({ kind, id }: { kind: 'vocab' | 'kanji'; id: string }) {
 
 export function VocabDetail({ id }: { id: string }) {
   const { store } = useApp();
-  const v = store.vocab.get(id);
+  const v = store.vocab.get(id) ?? [...store.vocab.values()].find((x) => x.formerIds?.includes(id));
   if (!v) return <Page title="Không tìm thấy" back="/vocab">—</Page>;
   const kanji = v.kanji.map((ch) => [...store.kanji.values()].find((k) => k.char === ch)).filter(Boolean);
   return (
@@ -112,6 +112,11 @@ export function VocabDetail({ id }: { id: string }) {
           <AddToSrs kind="vocab" id={v.id} />
         </div>
         <VocabBack v={v} />
+        {v.variants?.length ? (
+          <div className="small">
+            Cách viết khác: <span className="ja">{v.variants.join('、')}</span>
+          </div>
+        ) : null}
         {v.meaningEn.length > 0 && <div className="small muted">EN: {v.meaningEn.join('; ')}</div>}
         <div className="small muted">Nguồn: {v.source}{v.license ? ` · ${v.license}` : ''}</div>
       </div>

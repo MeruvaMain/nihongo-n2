@@ -1117,7 +1117,7 @@ v-n2-6115|この部屋は日当たりがいい。|Căn phòng này đón nắng 
 v-n2-6116|日帰りで温泉に行った。|Tôi đi suối nước nóng về trong ngày.
 v-n2-6117|暑いので日陰で休んだ。|Trời nóng nên tôi nghỉ dưới bóng râm.
 v-n2-6118|床をぴかぴかに磨いた。|Tôi đánh bóng sàn sáng loáng.
-v-n2-6119|難しい仕事を引受ることになった。|Tôi phải nhận một công việc khó.
+v-n2-6119|難しい仕事を引き受けることになった。|Tôi phải nhận một công việc khó.
 v-n2-6120|忘れ物に気づいて家に引き返した。|Nhận ra quên đồ, tôi quay lại nhà.
 v-n2-6121|小学生で引算を習う。|Học phép trừ ở tiểu học.
 v-n2-6122|ATMでお金を引き出した。|Tôi rút tiền ở ATM.
@@ -1447,7 +1447,7 @@ v-n2-6445|子どもに留守番を頼んだ。|Tôi nhờ con trông nhà.
 v-n2-6446|テストで零点を取ってしまった。|Tôi bị điểm không bài kiểm tra.
 v-n2-6447|肉を冷凍しておいた。|Tôi để sẵn thịt đông lạnh.
 v-n2-6448|雨なのでレインコートを着た。|Trời mưa nên tôi mặc áo mưa.
-v-n2-6449|社員旅行でレクリェーションを楽しんだ。|Chúng tôi vui chơi giải trí trong chuyến du lịch công ty.
+v-n2-6449|社員旅行でレクリエーションを楽しんだ。|Chúng tôi vui chơi giải trí trong chuyến du lịch công ty.
 v-n2-6450|週末はレジャーに出かける人が多い。|Cuối tuần nhiều người đi chơi giải trí.
 v-n2-6451|日本列島に台風が近づいている。|Bão đang tiến gần quần đảo Nhật Bản.
 v-n2-6452|この建物は煉瓦でできている。|Tòa nhà này xây bằng gạch.
@@ -1650,7 +1650,7 @@ v-n2-6648|二人は同格に扱われた。|Hai người được đối xử ng
 v-n2-6649|通り掛かった人が助けてくれた。|Một người tình cờ đi ngang đã giúp tôi.
 v-n2-6650|宿題はとっくに終わった。|Bài tập tôi làm xong từ lâu rồi.
 v-n2-6651|ともかく一度やってみよう。|Dù sao đi nữa cũng thử làm một lần xem.
-v-n2-6652|傾らかな坂を上った。|Tôi đi lên con dốc thoai thoải.
+v-n2-6652|なだらかな坂を上った。|Tôi đi lên con dốc thoai thoải.
 v-n2-6653|なにしろ時間がないので急ごう。|Dù sao cũng không có thời gian, nhanh lên thôi.
 v-n2-6654|何々、もう一度言って。|Gì cơ, nói lại lần nữa đi.
 v-n2-6655|生意気な口をきくな。|Đừng có ăn nói hỗn hào.

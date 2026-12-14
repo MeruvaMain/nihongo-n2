@@ -4,6 +4,7 @@ import { writeFileSync } from 'node:fs';
 import { dump } from 'js-yaml';
 import type { Curriculum } from '../app/src/lib/types';
 import { listFiles, p, readCsv, readText, readYaml } from './common';
+import { removedVocabIds } from './vocab-fixes';
 
 const planFile = p('curriculum/plan.yaml');
 const header = readText(planFile).split('\n').filter((l) => l.startsWith('#')).join('\n');
@@ -14,7 +15,8 @@ const byWeek = (rows: { id: string; week: number | string }[]) => {
   for (const r of rows) m.set(Number(r.week), [...(m.get(Number(r.week)) ?? []), r.id]);
   return m;
 };
-const vocab = byWeek(listFiles(p('data/curated/vocab-vi'), '.csv').flatMap(readCsv) as never);
+const removed = removedVocabIds();
+const vocab = byWeek(listFiles(p('data/curated/vocab-vi'), '.csv').flatMap(readCsv).filter((r) => !removed.has(r.id)) as never);
 const kanji = byWeek(listFiles(p('data/curated/kanji-vi'), '.csv').flatMap(readCsv) as never);
 const grammar = byWeek(listFiles(p('data/curated/grammar'), '.yaml').map((f) => readYaml<{ id: string; week: number }>(f)));
 const reading = byWeek(
