@@ -1,0 +1,20 @@
+id: g-n3-106
+pattern: 〜たがる／〜がる
+level: N3
+connection:
+  - Vます + たがる
+  - Aい（い→×）/ なA + がる
+meaningVi: (Người khác) muốn…, tỏ ra…
+nuance: Mô tả mong muốn/cảm xúc của ngôi thứ ba qua biểu hiện bên ngoài (欲しがる, 寒がる).
+confusedWith:
+  - g-n3-084
+examples:
+  - ja: 子[こ]どもはすぐ新[あたら]しいおもちゃを欲[ほ]しがる。
+    vi: Trẻ con lúc nào cũng đòi đồ chơi mới.
+  - ja: 弟[おとうと]は留学[りゅうがく]したがっている。
+    vi: Em trai tôi muốn đi du học.
+  - ja: 妹[いもうと]は暗[くら]い所[ところ]を怖[こわ]がる。
+    vi: Em gái tôi sợ chỗ tối.
+week: 6
+source: curated
+reviewed: false

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+data/raw/
+app/public/data/
+app/public/kanjivg/
+*.backup.json
+nihongo-backup-*.json
+.env
+.env.*
+data/inbox/*
+!data/inbox/.gitkeep

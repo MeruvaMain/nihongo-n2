@@ -1,0 +1,20 @@
+id: g-n3-009
+pattern: 〜ために
+level: N3
+connection:
+  - V辞書形 + ために（mục đích）
+  - Nの + ために（mục đích / vì ai）
+  - 普通形 / Nの + ために（nguyên nhân）
+meaningVi: Để… (mục đích có chủ ý); vì… (nguyên nhân)
+nuance: Mục đích dùng với động từ có chủ ý, cùng chủ ngữ.
+confusedWith: [g-n3-010]
+examples:
+  - ja: N2に合格[ごうかく]するために、毎日[まいにち]勉強[べんきょう]している。
+    vi: Để đỗ N2, ngày nào tôi cũng học.
+  - ja: 家族[かぞく]のために働[はたら]いている。
+    vi: Tôi làm việc vì gia đình.
+  - ja: 大雪[おおゆき]のために、電車[でんしゃ]が止[と]まった。
+    vi: Vì tuyết lớn mà tàu đã dừng chạy.
+week: 1
+source: curated
+reviewed: false

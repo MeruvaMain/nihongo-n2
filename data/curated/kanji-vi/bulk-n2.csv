@@ -1,0 +1,352 @@
+id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed,source
+k-n2-1001,党,トウ,なかま;むら,ĐẢNG,10,Party; Faction; Clique,5,false,kanjidic-en
+k-n2-1002,協,キョウ,,HIỆP,8,Co-; Cooperation,5,false,kanjidic-en
+k-n2-1003,総,ソウ,す(べて);すべ(て);ふさ,TỔNG,14,General; Whole; All; Full,5,false,kanjidic-en
+k-n2-1004,区,ク;オウ;コウ,,KHU,4,Ward; District,5,false,kanjidic-en
+k-n2-1005,領,リョウ,えり,LÃNH,14,Jurisdiction; Dominion; Territory; Fief,5,false,kanjidic-en
+k-n2-1006,県,ケン,か(ける),HUYỆN,9,Prefecture,5,false,kanjidic-en
+k-n2-1007,設,セツ,もう(ける),THIẾT,11,Establishment; Provision; Prepare,5,false,kanjidic-en
+k-n2-1008,改,カイ,あらた(める);あらた(まる),CẢI,7,Reformation; Change; Modify; Mend,5,false,kanjidic-en
+k-n2-1009,府,フ,,PHỦ,8,Borough; Urban Prefecture; Govt Office; Representative Body,5,false,kanjidic-en
+k-n2-1010,委,イ,ゆだ(ねる),ỦY,8,Committee; Entrust To; Leave To; Devote,5,false,kanjidic-en
+k-n2-1011,軍,グン,いくさ,QUÂN,9,Army; Force; Troops; War,5,false,kanjidic-en
+k-n2-1012,団,ダン;トン,かたまり;まる(い),ĐOÀN,6,Group; Association,5,false,kanjidic-en
+k-n2-1013,各,カク,おのおの,CÁC,6,Each; Every; Either,5,false,kanjidic-en
+k-n2-1014,島,トウ,しま,ĐẢO,10,Island,5,false,kanjidic-en
+k-n2-1015,革,カク,かわ,CÁCH,9,Leather; Skin; Reform; Become Serious,5,false,kanjidic-en
+k-n2-1016,村,ソン,むら,THÔN,7,Village; Town,5,false,kanjidic-en
+k-n2-1017,勢,セイ;ゼイ,いきお(い);はずみ,THẾ,13,Forces; Energy; Military Strength,5,false,kanjidic-en
+k-n2-1018,再,サイ;サ,ふたた(び),TÁI,6,Again; Twice; Second Time,5,false,kanjidic-en
+k-n2-1019,防,ボウ,ふせ(ぐ),PHÒNG,7,Ward Off; Defend; Protect; Resist,5,false,kanjidic-en
+k-n2-1020,補,ホ,おぎな(う),BỔ,12,Supplement; Supply; Make Good; Offset,5,false,kanjidic-en
+k-n2-1021,導,ドウ,みちび(く),ĐẠO,15,Guidance; Leading; Conduct; Usher,5,false,kanjidic-en
+k-n2-1022,副,フク,,PHÓ,11,Vice-; Assistant; Aide; Duplicate,5,false,kanjidic-en
+k-n2-1023,算,サン,そろ,TOÁN,14,Calculate; Divining; Number; Abacus,6,false,kanjidic-en
+k-n2-1024,述,ジュツ,の(べる),THUẬT,8,Mention; State; Speak; Relate,6,false,kanjidic-en
+k-n2-1025,線,セン,すじ,TUYẾN,15,Line; Track,6,false,kanjidic-en
+k-n2-1026,農,ノウ,,NÔNG,13,Agriculture; Farmers,6,false,kanjidic-en
+k-n2-1027,州,シュウ;ス,す,CHÂU,6,State; Province,6,false,kanjidic-en
+k-n2-1028,武,ブ;ム,たけ;たけ(し),VŨ,8,Warrior; Military; Chivalry; Arms,6,false,kanjidic-en
+k-n2-1029,象,ショウ;ゾウ,かたど(る),TƯỢNG,12,Elephant; Pattern After; Imitate; Image,6,false,kanjidic-en
+k-n2-1030,域,イキ,,VỰC,11,Range; Region; Limits; Stage,6,false,kanjidic-en
+k-n2-1031,欧,オウ,うた(う);は(く),ÂU,8,Europe,6,false,kanjidic-en
+k-n2-1032,担,タン,かつ(ぐ);にな(う),ĐẢM,8,Shouldering; Carry; Raise; Bear,6,false,kanjidic-en
+k-n2-1033,賞,ショウ,ほ(める),THƯỞNG,15,Prize; Reward; Praise,6,false,kanjidic-en
+k-n2-1034,辺,ヘン,あた(り);ほと(り);べ,BIÊN,5,Environs; Boundary; Border; Vicinity,6,false,kanjidic-en
+k-n2-1035,造,ゾウ,つく(る);つく(り);づく(り),TẠO,10,Create; Make; Structure; Physique,6,false,kanjidic-en
+k-n2-1036,被,ヒ,こうむ(る);おお(う);かぶ(る);かぶ(せる),BỊ,10,Incur; Cover; Veil; Brood Over,6,false,kanjidic-en
+k-n2-1037,技,ギ,わざ,KỸ,7,Skill; Art; Craft; Ability,6,false,kanjidic-en
+k-n2-1038,低,テイ,ひく(い);ひく(める);ひく(まる),ĐÊ,7,Lower; Short; Humble,6,false,kanjidic-en
+k-n2-1039,復,フク,また,PHỤC,12,Restore; Return To; Revert; Resume,6,false,kanjidic-en
+k-n2-1040,移,イ,うつ(る);うつ(す),DI,11,Shift; Move; Change; Drift,6,false,kanjidic-en
+k-n2-1041,個,コ;カ,,CÁ,10,Individual; Counter For Articles,6,false,kanjidic-en
+k-n2-1042,門,モン,かど;と,MÔN,8,Gate; Counter For Cannons,6,false,kanjidic-en
+k-n2-1043,課,カ,,KHÓA,15,Chapter; Lesson; Section; Department,6,false,kanjidic-en
+k-n2-1044,脳,ノウ;ドウ,のうずる,NÃO,11,Brain; Memory,6,false,kanjidic-en
+k-n2-1045,極,キョク;ゴク,きわ(める);きわ(まる);きわ(まり);きわ(み),CỰC,12,Poles; Settlement; Conclusion; End,7,false,kanjidic-en
+k-n2-1046,含,ガン,ふく(む);ふく(める),HÀM,7,Contain; Include; Hold In The Mouth; Bear In Mind,7,false,kanjidic-en
+k-n2-1047,蔵,ゾウ;ソウ,くら;おさ(める);かく(れる),TÀNG,15,Storehouse; Hide; Own; Have,7,false,kanjidic-en
+k-n2-1048,量,リョウ,はか(る),LƯỢNG,12,Quantity; Measure; Weight; Amount,7,false,kanjidic-en
+k-n2-1049,型,ケイ,かた;がた,HÌNH,9,Mould; Type; Model,7,false,kanjidic-en
+k-n2-1050,況,キョウ,まし(て);いわ(んや);おもむき,HUỐNG,8,Condition; Situation,7,false,kanjidic-en
+k-n2-1051,針,シン,はり,CHÂM,10,Needle; Pin; Staple; Stinger,7,false,kanjidic-en
+k-n2-1052,専,セン,もっぱ(ら),CHUYÊN,9,Specialty; Exclusive; Mainly; Solely,7,false,kanjidic-en
+k-n2-1053,谷,コク,たに;きわ(まる),CỐC,7,Valley,7,false,kanjidic-en
+k-n2-1054,史,シ,,SỬ,5,History; Chronicle,7,false,kanjidic-en
+k-n2-1055,階,カイ,きざはし,GIAI,12,Storey; Stair; Counter For Storeys Of A Building,7,false,kanjidic-en
+k-n2-1056,管,カン,くだ,QUẢN,14,Pipe; Tube; Wind Instrument; Drunken Talk,7,false,kanjidic-en
+k-n2-1057,兵,ヘイ;ヒョウ,つわもの,BINH,7,Soldier; Private; Troops; Army,7,false,kanjidic-en
+k-n2-1058,接,セツ;ショウ,つ(ぐ),TIẾP,11,Touch; Contact; Adjoin; Piece Together,7,false,kanjidic-en
+k-n2-1059,細,サイ,ほそ(い);ほそ(る);こま(か);こま(かい),TẾ,11,Dainty; Get Thin; Taper; Slender,7,false,kanjidic-en
+k-n2-1060,効,コウ,き(く);ききめ;なら(う),HIỆU,8,Merit; Efficacy; Efficiency; Benefit,7,false,kanjidic-en
+k-n2-1061,丸,ガン,まる;まる(める);まる(い),HOÀN,3,Round; Full (month); Perfection; -ship,7,false,kanjidic-en
+k-n2-1062,湾,ワン,いりえ,LOAN,12,Gulf; Bay; Inlet,7,false,kanjidic-en
+k-n2-1063,録,ロク,しる(す);と(る),LỤC,16,Record,7,false,kanjidic-en
+k-n2-1064,省,セイ;ショウ,かえり(みる);はぶ(く),TỈNH,9,Focus; Government Ministry; Conserve,7,false,kanjidic-en
+k-n2-1065,旧,キュウ,ふる(い);もと,CỰU,5,Old Times; Old Things; Old Friend; Former,7,false,kanjidic-en
+k-n2-1066,橋,キョウ,はし,KIỀU,16,Bridge,7,false,kanjidic-en
+k-n2-1067,岸,ガン,きし,NGẠN,8,Beach,8,false,kanjidic-en
+k-n2-1068,周,シュウ,まわ(り),CHU,8,Circumference; Circuit; Lap,8,false,kanjidic-en
+k-n2-1069,材,ザイ,,TÀI,7,Lumber; Log; Timber; Wood,8,false,kanjidic-en
+k-n2-1070,戸,コ,と,HỘ,4,Door; Counter For Houses; Door Radical (no. 63),8,false,kanjidic-en
+k-n2-1071,央,オウ,,ƯƠNG,5,Center; Middle,8,false,kanjidic-en
+k-n2-1072,券,ケン,,KHOÁN,8,Ticket,8,false,kanjidic-en
+k-n2-1073,編,ヘン,あ(む);あ(み),BIÊN,15,Compilation; Knit; Plait; Braid,8,false,kanjidic-en
+k-n2-1074,捜,ソウ;シュ;シュウ,さが(す),SƯU,10,Search; Look For; Locate,8,false,kanjidic-en
+k-n2-1075,竹,チク,たけ,TRÚC,6,Bamboo,8,false,kanjidic-en
+k-n2-1076,超,チョウ,こ(える);こ(す),SIÊU,12,Transcend; Super-; Ultra-,8,false,kanjidic-en
+k-n2-1077,並,ヘイ;ホウ,な(み);なみ;なら(べる);なら(ぶ),TỊNH,8,Row; And; Besides; As Well As,8,false,kanjidic-en
+k-n2-1078,採,サイ,と(る),THẢI,11,Pick; Take; Fetch; Take Up,8,false,kanjidic-en
+k-n2-1079,森,シン,もり,SÂM,12,Forest; Woods,8,false,kanjidic-en
+k-n2-1080,競,キョウ;ケイ,きそ(う);せ(る);くら(べる),CẠNH,20,Emulate; Compete With; Bid; Sell At Auction,8,false,kanjidic-en
+k-n2-1081,介,カイ,,GIỚI,4,Jammed In; Shellfish; Mediate; Concern Oneself With,8,false,kanjidic-en
+k-n2-1082,根,コン,ね,CĂN,10,Root; Radical; Head (pimple),8,false,kanjidic-en
+k-n2-1083,販,ハン,,PHIẾN,11,Marketing; Sell; Trade,8,false,kanjidic-en
+k-n2-1084,歴,レキ;レッキ,,LỊCH,14,Curriculum; Continuation; Passage Of Time,8,false,kanjidic-en
+k-n2-1085,将,ショウ;ソウ,まさ(に);はた;まさ;ひきい(る),TƯƠNG,10,Leader; Commander; General; Admiral,8,false,kanjidic-en
+k-n2-1086,幅,フク,はば,PHÚC,12,Hanging Scroll; Width,8,false,kanjidic-en
+k-n2-1087,般,ハン,,BAN,10,Carrier; Carry; All; General,8,false,kanjidic-en
+k-n2-1088,講,コウ,,GIẢNG,17,Lecture; Club; Association,8,false,kanjidic-en
+k-n2-1089,林,リン,はやし,LÂM,8,Grove; Forest,9,false,kanjidic-en
+k-n2-1090,装,ソウ;ショウ,よそお(う);よそお(い),TRANG,12,Attire; Dress; Pretend; Disguise,9,false,kanjidic-en
+k-n2-1091,諸,ショ,もろ,CHƯ,15,Various; Many; Several; Together,9,false,kanjidic-en
+k-n2-1092,劇,ゲキ,,KỊCH,15,Drama; Play,9,false,kanjidic-en
+k-n2-1093,河,カ,かわ,HÀ,8,River,9,false,kanjidic-en
+k-n2-1094,航,コウ,,HÀNG,10,Navigate; Sail; Cruise; Fly,9,false,kanjidic-en
+k-n2-1095,鉄,テツ,くろがね,THIẾT,13,Iron,9,false,kanjidic-en
+k-n2-1096,児,ジ;ニ;ゲイ,こ;っこ,NHI,7,Newborn Babe; Child; Young Of Animals,9,false,kanjidic-en
+k-n2-1097,禁,キン,,CẤM,13,Prohibition; Ban; Forbid,9,false,kanjidic-en
+k-n2-1098,印,イン,しるし;じるし;しる(す),ẤN,6,Stamp; Seal; Mark; Imprint,9,false,kanjidic-en
+k-n2-1099,逆,ギャク;ゲキ,さか;さか(さ);さか(らう),NGHỊCH,9,Inverted; Reverse; Opposite; Wicked,9,false,kanjidic-en
+k-n2-1100,換,カン,か(える);か(わる),HOÁN,12,Interchange; Period; Change; Convert,9,false,kanjidic-en
+k-n2-1101,久,キュウ;ク,ひさ(しい),CỬU,3,Long Time; Old Story,9,false,kanjidic-en
+k-n2-1102,短,タン,みじか(い),ĐOẢN,12,Short; Brevity; Fault; Defect,9,false,kanjidic-en
+k-n2-1103,油,ユ;ユウ,あぶら,DU,8,Oil; Fat,9,false,kanjidic-en
+k-n2-1104,暴,ボウ;バク,あば(く);あば(れる),BẠO,15,Outburst; Rave; Fret; Force,9,false,kanjidic-en
+k-n2-1105,輪,リン,わ,LUÂN,15,Wheel; Ring; Circle; Link,9,false,kanjidic-en
+k-n2-1106,占,セン,し(める);うらな(う),CHIẾM,5,Fortune-telling; Divining; Forecasting; Occupy,9,false,kanjidic-en
+k-n2-1107,植,ショク,う(える);う(わる),THỰC,12,Plant,9,false,kanjidic-en
+k-n2-1108,清,セイ;ショウ;シン,きよ(い);きよ(まる);きよ(める),THANH,11,Pure; Purify; Cleanse; Exorcise,9,false,kanjidic-en
+k-n2-1109,倍,バイ,,BỘI,10,Double; Twice; Times; Fold,9,false,kanjidic-en
+k-n2-1110,均,キン,なら(す),QUÂN,7,Level; Average,9,false,kanjidic-en
+k-n2-1111,億,オク,,ỨC,15,Hundred Million; 10**8,10,false,kanjidic-en
+k-n2-1112,圧,アツ;エン;オウ,お(す);へ(す);おさ(える);お(さえる),ÁP,5,Pressure; Push; Overwhelm; Oppress,10,false,kanjidic-en
+k-n2-1113,芸,ゲイ;ウン,う(える);のり;わざ,NGHỆ,7,Technique; Art; Craft; Performance,10,false,kanjidic-en
+k-n2-1114,署,ショ,,THỰ,13,Signature; Govt Office; Police Station,10,false,kanjidic-en
+k-n2-1115,伸,シン,の(びる);の(ばす);の(べる);の(す),THÂN,7,Expand; Stretch; Extend; Lengthen,10,false,kanjidic-en
+k-n2-1116,停,テイ,と(める);と(まる),ĐÌNH,11,Halt; Stopping,10,false,kanjidic-en
+k-n2-1117,爆,バク,は(ぜる),BẠO,19,Bomb; Burst Open; Pop; Split,10,false,kanjidic-en
+k-n2-1118,陸,リク;ロク,おか,LỤC,11,Land; Six,10,false,kanjidic-en
+k-n2-1119,玉,ギョク,たま;だま,NGỌC,5,Jewel; Ball,10,false,kanjidic-en
+k-n2-1120,波,ハ,なみ,BA,8,Waves; Billows; Poland,10,false,kanjidic-en
+k-n2-1121,帯,タイ,お(びる);おび,ĐỚI,10,Sash; Belt; Obi; Zone,10,false,kanjidic-en
+k-n2-1122,延,エン,の(びる);の(べる);の(べ);の(ばす),DIÊN,8,Prolong; Stretching,10,false,kanjidic-en
+k-n2-1123,羽,ウ,は;わ;はね,VŨ,6,"Feathers; Counter For Birds, Rabbits",10,false,kanjidic-en
+k-n2-1124,固,コ,かた(める);かた(まる);かた(まり);かた(い),CỐ,8,Harden; Set; Clot; Curdle,10,false,kanjidic-en
+k-n2-1125,則,ソク,のっと(る),TẮC,9,Rule; Follow; Based On; Model After,10,false,kanjidic-en
+k-n2-1126,乱,ラン;ロン,みだ(れる);みだ(る);みだ(す);みだ,LOẠN,7,Riot; War; Disorder; Disturb,10,false,kanjidic-en
+k-n2-1127,普,フ,あまね(く);あまねし,PHỔ,12,Universal; Wide(ly); Generally; Prussia,10,false,kanjidic-en
+k-n2-1128,測,ソク,はか(る),TRẮC,12,Fathom; Plan; Scheme; Measure,10,false,kanjidic-en
+k-n2-1129,豊,ホウ;ブ,ゆた(か);とよ,PHONG,13,Bountiful; Excellent; Rich,10,false,kanjidic-en
+k-n2-1130,厚,コウ,あつ(い);あか,HẬU,9,Thick; Heavy; Rich; Kind,10,false,kanjidic-en
+k-n2-1131,齢,レイ,よわい;とし,LINH,17,Age,10,false,kanjidic-en
+k-n2-1132,囲,イ,かこ(む);かこ(う);かこ(い),VI,7,Surround; Besiege; Store; Paling,10,false,kanjidic-en
+k-n2-1133,卒,ソツ;シュツ,そっ(する);お(える);お(わる);ついに,TỐT,8,Graduate; Soldier; Private; Die,11,false,kanjidic-en
+k-n2-1134,略,リャク,ほぼ;はぶ(く);おか(す);おさ(める),LƯỢC,11,Abbreviation; Omission; Outline; Shorten,11,false,kanjidic-en
+k-n2-1135,承,ショウ;ジョウ,うけたまわ(る);う(ける),THỪA,8,Acquiesce; Hear; Listen To; Be Informed,11,false,kanjidic-en
+k-n2-1136,順,ジュン,,THUẬN,12,Obey; Order; Turn; Right,11,false,kanjidic-en
+k-n2-1137,岩,ガン,いわ,NHAM,8,Boulder; Rock; Cliff,11,false,kanjidic-en
+k-n2-1138,練,レン,ね(る);ね(り),LUYỆN,14,Practice; Gloss; Train; Drill,11,false,kanjidic-en
+k-n2-1139,軽,ケイ;キョウ;キン,かる(い);かろ(やか);かろ(んじる),KHINH,12,Lightly; Trifling; Unimportant,11,false,kanjidic-en
+k-n2-1140,了,リョウ,,LIỄU,2,Complete; Finish,11,false,kanjidic-en
+k-n2-1141,庁,チョウ;テイ,やくしょ,SẢNH,5,Government Office,11,false,kanjidic-en
+k-n2-1142,城,ジョウ;セイ,しろ,THÀNH,9,Castle,11,false,kanjidic-en
+k-n2-1143,患,カン,わずら(う),HOẠN,11,Afflicted; Disease; Suffer From; Be Ill,11,false,kanjidic-en
+k-n2-1144,層,ソウ,,TẦNG,14,Stratum; Social Class; Layer; Story,11,false,kanjidic-en
+k-n2-1145,版,ハン,,BẢN,8,Printing Block; Printing Plate; Edition; Impression,11,false,kanjidic-en
+k-n2-1146,令,レイ,,LỆNH,5,Orders; Ancient Laws; Command; Decree,11,false,kanjidic-en
+k-n2-1147,角,カク,かど;つの,GIÁC,7,Angle; Corner; Square; Horn,11,false,kanjidic-en
+k-n2-1148,募,ボ,つの(る),MỘ,12,Recruit; Campaign; Gather (contributions); Enlist,11,false,kanjidic-en
+k-n2-1149,裏,リ,うら,LÝ,13,Back; Amidst; In; Reverse,11,false,kanjidic-en
+k-n2-1150,仏,ブツ;フツ,ほとけ,PHẬT,4,Buddha; The Dead; France,11,false,kanjidic-en
+k-n2-1151,績,セキ,,TÍCH,17,Exploits; Achievements; Unreeling Cocoons,11,false,kanjidic-en
+k-n2-1152,築,チク,きず(く),TRÚC,16,Fabricate; Build; Construct,11,false,kanjidic-en
+k-n2-1153,貨,カ,たから,HÓA,11,Freight; Goods; Property,11,false,kanjidic-en
+k-n2-1154,混,コン,ま(じる);ま(じり);ま(ざる);ま(ぜる),HỖN,11,Mix; Blend; Confuse,11,false,kanjidic-en
+k-n2-1155,昇,ショウ,のぼ(る),THĂNG,8,Rise Up,12,false,kanjidic-en
+k-n2-1156,池,チ,いけ,TRÌ,6,Pond; Cistern; Pool; Reservoir,12,false,kanjidic-en
+k-n2-1157,血,ケツ,ち,HUYẾT,6,Blood,12,false,kanjidic-en
+k-n2-1158,温,オン,あたた(か);あたた(かい);あたた(まる);あたた(める),ÔN,12,Warm,12,false,kanjidic-en
+k-n2-1159,季,キ,,QUÝ,8,Seasons,12,false,kanjidic-en
+k-n2-1160,星,セイ;ショウ,ほし;ぼし,TINH,9,Star; Spot; Dot; Mark,12,false,kanjidic-en
+k-n2-1161,永,エイ,なが(い),VĨNH,5,Eternity; Long; Lengthy,12,false,kanjidic-en
+k-n2-1162,著,チョ;チャク,あらわ(す);いちじる(しい),TRỨ,11,Renowned; Publish; Write; Remarkable,12,false,kanjidic-en
+k-n2-1163,誌,シ,,CHÍ,14,Document; Records,12,false,kanjidic-en
+k-n2-1164,庫,コ;ク,くら,KHỐ,10,Warehouse; Storehouse,12,false,kanjidic-en
+k-n2-1165,刊,カン,,SAN,5,Publish; Carve; Engrave,12,false,kanjidic-en
+k-n2-1166,像,ゾウ,,TƯỢNG,14,Statue; Picture; Image; Figure,12,false,kanjidic-en
+k-n2-1167,香,コウ;キョウ,か;かお(り);かお(る),HƯƠNG,9,Incense; Smell; Perfume,12,false,kanjidic-en
+k-n2-1168,坂,ハン,さか,PHẢN,7,Slope; Incline; Hill,12,false,kanjidic-en
+k-n2-1169,底,テイ,そこ,ĐỂ,8,Bottom; Sole; Depth; Bottom Price,12,false,kanjidic-en
+k-n2-1170,布,フ,ぬの,BỐ,5,Linen; Cloth; Spread; Distribute,12,false,kanjidic-en
+k-n2-1171,寺,ジ,てら,TỰ,6,Buddhist Temple,12,false,kanjidic-en
+k-n2-1172,宇,ウ,,VŨ,6,Eaves; Roof; House; Heaven,12,false,kanjidic-en
+k-n2-1173,巨,キョ,,CỰ,5,Gigantic; Big; Large; Great,12,false,kanjidic-en
+k-n2-1174,震,シン,ふる(う);ふる(える),CHẤN,15,Quake; Shake; Tremble; Quiver,12,false,kanjidic-en
+k-n2-1175,希,キ;ケ,まれ,HY,7,Hope; Beg; Request; Pray,12,false,kanjidic-en
+k-n2-1176,触,ショク,ふ(れる);さわ(る);さわ,XÚC,13,Contact; Touch; Feel; Hit,12,false,kanjidic-en
+k-n2-1177,依,イ;エ,よ(る),Y,8,Reliant; Depend On; Consequently; Therefore,13,false,kanjidic-en
+k-n2-1178,籍,セキ,,TỊCH,20,Enroll; Domiciliary Register; Membership,13,false,kanjidic-en
+k-n2-1179,枚,マイ;バイ,,MAI,8,Sheet Of...; Counter For Flat Thin Objects Or Sheets,13,false,kanjidic-en
+k-n2-1180,複,フク,,PHỨC,14,Duplicate; Double; Compound; Multiple,13,false,kanjidic-en
+k-n2-1181,郵,ユウ,,BƯU,11,Mail; Stagecoach Stop,13,false,kanjidic-en
+k-n2-1182,仲,チュウ,なか,TRỌNG,6,Go-between; Relationship,13,false,kanjidic-en
+k-n2-1183,札,サツ,ふだ,TRÁT,5,Tag; Paper Money; Counter For Bonds; Placard,13,false,kanjidic-en
+k-n2-1184,板,ハン;バン,いた,BẢN,8,Plank; Board; Plate; Stage,13,false,kanjidic-en
+k-n2-1185,骨,コツ,ほね,CỐT,10,Skeleton; Bone; Remains; Frame,13,false,kanjidic-en
+k-n2-1186,傾,ケイ,かたむ(く);かたむ(ける);かたぶ(く);かた(げる),KHUYNH,13,Lean; Incline; Tilt; Trend,13,false,kanjidic-en
+k-n2-1187,巻,カン;ケン,ま(く);まき;ま(き),QUYỂN,9,Scroll; Volume; Book; Part,13,false,kanjidic-en
+k-n2-1188,燃,ネン,も(える);も(やす);も(す),NHIÊN,16,Burn; Blaze; Glow,13,false,kanjidic-en
+k-n2-1189,跡,セキ,あと,TÍCH,13,Tracks; Mark; Print; Impression,13,false,kanjidic-en
+k-n2-1190,包,ホウ,つつ(む);くる(む),BAO,5,Wrap; Pack Up; Cover; Conceal,13,false,kanjidic-en
+k-n2-1191,駐,チュウ,,TRÚ,15,Stop-over; Reside In; Resident,13,false,kanjidic-en
+k-n2-1192,弱,ジャク,よわ(い);よわ(る);よわ(まる);よわ(める),NHƯỢC,10,Weak; Frail,13,false,kanjidic-en
+k-n2-1193,紹,ショウ,,THIỆU,11,Introduce; Inherit; Help,13,false,kanjidic-en
+k-n2-1194,雇,コ,やと(う),CỐ,12,Employ; Hire,13,false,kanjidic-en
+k-n2-1195,替,タイ,か(える);か(え);か(わる),THẾ,12,Exchange; Spare; Substitute; Per-,13,false,kanjidic-en
+k-n2-1196,預,ヨ,あず(ける);あず(かる),DỰ,13,Deposit; Custody; Leave With; Entrust To,13,false,kanjidic-en
+k-n2-1197,焼,ショウ,や(く);や(き);や(ける),THIÊU,12,Bake; Burning,13,false,kanjidic-en
+k-n2-1198,簡,カン;ケン,えら(ぶ);ふだ,GIẢN,18,Simplicity; Brevity,13,false,kanjidic-en
+k-n2-1199,章,ショウ,,CHƯƠNG,11,Badge; Chapter; Composition; Poem,14,false,kanjidic-en
+k-n2-1200,臓,ゾウ,はらわた,TẠNG,19,Entrails; Viscera; Bowels,14,false,kanjidic-en
+k-n2-1201,律,リツ;リチ;レツ,,LUẬT,9,Rhythm; Law; Regulation; Gauge,14,false,kanjidic-en
+k-n2-1202,贈,ゾウ;ソウ,おく(る),TẶNG,18,Presents; Send; Give To; Award To,14,false,kanjidic-en
+k-n2-1203,照,ショウ,て(る);て(らす);て(れる),CHIẾU,13,Illuminate; Shine; Compare; Bashful,14,false,kanjidic-en
+k-n2-1204,薄,ハク,うす(い);うす;うす(める);うす(まる),BẠC,16,Dilute; Thin; Weak (tea); Pampas Grass,14,false,kanjidic-en
+k-n2-1205,群,グン,む(れる);む(れ);むら;むら(がる),QUẦN,13,Flock; Group; Crowd; Herd,14,false,kanjidic-en
+k-n2-1206,秒,ビョウ,,MIỂU,9,Second (1/60 Minute),14,false,kanjidic-en
+k-n2-1207,奥,オウ,おく;おく(まる);くま,ÁO,12,Heart; Interior,14,false,kanjidic-en
+k-n2-1208,詰,キツ;キチ,つ(める);つ(め);づ(め);つ(まる),CẬT,13,Packed; Close; Pressed; Reprove,14,false,kanjidic-en
+k-n2-1209,双,ソウ,ふた;たぐい;ならぶ;ふたつ,SONG,4,Pair; Set; Comparison; Counter For Pairs,14,false,kanjidic-en
+k-n2-1210,刺,シ,さ(す);さ(さる);さ(し);さし,THÍCH,8,Thorn; Pierce; Stab; Prick,14,false,kanjidic-en
+k-n2-1211,純,ジュン,,THUẦN,10,Genuine; Purity; Innocence; Net (profit),14,false,kanjidic-en
+k-n2-1212,翌,ヨク,,DỰC,11,The Following; Next,14,false,kanjidic-en
+k-n2-1213,快,カイ,こころよ(い),KHOÁI,7,Cheerful; Pleasant; Agreeable; Comfortable,14,false,kanjidic-en
+k-n2-1214,片,ヘン,かた,PHIẾN,4,One-sided; Leaf; Sheet; Right-side Kata Radical (no. 91),14,false,kanjidic-en
+k-n2-1215,敬,ケイ;キョウ,うやま(う),KÍNH,12,Awe; Respect; Honor; Revere,14,false,kanjidic-en
+k-n2-1216,悩,ノウ,なや(む);なや(ます);なや(ましい);なやみ,NÃO,10,Trouble; Worry; In Pain; Distress,14,false,kanjidic-en
+k-n2-1217,泉,セン,いずみ,TUYỀN,9,Spring; Fountain,14,false,kanjidic-en
+k-n2-1218,皮,ヒ,かわ,BÌ,5,Pelt; Skin; Hide; Leather,14,false,kanjidic-en
+k-n2-1219,漁,ギョ;リョウ,あさ(る),NGƯ,14,Fishing; Fishery,14,false,kanjidic-en
+k-n2-1220,荒,コウ,あら(い);あら;あ(れる);あ(らす),HOANG,9,Laid Waste; Rough; Rude; Wild,14,false,kanjidic-en
+k-n2-1221,貯,チョ,た(める);たくわ(える),TRỮ,12,Savings; Store; Lay In; Keep,15,false,kanjidic-en
+k-n2-1222,硬,コウ,かた(い),NGẠNH,12,Stiff; Hard,15,false,kanjidic-en
+k-n2-1223,埋,マイ,う(める);う(まる);う(もれる);うず(める),MAI,10,Bury; Be Filled Up; Embedded,15,false,kanjidic-en
+k-n2-1224,柱,チュウ,はしら,TRỤ,9,Pillar; Post; Cylinder; Support,15,false,kanjidic-en
+k-n2-1225,祭,サイ,まつ(る);まつ(り);まつり,TẾ,11,Ritual; Offer Prayers; Celebrate; Deify,15,false,kanjidic-en
+k-n2-1226,袋,タイ;ダイ,ふくろ,ĐẠI,11,Sack; Bag; Pouch,15,false,kanjidic-en
+k-n2-1227,筆,ヒツ,ふで,BÚT,12,Writing Brush; Writing; Painting Brush; Handwriting,15,false,kanjidic-en
+k-n2-1228,訓,クン;キン,おし(える);よ(む);くん(ずる),HUẤN,10,Instruction; Japanese Character Reading; Explanation; Read,15,false,kanjidic-en
+k-n2-1229,浴,ヨク,あ(びる);あ(びせる),DỤC,10,Bathe; Be Favored With; Bask In,15,false,kanjidic-en
+k-n2-1230,童,ドウ,わらべ,ĐỒNG,12,Juvenile; Child,15,false,kanjidic-en
+k-n2-1231,宝,ホウ,たから,BẢO,8,Treasure; Wealth; Valuables,15,false,kanjidic-en
+k-n2-1232,封,フウ;ホウ,,PHONG,9,Seal; Closing,15,false,kanjidic-en
+k-n2-1233,胸,キョウ,むね;むな,HUNG,10,Bosom; Breast; Chest; Heart,15,false,kanjidic-en
+k-n2-1234,砂,サ;シャ,すな,SA,9,Sand,15,false,kanjidic-en
+k-n2-1235,塩,エン,しお,DIÊM,13,Salt,15,false,kanjidic-en
+k-n2-1236,賢,ケン,かしこ(い),HIỀN,16,Intelligent; Wise; Wisdom; Cleverness,15,false,kanjidic-en
+k-n2-1237,腕,ワン,うで,OẢN,12,Arm; Ability; Talent,15,false,kanjidic-en
+k-n2-1238,兆,チョウ,きざ(す);きざ(し),TRIỆU,6,Portent; 10**12; Trillion; Sign,15,false,kanjidic-en
+k-n2-1239,床,ショウ,とこ;ゆか,SÀNG,7,Bed; Counter For Beds; Floor; Padding,15,false,kanjidic-en
+k-n2-1240,毛,モウ,け,MAO,4,Fur; Hair; Feather; Down,15,false,kanjidic-en
+k-n2-1241,緑,リョク;ロク,みどり,LỤC,14,Green,15,false,kanjidic-en
+k-n2-1242,尊,ソン,たっと(い);とうと(い);たっと(ぶ);とうと(ぶ),TÔN,12,Revered; Valuable; Precious; Noble,15,false,kanjidic-en
+k-n2-1243,祝,シュク;シュウ,いわ(う),CHÚC,9,Celebrate; Congratulate,16,false,kanjidic-en
+k-n2-1244,柔,ジュウ;ニュウ,やわ(らか);やわ(らかい);やわ;やわ(ら),NHU,9,Tender; Weakness; Gentleness; Softness,16,false,kanjidic-en
+k-n2-1245,殿,デン;テン,との;どの,ĐIỆN,13,Mr.; Hall; Mansion; Palace,16,false,kanjidic-en
+k-n2-1246,濃,ノウ,こ(い),NỒNG,16,Concentrated; Thick; Dark; Undiluted,16,false,kanjidic-en
+k-n2-1247,液,エキ,,DỊCH,11,Fluid; Liquid; Juice; Sap,16,false,kanjidic-en
+k-n2-1248,衣,イ;エ,ころも;きぬ;ぎ,Y,6,Garment; Clothes; Dressing,16,false,kanjidic-en
+k-n2-1249,肩,ケン,かた,KIÊN,8,Shoulder,16,false,kanjidic-en
+k-n2-1250,零,レイ,ぜろ;こぼ(す);こぼ(れる),LINH,13,Zero; Spill; Overflow; Nothing,16,false,kanjidic-en
+k-n2-1251,幼,ヨウ,おさな(い),ẤU,5,Infancy; Childhood,16,false,kanjidic-en
+k-n2-1252,荷,カ,に,HÀ,10,Baggage; Shoulder-pole Load; Bear (a Burden); Shoulder (a Gun),16,false,kanjidic-en
+k-n2-1253,泊,ハク,と(まる);と(める),BẠC,8,Overnight Stay; Put Up At; Ride At Anchor,16,false,kanjidic-en
+k-n2-1254,黄,コウ;オウ,き;こ,HOÀNG,11,Yellow,16,false,kanjidic-en
+k-n2-1255,甘,カン,あま(い);あま(える);あま(やかす);うま(い),CAM,5,Sweet; Coax; Pamper; Be Content,16,false,kanjidic-en
+k-n2-1256,臣,シン;ジン,,THẦN,7,Retainer; Subject,16,false,kanjidic-en
+k-n2-1257,浅,セン,あさ(い),THIỂN,9,Shallow; Superficial; Frivolous; Wretched,16,false,kanjidic-en
+k-n2-1258,掃,ソウ;シュ,は(く),TẢO,11,Sweep; Brush,16,false,kanjidic-en
+k-n2-1259,雲,ウン,くも;ぐも,VÂN,12,Cloud,16,false,kanjidic-en
+k-n2-1260,掘,クツ,ほ(る),QUẬT,11,Dig; Delve; Excavate,16,false,kanjidic-en
+k-n2-1261,捨,シャ,す(てる),XẢ,11,Discard; Throw Away; Abandon; Resign,16,false,kanjidic-en
+k-n2-1262,軟,ナン,やわ(らか);やわ(らかい),NHUYỄN,11,Soft,16,false,kanjidic-en
+k-n2-1263,沈,チン;ジン,しず(む);しず(める),TRẦM,7,Sink; Be Submerged; Subside; Be Depressed,16,false,kanjidic-en
+k-n2-1264,凍,トウ,こお(る);こご(える);こご(る);い(てる),ĐÔNG,10,Frozen; Congeal; Refrigerate,16,false,kanjidic-en
+k-n2-1265,乳,ニュウ,ちち;ち,NHŨ,8,Milk; Breasts,17,false,kanjidic-en
+k-n2-1266,恋,レン,こ(う);こい;こい(しい),LUYẾN,10,Romance; In Love; Yearn For; Miss,17,false,kanjidic-en
+k-n2-1267,紅,コウ;ク,べに;くれない;あか(い),HỒNG,9,Crimson; Deep Red,17,false,kanjidic-en
+k-n2-1268,郊,コウ,,GIAO,9,Outskirts; Suburbs; Rural Area,17,false,kanjidic-en
+k-n2-1269,腰,ヨウ,こし,YÊU,13,Loins; Hips; Waist; Low Wainscoting,17,false,kanjidic-en
+k-n2-1270,炭,タン,すみ,THÁN,9,Charcoal; Coal,17,false,kanjidic-en
+k-n2-1271,踊,ヨウ,おど(る),DŨNG,14,Jump; Dance; Leap; Skip,17,false,kanjidic-en
+k-n2-1272,冊,サツ;サク,ふみ,SÁCH,5,Tome; Counter For Books; Volume,17,false,kanjidic-en
+k-n2-1273,勇,ユウ,いさ(む),DŨNG,9,Courage; Cheer Up; Be In High Spirits; Bravery,17,false,kanjidic-en
+k-n2-1274,械,カイ,かせ,GIỚI,11,Contraption; Fetter; Machine; Instrument,17,false,kanjidic-en
+k-n2-1275,菜,サイ,な,THÁI,11,Vegetable; Side Dish; Greens,17,false,kanjidic-en
+k-n2-1276,珍,チン,めずら(しい);たから,TRÂN,9,Rare; Curious; Strange,17,false,kanjidic-en
+k-n2-1277,卵,ラン,たまご,NOÃN,7,Egg; Ovum; Spawn; Roe,17,false,kanjidic-en
+k-n2-1278,湖,コ,みずうみ,HỒ,12,Lake,17,false,kanjidic-en
+k-n2-1279,喫,キツ,の(む),KHIẾT,12,Consume; Eat; Drink; Smoke,17,false,kanjidic-en
+k-n2-1280,干,カン,ほ(す);ほ(し);ぼ(し);ひ(る),CAN,3,Dry; Parch; Ebb; Recede,17,false,kanjidic-en
+k-n2-1281,虫,チュウ;キ,むし,TRÙNG,6,Insect; Bug; Temper,17,false,kanjidic-en
+k-n2-1282,刷,サツ,す(る);ず(り);ずり;は(く),LOÁT,8,Printing; Print; Brush,17,false,kanjidic-en
+k-n2-1283,湯,トウ,ゆ,THANG,12,Hot Water; Bath; Hot Spring,17,false,kanjidic-en
+k-n2-1284,溶,ヨウ,と(ける);と(かす);と(く),DUNG,13,Melt; Dissolve; Thaw,17,false,kanjidic-en
+k-n2-1285,鉱,コウ,あらがね,KHOÁNG,13,Mineral; Ore,17,false,kanjidic-en
+k-n2-1286,涙,ルイ;レイ,なみだ,LỆ,10,Tears; Sympathy,17,false,kanjidic-en
+k-n2-1287,匹,ヒツ,ひき,THẤT,4,Equal; Head; Counter For Small Animals; Roll Of Cloth,18,false,kanjidic-en
+k-n2-1288,孫,ソン,まご,TÔN,10,Grandchild; Descendants,18,false,kanjidic-en
+k-n2-1289,鋭,エイ,するど(い),DUỆ,15,Pointed; Sharpness; Edge; Weapon,18,false,kanjidic-en
+k-n2-1290,枝,シ,えだ,CHI,8,Bough; Branch; Twig; Limb,18,false,kanjidic-en
+k-n2-1291,塗,ト,ぬ(る);ぬ(り);まみ(れる),ĐỒ,13,Paint; Plaster; Daub; Smear,18,false,kanjidic-en
+k-n2-1292,軒,ケン,のき,HIÊN,10,Flats; Counter For Houses; Eaves,18,false,kanjidic-en
+k-n2-1293,毒,ドク,,ĐỘC,8,Poison; Virus; Venom; Germ,18,false,kanjidic-en
+k-n2-1294,叫,キョウ,さけ(ぶ),KHIẾU,6,Shout; Exclaim; Yell,18,false,kanjidic-en
+k-n2-1295,拝,ハイ,おが(む);おろが(む),BÁI,8,Worship; Adore; Pray To,18,false,kanjidic-en
+k-n2-1296,氷,ヒョウ,こおり;ひ;こお(る),BĂNG,5,Icicle; Ice; Hail; Freeze,18,false,kanjidic-en
+k-n2-1297,乾,カン;ケン,かわ(く);かわ(かす);ほ(す);ひ(る),CAN,11,Drought; Dry; Dessicate; Drink Up,18,false,kanjidic-en
+k-n2-1298,棒,ボウ,,BỔNG,12,Rod; Stick; Cane; Pole,18,false,kanjidic-en
+k-n2-1299,祈,キ,いの(る),KỲ,8,Pray; Wish,18,false,kanjidic-en
+k-n2-1300,拾,シュウ;ジュウ,ひろ(う),THẬP,9,Pick Up; Gather; Find; Go On Foot,18,false,kanjidic-en
+k-n2-1301,粉,フン,デシメートル;こ;こな,PHẤN,10,Flour; Powder; Dust,18,false,kanjidic-en
+k-n2-1302,糸,シ,いと,MỊCH,6,Thread,18,false,kanjidic-en
+k-n2-1303,綿,メン,わた,MIÊN,14,Cotton,18,false,kanjidic-en
+k-n2-1304,汗,カン,あせ,HÃN,6,Sweat; Perspire,18,false,kanjidic-en
+k-n2-1305,銅,ドウ,あかがね,ĐỒNG,14,Copper,18,false,kanjidic-en
+k-n2-1306,湿,シツ;シュウ,しめ(る);しめ(す);うるお(う);うるお(す),THẤP,12,Damp; Wet; Moist,18,false,kanjidic-en
+k-n2-1307,瓶,ビン,かめ,BÌNH,11,Bottle; Vial; Jar; Jug,18,false,kanjidic-en
+k-n2-1308,咲,ショウ,さ(く);ざき,TIẾU,9,Blossom; Bloom,18,false,kanjidic-en
+k-n2-1309,召,ショウ,め(す),TRIỆU,5,Seduce; Call; Send For; Wear,19,false,kanjidic-en
+k-n2-1310,缶,カン,かま,PHẪU,6,Tin Can; Container; Jar Radical (no. 121),19,false,kanjidic-en
+k-n2-1311,隻,セキ,,CHÍCH,10,Vessels; Counter For Ships; Fish; Birds,19,false,kanjidic-en
+k-n2-1312,脂,シ,あぶら,CHI,10,Fat; Grease; Tallow; Lard,19,false,kanjidic-en
+k-n2-1313,蒸,ジョウ;セイ,む(す);む(れる);む(らす),CHƯNG,13,Steam; Heat; Sultry; Foment,19,false,kanjidic-en
+k-n2-1314,肌,キ,はだ,CƠ,6,Texture; Skin; Body; Grain,19,false,kanjidic-en
+k-n2-1315,耕,コウ,たがや(す),CANH,10,Till; Plow; Cultivate,19,false,kanjidic-en
+k-n2-1316,鈍,ドン,にぶ(い);にぶ(る);にぶ;なま(る),ĐỘN,12,Dull; Slow; Foolish; Blunt,19,false,kanjidic-en
+k-n2-1317,泥,デイ;ナイ;デ,どろ;なず(む),NÊ,8,Mud; Mire; Adhere To; Be Attached To,19,false,kanjidic-en
+k-n2-1318,隅,グウ,すみ,NGUNG,12,Corner; Nook,19,false,kanjidic-en
+k-n2-1319,灯,トウ,ひ;ほ;ともしび;とも(す),ĐĂNG,6,Lamp; A Light; Light; Counter For Lights,19,false,kanjidic-en
+k-n2-1320,辛,シン,から(い);つら(い);づら(い);かのと,TÂN,7,Spicy; Bitter; Hot; Acrid,19,false,kanjidic-en
+k-n2-1321,磨,マ,みが(く);す(る),MA,16,Grind; Polish; Scour; Improve,19,false,kanjidic-en
+k-n2-1322,麦,バク,むぎ,MẠCH,7,Barley; Wheat,19,false,kanjidic-en
+k-n2-1323,姓,セイ;ショウ,,TÍNH,8,Surname,19,false,kanjidic-en
+k-n2-1324,筒,トウ,つつ,ĐỒNG,12,Cylinder; Pipe; Tube; Gun Barrel,19,false,kanjidic-en
+k-n2-1325,鼻,ビ,はな,TỴ,14,Nose; Snout,19,false,kanjidic-en
+k-n2-1326,粒,リュウ,つぶ,LẠP,11,Grains; Drop; Counter For Tiny Particles,19,false,kanjidic-en
+k-n2-1327,詞,シ,ことば,TỪ,12,Part Of Speech; Words; Poetry,19,false,kanjidic-en
+k-n2-1328,胃,イ,,VỊ,9,Stomach; Paunch; Crop; Craw,19,false,kanjidic-en
+k-n2-1329,畳,ジョウ;チョウ,たた(む);たたみ;かさ(なる),ĐIỆP,12,Tatami Mat; Counter For Tatami Mats; Fold; Shut Up,19,false,kanjidic-en
+k-n2-1330,机,キ,つくえ,KỶ,6,Desk; Table,19,false,kanjidic-en
+k-n2-1331,膚,フ,はだ,PHU,15,Skin; Body; Grain; Texture,20,false,kanjidic-en
+k-n2-1332,濯,タク,すす(ぐ);ゆす(ぐ),TRẠC,17,Laundry; Wash; Pour On; Rinse,20,false,kanjidic-en
+k-n2-1333,塔,トウ,,THÁP,12,Pagoda; Tower; Steeple,20,false,kanjidic-en
+k-n2-1334,沸,フツ,わ(く);わ(かす),PHÍ,8,Seethe; Boil; Ferment; Uproar,20,false,kanjidic-en
+k-n2-1335,灰,カイ,はい,HÔI,6,Ashes; Puckery Juice; Cremate,20,false,kanjidic-en
+k-n2-1336,菓,カ,,QUẢ,11,Candy; Cakes; Fruit,20,false,kanjidic-en
+k-n2-1337,帽,ボウ;モウ,ずきん;おお(う),MẠO,12,Cap; Headgear,20,false,kanjidic-en
+k-n2-1338,枯,コ,か(れる);か(らす),KHÔ,9,Wither; Die; Dry Up; Be Seasoned,20,false,kanjidic-en
+k-n2-1339,涼,リョウ,すず(しい);すず(む);すず(やか);うす(い),LƯƠNG,11,Refreshing; Nice And Cool,20,false,kanjidic-en
+k-n2-1340,舟,シュウ,ふね;ふな;ぶね,CHU,6,Boat; Ship,20,false,kanjidic-en
+k-n2-1341,貝,バイ,かい,BỐI,7,Shellfish,20,false,kanjidic-en
+k-n2-1342,符,フ,,PHÙ,11,Token; Sign; Mark; Tally,20,false,kanjidic-en
+k-n2-1343,憎,ゾウ,にく(む);にく(い);にく(らしい);にく(しみ),TĂNG,14,Hate; Detest,20,false,kanjidic-en
+k-n2-1344,皿,ベイ,さら,MÃNH,5,Dish; A Helping; Plate,20,false,kanjidic-en
+k-n2-1345,肯,コウ,がえんじ(る),KHẲNG,8,Agreement; Consent; Comply With,20,false,kanjidic-en
+k-n2-1346,燥,ソウ,はしゃ(ぐ),TÁO,17,Parch; Dry Up,20,false,kanjidic-en
+k-n2-1347,畜,チク,,SÚC,10,Livestock; Domestic Fowl And Animals,20,false,kanjidic-en
+k-n2-1348,挟,キョウ;ショウ,はさ(む);はさ(まる);わきばさ(む);さしはさ(む),HIỆP,9,Pinch; Between,20,false,kanjidic-en
+k-n2-1349,曇,ドン,くも(る),ĐÀM,16,Cloudy Weather; Cloud Up,20,false,kanjidic-en
+k-n2-1350,滴,テキ,しずく;したた(る),TÍCH,14,Drip; Drop,20,false,kanjidic-en
+k-n2-1351,伺,シ,うかが(う),TỨ,7,Pay Respects; Visit; Ask; Inquire,20,false,kanjidic-en

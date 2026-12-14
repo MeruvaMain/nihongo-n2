@@ -1,0 +1,29 @@
+{
+  "$id": "reading.schema.json",
+  "title": "Bài đọc",
+  "type": "object",
+  "required": ["id", "title", "type", "level", "charCount", "targetMinutes", "vocabIds", "glossary", "week", "body", "source", "reviewed"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^r-n[1-5]-\\d{3}$" },
+    "title": { "type": "string" },
+    "type": { "enum": ["short", "medium", "long", "integrated", "thematic", "info"] },
+    "level": { "$ref": "common.schema.json#/$defs/level" },
+    "charCount": { "type": "integer", "minimum": 1 },
+    "targetMinutes": { "type": "number", "minimum": 1 },
+    "vocabIds": { "type": "array", "items": { "type": "string" } },
+    "glossary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["word", "reading", "meaningVi"],
+        "properties": { "word": { "type": "string" }, "reading": { "type": "string" }, "meaningVi": { "type": "string" }, "vocabId": { "type": "string" } },
+        "additionalProperties": false
+      }
+    },
+    "week": { "$ref": "common.schema.json#/$defs/week" },
+    "body": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "reviewed": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

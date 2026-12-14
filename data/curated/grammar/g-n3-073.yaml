@@ -1,0 +1,19 @@
+id: g-n3-073
+pattern: 〜を中心に（して）
+level: N3
+connection:
+  - N + を中心に・を中心として
+meaningVi: Lấy… làm trung tâm, chủ yếu là…
+nuance: Chỉ trung tâm, trọng điểm của hoạt động/phạm vi.
+confusedWith:
+  - g-n3-072
+examples:
+  - ja: この授業[じゅぎょう]では会話[かいわ]を中心[ちゅうしん]に勉強[べんきょう]する。
+    vi: Lớp này học chủ yếu là hội thoại.
+  - ja: 台風[たいふう]は九州[きゅうしゅう]を中心[ちゅうしん]に大[おお]きな被害[ひがい]を出[だ]した。
+    vi: Bão gây thiệt hại lớn, tập trung ở Kyushu.
+  - ja: 駅[えき]を中心[ちゅうしん]に町[まち]が広[ひろ]がっている。
+    vi: Thị trấn trải rộng lấy nhà ga làm trung tâm.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-066
+pattern: 〜というのは
+level: N3
+connection:
+  - N / 普通形 + というのは
+meaningVi: …nghĩa là…, …là…
+nuance: Dùng để định nghĩa hoặc giải thích. Thường kết thúc bằng 〜ということだ／〜のことだ.
+confusedWith:
+  - g-n3-044
+  - g-n3-067
+examples:
+  - ja: 「JLPT」というのは日本語能力試験[にほんごのうりょくしけん]のことだ。
+    vi: JLPT nghĩa là Kỳ thi năng lực tiếng Nhật.
+  - ja: 親友[しんゆう]というのは、困[こま]ったときに助[たす]けてくれる人[ひと]だ。
+    vi: Bạn thân là người giúp mình lúc khó khăn.
+  - ja: 働[はたら]くというのは、お金[かね]のためだけではない。
+    vi: Làm việc không chỉ là vì tiền.
+week: 3
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-102
+pattern: 〜わりに（は）
+level: N3
+connection:
+  - 普通形（なAな・Nの）+ わりに
+meaningVi: So với… thì…, tuy… nhưng…
+nuance: Kết quả khác với mức độ thông thường mà ta dự đoán.
+confusedWith:
+  - g-n3-110
+  - g-n3-051
+examples:
+  - ja: この店[みせ]は値段[ねだん]のわりに、おいしい。
+    vi: So với giá thì quán này ngon.
+  - ja: 彼[かれ]はたくさん食[た]べるわりに、太[ふと]らない。
+    vi: Anh ấy ăn nhiều mà không béo.
+  - ja: 勉強[べんきょう]しなかったわりには、点数[てんすう]がよかった。
+    vi: So với việc không học thì điểm khá tốt.
+week: 6
+source: curated
+reviewed: false

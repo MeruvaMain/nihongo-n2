@@ -1,0 +1,20 @@
+id: g-n3-100
+pattern: 〜ますように
+level: N3
+connection:
+  - Vます + ように
+  - Vません + ように
+meaningVi: Mong sao…, cầu cho…
+nuance: Lời cầu nguyện, chúc mong.
+confusedWith:
+  - g-n3-010
+examples:
+  - ja: 試験[しけん]に合格[ごうかく]できますように。
+    vi: Cầu mong thi đỗ.
+  - ja: 明日[あした]は晴[は]れますように。
+    vi: Mong mai trời nắng.
+  - ja: 早[はや]く元気[げんき]になりますように。
+    vi: Chúc bạn mau khỏe lại.
+week: 6
+source: curated
+reviewed: false

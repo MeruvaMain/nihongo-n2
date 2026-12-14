@@ -1,0 +1,19 @@
+id: g-n3-040
+pattern: 〜さえ〜ば
+level: N3
+connection:
+  - Nさえ + Vば / Aければ / Naなら
+  - Vます形 + さえすれば
+meaningVi: Chỉ cần… là…
+nuance: Điều kiện tối thiểu đủ để có kết quả.
+confusedWith: [g-n3-023]
+examples:
+  - ja: 時間[じかん]さえあれば、もっと勉強[べんきょう]できるのに。
+    vi: Chỉ cần có thời gian thì tôi đã học được nhiều hơn.
+  - ja: この薬[くすり]を飲[の]みさえすれば、すぐ治[なお]りますよ。
+    vi: Chỉ cần uống thuốc này là khỏi ngay.
+  - ja: 天気[てんき]さえよければ、山[やま]から海[うみ]が見[み]える。
+    vi: Chỉ cần trời đẹp là từ núi nhìn thấy biển.
+week: 4
+source: curated
+reviewed: false

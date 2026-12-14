@@ -1,0 +1,19 @@
+id: g-n3-018
+pattern: 〜うちに
+level: N3
+connection:
+  - V辞書形 / Vている / Vない + うちに
+  - Aい / Naな / Nの + うちに
+meaningVi: Trong lúc còn…, tranh thủ khi…; trong khi… (thì thay đổi lúc nào không hay)
+nuance: Làm trước khi trạng thái thay đổi. Vているうちに = đang… thì (tự nhiên) …
+confusedWith: [g-n3-019]
+examples:
+  - ja: 温[あたた]かいうちに食[た]べてください。
+    vi: Hãy ăn khi còn nóng.
+  - ja: 若[わか]いうちに、いろいろな国[くに]へ行[い]きたい。
+    vi: Tôi muốn đi nhiều nước khi còn trẻ.
+  - ja: 話[はな]しているうちに、彼[かれ]のことが好[す]きになった。
+    vi: Nói chuyện một hồi thì tôi thích anh ấy lúc nào không hay.
+week: 2
+source: curated
+reviewed: false

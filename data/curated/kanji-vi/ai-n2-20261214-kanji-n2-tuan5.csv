@@ -1,0 +1,20 @@
+id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed
+k-n2-001,済,サイ,す(む);す(ます),TẾ,11,Hoàn thành; giải quyết; thanh toán,5,false
+k-n2-002,営,エイ,いとな(む),DOANH,12,Kinh doanh; điều hành; quản lý,5,false
+k-n2-003,業,ギョウ;ゴウ,わざ,NGHIỆP,13,Công việc; nghề nghiệp; ngành nghề,5,false
+k-n2-004,産,サン,う(む);う(まれる),SẢN,11,Sản xuất; sinh sản; tài sản,5,false
+k-n2-005,率,ソツ;リツ,ひき(いる),SUẤT,11,Tỷ lệ; hiệu suất; dẫn dắt,5,false
+k-n2-006,輸,ユ,,THÂU,16,Vận chuyển; xuất nhập khẩu,5,false
+k-n2-007,貿,ボウ,,MẬU,12,Thương mại; giao thương,5,false
+k-n2-008,易,エキ;イ,やさ(しい),DỊCH,8,Giao dịch; dễ dàng,5,false
+k-n2-009,益,エキ;ヤク,,ÍCH,10,Lợi ích; lợi nhuận,5,false
+k-n2-010,損,ソン,そこ(なう);そこ(ねる),TỔN,13,Thiệt hại; tổn thất; làm hỏng,5,false
+k-n2-011,費,ヒ,つい(やす);つい(える),PHÍ,12,Chi phí; tiêu tốn,5,false
+k-n2-012,税,ゼイ,,THUẾ,12,Thuế,5,false
+k-n2-013,額,ガク,ひたい,NGẠCH,18,Số tiền; khoản tiền; trán,5,false
+k-n2-014,貸,タイ,か(す),THẢI,12,Cho vay; cho mượn,5,false
+k-n2-015,借,シャク,か(りる),TÁ,10,Vay; mượn,5,false
+k-n2-016,債,サイ,,TRÁI,13,Khoản nợ; trái phiếu,5,false
+k-n2-017,証,ショウ,あかし,CHỨNG,12,Bằng chứng; chứng nhận,5,false
+k-n2-018,責,セキ,せ(める),TRÁCH,11,Trách nhiệm; khiển trách,5,false
+k-n2-019,任,ニン,まか(せる);まか(す),NHIỆM,6,Nhiệm vụ; bổ nhiệm; giao phó,5,false

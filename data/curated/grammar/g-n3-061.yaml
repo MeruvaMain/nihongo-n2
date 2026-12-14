@@ -1,0 +1,19 @@
+id: g-n3-061
+pattern: 〜くせに
+level: N3
+connection:
+  - 普通形（なAな・Nの）+ くせに
+meaningVi: Vậy mà…, đã… mà còn… (trách móc)
+nuance: Thể hiện sự bất mãn, khinh thường người khác; không dùng cho bản thân.
+confusedWith:
+  - g-n3-060
+examples:
+  - ja: 知[し]っているくせに、教[おし]えてくれない。
+    vi: Biết mà lại không chịu chỉ cho tôi.
+  - ja: 自分[じぶん]は何[なに]もしないくせに、文句[もんく]ばかり言[い]う。
+    vi: Bản thân chẳng làm gì mà toàn phàn nàn.
+  - ja: 子[こ]どものくせに、生意気[なまいき]なことを言[い]うな。
+    vi: Trẻ con mà nói năng hỗn hào thế.
+week: 3
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-081
+pattern: 〜てからでないと／〜てからでなければ
+level: N3
+connection:
+  - Vて + からでないと
+meaningVi: Nếu chưa… thì không thể…
+nuance: Điều kiện bắt buộc phải làm trước; vế sau mang nghĩa phủ định/không thể.
+confusedWith:
+  - g-n3-083
+examples:
+  - ja: 親[おや]に相談[そうだん]してからでないと、決[き]められない。
+    vi: Chưa bàn với bố mẹ thì không thể quyết định.
+  - ja: お金[かね]を払[はら]ってからでないと、入場[にゅうじょう]できません。
+    vi: Chưa trả tiền thì không vào được.
+  - ja: 実物[じつぶつ]を見[み]てからでなければ、買[か]うかどうかわからない。
+    vi: Chưa xem đồ thật thì chưa biết có mua hay không.
+week: 4
+source: curated
+reviewed: false

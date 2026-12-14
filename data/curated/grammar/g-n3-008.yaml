@@ -1,0 +1,19 @@
+id: g-n3-008
+pattern: 〜わけだ
+level: N3
+connection:
+  - V・Aい 普通形 + わけだ
+  - Naな / Nの（である）+ わけだ
+meaningVi: Thảo nào…; hèn chi…; tức là…
+nuance: Đưa ra kết luận hợp lý sau khi biết lý do.
+confusedWith: [g-n3-007]
+examples:
+  - ja: 十年[じゅうねん]もアメリカにいたのか。英語[えいご]が上手[じょうず]なわけだ。
+    vi: Ở Mỹ những 10 năm à. Thảo nào giỏi tiếng Anh.
+  - ja: 窓[まど]が開[あ]いている。寒[さむ]いわけだ。
+    vi: Cửa sổ đang mở. Hèn chi lạnh.
+  - ja: 毎日[まいにち]三時間[さんじかん]勉強[べんきょう]しているのか。成績[せいせき]が上[あ]がるわけだ。
+    vi: Ngày nào cũng học 3 tiếng à. Thảo nào thành tích tăng.
+week: 1
+source: curated
+reviewed: false

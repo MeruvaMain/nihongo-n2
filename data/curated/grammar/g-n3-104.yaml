@@ -1,0 +1,19 @@
+id: g-n3-104
+pattern: 〜ふりをする
+level: N3
+connection:
+  - 普通形（なAな・Nの）+ ふりをする
+meaningVi: Giả vờ…
+nuance: Làm ra vẻ trong khi sự thật không phải vậy.
+confusedWith:
+  - g-n3-042
+examples:
+  - ja: 彼[かれ]は私[わたし]を見[み]て、知[し]らないふりをした。
+    vi: Anh ấy nhìn thấy tôi nhưng giả vờ không quen.
+  - ja: 寝[ね]ているふりをして、話[はなし]を聞[き]いていた。
+    vi: Tôi giả vờ ngủ để nghe lén câu chuyện.
+  - ja: わからないのに、わかったふりをしてはいけない。
+    vi: Không hiểu thì không được giả vờ hiểu.
+week: 6
+source: curated
+reviewed: false

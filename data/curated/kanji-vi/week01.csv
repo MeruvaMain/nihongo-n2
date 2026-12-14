@@ -1,0 +1,31 @@
+id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed
+k-n3-001,関,カン,せき;かか(わる),QUAN,14,"liên quan; cửa ải",1,false
+k-n3-002,係,ケイ,かか(る);かかり,HỆ,9,"liên quan; người phụ trách",1,false
+k-n3-003,経,ケイ;キョウ,へ(る),KINH,11,"trải qua; kinh (kinh tế)",1,false
+k-n3-004,験,ケン;ゲン,,NGHIỆM,18,"thử; kiểm nghiệm",1,false
+k-n3-005,予,ヨ,,DỰ,4,"trước; dự",1,false
+k-n3-006,定,テイ;ジョウ,さだ(める);さだ(まる),ĐỊNH,8,"định; cố định",1,false
+k-n3-007,約,ヤク,,ƯỚC,9,"hẹn ước; khoảng",1,false
+k-n3-008,束,ソク,たば,THÚC,7,"bó; ràng buộc",1,false
+k-n3-009,準,ジュン,,CHUẨN,13,"chuẩn; theo",1,false
+k-n3-010,備,ビ,そな(える);そな(わる),BỊ,12,"chuẩn bị; trang bị",1,false
+k-n3-011,必,ヒツ,かなら(ず),TẤT,5,"tất yếu; nhất định",1,false
+k-n3-012,要,ヨウ,い(る),YẾU,9,"cần; quan trọng",1,false
+k-n3-013,連,レン,つ(れる);つら(なる),LIÊN,10,"liên tiếp; dẫn theo",1,false
+k-n3-014,絡,ラク,から(む),LẠC,12,"quấn; liên lạc",1,false
+k-n3-015,確,カク,たし(か);たし(かめる),XÁC,15,"chắc chắn; xác thực",1,false
+k-n3-016,認,ニン,みと(める),NHẬN,14,"công nhận; thừa nhận",1,false
+k-n3-017,説,セツ;ゼイ,と(く),THUYẾT,14,"giải thích; học thuyết",1,false
+k-n3-018,明,メイ;ミョウ,あか(るい);あ(ける),MINH,8,"sáng; rõ ràng",1,false
+k-n3-019,相,ソウ;ショウ,あい,TƯƠNG,9,"lẫn nhau; tướng",1,false
+k-n3-020,談,ダン,,ĐÀM,15,"nói chuyện; bàn bạc",1,false
+k-n3-021,決,ケツ,き(める);き(まる),QUYẾT,7,"quyết định",1,false
+k-n3-022,変,ヘン,か(わる);か(える),BIẾN,9,"thay đổi; lạ",1,false
+k-n3-023,化,カ;ケ,ば(ける),HÓA,4,"biến hóa; hóa thành",1,false
+k-n3-024,増,ゾウ,ふ(える);ふ(やす);ま(す),TĂNG,14,"tăng thêm",1,false
+k-n3-025,減,ゲン,へ(る);へ(らす),GIẢM,12,"giảm bớt",1,false
+k-n3-026,続,ゾク,つづ(く);つづ(ける),TỤC,13,"tiếp tục",1,false
+k-n3-027,調,チョウ,しら(べる);ととの(う),ĐIỀU,15,"điều tra; điều chỉnh",1,false
+k-n3-028,査,サ,,TRA,9,"tra xét",1,false
+k-n3-029,届,,とど(く);とど(ける),GIỚI,8,"gửi tới; trình báo",1,false
+k-n3-030,受,ジュ,う(ける);う(かる),THỤ,8,"nhận; tiếp nhận",1,false

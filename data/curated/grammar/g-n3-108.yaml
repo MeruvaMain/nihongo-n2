@@ -1,0 +1,19 @@
+id: g-n3-108
+pattern: 〜たて
+level: N3
+connection:
+  - Vます + たて
+meaningVi: Vừa mới… (còn tươi, còn mới)
+nuance: 焼きたて, できたて, 塗りたて – nhấn mạnh độ mới.
+confusedWith:
+  - g-n3-005
+examples:
+  - ja: 焼[や]きたてのパンはとてもおいしい。
+    vi: Bánh mì vừa nướng xong rất ngon.
+  - ja: ペンキ塗[ぬ]りたてなので、触[さわ]らないでください。
+    vi: Sơn vừa mới quét, xin đừng chạm vào.
+  - ja: 彼[かれ]は大学[だいがく]を出[で]たての新入社員[しんにゅうしゃいん]だ。
+    vi: Anh ấy là nhân viên mới vừa tốt nghiệp đại học.
+week: 6
+source: curated
+reviewed: false

@@ -1,0 +1,18 @@
+id: g-n3-030
+pattern: 〜にとって
+level: N3
+connection:
+  - N + にとって（は / も）
+meaningVi: Đối với… (xét từ góc độ / lập trường của ai đó)
+nuance: Vế sau là đánh giá (quan trọng, khó, cần…). Khác に対して (hành động hướng tới đối tượng).
+confusedWith: [g-n3-015, g-n3-031]
+examples:
+  - ja: 私[わたし]にとって、家族[かぞく]が一番[いちばん]大切[たいせつ]だ。
+    vi: Đối với tôi, gia đình là quan trọng nhất.
+  - ja: 外国人[がいこくじん]にとって、敬語[けいご]は難[むずか]しい。
+    vi: Đối với người nước ngoài, kính ngữ thật khó.
+  - ja: この写真[しゃしん]は彼[かれ]にとって宝物[たからもの]だ。
+    vi: Bức ảnh này là báu vật đối với anh ấy.
+week: 3
+source: curated
+reviewed: false

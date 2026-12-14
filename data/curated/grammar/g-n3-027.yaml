@@ -1,0 +1,18 @@
+id: g-n3-027
+pattern: 〜わけがない
+level: N3
+connection:
+  - 普通形（Naな / Nの・である）+ わけがない
+meaningVi: Không thể nào…, làm gì có chuyện…
+nuance: "Phủ định mạnh dựa trên lý lẽ. Văn nói: わけない."
+confusedWith: [g-n3-026, g-n3-007]
+examples:
+  - ja: 一日[いちにち]で千[せん]の単語[たんご]を覚[おぼ]えられるわけがない。
+    vi: Không thể nào nhớ được 1000 từ trong một ngày.
+  - ja: あんなに練習[れんしゅう]したのだから、負[ま]けるわけがない。
+    vi: Đã luyện tập nhiều như thế, làm gì có chuyện thua.
+  - ja: 彼[かれ]がそんなことを言[い]うわけがない。
+    vi: Anh ấy không thể nào nói như thế.
+week: 3
+source: curated
+reviewed: false

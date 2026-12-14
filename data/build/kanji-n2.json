@@ -1,0 +1,9356 @@
+[
+ {
+  "id": "k-n2-001",
+  "char": "済",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "す(む)",
+   "す(ます)"
+  ],
+  "hanViet": "TẾ",
+  "strokes": 11,
+  "meaningVi": "Hoàn thành; giải quyết; thanh toán",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e08.svg",
+  "words": [
+   "v-n1-5810",
+   "v-n1-6171",
+   "v-n1-6779",
+   "v-n2-6493",
+   "v-n3-5199",
+   "v-n3-0005"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-002",
+  "char": "営",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "いとな(む)"
+  ],
+  "hanViet": "DOANH",
+  "strokes": 12,
+  "meaningVi": "Kinh doanh; điều hành; quản lý",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/055b6.svg",
+  "words": [
+   "v-n1-5463",
+   "v-n1-7331",
+   "v-n2-0021",
+   "v-n3-5373",
+   "v-n3-5682"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-003",
+  "char": "業",
+  "on": [
+   "ギョウ",
+   "ゴウ"
+  ],
+  "kun": [
+   "わざ"
+  ],
+  "hanViet": "NGHIỆP",
+  "strokes": 13,
+  "meaningVi": "Công việc; nghề nghiệp; ngành nghề",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0696d.svg",
+  "words": [
+   "v-n1-5026",
+   "v-n1-5027",
+   "v-n1-5202",
+   "v-n1-5229",
+   "v-n1-5827",
+   "v-n1-5832",
+   "v-n1-5837",
+   "v-n1-6585",
+   "v-n1-6628",
+   "v-n1-6629",
+   "v-n1-6745",
+   "v-n1-7126",
+   "v-n2-5007",
+   "v-n2-5321",
+   "v-n2-5332",
+   "v-n2-5616",
+   "v-n3-5373",
+   "v-n3-5566",
+   "v-n3-5807",
+   "v-n3-6431",
+   "v-n3-0096",
+   "v-n3-0121",
+   "v-n3-0167"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-004",
+  "char": "産",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "う(む)",
+   "う(まれる)"
+  ],
+  "hanViet": "SẢN",
+  "strokes": 11,
+  "meaningVi": "Sản xuất; sinh sản; tài sản",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07523.svg",
+  "words": [
+   "v-n1-5068",
+   "v-n1-5183",
+   "v-n1-5184",
+   "v-n1-5268",
+   "v-n1-5563",
+   "v-n1-5957",
+   "v-n1-6383",
+   "v-n1-6663",
+   "v-n1-6722",
+   "v-n1-7260",
+   "v-n1-7262",
+   "v-n1-7263",
+   "v-n1-7572",
+   "v-n2-0034",
+   "v-n2-5327",
+   "v-n2-5395",
+   "v-n2-5517",
+   "v-n2-5672",
+   "v-n2-6051",
+   "v-n2-6487",
+   "v-n3-5796",
+   "v-n3-5844",
+   "v-n3-6016",
+   "v-n3-6475",
+   "v-n3-6744"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-005",
+  "char": "率",
+  "on": [
+   "ソツ",
+   "リツ"
+  ],
+  "kun": [
+   "ひき(いる)"
+  ],
+  "hanViet": "SUẤT",
+  "strokes": 11,
+  "meaningVi": "Tỷ lệ; hiệu suất; dẫn dắt",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07387.svg",
+  "words": [
+   "v-n1-5442",
+   "v-n1-5902",
+   "v-n1-7187",
+   "v-n1-7228",
+   "v-n1-7407",
+   "v-n2-0033",
+   "v-n2-5234",
+   "v-n2-5790",
+   "v-n2-6055",
+   "v-n3-5967"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-006",
+  "char": "輸",
+  "on": [
+   "ユ"
+  ],
+  "kun": [],
+  "hanViet": "THÂU",
+  "strokes": 16,
+  "meaningVi": "Vận chuyển; xuất nhập khẩu",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08f38.svg",
+  "words": [
+   "v-n1-5516",
+   "v-n2-0036",
+   "v-n2-0037",
+   "v-n2-6398",
+   "v-n2-6399"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-007",
+  "char": "貿",
+  "on": [
+   "ボウ"
+  ],
+  "kun": [],
+  "hanViet": "MẬU",
+  "strokes": 12,
+  "meaningVi": "Thương mại; giao thương",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08cbf.svg",
+  "words": [],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-008",
+  "char": "易",
+  "on": [
+   "エキ",
+   "イ"
+  ],
+  "kun": [
+   "やさ(しい)"
+  ],
+  "hanViet": "DỊCH",
+  "strokes": 8,
+  "meaningVi": "Giao dịch; dễ dàng",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06613.svg",
+  "words": [
+   "v-n1-5715",
+   "v-n1-7538",
+   "v-n2-5069",
+   "v-n3-5933"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-009",
+  "char": "益",
+  "on": [
+   "エキ",
+   "ヤク"
+  ],
+  "kun": [],
+  "hanViet": "ÍCH",
+  "strokes": 10,
+  "meaningVi": "Lợi ích; lợi nhuận",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/076ca.svg",
+  "words": [
+   "v-n1-6625",
+   "v-n1-7033",
+   "v-n2-0003"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-010",
+  "char": "損",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "そこ(なう)",
+   "そこ(ねる)"
+  ],
+  "hanViet": "TỔN",
+  "strokes": 13,
+  "meaningVi": "Thiệt hại; tổn thất; làm hỏng",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0640d.svg",
+  "words": [
+   "v-n1-6273",
+   "v-n1-6567",
+   "v-n2-0004",
+   "v-n2-5797",
+   "v-n3-6116",
+   "v-n3-6117"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-011",
+  "char": "費",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "つい(やす)",
+   "つい(える)"
+  ],
+  "hanViet": "PHÍ",
+  "strokes": 12,
+  "meaningVi": "Chi phí; tiêu tốn",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08cbb.svg",
+  "words": [
+   "v-n1-5055",
+   "v-n1-6054",
+   "v-n1-6443",
+   "v-n1-6526",
+   "v-n1-6593",
+   "v-n2-0006",
+   "v-n2-0012",
+   "v-n2-5026",
+   "v-n3-0112"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-012",
+  "char": "税",
+  "on": [
+   "ゼイ"
+  ],
+  "kun": [],
+  "hanViet": "THUẾ",
+  "strokes": 12,
+  "meaningVi": "Thuế",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07a0e.svg",
+  "words": [
+   "v-n1-5734",
+   "v-n1-6200",
+   "v-n2-5247",
+   "v-n2-5721",
+   "v-n2-6353",
+   "v-n3-6812",
+   "v-n3-0113"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-013",
+  "char": "額",
+  "on": [
+   "ガク"
+  ],
+  "kun": [
+   "ひたい"
+  ],
+  "hanViet": "NGẠCH",
+  "strokes": 18,
+  "meaningVi": "Số tiền; khoản tiền; trán",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0984d.svg",
+  "words": [
+   "v-n1-5146",
+   "v-n3-5472",
+   "v-n3-5632"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-014",
+  "char": "貸",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "か(す)"
+  ],
+  "hanViet": "THẢI",
+  "strokes": 12,
+  "meaningVi": "Cho vay; cho mượn",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08cb8.svg",
+  "words": [
+   "v-n2-5240",
+   "v-n2-5243",
+   "v-n2-5244",
+   "v-n3-5492"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-015",
+  "char": "借",
+  "on": [
+   "シャク"
+  ],
+  "kun": [
+   "か(りる)"
+  ],
+  "hanViet": "TÁ",
+  "strokes": 10,
+  "meaningVi": "Vay; mượn",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0501f.svg",
+  "words": [
+   "v-n1-5433",
+   "v-n3-5069",
+   "v-n3-6031"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-016",
+  "char": "債",
+  "on": [
+   "サイ"
+  ],
+  "kun": [],
+  "hanViet": "TRÁI",
+  "strokes": 13,
+  "meaningVi": "Khoản nợ; trái phiếu",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/050b5.svg",
+  "words": [
+   "v-n1-6703"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-017",
+  "char": "証",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "あかし"
+  ],
+  "hanViet": "CHỨNG",
+  "strokes": 12,
+  "meaningVi": "Bằng chứng; chứng nhận",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a3c.svg",
+  "words": [
+   "v-n1-6072",
+   "v-n1-6073",
+   "v-n1-7439",
+   "v-n3-5124",
+   "v-n3-6629"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-018",
+  "char": "責",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "せ(める)"
+  ],
+  "hanViet": "TRÁCH",
+  "strokes": 11,
+  "meaningVi": "Trách nhiệm; khiển trách",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08cac.svg",
+  "words": [
+   "v-n1-6206",
+   "v-n2-0023",
+   "v-n3-6080"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-019",
+  "char": "任",
+  "on": [
+   "ニン"
+  ],
+  "kun": [
+   "まか(せる)",
+   "まか(す)"
+  ],
+  "hanViet": "NHIỆM",
+  "strokes": 6,
+  "meaningVi": "Nhiệm vụ; bổ nhiệm; giao phó",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04efb.svg",
+  "words": [
+   "v-n1-5380",
+   "v-n1-5381",
+   "v-n1-5918",
+   "v-n1-6057",
+   "v-n1-6140",
+   "v-n1-6724",
+   "v-n1-6870",
+   "v-n2-0023",
+   "v-n2-5588",
+   "v-n3-6646"
+  ],
+  "week": 5,
+  "source": "kanjidic2+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1001",
+  "char": "党",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "なかま",
+   "むら"
+  ],
+  "hanViet": "ĐẢNG",
+  "strokes": 10,
+  "meaningVi": "Party; Faction; Clique",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0515a.svg",
+  "words": [
+   "v-n1-7087",
+   "v-n2-5729",
+   "v-n3-6313",
+   "v-n3-6787"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1002",
+  "char": "協",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [],
+  "hanViet": "HIỆP",
+  "strokes": 8,
+  "meaningVi": "Co-; Cooperation",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05354.svg",
+  "words": [
+   "v-n1-5818",
+   "v-n1-5834",
+   "v-n1-6327",
+   "v-n3-5620",
+   "v-n3-6046",
+   "v-n3-6048"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1003",
+  "char": "総",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "す(べて)",
+   "すべ(て)",
+   "ふさ"
+  ],
+  "hanViet": "TỔNG",
+  "strokes": 14,
+  "meaningVi": "General; Whole; All; Full",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07dcf.svg",
+  "words": [
+   "v-n1-6248",
+   "v-n1-6254",
+   "v-n2-5764",
+   "v-n2-5778"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1004",
+  "char": "区",
+  "on": [
+   "ク",
+   "オウ",
+   "コウ"
+  ],
+  "kun": [],
+  "hanViet": "KHU",
+  "strokes": 4,
+  "meaningVi": "Ward; District",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0533a.svg",
+  "words": [
+   "v-n1-5868",
+   "v-n1-5869",
+   "v-n1-5871",
+   "v-n2-5339",
+   "v-n2-5344",
+   "v-n2-5359",
+   "v-n3-5651",
+   "v-n3-6215"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1005",
+  "char": "領",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [
+   "えり"
+  ],
+  "hanViet": "LÃNH",
+  "strokes": 14,
+  "meaningVi": "Jurisdiction; Dominion; Territory; Fief",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09818.svg",
+  "words": [
+   "v-n1-6243",
+   "v-n1-7111",
+   "v-n1-7113",
+   "v-n1-7119",
+   "v-n1-7120",
+   "v-n2-6413",
+   "v-n2-6442",
+   "v-n2-6443",
+   "v-n2-6509",
+   "v-n3-6138"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1006",
+  "char": "県",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "か(ける)"
+  ],
+  "hanViet": "HUYỆN",
+  "strokes": 9,
+  "meaningVi": "Prefecture",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0770c.svg",
+  "words": [
+   "v-n2-5400",
+   "v-n3-5703"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1007",
+  "char": "設",
+  "on": [
+   "セツ"
+  ],
+  "kun": [
+   "もう(ける)"
+  ],
+  "hanViet": "THIẾT",
+  "strokes": 11,
+  "meaningVi": "Establishment; Provision; Prepare",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a2d.svg",
+  "words": [
+   "v-n1-5966",
+   "v-n1-6214",
+   "v-n1-6216",
+   "v-n1-6991",
+   "v-n2-0020",
+   "v-n3-5236",
+   "v-n3-5712",
+   "v-n3-6077"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1008",
+  "char": "改",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "あらた(める)",
+   "あらた(まる)"
+  ],
+  "hanViet": "CẢI",
+  "strokes": 7,
+  "meaningVi": "Reformation; Change; Modify; Mend",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06539.svg",
+  "words": [
+   "v-n1-5606",
+   "v-n1-5615",
+   "v-n1-5624",
+   "v-n1-5625",
+   "v-n1-5640",
+   "v-n1-6021",
+   "v-n1-7352",
+   "v-n2-0032",
+   "v-n2-5064",
+   "v-n2-5065",
+   "v-n2-5199",
+   "v-n2-5204",
+   "v-n2-5207"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1009",
+  "char": "府",
+  "on": [
+   "フ"
+  ],
+  "kun": [],
+  "hanViet": "PHỦ",
+  "strokes": 8,
+  "meaningVi": "Borough; Urban Prefecture; Govt Office; Representative Body",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e9c.svg",
+  "words": [
+   "v-n3-5226"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1010",
+  "char": "委",
+  "on": [
+   "イ"
+  ],
+  "kun": [
+   "ゆだ(ねる)"
+  ],
+  "hanViet": "ỦY",
+  "strokes": 8,
+  "meaningVi": "Committee; Entrust To; Leave To; Devote",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/059d4.svg",
+  "words": [
+   "v-n1-6050",
+   "v-n3-5291"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1011",
+  "char": "軍",
+  "on": [
+   "グン"
+  ],
+  "kun": [
+   "いくさ"
+  ],
+  "hanViet": "QUÂN",
+  "strokes": 9,
+  "meaningVi": "Army; Force; Troops; War",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ecd.svg",
+  "words": [
+   "v-n1-5885",
+   "v-n1-5886",
+   "v-n1-5890",
+   "v-n1-5891",
+   "v-n3-5676",
+   "v-n3-5678"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1012",
+  "char": "団",
+  "on": [
+   "ダン",
+   "トン"
+  ],
+  "kun": [
+   "かたまり",
+   "まる(い)"
+  ],
+  "hanViet": "ĐOÀN",
+  "strokes": 6,
+  "meaningVi": "Group; Association",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/056e3.svg",
+  "words": [
+   "v-n1-5049",
+   "v-n1-5206",
+   "v-n1-5495",
+   "v-n1-6365",
+   "v-n2-5511",
+   "v-n2-5840",
+   "v-n2-6498",
+   "v-n3-5083",
+   "v-n3-6201"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1013",
+  "char": "各",
+  "on": [
+   "カク"
+  ],
+  "kun": [
+   "おのおの"
+  ],
+  "hanViet": "CÁC",
+  "strokes": 6,
+  "meaningVi": "Each; Every; Either",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05404.svg",
+  "words": [
+   "v-n1-5651",
+   "v-n2-5176",
+   "v-n2-5224",
+   "v-n2-5226",
+   "v-n2-5229"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1014",
+  "char": "島",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "しま"
+  ],
+  "hanViet": "ĐẢO",
+  "strokes": 10,
+  "meaningVi": "Island",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05cf6.svg",
+  "words": [
+   "v-n2-6112",
+   "v-n2-6451"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1015",
+  "char": "革",
+  "on": [
+   "カク"
+  ],
+  "kun": [
+   "かわ"
+  ],
+  "hanViet": "CÁCH",
+  "strokes": 9,
+  "meaningVi": "Leather; Skin; Reform; Become Serious",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09769.svg",
+  "words": [
+   "v-n1-5606",
+   "v-n1-5654",
+   "v-n1-5661",
+   "v-n1-6774",
+   "v-n1-7508",
+   "v-n3-5532"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1016",
+  "char": "村",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "むら"
+  ],
+  "hanViet": "THÔN",
+  "strokes": 7,
+  "meaningVi": "Village; Town",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06751.svg",
+  "words": [
+   "v-n1-5846",
+   "v-n2-6052"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1017",
+  "char": "勢",
+  "on": [
+   "セイ",
+   "ゼイ"
+  ],
+  "kun": [
+   "いきお(い)",
+   "はずみ"
+  ],
+  "hanViet": "THẾ",
+  "strokes": 13,
+  "meaningVi": "Forces; Energy; Military Strength",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/052e2.svg",
+  "words": [
+   "v-n1-5901",
+   "v-n1-6077",
+   "v-n1-6202",
+   "v-n1-6302",
+   "v-n1-7038",
+   "v-n2-5539",
+   "v-n3-5295"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1018",
+  "char": "再",
+  "on": [
+   "サイ",
+   "サ"
+  ],
+  "kun": [
+   "ふたた(び)"
+  ],
+  "hanViet": "TÁI",
+  "strokes": 6,
+  "meaningVi": "Again; Twice; Second Time",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0518d.svg",
+  "words": [
+   "v-n1-5122",
+   "v-n1-5129",
+   "v-n1-5130",
+   "v-n1-5135",
+   "v-n1-5140",
+   "v-n2-5477",
+   "v-n2-5479",
+   "v-n3-6581",
+   "v-n3-0245"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1019",
+  "char": "防",
+  "on": [
+   "ボウ"
+  ],
+  "kun": [
+   "ふせ(ぐ)"
+  ],
+  "hanViet": "PHÒNG",
+  "strokes": 7,
+  "meaningVi": "Ward Off; Defend; Protect; Resist",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09632.svg",
+  "words": [
+   "v-n1-5070",
+   "v-n1-6485",
+   "v-n1-6790",
+   "v-n1-6791",
+   "v-n2-5634",
+   "v-n2-6251",
+   "v-n2-6257",
+   "v-n2-6681",
+   "v-n3-5122",
+   "v-n3-0228",
+   "v-n3-0229"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1020",
+  "char": "補",
+  "on": [
+   "ホ"
+  ],
+  "kun": [
+   "おぎな(う)"
+  ],
+  "hanViet": "BỔ",
+  "strokes": 12,
+  "meaningVi": "Supplement; Supply; Make Good; Offset",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/088dc.svg",
+  "words": [
+   "v-n1-6822",
+   "v-n1-6823",
+   "v-n1-6834",
+   "v-n1-6835",
+   "v-n1-6837",
+   "v-n2-5159",
+   "v-n3-5745",
+   "v-n3-6777"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1021",
+  "char": "導",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "みちび(く)"
+  ],
+  "hanViet": "ĐẠO",
+  "strokes": 15,
+  "meaningVi": "Guidance; Leading; Conduct; Usher",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c0e.svg",
+  "words": [
+   "v-n1-6056",
+   "v-n1-6918",
+   "v-n1-7040",
+   "v-n2-0031",
+   "v-n3-5052"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1022",
+  "char": "副",
+  "on": [
+   "フク"
+  ],
+  "kun": [],
+  "hanViet": "PHÓ",
+  "strokes": 11,
+  "meaningVi": "Vice-; Assistant; Aide; Duplicate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0526f.svg",
+  "words": [
+   "v-n2-6177",
+   "v-n2-6178"
+  ],
+  "week": 5,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1023",
+  "char": "算",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "そろ"
+  ],
+  "hanViet": "TOÁN",
+  "strokes": 14,
+  "meaningVi": "Calculate; Divining; Number; Abacus",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07b97.svg",
+  "words": [
+   "v-n1-5133",
+   "v-n1-5215",
+   "v-n1-5724",
+   "v-n1-6332",
+   "v-n1-7428",
+   "v-n2-0007",
+   "v-n2-5236",
+   "v-n2-5516",
+   "v-n2-5795",
+   "v-n2-6121",
+   "v-n2-6467",
+   "v-n3-5685",
+   "v-n3-6707"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1024",
+  "char": "述",
+  "on": [
+   "ジュツ"
+  ],
+  "kun": [
+   "の(べる)"
+  ],
+  "hanViet": "THUẬT",
+  "strokes": 8,
+  "meaningVi": "Mention; State; Speak; Relate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ff0.svg",
+  "words": [
+   "v-n1-5035",
+   "v-n1-5775",
+   "v-n2-6613",
+   "v-n3-6447"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1025",
+  "char": "線",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "すじ"
+  ],
+  "hanViet": "TUYẾN",
+  "strokes": 15,
+  "meaningVi": "Line; Track",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07dda.svg",
+  "words": [
+   "v-n1-5535",
+   "v-n1-5736",
+   "v-n1-6615",
+   "v-n1-6952",
+   "v-n1-7402",
+   "v-n2-5333",
+   "v-n2-5424",
+   "v-n2-5657",
+   "v-n2-5683",
+   "v-n2-5763",
+   "v-n2-5826",
+   "v-n2-5880",
+   "v-n2-6004",
+   "v-n2-6555",
+   "v-n3-6220"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1026",
+  "char": "農",
+  "on": [
+   "ノウ"
+  ],
+  "kun": [],
+  "hanViet": "NÔNG",
+  "strokes": 13,
+  "meaningVi": "Agriculture; Farmers",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08fb2.svg",
+  "words": [
+   "v-n1-5408",
+   "v-n1-5409",
+   "v-n1-5410",
+   "v-n1-7094",
+   "v-n2-6051",
+   "v-n2-6052",
+   "v-n2-6054",
+   "v-n3-6430",
+   "v-n3-6431",
+   "v-n3-6432"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1027",
+  "char": "州",
+  "on": [
+   "シュウ",
+   "ス"
+  ],
+  "kun": [
+   "す"
+  ],
+  "hanViet": "CHÂU",
+  "strokes": 6,
+  "meaningVi": "State; Province",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05dde.svg",
+  "words": [
+   "v-n3-5071"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1028",
+  "char": "武",
+  "on": [
+   "ブ",
+   "ム"
+  ],
+  "kun": [
+   "たけ",
+   "たけ(し)"
+  ],
+  "hanViet": "VŨ",
+  "strokes": 8,
+  "meaningVi": "Warrior; Military; Chivalry; Arms",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06b66.svg",
+  "words": [
+   "v-n1-6710",
+   "v-n1-6738",
+   "v-n2-6189",
+   "v-n3-6564"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1029",
+  "char": "象",
+  "on": [
+   "ショウ",
+   "ゾウ"
+  ],
+  "kun": [
+   "かたど(る)"
+  ],
+  "hanViet": "TƯỢNG",
+  "strokes": 12,
+  "meaningVi": "Elephant; Pattern After; Imitate; Image",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08c61.svg",
+  "words": [
+   "v-n1-5776",
+   "v-n1-6081",
+   "v-n2-5862",
+   "v-n3-5710",
+   "v-n3-6096",
+   "v-n3-0158",
+   "v-n3-0172"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1030",
+  "char": "域",
+  "on": [
+   "イキ"
+  ],
+  "kun": [],
+  "hanViet": "VỰC",
+  "strokes": 11,
+  "meaningVi": "Range; Region; Limits; Stage",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/057df.svg",
+  "words": [
+   "v-n1-7111",
+   "v-n2-5339",
+   "v-n2-6438",
+   "v-n3-6206"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1031",
+  "char": "欧",
+  "on": [
+   "オウ"
+  ],
+  "kun": [
+   "うた(う)",
+   "は(く)"
+  ],
+  "hanViet": "ÂU",
+  "strokes": 8,
+  "meaningVi": "Europe",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06b27.svg",
+  "words": [
+   "v-n2-5153"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1032",
+  "char": "担",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "かつ(ぐ)",
+   "にな(う)"
+  ],
+  "hanViet": "ĐẢM",
+  "strokes": 8,
+  "meaningVi": "Shouldering; Carry; Raise; Bear",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/062c5.svg",
+  "words": [
+   "v-n1-5369",
+   "v-n1-6363",
+   "v-n1-6711",
+   "v-n1-6753",
+   "v-n2-5258",
+   "v-n3-0123"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1033",
+  "char": "賞",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "ほ(める)"
+  ],
+  "hanViet": "THƯỞNG",
+  "strokes": 15,
+  "meaningVi": "Prize; Reward; Praise",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08cde.svg",
+  "words": [
+   "v-n1-5240",
+   "v-n1-5375",
+   "v-n2-5285",
+   "v-n2-5618",
+   "v-n3-5104",
+   "v-n3-5121"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1034",
+  "char": "辺",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "あた(り)",
+   "ほと(り)",
+   "べ"
+  ],
+  "hanViet": "BIÊN",
+  "strokes": 5,
+  "meaningVi": "Environs; Boundary; Border; Vicinity",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08fba.svg",
+  "words": [
+   "v-n1-7153",
+   "v-n2-5589",
+   "v-n3-5262"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1035",
+  "char": "造",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [
+   "つく(る)",
+   "つく(り)",
+   "づく(り)"
+  ],
+  "hanViet": "TẠO",
+  "strokes": 10,
+  "meaningVi": "Create; Make; Structure; Physique",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09020.svg",
+  "words": [
+   "v-n1-5368",
+   "v-n1-5782",
+   "v-n1-6456",
+   "v-n2-0035",
+   "v-n2-5207",
+   "v-n2-5426",
+   "v-n2-5662",
+   "v-n2-5772",
+   "v-n3-6723"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1036",
+  "char": "被",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "こうむ(る)",
+   "おお(う)",
+   "かぶ(る)",
+   "かぶ(せる)"
+  ],
+  "hanViet": "BỊ",
+  "strokes": 10,
+  "meaningVi": "Incur; Cover; Veil; Brood Over",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/088ab.svg",
+  "words": [
+   "v-n2-5268",
+   "v-n3-5522",
+   "v-n3-0227"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1037",
+  "char": "技",
+  "on": [
+   "ギ"
+  ],
+  "kun": [
+   "わざ"
+  ],
+  "hanViet": "KỸ",
+  "strokes": 7,
+  "meaningVi": "Skill; Art; Craft; Ability",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06280.svg",
+  "words": [
+   "v-n1-5266",
+   "v-n1-5793",
+   "v-n1-6535",
+   "v-n3-5381",
+   "v-n3-5574",
+   "v-n3-5613"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1038",
+  "char": "低",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "ひく(い)",
+   "ひく(める)",
+   "ひく(まる)"
+  ],
+  "hanViet": "ĐÊ",
+  "strokes": 7,
+  "meaningVi": "Lower; Short; Humble",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04f4e.svg",
+  "words": [
+   "v-n2-5917",
+   "v-n2-6644",
+   "v-n3-5799"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1039",
+  "char": "復",
+  "on": [
+   "フク"
+  ],
+  "kun": [
+   "また"
+  ],
+  "hanViet": "PHỤC",
+  "strokes": 12,
+  "meaningVi": "Restore; Return To; Revert; Resume",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05fa9.svg",
+  "words": [
+   "v-n1-6713",
+   "v-n1-6715",
+   "v-n1-6716",
+   "v-n2-5152",
+   "v-n3-5454"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1040",
+  "char": "移",
+  "on": [
+   "イ"
+  ],
+  "kun": [
+   "うつ(る)",
+   "うつ(す)"
+  ],
+  "hanViet": "DI",
+  "strokes": 11,
+  "meaningVi": "Shift; Move; Change; Drift",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/079fb.svg",
+  "words": [
+   "v-n1-5468",
+   "v-n1-6044",
+   "v-n1-6045",
+   "v-n2-5090",
+   "v-n3-5323"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1041",
+  "char": "個",
+  "on": [
+   "コ",
+   "カ"
+  ],
+  "kun": [],
+  "hanViet": "CÁ",
+  "strokes": 10,
+  "meaningVi": "Individual; Counter For Articles",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0500b.svg",
+  "words": [
+   "v-n1-5088",
+   "v-n1-5100",
+   "v-n2-5457",
+   "v-n3-5767",
+   "v-n3-6070"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1042",
+  "char": "門",
+  "on": [
+   "モン"
+  ],
+  "kun": [
+   "かど",
+   "と"
+  ],
+  "hanViet": "MÔN",
+  "strokes": 8,
+  "meaningVi": "Gate; Counter For Cannons",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09580.svg",
+  "words": [
+   "v-n1-6731",
+   "v-n2-5735"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1043",
+  "char": "課",
+  "on": [
+   "カ"
+  ],
+  "kun": [],
+  "hanViet": "KHÓA",
+  "strokes": 15,
+  "meaningVi": "Chapter; Lesson; Section; Department",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ab2.svg",
+  "words": [
+   "v-n1-7355",
+   "v-n2-5247",
+   "v-n2-6036",
+   "v-n3-5440",
+   "v-n3-5515",
+   "v-n3-6029"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1044",
+  "char": "脳",
+  "on": [
+   "ノウ",
+   "ドウ"
+  ],
+  "kun": [
+   "のうずる"
+  ],
+  "hanViet": "NÃO",
+  "strokes": 11,
+  "meaningVi": "Brain; Memory",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08133.svg",
+  "words": [
+   "v-n1-6058",
+   "v-n2-5709",
+   "v-n3-6757"
+  ],
+  "week": 6,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1045",
+  "char": "極",
+  "on": [
+   "キョク",
+   "ゴク"
+  ],
+  "kun": [
+   "きわ(める)",
+   "きわ(まる)",
+   "きわ(まり)",
+   "きわ(み)"
+  ],
+  "hanViet": "CỰC",
+  "strokes": 12,
+  "meaningVi": "Poles; Settlement; Conclusion; End",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06975.svg",
+  "words": [
+   "v-n1-5072",
+   "v-n1-5808",
+   "v-n1-5842",
+   "v-n1-5854",
+   "v-n1-7599",
+   "v-n2-5617",
+   "v-n2-6021",
+   "v-n2-6267",
+   "v-n3-5235",
+   "v-n3-5758"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1046",
+  "char": "含",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "ふく(む)",
+   "ふく(める)"
+  ],
+  "hanViet": "HÀM",
+  "strokes": 7,
+  "meaningVi": "Contain; Include; Hold In The Mouth; Bear In Mind",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0542b.svg",
+  "words": [
+   "v-n3-6567",
+   "v-n3-6568"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1047",
+  "char": "蔵",
+  "on": [
+   "ゾウ",
+   "ソウ"
+  ],
+  "kun": [
+   "くら",
+   "おさ(める)",
+   "かく(れる)"
+  ],
+  "hanViet": "TÀNG",
+  "strokes": 15,
+  "meaningVi": "Storehouse; Hide; Own; Have",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08535.svg",
+  "words": [
+   "v-n1-5322",
+   "v-n1-5880",
+   "v-n1-6256",
+   "v-n1-6865",
+   "v-n1-7132",
+   "v-n2-5883"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1048",
+  "char": "量",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [
+   "はか(る)"
+  ],
+  "hanViet": "LƯỢNG",
+  "strokes": 12,
+  "meaningVi": "Quantity; Measure; Weight; Amount",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/091cf.svg",
+  "words": [
+   "v-n1-6666",
+   "v-n1-7312",
+   "v-n1-7372",
+   "v-n2-5592",
+   "v-n2-5784",
+   "v-n2-6227",
+   "v-n3-5968",
+   "v-n3-6466"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1049",
+  "char": "型",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "かた",
+   "がた"
+  ],
+  "hanViet": "HÌNH",
+  "strokes": 9,
+  "meaningVi": "Mould; Type; Model",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0578b.svg",
+  "words": [
+   "v-n1-5231",
+   "v-n1-6999",
+   "v-n3-5499",
+   "v-n3-6306"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1050",
+  "char": "況",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "まし(て)",
+   "いわ(んや)",
+   "おもむき"
+  ],
+  "hanViet": "HUỐNG",
+  "strokes": 8,
+  "meaningVi": "Condition; Situation",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cc1.svg",
+  "words": [
+   "v-n1-5025",
+   "v-n1-6692",
+   "v-n3-0203"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1051",
+  "char": "針",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "はり"
+  ],
+  "hanViet": "CHÂM",
+  "strokes": 10,
+  "meaningVi": "Needle; Pin; Staple; Stinger",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/091dd.svg",
+  "words": [
+   "v-n2-0025",
+   "v-n2-6101",
+   "v-n2-6618",
+   "v-n3-6513"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1052",
+  "char": "専",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "もっぱ(ら)"
+  ],
+  "hanViet": "CHUYÊN",
+  "strokes": 9,
+  "meaningVi": "Specialty; Exclusive; Mainly; Solely",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c02.svg",
+  "words": [
+   "v-n1-6227",
+   "v-n1-6242",
+   "v-n1-7001",
+   "v-n2-5754",
+   "v-n3-6084"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1053",
+  "char": "谷",
+  "on": [
+   "コク"
+  ],
+  "kun": [
+   "たに",
+   "きわ(まる)"
+  ],
+  "hanViet": "CỐC",
+  "strokes": 7,
+  "meaningVi": "Valley",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08c37.svg",
+  "words": [
+   "v-n3-6177"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1054",
+  "char": "史",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "hanViet": "SỬ",
+  "strokes": 5,
+  "meaningVi": "History; Chronicle",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/053f2.svg",
+  "words": [
+   "v-n2-5011",
+   "v-n3-6694"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1055",
+  "char": "階",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "きざはし"
+  ],
+  "hanViet": "GIAI",
+  "strokes": 12,
+  "meaningVi": "Storey; Stair; Counter For Storeys Of A Building",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0968e.svg",
+  "words": [
+   "v-n1-5609",
+   "v-n1-5621",
+   "v-n3-0081",
+   "v-n3-0083"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1056",
+  "char": "管",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "くだ"
+  ],
+  "hanViet": "QUẢN",
+  "strokes": 14,
+  "meaningVi": "Pipe; Tube; Wind Instrument; Drunken Talk",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07ba1.svg",
+  "words": [
+   "v-n1-6821",
+   "v-n2-0022",
+   "v-n3-5647",
+   "v-n3-6059"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1057",
+  "char": "兵",
+  "on": [
+   "ヘイ",
+   "ヒョウ"
+  ],
+  "kun": [
+   "つわもの"
+  ],
+  "hanViet": "BINH",
+  "strokes": 7,
+  "meaningVi": "Soldier; Private; Troops; Army",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05175.svg",
+  "words": [
+   "v-n1-6761",
+   "v-n1-6764",
+   "v-n2-6233"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1058",
+  "char": "接",
+  "on": [
+   "セツ",
+   "ショウ"
+  ],
+  "kun": [
+   "つ(ぐ)"
+  ],
+  "hanViet": "TIẾP",
+  "strokes": 11,
+  "meaningVi": "Touch; Contact; Adjoin; Piece Together",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/063a5.svg",
+  "words": [
+   "v-n1-6213",
+   "v-n1-6920",
+   "v-n1-7468",
+   "v-n2-5150",
+   "v-n2-5287",
+   "v-n2-5741",
+   "v-n2-5742",
+   "v-n2-5744",
+   "v-n3-5879",
+   "v-n3-6237",
+   "v-n3-6922"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1059",
+  "char": "細",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "ほそ(い)",
+   "ほそ(る)",
+   "こま(か)",
+   "こま(かい)"
+  ],
+  "hanViet": "TẾ",
+  "strokes": 11,
+  "meaningVi": "Dainty; Get Thin; Taper; Slender",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07d30.svg",
+  "words": [
+   "v-n1-5082",
+   "v-n1-5124",
+   "v-n1-5125",
+   "v-n1-5141",
+   "v-n1-6074",
+   "v-n1-7247"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1060",
+  "char": "効",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "き(く)",
+   "ききめ",
+   "なら(う)"
+  ],
+  "hanViet": "HIỆU",
+  "strokes": 8,
+  "meaningVi": "Merit; Efficacy; Efficiency; Benefit",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/052b9.svg",
+  "words": [
+   "v-n1-5762",
+   "v-n1-6946",
+   "v-n2-0033",
+   "v-n2-5444",
+   "v-n3-5567",
+   "v-n3-5916",
+   "v-n3-0129"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1061",
+  "char": "丸",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "まる",
+   "まる(める)",
+   "まる(い)"
+  ],
+  "hanViet": "HOÀN",
+  "strokes": 3,
+  "meaningVi": "Round; Full (month); Perfection; -ship",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e38.svg",
+  "words": [
+   "v-n1-6893",
+   "v-n1-6894",
+   "v-n1-6895",
+   "v-n1-7220",
+   "v-n1-7565",
+   "v-n3-5833"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1062",
+  "char": "湾",
+  "on": [
+   "ワン"
+  ],
+  "kun": [
+   "いりえ"
+  ],
+  "hanViet": "LOAN",
+  "strokes": 12,
+  "meaningVi": "Gulf; Bay; Inlet",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e7e.svg",
+  "words": [
+   "v-n3-5998"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1063",
+  "char": "録",
+  "on": [
+   "ロク"
+  ],
+  "kun": [
+   "しる(す)",
+   "と(る)"
+  ],
+  "hanViet": "LỤC",
+  "strokes": 16,
+  "meaningVi": "Record",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09332.svg",
+  "words": [
+   "v-n1-5260",
+   "v-n1-6741",
+   "v-n1-6998",
+   "v-n2-6456",
+   "v-n3-5629"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1064",
+  "char": "省",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "かえり(みる)",
+   "はぶ(く)"
+  ],
+  "hanViet": "TỈNH",
+  "strokes": 9,
+  "meaningVi": "Focus; Government Ministry; Conserve",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07701.svg",
+  "words": [
+   "v-n1-5643",
+   "v-n2-6490",
+   "v-n3-5125",
+   "v-n3-6507",
+   "v-n3-0159"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1065",
+  "char": "旧",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "ふる(い)",
+   "もと"
+  ],
+  "hanViet": "CỰU",
+  "strokes": 5,
+  "meaningVi": "Old Times; Old Things; Old Friend; Former",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/065e7.svg",
+  "words": [
+   "v-n1-6715",
+   "v-n1-7385",
+   "v-n3-5600"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1066",
+  "char": "橋",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "はし"
+  ],
+  "hanViet": "KIỀU",
+  "strokes": 16,
+  "meaningVi": "Bridge",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06a4b.svg",
+  "words": [
+   "v-n1-5181",
+   "v-n1-6565",
+   "v-n2-5936"
+  ],
+  "week": 7,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1067",
+  "char": "岸",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "きし"
+  ],
+  "hanViet": "NGẠN",
+  "strokes": 8,
+  "meaningVi": "Beach",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05cb8.svg",
+  "words": [
+   "v-n1-5529",
+   "v-n3-5571"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1068",
+  "char": "周",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "まわ(り)"
+  ],
+  "hanViet": "CHU",
+  "strokes": 8,
+  "meaningVi": "Circumference; Circuit; Lap",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05468.svg",
+  "words": [
+   "v-n1-6626",
+   "v-n2-5139",
+   "v-n2-5589",
+   "v-n3-5073"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1069",
+  "char": "材",
+  "on": [
+   "ザイ"
+  ],
+  "kun": [],
+  "hanViet": "TÀI",
+  "strokes": 7,
+  "meaningVi": "Lumber; Log; Timber; Wood",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06750.svg",
+  "words": [
+   "v-n1-5825",
+   "v-n1-6121",
+   "v-n1-6274",
+   "v-n1-6653",
+   "v-n2-5485",
+   "v-n2-6360",
+   "v-n3-0101"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1070",
+  "char": "戸",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "と"
+  ],
+  "hanViet": "HỘ",
+  "strokes": 4,
+  "meaningVi": "Door; Counter For Houses; Door Radical (no. 63)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06238.svg",
+  "words": [
+   "v-n1-5089",
+   "v-n1-5277",
+   "v-n2-5054",
+   "v-n2-5091",
+   "v-n2-5745",
+   "v-n2-5989"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1071",
+  "char": "央",
+  "on": [
+   "オウ"
+  ],
+  "kun": [],
+  "hanViet": "ƯƠNG",
+  "strokes": 5,
+  "meaningVi": "Center; Middle",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0592e.svg",
+  "words": [
+   "v-n3-6226"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1072",
+  "char": "券",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "hanViet": "KHOÁN",
+  "strokes": 8,
+  "meaningVi": "Ticket",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05238.svg",
+  "words": [
+   "v-n1-7123",
+   "v-n2-5203",
+   "v-n2-5918",
+   "v-n3-5702"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1073",
+  "char": "編",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "あ(む)",
+   "あ(み)"
+  ],
+  "hanViet": "BIÊN",
+  "strokes": 15,
+  "meaningVi": "Compilation; Knit; Plait; Braid",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07de8.svg",
+  "words": [
+   "v-n1-6424",
+   "v-n2-5057",
+   "v-n2-5058",
+   "v-n2-5842",
+   "v-n2-6242"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1074",
+  "char": "捜",
+  "on": [
+   "ソウ",
+   "シュ",
+   "シュウ"
+  ],
+  "kun": [
+   "さが(す)"
+  ],
+  "hanViet": "SƯU",
+  "strokes": 10,
+  "meaningVi": "Search; Look For; Locate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0635c.svg",
+  "words": [
+   "v-n1-6255",
+   "v-n2-5488",
+   "v-n3-6721"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1075",
+  "char": "竹",
+  "on": [
+   "チク"
+  ],
+  "kun": [
+   "たけ"
+  ],
+  "hanViet": "TRÚC",
+  "strokes": 6,
+  "meaningVi": "Bamboo",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07af9.svg",
+  "words": [
+   "v-n2-5823"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1076",
+  "char": "超",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "こ(える)",
+   "こ(す)"
+  ],
+  "hanViet": "SIÊU",
+  "strokes": 12,
+  "meaningVi": "Transcend; Super-; Ultra-",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08d85.svg",
+  "words": [
+   "v-n1-6416",
+   "v-n2-5868",
+   "v-n3-5748",
+   "v-n3-5769"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1077",
+  "char": "並",
+  "on": [
+   "ヘイ",
+   "ホウ"
+  ],
+  "kun": [
+   "な(み)",
+   "なみ",
+   "なら(べる)",
+   "なら(ぶ)"
+  ],
+  "hanViet": "TỊNH",
+  "strokes": 8,
+  "meaningVi": "Row; And; Besides; As Well As",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e26.svg",
+  "words": [
+   "v-n1-5351",
+   "v-n1-5414",
+   "v-n1-6452",
+   "v-n1-6767",
+   "v-n2-6019",
+   "v-n2-6231",
+   "v-n3-6752"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1078",
+  "char": "採",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "と(る)"
+  ],
+  "hanViet": "THẢI",
+  "strokes": 11,
+  "meaningVi": "Pick; Take; Fetch; Take Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/063a1.svg",
+  "words": [
+   "v-n1-5126",
+   "v-n1-5128",
+   "v-n1-5133",
+   "v-n1-5138",
+   "v-n2-0039",
+   "v-n2-5482",
+   "v-n2-6000",
+   "v-n3-6074"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1079",
+  "char": "森",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "もり"
+  ],
+  "hanViet": "SÂM",
+  "strokes": 12,
+  "meaningVi": "Forest; Woods",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/068ee.svg",
+  "words": [
+   "v-n2-5669"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1080",
+  "char": "競",
+  "on": [
+   "キョウ",
+   "ケイ"
+  ],
+  "kun": [
+   "きそ(う)",
+   "せ(る)",
+   "くら(べる)"
+  ],
+  "hanViet": "CẠNH",
+  "strokes": 20,
+  "meaningVi": "Emulate; Compete With; Bid; Sell At Auction",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07af6.svg",
+  "words": [
+   "v-n2-0015",
+   "v-n2-5373",
+   "v-n3-5613"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1081",
+  "char": "介",
+  "on": [
+   "カイ"
+  ],
+  "kun": [],
+  "hanViet": "GIỚI",
+  "strokes": 4,
+  "meaningVi": "Jammed In; Shellfish; Mediate; Concern Oneself With",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04ecb.svg",
+  "words": [
+   "v-n1-5612",
+   "v-n1-5631",
+   "v-n1-7354",
+   "v-n3-5906"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1082",
+  "char": "根",
+  "on": [
+   "コン"
+  ],
+  "kun": [
+   "ね"
+  ],
+  "hanViet": "CĂN",
+  "strokes": 10,
+  "meaningVi": "Root; Radical; Head (pimple)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06839.svg",
+  "words": [
+   "v-n1-5110",
+   "v-n1-5111",
+   "v-n1-5115",
+   "v-n1-5120",
+   "v-n1-5396",
+   "v-n1-7383",
+   "v-n2-5222",
+   "v-n3-5909",
+   "v-n3-6418",
+   "v-n3-6504"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1083",
+  "char": "販",
+  "on": [
+   "ハン"
+  ],
+  "kun": [],
+  "hanViet": "PHIẾN",
+  "strokes": 11,
+  "meaningVi": "Marketing; Sell; Trade",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ca9.svg",
+  "words": [
+   "v-n3-0117"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1084",
+  "char": "歴",
+  "on": [
+   "レキ",
+   "レッキ"
+  ],
+  "kun": [],
+  "hanViet": "LỊCH",
+  "strokes": 14,
+  "meaningVi": "Curriculum; Continuation; Passage Of Time",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06b74.svg",
+  "words": [
+   "v-n1-5204",
+   "v-n1-7124",
+   "v-n3-6026"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1085",
+  "char": "将",
+  "on": [
+   "ショウ",
+   "ソウ"
+  ],
+  "kun": [
+   "まさ(に)",
+   "はた",
+   "まさ",
+   "ひきい(る)"
+  ],
+  "hanViet": "TƯƠNG",
+  "strokes": 10,
+  "meaningVi": "Leader; Commander; General; Admiral",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c06.svg",
+  "words": [
+   "v-n2-5612",
+   "v-n3-0068"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1086",
+  "char": "幅",
+  "on": [
+   "フク"
+  ],
+  "kun": [
+   "はば"
+  ],
+  "hanViet": "PHÚC",
+  "strokes": 12,
+  "meaningVi": "Hanging Scroll; Width",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e45.svg",
+  "words": [
+   "v-n1-5551",
+   "v-n3-6505"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1087",
+  "char": "般",
+  "on": [
+   "ハン"
+  ],
+  "kun": [],
+  "hanViet": "BAN",
+  "strokes": 10,
+  "meaningVi": "Carrier; Carry; All; General",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0822c.svg",
+  "words": [
+   "v-n2-5759",
+   "v-n3-5321"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1088",
+  "char": "講",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "hanViet": "GIẢNG",
+  "strokes": 17,
+  "meaningVi": "Lecture; Club; Association",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08b1b.svg",
+  "words": [
+   "v-n1-5034",
+   "v-n1-6420",
+   "v-n1-7233",
+   "v-n2-5322",
+   "v-n2-5417",
+   "v-n3-5725"
+  ],
+  "week": 8,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1089",
+  "char": "林",
+  "on": [
+   "リン"
+  ],
+  "kun": [
+   "はやし"
+  ],
+  "hanViet": "LÂM",
+  "strokes": 8,
+  "meaningVi": "Grove; Forest",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06797.svg",
+  "words": [
+   "v-n1-7126",
+   "v-n2-5519",
+   "v-n2-5669"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1090",
+  "char": "装",
+  "on": [
+   "ソウ",
+   "ショウ"
+  ],
+  "kun": [
+   "よそお(う)",
+   "よそお(い)"
+  ],
+  "hanViet": "TRANG",
+  "strokes": 12,
+  "meaningVi": "Attire; Dress; Pretend; Disguise",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/088c5.svg",
+  "words": [
+   "v-n1-6046",
+   "v-n1-6257",
+   "v-n1-6264",
+   "v-n1-6710",
+   "v-n1-6836",
+   "v-n1-7462",
+   "v-n3-6100",
+   "v-n3-6566",
+   "v-n3-6618"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1091",
+  "char": "諸",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "もろ"
+  ],
+  "hanViet": "CHƯ",
+  "strokes": 15,
+  "meaningVi": "Various; Many; Several; Together",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08af8.svg",
+  "words": [
+   "v-n1-6095",
+   "v-n2-5609"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1092",
+  "char": "劇",
+  "on": [
+   "ゲキ"
+  ],
+  "kun": [],
+  "hanViet": "KỊCH",
+  "strokes": 15,
+  "meaningVi": "Drama; Play",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05287.svg",
+  "words": [
+   "v-n1-5206",
+   "v-n1-5766",
+   "v-n2-5138",
+   "v-n3-5691",
+   "v-n3-5692",
+   "v-n3-6522"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1093",
+  "char": "河",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "かわ"
+  ],
+  "hanViet": "HÀ",
+  "strokes": 8,
+  "meaningVi": "River",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cb3.svg",
+  "words": [
+   "v-n1-5676",
+   "v-n2-5127",
+   "v-n3-5530"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1094",
+  "char": "航",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "hanViet": "HÀNG",
+  "strokes": 10,
+  "meaningVi": "Navigate; Sail; Cruise; Fly",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0822a.svg",
+  "words": [
+   "v-n3-5729",
+   "v-n3-6064"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1095",
+  "char": "鉄",
+  "on": [
+   "テツ"
+  ],
+  "kun": [
+   "くろがね"
+  ],
+  "hanViet": "THIẾT",
+  "strokes": 13,
+  "meaningVi": "Iron",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09244.svg",
+  "words": [
+   "v-n1-6193",
+   "v-n1-6500",
+   "v-n1-6503",
+   "v-n2-5557",
+   "v-n2-5936",
+   "v-n2-5937",
+   "v-n3-6298",
+   "v-n3-6302"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1096",
+  "char": "児",
+  "on": [
+   "ジ",
+   "ニ",
+   "ゲイ"
+  ],
+  "kun": [
+   "こ",
+   "っこ"
+  ],
+  "hanViet": "NHI",
+  "strokes": 7,
+  "meaningVi": "Newborn Babe; Child; Young Of Animals",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05150.svg",
+  "words": [
+   "v-n1-5087",
+   "v-n1-6082",
+   "v-n2-5075",
+   "v-n2-6406",
+   "v-n3-5054"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1097",
+  "char": "禁",
+  "on": [
+   "キン"
+  ],
+  "kun": [],
+  "hanViet": "CẤM",
+  "strokes": 13,
+  "meaningVi": "Prohibition; Ban; Forbid",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07981.svg",
+  "words": [
+   "v-n1-5859",
+   "v-n1-5862",
+   "v-n3-5634",
+   "v-n3-0236"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1098",
+  "char": "印",
+  "on": [
+   "イン"
+  ],
+  "kun": [
+   "しるし",
+   "じるし",
+   "しる(す)"
+  ],
+  "hanViet": "ẤN",
+  "strokes": 6,
+  "meaningVi": "Stamp; Seal; Mark; Imprint",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05370.svg",
+  "words": [
+   "v-n1-5474",
+   "v-n1-6417",
+   "v-n2-6348",
+   "v-n2-6385",
+   "v-n3-5145",
+   "v-n3-5343",
+   "v-n3-0172"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1099",
+  "char": "逆",
+  "on": [
+   "ギャク",
+   "ゲキ"
+  ],
+  "kun": [
+   "さか",
+   "さか(さ)",
+   "さか(らう)"
+  ],
+  "hanViet": "NGHỊCH",
+  "strokes": 9,
+  "meaningVi": "Inverted; Reverse; Opposite; Wicked",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09006.svg",
+  "words": [
+   "v-n1-5147",
+   "v-n1-5801",
+   "v-n2-5487",
+   "v-n2-6592",
+   "v-n3-5597",
+   "v-n3-5805"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1100",
+  "char": "換",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "か(える)",
+   "か(わる)"
+  ],
+  "hanViet": "HOÁN",
+  "strokes": 12,
+  "meaningVi": "Interchange; Period; Change; Convert",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/063db.svg",
+  "words": [
+   "v-n1-5724",
+   "v-n1-5905",
+   "v-n2-5281",
+   "v-n2-6059",
+   "v-n2-6060",
+   "v-n3-5459",
+   "v-n3-0134"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1101",
+  "char": "久",
+  "on": [
+   "キュウ",
+   "ク"
+  ],
+  "kun": [
+   "ひさ(しい)"
+  ],
+  "hanViet": "CỬU",
+  "strokes": 3,
+  "meaningVi": "Long Time; Old Story",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e45.svg",
+  "words": [
+   "v-n1-7194",
+   "v-n3-5371"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1102",
+  "char": "短",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "みじか(い)"
+  ],
+  "hanViet": "ĐOẢN",
+  "strokes": 12,
+  "meaningVi": "Short; Brevity; Fault; Defect",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/077ed.svg",
+  "words": [
+   "v-n1-6362",
+   "v-n1-6364",
+   "v-n1-6368",
+   "v-n1-6371",
+   "v-n1-6375",
+   "v-n2-5834",
+   "v-n2-5836",
+   "v-n2-5842",
+   "v-n2-5874",
+   "v-n2-6635"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1103",
+  "char": "油",
+  "on": [
+   "ユ",
+   "ユウ"
+  ],
+  "kun": [
+   "あぶら"
+  ],
+  "hanViet": "DU",
+  "strokes": 8,
+  "meaningVi": "Oil; Fat",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cb9.svg",
+  "words": [
+   "v-n1-5012",
+   "v-n1-6004",
+   "v-n2-5975",
+   "v-n3-5232",
+   "v-n3-5270",
+   "v-n3-0154"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1104",
+  "char": "暴",
+  "on": [
+   "ボウ",
+   "バク"
+  ],
+  "kun": [
+   "あば(く)",
+   "あば(れる)"
+  ],
+  "hanViet": "BẠO",
+  "strokes": 15,
+  "meaningVi": "Outburst; Rave; Fret; Force",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/066b4.svg",
+  "words": [
+   "v-n1-6555",
+   "v-n1-6810",
+   "v-n1-6812",
+   "v-n1-6814",
+   "v-n2-5053",
+   "v-n2-6430"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1105",
+  "char": "輪",
+  "on": [
+   "リン"
+  ],
+  "kun": [
+   "わ"
+  ],
+  "hanViet": "LUÂN",
+  "strokes": 15,
+  "meaningVi": "Wheel; Ring; Circle; Link",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08f2a.svg",
+  "words": [
+   "v-n1-5406",
+   "v-n1-7401",
+   "v-n2-5578",
+   "v-n3-5985"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1106",
+  "char": "占",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "し(める)",
+   "うらな(う)"
+  ],
+  "hanViet": "CHIẾM",
+  "strokes": 5,
+  "meaningVi": "Fortune-telling; Divining; Forecasting; Occupy",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05360.svg",
+  "words": [
+   "v-n1-5271",
+   "v-n1-6243",
+   "v-n2-5118",
+   "v-n3-5066"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1107",
+  "char": "植",
+  "on": [
+   "ショク"
+  ],
+  "kun": [
+   "う(える)",
+   "う(わる)"
+  ],
+  "hanViet": "THỰC",
+  "strokes": 12,
+  "meaningVi": "Plant",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0690d.svg",
+  "words": [
+   "v-n1-6093",
+   "v-n1-7330",
+   "v-n2-5103",
+   "v-n2-5817",
+   "v-n3-5130"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1108",
+  "char": "清",
+  "on": [
+   "セイ",
+   "ショウ",
+   "シン"
+  ],
+  "kun": [
+   "きよ(い)",
+   "きよ(まる)",
+   "きよ(める)"
+  ],
+  "hanViet": "THANH",
+  "strokes": 11,
+  "meaningVi": "Pure; Purify; Cleanse; Exorcise",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e05.svg",
+  "words": [
+   "v-n1-5849",
+   "v-n1-6170",
+   "v-n1-7460",
+   "v-n1-7463",
+   "v-n2-5324",
+   "v-n2-5724",
+   "v-n2-5727",
+   "v-n3-5202",
+   "v-n3-5214"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1109",
+  "char": "倍",
+  "on": [
+   "バイ"
+  ],
+  "kun": [],
+  "hanViet": "BỘI",
+  "strokes": 10,
+  "meaningVi": "Double; Twice; Times; Fold",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0500d.svg",
+  "words": [
+   "v-n1-5442"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1110",
+  "char": "均",
+  "on": [
+   "キン"
+  ],
+  "kun": [
+   "なら(す)"
+  ],
+  "hanViet": "QUÂN",
+  "strokes": 7,
+  "meaningVi": "Level; Average",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05747.svg",
+  "words": [
+   "v-n1-5858",
+   "v-n3-6607"
+  ],
+  "week": 9,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1111",
+  "char": "億",
+  "on": [
+   "オク"
+  ],
+  "kun": [],
+  "hanViet": "ỨC",
+  "strokes": 15,
+  "meaningVi": "Hundred Million; 10**8",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05104.svg",
+  "words": [],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1112",
+  "char": "圧",
+  "on": [
+   "アツ",
+   "エン",
+   "オウ"
+  ],
+  "kun": [
+   "お(す)",
+   "へ(す)",
+   "おさ(える)",
+   "お(さえる)"
+  ],
+  "hanViet": "ÁP",
+  "strokes": 5,
+  "meaningVi": "Pressure; Push; Overwhelm; Oppress",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05727.svg",
+  "words": [
+   "v-n1-5997",
+   "v-n1-5998",
+   "v-n1-5999",
+   "v-n1-7076",
+   "v-n2-5049",
+   "v-n2-5300",
+   "v-n2-5384"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1113",
+  "char": "芸",
+  "on": [
+   "ゲイ",
+   "ウン"
+  ],
+  "kun": [
+   "う(える)",
+   "のり",
+   "わざ"
+  ],
+  "hanViet": "NGHỆ",
+  "strokes": 7,
+  "meaningVi": "Technique; Art; Craft; Performance",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/082b8.svg",
+  "words": [
+   "v-n1-5648",
+   "v-n1-5892",
+   "v-n1-7531",
+   "v-n2-5137",
+   "v-n2-5372",
+   "v-n2-5414",
+   "v-n2-6219",
+   "v-n3-5688"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1114",
+  "char": "署",
+  "on": [
+   "ショ"
+  ],
+  "kun": [],
+  "hanViet": "THỰ",
+  "strokes": 13,
+  "meaningVi": "Signature; Govt Office; Police Station",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07f72.svg",
+  "words": [
+   "v-n1-6200",
+   "v-n1-7438",
+   "v-n2-5634",
+   "v-n3-5138"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1115",
+  "char": "伸",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "の(びる)",
+   "の(ばす)",
+   "の(べる)",
+   "の(す)"
+  ],
+  "hanViet": "THÂN",
+  "strokes": 7,
+  "meaningVi": "Expand; Stretch; Extend; Lengthen",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04f38.svg",
+  "words": [
+   "v-n3-6443",
+   "v-n3-6445"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1116",
+  "char": "停",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "と(める)",
+   "と(まる)"
+  ],
+  "hanViet": "ĐÌNH",
+  "strokes": 11,
+  "meaningVi": "Halt; Stopping",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0505c.svg",
+  "words": [
+   "v-n1-6422",
+   "v-n1-6482",
+   "v-n2-5920",
+   "v-n2-5921",
+   "v-n3-6286",
+   "v-n3-6288"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1117",
+  "char": "爆",
+  "on": [
+   "バク"
+  ],
+  "kun": [
+   "は(ぜる)"
+  ],
+  "hanViet": "BẠO",
+  "strokes": 19,
+  "meaningVi": "Bomb; Burst Open; Pop; Split",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07206.svg",
+  "words": [
+   "v-n1-5007",
+   "v-n1-6553",
+   "v-n1-6554",
+   "v-n3-6472"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1118",
+  "char": "陸",
+  "on": [
+   "リク",
+   "ロク"
+  ],
+  "kun": [
+   "おか"
+  ],
+  "hanViet": "LỤC",
+  "strokes": 11,
+  "meaningVi": "Land; Six",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09678.svg",
+  "words": [
+   "v-n1-5326",
+   "v-n1-6088",
+   "v-n1-6397",
+   "v-n3-5963",
+   "v-n3-6149"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1119",
+  "char": "玉",
+  "on": [
+   "ギョク"
+  ],
+  "kun": [
+   "たま",
+   "だま"
+  ],
+  "hanViet": "NGỌC",
+  "strokes": 5,
+  "meaningVi": "Jewel; Ball",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07389.svg",
+  "words": [
+   "v-n3-6183"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1120",
+  "char": "波",
+  "on": [
+   "ハ"
+  ],
+  "kun": [
+   "なみ"
+  ],
+  "hanViet": "BA",
+  "strokes": 8,
+  "meaningVi": "Waves; Billows; Poland",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06ce2.svg",
+  "words": [
+   "v-n1-6375",
+   "v-n1-6465",
+   "v-n2-5954",
+   "v-n3-6391"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1121",
+  "char": "帯",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "お(びる)",
+   "おび"
+  ],
+  "hanViet": "ĐỚI",
+  "strokes": 10,
+  "meaningVi": "Sash; Belt; Obi; Zone",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e2f.svg",
+  "words": [
+   "v-n1-5583",
+   "v-n1-6208",
+   "v-n1-6518",
+   "v-n2-5193",
+   "v-n2-5852",
+   "v-n2-6253",
+   "v-n2-6564",
+   "v-n3-5421",
+   "v-n3-6011",
+   "v-n3-6057",
+   "v-n3-6422"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1122",
+  "char": "延",
+  "on": [
+   "エン"
+  ],
+  "kun": [
+   "の(びる)",
+   "の(べる)",
+   "の(べ)",
+   "の(ばす)"
+  ],
+  "hanViet": "DIÊN",
+  "strokes": 8,
+  "meaningVi": "Prolong; Stretching",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05ef6.svg",
+  "words": [
+   "v-n1-5418",
+   "v-n2-5141",
+   "v-n3-5380",
+   "v-n3-6444",
+   "v-n3-6446"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1123",
+  "char": "羽",
+  "on": [
+   "ウ"
+  ],
+  "kun": [
+   "は",
+   "わ",
+   "はね"
+  ],
+  "hanViet": "VŨ",
+  "strokes": 6,
+  "meaningVi": "Feathers; Counter For Birds, Rabbits",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07fbd.svg",
+  "words": [
+   "v-n3-6503",
+   "v-n3-6504"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1124",
+  "char": "固",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "かた(める)",
+   "かた(まる)",
+   "かた(まり)",
+   "かた(い)"
+  ],
+  "hanViet": "CỐ",
+  "strokes": 8,
+  "meaningVi": "Harden; Set; Clot; Curdle",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/056fa.svg",
+  "words": [
+   "v-n1-5094",
+   "v-n1-5105",
+   "v-n1-5680",
+   "v-n1-5722",
+   "v-n2-5251"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1125",
+  "char": "則",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "のっと(る)"
+  ],
+  "hanViet": "TẮC",
+  "strokes": 9,
+  "meaningVi": "Rule; Follow; Based On; Model After",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05247.svg",
+  "words": [
+   "v-n1-5002",
+   "v-n2-6174",
+   "v-n2-6252"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1126",
+  "char": "乱",
+  "on": [
+   "ラン",
+   "ロン"
+  ],
+  "kun": [
+   "みだ(れる)",
+   "みだ(る)",
+   "みだ(す)",
+   "みだ"
+  ],
+  "hanViet": "LOẠN",
+  "strokes": 7,
+  "meaningVi": "Riot; War; Disorder; Disturb",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e71.svg",
+  "words": [
+   "v-n1-5325",
+   "v-n1-6914",
+   "v-n1-6915",
+   "v-n1-7180",
+   "v-n2-6430",
+   "v-n3-5791"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1127",
+  "char": "普",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "あまね(く)",
+   "あまねし"
+  ],
+  "hanViet": "PHỔ",
+  "strokes": 12,
+  "meaningVi": "Universal; Wide(ly); Generally; Prussia",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0666e.svg",
+  "words": [
+   "v-n1-6728",
+   "v-n2-6175",
+   "v-n3-0082"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1128",
+  "char": "測",
+  "on": [
+   "ソク"
+  ],
+  "kun": [
+   "はか(る)"
+  ],
+  "hanViet": "TRẮC",
+  "strokes": 12,
+  "meaningVi": "Fathom; Plan; Scheme; Measure",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e2c.svg",
+  "words": [
+   "v-n1-6148",
+   "v-n2-5288",
+   "v-n2-5783",
+   "v-n2-5784",
+   "v-n3-5947",
+   "v-n3-6467"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1129",
+  "char": "豊",
+  "on": [
+   "ホウ",
+   "ブ"
+  ],
+  "kun": [
+   "ゆた(か)",
+   "とよ"
+  ],
+  "hanViet": "PHONG",
+  "strokes": 13,
+  "meaningVi": "Bountiful; Excellent; Rich",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08c4a.svg",
+  "words": [
+   "v-n1-6795",
+   "v-n3-5928",
+   "v-n3-6619"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1130",
+  "char": "厚",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "あつ(い)",
+   "あか"
+  ],
+  "hanViet": "HẬU",
+  "strokes": 9,
+  "meaningVi": "Thick; Heavy; Rich; Kind",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0539a.svg",
+  "words": [
+   "v-n2-0043",
+   "v-n2-5048"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1131",
+  "char": "齢",
+  "on": [
+   "レイ"
+  ],
+  "kun": [
+   "よわい",
+   "とし"
+  ],
+  "hanViet": "LINH",
+  "strokes": 17,
+  "meaningVi": "Age",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09f62.svg",
+  "words": [
+   "v-n2-0045",
+   "v-n3-6427"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1132",
+  "char": "囲",
+  "on": [
+   "イ"
+  ],
+  "kun": [
+   "かこ(む)",
+   "かこ(う)",
+   "かこ(い)"
+  ],
+  "hanViet": "VI",
+  "strokes": 7,
+  "meaningVi": "Surround; Besiege; Store; Paling",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/056f2.svg",
+  "words": [
+   "v-n3-5073",
+   "v-n3-5487",
+   "v-n3-6514",
+   "v-n3-6602"
+  ],
+  "week": 10,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1133",
+  "char": "卒",
+  "on": [
+   "ソツ",
+   "シュツ"
+  ],
+  "kun": [
+   "そっ(する)",
+   "お(える)",
+   "お(わる)",
+   "ついに"
+  ],
+  "hanViet": "TỐT",
+  "strokes": 8,
+  "meaningVi": "Graduate; Soldier; Private; Die",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05352.svg",
+  "words": [
+   "v-n2-5789"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1134",
+  "char": "略",
+  "on": [
+   "リャク"
+  ],
+  "kun": [
+   "ほぼ",
+   "はぶ(く)",
+   "おか(す)",
+   "おさ(める)"
+  ],
+  "hanViet": "LƯỢC",
+  "strokes": 11,
+  "meaningVi": "Abbreviation; Omission; Outline; Shorten",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07565.svg",
+  "words": [
+   "v-n1-5638",
+   "v-n1-6144",
+   "v-n1-7108",
+   "v-n1-7109",
+   "v-n2-6437",
+   "v-n3-5125"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1135",
+  "char": "承",
+  "on": [
+   "ショウ",
+   "ジョウ"
+  ],
+  "kun": [
+   "うけたまわ(る)",
+   "う(ける)"
+  ],
+  "hanViet": "THỪA",
+  "strokes": 8,
+  "meaningVi": "Acquiesce; Hear; Listen To; Be Informed",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0627f.svg",
+  "words": [
+   "v-n1-6079",
+   "v-n1-7117",
+   "v-n2-0028",
+   "v-n2-5108"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1136",
+  "char": "順",
+  "on": [
+   "ジュン"
+  ],
+  "kun": [],
+  "hanViet": "THUẬN",
+  "strokes": 12,
+  "meaningVi": "Obey; Order; Turn; Right",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09806.svg",
+  "words": [
+   "v-n1-6496",
+   "v-n1-6705",
+   "v-n2-5606",
+   "v-n2-6315",
+   "v-n2-6614",
+   "v-n3-5097",
+   "v-n3-5099",
+   "v-n3-5100"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1137",
+  "char": "岩",
+  "on": [
+   "ガン"
+  ],
+  "kun": [
+   "いわ"
+  ],
+  "hanViet": "NHAM",
+  "strokes": 8,
+  "meaningVi": "Boulder; Rock; Cliff",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05ca9.svg",
+  "words": [
+   "v-n1-5735",
+   "v-n2-6403",
+   "v-n3-5338"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1138",
+  "char": "練",
+  "on": [
+   "レン"
+  ],
+  "kun": [
+   "ね(る)",
+   "ね(り)"
+  ],
+  "hanViet": "LUYỆN",
+  "strokes": 14,
+  "meaningVi": "Practice; Gloss; Train; Drill",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07df4.svg",
+  "words": [
+   "v-n1-5398",
+   "v-n1-6937",
+   "v-n3-5679"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1139",
+  "char": "軽",
+  "on": [
+   "ケイ",
+   "キョウ",
+   "キン"
+  ],
+  "kun": [
+   "かる(い)",
+   "かろ(やか)",
+   "かろ(んじる)"
+  ],
+  "hanViet": "KHINH",
+  "strokes": 12,
+  "meaningVi": "Lightly; Trifling; Unimportant",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08efd.svg",
+  "words": [
+   "v-n1-5203",
+   "v-n1-5759",
+   "v-n1-5894",
+   "v-n1-5897",
+   "v-n1-5902",
+   "v-n1-6491"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1140",
+  "char": "了",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [],
+  "hanViet": "LIỄU",
+  "strokes": 2,
+  "meaningVi": "Complete; Finish",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e86.svg",
+  "words": [
+   "v-n1-7112",
+   "v-n1-7117",
+   "v-n2-5591",
+   "v-n3-5557"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1141",
+  "char": "庁",
+  "on": [
+   "チョウ",
+   "テイ"
+  ],
+  "kun": [
+   "やくしょ"
+  ],
+  "hanViet": "SẢNH",
+  "strokes": 5,
+  "meaningVi": "Government Office",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e81.svg",
+  "words": [
+   "v-n2-5017",
+   "v-n2-5290",
+   "v-n2-5400"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1142",
+  "char": "城",
+  "on": [
+   "ジョウ",
+   "セイ"
+  ],
+  "kun": [
+   "しろ"
+  ],
+  "hanViet": "THÀNH",
+  "strokes": 9,
+  "meaningVi": "Castle",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/057ce.svg",
+  "words": [
+   "v-n1-7440",
+   "v-n3-5146"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1143",
+  "char": "患",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "わずら(う)"
+  ],
+  "hanViet": "HOẠN",
+  "strokes": 11,
+  "meaningVi": "Afflicted; Disease; Suffer From; Be Ill",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/060a3.svg",
+  "words": [
+   "v-n3-5548"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1144",
+  "char": "層",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [],
+  "hanViet": "TẦNG",
+  "strokes": 14,
+  "meaningVi": "Stratum; Social Class; Layer; Story",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c64.svg",
+  "words": [
+   "v-n1-5621",
+   "v-n2-5425",
+   "v-n2-5809",
+   "v-n3-5318"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1145",
+  "char": "版",
+  "on": [
+   "ハン"
+  ],
+  "kun": [],
+  "hanViet": "BẢN",
+  "strokes": 8,
+  "meaningVi": "Printing Block; Printing Plate; Edition; Impression",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07248.svg",
+  "words": [
+   "v-n1-6106",
+   "v-n1-7162",
+   "v-n1-7469",
+   "v-n3-5092",
+   "v-n3-6766"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1146",
+  "char": "令",
+  "on": [
+   "レイ"
+  ],
+  "kun": [],
+  "hanViet": "LỆNH",
+  "strokes": 5,
+  "meaningVi": "Orders; Ancient Laws; Command; Decree",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04ee4.svg",
+  "words": [
+   "v-n1-6115",
+   "v-n3-5870"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1147",
+  "char": "角",
+  "on": [
+   "カク"
+  ],
+  "kun": [
+   "かど",
+   "つの"
+  ],
+  "hanViet": "GIÁC",
+  "strokes": 7,
+  "meaningVi": "Angle; Corner; Square; Horn",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/089d2.svg",
+  "words": [
+   "v-n2-5231",
+   "v-n2-5515",
+   "v-n2-5527",
+   "v-n2-5740",
+   "v-n2-5884",
+   "v-n2-6247",
+   "v-n2-6286",
+   "v-n2-6417",
+   "v-n3-5022"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1148",
+  "char": "募",
+  "on": [
+   "ボ"
+  ],
+  "kun": [
+   "つの(る)"
+  ],
+  "hanViet": "MỘ",
+  "strokes": 12,
+  "meaningVi": "Recruit; Campaign; Gather (contributions); Enlist",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/052df.svg",
+  "words": [
+   "v-n1-5059",
+   "v-n1-5545",
+   "v-n1-6466",
+   "v-n1-6824",
+   "v-n2-6264"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1149",
+  "char": "裏",
+  "on": [
+   "リ"
+  ],
+  "kun": [
+   "うら"
+  ],
+  "hanViet": "LÝ",
+  "strokes": 13,
+  "meaningVi": "Back; Amidst; In; Reverse",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/088cf.svg",
+  "words": [
+   "v-n1-5504",
+   "v-n2-5116",
+   "v-n2-5117",
+   "v-n3-5364"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1150",
+  "char": "仏",
+  "on": [
+   "ブツ",
+   "フツ"
+  ],
+  "kun": [
+   "ほとけ"
+  ],
+  "hanViet": "PHẬT",
+  "strokes": 4,
+  "meaningVi": "Buddha; The Dead; France",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04ecf.svg",
+  "words": [
+   "v-n1-6718",
+   "v-n3-6632"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1151",
+  "char": "績",
+  "on": [
+   "セキ"
+  ],
+  "kun": [],
+  "hanViet": "TÍCH",
+  "strokes": 17,
+  "meaningVi": "Exploits; Achievements; Unreeling Cocoons",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07e3e.svg",
+  "words": [
+   "v-n1-5832",
+   "v-n1-6804",
+   "v-n2-5423",
+   "v-n2-5550",
+   "v-n3-5221"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1152",
+  "char": "築",
+  "on": [
+   "チク"
+  ],
+  "kun": [
+   "きず(く)"
+  ],
+  "hanViet": "TRÚC",
+  "strokes": 16,
+  "meaningVi": "Fabricate; Build; Construct",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07bc9.svg",
+  "words": [
+   "v-n1-6134",
+   "v-n3-5714",
+   "v-n3-6043"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1153",
+  "char": "貨",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "たから"
+  ],
+  "hanViet": "HÓA",
+  "strokes": 11,
+  "meaningVi": "Freight; Goods; Property",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ca8.svg",
+  "words": [
+   "v-n1-5163",
+   "v-n1-5605",
+   "v-n1-5702",
+   "v-n2-5274",
+   "v-n3-5726",
+   "v-n3-6243",
+   "v-n3-6317"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1154",
+  "char": "混",
+  "on": [
+   "コン"
+  ],
+  "kun": [
+   "ま(じる)",
+   "ま(じり)",
+   "ま(ざる)",
+   "ま(ぜる)"
+  ],
+  "hanViet": "HỖN",
+  "strokes": 11,
+  "meaningVi": "Mix; Blend; Confuse",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06df7.svg",
+  "words": [
+   "v-n1-5112",
+   "v-n1-5116",
+   "v-n1-7291",
+   "v-n2-5473",
+   "v-n3-5787",
+   "v-n3-5791",
+   "v-n3-6653",
+   "v-n3-6655",
+   "v-n3-6660"
+  ],
+  "week": 11,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1155",
+  "char": "昇",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "のぼ(る)"
+  ],
+  "hanViet": "THĂNG",
+  "strokes": 8,
+  "meaningVi": "Rise Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06607.svg",
+  "words": [
+   "v-n1-6075",
+   "v-n2-0041",
+   "v-n3-6449"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1156",
+  "char": "池",
+  "on": [
+   "チ"
+  ],
+  "kun": [
+   "いけ"
+  ],
+  "hanViet": "TRÌ",
+  "strokes": 6,
+  "meaningVi": "Pond; Cistern; Pool; Reservoir",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06c60.svg",
+  "words": [
+   "v-n2-5292",
+   "v-n2-5950"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1157",
+  "char": "血",
+  "on": [
+   "ケツ"
+  ],
+  "kun": [
+   "ち"
+  ],
+  "hanViet": "HUYẾT",
+  "strokes": 6,
+  "meaningVi": "Blood",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08840.svg",
+  "words": [
+   "v-n1-5112",
+   "v-n1-6661",
+   "v-n2-5384",
+   "v-n2-6398",
+   "v-n3-5693",
+   "v-n3-6059"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1158",
+  "char": "温",
+  "on": [
+   "オン"
+  ],
+  "kun": [
+   "あたた(か)",
+   "あたた(かい)",
+   "あたた(まる)",
+   "あたた(める)"
+  ],
+  "hanViet": "ÔN",
+  "strokes": 12,
+  "meaningVi": "Warm",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e29.svg",
+  "words": [
+   "v-n1-5345",
+   "v-n1-5602",
+   "v-n1-6819",
+   "v-n2-5191",
+   "v-n2-5192",
+   "v-n2-5193",
+   "v-n3-5257",
+   "v-n3-5259",
+   "v-n3-5261",
+   "v-n3-5436",
+   "v-n3-5437",
+   "v-n3-6127",
+   "v-n3-0221",
+   "v-n3-0222"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1159",
+  "char": "季",
+  "on": [
+   "キ"
+  ],
+  "kun": [],
+  "hanViet": "QUÝ",
+  "strokes": 8,
+  "meaningVi": "Seasons",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05b63.svg",
+  "words": [
+   "v-n3-5024",
+   "v-n3-6040",
+   "v-n3-0224"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1160",
+  "char": "星",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "ほし",
+   "ぼし"
+  ],
+  "hanViet": "TINH",
+  "strokes": 9,
+  "meaningVi": "Star; Spot; Dot; Mark",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0661f.svg",
+  "words": [
+   "v-n1-5674",
+   "v-n1-6180",
+   "v-n1-6534",
+   "v-n3-5374"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1161",
+  "char": "永",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "なが(い)"
+  ],
+  "hanViet": "VĨNH",
+  "strokes": 5,
+  "meaningVi": "Eternity; Long; Lengthy",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06c38.svg",
+  "words": [
+   "v-n3-5370",
+   "v-n3-5371"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1162",
+  "char": "著",
+  "on": [
+   "チョ",
+   "チャク"
+  ],
+  "kun": [
+   "あらわ(す)",
+   "いちじる(しい)"
+  ],
+  "hanViet": "TRỨ",
+  "strokes": 11,
+  "meaningVi": "Renowned; Publish; Write; Remarkable",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08457.svg",
+  "words": [
+   "v-n1-5447",
+   "v-n1-6413",
+   "v-n1-6430",
+   "v-n1-6433",
+   "v-n3-5278",
+   "v-n3-6238"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1163",
+  "char": "誌",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "hanViet": "CHÍ",
+  "strokes": 14,
+  "meaningVi": "Document; Records",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a8c.svg",
+  "words": [],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1164",
+  "char": "庫",
+  "on": [
+   "コ",
+   "ク"
+  ],
+  "kun": [
+   "くら"
+  ],
+  "hanViet": "KHỐ",
+  "strokes": 10,
+  "meaningVi": "Warehouse; Storehouse",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05eab.svg",
+  "words": [
+   "v-n1-5132",
+   "v-n2-5573",
+   "v-n2-5768",
+   "v-n3-5633"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1165",
+  "char": "刊",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "hanViet": "SAN",
+  "strokes": 5,
+  "meaningVi": "Publish; Carve; Engrave",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0520a.svg",
+  "words": [
+   "v-n1-6249",
+   "v-n2-6389",
+   "v-n2-6478",
+   "v-n3-6035",
+   "v-n3-6040"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1166",
+  "char": "像",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [],
+  "hanViet": "TƯỢNG",
+  "strokes": 14,
+  "meaningVi": "Statue; Picture; Image; Figure",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/050cf.svg",
+  "words": [
+   "v-n1-5001",
+   "v-n1-5520",
+   "v-n1-6718",
+   "v-n3-6720",
+   "v-n3-0174"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1167",
+  "char": "香",
+  "on": [
+   "コウ",
+   "キョウ"
+  ],
+  "kun": [
+   "か",
+   "かお(り)",
+   "かお(る)"
+  ],
+  "hanViet": "HƯƠNG",
+  "strokes": 9,
+  "meaningVi": "Incense; Smell; Perfume",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09999.svg",
+  "words": [
+   "v-n1-5040",
+   "v-n2-5422",
+   "v-n3-5461"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1168",
+  "char": "坂",
+  "on": [
+   "ハン"
+  ],
+  "kun": [
+   "さか"
+  ],
+  "hanViet": "PHẢN",
+  "strokes": 7,
+  "meaningVi": "Slope; Incline; Hill",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05742.svg",
+  "words": [],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1169",
+  "char": "底",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "そこ"
+  ],
+  "hanViet": "ĐỂ",
+  "strokes": 8,
+  "meaningVi": "Bottom; Sole; Depth; Bottom Price",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e95.svg",
+  "words": [
+   "v-n1-5115",
+   "v-n1-5244",
+   "v-n3-6103",
+   "v-n3-6301"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1170",
+  "char": "布",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "ぬの"
+  ],
+  "hanViet": "BỐ",
+  "strokes": 5,
+  "meaningVi": "Linen; Cloth; Spread; Distribute",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e03.svg",
+  "words": [
+   "v-n1-5439",
+   "v-n1-6693",
+   "v-n1-6701",
+   "v-n2-5511",
+   "v-n2-6224",
+   "v-n3-5884",
+   "v-n3-6416"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1171",
+  "char": "寺",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "てら"
+  ],
+  "hanViet": "TỰ",
+  "strokes": 6,
+  "meaningVi": "Buddhist Temple",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05bfa.svg",
+  "words": [
+   "v-n2-5523"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1172",
+  "char": "宇",
+  "on": [
+   "ウ"
+  ],
+  "kun": [],
+  "hanViet": "VŨ",
+  "strokes": 6,
+  "meaningVi": "Eaves; Roof; House; Heaven",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05b87.svg",
+  "words": [
+   "v-n3-5350"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1173",
+  "char": "巨",
+  "on": [
+   "キョ"
+  ],
+  "kun": [],
+  "hanViet": "CỰ",
+  "strokes": 5,
+  "meaningVi": "Gigantic; Big; Large; Great",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05de8.svg",
+  "words": [
+   "v-n3-5624"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1174",
+  "char": "震",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "ふる(う)",
+   "ふる(える)"
+  ],
+  "hanViet": "CHẤN",
+  "strokes": 15,
+  "meaningVi": "Quake; Shake; Tremble; Quiver",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09707.svg",
+  "words": [
+   "v-n1-7536",
+   "v-n3-6597",
+   "v-n3-0225"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1175",
+  "char": "希",
+  "on": [
+   "キ",
+   "ケ"
+  ],
+  "kun": [
+   "まれ"
+  ],
+  "hanViet": "HY",
+  "strokes": 7,
+  "meaningVi": "Hope; Beg; Request; Pray",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e0c.svg",
+  "words": [
+   "v-n3-5590"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1176",
+  "char": "触",
+  "on": [
+   "ショク"
+  ],
+  "kun": [
+   "ふ(れる)",
+   "さわ(る)",
+   "さわ"
+  ],
+  "hanViet": "XÚC",
+  "strokes": 13,
+  "meaningVi": "Contact; Touch; Feel; Hit",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/089e6.svg",
+  "words": [
+   "v-n1-5731",
+   "v-n1-6213",
+   "v-n3-6599"
+  ],
+  "week": 12,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1177",
+  "char": "依",
+  "on": [
+   "イ",
+   "エ"
+  ],
+  "kun": [
+   "よ(る)"
+  ],
+  "hanViet": "Y",
+  "strokes": 8,
+  "meaningVi": "Reliant; Depend On; Consequently; Therefore",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04f9d.svg",
+  "words": [
+   "v-n1-6049",
+   "v-n3-5336",
+   "v-n3-6008"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1178",
+  "char": "籍",
+  "on": [
+   "セキ"
+  ],
+  "kun": [],
+  "hanViet": "TỊCH",
+  "strokes": 20,
+  "meaningVi": "Enroll; Domiciliary Register; Membership",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07c4d.svg",
+  "words": [
+   "v-n1-5089",
+   "v-n2-5644",
+   "v-n3-5760"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1179",
+  "char": "枚",
+  "on": [
+   "マイ",
+   "バイ"
+  ],
+  "kun": [],
+  "hanViet": "MAI",
+  "strokes": 8,
+  "meaningVi": "Sheet Of...; Counter For Flat Thin Objects Or Sheets",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0679a.svg",
+  "words": [
+   "v-n2-6276"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1180",
+  "char": "複",
+  "on": [
+   "フク"
+  ],
+  "kun": [],
+  "hanViet": "PHỨC",
+  "strokes": 14,
+  "meaningVi": "Duplicate; Double; Compound; Multiple",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08907.svg",
+  "words": [
+   "v-n1-6423",
+   "v-n1-6694",
+   "v-n2-6179",
+   "v-n2-6180"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1181",
+  "char": "郵",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [],
+  "hanViet": "BƯU",
+  "strokes": 11,
+  "meaningVi": "Mail; Stagecoach Stop",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/090f5.svg",
+  "words": [
+   "v-n2-6390",
+   "v-n3-5922"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1182",
+  "char": "仲",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "なか"
+  ],
+  "hanViet": "TRỌNG",
+  "strokes": 6,
+  "meaningVi": "Go-between; Relationship",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04ef2.svg",
+  "words": [
+   "v-n1-5332",
+   "v-n2-6006",
+   "v-n2-6009",
+   "v-n3-6374",
+   "v-n3-6377"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1183",
+  "char": "札",
+  "on": [
+   "サツ"
+  ],
+  "kun": [
+   "ふだ"
+  ],
+  "hanViet": "TRÁT",
+  "strokes": 5,
+  "meaningVi": "Tag; Paper Money; Counter For Bonds; Placard",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0672d.svg",
+  "words": [
+   "v-n1-5343",
+   "v-n2-5199",
+   "v-n3-5822"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1184",
+  "char": "板",
+  "on": [
+   "ハン",
+   "バン"
+  ],
+  "kun": [
+   "いた"
+  ],
+  "hanViet": "BẢN",
+  "strokes": 8,
+  "meaningVi": "Plank; Board; Plate; Stage",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0677f.svg",
+  "words": [
+   "v-n2-5296",
+   "v-n3-5305",
+   "v-n3-5761"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1185",
+  "char": "骨",
+  "on": [
+   "コツ"
+  ],
+  "kun": [
+   "ほね"
+  ],
+  "hanViet": "CỐT",
+  "strokes": 10,
+  "meaningVi": "Skeleton; Bone; Remains; Frame",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09aa8.svg",
+  "words": [
+   "v-n1-6530",
+   "v-n1-7242",
+   "v-n3-5772",
+   "v-n3-6633"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1186",
+  "char": "傾",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "かたむ(く)",
+   "かたむ(ける)",
+   "かたぶ(く)",
+   "かた(げる)"
+  ],
+  "hanViet": "KHUYNH",
+  "strokes": 13,
+  "meaningVi": "Lean; Incline; Tilt; Trend",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/050be.svg",
+  "words": [
+   "v-n1-5679",
+   "v-n1-5899",
+   "v-n2-5253",
+   "v-n2-6652",
+   "v-n3-5683"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1187",
+  "char": "巻",
+  "on": [
+   "カン",
+   "ケン"
+  ],
+  "kun": [
+   "ま(く)",
+   "まき",
+   "ま(き)"
+  ],
+  "hanViet": "QUYỂN",
+  "strokes": 9,
+  "meaningVi": "Scroll; Volume; Book; Part",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05dfb.svg",
+  "words": [
+   "v-n1-5312",
+   "v-n2-6047",
+   "v-n2-6479",
+   "v-n3-6647"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1188",
+  "char": "燃",
+  "on": [
+   "ネン"
+  ],
+  "kun": [
+   "も(える)",
+   "も(やす)",
+   "も(す)"
+  ],
+  "hanViet": "NHIÊN",
+  "strokes": 16,
+  "meaningVi": "Burn; Blaze; Glow",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/071c3.svg",
+  "words": [
+   "v-n1-5403",
+   "v-n1-5405",
+   "v-n3-5885",
+   "v-n3-5900"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1189",
+  "char": "跡",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "あと"
+  ],
+  "hanViet": "TÍCH",
+  "strokes": 13,
+  "meaningVi": "Tracks; Mark; Print; Impression",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08de1.svg",
+  "words": [
+   "v-n1-6002",
+   "v-n1-6048",
+   "v-n1-6441",
+   "v-n2-5045",
+   "v-n3-5268"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1190",
+  "char": "包",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "つつ(む)",
+   "くる(む)"
+  ],
+  "hanViet": "BAO",
+  "strokes": 5,
+  "meaningVi": "Wrap; Pack Up; Cover; Conceal",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05305.svg",
+  "words": [
+   "v-n2-6253",
+   "v-n2-6255",
+   "v-n3-5773",
+   "v-n3-6265",
+   "v-n3-6618"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1191",
+  "char": "駐",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [],
+  "hanViet": "TRÚ",
+  "strokes": 15,
+  "meaningVi": "Stop-over; Reside In; Resident",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/099d0.svg",
+  "words": [
+   "v-n3-6230"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1192",
+  "char": "弱",
+  "on": [
+   "ジャク"
+  ],
+  "kun": [
+   "よわ(い)",
+   "よわ(る)",
+   "よわ(まる)",
+   "よわ(める)"
+  ],
+  "hanViet": "NHƯỢC",
+  "strokes": 10,
+  "meaningVi": "Weak; Frail",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05f31.svg",
+  "words": [
+   "v-n1-6550",
+   "v-n1-6610",
+   "v-n1-6671",
+   "v-n1-7092",
+   "v-n2-5572",
+   "v-n3-6792",
+   "v-n3-6793"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1193",
+  "char": "紹",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "hanViet": "THIỆU",
+  "strokes": 11,
+  "meaningVi": "Introduce; Inherit; Help",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07d39.svg",
+  "words": [],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1194",
+  "char": "雇",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "やと(う)"
+  ],
+  "hanViet": "CỐ",
+  "strokes": 12,
+  "meaningVi": "Employ; Hire",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/096c7.svg",
+  "words": [
+   "v-n2-0038",
+   "v-n3-5908"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1195",
+  "char": "替",
+  "on": [
+   "タイ"
+  ],
+  "kun": [
+   "か(える)",
+   "か(え)",
+   "か(わる)"
+  ],
+  "hanViet": "THẾ",
+  "strokes": 12,
+  "meaningVi": "Exchange; Spare; Substitute; Per-",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/066ff.svg",
+  "words": [
+   "v-n1-5851",
+   "v-n1-6346",
+   "v-n1-7287",
+   "v-n2-0011",
+   "v-n2-5301",
+   "v-n2-5302",
+   "v-n2-5427",
+   "v-n3-5458",
+   "v-n3-0189"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1196",
+  "char": "預",
+  "on": [
+   "ヨ"
+  ],
+  "kun": [
+   "あず(ける)",
+   "あず(かる)"
+  ],
+  "hanViet": "DỰ",
+  "strokes": 13,
+  "meaningVi": "Deposit; Custody; Leave With; Entrust To",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09810.svg",
+  "words": [
+   "v-n1-7074",
+   "v-n3-5253",
+   "v-n3-5254"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1197",
+  "char": "焼",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "や(く)",
+   "や(き)",
+   "や(ける)"
+  ],
+  "hanViet": "THIÊU",
+  "strokes": 12,
+  "meaningVi": "Bake; Burning",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0713c.svg",
+  "words": [
+   "v-n1-5403",
+   "v-n1-7045",
+   "v-n1-7224"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1198",
+  "char": "簡",
+  "on": [
+   "カン",
+   "ケン"
+  ],
+  "kun": [
+   "えら(ぶ)",
+   "ふだ"
+  ],
+  "hanViet": "GIẢN",
+  "strokes": 18,
+  "meaningVi": "Simplicity; Brevity",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07c21.svg",
+  "words": [
+   "v-n1-5715",
+   "v-n1-5718",
+   "v-n1-5737"
+  ],
+  "week": 13,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1199",
+  "char": "章",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "hanViet": "CHƯƠNG",
+  "strokes": 11,
+  "meaningVi": "Badge; Chapter; Composition; Poem",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07ae0.svg",
+  "words": [
+   "v-n3-5103"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1200",
+  "char": "臓",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [
+   "はらわた"
+  ],
+  "hanViet": "TẠNG",
+  "strokes": 19,
+  "meaningVi": "Entrails; Viscera; Bowels",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/081d3.svg",
+  "words": [
+   "v-n3-5159"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1201",
+  "char": "律",
+  "on": [
+   "リツ",
+   "リチ",
+   "レツ"
+  ],
+  "kun": [],
+  "hanViet": "LUẬT",
+  "strokes": 9,
+  "meaningVi": "Rhythm; Law; Regulation; Gauge",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05f8b.svg",
+  "words": [
+   "v-n1-5452",
+   "v-n2-5334"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1202",
+  "char": "贈",
+  "on": [
+   "ゾウ",
+   "ソウ"
+  ],
+  "kun": [
+   "おく(る)"
+  ],
+  "hanViet": "TẶNG",
+  "strokes": 18,
+  "meaningVi": "Presents; Send; Give To; Award To",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08d08.svg",
+  "words": [
+   "v-n1-5781",
+   "v-n3-5402"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1203",
+  "char": "照",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "て(る)",
+   "て(らす)",
+   "て(れる)"
+  ],
+  "hanViet": "CHIẾU",
+  "strokes": 13,
+  "meaningVi": "Illuminate; Shine; Compare; Bashful",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07167.svg",
+  "words": [
+   "v-n1-5178",
+   "v-n1-7441",
+   "v-n1-7515",
+   "v-n2-5943",
+   "v-n2-5944",
+   "v-n3-6134",
+   "v-n3-6693"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1204",
+  "char": "薄",
+  "on": [
+   "ハク"
+  ],
+  "kun": [
+   "うす(い)",
+   "うす",
+   "うす(める)",
+   "うす(まる)"
+  ],
+  "hanViet": "BẠC",
+  "strokes": 16,
+  "meaningVi": "Dilute; Thin; Weak (tea); Pampas Grass",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08584.svg",
+  "words": [
+   "v-n1-6550",
+   "v-n2-5111",
+   "v-n2-5112"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1205",
+  "char": "群",
+  "on": [
+   "グン"
+  ],
+  "kun": [
+   "む(れる)",
+   "む(れ)",
+   "むら",
+   "むら(がる)"
+  ],
+  "hanViet": "QUẦN",
+  "strokes": 13,
+  "meaningVi": "Flock; Group; Crowd; Herd",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07fa4.svg",
+  "words": [
+   "v-n1-5888",
+   "v-n1-5889",
+   "v-n1-6964",
+   "v-n2-6335",
+   "v-n3-6052"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1206",
+  "char": "秒",
+  "on": [
+   "ビョウ"
+  ],
+  "kun": [],
+  "hanViet": "MIỂU",
+  "strokes": 9,
+  "meaningVi": "Second (1/60 Minute)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/079d2.svg",
+  "words": [
+   "v-n3-6545"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1207",
+  "char": "奥",
+  "on": [
+   "オウ"
+  ],
+  "kun": [
+   "おく",
+   "おく(まる)",
+   "くま"
+  ],
+  "hanViet": "ÁO",
+  "strokes": 12,
+  "meaningVi": "Heart; Interior",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05965.svg",
+  "words": [
+   "v-n3-5401"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1208",
+  "char": "詰",
+  "on": [
+   "キツ",
+   "キチ"
+  ],
+  "kun": [
+   "つ(める)",
+   "つ(め)",
+   "づ(め)",
+   "つ(まる)"
+  ],
+  "hanViet": "CẬT",
+  "strokes": 13,
+  "meaningVi": "Packed; Close; Pressed; Reprove",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a70.svg",
+  "words": [
+   "v-n1-7298",
+   "v-n2-5291",
+   "v-n2-5906",
+   "v-n2-6170",
+   "v-n2-6316",
+   "v-n3-6274"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1209",
+  "char": "双",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "ふた",
+   "たぐい",
+   "ならぶ",
+   "ふたつ"
+  ],
+  "hanViet": "SONG",
+  "strokes": 4,
+  "meaningVi": "Pair; Set; Comparison; Counter For Pairs",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/053cc.svg",
+  "words": [
+   "v-n3-6580"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1210",
+  "char": "刺",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "さ(す)",
+   "さ(さる)",
+   "さ(し)",
+   "さし"
+  ],
+  "hanViet": "THÍCH",
+  "strokes": 8,
+  "meaningVi": "Thorn; Pierce; Stab; Prick",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0523a.svg",
+  "words": [
+   "v-n1-5961",
+   "v-n2-5503",
+   "v-n3-5029",
+   "v-n3-5815",
+   "v-n3-5816",
+   "v-n3-5866"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1211",
+  "char": "純",
+  "on": [
+   "ジュン"
+  ],
+  "kun": [],
+  "hanViet": "THUẦN",
+  "strokes": 10,
+  "meaningVi": "Genuine; Purity; Innocence; Net (profit)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07d14.svg",
+  "words": [
+   "v-n1-7460",
+   "v-n2-5607",
+   "v-n2-5608",
+   "v-n3-6198"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1212",
+  "char": "翌",
+  "on": [
+   "ヨク"
+  ],
+  "kun": [],
+  "hanViet": "DỰC",
+  "strokes": 11,
+  "meaningVi": "The Following; Next",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07fcc.svg",
+  "words": [
+   "v-n2-6711"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1213",
+  "char": "快",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "こころよ(い)"
+  ],
+  "hanViet": "KHOÁI",
+  "strokes": 7,
+  "meaningVi": "Cheerful; Pleasant; Agreeable; Comfortable",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05feb.svg",
+  "words": [
+   "v-n1-5085",
+   "v-n1-5894",
+   "v-n1-6224",
+   "v-n2-5205",
+   "v-n3-5926",
+   "v-n3-0250"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1214",
+  "char": "片",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "かた"
+  ],
+  "hanViet": "PHIẾN",
+  "strokes": 4,
+  "meaningVi": "One-sided; Leaf; Sheet; Right-side Kata Radical (no. 91)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07247.svg",
+  "words": [
+   "v-n1-7362",
+   "v-n1-7363",
+   "v-n2-5252",
+   "v-n2-5254",
+   "v-n2-6096",
+   "v-n3-5504",
+   "v-n3-6870"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1215",
+  "char": "敬",
+  "on": [
+   "ケイ",
+   "キョウ"
+  ],
+  "kun": [
+   "うやま(う)"
+  ],
+  "hanViet": "KÍNH",
+  "strokes": 12,
+  "meaningVi": "Awe; Respect; Honor; Revere",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0656c.svg",
+  "words": [
+   "v-n1-5896",
+   "v-n2-5115",
+   "v-n2-5365",
+   "v-n3-5681",
+   "v-n3-6118"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1216",
+  "char": "悩",
+  "on": [
+   "ノウ"
+  ],
+  "kun": [
+   "なや(む)",
+   "なや(ます)",
+   "なや(ましい)",
+   "なやみ"
+  ],
+  "hanViet": "NÃO",
+  "strokes": 10,
+  "meaningVi": "Trouble; Worry; In Pain; Distress",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/060a9.svg",
+  "words": [
+   "v-n1-5349",
+   "v-n1-5350",
+   "v-n1-7303",
+   "v-n3-6393"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1217",
+  "char": "泉",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "いずみ"
+  ],
+  "hanViet": "TUYỀN",
+  "strokes": 9,
+  "meaningVi": "Spring; Fountain",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cc9.svg",
+  "words": [
+   "v-n2-5192",
+   "v-n3-5303"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1218",
+  "char": "皮",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "かわ"
+  ],
+  "hanViet": "BÌ",
+  "strokes": 5,
+  "meaningVi": "Pelt; Skin; Hide; Leather",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/076ae.svg",
+  "words": [
+   "v-n2-5377",
+   "v-n2-6147",
+   "v-n2-6155",
+   "v-n3-5531"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1219",
+  "char": "漁",
+  "on": [
+   "ギョ",
+   "リョウ"
+  ],
+  "kun": [
+   "あさ(る)"
+  ],
+  "hanViet": "NGƯ",
+  "strokes": 14,
+  "meaningVi": "Fishing; Fishery",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06f01.svg",
+  "words": [
+   "v-n1-5845",
+   "v-n1-5846",
+   "v-n2-5332",
+   "v-n2-6441"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1220",
+  "char": "荒",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "あら(い)",
+   "あら",
+   "あ(れる)",
+   "あ(らす)"
+  ],
+  "hanViet": "HOANG",
+  "strokes": 9,
+  "meaningVi": "Laid Waste; Rough; Rude; Wild",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08352.svg",
+  "words": [
+   "v-n1-6019",
+   "v-n1-6022",
+   "v-n2-5061",
+   "v-n2-5067",
+   "v-n3-6066"
+  ],
+  "week": 14,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1221",
+  "char": "貯",
+  "on": [
+   "チョ"
+  ],
+  "kun": [
+   "た(める)",
+   "たくわ(える)"
+  ],
+  "hanViet": "TRỮ",
+  "strokes": 12,
+  "meaningVi": "Savings; Store; Lay In; Keep",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08caf.svg",
+  "words": [
+   "v-n1-6431",
+   "v-n2-5883",
+   "v-n3-0111"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1222",
+  "char": "硬",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "かた(い)"
+  ],
+  "hanViet": "NGẠNH",
+  "strokes": 12,
+  "meaningVi": "Stiff; Hard",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0786c.svg",
+  "words": [
+   "v-n1-5824",
+   "v-n3-5502",
+   "v-n3-5726"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1223",
+  "char": "埋",
+  "on": [
+   "マイ"
+  ],
+  "kun": [
+   "う(める)",
+   "う(まる)",
+   "う(もれる)",
+   "うず(める)"
+  ],
+  "hanViet": "MAI",
+  "strokes": 10,
+  "meaningVi": "Bury; Be Filled Up; Embedded",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/057cb.svg",
+  "words": [
+   "v-n1-6865",
+   "v-n1-7329",
+   "v-n3-5363",
+   "v-n3-6015"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1224",
+  "char": "柱",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "はしら"
+  ],
+  "hanViet": "TRỤ",
+  "strokes": 9,
+  "meaningVi": "Pillar; Post; Cylinder; Support",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/067f1.svg",
+  "words": [
+   "v-n2-5951"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1225",
+  "char": "祭",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "まつ(る)",
+   "まつ(り)",
+   "まつり"
+  ],
+  "hanViet": "TẾ",
+  "strokes": 11,
+  "meaningVi": "Ritual; Offer Prayers; Celebrate; Deify",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0796d.svg",
+  "words": [
+   "v-n1-7216",
+   "v-n2-5480",
+   "v-n2-6292",
+   "v-n3-6667"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1226",
+  "char": "袋",
+  "on": [
+   "タイ",
+   "ダイ"
+  ],
+  "kun": [
+   "ふくろ"
+  ],
+  "hanViet": "ĐẠI",
+  "strokes": 11,
+  "meaningVi": "Sack; Bag; Pouch",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0888b.svg",
+  "words": [
+   "v-n1-5584",
+   "v-n3-6181",
+   "v-n3-6569"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1227",
+  "char": "筆",
+  "on": [
+   "ヒツ"
+  ],
+  "kun": [
+   "ふで"
+  ],
+  "hanViet": "BÚT",
+  "strokes": 12,
+  "meaningVi": "Writing Brush; Writing; Painting Brush; Handwriting",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07b46.svg",
+  "words": [
+   "v-n2-5551",
+   "v-n2-5680",
+   "v-n2-6134",
+   "v-n2-6138",
+   "v-n3-6586"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1228",
+  "char": "訓",
+  "on": [
+   "クン",
+   "キン"
+  ],
+  "kun": [
+   "おし(える)",
+   "よ(む)",
+   "くん(ずる)"
+  ],
+  "hanViet": "HUẤN",
+  "strokes": 10,
+  "meaningVi": "Instruction; Japanese Character Reading; Explanation; Read",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a13.svg",
+  "words": [
+   "v-n1-5822",
+   "v-n3-5675",
+   "v-n3-5679"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1229",
+  "char": "浴",
+  "on": [
+   "ヨク"
+  ],
+  "kun": [
+   "あ(びる)",
+   "あ(びせる)"
+  ],
+  "hanViet": "DỤC",
+  "strokes": 10,
+  "meaningVi": "Bathe; Be Favored With; Bask In",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06d74.svg",
+  "words": [
+   "v-n1-5376",
+   "v-n1-7077",
+   "v-n2-5201",
+   "v-n2-6395"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1230",
+  "char": "童",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "わらべ"
+  ],
+  "hanViet": "ĐỒNG",
+  "strokes": 12,
+  "meaningVi": "Juvenile; Child",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07ae5.svg",
+  "words": [
+   "v-n2-5976",
+   "v-n3-5054",
+   "v-n3-6325"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1231",
+  "char": "宝",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "たから"
+  ],
+  "hanViet": "BẢO",
+  "strokes": 8,
+  "meaningVi": "Treasure; Wealth; Valuables",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05b9d.svg",
+  "words": [
+   "v-n1-6425",
+   "v-n3-6155",
+   "v-n3-6617"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1232",
+  "char": "封",
+  "on": [
+   "フウ",
+   "ホウ"
+  ],
+  "kun": [],
+  "hanViet": "PHONG",
+  "strokes": 9,
+  "meaningVi": "Seal; Closing",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c01.svg",
+  "words": [
+   "v-n1-5254",
+   "v-n1-6681",
+   "v-n1-6682",
+   "v-n1-7540"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1233",
+  "char": "胸",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "むね",
+   "むな"
+  ],
+  "hanViet": "HUNG",
+  "strokes": 10,
+  "meaningVi": "Bosom; Breast; Chest; Heart",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/080f8.svg",
+  "words": [
+   "v-n3-5863"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1234",
+  "char": "砂",
+  "on": [
+   "サ",
+   "シャ"
+  ],
+  "kun": [
+   "すな"
+  ],
+  "hanViet": "SA",
+  "strokes": 9,
+  "meaningVi": "Sand",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07802.svg",
+  "words": [
+   "v-n1-6617",
+   "v-n3-5827"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1235",
+  "char": "塩",
+  "on": [
+   "エン"
+  ],
+  "kun": [
+   "しお"
+  ],
+  "hanViet": "DIÊM",
+  "strokes": 13,
+  "meaningVi": "Salt",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05869.svg",
+  "words": [
+   "v-n2-5525",
+   "v-n2-5640",
+   "v-n2-6598"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1236",
+  "char": "賢",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "かしこ(い)"
+  ],
+  "hanViet": "HIỀN",
+  "strokes": 16,
+  "meaningVi": "Intelligent; Wise; Wisdom; Cleverness",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ce2.svg",
+  "words": [
+   "v-n1-5010",
+   "v-n3-5495"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1237",
+  "char": "腕",
+  "on": [
+   "ワン"
+  ],
+  "kun": [
+   "うで"
+  ],
+  "hanViet": "OẢN",
+  "strokes": 12,
+  "meaningVi": "Arm; Ability; Talent",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08155.svg",
+  "words": [
+   "v-n1-5499"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1238",
+  "char": "兆",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "きざ(す)",
+   "きざ(し)"
+  ],
+  "hanViet": "TRIỆU",
+  "strokes": 6,
+  "meaningVi": "Portent; 10**12; Trillion; Sign",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05146.svg",
+  "words": [
+   "v-n2-5018"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1239",
+  "char": "床",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "とこ",
+   "ゆか"
+  ],
+  "hanViet": "SÀNG",
+  "strokes": 7,
+  "meaningVi": "Bed; Counter For Beds; Floor; Padding",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e8a.svg",
+  "words": [
+   "v-n2-5310",
+   "v-n2-5986",
+   "v-n3-5925"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1240",
+  "char": "毛",
+  "on": [
+   "モウ"
+  ],
+  "kun": [
+   "け"
+  ],
+  "hanViet": "MAO",
+  "strokes": 4,
+  "meaningVi": "Fur; Hair; Feather; Down",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06bdb.svg",
+  "words": [
+   "v-n2-5369",
+   "v-n2-5377",
+   "v-n2-6411",
+   "v-n3-5525",
+   "v-n3-5884"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1241",
+  "char": "緑",
+  "on": [
+   "リョク",
+   "ロク"
+  ],
+  "kun": [
+   "みどり"
+  ],
+  "hanViet": "LỤC",
+  "strokes": 14,
+  "meaningVi": "Green",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07dd1.svg",
+  "words": [],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1242",
+  "char": "尊",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "たっと(い)",
+   "とうと(い)",
+   "たっと(ぶ)",
+   "とうと(ぶ)"
+  ],
+  "hanViet": "TÔN",
+  "strokes": 12,
+  "meaningVi": "Revered; Valuable; Precious; Noble",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05c0a.svg",
+  "words": [
+   "v-n1-5246",
+   "v-n1-5250",
+   "v-n1-7410",
+   "v-n3-6118",
+   "v-n3-6120"
+  ],
+  "week": 15,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1243",
+  "char": "祝",
+  "on": [
+   "シュク",
+   "シュウ"
+  ],
+  "kun": [
+   "いわ(う)"
+  ],
+  "hanViet": "CHÚC",
+  "strokes": 9,
+  "meaningVi": "Celebrate; Congratulate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0795d.svg",
+  "words": [
+   "v-n1-6649",
+   "v-n2-5595",
+   "v-n3-5339",
+   "v-n3-5340"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1244",
+  "char": "柔",
+  "on": [
+   "ジュウ",
+   "ニュウ"
+  ],
+  "kun": [
+   "やわ(らか)",
+   "やわ(らかい)",
+   "やわ",
+   "やわ(ら)"
+  ],
+  "hanViet": "NHU",
+  "strokes": 9,
+  "meaningVi": "Tender; Weakness; Gentleness; Softness",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/067d4.svg",
+  "words": [
+   "v-n1-6641"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1245",
+  "char": "殿",
+  "on": [
+   "デン",
+   "テン"
+  ],
+  "kun": [
+   "との",
+   "どの"
+  ],
+  "hanViet": "ĐIỆN",
+  "strokes": 13,
+  "meaningVi": "Mr.; Hall; Mansion; Palace",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06bbf.svg",
+  "words": [
+   "v-n1-5289",
+   "v-n1-5813",
+   "v-n1-6138",
+   "v-n1-7497",
+   "v-n2-5994"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1246",
+  "char": "濃",
+  "on": [
+   "ノウ"
+  ],
+  "kun": [
+   "こ(い)"
+  ],
+  "hanViet": "NỒNG",
+  "strokes": 16,
+  "meaningVi": "Concentrated; Thick; Dark; Undiluted",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06fc3.svg",
+  "words": [
+   "v-n2-6053",
+   "v-n3-5722"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1247",
+  "char": "液",
+  "on": [
+   "エキ"
+  ],
+  "kun": [],
+  "hanViet": "DỊCH",
+  "strokes": 11,
+  "meaningVi": "Fluid; Liquid; Juice; Sap",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06db2.svg",
+  "words": [
+   "v-n1-5522",
+   "v-n1-7061",
+   "v-n2-5131",
+   "v-n3-5693"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1248",
+  "char": "衣",
+  "on": [
+   "イ",
+   "エ"
+  ],
+  "kun": [
+   "ころも",
+   "きぬ",
+   "ぎ"
+  ],
+  "hanViet": "Y",
+  "strokes": 6,
+  "meaningVi": "Garment; Clothes; Dressing",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08863.svg",
+  "words": [
+   "v-n1-5472",
+   "v-n1-6046",
+   "v-n2-5082",
+   "v-n2-6395",
+   "v-n3-5329",
+   "v-n3-6013"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1249",
+  "char": "肩",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "かた"
+  ],
+  "hanViet": "KIÊN",
+  "strokes": 8,
+  "meaningVi": "Shoulder",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/080a9.svg",
+  "words": [
+   "v-n3-5500"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1250",
+  "char": "零",
+  "on": [
+   "レイ"
+  ],
+  "kun": [
+   "ぜろ",
+   "こぼ(す)",
+   "こぼ(れる)"
+  ],
+  "hanViet": "LINH",
+  "strokes": 13,
+  "meaningVi": "Zero; Spill; Overflow; Nothing",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/096f6.svg",
+  "words": [
+   "v-n2-6446"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1251",
+  "char": "幼",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "おさな(い)"
+  ],
+  "hanViet": "ẤU",
+  "strokes": 5,
+  "meaningVi": "Infancy; Childhood",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e7c.svg",
+  "words": [
+   "v-n2-6406",
+   "v-n2-6408",
+   "v-n2-6409",
+   "v-n3-5405"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1252",
+  "char": "荷",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "に"
+  ],
+  "hanViet": "HÀ",
+  "strokes": 10,
+  "meaningVi": "Baggage; Shoulder-pole Load; Bear (a Burden); Shoulder (a Gun)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08377.svg",
+  "words": [
+   "v-n1-5358",
+   "v-n1-5368",
+   "v-n3-0187"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1253",
+  "char": "泊",
+  "on": [
+   "ハク"
+  ],
+  "kun": [
+   "と(まる)",
+   "と(める)"
+  ],
+  "hanViet": "BẠC",
+  "strokes": 8,
+  "meaningVi": "Overnight Stay; Put Up At; Ride At Anchor",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cca.svg",
+  "words": [
+   "v-n2-6504",
+   "v-n3-6357",
+   "v-n3-0188"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1254",
+  "char": "黄",
+  "on": [
+   "コウ",
+   "オウ"
+  ],
+  "kun": [
+   "き",
+   "こ"
+  ],
+  "hanViet": "HOÀNG",
+  "strokes": 11,
+  "meaningVi": "Yellow",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09ec4.svg",
+  "words": [
+   "v-n1-5543"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1255",
+  "char": "甘",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "あま(い)",
+   "あま(える)",
+   "あま(やかす)",
+   "うま(い)"
+  ],
+  "hanViet": "CAM",
+  "strokes": 5,
+  "meaningVi": "Sweet; Coax; Pamper; Be Content",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07518.svg",
+  "words": [
+   "v-n1-6007",
+   "v-n1-7422",
+   "v-n2-5055"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1256",
+  "char": "臣",
+  "on": [
+   "シン",
+   "ジン"
+  ],
+  "kun": [],
+  "hanViet": "THẦN",
+  "strokes": 7,
+  "meaningVi": "Retainer; Subject",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/081e3.svg",
+  "words": [
+   "v-n2-5778",
+   "v-n3-6135"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1257",
+  "char": "浅",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "あさ(い)"
+  ],
+  "hanViet": "THIỂN",
+  "strokes": 9,
+  "meaningVi": "Shallow; Superficial; Frivolous; Wretched",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06d45.svg",
+  "words": [
+   "v-n1-7416"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1258",
+  "char": "掃",
+  "on": [
+   "ソウ",
+   "シュ"
+  ],
+  "kun": [
+   "は(く)"
+  ],
+  "hanViet": "TẢO",
+  "strokes": 11,
+  "meaningVi": "Sweep; Brush",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06383.svg",
+  "words": [
+   "v-n2-5727",
+   "v-n3-6468"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1259",
+  "char": "雲",
+  "on": [
+   "ウン"
+  ],
+  "kun": [
+   "くも",
+   "ぐも"
+  ],
+  "hanViet": "VÂN",
+  "strokes": 12,
+  "meaningVi": "Cloud",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/096f2.svg",
+  "words": [],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1260",
+  "char": "掘",
+  "on": [
+   "クツ"
+  ],
+  "kun": [
+   "ほ(る)"
+  ],
+  "hanViet": "QUẬT",
+  "strokes": 11,
+  "meaningVi": "Dig; Delve; Excavate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06398.svg",
+  "words": [
+   "v-n1-5126",
+   "v-n1-6575",
+   "v-n2-6269"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1261",
+  "char": "捨",
+  "on": [
+   "シャ"
+  ],
+  "kun": [
+   "す(てる)"
+  ],
+  "hanViet": "XẢ",
+  "strokes": 11,
+  "meaningVi": "Discard; Throw Away; Abandon; Resign",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06368.svg",
+  "words": [
+   "v-n2-5535"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1262",
+  "char": "軟",
+  "on": [
+   "ナン"
+  ],
+  "kun": [
+   "やわ(らか)",
+   "やわ(らかい)"
+  ],
+  "hanViet": "NHUYỄN",
+  "strokes": 11,
+  "meaningVi": "Soft",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08edf.svg",
+  "words": [
+   "v-n1-6641",
+   "v-n2-6387"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1263",
+  "char": "沈",
+  "on": [
+   "チン",
+   "ジン"
+  ],
+  "kun": [
+   "しず(む)",
+   "しず(める)"
+  ],
+  "hanViet": "TRẦM",
+  "strokes": 7,
+  "meaningVi": "Sink; Be Submerged; Subside; Be Depressed",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06c88.svg",
+  "words": [
+   "v-n1-5965",
+   "v-n1-6437",
+   "v-n1-6438",
+   "v-n1-7497",
+   "v-n3-5037"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1264",
+  "char": "凍",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "こお(る)",
+   "こご(える)",
+   "こご(る)",
+   "い(てる)"
+  ],
+  "hanViet": "ĐÔNG",
+  "strokes": 10,
+  "meaningVi": "Frozen; Congeal; Refrigerate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/051cd.svg",
+  "words": [
+   "v-n2-5450",
+   "v-n2-6447",
+   "v-n3-5752"
+  ],
+  "week": 16,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1265",
+  "char": "乳",
+  "on": [
+   "ニュウ"
+  ],
+  "kun": [
+   "ちち",
+   "ち"
+  ],
+  "hanViet": "NHŨ",
+  "strokes": 8,
+  "meaningVi": "Milk; Breasts",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e73.svg",
+  "words": [
+   "v-n1-6388"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1266",
+  "char": "恋",
+  "on": [
+   "レン"
+  ],
+  "kun": [
+   "こ(う)",
+   "こい",
+   "こい(しい)"
+  ],
+  "hanViet": "LUYẾN",
+  "strokes": 10,
+  "meaningVi": "Romance; In Love; Yearn For; Miss",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0604b.svg",
+  "words": [
+   "v-n1-5016",
+   "v-n1-7139",
+   "v-n2-5408",
+   "v-n2-5555",
+   "v-n3-5721",
+   "v-n3-5723"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1267",
+  "char": "紅",
+  "on": [
+   "コウ",
+   "ク"
+  ],
+  "kun": [
+   "べに",
+   "くれない",
+   "あか(い)"
+  ],
+  "hanViet": "HỒNG",
+  "strokes": 9,
+  "meaningVi": "Crimson; Deep Red",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07d05.svg",
+  "words": [
+   "v-n2-5355",
+   "v-n2-5441"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1268",
+  "char": "郊",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "hanViet": "GIAO",
+  "strokes": 9,
+  "meaningVi": "Outskirts; Suburbs; Rural Area",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/090ca.svg",
+  "words": [
+   "v-n1-5857"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1269",
+  "char": "腰",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "こし"
+  ],
+  "hanViet": "YÊU",
+  "strokes": 13,
+  "meaningVi": "Loins; Hips; Waist; Low Wainscoting",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08170.svg",
+  "words": [
+   "v-n2-5453",
+   "v-n2-5454",
+   "v-n2-5455",
+   "v-n3-5765"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1270",
+  "char": "炭",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "すみ"
+  ],
+  "hanViet": "THÁN",
+  "strokes": 9,
+  "meaningVi": "Charcoal; Coal",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/070ad.svg",
+  "words": [
+   "v-n1-6370",
+   "v-n2-5835",
+   "v-n3-5231"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1271",
+  "char": "踊",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "おど(る)"
+  ],
+  "hanViet": "DŨNG",
+  "strokes": 14,
+  "meaningVi": "Jump; Dance; Leap; Skip",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08e0a.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1272",
+  "char": "冊",
+  "on": [
+   "サツ",
+   "サク"
+  ],
+  "kun": [
+   "ふみ"
+  ],
+  "hanViet": "SÁCH",
+  "strokes": 5,
+  "meaningVi": "Tome; Counter For Books; Volume",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0518a.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1273",
+  "char": "勇",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "いさ(む)"
+  ],
+  "hanViet": "DŨNG",
+  "strokes": 9,
+  "meaningVi": "Courage; Cheer Up; Be In High Spirits; Bravery",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/052c7.svg",
+  "words": [
+   "v-n1-7034",
+   "v-n2-5081",
+   "v-n3-5914"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1274",
+  "char": "械",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "かせ"
+  ],
+  "hanViet": "GIỚI",
+  "strokes": 11,
+  "meaningVi": "Contraption; Fetter; Machine; Instrument",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/068b0.svg",
+  "words": [
+   "v-n3-5561",
+   "v-n3-5562"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1275",
+  "char": "菜",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "な"
+  ],
+  "hanViet": "THÁI",
+  "strokes": 11,
+  "meaningVi": "Vegetable; Side Dish; Greens",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/083dc.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1276",
+  "char": "珍",
+  "on": [
+   "チン"
+  ],
+  "kun": [
+   "めずら(しい)",
+   "たから"
+  ],
+  "hanViet": "TRÂN",
+  "strokes": 9,
+  "meaningVi": "Rare; Curious; Strange",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/073cd.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1277",
+  "char": "卵",
+  "on": [
+   "ラン"
+  ],
+  "kun": [
+   "たまご"
+  ],
+  "hanViet": "NOÃN",
+  "strokes": 7,
+  "meaningVi": "Egg; Ovum; Spawn; Roe",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05375.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1278",
+  "char": "湖",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "みずうみ"
+  ],
+  "hanViet": "HỒ",
+  "strokes": 12,
+  "meaningVi": "Lake",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e56.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1279",
+  "char": "喫",
+  "on": [
+   "キツ"
+  ],
+  "kun": [
+   "の(む)"
+  ],
+  "hanViet": "KHIẾT",
+  "strokes": 12,
+  "meaningVi": "Consume; Eat; Drink; Smoke",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/055ab.svg",
+  "words": [],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1280",
+  "char": "干",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "ほ(す)",
+   "ほ(し)",
+   "ぼ(し)",
+   "ひ(る)"
+  ],
+  "hanViet": "CAN",
+  "strokes": 3,
+  "meaningVi": "Dry; Parch; Ebb; Recede",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e72.svg",
+  "words": [
+   "v-n1-5503",
+   "v-n1-5729",
+   "v-n1-6614",
+   "v-n1-7545",
+   "v-n1-7546",
+   "v-n2-6265"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1281",
+  "char": "虫",
+  "on": [
+   "チュウ",
+   "キ"
+  ],
+  "kun": [
+   "むし"
+  ],
+  "hanViet": "TRÙNG",
+  "strokes": 6,
+  "meaningVi": "Insect; Bug; Temper",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0866b.svg",
+  "words": [
+   "v-n1-5114",
+   "v-n3-5858"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1282",
+  "char": "刷",
+  "on": [
+   "サツ"
+  ],
+  "kun": [
+   "す(る)",
+   "ず(り)",
+   "ずり",
+   "は(く)"
+  ],
+  "hanViet": "LOÁT",
+  "strokes": 8,
+  "meaningVi": "Printing; Print; Brush",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05237.svg",
+  "words": [
+   "v-n3-5203",
+   "v-n3-5343"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1283",
+  "char": "湯",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ゆ"
+  ],
+  "hanViet": "THANG",
+  "strokes": 12,
+  "meaningVi": "Hot Water; Bath; Hot Spring",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e6f.svg",
+  "words": [
+   "v-n1-5392",
+   "v-n1-6400",
+   "v-n2-6397",
+   "v-n2-6400",
+   "v-n2-6401"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1284",
+  "char": "溶",
+  "on": [
+   "ヨウ"
+  ],
+  "kun": [
+   "と(ける)",
+   "と(かす)",
+   "と(く)"
+  ],
+  "hanViet": "DUNG",
+  "strokes": 13,
+  "meaningVi": "Melt; Dissolve; Thaw",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06eb6.svg",
+  "words": [
+   "v-n1-7061",
+   "v-n2-5977",
+   "v-n2-5984",
+   "v-n2-6403",
+   "v-n3-6331",
+   "v-n3-6342"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1285",
+  "char": "鉱",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "あらがね"
+  ],
+  "hanViet": "KHOÁNG",
+  "strokes": 13,
+  "meaningVi": "Mineral; Ore",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09271.svg",
+  "words": [
+   "v-n1-5026",
+   "v-n1-5033",
+   "v-n2-5438",
+   "v-n2-5835"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1286",
+  "char": "涙",
+  "on": [
+   "ルイ",
+   "レイ"
+  ],
+  "kun": [
+   "なみだ"
+  ],
+  "hanViet": "LỆ",
+  "strokes": 10,
+  "meaningVi": "Tears; Sympathy",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06d99.svg",
+  "words": [
+   "v-n3-6392"
+  ],
+  "week": 17,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1287",
+  "char": "匹",
+  "on": [
+   "ヒツ"
+  ],
+  "kun": [
+   "ひき"
+  ],
+  "hanViet": "THẤT",
+  "strokes": 4,
+  "meaningVi": "Equal; Head; Counter For Small Animals; Roll Of Cloth",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05339.svg",
+  "words": [
+   "v-n1-7207"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1288",
+  "char": "孫",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "まご"
+  ],
+  "hanViet": "TÔN",
+  "strokes": 10,
+  "meaningVi": "Grandchild; Descendants",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05b6b.svg",
+  "words": [
+   "v-n2-5542",
+   "v-n3-6652"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1289",
+  "char": "鋭",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "するど(い)"
+  ],
+  "hanViet": "DUỆ",
+  "strokes": 15,
+  "meaningVi": "Pointed; Sharpness; Edge; Weapon",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/092ed.svg",
+  "words": [
+   "v-n3-5205"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1290",
+  "char": "枝",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "えだ"
+  ],
+  "hanViet": "CHI",
+  "strokes": 8,
+  "meaningVi": "Bough; Branch; Twig; Limb",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0679d.svg",
+  "words": [],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1291",
+  "char": "塗",
+  "on": [
+   "ト"
+  ],
+  "kun": [
+   "ぬ(る)",
+   "ぬ(り)",
+   "まみ(れる)"
+  ],
+  "hanViet": "ĐỒ",
+  "strokes": 13,
+  "meaningVi": "Paint; Plaster; Daub; Smear",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05857.svg",
+  "words": [],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1292",
+  "char": "軒",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "のき"
+  ],
+  "hanViet": "HIÊN",
+  "strokes": 10,
+  "meaningVi": "Flats; Counter For Houses; Eaves",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08ed2.svg",
+  "words": [
+   "v-n1-5414"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1293",
+  "char": "毒",
+  "on": [
+   "ドク"
+  ],
+  "kun": [],
+  "hanViet": "ĐỘC",
+  "strokes": 8,
+  "meaningVi": "Poison; Virus; Venom; Germ",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06bd2.svg",
+  "words": [
+   "v-n1-6409",
+   "v-n2-5628",
+   "v-n2-6538",
+   "v-n3-5588",
+   "v-n3-6334"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1294",
+  "char": "叫",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "さけ(ぶ)"
+  ],
+  "hanViet": "KHIẾU",
+  "strokes": 6,
+  "meaningVi": "Shout; Exclaim; Yell",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/053eb.svg",
+  "words": [
+   "v-n1-5152",
+   "v-n3-5813"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1295",
+  "char": "拝",
+  "on": [
+   "ハイ"
+  ],
+  "kun": [
+   "おが(む)",
+   "おろが(む)"
+  ],
+  "hanViet": "BÁI",
+  "strokes": 8,
+  "meaningVi": "Worship; Adore; Pray To",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/062dd.svg",
+  "words": [
+   "v-n1-5429",
+   "v-n1-5433",
+   "v-n1-6151",
+   "v-n2-5157"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1296",
+  "char": "氷",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [
+   "こおり",
+   "ひ",
+   "こお(る)"
+  ],
+  "hanViet": "BĂNG",
+  "strokes": 5,
+  "meaningVi": "Icicle; Ice; Hail; Freeze",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06c37.svg",
+  "words": [
+   "v-n3-5751"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1297",
+  "char": "乾",
+  "on": [
+   "カン",
+   "ケン"
+  ],
+  "kun": [
+   "かわ(く)",
+   "かわ(かす)",
+   "ほ(す)",
+   "ひ(る)"
+  ],
+  "hanViet": "CAN",
+  "strokes": 11,
+  "meaningVi": "Drought; Dry; Dessicate; Drink Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04e7e.svg",
+  "words": [
+   "v-n2-5292",
+   "v-n2-5295",
+   "v-n3-5535",
+   "v-n3-5555"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1298",
+  "char": "棒",
+  "on": [
+   "ボウ"
+  ],
+  "kun": [],
+  "hanViet": "BỔNG",
+  "strokes": 12,
+  "meaningVi": "Rod; Stick; Cane; Pole",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/068d2.svg",
+  "words": [
+   "v-n1-6503",
+   "v-n3-6615"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1299",
+  "char": "祈",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "いの(る)"
+  ],
+  "hanViet": "KỲ",
+  "strokes": 8,
+  "meaningVi": "Pray; Wish",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07948.svg",
+  "words": [
+   "v-n1-5465"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1300",
+  "char": "拾",
+  "on": [
+   "シュウ",
+   "ジュウ"
+  ],
+  "kun": [
+   "ひろ(う)"
+  ],
+  "hanViet": "THẬP",
+  "strokes": 9,
+  "meaningVi": "Pick Up; Gather; Find; Go On Foot",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/062fe.svg",
+  "words": [],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1301",
+  "char": "粉",
+  "on": [
+   "フン"
+  ],
+  "kun": [
+   "デシメートル",
+   "こ",
+   "こな"
+  ],
+  "hanViet": "PHẤN",
+  "strokes": 10,
+  "meaningVi": "Flour; Powder; Dust",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07c89.svg",
+  "words": [
+   "v-n1-5701",
+   "v-n1-6757",
+   "v-n1-7245",
+   "v-n3-5777"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1302",
+  "char": "糸",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "いと"
+  ],
+  "hanViet": "MỊCH",
+  "strokes": 6,
+  "meaningVi": "Thread",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07cf8.svg",
+  "words": [
+   "v-n2-5369"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1303",
+  "char": "綿",
+  "on": [
+   "メン"
+  ],
+  "kun": [
+   "わた"
+  ],
+  "hanViet": "MIÊN",
+  "strokes": 14,
+  "meaningVi": "Cotton",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07dbf.svg",
+  "words": [
+   "v-n3-5877"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1304",
+  "char": "汗",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "あせ"
+  ],
+  "hanViet": "HÃN",
+  "strokes": 6,
+  "meaningVi": "Sweat; Perspire",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06c57.svg",
+  "words": [
+   "v-n3-5255"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1305",
+  "char": "銅",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "あかがね"
+  ],
+  "hanViet": "ĐỒNG",
+  "strokes": 14,
+  "meaningVi": "Copper",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09285.svg",
+  "words": [
+   "v-n2-5959",
+   "v-n3-6317"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1306",
+  "char": "湿",
+  "on": [
+   "シツ",
+   "シュウ"
+  ],
+  "kun": [
+   "しめ(る)",
+   "しめ(す)",
+   "うるお(う)",
+   "うるお(す)"
+  ],
+  "hanViet": "THẤP",
+  "strokes": 12,
+  "meaningVi": "Damp; Wet; Moist",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06e7f.svg",
+  "words": [
+   "v-n1-7409",
+   "v-n3-5044",
+   "v-n3-5067",
+   "v-n3-0223"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1307",
+  "char": "瓶",
+  "on": [
+   "ビン"
+  ],
+  "kun": [
+   "かめ"
+  ],
+  "hanViet": "BÌNH",
+  "strokes": 11,
+  "meaningVi": "Bottle; Vial; Jar; Jug",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/074f6.svg",
+  "words": [
+   "v-n2-6170",
+   "v-n3-6555"
+  ],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1308",
+  "char": "咲",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "さ(く)",
+   "ざき"
+  ],
+  "hanViet": "TIẾU",
+  "strokes": 9,
+  "meaningVi": "Blossom; Bloom",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/054b2.svg",
+  "words": [],
+  "week": 18,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1309",
+  "char": "召",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "め(す)"
+  ],
+  "hanViet": "TRIỆU",
+  "strokes": 5,
+  "meaningVi": "Seduce; Call; Send For; Wear",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/053ec.svg",
+  "words": [
+   "v-n1-6979"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1310",
+  "char": "缶",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "かま"
+  ],
+  "hanViet": "PHẪU",
+  "strokes": 6,
+  "meaningVi": "Tin Can; Container; Jar Radical (no. 121)",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07f36.svg",
+  "words": [
+   "v-n2-5291",
+   "v-n3-5538"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1311",
+  "char": "隻",
+  "on": [
+   "セキ"
+  ],
+  "kun": [],
+  "hanViet": "CHÍCH",
+  "strokes": 10,
+  "meaningVi": "Vessels; Counter For Ships; Fish; Birds",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/096bb.svg",
+  "words": [],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1312",
+  "char": "脂",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "あぶら"
+  ],
+  "hanViet": "CHI",
+  "strokes": 10,
+  "meaningVi": "Fat; Grease; Tallow; Lard",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08102.svg",
+  "words": [
+   "v-n3-5271",
+   "v-n3-6684"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1313",
+  "char": "蒸",
+  "on": [
+   "ジョウ",
+   "セイ"
+  ],
+  "kun": [
+   "む(す)",
+   "む(れる)",
+   "む(らす)"
+  ],
+  "hanViet": "CHƯNG",
+  "strokes": 13,
+  "meaningVi": "Steam; Heat; Sultry; Foment",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/084b8.svg",
+  "words": [
+   "v-n1-7442",
+   "v-n2-5613",
+   "v-n2-5630",
+   "v-n2-5674",
+   "v-n3-5857",
+   "v-n3-5860"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1314",
+  "char": "肌",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "はだ"
+  ],
+  "hanViet": "CƠ",
+  "strokes": 6,
+  "meaningVi": "Texture; Skin; Body; Grain",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0808c.svg",
+  "words": [
+   "v-n2-6080",
+   "v-n3-6483"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1315",
+  "char": "耕",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "たがや(す)"
+  ],
+  "hanViet": "CANH",
+  "strokes": 10,
+  "meaningVi": "Till; Plow; Cultivate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08015.svg",
+  "words": [
+   "v-n1-5032",
+   "v-n1-5408",
+   "v-n2-5429",
+   "v-n2-5820"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1316",
+  "char": "鈍",
+  "on": [
+   "ドン"
+  ],
+  "kun": [
+   "にぶ(い)",
+   "にぶ(る)",
+   "にぶ",
+   "なま(る)"
+  ],
+  "hanViet": "ĐỘN",
+  "strokes": 12,
+  "meaningVi": "Dull; Slow; Foolish; Blunt",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0920d.svg",
+  "words": [
+   "v-n1-5316",
+   "v-n1-5370",
+   "v-n2-6038"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1317",
+  "char": "泥",
+  "on": [
+   "デイ",
+   "ナイ",
+   "デ"
+  ],
+  "kun": [
+   "どろ",
+   "なず(む)"
+  ],
+  "hanViet": "NÊ",
+  "strokes": 8,
+  "meaningVi": "Mud; Mire; Adhere To; Be Attached To",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06ce5.svg",
+  "words": [
+   "v-n3-6369"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1318",
+  "char": "隅",
+  "on": [
+   "グウ"
+  ],
+  "kun": [
+   "すみ"
+  ],
+  "hanViet": "NGUNG",
+  "strokes": 12,
+  "meaningVi": "Corner; Nook",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09685.svg",
+  "words": [],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1319",
+  "char": "灯",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ひ",
+   "ほ",
+   "ともしび",
+   "とも(す)"
+  ],
+  "hanViet": "ĐĂNG",
+  "strokes": 6,
+  "meaningVi": "Lamp; A Light; Light; Counter For Lights",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0706f.svg",
+  "words": [
+   "v-n2-5366",
+   "v-n2-5970",
+   "v-n2-5975",
+   "v-n3-6519"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1320",
+  "char": "辛",
+  "on": [
+   "シン"
+  ],
+  "kun": [
+   "から(い)",
+   "つら(い)",
+   "づら(い)",
+   "かのと"
+  ],
+  "hanViet": "TÂN",
+  "strokes": 7,
+  "meaningVi": "Spicy; Bitter; Hot; Acrid",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08f9b.svg",
+  "words": [
+   "v-n1-5040",
+   "v-n1-6142",
+   "v-n2-5525",
+   "v-n2-6598"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1321",
+  "char": "磨",
+  "on": [
+   "マ"
+  ],
+  "kun": [
+   "みが(く)",
+   "す(る)"
+  ],
+  "hanViet": "MA",
+  "strokes": 16,
+  "meaningVi": "Grind; Polish; Scour; Improve",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/078e8.svg",
+  "words": [
+   "v-n2-6097"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1322",
+  "char": "麦",
+  "on": [
+   "バク"
+  ],
+  "kun": [
+   "むぎ"
+  ],
+  "hanViet": "MẠCH",
+  "strokes": 7,
+  "meaningVi": "Barley; Wheat",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09ea6.svg",
+  "words": [
+   "v-n3-5781",
+   "v-n3-6111"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1323",
+  "char": "姓",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [],
+  "hanViet": "TÍNH",
+  "strokes": 8,
+  "meaningVi": "Surname",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/059d3.svg",
+  "words": [
+   "v-n3-5209",
+   "v-n3-6710"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1324",
+  "char": "筒",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "つつ"
+  ],
+  "hanViet": "ĐỒNG",
+  "strokes": 12,
+  "meaningVi": "Cylinder; Pipe; Tube; Gun Barrel",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07b52.svg",
+  "words": [
+   "v-n1-6460",
+   "v-n2-5679"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1325",
+  "char": "鼻",
+  "on": [
+   "ビ"
+  ],
+  "kun": [
+   "はな"
+  ],
+  "hanViet": "TỴ",
+  "strokes": 14,
+  "meaningVi": "Nose; Snout",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/09f3b.svg",
+  "words": [
+   "v-n1-6602"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1326",
+  "char": "粒",
+  "on": [
+   "リュウ"
+  ],
+  "kun": [
+   "つぶ"
+  ],
+  "hanViet": "LẠP",
+  "strokes": 11,
+  "meaningVi": "Grains; Drop; Counter For Tiny Particles",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07c92.svg",
+  "words": [
+   "v-n2-5902"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1327",
+  "char": "詞",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "ことば"
+  ],
+  "hanViet": "TỪ",
+  "strokes": 12,
+  "meaningVi": "Part Of Speech; Words; Poetry",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08a5e.svg",
+  "words": [
+   "v-n1-7447",
+   "v-n1-7468",
+   "v-n1-7487",
+   "v-n1-7525",
+   "v-n2-5375",
+   "v-n2-5812",
+   "v-n2-6178",
+   "v-n2-6574",
+   "v-n2-6621",
+   "v-n3-5867",
+   "v-n3-6319",
+   "v-n3-6695"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1328",
+  "char": "胃",
+  "on": [
+   "イ"
+  ],
+  "kun": [],
+  "hanViet": "VỊ",
+  "strokes": 9,
+  "meaningVi": "Stomach; Paunch; Crop; Craw",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/080c3.svg",
+  "words": [
+   "v-n3-5290"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1329",
+  "char": "畳",
+  "on": [
+   "ジョウ",
+   "チョウ"
+  ],
+  "kun": [
+   "たた(む)",
+   "たたみ",
+   "かさ(なる)"
+  ],
+  "hanViet": "ĐIỆP",
+  "strokes": 12,
+  "meaningVi": "Tatami Mat; Counter For Tatami Mats; Fold; Shut Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07573.svg",
+  "words": [
+   "v-n3-6169"
+  ],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1330",
+  "char": "机",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "つくえ"
+  ],
+  "hanViet": "KỶ",
+  "strokes": 6,
+  "meaningVi": "Desk; Table",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0673a.svg",
+  "words": [],
+  "week": 19,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1331",
+  "char": "膚",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "はだ"
+  ],
+  "hanViet": "PHU",
+  "strokes": 15,
+  "meaningVi": "Skin; Body; Grain; Texture",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0819a.svg",
+  "words": [
+   "v-n2-6155"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1332",
+  "char": "濯",
+  "on": [
+   "タク"
+  ],
+  "kun": [
+   "すす(ぐ)",
+   "ゆす(ぐ)"
+  ],
+  "hanViet": "TRẠC",
+  "strokes": 17,
+  "meaningVi": "Laundry; Wash; Pour On; Rinse",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06fef.svg",
+  "words": [
+   "v-n1-7450"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1333",
+  "char": "塔",
+  "on": [
+   "トウ"
+  ],
+  "kun": [],
+  "hanViet": "THÁP",
+  "strokes": 12,
+  "meaningVi": "Pagoda; Tower; Steeple",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05854.svg",
+  "words": [
+   "v-n3-6314"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1334",
+  "char": "沸",
+  "on": [
+   "フツ"
+  ],
+  "kun": [
+   "わ(く)",
+   "わ(かす)"
+  ],
+  "hanViet": "PHÍ",
+  "strokes": 8,
+  "meaningVi": "Seethe; Boil; Ferment; Uproar",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06cb8.svg",
+  "words": [
+   "v-n1-6720"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1335",
+  "char": "灰",
+  "on": [
+   "カイ"
+  ],
+  "kun": [
+   "はい"
+  ],
+  "hanViet": "HÔI",
+  "strokes": 6,
+  "meaningVi": "Ashes; Puckery Juice; Cremate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07070.svg",
+  "words": [
+   "v-n2-6064",
+   "v-n3-6454"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1336",
+  "char": "菓",
+  "on": [
+   "カ"
+  ],
+  "kun": [],
+  "hanViet": "QUẢ",
+  "strokes": 11,
+  "meaningVi": "Candy; Cakes; Fruit",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/083d3.svg",
+  "words": [
+   "v-n3-5493"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1337",
+  "char": "帽",
+  "on": [
+   "ボウ",
+   "モウ"
+  ],
+  "kun": [
+   "ずきん",
+   "おお(う)"
+  ],
+  "hanViet": "MẠO",
+  "strokes": 12,
+  "meaningVi": "Cap; Headgear",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/05e3d.svg",
+  "words": [],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1338",
+  "char": "枯",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "か(れる)",
+   "か(らす)"
+  ],
+  "hanViet": "KHÔ",
+  "strokes": 9,
+  "meaningVi": "Wither; Die; Dry Up; Be Seasoned",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/067af.svg",
+  "words": [
+   "v-n2-5277"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1339",
+  "char": "涼",
+  "on": [
+   "リョウ"
+  ],
+  "kun": [
+   "すず(しい)",
+   "すず(む)",
+   "すず(やか)",
+   "うす(い)"
+  ],
+  "hanViet": "LƯƠNG",
+  "strokes": 11,
+  "meaningVi": "Refreshing; Nice And Cool",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06dbc.svg",
+  "words": [
+   "v-n2-5701"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1340",
+  "char": "舟",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "ふね",
+   "ふな",
+   "ぶね"
+  ],
+  "hanViet": "CHU",
+  "strokes": 6,
+  "meaningVi": "Boat; Ship",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0821f.svg",
+  "words": [],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1341",
+  "char": "貝",
+  "on": [
+   "バイ"
+  ],
+  "kun": [
+   "かい"
+  ],
+  "hanViet": "BỐI",
+  "strokes": 7,
+  "meaningVi": "Shellfish",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/08c9d.svg",
+  "words": [
+   "v-n1-5607",
+   "v-n3-5443"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1342",
+  "char": "符",
+  "on": [
+   "フ"
+  ],
+  "kun": [],
+  "hanViet": "PHÙ",
+  "strokes": 11,
+  "meaningVi": "Token; Sign; Mark; Tally",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/07b26.svg",
+  "words": [
+   "v-n2-6185"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1343",
+  "char": "憎",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [
+   "にく(む)",
+   "にく(い)",
+   "にく(らしい)",
+   "にく(しみ)"
+  ],
+  "hanViet": "TĂNG",
+  "strokes": 14,
+  "meaningVi": "Hate; Detest",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0618e.svg",
+  "words": [
+   "v-n1-5361",
+   "v-n2-6028",
+   "v-n2-6029",
+   "v-n2-6030"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1344",
+  "char": "皿",
+  "on": [
+   "ベイ"
+  ],
+  "kun": [
+   "さら"
+  ],
+  "hanViet": "MÃNH",
+  "strokes": 5,
+  "meaningVi": "Dish; A Helping; Plate",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/076bf.svg",
+  "words": [
+   "v-n3-5008"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1345",
+  "char": "肯",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "がえんじ(る)"
+  ],
+  "hanViet": "KHẲNG",
+  "strokes": 8,
+  "meaningVi": "Agreement; Consent; Comply With",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/080af.svg",
+  "words": [
+   "v-n2-5432"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1346",
+  "char": "燥",
+  "on": [
+   "ソウ"
+  ],
+  "kun": [
+   "はしゃ(ぐ)"
+  ],
+  "hanViet": "TÁO",
+  "strokes": 17,
+  "meaningVi": "Parch; Dry Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/071e5.svg",
+  "words": [
+   "v-n3-5555"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1347",
+  "char": "畜",
+  "on": [
+   "チク"
+  ],
+  "kun": [],
+  "hanViet": "SÚC",
+  "strokes": 10,
+  "meaningVi": "Livestock; Domestic Fowl And Animals",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0755c.svg",
+  "words": [
+   "v-n1-5683",
+   "v-n1-6383",
+   "v-n1-6384",
+   "v-n2-6262"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1348",
+  "char": "挟",
+  "on": [
+   "キョウ",
+   "ショウ"
+  ],
+  "kun": [
+   "はさ(む)",
+   "はさ(まる)",
+   "わきばさ(む)",
+   "さしはさ(む)"
+  ],
+  "hanViet": "HIỆP",
+  "strokes": 9,
+  "meaningVi": "Pinch; Between",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/0631f.svg",
+  "words": [
+   "v-n2-6074",
+   "v-n2-6075"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1349",
+  "char": "曇",
+  "on": [
+   "ドン"
+  ],
+  "kun": [
+   "くも(る)"
+  ],
+  "hanViet": "ĐÀM",
+  "strokes": 16,
+  "meaningVi": "Cloudy Weather; Cloud Up",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/066c7.svg",
+  "words": [],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1350",
+  "char": "滴",
+  "on": [
+   "テキ"
+  ],
+  "kun": [
+   "しずく",
+   "したた(る)"
+  ],
+  "hanViet": "TÍCH",
+  "strokes": 14,
+  "meaningVi": "Drip; Drop",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/06ef4.svg",
+  "words": [
+   "v-n2-5678",
+   "v-n2-6501"
+  ],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "k-n2-1351",
+  "char": "伺",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "うかが(う)"
+  ],
+  "hanViet": "TỨ",
+  "strokes": 7,
+  "meaningVi": "Pay Respects; Visit; Ask; Inquire",
+  "jlpt": "N2",
+  "strokeSvg": "kanjivg/04f3a.svg",
+  "words": [],
+  "week": 20,
+  "source": "kanjidic-en",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ }
+]

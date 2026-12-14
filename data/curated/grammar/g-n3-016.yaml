@@ -1,0 +1,19 @@
+id: g-n3-016
+pattern: 〜おかげで
+level: N3
+connection:
+  - V・Aい 普通形 + おかげで
+  - Naな / Nの + おかげで
+meaningVi: Nhờ có… (kết quả tốt)
+nuance: Thể hiện lòng biết ơn. Dùng mỉa mai với kết quả xấu thì ít gặp.
+confusedWith: [g-n3-017]
+examples:
+  - ja: 先生[せんせい]のおかげで、試験[しけん]に合格[ごうかく]できました。
+    vi: Nhờ thầy mà em đã thi đỗ.
+  - ja: 薬[くすり]を飲[の]んだおかげで、熱[ねつ]が下[さ]がった。
+    vi: Nhờ uống thuốc mà hạ sốt.
+  - ja: 駅[えき]が近[ちか]いおかげで、通勤[つうきん]が楽[らく]だ。
+    vi: Nhờ gần ga nên đi làm rất nhàn.
+week: 2
+source: curated
+reviewed: false

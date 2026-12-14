@@ -1,0 +1,20 @@
+id: g-n3-036
+pattern: 〜たまま
+level: N3
+connection:
+  - Vた形 + まま
+  - Vない形 + まま
+  - Aい / Naな / Nの + まま
+meaningVi: Giữ nguyên trạng thái…, để nguyên…
+nuance: Trạng thái không thay đổi trong khi việc khác xảy ra (thường là không bình thường).
+confusedWith: [g-n3-037]
+examples:
+  - ja: 眼鏡[めがね]をかけたまま寝[ね]てしまった。
+    vi: Tôi lỡ ngủ quên mà vẫn đeo kính.
+  - ja: 靴[くつ]を履[は]いたまま部屋[へや]に入[はい]らないでください。
+    vi: Đừng đi nguyên giày vào phòng.
+  - ja: 町[まち]は昔[むかし]のままだった。
+    vi: Thị trấn vẫn y như ngày xưa.
+week: 4
+source: curated
+reviewed: false

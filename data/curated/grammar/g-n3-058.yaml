@@ -1,0 +1,21 @@
+id: g-n3-058
+pattern: 〜わけにはいかない
+level: N3
+connection:
+  - V辞書形 + わけにはいかない
+  - Vない形 + わけにはいかない
+meaningVi: Không thể… (vì lý do đạo lý/hoàn cảnh); không thể không…
+nuance: Không phải không có khả năng, mà vì trách nhiệm, lương tâm, hoàn cảnh nên không thể. 〜ないわけにはいかない = buộc phải.
+confusedWith:
+  - g-n3-026
+  - g-n3-027
+examples:
+  - ja: 明日[あした]は試験[しけん]だから、遊[あそ]びに行[い]くわけにはいかない。
+    vi: Mai thi rồi nên không thể đi chơi được.
+  - ja: 大事[だいじ]な会議[かいぎ]なので、休[やす]むわけにはいかない。
+    vi: Cuộc họp quan trọng nên không thể nghỉ.
+  - ja: 先輩[せんぱい]に誘[さそ]われたら、行[い]かないわけにはいかない。
+    vi: Được đàn anh rủ thì không thể không đi.
+week: 3
+source: curated
+reviewed: false

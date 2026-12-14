@@ -1,0 +1,19 @@
+id: g-n3-007
+pattern: 〜はずだ
+level: N3
+connection:
+  - V・Aい 普通形 + はずだ
+  - Naな / Nの + はずだ
+meaningVi: Chắc chắn là…; lẽ ra là… (suy luận có căn cứ)
+nuance: Người nói tin chắc dựa trên lý do khách quan.
+confusedWith: [g-n3-008]
+examples:
+  - ja: 彼[かれ]は東京[とうきょう]に住[す]んでいたから、この店[みせ]を知[し]っているはずだ。
+    vi: Anh ấy từng sống ở Tokyo nên chắc chắn biết quán này.
+  - ja: 荷物[にもつ]は昨日[きのう]送[おく]ったので、今日[きょう]届[とど]くはずです。
+    vi: Hàng đã gửi hôm qua nên hôm nay chắc sẽ tới.
+  - ja: あんなに練習[れんしゅう]したのだから、合格[ごうかく]するはずだ。
+    vi: Đã luyện tập nhiều như thế thì chắc chắn sẽ đỗ.
+week: 1
+source: curated
+reviewed: false

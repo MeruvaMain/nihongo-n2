@@ -1,0 +1,19 @@
+id: g-n3-019
+pattern: 〜最中に
+level: N3
+connection:
+  - Vている + 最中に
+  - Nの + 最中に
+meaningVi: Đúng lúc đang… (thì có việc khác xen vào)
+nuance: Nhấn mạnh thời điểm cao trào của hành động; vế sau thường là sự việc bất ngờ.
+confusedWith: [g-n3-018]
+examples:
+  - ja: 会議[かいぎ]の最中[さいちゅう]に、電話[でんわ]が鳴[な]った。
+    vi: Đang giữa cuộc họp thì điện thoại reo.
+  - ja: 料理[りょうり]をしている最中[さいちゅう]に、停電[ていでん]した。
+    vi: Đang nấu ăn thì mất điện.
+  - ja: 試験[しけん]の最中[さいちゅう]に、おなかが痛[いた]くなった。
+    vi: Đang làm bài thi thì bị đau bụng.
+week: 2
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-051
+pattern: 〜に比べて
+level: N3
+connection:
+  - N + に比べて・と比べて
+meaningVi: So với…
+nuance: Dùng để so sánh hai sự vật; văn viết và văn nói đều dùng.
+confusedWith:
+  - g-n3-050
+  - g-n3-015
+examples:
+  - ja: 東京[とうきょう]に比[くら]べて、大阪[おおさか]は物価[ぶっか]が安[やす]い。
+    vi: So với Tokyo thì giá cả ở Osaka rẻ hơn.
+  - ja: 去年[きょねん]に比[くら]べて、売[う]り上[あ]げが二割[にわり]増[ふ]えた。
+    vi: So với năm ngoái, doanh thu tăng 20%.
+  - ja: 兄[あに]と比[くら]べて、弟[おとうと]は背[せ]が高[たか]い。
+    vi: So với anh trai thì em trai cao hơn.
+week: 2
+source: curated
+reviewed: false

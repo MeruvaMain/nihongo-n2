@@ -1,0 +1,228 @@
+// Thư viện: danh sách từ vựng, Kanji (F-14), tra cứu (F-15).
+import { useMemo, useState } from 'react';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { DraftTag, Empty, Page, SpeakButton } from '../components';
+import { go, useApp } from '../lib/app-context';
+import { db } from '../lib/db';
+import { isMature } from '../lib/fsrs';
+import { introduce } from '../lib/progress';
+import { search } from '../lib/search';
+import { VocabBack } from './srs';
+
+export function LibraryPage() {
+  const { store } = useApp();
+  const mistakes = useLiveQuery(() => db.mistakes.count(), []);
+  const items: [string, string, string, string][] = [
+    ['語', 'Từ vựng', `${store.vocab.size} từ`, '/vocab'],
+    ['字', 'Kanji', `${store.kanji.size} chữ`, '/kanji'],
+    ['文', 'Ngữ pháp', `${store.grammar.size} mẫu`, '/grammar'],
+    ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading'],
+    ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
+    ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
+    ['試', 'Thi thử', 'đề JLPT rút gọn', '/mock']
+  ];
+  return (
+    <Page title="Học">
+      <div className="tiles">
+        {items.map(([icon, title, sub, to]) => (
+          <button key={title} className={`tile ${to ? '' : 'disabled'}`} disabled={!to} onClick={() => go(to)}>
+            <span className="tile-icon ja">{icon}</span>
+            <b>{title}</b>
+            <span className="small muted">{sub}</span>
+          </button>
+        ))}
+      </div>
+    </Page>
+  );
+}
+
+function useCardMap() {
+  return useLiveQuery(async () => {
+    const m = new Map<string, 'new' | 'learning' | 'mature'>();
+    for (const c of await db.cards.toArray()) {
+      const cur = m.get(c.itemId);
+      const s = isMature(c) ? 'mature' : 'learning';
+      if (!cur || (cur === 'mature' && s === 'learning')) m.set(c.itemId, s);
+    }
+    return m;
+  }, []);
+}
+
+const STATUS_VI = { learning: 'đang học', mature: 'đã thuộc', new: 'mới' };
+
+export function VocabList() {
+  const { store, usable } = useApp();
+  const cards = useCardMap();
+  const byWeek = useMemo(() => Object.groupBy([...store.vocab.values()], (v) => v.week), [store]);
+  return (
+    <Page title="Từ vựng" back="/library">
+      {Object.entries(byWeek).map(([w, list]) => (
+        <section key={w}>
+          <h3>Tuần {w}</h3>
+          <ul className="list">
+            {list!.map((v) => (
+              <li key={v.id} onClick={() => go(`/vocab/${v.id}`)} className={usable(v) ? '' : 'dim'}>
+                <span className="ja">{v.word}</span>
+                <span className="ja muted small">{v.reading}</span>
+                <span className="grow small">{v.meaningVi[0]}</span>
+                {cards?.get(v.id) && <span className={`tag ${cards.get(v.id)}`}>{STATUS_VI[cards.get(v.id)!]}</span>}
+                <DraftTag reviewed={v.reviewed} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {!store.vocab.size && <Empty>Chưa có dữ liệu.</Empty>}
+    </Page>
+  );
+}
+
+function AddToSrs({ kind, id }: { kind: 'vocab' | 'kanji'; id: string }) {
+  const { store, settings } = useApp();
+  const has = useLiveQuery(async () => (await db.cards.where('itemId').equals(id).count()) > 0, [id]);
+  if (has === undefined) return null;
+  return has ? (
+    <span className="tag learning">trong lịch ôn</span>
+  ) : (
+    <button className="btn small" onClick={() => void introduce(store, settings, kind, id)}>
+      + Thêm vào lịch ôn
+    </button>
+  );
+}
+
+export function VocabDetail({ id }: { id: string }) {
+  const { store } = useApp();
+  const v = store.vocab.get(id);
+  if (!v) return <Page title="Không tìm thấy" back="/vocab">—</Page>;
+  const kanji = v.kanji.map((ch) => [...store.kanji.values()].find((k) => k.char === ch)).filter(Boolean);
+  return (
+    <Page title={v.word} back="">
+      <div className="card">
+        <div className="row">
+          <span className="tag">{v.jlpt}</span>
+          <span className="tag">T{v.week}</span>
+          {v.pos.map((p) => (
+            <span key={p} className="tag">
+              {p}
+            </span>
+          ))}
+          <DraftTag reviewed={v.reviewed} />
+          <span className="grow" />
+          <AddToSrs kind="vocab" id={v.id} />
+        </div>
+        <VocabBack v={v} />
+        {v.meaningEn.length > 0 && <div className="small muted">EN: {v.meaningEn.join('; ')}</div>}
+        <div className="small muted">Nguồn: {v.source}{v.license ? ` · ${v.license}` : ''}</div>
+      </div>
+      {kanji.length > 0 && (
+        <>
+          <h3>Kanji trong từ</h3>
+          <div className="row wrap">
+            {kanji.map((k) => (
+              <a key={k!.id} className="chip big ja" href={`#/kanji/${k!.id}`}>
+                {k!.char} <small>{k!.hanViet}</small>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+    </Page>
+  );
+}
+
+export function KanjiList() {
+  const { store, usable } = useApp();
+  const cards = useCardMap();
+  return (
+    <Page title="Kanji" back="/library">
+      <div className="kanji-grid">
+        {[...store.kanji.values()].map((k) => (
+          <button key={k.id} className={`kanji-cell ${cards?.get(k.id) ?? ''} ${usable(k) ? '' : 'dim'}`} onClick={() => go(`/kanji/${k.id}`)}>
+            <span className="ja">{k.char}</span>
+            <small>{k.hanViet}</small>
+          </button>
+        ))}
+      </div>
+      {!store.kanji.size && <Empty>Chưa có dữ liệu.</Empty>}
+    </Page>
+  );
+}
+
+export function KanjiDetail({ id }: { id: string }) {
+  const { store } = useApp();
+  const [svgOk, setSvgOk] = useState(true);
+  const k = store.kanji.get(id);
+  if (!k) return <Page title="Không tìm thấy" back="/kanji">—</Page>;
+  return (
+    <Page title={`${k.char} – ${k.hanViet}`} back="">
+      <div className="card kanji-detail">
+        <div className="kanji-big ja">{k.char}</div>
+        <div className="stack grow">
+          <div className="hanviet">
+            {k.hanViet} – {k.meaningVi}
+          </div>
+          <div>
+            <b>On:</b> <span className="ja">{k.on.join('、') || '—'}</span>
+          </div>
+          <div>
+            <b>Kun:</b> <span className="ja">{k.kun.join('、') || '—'}</span>
+          </div>
+          <div>
+            {k.strokes} nét · {k.jlpt} · Tuần {k.week} <DraftTag reviewed={k.reviewed} />
+          </div>
+          <AddToSrs kind="kanji" id={k.id} />
+        </div>
+      </div>
+      <h3>Thứ tự nét</h3>
+      {svgOk ? (
+        <img className="strokes" src={`./${k.strokeSvg}`} alt={`Thứ tự nét chữ ${k.char}`} onError={() => setSvgOk(false)} />
+      ) : (
+        <p className="small muted">Chưa có hình nét. Chạy <code>npm run fetch -- --kanjivg</code> để tải từ KanjiVG (CC BY-SA 3.0).</p>
+      )}
+      <h3>Từ ghép đang học</h3>
+      <ul className="list">
+        {k.words.map((wid) => {
+          const v = store.vocab.get(wid);
+          return v ? (
+            <li key={wid} onClick={() => go(`/vocab/${wid}`)}>
+              <span className="ja">{v.word}</span>
+              <span className="ja muted">{v.reading}</span>
+              <span className="grow small">{v.meaningVi.join('; ')}</span>
+              <SpeakButton text={v.reading} />
+            </li>
+          ) : null;
+        })}
+      </ul>
+      <p className="small muted">Nguồn: {k.source} · {k.license}</p>
+    </Page>
+  );
+}
+
+export function SearchPage() {
+  const { store } = useApp();
+  const [q, setQ] = useState('');
+  const hits = useMemo(() => search(store, q), [store, q]);
+  const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp' };
+  return (
+    <Page title="Tra cứu">
+      <input
+        className="search"
+        autoFocus
+        placeholder="Kanji, kana, romaji, Hán Việt, nghĩa tiếng Việt…"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+      />
+      <p className="small muted">Ví dụ: 関係 · かんけい · kankei · quan he · liên lạc</p>
+      <ul className="list">
+        {hits.map((h) => (
+          <li key={h.kind + h.id} onClick={() => go(`/${h.kind}/${h.id}`)}>
+            <span className="tag">{KIND[h.kind]}</span>
+            <span className="ja">{h.title}</span>
+            <span className="grow small muted">{h.sub}</span>
+          </li>
+        ))}
+      </ul>
+      {q && !hits.length && <Empty>Không tìm thấy “{q}”.</Empty>}
+    </Page>
+  );
+}

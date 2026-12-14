@@ -1,0 +1,19 @@
+id: g-n3-048
+pattern: 〜ばかりでなく／〜だけでなく
+level: N3
+connection:
+  - N / 普通形（なAな・Nである）+ ばかりでなく・だけでなく
+meaningVi: Không chỉ… mà còn…
+nuance: Vế sau thường có も. ばかりでなく trang trọng hơn một chút.
+confusedWith:
+  - g-n3-047
+examples:
+  - ja: この店[みせ]は安[やす]いだけでなく、味[あじ]もいい。
+    vi: Quán này không chỉ rẻ mà còn ngon.
+  - ja: 彼[かれ]は英語[えいご]ばかりでなく、中国語[ちゅうごくご]も話[はな]せる。
+    vi: Anh ấy không chỉ nói tiếng Anh mà còn nói được tiếng Trung.
+  - ja: 運動[うんどう]は体[からだ]だけでなく、心[こころ]にもいい。
+    vi: Vận động không chỉ tốt cho cơ thể mà còn cho tinh thần.
+week: 2
+source: curated
+reviewed: false

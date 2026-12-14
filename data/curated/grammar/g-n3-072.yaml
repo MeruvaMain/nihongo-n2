@@ -1,0 +1,19 @@
+id: g-n3-072
+pattern: 〜をはじめ（として）
+level: N3
+connection:
+  - N + をはじめ（として）
+meaningVi: Tiêu biểu là…, trước hết là… và…
+nuance: Nêu ví dụ tiêu biểu nhất rồi bao quát cả nhóm.
+confusedWith:
+  - g-n3-073
+examples:
+  - ja: 社長[しゃちょう]をはじめ、社員[しゃいん]全員[ぜんいん]が会議[かいぎ]に出席[しゅっせき]した。
+    vi: Từ giám đốc đến toàn thể nhân viên đều dự họp.
+  - ja: 日本[にほん]には富士山[ふじさん]をはじめ、美[うつく]しい山[やま]がたくさんある。
+    vi: Nhật Bản có nhiều núi đẹp, tiêu biểu là núi Phú Sĩ.
+  - ja: この町[まち]は寿司[すし]をはじめとして、海[うみ]の料理[りょうり]が有名[ゆうめい]だ。
+    vi: Thị trấn này nổi tiếng với các món hải sản, trước hết là sushi.
+week: 4
+source: curated
+reviewed: false

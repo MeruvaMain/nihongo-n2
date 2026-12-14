@@ -1,0 +1,19 @@
+id: g-n3-059
+pattern: 〜ずに
+level: N3
+connection:
+  - Vない形 + ずに（する→せずに）
+meaningVi: Mà không…, không… mà…
+nuance: Cách nói trang trọng của 〜ないで.
+confusedWith:
+  - g-n3-057
+examples:
+  - ja: 朝[あさ]ご飯[はん]を食[た]べずに会社[かいしゃ]に行[い]った。
+    vi: Tôi đi làm mà không ăn sáng.
+  - ja: 辞書[じしょ]を使[つか]わずに新聞[しんぶん]を読[よ]めるようになった。
+    vi: Tôi đã đọc được báo mà không cần dùng từ điển.
+  - ja: 誰[だれ]にも相談[そうだん]せずに決[き]めてしまった。
+    vi: Tôi đã quyết định mà không bàn với ai.
+week: 3
+source: curated
+reviewed: false

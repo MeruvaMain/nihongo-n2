@@ -1,0 +1,19 @@
+id: g-n3-065
+pattern: 〜といえば／〜というと
+level: N3
+connection:
+  - N + といえば・というと
+meaningVi: Nhắc đến… thì…
+nuance: Dùng khi nêu điều đầu tiên liên tưởng tới chủ đề được nhắc.
+confusedWith:
+  - g-n3-066
+examples:
+  - ja: 日本[にほん]の花[はな]といえば、やっぱり桜[さくら]だ。
+    vi: Nhắc đến hoa Nhật Bản thì phải là hoa anh đào.
+  - ja: 京都[きょうと]というと、古[ふる]いお寺[てら]を思[おも]い出[だ]す。
+    vi: Nhắc đến Kyoto là tôi nhớ đến những ngôi chùa cổ.
+  - ja: 夏[なつ]といえば、花火大会[はなびたいかい]が楽[たの]しみだ。
+    vi: Nói đến mùa hè thì tôi mong lễ hội pháo hoa.
+week: 3
+source: curated
+reviewed: false

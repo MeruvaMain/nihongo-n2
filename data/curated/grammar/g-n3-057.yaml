@@ -1,0 +1,19 @@
+id: g-n3-057
+pattern: 〜ずに済む／〜ないで済む
+level: N3
+connection:
+  - Vない形 + ずに済む・ないで済む（する→せずに）
+meaningVi: Không cần phải… mà vẫn xong, khỏi phải…
+nuance: Diễn tả việc tránh được điều phiền phức. Nで済む = chỉ cần… là xong.
+confusedWith:
+  - g-n3-059
+examples:
+  - ja: 友達[ともだち]が車[くるま]で送[おく]ってくれたので、タクシーに乗[の]らずに済[す]んだ。
+    vi: Bạn chở bằng ô tô nên tôi khỏi phải đi taxi.
+  - ja: 早[はや]く治[なお]ったので、入院[にゅういん]しないで済[す]んだ。
+    vi: Khỏi bệnh sớm nên không phải nhập viện.
+  - ja: 電話[でんわ]で済[す]むなら、会[あ]いに行[い]かなくてもいい。
+    vi: Nếu chỉ cần gọi điện là xong thì không cần đến gặp.
+week: 3
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-088
+pattern: 〜た結果
+level: N3
+connection:
+  - Vた + 結果
+  - Nの + 結果
+meaningVi: Kết quả của việc… là…
+nuance: Văn viết, trang trọng; nêu kết quả sau một quá trình.
+confusedWith:
+  - g-n3-016
+examples:
+  - ja: 話[はな]し合[あ]った結果[けっか]、計画[けいかく]を中止[ちゅうし]することになった。
+    vi: Sau khi thảo luận, kế hoạch bị hủy.
+  - ja: 毎日[まいにち]練習[れんしゅう]した結果[けっか]、試合[しあい]に勝[か]てた。
+    vi: Nhờ ngày nào cũng luyện tập nên đã thắng trận.
+  - ja: 調査[ちょうさ]の結果[けっか]、原因[げんいん]がわかった。
+    vi: Kết quả điều tra đã tìm ra nguyên nhân.
+week: 5
+source: curated
+reviewed: false

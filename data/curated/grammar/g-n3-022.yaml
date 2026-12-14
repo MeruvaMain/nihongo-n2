@@ -1,0 +1,19 @@
+id: g-n3-022
+pattern: 〜かわりに
+level: N3
+connection:
+  - V普通形 + かわりに
+  - Nの + かわりに
+meaningVi: Thay cho…; đổi lại…
+nuance: Thay thế người/vật, hoặc bù trừ (bỏ cái này để được cái kia).
+confusedWith: [g-n3-015]
+examples:
+  - ja: 部長[ぶちょう]のかわりに、私[わたし]が会議[かいぎ]に出[で]た。
+    vi: Tôi dự họp thay trưởng phòng.
+  - ja: 料理[りょうり]を作[つく]ってもらうかわりに、皿洗[さらあら]いをする。
+    vi: Đổi lại việc được nấu cho ăn, tôi rửa bát.
+  - ja: この部屋[へや]は狭[せま]いかわりに、家賃[やちん]が安[やす]い。
+    vi: Căn phòng này hẹp nhưng bù lại tiền thuê rẻ.
+week: 2
+source: curated
+reviewed: false

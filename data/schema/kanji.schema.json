@@ -1,0 +1,23 @@
+{
+  "$id": "kanji.schema.json",
+  "title": "Kanji",
+  "type": "object",
+  "required": ["id", "char", "on", "kun", "hanViet", "strokes", "meaningVi", "jlpt", "strokeSvg", "words", "week", "source", "reviewed"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^k-n[1-5]-\\d{3,4}$" },
+    "char": { "type": "string", "minLength": 1, "maxLength": 1 },
+    "on": { "type": "array", "items": { "type": "string" } },
+    "kun": { "type": "array", "items": { "type": "string" } },
+    "hanViet": { "type": "string", "minLength": 1 },
+    "strokes": { "type": "integer", "minimum": 1, "maximum": 30 },
+    "meaningVi": { "type": "string", "minLength": 1 },
+    "jlpt": { "$ref": "common.schema.json#/$defs/level" },
+    "strokeSvg": { "type": "string" },
+    "words": { "type": "array", "items": { "type": "string" } },
+    "week": { "$ref": "common.schema.json#/$defs/week" },
+    "source": { "type": "string", "minLength": 1 },
+    "license": { "type": "string" },
+    "reviewed": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

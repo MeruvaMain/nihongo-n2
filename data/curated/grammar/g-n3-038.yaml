@@ -1,0 +1,18 @@
+id: g-n3-038
+pattern: 〜ように言う
+level: N3
+connection:
+  - V辞書形 / Vない + ように言う（頼む・注意する）
+meaningVi: Bảo/nhờ/nhắc (ai đó) hãy…
+nuance: Tường thuật gián tiếp một mệnh lệnh, lời nhờ. Khác ように (mục đích).
+confusedWith: [g-n3-010]
+examples:
+  - ja: 医者[いしゃ]にお酒[さけ]を飲[の]まないように言[い]われた。
+    vi: Tôi bị bác sĩ dặn không được uống rượu.
+  - ja: 部下[ぶか]に資料[しりょう]を準備[じゅんび]するように頼[たの]んだ。
+    vi: Tôi nhờ cấp dưới chuẩn bị tài liệu.
+  - ja: 母[はは]に早[はや]く帰[かえ]るように言[い]われている。
+    vi: Mẹ bảo tôi phải về sớm.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,18 @@
+id: g-n3-026
+pattern: 〜わけではない
+level: N3
+connection:
+  - 普通形（Naな / Nの・である）+ わけではない
+meaningVi: Không hẳn là…, không có nghĩa là…
+nuance: Phủ định một phần. Khác わけがない (phủ định hoàn toàn).
+confusedWith: [g-n3-027]
+examples:
+  - ja: 肉[にく]が嫌[きら]いなわけではないが、あまり食[た]べない。
+    vi: Không hẳn là ghét thịt, nhưng tôi ít ăn.
+  - ja: 高[たか]い物[もの]がいつもいいわけではない。
+    vi: Đồ đắt không phải lúc nào cũng tốt.
+  - ja: 毎日[まいにち]忙[いそが]しいわけではない。
+    vi: Không phải ngày nào cũng bận.
+week: 3
+source: curated
+reviewed: false

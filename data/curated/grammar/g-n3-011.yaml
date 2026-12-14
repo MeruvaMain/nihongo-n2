@@ -1,0 +1,20 @@
+id: g-n3-011
+pattern: 〜らしい
+level: N3
+connection:
+  - V・Aい 普通形 + らしい
+  - Na / N（bỏ だ）+ らしい
+  - N + らしい（đúng chất N）
+meaningVi: Nghe nói…; có vẻ… (dựa trên thông tin bên ngoài); đúng chất…
+nuance: Thông tin gián tiếp, khách quan hơn みたい.
+confusedWith: [g-n3-012]
+examples:
+  - ja: 天気予報[てんきよほう]によると、明日[あした]は雪[ゆき]らしい。
+    vi: Theo dự báo thời tiết, ngày mai hình như có tuyết.
+  - ja: あの店[みせ]は来月[らいげつ]閉店[へいてん]するらしい。
+    vi: Nghe nói quán đó tháng sau sẽ đóng cửa.
+  - ja: 今日[きょう]は春[はる]らしい暖[あたた]かい日[ひ]だ。
+    vi: Hôm nay là một ngày ấm áp đúng chất mùa xuân.
+week: 1
+source: curated
+reviewed: false

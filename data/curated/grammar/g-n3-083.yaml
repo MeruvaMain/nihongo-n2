@@ -1,0 +1,20 @@
+id: g-n3-083
+pattern: 〜てはじめて
+level: N3
+connection:
+  - Vて + はじめて
+meaningVi: Phải đến khi… mới (nhận ra)…
+nuance: Sau một trải nghiệm mới hiểu/nhận ra điều gì.
+confusedWith:
+  - g-n3-081
+  - g-n3-082
+examples:
+  - ja: 病気[びょうき]になってはじめて、健康[けんこう]の大切[たいせつ]さがわかった。
+    vi: Đến khi bị ốm tôi mới hiểu sức khỏe quan trọng thế nào.
+  - ja: 一人暮[ひとりぐ]らしをしてはじめて、親[おや]のありがたさを知[し]った。
+    vi: Phải sống một mình tôi mới biết ơn bố mẹ.
+  - ja: 自分[じぶん]で教[おし]えてみてはじめて、教[おし]える難[むずか]しさに気[き]づいた。
+    vi: Phải tự đi dạy tôi mới nhận ra việc dạy khó thế nào.
+week: 4
+source: curated
+reviewed: false

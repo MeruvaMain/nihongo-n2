@@ -1,0 +1,20 @@
+id: g-n3-107
+pattern: 〜ことだ（忠告）
+level: N3
+connection:
+  - V辞書形 / Vない形 + ことだ
+meaningVi: Nên…, tốt nhất là…
+nuance: Lời khuyên từ người trên hoặc dựa trên kinh nghiệm; không dùng với người bề trên.
+confusedWith:
+  - g-n3-056
+  - g-n3-077
+examples:
+  - ja: 上手[じょうず]になりたければ、毎日[まいにち]練習[れんしゅう]することだ。
+    vi: Muốn giỏi thì nên luyện tập mỗi ngày.
+  - ja: 風邪[かぜ]のときは、無理[むり]をしないことだ。
+    vi: Khi bị cảm thì tốt nhất đừng cố quá.
+  - ja: わからないことは、すぐに聞[き]くことだ。
+    vi: Có gì không hiểu thì nên hỏi ngay.
+week: 6
+source: curated
+reviewed: false

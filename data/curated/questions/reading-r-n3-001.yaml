@@ -1,0 +1,33 @@
+- id: q-r-n3-001-1
+  skill: reading
+  format: reading-medium
+  refId: r-n3-001
+  stem: 筆者[ひっしゃ]は、なぜ朝[あさ]起[お]きるのがつらくなったのか。
+  options: [仕事が忙しくなったから, 寝る前に長い時間動画を見ていたから, 部屋が暗かったから, 単語を覚えすぎたから]
+  answer: 1
+  explanationVi: Đoạn 1 nói người viết xem video trước khi ngủ, thường hơn 1 tiếng, "そのため" nên buổi sáng dậy khó.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-r-n3-001-2
+  skill: reading
+  format: reading-medium
+  refId: r-n3-001
+  stem: 筆者[ひっしゃ]が決[き]めたことに合[あ]わないものはどれか。
+  options: [夜十時以降はスマホを別の部屋に置く, 動画を見た時間を毎日記録する, 見たくなったら単語を覚える, 週末は動画を見ない]
+  answer: 3
+  explanationVi: Đoạn 2 liệt kê 3 việc; không có việc "cuối tuần không xem video".
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-r-n3-001-3
+  skill: reading
+  format: reading-medium
+  refId: r-n3-001
+  stem: 筆者[ひっしゃ]が続[つづ]けられた理由[りゆう]として、最[もっと]も合[あ]うものはどれか。
+  options: [友達に見てもらったから, 記録を見ると自分の変化がわかるから, 動画がつまらなくなったから, 仕事が休みだったから]
+  answer: 1
+  explanationVi: Câu cuối "記録を見ると、自分の変化がよくわかる。それが続ける力になっている" – nhìn ghi chép thấy được sự thay đổi của mình.
+  week: 1
+  source: curated
+  reviewed: false

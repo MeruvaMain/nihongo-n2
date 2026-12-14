@@ -1,0 +1,1715 @@
+id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed,source
+v-n2-5001,園,えん,n-suf,,~ garden (especially man made),VIÊN,,,,5,false,tanos
+v-n2-5002,科,か,n;n-suf,,family; group; course,KHOA,,,,5,false,tanos
+v-n2-5003,画,が,n,,picture; painting,HỌA,,,,5,false,tanos
+v-n2-5004,感,かん,n;n-suf,,feeling; sense; impression,CẢM,,,,5,false,tanos
+v-n2-5005,機,き,n,,machine,CƠ,,,,5,false,tanos
+v-n2-5006,行,ぎょう,n,,line; row,HÀNH,,,,5,false,tanos
+v-n2-5007,業,ぎょう,n;n-suf,,type of business,NGHIỆP,,,,5,false,tanos
+v-n2-5008,系,けい,n;n-suf,,~ system; ~ lineage; ~ group,HỆ,,,,5,false,tanos
+v-n2-5009,号,ごう,n;n-suf,,counter for magazine; the name of ship,HIỆU,,,,5,false,tanos
+v-n2-5010,毎,ごと,n;n-suf;adv,,every ~; each ~,MỖI,,,,5,false,tanos
+v-n2-5011,史,し,n-suf;n,,history of ~,SỬ,,,,5,false,tanos
+v-n2-5012,室,しつ,n;n-suf,,counter for room,THẤT,,,,5,false,tanos
+v-n2-5013,集,しゅう,n-suf,,collection of ~,TẬP,,,,5,false,tanos
+v-n2-5014,商,しょう,n,,merchant; business,THƯƠNG,,,,5,false,tanos
+v-n2-5015,だらけ,だらけ,n-suf,,be full of ~; be filled with ~,,,,,5,false,tanos
+v-n2-5016,着,ちゃく,n-suf,,counter for clothes; finishing place,TRƯỚC,,,,5,false,tanos
+v-n2-5017,庁,ちょう,n;n-suf,,office; agency,SẢNH,,,,5,false,tanos
+v-n2-5018,兆,ちょう,num,,trillion,TRIỆU,,,,5,false,tanos
+v-n2-5019,長,ちょう,n,,leader; head,TRƯỜNG,,,,5,false,tanos
+v-n2-5020,丁目,ちょうめ,suf,,~ district (of a town; city; block),ĐINH MỤC,,,,5,false,tanos
+v-n2-5021,通,つう,n;n-suf;adj-na,,counter for letters,THÔNG,,,,5,false,tanos
+v-n2-5022,付,つき,n;n-suf,,with ~,PHÓ,,,,5,false,tanos
+v-n2-5023,年生,ねんせい,suf,,counter for school year,NIÊN SINH,,,,5,false,tanos
+v-n2-5024,発,はつ,n-suf,,counter for bullets,PHÁT,,,,5,false,tanos
+v-n2-5025,番目,ばんめ,ctr,,~th,PHIÊN MỤC,,,,5,false,tanos
+v-n2-5026,費,ひ,n-suf,,cost of ~,PHÍ,,,,5,false,tanos
+v-n2-5027,部,ぶ,n;n-suf,,~ part,BỘ,,,,5,false,tanos
+v-n2-5028,弁,べん,n,,speech; dialect,BIỆN,,,,5,false,tanos
+v-n2-5029,歩,ほ,n,,step; pace,BỘ,,,,5,false,tanos
+v-n2-5030,ぽい,ぽい,suf;adj-i,,~ish,,,,,5,false,tanos
+v-n2-5031,みたい,みたい,suf;adj-na,,looks like ~,,,,,5,false,tanos
+v-n2-5032,向け,むけ,n-suf,,for ~,HƯỚNG,,,,5,false,tanos
+v-n2-5033,問,もん,suf;ctr,,counter for questions,VẤN,,,,5,false,tanos
+v-n2-5034,流,りゅう,suf,,fashion; manner; way,LƯU,,,,5,false,tanos
+v-n2-5035,料,りょう,n-suf;n,,fare; charge,LIỆU,,,,5,false,tanos
+v-n2-5036,アイデア,アイデア,n,,idea,,,,,5,false,tanos
+v-n2-5037,扇ぐ,あおぐ,v5g;vt,,to fan; to flap,PHIẾN,,,,5,false,tanos
+v-n2-5038,青白い,あおじろい,adj-i,,pale,THANH BẠCH,,,,5,false,tanos
+v-n2-5039,呆れる,あきれる,v1;vi,,to be shocked; to be appalled,NGỐC,,,,5,false,tanos
+v-n2-5040,アクセント,アクセント,n,,accent,,,,,5,false,tanos
+v-n2-5041,明くる,あくる,adj-pn,,next; following,MINH,,,,5,false,tanos
+v-n2-5042,明け方,あけがた,n;adv,,dawn,MINH PHƯƠNG,,,,5,false,tanos
+v-n2-5043,憧れる,あこがれる,v1;vi,,to long for; to yearn after,SUNG,,,,5,false,tanos
+v-n2-5044,朝寝坊,あさねぼう,n;vs;vi,,oversleeping; late riser,TRIÊU TẨM PHƯỜNG,,,,5,false,tanos
+v-n2-5045,足跡,あしあと,n,,footprint,TÚC TÍCH,,,,5,false,tanos
+v-n2-5046,足元,あしもと,n;adj-no,,at one's feet,TÚC NGUYÊN,,,,5,false,tanos
+v-n2-5047,味わう,あじわう,v5u;vt,,to taste; to savor,VỊ,,,,5,false,tanos
+v-n2-5048,厚かましい,あつかましい,adj-i,,impudent; shameless; ,HẬU,,,,5,false,tanos
+v-n2-5049,圧縮,あっしゅく,n;vs;vt,,compression; condensation; pressure,ÁP SÚC,,,,5,false,tanos
+v-n2-5050,宛名,あてな,n,,address; direction,UYỂN DANH,,,,5,false,tanos
+v-n2-5051,当てはまる,あてはまる,v5r;vi,,to be applicable; to come under (a category),ĐƯƠNG,,,,5,false,tanos
+v-n2-5052,当てはめる,あてはめる,v1;vt,,to apply; to adapt,ĐƯƠNG,,,,5,false,tanos
+v-n2-5053,暴れる,あばれる,v1;vi,,to act violently; to rage,BẠO,,,,5,false,tanos
+v-n2-5054,雨戸,あまど,n,,sliding storm door,VŨ HỘ,,,,5,false,tanos
+v-n2-5055,甘やかす,あまやかす,v5s;vt,,to pamper; to spoil,CAM,,,,5,false,tanos
+v-n2-5056,余る,あまる,v5r;vi,,to be left over; to be in excess,DƯ,,,,5,false,tanos
+v-n2-5057,編み物,あみもの,n;adj-no,,knitting,BIÊN VẬT,,,,5,false,tanos
+v-n2-5058,編む,あむ,v5m;vt,,to knit,BIÊN,,,,5,false,tanos
+v-n2-5059,危うい,あやうい,adj-i,,dangerous; critical,NGUY,,,,5,false,tanos
+v-n2-5060,怪しい,あやしい,adj-i,,suspicious; dubious; doubtful,QUÁI,,,,5,false,tanos
+v-n2-5061,荒い,あらい,adj-i,,rough; rude; wild,HOANG,,,,5,false,tanos
+v-n2-5062,粗い,あらい,adj-i,,coarse; rough,THÔ,,,,5,false,tanos
+v-n2-5063,粗筋,あらすじ,n,,outline; synopsis,THÔ CÂN,,,,5,false,tanos
+v-n2-5064,改めて,あらためて,adv,,another time; again,CẢI,,,,5,false,tanos
+v-n2-5065,改める,あらためる,v1;vt,,to change; to reform; to revise,CẢI,,,,5,false,tanos
+v-n2-5066,有難い,ありがたい,adj-i,,grateful; thankful; appreciated,HỮU NAN,,,,5,false,tanos
+v-n2-5067,荒れる,あれる,v1;vi,,to be stormy; to be rough; to be ruined,HOANG,,,,5,false,tanos
+v-n2-5068,慌ただしい,あわただしい,adj-i,,busy; hurried,HOẢNG,,,,5,false,tanos
+v-n2-5069,安易,あんい,adj-na;n,,easy-going,AN DỊCH,,,,5,false,tanos
+v-n2-5070,アンテナ,アンテナ,n,,antenna,,,,,5,false,tanos
+v-n2-5071,言い出す,いいだす,v5s;vt,,to start talking; to suggest,NGÔN XUẤT,,,,5,false,tanos
+v-n2-5072,意義,いぎ,n,,meaning; significance,Ý NGHĨA,,,,5,false,tanos
+v-n2-5073,生き生き,いきいき,adv;adv-to;vs,,vividly; lively,SINH SINH,,,,5,false,tanos
+v-n2-5074,幾,いく,pref,,several ~,KỶ,,,,5,false,tanos
+v-n2-5075,育児,いくじ,n;vs;vi,,childcare; nursing,DỤC NHI,,,,5,false,tanos
+v-n2-5076,幾分,いくぶん,adv;n,,somewhat,KỶ PHÂN,,,,5,false,tanos
+v-n2-5077,生け花,いけばな,n,,flower arrangement,SINH HOA,,,,5,false,tanos
+v-n2-5078,以後,いご,n;adv,,after this; from now on; hereafter,DĨ HẬU,,,,5,false,tanos
+v-n2-5079,イコール,イコール,adj-na,,equal,,,,,5,false,tanos
+v-n2-5080,以降,いこう,n;adv,,on and after; hereafter,DĨ GIÁNG,,,,5,false,tanos
+v-n2-5081,勇ましい,いさましい,adj-i,,brave; valiant,DŨNG,,,,5,false,tanos
+v-n2-5082,衣食住,いしょくじゅう,n,,food; clothing and shelter,Y THỰC TRÚ,,,,5,false,tanos
+v-n2-5083,一応,いちおう,n;adj-no;adv,,tentatively; for the time being,NHẤT ỨNG,,,,6,false,tanos
+v-n2-5084,一流,いちりゅう,adj-no;n,,first class; leading,NHẤT LƯU,,,,6,false,tanos
+v-n2-5085,一昨年,いっさくねん,n;adv,,year before last,NHẤT TẠC NIÊN,,,,6,false,tanos
+v-n2-5086,一斉,いっせい,adv;n,,simultaneous; all at once,NHẤT TỀ,,,,6,false,tanos
+v-n2-5087,一旦,いったん,adv,,once; for a moment,NHẤT ĐÁN,,,,6,false,tanos
+v-n2-5088,一定,いってい,vs;vt;vi,,fixed; settled; regular,NHẤT ĐỊNH,,,,6,false,tanos
+v-n2-5089,行ってらっしゃい,いってらっしゃい,int,,have a nice day; see you,HÀNH,,,,6,false,tanos
+v-n2-5090,移転,いてん,n;vs;vt,,moving; transfer,DI CHUYỂN,,,,6,false,tanos
+v-n2-5091,井戸,いど,n,,water well,TỈNH HỘ,,,,6,false,tanos
+v-n2-5092,緯度,いど,n,,latitude (navigation),VĨ ĐỘ,,,,6,false,tanos
+v-n2-5093,威張る,いばる,v5r;vi,,to be proud; to swagger,UY TRƯƠNG,,,,6,false,tanos
+v-n2-5094,嫌がる,いやがる,v5r;vt,,reluctant; to dislike,HIỀM,,,,6,false,tanos
+v-n2-5095,煎る,いる,v5r;vt,,to roast,TIỄN,,,,6,false,tanos
+v-n2-5096,炒る,いる,v5r;vt,,to parch; to roast,SAO,,,,6,false,tanos
+v-n2-5097,入れ物,いれもの,n,,container; case,NHẬP VẬT,,,,6,false,tanos
+v-n2-5098,インキ,インキ,n,,ink,,,,,6,false,tanos
+v-n2-5099,引力,いんりょく,n,,gravity,DẪN LỰC,,,,6,false,tanos
+v-n2-5100,ウーマン,ウーマン,n,,woman,,,,,6,false,tanos
+v-n2-5101,ウール,ウール,n,,wool,,,,,6,false,tanos
+v-n2-5102,ウエートレス,ウエートレス,n,,waitress,,,,,6,false,tanos
+v-n2-5103,植木,うえき,n,,garden shrubs; trees; potted plant,THỰC MỘC,,,,6,false,tanos
+v-n2-5104,飢える,うえる,v1;vi,,to starve,CƠ,,,,6,false,tanos
+v-n2-5105,浮ぶ,うかぶ,v5b;vi,,to float; to rise to surface; to come to mind,PHÙ,,,,6,false,tanos
+v-n2-5106,浮かべる,うかべる,v1;vt,,to float; to express,PHÙ,,,,6,false,tanos
+v-n2-5107,浮く,うく,v5k;vi,,to float,PHÙ,,,,6,false,tanos
+v-n2-5108,承る,うけたまわる,v5r;vt,,(humble) to hear; to be told; to know,THỪA,,,,6,false,tanos
+v-n2-5109,受取,うけとり,n,,receipt,THỤ THỦ,,,,6,false,tanos
+v-n2-5110,受け持つ,うけもつ,v5t;vt,,to take (be in) charge of,THỤ TRÌ,,,,6,false,tanos
+v-n2-5111,薄暗い,うすぐらい,adj-i,,dim; gloomy,BẠC ÁM,,,,6,false,tanos
+v-n2-5112,薄める,うすめる,v1;vt,,to dilute; to water down,BẠC,,,,6,false,tanos
+v-n2-5113,打合せ,うちあわせ,n;vs;vt,,business meeting; previous arrangement,ĐẢ HỢP,,,,6,false,tanos
+v-n2-5114,打ち消す,うちけす,v5s;vt,,to deny; to negate,ĐẢ TIÊU,,,,6,false,tanos
+v-n2-5115,敬う,うやまう,v5u;vt,,to show respect; to honor,KÍNH,,,,6,false,tanos
+v-n2-5116,裏返す,うらがえす,v5s;vt,,to turn inside out; to turn (something) over,LÝ PHẢN,,,,6,false,tanos
+v-n2-5117,裏口,うらぐち,n,,backdoor; rear entrance,LÝ KHẨU,,,,6,false,tanos
+v-n2-5118,占う,うらなう,v5u;vt,,to predict; to divine,CHIẾM,,,,6,false,tanos
+v-n2-5119,恨み,うらみ,n,,resentment,HẬN,,,,6,false,tanos
+v-n2-5120,恨む,うらむ,v5m;vt,,to curse; to feel bitter,HẬN,,,,6,false,tanos
+v-n2-5121,売り上げ,うりあげ,n,,amount sold; sales; proceeds; takings; turnover,MẠI THƯỢNG,,,,6,false,tanos
+v-n2-5122,売り切れ,うりきれ,adj-no;n,,sold-out,MẠI THIẾT,,,,6,false,tanos
+v-n2-5123,売り切れる,うりきれる,v1;vi,,to be sold out,MẠI THIẾT,,,,6,false,tanos
+v-n2-5124,売行き,うれゆき,n,,sales,MẠI HÀNH,,,,6,false,tanos
+v-n2-5125,売れ行き,うれゆき,n,,sales; demand,MẠI HÀNH,,,,6,false,tanos
+v-n2-5126,うろうろ,うろうろ,adv;adv-to,,loitering; aimless wandering,,,,,6,false,tanos
+v-n2-5127,運河,うんが,n,,canal; waterway,VẬN HÀ,,,,6,false,tanos
+v-n2-5128,英文,えいぶん,n,,sentence in English,ANH VĂN,,,,6,false,tanos
+v-n2-5129,英和,えいわ,n,,English-Japanese (e.g.; dictionary),ANH HÒA,,,,6,false,tanos
+v-n2-5130,ええと,ええと,int,,let me see; well; er...,,,,,6,false,tanos
+v-n2-5131,液体,えきたい,n,,liquid; fluid,DỊCH THỂ,,,,6,false,tanos
+v-n2-5132,エチケット,エチケット,n,,etiquette,,,,,6,false,tanos
+v-n2-5133,絵の具,えのぐ,exp;n,,colors; paints,HỘI CỤ,,,,6,false,tanos
+v-n2-5134,エプロン,エプロン,n,,apron,,,,,6,false,tanos
+v-n2-5135,偉い,えらい,adj-i,,great; celebrated; remarkable; ,VĨ,,,,6,false,tanos
+v-n2-5136,宴会,えんかい,n,,party; banquet,YẾN HỘI,,,,6,false,tanos
+v-n2-5137,園芸,えんげい,n;adj-no,,horticulture; gardening,VIÊN NGHỆ,,,,6,false,tanos
+v-n2-5138,演劇,えんげき,n;adj-no,,play (theatrical),DIỄN KỊCH,,,,6,false,tanos
+v-n2-5139,円周,えんしゅう,n;adj-no,,circumference,VIÊN CHU,,,,6,false,tanos
+v-n2-5140,遠足,えんそく,n;vs;vi,,trip; hike; picnic,VIỄN TÚC,,,,6,false,tanos
+v-n2-5141,延長,えんちょう,n;vs;vt,,extension; prolongation,DIÊN TRƯỜNG,,,,6,false,tanos
+v-n2-5142,煙突,えんとつ,n,,chimney,YÊN ĐỘT,,,,6,false,tanos
+v-n2-5143,オーケストラ,オーケストラ,n,,orchestra,,,,,6,false,tanos
+v-n2-5144,オートメーション,オートメーション,n,,automation,,,,,6,false,tanos
+v-n2-5145,追いかける,おいかける,v1;vt,,to chase or run after someone,TRUY,,,,6,false,tanos
+v-n2-5146,追い越す,おいこす,v5s;vt,,to pass (e.g.; car); to outdistance; to outstrip,TRUY VIỆT,,,,6,false,tanos
+v-n2-5147,オイル,オイル,n,,oil,,,,,6,false,tanos
+v-n2-5148,王女,おうじょ,n,,princess,VƯƠNG NỮ,,,,6,false,tanos
+v-n2-5149,応ずる,おうずる,vz;vi,,to respond; to comply with,ỨNG,,,,6,false,tanos
+v-n2-5150,応接,おうせつ,n;vs;vt,,reception,ỨNG TIẾP,,,,6,false,tanos
+v-n2-5151,応対,おうたい,n;vs;vi,,receiving; dealing with,ỨNG ĐỐI,,,,6,false,tanos
+v-n2-5152,往復,おうふく,n;vs;vi,,(col) round trip; coming and going; return ticket,VÃNG PHỤC,,,,6,false,tanos
+v-n2-5153,欧米,おうべい,n,,Europe and America; the West,ÂU MỄ,,,,6,false,tanos
+v-n2-5154,応用,おうよう,n;vs;vt,,application; put to practical use,ỨNG DỤNG,,,,6,false,tanos
+v-n2-5155,大通り,おおどおり,n,,main street,ĐẠI THÔNG,,,,6,false,tanos
+v-n2-5156,お帰り,おかえり,n,,return; welcome,QUY,,,,6,false,tanos
+v-n2-5157,拝む,おがむ,v5m;vt,,to worship; to pray,BÁI,,,,6,false,tanos
+v-n2-5158,お代わり,おかわり,n;vs;vt,,second helping; another cup,ĐẠI,,,,6,false,tanos
+v-n2-5159,補う,おぎなう,v5u;vt,,to compensate for,BỔ,,,,6,false,tanos
+v-n2-5160,屋外,おくがい,n;adj-no,,outdoors,ỐC NGOẠI,,,,6,false,tanos
+v-n2-5161,送り仮名,おくりがな,n,,part of word written in kana,TỐNG GIẢ DANH,,,,6,false,tanos
+v-n2-5162,怠る,おこたる,v5r;vt,,to neglect; to fail,ĐÃI,,,,6,false,tanos
+v-n2-5163,押さえる,おさえる,v1;vt,,to pin down; to hold down; to press down; to hold in place; to hold steady to cover (esp. a part of one's body with one's hand); to clutch (a body part in pain); to press (a body part) to get a hold of; to obtain; to seize; to catch; to arrest,ÁP,,,,6,false,tanos
+v-n2-5164,お先に,おさきに,adv,,before; after you,TIÊN,,,,6,false,tanos
+v-n2-5165,叔父,おじ,n,,uncle (younger than one's parent),THÚC PHỤ,,,,7,false,tanos
+v-n2-5166,惜しい,おしい,adj-i,,regrettable; disappointing,TÍCH,,,,7,false,tanos
+v-n2-5167,お邪魔します,おじゃまします,exp,,Excuse me for disturbing you,TÀ MA,,,,7,false,tanos
+v-n2-5168,お大事に,おだいじに,exp,,Take care of yourself; Take care!; Get well soon,ĐẠI SỰ,,,,7,false,tanos
+v-n2-5169,落着く,おちつく,v5k;vi,,to calm down; to settle down,LẠC TRƯỚC,,,,7,false,tanos
+v-n2-5170,お出掛け,おでかけ,n,,outing,XUẤT QUẢI,,,,7,false,tanos
+v-n2-5171,お手伝いさん,おてつだいさん,n,,maid,THỦ TRUYỀN,,,,7,false,tanos
+v-n2-5172,脅かす,おどかす,v5s;vt,,to threaten; to coerce,HIẾP,,,,7,false,tanos
+v-n2-5173,落し物,おとしもの,n,,lost property,LẠC VẬT,,,,7,false,tanos
+v-n2-5174,驚かす,おどろかす,v5s;vt,,to surprise; to frighten,KINH,,,,7,false,tanos
+v-n2-5175,お願いします,おねがいします,exp,,Please (lit.; I request),NGUYỆN,,,,7,false,tanos
+v-n2-5176,各々,おのおの,n;adv,,each; every; either,CÁC,,,,7,false,tanos
+v-n2-5177,伯母,おば,n,,(humble) aunt (older than one's parent),BÁ MẪU,,,,7,false,tanos
+v-n2-5178,叔母,おば,n,,aunt (younger than one's parent),THÚC MẪU,,,,7,false,tanos
+v-n2-5179,お参り,おまいり,n;vs;vi,,worship; shrine visit,THAM,,,,7,false,tanos
+v-n2-5180,お待たせしました,おまたせしました,exp,,Sorry to have kept you waiting,ĐÃI,,,,7,false,tanos
+v-n2-5181,思い掛けない,おもいがけない,adj-i,,unexpected; casual,TƯ QUẢI,,,,7,false,tanos
+v-n2-5182,思い切り,おもいきり,adv,,with all one's strength (heart); resignation; resolution,TƯ THIẾT,,,,7,false,tanos
+v-n2-5183,思い込む,おもいこむ,v5m;vi,,to be under impression that; to be convinced that,,,,,7,false,tanos
+v-n2-5184,思いっ切り,おもいっきり,adv,,very; much; fully,TƯ THIẾT,,,,7,false,tanos
+v-n2-5185,思いっきり,おもいっきり,adv,,to the best of one's ability,TƯ,,,,7,false,tanos
+v-n2-5186,重たい,おもたい,adj-i,,heavy; massive; serious,TRỌNG,,,,7,false,tanos
+v-n2-5187,お休み,おやすみ,n,,holiday; absence; (exp.) Good night,HƯU,,,,7,false,tanos
+v-n2-5188,親指,おやゆび,n,,thumb,THÂN CHỈ,,,,7,false,tanos
+v-n2-5189,オルガン,オルガン,n,,organ,,,,,7,false,tanos
+v-n2-5190,恩恵,おんけい,n,,blessing; benefit,ÂN HUỆ,,,,7,false,tanos
+v-n2-5191,温室,おんしつ,n,,greenhouse,ÔN THẤT,,,,7,false,tanos
+v-n2-5192,温泉,おんせん,n,,spa; hot spring,ÔN TUYỀN,,,,7,false,tanos
+v-n2-5193,温帯,おんたい,n,,temperate zone,ÔN ĐỚI,,,,7,false,tanos
+v-n2-5194,御中,おんちゅう,n-suf,,Messrs.,NGỰ TRUNG,,,,7,false,tanos
+v-n2-5195,女の人,おんなのひと,exp;n,,woman,NỮ NHÂN,,,,7,false,tanos
+v-n2-5196,カーブ,カーブ,n;vs;vi,,curve; curve ball (baseball),,,,,7,false,tanos
+v-n2-5197,開会,かいかい,n;vs;vt,,opening of a meeting,KHAI HỘI,,,,7,false,tanos
+v-n2-5198,会館,かいかん,n,,meeting hall; assembly hall,HỘI QUÁN,,,,7,false,tanos
+v-n2-5199,改札,かいさつ,n;vs;vi,,examination of tickets,CẢI TRÁT,,,,7,false,tanos
+v-n2-5200,解散,かいさん,n;vs;vt,,breakup; dissolution,GIẢI TÁN,,,,7,false,tanos
+v-n2-5201,海水浴,かいすいよく,n,,sea bathing; seawater bath,HẢI THỦY DỤC,,,,7,false,tanos
+v-n2-5202,回数,かいすう,n,,number of times; frequency,HỒI SỐ,,,,7,false,tanos
+v-n2-5203,回数券,かいすうけん,n,,book of tickets,HỒI SỐ KHOÁN,,,,7,false,tanos
+v-n2-5204,改正,かいせい,n;vs;vt,,revision; amendment; alteration,CẢI CHÍNH,,,,7,false,tanos
+v-n2-5205,快晴,かいせい,n;adj-no,,good weather,KHOÁI TÌNH,,,,7,false,tanos
+v-n2-5206,解説,かいせつ,n;vs;vt,,explanation; commentary,GIẢI THUYẾT,,,,7,false,tanos
+v-n2-5207,改造,かいぞう,n;vs;vt,,remodeling,CẢI TẠO,,,,7,false,tanos
+v-n2-5208,開通,かいつう,n;vs;vi,,opening; open,KHAI THÔNG,,,,7,false,tanos
+v-n2-5209,回転,かいてん,n;vs;vi,,rotation; turning,HỒI CHUYỂN,,,,7,false,tanos
+v-n2-5210,解答,かいとう,n;vs;vi,,answer; solution,GIẢI ĐÁP,,,,7,false,tanos
+v-n2-5211,回答,かいとう,n;vs;vt,,reply; answer,HỒI ĐÁP,,,,7,false,tanos
+v-n2-5212,外部,がいぶ,n;adj-no,,the outside; external,NGOẠI BỘ,,,,7,false,tanos
+v-n2-5213,解放,かいほう,n;vs;vt,,release; liberation; emancipation,GIẢI PHÓNG,,,,7,false,tanos
+v-n2-5214,開放,かいほう,n;vs;vt,,open; throw open; liberalization,KHAI PHÓNG,,,,7,false,tanos
+v-n2-5215,海洋,かいよう,n,,ocean,HẢI DƯƠNG,,,,7,false,tanos
+v-n2-5216,概論,がいろん,n;vs;vt,,introduction; general remark,KHÁI LUẬN,,,,7,false,tanos
+v-n2-5217,却って,かえって,adv,,on the contrary; rather,KHƯỚC,,,,7,false,tanos
+v-n2-5218,家屋,かおく,n,,house; building,GIA ỐC,,,,7,false,tanos
+v-n2-5219,係わる,かかわる,v5r;vi,,to concern oneself in; to be involved in,HỆ,,,,7,false,tanos
+v-n2-5220,書留,かきとめ,n;adj-no,,registered mail,THƯ LƯU,,,,7,false,tanos
+v-n2-5221,書取,かきとり,n,,dictation,THƯ THỦ,,,,7,false,tanos
+v-n2-5222,垣根,かきね,n,,hedge,VIÊN CĂN,,,,7,false,tanos
+v-n2-5223,限り,かぎり,n,,limit(s); as far as possible,HẠN,,,,7,false,tanos
+v-n2-5224,各,かく,pref,,every ~; each ~,CÁC,,,,7,false,tanos
+v-n2-5225,架空,かくう,adj-no;n,,imaginary; fiction; fanciful,GIÁ KHÔNG,,,,7,false,tanos
+v-n2-5226,各自,かくじ,n;adv,,individual; each,CÁC TỰ,,,,7,false,tanos
+v-n2-5227,拡充,かくじゅう,n;vs;vt,,expansion,KHUẾCH SUNG,,,,7,false,tanos
+v-n2-5228,学術,がくじゅつ,n,,science; learning; scholarship,HỌC THUẬT,,,,7,false,tanos
+v-n2-5229,各地,かくち,n,,various parts of the country,CÁC ĐỊA,,,,7,false,tanos
+v-n2-5230,拡張,かくちょう,n;vs;vt,,expansion; extension,KHUẾCH TRƯƠNG,,,,7,false,tanos
+v-n2-5231,角度,かくど,n;adj-no,,angle,GIÁC ĐỘ,,,,7,false,tanos
+v-n2-5232,学年,がくねん,n,,year in school; grade in school,HỌC NIÊN,,,,7,false,tanos
+v-n2-5233,格別,かくべつ,adj-no;adj-na;n,,exceptional,CÁCH BIỆT,,,,7,false,tanos
+v-n2-5234,確率,かくりつ,n,,probability,XÁC SUẤT,,,,7,false,tanos
+v-n2-5235,学力,がくりょく,n,,scholarship; knowledge,HỌC LỰC,,,,7,false,tanos
+v-n2-5236,掛け算,かけざん,n,,multiplication,QUẢI TOÁN,,,,7,false,tanos
+v-n2-5237,可決,かけつ,n;vs;vt,,approval; adoption (e.g.; motion; bill); passage,KHẢ QUYẾT,,,,7,false,tanos
+v-n2-5238,下降,かこう,n;vs;vi,,decline; descent; fall,HẠ GIÁNG,,,,7,false,tanos
+v-n2-5239,火山,かざん,n;adj-no,,volcano,HỎA SƠN,,,,7,false,tanos
+v-n2-5240,貸し出し,かしだし,n;vs,,lending; loaning,THẢI XUẤT,,,,7,false,tanos
+v-n2-5241,過失,かしつ,n,,error; mistake; negligence,QUÁ THẤT,,,,7,false,tanos
+v-n2-5242,果実,かじつ,n,,fruit,QUẢ THỰC,,,,7,false,tanos
+v-n2-5243,貸間,かしま,n,,room to let,THẢI GIAN,,,,7,false,tanos
+v-n2-5244,貸家,かしや,n,,house for rent,THẢI GIA,,,,7,false,tanos
+v-n2-5245,箇所,かしょ,n,,place; point; part,CÁ SỞ,,,,7,false,tanos
+v-n2-5246,過剰,かじょう,n;adj-na,,excess; over-,QUÁ THẶNG,,,,8,false,tanos
+v-n2-5247,課税,かぜい,n;vs;vi,,taxation,KHÓA THUẾ,,,,8,false,tanos
+v-n2-5248,カセット,カセット,n,,cassette (tape),,,,,8,false,tanos
+v-n2-5249,加速,かそく,n;vs;vt,,acceleration,GIA TỐC,,,,8,false,tanos
+v-n2-5250,塊,かたまり,n,,lump; mass; cluster,KHỐI,,,,8,false,tanos
+v-n2-5251,固まる,かたまる,v5r;vi,,to harden; to solidify; to become firm,CỐ,,,,8,false,tanos
+v-n2-5252,片道,かたみち,n;adj-no,,one-way (trip),PHIẾN ĐẠO,,,,8,false,tanos
+v-n2-5253,傾く,かたむく,v5k;vi,,to incline toward; to slant; to lurch,KHUYNH,,,,8,false,tanos
+v-n2-5254,片寄る,かたよる,v5r;vi,,to be one-sided; to incline; to be partial,PHIẾN KÝ,,,,8,false,tanos
+v-n2-5255,学科,がっか,n,,study subject; course of study,HỌC KHOA,,,,8,false,tanos
+v-n2-5256,学会,がっかい,n,,academic conference,HỌC HỘI,,,,8,false,tanos
+v-n2-5257,学級,がっきゅう,n;adj-no,,class,HỌC CẤP,,,,8,false,tanos
+v-n2-5258,担ぐ,かつぐ,v5g;vt,,to shoulder; to carry on shoulder,ĐẢM,,,,8,false,tanos
+v-n2-5259,括弧,かっこ,n;vs;vt,,parenthesis; brackets,QUÁT HỒ,,,,8,false,tanos
+v-n2-5260,活字,かつじ,n,,printing type,HOẠT TỰ,,,,8,false,tanos
+v-n2-5261,活力,かつりょく,n,,vitality; energy,HOẠT LỰC,,,,8,false,tanos
+v-n2-5262,仮名,かな,n,,kana,GIẢ DANH,,,,8,false,tanos
+v-n2-5263,仮名遣い,かなづかい,n,,kana orthography; syllabary spelling,GIẢ DANH KHIỂN,,,,8,false,tanos
+v-n2-5264,加熱,かねつ,n;vs;vt,,heating,GIA NHIỆT,,,,8,false,tanos
+v-n2-5265,兼ねる,かねる,suf;v1,,to simultaneously serve two or more functions,KIÊM,,,,8,false,tanos
+v-n2-5266,カバー,カバー,n,,cover (e.g.; book),,,,,8,false,tanos
+v-n2-5267,過半数,かはんすう,n,,majority,QUÁ BÁN SỐ,,,,8,false,tanos
+v-n2-5268,被せる,かぶせる,v1;vt,,to cover (with something),BỊ,,,,8,false,tanos
+v-n2-5269,釜,かま,n,,iron pot; kettle,PHỦ,,,,8,false,tanos
+v-n2-5270,紙屑,かみくず,n,,wastepaper,CHỈ TIẾT,,,,8,false,tanos
+v-n2-5271,神様,かみさま,n,,god,THẦN DẠNG,,,,8,false,tanos
+v-n2-5272,剃刀,かみそり,n,,razor,THẾ ĐAO,,,,8,false,tanos
+v-n2-5273,ガム,ガム,n,,chewing gum,,,,,8,false,tanos
+v-n2-5274,貨物,かもつ,n,,cargo; freight,HÓA VẬT,,,,8,false,tanos
+v-n2-5275,カラー,カラー,n,,collar; color,,,,,8,false,tanos
+v-n2-5276,空っぽ,からっぽ,adj-no;adj-na;n,,empty; vacant; hollow,KHÔNG,,,,8,false,tanos
+v-n2-5277,枯れる,かれる,v1;vi,,to wither; to die (plant); to be blasted (plant),KHÔ,,,,8,false,tanos
+v-n2-5278,カロリー,カロリー,n,,calorie,,,,,8,false,tanos
+v-n2-5279,可愛がる,かわいがる,v5r;vt,,to love; to be affectionate,KHẢ ÁI,,,,8,false,tanos
+v-n2-5280,瓦,かわら,n,,roof tile,NGÕA,,,,8,false,tanos
+v-n2-5281,換気,かんき,n;vs;vi,,ventilation,HOÁN KHÍ,,,,8,false,tanos
+v-n2-5282,感激,かんげき,n;vs;vi,,deep emotion; impression; inspiration,CẢM KÍCH,,,,8,false,tanos
+v-n2-5283,関西,かんさい,n,,south-western half of Japan; including Osaka,QUAN TÂY,,,,8,false,tanos
+v-n2-5284,元日,がんじつ,n,,New Year's Day,NGUYÊN NHẬT,,,,8,false,tanos
+v-n2-5285,鑑賞,かんしょう,n;vs;vt,,appreciation,GIÁM THƯỞNG,,,,8,false,tanos
+v-n2-5286,感ずる,かんずる,vz;vt;vi,,to feel; to sense,CẢM,,,,8,false,tanos
+v-n2-5287,間接,かんせつ,n;adj-no,,indirect; indirectness,GIAN TIẾP,,,,8,false,tanos
+v-n2-5288,観測,かんそく,n;vs;vt,,observation,QUAN TRẮC,,,,8,false,tanos
+v-n2-5289,勘違い,かんちがい,n;vs;vi,,misunderstanding; wrong guess,KHÁM VI,,,,8,false,tanos
+v-n2-5290,官庁,かんちょう,n,,government office; authorities,QUAN SẢNH,,,,8,false,tanos
+v-n2-5291,缶詰,かんづめ,n;adj-no,,canning; canned goods; ,PHẪU CẬT,,,,8,false,tanos
+v-n2-5292,乾電池,かんでんち,n,,dry cell; battery,CAN ĐIỆN TRÌ,,,,8,false,tanos
+v-n2-5293,関東,かんとう,n,,eastern half of Japan; including Tokyo,QUAN ĐÔNG,,,,8,false,tanos
+v-n2-5294,観念,かんねん,n,,idea; notion; sense,QUAN NIỆM,,,,8,false,tanos
+v-n2-5295,乾杯,かんぱい,int,,Cheers! (a toast),CAN BÔI,,,,8,false,tanos
+v-n2-5296,看板,かんばん,n,,sign; signboard,KHÁN BẢN,,,,8,false,tanos
+v-n2-5297,看病,かんびょう,n;vs;vt,,nursing (a patient),KHÁN BỆNH,,,,8,false,tanos
+v-n2-5298,冠,かんむり,n,,crown; wreath,QUAN,,,,8,false,tanos
+v-n2-5299,漢和,かんわ,n,,Chinese Character-Japanese (e.g.; dictionary),HÁN HÒA,,,,8,false,tanos
+v-n2-5300,気圧,きあつ,n,,atmospheric pressure,KHÍ ÁP,,,,8,false,tanos
+v-n2-5301,着替え,きがえ,n;vs;vi,,changing clothes; change of clothes,TRƯỚC THẾ,,,,8,false,tanos
+v-n2-5302,着替える,きがえる,v1;vt;vi,,to change (one's) clothes,TRƯỚC THẾ,,,,8,false,tanos
+v-n2-5303,機関車,きかんしゃ,n,,locomotive; engine,CƠ QUAN XA,,,,8,false,tanos
+v-n2-5304,飢饉,ききん,n,,famine,CƠ CẬN,,,,8,false,tanos
+v-n2-5305,器具,きぐ,n,,instrument,KHÍ CỤ,,,,8,false,tanos
+v-n2-5306,記号,きごう,n,,symbol; code,KÝ HIỆU,,,,8,false,tanos
+v-n2-5307,刻む,きざむ,v5m;vt,,to mince; to carve; to engrave,KHẮC,,,,8,false,tanos
+v-n2-5308,儀式,ぎしき,n,,ceremony; rite; ritual,NGHI THỨC,,,,8,false,tanos
+v-n2-5309,規準,きじゅん,n,,standard; basis; criteria,QUY CHUẨN,,,,8,false,tanos
+v-n2-5310,起床,きしょう,n;vs;vi,,rising; getting out of bed,KHỞI SÀNG,,,,8,false,tanos
+v-n2-5311,着せる,きせる,v1;vt,,to put on clothes,TRƯỚC,,,,8,false,tanos
+v-n2-5312,基礎,きそ,n;adj-no,,foundation; basis,CƠ SỞ,,,,8,false,tanos
+v-n2-5313,基地,きち,n,,base,CƠ ĐỊA,,,,8,false,tanos
+v-n2-5314,切っ掛け,きっかけ,n,,chance; start; cue; excuse; motive; impetus; occassion,THIẾT QUẢI,,,,8,false,tanos
+v-n2-5315,ぎっしり,ぎっしり,adv;adv-to,,tightly; fully,,,,,8,false,tanos
+v-n2-5316,基盤,きばん,n,,foundation; basis,CƠ BÀN,,,,8,false,tanos
+v-n2-5317,客席,きゃくせき,n,,guest seating,KHÁCH TỊCH,,,,8,false,tanos
+v-n2-5318,客間,きゃくま,n,,parlor; guest room,KHÁCH GIAN,,,,8,false,tanos
+v-n2-5319,ギャング,ギャング,n,,gang,,,,,8,false,tanos
+v-n2-5320,キャンパス,キャンパス,n,,campus,,,,,8,false,tanos
+v-n2-5321,休業,きゅうぎょう,n;vs;vi,,closure; shutdown; holiday,HƯU NGHIỆP,,,,8,false,tanos
+v-n2-5322,休講,きゅうこう,n;vs;vi,,lecture canceled,HƯU GIẢNG,,,,8,false,tanos
+v-n2-5323,給与,きゅうよ,n,,salary,CẤP DỮ,,,,8,false,tanos
+v-n2-5324,清い,きよい,adj-i,,clear; pure; noble,THANH,,,,8,false,tanos
+v-n2-5325,強化,きょうか,n;vs;vt,,strengthen; intensify; reinforce,CƯỜNG HÓA,,,,8,false,tanos
+v-n2-5326,境界,きょうかい,n,,boundary,CẢNH GIỚI,,,,8,false,tanos
+v-n2-5327,共産,きょうさん,n,,communist ~,CỘNG SẢN,,,,8,false,tanos
+v-n2-5328,行事,ぎょうじ,n,,event; function,HÀNH SỰ,,,,9,false,tanos
+v-n2-5329,恐縮,きょうしゅく,n;vs;vi,,sorry to trouble,KHỦNG SÚC,,,,9,false,tanos
+v-n2-5330,教養,きょうよう,n,,culture; education; sophistication,GIÁO DƯỠNG,,,,9,false,tanos
+v-n2-5331,行列,ぎょうれつ,n;vs,,line; procession; matrix (math),HÀNH LIỆT,,,,9,false,tanos
+v-n2-5332,漁業,ぎょぎょう,n,,fishing (industry),NGƯ NGHIỆP,,,,9,false,tanos
+v-n2-5333,曲線,きょくせん,n,,curve,KHÚC TUYẾN,,,,9,false,tanos
+v-n2-5334,規律,きりつ,n,,order; rules; law,QUY LUẬT,,,,9,false,tanos
+v-n2-5335,斬る,きる,v5r;vt,,to behead; to murder,TRẢM,,,,9,false,tanos
+v-n2-5336,気を付ける,きをつける,exp;v1,,to be careful; to pay attention; to take care,KHÍ PHÓ,,,,9,false,tanos
+v-n2-5337,金魚,きんぎょ,n,,goldfish,KIM NGƯ,,,,9,false,tanos
+v-n2-5338,クーラー,クーラー,n,,air conditioner,,,,,9,false,tanos
+v-n2-5339,区域,くいき,n,,zone; district; area,KHU VỰC,,,,9,false,tanos
+v-n2-5340,偶数,ぐうすう,n;adj-no,,even number,NGẪU SỐ,,,,9,false,tanos
+v-n2-5341,空想,くうそう,n;vs;vt,,daydream; fantasy,KHÔNG TƯỞNG,,,,9,false,tanos
+v-n2-5342,空中,くうちゅう,n,,sky; air,KHÔNG TRUNG,,,,9,false,tanos
+v-n2-5343,釘,くぎ,n,,nail,ĐINH,,,,9,false,tanos
+v-n2-5344,区切る,くぎる,v5r;vt,,to punctuate; to cut off; to mark off,KHU THIẾT,,,,9,false,tanos
+v-n2-5345,櫛,くし,n,,comb,TIẾT,,,,9,false,tanos
+v-n2-5346,苦情,くじょう,n,,complaint; grievance; grumble,KHỔ TÌNH,,,,9,false,tanos
+v-n2-5347,苦心,くしん,n;vs;vi,,pain; trouble,KHỔ TÂM,,,,9,false,tanos
+v-n2-5348,屑,くず,n,,waste; scrap,TIẾT,,,,9,false,tanos
+v-n2-5349,崩す,くずす,v5s;vt,,to destroy; to make change (money),BĂNG,,,,9,false,tanos
+v-n2-5350,薬指,くすりゆび,n,,ring finger,DƯỢC CHỈ,,,,9,false,tanos
+v-n2-5351,崩れる,くずれる,v1;vi,,to collapse; to crumble,BĂNG,,,,9,false,tanos
+v-n2-5352,砕く,くだく,v5k;vt,,to break; to smash,TOÁI,,,,9,false,tanos
+v-n2-5353,砕ける,くだける,v1;vi,,to break; to be broken,TOÁI,,,,9,false,tanos
+v-n2-5354,唇,くちびる,n,,lip,THẦN,,,,9,false,tanos
+v-n2-5355,口紅,くちべに,n,,lipstick,KHẨU HỒNG,,,,9,false,tanos
+v-n2-5356,句読点,くとうてん,n,,punctuation marks,CÚ ĐỘC ĐIỂM,,,,9,false,tanos
+v-n2-5357,配る,くばる,v5r;vt,,to distribute; to deliver,PHỐI,,,,9,false,tanos
+v-n2-5358,工夫,くふう,n;vs;vt,,device; artifice; ingenuity,CÔNG PHU,,,,9,false,tanos
+v-n2-5359,区分,くぶん,n;vs;vt,,division; section; classification,KHU PHÂN,,,,9,false,tanos
+v-n2-5360,組合せ,くみあわせ,n,,combination,TỔ HỢP,,,,9,false,tanos
+v-n2-5361,組み立てる,くみたてる,v1;vt,,to assemble; to set up; to construct,TỔ LẬP,,,,9,false,tanos
+v-n2-5362,悔やむ,くやむ,v5m;vt,,to regret; to mourn,HỐI,,,,9,false,tanos
+v-n2-5363,クリーニング,クリーニング,n;vs;vt,,cleaning; dry cleaning; laundry service,,,,,9,false,tanos
+v-n2-5364,稽古,けいこ,n;vs;vt,,practice; training; study,KÊ CỔ,,,,9,false,tanos
+v-n2-5365,敬語,けいご,n,,honorific language (lit.; respect language),KÍNH NGỮ,,,,9,false,tanos
+v-n2-5366,蛍光灯,けいこうとう,n,,fluorescent lamp,HUỲNH QUANG ĐĂNG,,,,9,false,tanos
+v-n2-5367,形式,けいしき,n,,form; formality; format,HÌNH THỨC,,,,9,false,tanos
+v-n2-5368,継続,けいぞく,n;vs;vt,,continuation,KẾ TỤC,,,,9,false,tanos
+v-n2-5369,毛糸,けいと,n;adj-no,,knitting wool,MAO MỊCH,,,,9,false,tanos
+v-n2-5370,経度,けいど,n,,longitude,KINH ĐỘ,,,,9,false,tanos
+v-n2-5371,系統,けいとう,n,,system; genealogy,HỆ THỐNG,,,,9,false,tanos
+v-n2-5372,芸能,げいのう,n,,public entertainment; performing arts,NGHỆ NĂNG,,,,9,false,tanos
+v-n2-5373,競馬,けいば,n,,horse racing,CẠNH MÃ,,,,9,false,tanos
+v-n2-5374,警備,けいび,n;vs;vt,,defense; guard; policing; security,CẢNH BỊ,,,,9,false,tanos
+v-n2-5375,形容詞,けいようし,n,,adjective,HÌNH DUNG TỪ,,,,9,false,tanos
+v-n2-5376,外科,げか,n,,surgical department,NGOẠI KHOA,,,,9,false,tanos
+v-n2-5377,毛皮,けがわ,n,,fur; skin; pelt,MAO BÌ,,,,9,false,tanos
+v-n2-5378,下車,げしゃ,n;vs;vi,,alighting; getting off,HẠ XA,,,,9,false,tanos
+v-n2-5379,下旬,げじゅん,n,,month (last third of),HẠ TUẦN,,,,9,false,tanos
+v-n2-5380,下水,げすい,n,,drainage; sewage; ditch; gutter; sewerage,HẠ THỦY,,,,9,false,tanos
+v-n2-5381,削る,けずる,v5r;vt,,to cut down little by little; to take a percentage,TƯỚC,,,,9,false,tanos
+v-n2-5382,桁,けた,n,,column; beam; digit,HÀNG,,,,9,false,tanos
+v-n2-5383,下駄,げた,n,,(Japanese footwear); wooden clogs,HẠ ĐÀ,,,,9,false,tanos
+v-n2-5384,血圧,けつあつ,n,,blood pressure,HUYẾT ÁP,,,,9,false,tanos
+v-n2-5385,月給,げっきゅう,n,,monthly salary,NGUYỆT CẤP,,,,9,false,tanos
+v-n2-5386,傑作,けっさく,n,,masterpiece; best work,KIỆT TÁC,,,,9,false,tanos
+v-n2-5387,月末,げつまつ,n;adv,,end of the month,NGUYỆT MẠT,,,,9,false,tanos
+v-n2-5388,気配,けはい,n,,indication; sign; hint,KHÍ PHỐI,,,,9,false,tanos
+v-n2-5389,下品,げひん,adj-na;n,,vulgar; indecent; coarse,HẠ PHẨM,,,,9,false,tanos
+v-n2-5390,煙い,けむい,adj-i,,smoky,YÊN,,,,9,false,tanos
+v-n2-5391,険しい,けわしい,adj-i,,steep; rugged; severe,HIỂM,,,,9,false,tanos
+v-n2-5392,見学,けんがく,n;vs;vt,,tour; study by observation,KIẾN HỌC,,,,9,false,tanos
+v-n2-5393,謙虚,けんきょ,adj-na;n,,modesty; humble,KHIÊM HƯ,,,,9,false,tanos
+v-n2-5394,原稿,げんこう,n,,manuscript; copy,NGUYÊN CẢO,,,,9,false,tanos
+v-n2-5395,原産,げんさん,n;adj-no,,place of origin,NGUYÊN SẢN,,,,9,false,tanos
+v-n2-5396,原始,げんし,n;adj-no,,origin; primeval,NGUYÊN THỦY,,,,9,false,tanos
+v-n2-5397,研修,けんしゅう,n;vs;vt,,training,NGHIÊN TU,,,,9,false,tanos
+v-n2-5398,厳重,げんじゅう,adj-na;n,,strict; severe; firm,NGHIÊM TRỌNG,,,,9,false,tanos
+v-n2-5399,謙遜,けんそん,n;vs;vi,,humble; humility; modesty,KHIÊM TỐN,,,,9,false,tanos
+v-n2-5400,県庁,けんちょう,n,,prefectural office,HUYỆN SẢNH,,,,9,false,tanos
+v-n2-5401,限度,げんど,n,,limit; bounds,HẠN ĐỘ,,,,9,false,tanos
+v-n2-5402,現に,げんに,adv,,actually; really,HIỆN,,,,9,false,tanos
+v-n2-5403,顕微鏡,けんびきょう,n,,microscope,HIỂN VI KÍNH,,,,9,false,tanos
+v-n2-5404,懸命,けんめい,adj-na;n,,eagerness; strenuous,HUYỀN MỆNH,,,,9,false,tanos
+v-n2-5405,原理,げんり,n,,principle; theory; fundamental truth,NGUYÊN LÝ,,,,9,false,tanos
+v-n2-5406,コース,コース,n,,course,,,,,9,false,tanos
+v-n2-5407,コーラス,コーラス,n,,chorus,,,,,9,false,tanos
+v-n2-5408,恋しい,こいしい,adj-i,,dear; beloved; to miss,LUYẾN,,,,9,false,tanos
+v-n2-5409,工員,こういん,n,,factory worker,CÔNG VIÊN,,,,9,false,tanos
+v-n2-5410,強引,ごういん,adj-na;n,,forcible; assertive; pushy,CƯỜNG DẪN,,,,10,false,tanos
+v-n2-5411,公害,こうがい,n,,public nuisance; pollution,CÔNG HẠI,,,,10,false,tanos
+v-n2-5412,高級,こうきゅう,adj-na;adj-no;n,,high class; first-rate,CAO CẤP,,,,10,false,tanos
+v-n2-5413,公共,こうきょう,adj-no;n,,public; community; communal,CÔNG CỘNG,,,,10,false,tanos
+v-n2-5414,工芸,こうげい,n,,industrial arts,CÔNG NGHỆ,,,,10,false,tanos
+v-n2-5415,孝行,こうこう,n;vs;adj-na,,filial piety,HIẾU HÀNH,,,,10,false,tanos
+v-n2-5416,交差,こうさ,n;vs;vi,,cross,GIAO SAI,,,,10,false,tanos
+v-n2-5417,講師,こうし,n,,lecturer,GIẢNG SƯ,,,,10,false,tanos
+v-n2-5418,工事,こうじ,n;vs;vt,,construction work,CÔNG SỰ,,,,10,false,tanos
+v-n2-5419,公式,こうしき,adj-no;n;n-suf,,formula; formality; official,CÔNG THỨC,,,,10,false,tanos
+v-n2-5420,口実,こうじつ,n,,excuse,KHẨU THỰC,,,,10,false,tanos
+v-n2-5421,公衆,こうしゅう,n;adj-no,,the public,CÔNG CHÚNG,,,,10,false,tanos
+v-n2-5422,香水,こうすい,n,,perfume,HƯƠNG THỦY,,,,10,false,tanos
+v-n2-5423,功績,こうせき,n,,achievements; merit,CÔNG TÍCH,,,,10,false,tanos
+v-n2-5424,光線,こうせん,n,,beam; light ray,QUANG TUYẾN,,,,10,false,tanos
+v-n2-5425,高層,こうそう,adj-no;n,,tall; high rise,CAO TẦNG,,,,10,false,tanos
+v-n2-5426,構造,こうぞう,n,,structure; construction,CẤU TẠO,,,,10,false,tanos
+v-n2-5427,交替,こうたい,n;vs;vt,,change; relief; alteration,GIAO THẾ,,,,10,false,tanos
+v-n2-5428,交代,こうたい,n;vs;vt,,alternation; change; relief; relay; shift; substitution (sports; etc.); taking turns,GIAO ĐẠI,,,,10,false,tanos
+v-n2-5429,耕地,こうち,n,,arable land,CANH ĐỊA,,,,10,false,tanos
+v-n2-5430,交通機関,こうつうきかん,n,,transportation facilities,GIAO THÔNG CƠ QUAN,,,,10,false,tanos
+v-n2-5431,校庭,こうてい,n,,school yard,HIỆU ĐÌNH,,,,10,false,tanos
+v-n2-5432,肯定,こうてい,n;vs;vt,,positive; affirmation,KHẲNG ĐỊNH,,,,10,false,tanos
+v-n2-5433,高度,こうど,n,,altitude; height; advanced,CAO ĐỘ,,,,10,false,tanos
+v-n2-5434,高等,こうとう,adj-na;adj-no;n,,high class; high grade,CAO ĐẲNG,,,,10,false,tanos
+v-n2-5435,合同,ごうどう,n;vs;vt,,combination; incorporation,HỢP ĐỒNG,,,,10,false,tanos
+v-n2-5436,高等学校,こうとうがっこう,n,,senior high school,CAO ĐẲNG HỌC HIỆU,,,,10,false,tanos
+v-n2-5437,公表,こうひょう,n;vs;vt,,official announcement; proclamation,CÔNG BIỂU,,,,10,false,tanos
+v-n2-5438,鉱物,こうぶつ,n,,mineral,KHOÁNG VẬT,,,,10,false,tanos
+v-n2-5439,公務,こうむ,n,,official business; public business,CÔNG VỤ,,,,10,false,tanos
+v-n2-5440,項目,こうもく,n,,item,HẠNG MỤC,,,,10,false,tanos
+v-n2-5441,紅葉,こうよう,n;vs;vi,,fall colors (of leaves),HỒNG DIỆP,,,,10,false,tanos
+v-n2-5442,合理,ごうり,n,,rational,HỢP LÝ,,,,10,false,tanos
+v-n2-5443,合流,ごうりゅう,n;vs;vi,,confluence; merge; join,HỢP LƯU,,,,10,false,tanos
+v-n2-5444,効力,こうりょく,n,,effect; efficacy,HIỆU LỰC,,,,10,false,tanos
+v-n2-5445,焦がす,こがす,v5s;vt,,to burn; to scorch,TIÊU,,,,10,false,tanos
+v-n2-5446,国王,こくおう,n,,king,QUỐC VƯƠNG,,,,10,false,tanos
+v-n2-5447,国立,こくりつ,adj-no;n,,national,QUỐC LẬP,,,,10,false,tanos
+v-n2-5448,ご苦労様,ごくろうさま,exp;adj-na,,Thank you for your hard work,KHỔ LAO DẠNG,,,,10,false,tanos
+v-n2-5449,焦げる,こげる,v1;vi,,to burn; to be burned,TIÊU,,,,10,false,tanos
+v-n2-5450,凍える,こごえる,v1;vi,,to freeze; to be chilled; to be frozen,ĐÔNG,,,,10,false,tanos
+v-n2-5451,心当たり,こころあたり,n,,having some knowledge of; happening to know,TÂM ĐƯƠNG,,,,10,false,tanos
+v-n2-5452,心得る,こころえる,v1;vt,,to understand; to have thorough knowledge,TÂM ĐẮC,,,,10,false,tanos
+v-n2-5453,腰掛け,こしかけ,n,,seat; bench,YÊU QUẢI,,,,10,false,tanos
+v-n2-5454,腰掛,こしかけ,n,,seat; bench,YÊU QUẢI,,,,10,false,tanos
+v-n2-5455,腰掛ける,こしかける,v1;vi,,to sit (down),YÊU QUẢI,,,,10,false,tanos
+v-n2-5456,五十音,ごじゅうおん,n,,the Japanese syllabary,NGŨ THẬP ÂM,,,,10,false,tanos
+v-n2-5457,個体,こたい,n;adj-no,,an individual,CÁ THỂ,,,,10,false,tanos
+v-n2-5458,小遣い,こづかい,n,,pocket money; allowance,TIỂU KHIỂN,,,,10,false,tanos
+v-n2-5459,コック,コック,n,,cook; tap; cock,,,,,10,false,tanos
+v-n2-5460,こっそり,こっそり,adv;adv-to,,stealthily; secretly,,,,,10,false,tanos
+v-n2-5461,古典,こてん,n,,classics; classic,CỔ ĐIỂN,,,,10,false,tanos
+v-n2-5462,言葉遣い,ことばづかい,n,,speech; expression; wording,NGÔN DIỆP KHIỂN,,,,10,false,tanos
+v-n2-5463,御無沙汰,ごぶさた,n;vs;vi,,not writing or contacting for a while,NGỰ VÔ SA THÁI,,,,10,false,tanos
+v-n2-5464,御免,ごめん,int,,declining (something); pardon; sorry,NGỰ MIỄN,,,,10,false,tanos
+v-n2-5465,小指,こゆび,n,,little finger,TIỂU CHỈ,,,,10,false,tanos
+v-n2-5466,娯楽,ごらく,n;vs,,pleasure; amusement; recreation,NGU LẠC,,,,10,false,tanos
+v-n2-5467,御覧,ごらん,int,,(hon.) look; inspection; try,NGỰ LÃM,,,,10,false,tanos
+v-n2-5468,コレクション,コレクション,n;vs;vt,,collection; correction,,,,,10,false,tanos
+v-n2-5469,転がす,ころがす,v5s;vt,,to roll,CHUYỂN,,,,10,false,tanos
+v-n2-5470,転がる,ころがる,v5r;vi,,to roll; to tumble,CHUYỂN,,,,10,false,tanos
+v-n2-5471,紺,こん,n;adj-no,,navy blue; deep blue,CÁM,,,,10,false,tanos
+v-n2-5472,コンクール,コンクール,n,,contest (FRE: concours),,,,,10,false,tanos
+v-n2-5473,混合,こんごう,n;vs;vt,,mixing; mixture,HỖN HỢP,,,,10,false,tanos
+v-n2-5474,コンセント,コンセント,n,,consent; power outlet,,,,,10,false,tanos
+v-n2-5475,献立,こんだて,n,,menu,HIẾN LẬP,,,,10,false,tanos
+v-n2-5476,サークル,サークル,n,,circle; sports club (e.g.; at a company),,,,,10,false,tanos
+v-n2-5477,再,さい,pref,,re ~,TÁI,,,,10,false,tanos
+v-n2-5478,在学,ざいがく,n;vs;vi,,(enrolled) in school,TẠI HỌC,,,,10,false,tanos
+v-n2-5479,再三,さいさん,adv;adj-no,,again and again; repeatedly,TÁI TAM,,,,10,false,tanos
+v-n2-5480,祭日,さいじつ,n;adj-no,,national holiday; festival day,TẾ NHẬT,,,,10,false,tanos
+v-n2-5481,催促,さいそく,n;vs;vt,,demand; urge (action); press for,THÔI XÚC,,,,10,false,tanos
+v-n2-5482,採点,さいてん,n;vs;vt,,marking; grading,THẢI ĐIỂM,,,,10,false,tanos
+v-n2-5483,災難,さいなん,n,,calamity; misfortune,TAI NAN,,,,10,false,tanos
+v-n2-5484,裁縫,さいほう,n;vs;vi,,sewing,TÀI PHÙNG,,,,10,false,tanos
+v-n2-5485,材木,ざいもく,n,,lumber; timber,TÀI MỘC,,,,10,false,tanos
+v-n2-5486,サイレン,サイレン,n;adj-no,,siren,,,,,10,false,tanos
+v-n2-5487,逆さ,さかさ,adj-no;adj-na;n,,reverse; upside down,NGHỊCH,,,,10,false,tanos
+v-n2-5488,捜す,さがす,v5s;vt,,to search; to seek; to look for,SƯU,,,,10,false,tanos
+v-n2-5489,遡る,さかのぼる,v5r;vi,,to go back; to date back; ascend,TỐ,,,,10,false,tanos
+v-n2-5490,酒場,さかば,n,,bar; bar-room,TỬU TRƯỜNG,,,,10,false,tanos
+v-n2-5491,先程,さきほど,n;adv,,a little while ago,TIÊN TRÌNH,,,,11,false,tanos
+v-n2-5492,索引,さくいん,n,,index; indices,SÁCH DẪN,,,,11,false,tanos
+v-n2-5493,作者,さくしゃ,n,,author; artist,TÁC GIẢ,,,,11,false,tanos
+v-n2-5494,削除,さくじょ,n;vs;vt,,elimination; deletion,TƯỚC TRỪ,,,,11,false,tanos
+v-n2-5495,作成,さくせい,n;vs;vt,,creation; preparation; to make,TÁC THÀNH,,,,11,false,tanos
+v-n2-5496,作製,さくせい,n;vs;vt,,manufacture; production,TÁC CHẾ,,,,11,false,tanos
+v-n2-5497,探る,さぐる,v5r;vt,,to search; to look for; investigate,THAM,,,,11,false,tanos
+v-n2-5498,囁く,ささやく,v5k;vi,,to whisper; to murmur,CHIẾP,,,,11,false,tanos
+v-n2-5499,匙,さじ,n,,spoon,THI,,,,11,false,tanos
+v-n2-5500,座敷,ざしき,n,,tatami room,TỌA PHU,,,,11,false,tanos
+v-n2-5501,差し支え,さしつかえ,n,,hindrance; impediment,SAI CHI,,,,11,false,tanos
+v-n2-5502,差し引き,さしひき,n;vs;vt,,deduction; balance,SAI DẪN,,,,11,false,tanos
+v-n2-5503,刺身,さしみ,n,,sliced raw fish,THÍCH THÂN,,,,11,false,tanos
+v-n2-5504,流石,さすが,adv;adj-na,,indeed; truly; as one would expect,LƯU THẠCH,,,,11,false,tanos
+v-n2-5505,撮影,さつえい,n;vs;vt,,photographing,TOÁT ẢNH,,,,11,false,tanos
+v-n2-5506,雑音,ざつおん,n,,noise (jarring; grating),TẠP ÂM,,,,11,false,tanos
+v-n2-5507,さっさと,さっさと,adv,,quickly,,,,,11,false,tanos
+v-n2-5508,早速,さっそく,adv,,at once; immediately; promptly,TẢO TỐC,,,,11,false,tanos
+v-n2-5509,錆,さび,n,,rust (color),,,,,11,false,tanos
+v-n2-5510,錆びる,さびる,v1;vi,,to rust; to become rusty,,,,,11,false,tanos
+v-n2-5511,座布団,ざぶとん,n,,cushion (Japanese),TỌA BỐ ĐOÀN,,,,11,false,tanos
+v-n2-5512,妨げる,さまたげる,v1;vt,,to disturb; to prevent,PHƯƠNG,,,,11,false,tanos
+v-n2-5513,サラリーマン,サラリーマン,n,,salaryman; company employee,,,,,11,false,tanos
+v-n2-5514,騒がしい,さわがしい,adj-i,,noisy,TAO,,,,11,false,tanos
+v-n2-5515,三角,さんかく,n,,triangle; triangular,TAM GIÁC,,,,11,false,tanos
+v-n2-5516,算数,さんすう,n,,arithmetic,TOÁN SỐ,,,,11,false,tanos
+v-n2-5517,産地,さんち,n,,producing area,SẢN ĐỊA,,,,11,false,tanos
+v-n2-5518,サンプル,サンプル,n,,sample,,,,,11,false,tanos
+v-n2-5519,山林,さんりん,n,,mountain forest,SƠN LÂM,,,,11,false,tanos
+v-n2-5520,シーズン,シーズン,n,,season (sporting),,,,,11,false,tanos
+v-n2-5521,シーツ,シーツ,n,,sheet,,,,,11,false,tanos
+v-n2-5522,明明後日,しあさって,n;adv,,two days after tomorrow,MINH MINH HẬU NHẬT,,,,11,false,tanos
+v-n2-5523,寺院,じいん,n,,temple,TỰ VIỆN,,,,11,false,tanos
+v-n2-5524,自衛,じえい,n;vs;vt,,self-defense,TỰ VỆ,,,,11,false,tanos
+v-n2-5525,塩辛い,しおからい,adj-i,,salty (taste),DIÊM TÂN,,,,11,false,tanos
+v-n2-5526,司会,しかい,n;vs;vt,,host; chairperson,TY HỘI,,,,11,false,tanos
+v-n2-5527,四角い,しかくい,adj-i,,square,TỨ GIÁC,,,,11,false,tanos
+v-n2-5528,仕方がない,しかたがない,exp;adj-i,,it can't be helped; it's inevitable,SĨ PHƯƠNG,,,,11,false,tanos
+v-n2-5529,時間割,じかんわり,n,,timetable; schedule,THỜI GIAN CÁT,,,,11,false,tanos
+v-n2-5530,敷地,しきち,n,,site,PHU ĐỊA,,,,11,false,tanos
+v-n2-5531,敷く,しく,v5k;vt,,to spread out; to lay out,PHU,,,,11,false,tanos
+v-n2-5532,茂る,しげる,v5r;vi,,to grow thick,MẬU,,,,11,false,tanos
+v-n2-5533,持参,じさん,n;vs;vt,,bringing; taking; carrying,TRÌ THAM,,,,11,false,tanos
+v-n2-5534,磁石,じしゃく,n;adj-no,,magnet,TỪ THẠCH,,,,11,false,tanos
+v-n2-5535,四捨五入,ししゃごにゅう,n;vs;vt,,rounding up (fractions),TỨ XẢ NGŨ NHẬP,,,,11,false,tanos
+v-n2-5536,始終,しじゅう,adv;n,,continuously; always; constantly,THỦY CHUNG,,,,11,false,tanos
+v-n2-5537,自習,じしゅう,n;vs;vt,,self-study,TỰ TẬP,,,,11,false,tanos
+v-n2-5538,静まる,しずまる,v5r;vi,,to quieten down; to calm down,TĨNH,,,,11,false,tanos
+v-n2-5539,姿勢,しせい,n,,attitude; posture,TƯ THẾ,,,,11,false,tanos
+v-n2-5540,自然科学,しぜんかがく,n,,natural science,TỰ NHIÊN KHOA HỌC,,,,11,false,tanos
+v-n2-5541,時速,じそく,n,,speed (per hour),THỜI TỐC,,,,11,false,tanos
+v-n2-5542,子孫,しそん,n,,descendant; offspring,TỬ TÔN,,,,11,false,tanos
+v-n2-5543,死体,したい,n,,corpse,TỬ THỂ,,,,11,false,tanos
+v-n2-5544,下書き,したがき,n;vs,,rough copy; draft,HẠ THƯ,,,,11,false,tanos
+v-n2-5545,自宅,じたく,n,,one's own home (same as 自分の家 (じぶんのいえ)),TỰ TRẠCH,,,,11,false,tanos
+v-n2-5546,下町,したまち,n,,old parts of town,HẠ ĐINH,,,,11,false,tanos
+v-n2-5547,自治,じち,n,,self-government; autonomy,TỰ TRỊ,,,,11,false,tanos
+v-n2-5548,実感,じっかん,n,,feelings; realization,THỰC CẢM,,,,11,false,tanos
+v-n2-5549,実習,じっしゅう,n;vs;vt,,practice; training,THỰC TẬP,,,,11,false,tanos
+v-n2-5550,実績,じっせき,n,,achievements; actual results,THỰC TÍCH,,,,11,false,tanos
+v-n2-5551,執筆,しっぴつ,n;vs;vt,,writing,CHẤP BÚT,,,,11,false,tanos
+v-n2-5552,実物,じつぶつ,n;adj-no,,an actual thing,THỰC VẬT,,,,11,false,tanos
+v-n2-5553,実用,じつよう,n,,practical use; utility,THỰC DỤNG,,,,11,false,tanos
+v-n2-5554,実例,じつれい,n,,example; instance,THỰC LỆ,,,,11,false,tanos
+v-n2-5555,失恋,しつれん,n;vs;vi,,broken heart; unrequited love,THẤT LUYẾN,,,,11,false,tanos
+v-n2-5556,指定,してい,n;vs;vt,,designation; specification; assignment,CHỈ ĐỊNH,,,,11,false,tanos
+v-n2-5557,私鉄,してつ,n,,private railway,TƯ THIẾT,,,,11,false,tanos
+v-n2-5558,縛る,しばる,v5r;vt,,to tie; to bind,PHƯỢC,,,,11,false,tanos
+v-n2-5559,地盤,じばん,n,,(the) ground,ĐỊA BÀN,,,,11,false,tanos
+v-n2-5560,紙幣,しへい,n,,paper money; notes; bills,CHỈ TỆ,,,,11,false,tanos
+v-n2-5561,萎む,しぼむ,v5m;vi,,to wither (of flowers; dreams; etc.); to wilt,NUY,,,,11,false,tanos
+v-n2-5562,絞る,しぼる,v5r;vt,,to press; to wring; to squeeze,GIẢO,,,,11,false,tanos
+v-n2-5563,縞,しま,n;n-suf;adj-no,,stripe,CẢO,,,,11,false,tanos
+v-n2-5564,氏名,しめい,n,,full name,THỊ DANH,,,,11,false,tanos
+v-n2-5565,締切,しめきり,n,,deadline,ĐẾ THIẾT,,,,11,false,tanos
+v-n2-5566,締め切る,しめきる,v5r;vt,,to close; cancel,ĐẾ THIẾT,,,,11,false,tanos
+v-n2-5567,地面,じめん,n,,ground; earth's surface,ĐỊA DIỆN,,,,11,false,tanos
+v-n2-5568,ジャーナリスト,ジャーナリスト,n,,journalist,,,,,11,false,tanos
+v-n2-5569,社会科学,しゃかいかがく,n,,social science,XÃ HỘI KHOA HỌC,,,,11,false,tanos
+v-n2-5570,しゃがむ,しゃがむ,v5m;vi,,to squat,,,,,11,false,tanos
+v-n2-5571,蛇口,じゃぐち,n,,faucet; tap,XÀ KHẨU,,,,11,false,tanos
+v-n2-5572,弱点,じゃくてん,n,,weak point; weakness,NHƯỢC ĐIỂM,,,,11,false,tanos
+v-n2-5573,車庫,しゃこ,n,,garage; car shed,XA KHỐ,,,,12,false,tanos
+v-n2-5574,車掌,しゃしょう,n,,(train) conductor,XA CHƯỞNG,,,,12,false,tanos
+v-n2-5575,写生,しゃせい,n;vs;vt,,sketching; drawing from nature,TẢ SINH,,,,12,false,tanos
+v-n2-5576,社説,しゃせつ,n,,editorial,XÃ THUYẾT,,,,12,false,tanos
+v-n2-5577,シャッター,シャッター,n,,shutter,,,,,12,false,tanos
+v-n2-5578,車輪,しゃりん,n,,(car) wheel,XA LUÂN,,,,12,false,tanos
+v-n2-5579,洒落,しゃれ,n,,joke; pun; witticism,SÁI LẠC,,,,12,false,tanos
+v-n2-5580,集会,しゅうかい,n;vs;vi,,meeting; assembly,TẬP HỘI,,,,12,false,tanos
+v-n2-5581,住居,じゅうきょ,n;vs;vi,,dwelling; house; residence; address,TRÚ CƯ,,,,12,false,tanos
+v-n2-5582,集金,しゅうきん,n;vs;vt,,money collection,TẬP KIM,,,,12,false,tanos
+v-n2-5583,集合,しゅうごう,n;vs;vi,,gathering; assembly,TẬP HỢP,,,,12,false,tanos
+v-n2-5584,習字,しゅうじ,n,,penmanship,TẬP TỰ,,,,12,false,tanos
+v-n2-5585,修繕,しゅうぜん,n;vs;vt,,repair; mending,TU THIỆN,,,,12,false,tanos
+v-n2-5586,終点,しゅうてん,n,,terminus; last stop (e.g train),CHUNG ĐIỂM,,,,12,false,tanos
+v-n2-5587,重点,じゅうてん,n,,important point; lay stress on; emphasis,TRỌNG ĐIỂM,,,,12,false,tanos
+v-n2-5588,就任,しゅうにん,n;vs;vi,,inauguration; assumption of office,TỰU NHIỆM,,,,12,false,tanos
+v-n2-5589,周辺,しゅうへん,n;n-suf,,circumference; peripheral,CHU BIÊN,,,,12,false,tanos
+v-n2-5590,重役,じゅうやく,n,,director; high executive,TRỌNG DỊCH,,,,12,false,tanos
+v-n2-5591,終了,しゅうりょう,n;vs;vt,,end; close; termination,CHUNG LIỄU,,,,12,false,tanos
+v-n2-5592,重量,じゅうりょう,n,,heavyweight,TRỌNG LƯỢNG,,,,12,false,tanos
+v-n2-5593,重力,じゅうりょく,n,,gravity,TRỌNG LỰC,,,,12,false,tanos
+v-n2-5594,熟語,じゅくご,n,,idiom; kanji compound,THỤC NGỮ,,,,12,false,tanos
+v-n2-5595,祝日,しゅくじつ,n;adj-no,,national holiday,CHÚC NHẬT,,,,12,false,tanos
+v-n2-5596,縮小,しゅくしょう,n;vs;vt,,reduction; curtailment,SÚC TIỂU,,,,12,false,tanos
+v-n2-5597,受験,じゅけん,n;vs;vt,,taking an examination,THỤ NGHIỆM,,,,12,false,tanos
+v-n2-5598,主語,しゅご,n,,(gram) subject,CHỦ NGỮ,,,,12,false,tanos
+v-n2-5599,主人,しゅじん,n,,(one's own) husband,CHỦ NHÂN,,,,12,false,tanos
+v-n2-5600,出勤,しゅっきん,n;vs;vi,,going to work; at work,XUẤT CẦN,,,,12,false,tanos
+v-n2-5601,寿命,じゅみょう,n,,life span,THỌ MỆNH,,,,12,false,tanos
+v-n2-5602,主役,しゅやく,n;adj-no,,leading part,CHỦ DỊCH,,,,12,false,tanos
+v-n2-5603,受話器,じゅわき,n,,(telephone) receiver,THỤ THOẠI KHÍ,,,,12,false,tanos
+v-n2-5604,循環,じゅんかん,n;vs;vi,,circulation; rotation; cycle,TUẦN HOÀN,,,,12,false,tanos
+v-n2-5605,巡査,じゅんさ,n,,policeman,TUẦN TRA,,,,12,false,tanos
+v-n2-5606,順序,じゅんじょ,n,,order; sequence; procedure,THUẬN TỰ,,,,12,false,tanos
+v-n2-5607,純情,じゅんじょう,n;adj-na,,pure heart,THUẦN TÌNH,,,,12,false,tanos
+v-n2-5608,純粋,じゅんすい,adj-na;adj-no;n,,pure; genuine; unmixed,THUẦN TÚY,,,,12,false,tanos
+v-n2-5609,諸,しょ,pref,,various ~,CHƯ,,,,12,false,tanos
+v-n2-5610,消化,しょうか,n;vs;vt,,digestion,TIÊU HÓA,,,,12,false,tanos
+v-n2-5611,小学生,しょうがくせい,n,,elementary school pupil,TIỂU HỌC SINH,,,,12,false,tanos
+v-n2-5612,将棋,しょうぎ,n,,Japanese chess,TƯƠNG KỲ,,,,12,false,tanos
+v-n2-5613,蒸気,じょうき,n,,steam; vapor,CHƯNG KHÍ,,,,12,false,tanos
+v-n2-5614,定規,じょうぎ,n,,(measuring) ruler,ĐỊNH QUY,,,,12,false,tanos
+v-n2-5615,上級,じょうきゅう,n;adj-no,,advanced level; high grade; senior,THƯỢNG CẤP,,,,12,false,tanos
+v-n2-5616,商業,しょうぎょう,n;adj-no,,commerce; trade; business,THƯƠNG NGHIỆP,,,,12,false,tanos
+v-n2-5617,消極的,しょうきょくてき,adj-na,,passive,TIÊU CỰC ĐÍCH,,,,12,false,tanos
+v-n2-5618,賞金,しょうきん,n,,prize; monetary award,THƯỞNG KIM,,,,12,false,tanos
+v-n2-5619,上下,じょうげ,n,,high and low; up and down,THƯỢNG HẠ,,,,12,false,tanos
+v-n2-5620,障子,しょうじ,n,,paper sliding door,CHƯỚNG TỬ,,,,12,false,tanos
+v-n2-5621,商社,しょうしゃ,n,,trading company,THƯƠNG XÃ,,,,12,false,tanos
+v-n2-5622,乗車,じょうしゃ,n;vs;vi,,taking a train; entraining,THỪA XA,,,,12,false,tanos
+v-n2-5623,上旬,じょうじゅん,n,,first 10 days of month,THƯỢNG TUẦN,,,,12,false,tanos
+v-n2-5624,小数,しょうすう,n;adj-no,,fraction (part of); decimal,TIỂU SỐ,,,,12,false,tanos
+v-n2-5625,生ずる,しょうずる,vz;vt,,to cause; to arise; to be generated,SINH,,,,12,false,tanos
+v-n2-5626,商店,しょうてん,n,,shop; business firm,THƯƠNG ĐIẾM,,,,12,false,tanos
+v-n2-5627,焦点,しょうてん,n,,focus; point,TIÊU ĐIỂM,,,,12,false,tanos
+v-n2-5628,消毒,しょうどく,n;vs;vt,,disinfection,TIÊU ĐỘC,,,,12,false,tanos
+v-n2-5629,勝敗,しょうはい,n,,victory or defeat; issue (of battle),THẮNG BẠI,,,,12,false,tanos
+v-n2-5630,蒸発,じょうはつ,n;vs;vi,,evaporation; unexplained disappearance,CHƯNG PHÁT,,,,12,false,tanos
+v-n2-5631,上品,じょうひん,adj-na,,refined; elegant; well-mannered,THƯỢNG PHẨM,,,,12,false,tanos
+v-n2-5632,勝負,しょうぶ,n,,victory or defeat; game,THẮNG PHỤ,,,,12,false,tanos
+v-n2-5633,小便,しょうべん,n;vs;vi,,(col) urine; piss,TIỂU TIỆN,,,,12,false,tanos
+v-n2-5634,消防署,しょうぼうしょ,n,,fire station,TIÊU PHÒNG THỰ,,,,12,false,tanos
+v-n2-5635,正味,しょうみ,adj-no,,net (weight),CHÍNH VỊ,,,,12,false,tanos
+v-n2-5636,正面,しょうめん,n;adj-no;pref,,front,CHÍNH DIỆN,,,,12,false,tanos
+v-n2-5637,消耗,しょうもう,n;vs;vt,,exhaustion; consumption,TIÊU HAO,,,,12,false,tanos
+v-n2-5638,初級,しょきゅう,n;adj-no,,elementary level,SƠ CẤP,,,,12,false,tanos
+v-n2-5639,助教授,じょきょうじゅ,n,,assistant professor,TRỢ GIÁO THỤ,,,,12,false,tanos
+v-n2-5640,食塩,しょくえん,n,,table salt,THỰC DIÊM,,,,12,false,tanos
+v-n2-5641,職人,しょくにん,n,,artisan; craftsman,CHỨC NHÂN,,,,12,false,tanos
+v-n2-5642,職場,しょくば,n,,workplace,CHỨC TRƯỜNG,,,,12,false,tanos
+v-n2-5643,初旬,しょじゅん,adv;n,,first 10 days of the month,SƠ TUẦN,,,,12,false,tanos
+v-n2-5644,書籍,しょせき,n,,book; publication,THƯ TỊCH,,,,12,false,tanos
+v-n2-5645,食器,しょっき,n,,tableware,THỰC KHÍ,,,,12,false,tanos
+v-n2-5646,ショップ,ショップ,n,,a shop,,,,,12,false,tanos
+v-n2-5647,書店,しょてん,n,,bookshop,THƯ ĐIẾM,,,,12,false,tanos
+v-n2-5648,書道,しょどう,n,,calligraphy,THƯ ĐẠO,,,,12,false,tanos
+v-n2-5649,初歩,しょほ,n;adj-no,,elements; rudiments,SƠ BỘ,,,,12,false,tanos
+v-n2-5650,白髪,しらが,n;adj-no,,white or grey hair; trendy hair bleaching,BẠCH PHÁT,,,,12,false,tanos
+v-n2-5651,シリーズ,シリーズ,n,,series,,,,,12,false,tanos
+v-n2-5652,知り合い,しりあい,n,,acquaintance,TRI HỢP,,,,12,false,tanos
+v-n2-5653,私立,しりつ,n;adj-no,,private (establishment),TƯ LẬP,,,,12,false,tanos
+v-n2-5654,汁,しる,n;n-suf,,juice; soup,TRẤP,,,,13,false,tanos
+v-n2-5655,素人,しろうと,n,,layman; amateur; novice,TỐ NHÂN,,,,13,false,tanos
+v-n2-5656,芯,しん,n,,core; heart; wick,TÂM,,,,13,false,tanos
+v-n2-5657,新幹線,しんかんせん,n,,Shinkansen; Bullet Train,TÂN CÁN TUYẾN,,,,13,false,tanos
+v-n2-5658,真空,しんくう,n,,vacuum,CHÂN KHÔNG,,,,13,false,tanos
+v-n2-5659,人事,じんじ,n,,human resources; personnel management,NHÂN SỰ,,,,13,false,tanos
+v-n2-5660,心身,しんしん,n;adj-no,,mind and body,TÂM THÂN,,,,13,false,tanos
+v-n2-5661,信ずる,しんずる,vz;vt,,to believe,TÍN,,,,13,false,tanos
+v-n2-5662,人造,じんぞう,n;adj-no,,man-made; synthetic; artificial,NHÂN TẠO,,,,13,false,tanos
+v-n2-5663,寝台,しんだい,n,,bed,TẨM ĐÀI,,,,13,false,tanos
+v-n2-5664,診断,しんだん,n;vs;vt,,diagnosis,CHẨN ĐOẠN,,,,13,false,tanos
+v-n2-5665,侵入,しんにゅう,n;vs;vi,,invasion; raid; trespass,XÂM NHẬP,,,,13,false,tanos
+v-n2-5666,人文科学,じんぶんかがく,n,,social sciences; humanities,NHÂN VĂN KHOA HỌC,,,,13,false,tanos
+v-n2-5667,人命,じんめい,n,,(human) life,NHÂN MỆNH,,,,13,false,tanos
+v-n2-5668,深夜,しんや,n;adv,,late at night,THÂM DẠ,,,,13,false,tanos
+v-n2-5669,森林,しんりん,n;adj-no,,forest; woods,SÂM LÂM,,,,13,false,tanos
+v-n2-5670,親類,しんるい,n,,relative(s) (same as 親戚 (しんせき)),THÂN LOẠI,,,,13,false,tanos
+v-n2-5671,神話,しんわ,n,,myth; legend,THẦN THOẠI,,,,13,false,tanos
+v-n2-5672,水産,すいさん,n;adj-f,,marine products; fisheries,THỦY SẢN,,,,13,false,tanos
+v-n2-5673,炊事,すいじ,n;vs;vi,,cooking,XUY SỰ,,,,13,false,tanos
+v-n2-5674,水蒸気,すいじょうき,n,,water vapor; steam,THỦY CHƯNG KHÍ,,,,13,false,tanos
+v-n2-5675,水素,すいそ,n,,hydrogen,THỦY TỐ,,,,13,false,tanos
+v-n2-5676,垂直,すいちょく,adj-na;adj-no;n,,vertical; perpendicular,THÙY TRỰC,,,,13,false,tanos
+v-n2-5677,推定,すいてい,n;vs;vt,,presumption; assumption; estimation,THÔI ĐỊNH,,,,13,false,tanos
+v-n2-5678,水滴,すいてき,n,,drop of water,THỦY TÍCH,,,,13,false,tanos
+v-n2-5679,水筒,すいとう,n,,canteen; flask; water bottle,THỦY ĐỒNG,,,,13,false,tanos
+v-n2-5680,随筆,ずいひつ,n,,essays; miscellaneous writings,TÙY BÚT,,,,13,false,tanos
+v-n2-5681,水分,すいぶん,n,,moisture,THỦY PHÂN,,,,13,false,tanos
+v-n2-5682,水平,すいへい,adj-na;adj-no;n,,level; horizontal,THỦY BÌNH,,,,13,false,tanos
+v-n2-5683,水平線,すいへいせん,n,,horizon,THỦY BÌNH TUYẾN,,,,13,false,tanos
+v-n2-5684,水面,すいめん,n,,water's surface,THỦY DIỆN,,,,13,false,tanos
+v-n2-5685,水曜,すいよう,n,,Wednesday,THỦY DIỆU,,,,13,false,tanos
+v-n2-5686,図々しい,ずうずうしい,adj-i,,impudent; shameless,ĐỒ,,,,13,false,tanos
+v-n2-5687,ずうっと,ずうっと,adv,,all the time; all the way,,,,,13,false,tanos
+v-n2-5688,末っ子,すえっこ,n,,youngest child,MẠT TỬ,,,,13,false,tanos
+v-n2-5689,スカーフ,スカーフ,n,,scarf,,,,,13,false,tanos
+v-n2-5690,図鑑,ずかん,n,,picture book,ĐỒ GIÁM,,,,13,false,tanos
+v-n2-5691,隙,すき,n,,unguarded moment; chance,KHÍCH,,,,13,false,tanos
+v-n2-5692,杉,すぎ,n,,Japanese cedar,SAM,,,,13,false,tanos
+v-n2-5693,好き嫌い,すききらい,n,,likes and dislikes; taste,HẢO HIỀM,,,,13,false,tanos
+v-n2-5694,好き好き,すきずき,n,,matter of taste,HẢO HẢO,,,,13,false,tanos
+v-n2-5695,透き通る,すきとおる,v5r;vi,,to be(come) transparent,THẤU THÔNG,,,,13,false,tanos
+v-n2-5696,隙間,すきま,n,,crack; gap; opening,KHÍCH GIAN,,,,13,false,tanos
+v-n2-5697,スクール,スクール,n,,school,,,,,13,false,tanos
+v-n2-5698,少なくとも,すくなくとも,adv,,at least,THIỂU,,,,13,false,tanos
+v-n2-5699,図形,ずけい,n,,figure,ĐỒ HÌNH,,,,13,false,tanos
+v-n2-5700,鈴,すず,n,,bell,LINH,,,,13,false,tanos
+v-n2-5701,涼む,すずむ,v5m;vi,,to cool oneself; to cool off,LƯƠNG,,,,13,false,tanos
+v-n2-5702,スタート,スタート,n;vs;vt,,start,,,,,13,false,tanos
+v-n2-5703,スチュワーデス,スチュワーデス,n,,stewardess,,,,,13,false,tanos
+v-n2-5704,すっきり,すっきり,adv;adv-to;vs,,shapely; clear; neat,,,,,13,false,tanos
+v-n2-5705,ステージ,ステージ,n,,stage; performance,,,,,13,false,tanos
+v-n2-5706,ストッキング,ストッキング,n,,stockings,,,,,13,false,tanos
+v-n2-5707,ストップ,ストップ,n;vs;vt,,stop,,,,,13,false,tanos
+v-n2-5708,素直,すなお,adj-na;n,,obedient; meek; docile,TỐ TRỰC,,,,13,false,tanos
+v-n2-5709,頭脳,ずのう,n,,head; brains; intellect,ĐẦU NÃO,,,,13,false,tanos
+v-n2-5710,スピーカー,スピーカー,n,,speaker,,,,,13,false,tanos
+v-n2-5711,図表,ずひょう,n;adj-no,,chart; diagram; graph,ĐỒ BIỂU,,,,13,false,tanos
+v-n2-5712,スマート,スマート,adj-na,,smart; stylish; slim,,,,,13,false,tanos
+v-n2-5713,住まい,すまい,n,,dwelling; house,TRÚ,,,,13,false,tanos
+v-n2-5714,相撲,すもう,n,,sumo wrestling,TƯƠNG PHÁC,,,,13,false,tanos
+v-n2-5715,スライド,スライド,n,,slide,,,,,13,false,tanos
+v-n2-5716,ずらす,ずらす,v5s;vt,,to put off; to delay,,,,,13,false,tanos
+v-n2-5717,ずらり,ずらり,adv-to;adv,,in a line; in a row,,,,,13,false,tanos
+v-n2-5718,スリッパ,スリッパ,n,,slippers,,,,,13,false,tanos
+v-n2-5719,狡い,ずるい,adj-i,,sly; cunning,GIẢO,,,,13,false,tanos
+v-n2-5720,寸法,すんぽう,n,,measurement; size; dimension,THỐN PHÁP,,,,13,false,tanos
+v-n2-5721,税関,ぜいかん,n,,customs,THUẾ QUAN,,,,13,false,tanos
+v-n2-5722,製作,せいさく,n;vs;vt,,manufacture; production,CHẾ TÁC,,,,13,false,tanos
+v-n2-5723,制作,せいさく,n;vs;vt,,work (e.g.; film; book),CHẾ TÁC,,,,13,false,tanos
+v-n2-5724,清書,せいしょ,n;vs;vt,,clean copy,THANH THƯ,,,,13,false,tanos
+v-n2-5725,青少年,せいしょうねん,n,,youth; young person,THANH THIỂU NIÊN,,,,13,false,tanos
+v-n2-5726,整数,せいすう,n,,integer,CHỈNH SỐ,,,,13,false,tanos
+v-n2-5727,清掃,せいそう,n;vs;vt,,cleaning,THANH TẢO,,,,13,false,tanos
+v-n2-5728,生存,せいぞん,n;vs;vi,,existence; being; survival,SINH TỒN,,,,13,false,tanos
+v-n2-5729,政党,せいとう,n,,(member of) political party,CHÍNH ĐẢNG,,,,13,false,tanos
+v-n2-5730,性能,せいのう,n,,ability; capability,TÍNH NĂNG,,,,13,false,tanos
+v-n2-5731,整備,せいび,n;vs;vt,,maintenance; overhaul,CHỈNH BỊ,,,,13,false,tanos
+v-n2-5732,成分,せいぶん,n,,ingredient; component; composition,THÀNH PHÂN,,,,13,false,tanos
+v-n2-5733,性別,せいべつ,n,,sex; gender,TÍNH BIỆT,,,,13,false,tanos
+v-n2-5734,正方形,せいほうけい,n;adj-no,,square,CHÍNH PHƯƠNG HÌNH,,,,13,false,tanos
+v-n2-5735,正門,せいもん,n,,main gate; main entrance,CHÍNH MÔN,,,,13,false,tanos
+v-n2-5736,成立,せいりつ,n;vs;vi,,formation; establishment; completion,THÀNH LẬP,,,,14,false,tanos
+v-n2-5737,西暦,せいれき,n,,Christian Era; after (Christ’s) death (A.D.),TÂY LỊCH,,,,14,false,tanos
+v-n2-5738,背負う,せおう,v5u;vt,,to be burdened with; to carry on (one's) back or shoulder(s),BỐI PHỤ,,,,14,false,tanos
+v-n2-5739,赤道,せきどう,n,,equator,XÍCH ĐẠO,,,,14,false,tanos
+v-n2-5740,折角,せっかく,adv;n,,with trouble; at great pains; long-awaited,CHIẾT GIÁC,,,,14,false,tanos
+v-n2-5741,接近,せっきん,n;vs;vi,,getting closer; drawing nearer; approaching,TIẾP CẬN,,,,14,false,tanos
+v-n2-5742,接する,せっする,vs-s;vi,,to attend to (someone); to associate with,TIẾP,,,,14,false,tanos
+v-n2-5743,せっせと,せっせと,adv,,busily; away,,,,,14,false,tanos
+v-n2-5744,接続,せつぞく,n;vs;vt,,connection; union; join; link; changing trains,TIẾP TỤC,,,,14,false,tanos
+v-n2-5745,瀬戸物,せともの,n,,earthenware; crockery; china,LẠI HỘ VẬT,,,,14,false,tanos
+v-n2-5746,迫る,せまる,v5r;vi,,to draw near; to press,BÁCH,,,,14,false,tanos
+v-n2-5747,ゼミ,ゼミ,n,,seminar,,,,,14,false,tanos
+v-n2-5748,せめて,せめて,adv,,at least,,,,,14,false,tanos
+v-n2-5749,セメント,セメント,n,,cement,,,,,14,false,tanos
+v-n2-5750,栓,せん,n,,stopper; cork; stopcock,XUYÊN,,,,14,false,tanos
+v-n2-5751,前後,ぜんご,n,,front and back; before and after,TIỀN HẬU,,,,14,false,tanos
+v-n2-5752,全集,ぜんしゅう,n;n-suf,,complete works,TOÀN TẬP,,,,14,false,tanos
+v-n2-5753,扇子,せんす,n,,folding fan,PHIẾN TỬ,,,,14,false,tanos
+v-n2-5754,専制,せんせい,n;vs;adj-no,,despotism; autocracy,CHUYÊN CHẾ,,,,14,false,tanos
+v-n2-5755,先祖,せんぞ,n,,ancestor,TIÊN TỔ,,,,14,false,tanos
+v-n2-5756,先端,せんたん,n,,pointed end; tip,TIÊN ĐOAN,,,,14,false,tanos
+v-n2-5757,センチ,センチ,n,,centimeter,,,,,14,false,tanos
+v-n2-5758,先頭,せんとう,n,,head; lead; vanguard,TIÊN ĐẦU,,,,14,false,tanos
+v-n2-5759,全般,ぜんぱん,n,,(the) whole; general,TOÀN BAN,,,,14,false,tanos
+v-n2-5760,扇風機,せんぷうき,n,,electric fan,PHIẾN PHONG CƠ,,,,14,false,tanos
+v-n2-5761,洗面,せんめん,n;vs;vi,,wash up (one's face); have a wash,TẨY DIỆN,,,,14,false,tanos
+v-n2-5762,全力,ぜんりょく,n;adj-no,,all one's power; whole energy,TOÀN LỰC,,,,14,false,tanos
+v-n2-5763,線路,せんろ,n,,line; track; roadbed,TUYẾN LỘ,,,,14,false,tanos
+v-n2-5764,総,そう,pref,,gross; general; entire,TỔNG,,,,14,false,tanos
+v-n2-5765,相違,そうい,n;vs;vi,,difference; discrepancy; variation,TƯƠNG VI,,,,14,false,tanos
+v-n2-5766,雑巾,ぞうきん,n,,house-cloth; dust cloth,TẠP CÂN,,,,14,false,tanos
+v-n2-5767,増減,ぞうげん,n;vs;vt,,increase and decrease; fluctuation,TĂNG GIẢM,,,,14,false,tanos
+v-n2-5768,倉庫,そうこ,n,,storehouse; warehouse,THƯƠNG KHỐ,,,,14,false,tanos
+v-n2-5769,相互,そうご,n;adj-no,,mutual; reciprocal,TƯƠNG HỖ,,,,14,false,tanos
+v-n2-5770,創作,そうさく,n;vs;vt,,production; creation; work,SÁNG TÁC,,,,14,false,tanos
+v-n2-5771,葬式,そうしき,n,,funeral,TÁNG THỨC,,,,14,false,tanos
+v-n2-5772,造船,ぞうせん,n;vs;vi,,shipbuilding,TẠO THUYỀN,,,,14,false,tanos
+v-n2-5773,騒々しい,そうぞうしい,adj-i,,noisy; boisterous,TAO,,,,14,false,tanos
+v-n2-5774,増大,ぞうだい,n;vs;vt,,increase; growth,TĂNG ĐẠI,,,,14,false,tanos
+v-n2-5775,そうっと,そうっと,adv,,softly; cautiously; gently,,,,,14,false,tanos
+v-n2-5776,送別,そうべつ,n;vs;vt,,farewell; send-off,TỐNG BIỆT,,,,14,false,tanos
+v-n2-5777,草履,ぞうり,n,,Japanese sandals (footwear),THẢO LÝ,,,,14,false,tanos
+v-n2-5778,総理大臣,そうりだいじん,n,,Prime Minister,TỔNG LÝ ĐẠI THẦN,,,,14,false,tanos
+v-n2-5779,送料,そうりょう,n,,postage; carriage,TỐNG LIỆU,,,,14,false,tanos
+v-n2-5780,属する,ぞくする,vs-s;vi,,to belong to; to come under,THUỘC,,,,14,false,tanos
+v-n2-5781,続々,ぞくぞく,adv;adv-to,,successively; one after another,TỤC,,,,14,false,tanos
+v-n2-5782,速達,そくたつ,n;vs;vt,,express; special delivery,TỐC ĐẠT,,,,14,false,tanos
+v-n2-5783,測定,そくてい,n;vs;vt,,measurement,TRẮC ĐỊNH,,,,14,false,tanos
+v-n2-5784,測量,そくりょう,n;vs;vt,,measurement; surveying,TRẮC LƯỢNG,,,,14,false,tanos
+v-n2-5785,速力,そくりょく,n,,speed,TỐC LỰC,,,,14,false,tanos
+v-n2-5786,素質,そしつ,n,,talent; capability,TỐ CHẤT,,,,14,false,tanos
+v-n2-5787,祖先,そせん,n,,ancestor(s),TỔ TIÊN,,,,14,false,tanos
+v-n2-5788,そそっかしい,そそっかしい,adj-i,,careless; thoughtless,,,,,14,false,tanos
+v-n2-5789,卒直,そっちょく,adj-na;n,,frank; candid; honest,TỐT TRỰC,,,,14,false,tanos
+v-n2-5790,率直,そっちょく,adj-na;n,,frank; candid; straightforward; openhearted; direct; outspoken,SUẤT TRỰC,,,,14,false,tanos
+v-n2-5791,その他,そのほか,exp;n;adj-no,,besides,THA,,,,14,false,tanos
+v-n2-5792,剃る,そる,v5r;vt,,to shave,THẾ,,,,14,false,tanos
+v-n2-5793,それなのに,それなのに,conj,,though; although,,,,,14,false,tanos
+v-n2-5794,逸れる,それる,v1;vi,,to stray (turn) from subject; to go astray,DẬT,,,,14,false,tanos
+v-n2-5795,算盤,そろばん,n,,abacus,TOÁN BÀN,,,,14,false,tanos
+v-n2-5796,存じる,ぞんじる,v1;vt,,(humble) to know,TỒN,,,,14,false,tanos
+v-n2-5797,損得,そんとく,n,,loss and gain; advantage and disadvantage,TỔN ĐẮC,,,,14,false,tanos
+v-n2-5798,第,だい,pref,,~th,ĐỆ,,,,14,false,tanos
+v-n2-5799,タイア,タイア,n,,tire; tyre,,,,,14,false,tanos
+v-n2-5800,大学院,だいがくいん,n,,graduate school,ĐẠI HỌC VIỆN,,,,14,false,tanos
+v-n2-5801,大工,だいく,n,,carpenter,ĐẠI CÔNG,,,,14,false,tanos
+v-n2-5802,体系,たいけい,n;n-suf,,system; organization,THỂ HỆ,,,,14,false,tanos
+v-n2-5803,太鼓,たいこ,n,,drum; tambourine,THÁI CỔ,,,,14,false,tanos
+v-n2-5804,対策,たいさく,n,,counter-plan; counter-measure,ĐỐI SÁCH,,,,14,false,tanos
+v-n2-5805,大して,たいして,adv,,(not so) much; (not) very,ĐẠI,,,,14,false,tanos
+v-n2-5806,大小,だいしょう,n,,size,ĐẠI TIỂU,,,,14,false,tanos
+v-n2-5807,体制,たいせい,n,,order; system; structure,THỂ CHẾ,,,,14,false,tanos
+v-n2-5808,体積,たいせき,n,,capacity; volume,THỂ TÍCH,,,,14,false,tanos
+v-n2-5809,大層,たいそう,adv,,very much; greatly,ĐẠI TẦNG,,,,14,false,tanos
+v-n2-5810,体操,たいそう,n;vs;vi,,gymnastics; physical exercises; calisthenics,THỂ THAO,,,,14,false,tanos
+v-n2-5811,大木,たいぼく,n,,large tree,ĐẠI MỘC,,,,14,false,tanos
+v-n2-5812,代名詞,だいめいし,n,,pronoun,ĐẠI DANH TỪ,,,,14,false,tanos
+v-n2-5813,ダイヤグラム,ダイヤグラム,n,,diagram,,,,,14,false,tanos
+v-n2-5814,ダイヤモンド,ダイヤモンド,n,,diamond,,,,,14,false,tanos
+v-n2-5815,ダイヤル,ダイヤル,n;vs,,dial,,,,,14,false,tanos
+v-n2-5816,対立,たいりつ,n;vs;vi,,confrontation; opposition; antagonism,ĐỐI LẬP,,,,14,false,tanos
+v-n2-5817,田植え,たうえ,n,,rice planting,ĐIỀN THỰC,,,,14,false,tanos
+v-n2-5818,絶えず,たえず,adv,,constantly,TUYỆT,,,,15,false,tanos
+v-n2-5819,楕円,だえん,n,,ellipse,THỎA VIÊN,,,,15,false,tanos
+v-n2-5820,耕す,たがやす,v5s;vt,,to till; to plow; to cultivate,CANH,,,,15,false,tanos
+v-n2-5821,滝,たき,n,,waterfall,LANG,,,,15,false,tanos
+v-n2-5822,蓄える,たくわえる,v1;vt,,to save; to store; to lay in stock,SÚC,,,,15,false,tanos
+v-n2-5823,竹,たけ,n,,bamboo,TRÚC,,,,15,false,tanos
+v-n2-5824,但し,ただし,conj,,but; however; provided that,ĐÃN,,,,15,false,tanos
+v-n2-5825,立ち止まる,たちどまる,v5r;vi,,to stop; to halt; to stand still,LẬP CHỈ,,,,15,false,tanos
+v-n2-5826,脱線,だっせん,n;vs;vi,,derailment; digression,THOÁT TUYẾN,,,,15,false,tanos
+v-n2-5827,妥当,だとう,adj-na;n;vs,,proper; appropriate,THỎA ĐƯƠNG,,,,15,false,tanos
+v-n2-5828,例える,たとえる,v1;vt,,to compare; to liken,LỆ,,,,15,false,tanos
+v-n2-5829,頼もしい,たのもしい,adj-i,,reliable; promising,LẠI,,,,15,false,tanos
+v-n2-5830,ダブル,ダブル,n;adj-no,,double,,,,,15,false,tanos
+v-n2-5831,ダム,ダム,n,,dam,,,,,15,false,tanos
+v-n2-5832,溜息,ためいき,n,,a sigh,LƯU TỨC,,,,15,false,tanos
+v-n2-5833,足る,たる,v5r;vi,,to be sufficient; to be enough,TÚC,,,,15,false,tanos
+v-n2-5834,短期,たんき,adj-no;n,,short term,ĐOẢN KỲ,,,,15,false,tanos
+v-n2-5835,炭鉱,たんこう,n,,coal mine; coal pit,THÁN KHOÁNG,,,,15,false,tanos
+v-n2-5836,短所,たんしょ,n,,defect; weak point; disadvantage,ĐOẢN SỞ,,,,15,false,tanos
+v-n2-5837,淡水,たんすい,n;adj-no,,fresh water,ĐẠM THỦY,,,,15,false,tanos
+v-n2-5838,断水,だんすい,n;vs;vt,,water outage,ĐOẠN THỦY,,,,15,false,tanos
+v-n2-5839,単数,たんすう,adj-no;n,,singular (number),ĐƠN SỐ,,,,15,false,tanos
+v-n2-5840,団地,だんち,n,,housing complex,ĐOÀN ĐỊA,,,,15,false,tanos
+v-n2-5841,断定,だんてい,n;vs;vt,,conclusion; decision,ĐOẠN ĐỊNH,,,,15,false,tanos
+v-n2-5842,短編,たんぺん,n,,short (e.g.; story; film),ĐOẢN BIÊN,,,,15,false,tanos
+v-n2-5843,田ぼ,たんぼ,n,,paddy field; farm,ĐIỀN,,,,15,false,tanos
+v-n2-5844,誓う,ちかう,v5u;vt,,to swear; to vow,THỆ,,,,15,false,tanos
+v-n2-5845,地下水,ちかすい,n,,underground water,ĐỊA HẠ THỦY,,,,15,false,tanos
+v-n2-5846,近々,ちかぢか,adv,,soon; before long,CẬN,,,,15,false,tanos
+v-n2-5847,近付ける,ちかづける,v1;vt,,to bring near; to put close; to let come near,CẬN PHÓ,,,,15,false,tanos
+v-n2-5848,近寄る,ちかよる,v5r;vi,,to approach; to draw near,CẬN KÝ,,,,15,false,tanos
+v-n2-5849,力強い,ちからづよい,adj-i,,powerful; strong; vigorous,LỰC CƯỜNG,,,,15,false,tanos
+v-n2-5850,地質,ちしつ,n,,geological features,ĐỊA CHẤT,,,,15,false,tanos
+v-n2-5851,知人,ちじん,n,,friend; acquaintance,TRI NHÂN,,,,15,false,tanos
+v-n2-5852,地帯,ちたい,n,,area; zone,ĐỊA ĐỚI,,,,15,false,tanos
+v-n2-5853,縮む,ちぢむ,v5m;vi,,to shrink; to be contracted,SÚC,,,,15,false,tanos
+v-n2-5854,縮める,ちぢめる,v1;vt,,to shorten; to reduce; to shrink,SÚC,,,,15,false,tanos
+v-n2-5855,縮れる,ちぢれる,v1;vi,,to be wavy; to be curled,SÚC,,,,15,false,tanos
+v-n2-5856,チップ,チップ,n,,gratuity; tip; chip,,,,,15,false,tanos
+v-n2-5857,地点,ちてん,n,,site; point on a map,ĐỊA ĐIỂM,,,,15,false,tanos
+v-n2-5858,地名,ちめい,n,,place name,ĐỊA DANH,,,,15,false,tanos
+v-n2-5859,着々,ちゃくちゃく,adv;adv-to,,steadily,TRƯỚC,,,,15,false,tanos
+v-n2-5860,中間,ちゅうかん,n,,middle; midway; interim,TRUNG GIAN,,,,15,false,tanos
+v-n2-5861,中旬,ちゅうじゅん,n,,second third of a month,TRUNG TUẦN,,,,15,false,tanos
+v-n2-5862,抽象,ちゅうしょう,n;vs;vt,,abstract,TRỪU TƯỢNG,,,,15,false,tanos
+v-n2-5863,中世,ちゅうせい,n,,Middle Ages; medieval times,TRUNG THẾ,,,,15,false,tanos
+v-n2-5864,中性,ちゅうせい,n;adj-no,,neuter gender; neutral,TRUNG TÍNH,,,,15,false,tanos
+v-n2-5865,中途,ちゅうと,n,,in the middle; half-way,TRUNG ĐỒ,,,,15,false,tanos
+v-n2-5866,中年,ちゅうねん,n;adj-no,,middle-aged,TRUNG NIÊN,,,,15,false,tanos
+v-n2-5867,チョーク,チョーク,n,,chalk,,,,,15,false,tanos
+v-n2-5868,超過,ちょうか,n;vs;vi,,excess; being more than,SIÊU QUÁ,,,,15,false,tanos
+v-n2-5869,彫刻,ちょうこく,n;vs;vt,,carving; engraving; sculpture,ĐIÊU KHẮC,,,,15,false,tanos
+v-n2-5870,長所,ちょうしょ,n,,strong point; merit; advantage,TRƯỜNG SỞ,,,,15,false,tanos
+v-n2-5871,長女,ちょうじょ,n,,eldest daughter,TRƯỜNG NỮ,,,,15,false,tanos
+v-n2-5872,調整,ちょうせい,n;vs;vt,,regulation; adjustment; tuning,ĐIỀU CHỈNH,,,,15,false,tanos
+v-n2-5873,調節,ちょうせつ,n;vs;vt,,regulation; adjustment; control,ĐIỀU TIẾT,,,,15,false,tanos
+v-n2-5874,長短,ちょうたん,n,,length; long and short; +-,TRƯỜNG ĐOẢN,,,,15,false,tanos
+v-n2-5875,頂点,ちょうてん,n,,top; summit,ĐỈNH ĐIỂM,,,,15,false,tanos
+v-n2-5876,長男,ちょうなん,n,,eldest son,TRƯỜNG NAM,,,,15,false,tanos
+v-n2-5877,長方形,ちょうほうけい,n;adj-no,,rectangle; oblong,TRƯỜNG PHƯƠNG HÌNH,,,,15,false,tanos
+v-n2-5878,調味料,ちょうみりょう,n,,condiment; seasoning,ĐIỀU VỊ LIỆU,,,,15,false,tanos
+v-n2-5879,直後,ちょくご,n;adv,,immediately following,TRỰC HẬU,,,,15,false,tanos
+v-n2-5880,直線,ちょくせん,n;adj-no,,straight line,TRỰC TUYẾN,,,,15,false,tanos
+v-n2-5881,直前,ちょくぜん,n;adv,,just before,TRỰC TIỀN,,,,15,false,tanos
+v-n2-5882,直通,ちょくつう,n;vs;vi,,direct connection,TRỰC THÔNG,,,,15,false,tanos
+v-n2-5883,貯蔵,ちょぞう,n;vs;vt,,storage; preservation,TRỮ TÀNG,,,,15,false,tanos
+v-n2-5884,直角,ちょっかく,n;adj-na;adj-no,,right angle,TRỰC GIÁC,,,,15,false,tanos
+v-n2-5885,直径,ちょっけい,n,,diameter,TRỰC KÍNH,,,,15,false,tanos
+v-n2-5886,散らかす,ちらかす,v5s;vt,,to scatter around; to leave untidy,TÁN,,,,15,false,tanos
+v-n2-5887,散らかる,ちらかる,v5r;vi,,to be in disorder,TÁN,,,,15,false,tanos
+v-n2-5888,塵紙,ちりがみ,n,,tissue paper; toilet paper,TRẦN CHỈ,,,,15,false,tanos
+v-n2-5889,追加,ついか,n;vs;vt,,addition; supplement; appendix,TRUY GIA,,,,15,false,tanos
+v-n2-5890,通知,つうち,n;vs;vt,,notice; notification,THÔNG TRI,,,,15,false,tanos
+v-n2-5891,通帳,つうちょう,n,,bankbook,THÔNG TRƯỚNG,,,,15,false,tanos
+v-n2-5892,通用,つうよう,n;vs;vi,,popular use; circulation,THÔNG DỤNG,,,,15,false,tanos
+v-n2-5893,通路,つうろ,n,,passage; pathway,THÔNG LỘ,,,,15,false,tanos
+v-n2-5894,突き当たり,つきあたり,n,,end (e.g.; of street),ĐỘT ĐƯƠNG,,,,15,false,tanos
+v-n2-5895,突き当たる,つきあたる,v5r;vi,,to run into; to collide with,ĐỘT ĐƯƠNG,,,,15,false,tanos
+v-n2-5896,月日,つきひ,n,,time; years; days,NGUYỆT NHẬT,,,,15,false,tanos
+v-n2-5897,突っ込む,つっこむ,v5m;vt,,to plunge into; to stick into,,,,,15,false,tanos
+v-n2-5898,務める,つとめる,v1;vt,,to serve; to act,VỤ,,,,15,false,tanos
+v-n2-5899,努める,つとめる,v1;vi,,to try; to aim,NỖ,,,,16,false,tanos
+v-n2-5900,綱,つな,n,,rope,CƯƠNG,,,,16,false,tanos
+v-n2-5901,繋がり,つながり,n,,connection; link; relationship,HỆ,,,,16,false,tanos
+v-n2-5902,粒,つぶ,n,,grain,LẠP,,,,16,false,tanos
+v-n2-5903,潰す,つぶす,v5s;vt,,to smash; to waste,HỘI,,,,16,false,tanos
+v-n2-5904,潰れる,つぶれる,v1;vi,,to be smashed; to go bankrupt,HỘI,,,,16,false,tanos
+v-n2-5905,躓く,つまずく,v5k;vi,,to trip (over); to stumble,CHÍ,,,,16,false,tanos
+v-n2-5906,詰まる,つまる,v5r;vi,,to be blocked; to be packed,CẬT,,,,16,false,tanos
+v-n2-5907,爪,つめ,n,,fingernail or toenail,TRẢO,,,,16,false,tanos
+v-n2-5908,艶,つや,n,,gloss; glaze,DIỄM,,,,16,false,tanos
+v-n2-5909,強気,つよき,adj-na;adj-no;n,,firm; strong,CƯỜNG KHÍ,,,,16,false,tanos
+v-n2-5910,釣り合う,つりあう,v5u;vi,,to balance; to be in harmony; to suit,ĐIẾU HỢP,,,,16,false,tanos
+v-n2-5911,吊る,つる,v5r;vt,,to hang,ĐIẾU,,,,16,false,tanos
+v-n2-5912,吊す,つるす,v5s;vt,,to hang,ĐIẾU,,,,16,false,tanos
+v-n2-5913,テーマ,テーマ,n,,theme; project; topic (GER: Thema),,,,,16,false,tanos
+v-n2-5914,手洗い,てあらい,n,,restroom; lavatory,THỦ TẨY,,,,16,false,tanos
+v-n2-5915,定員,ていいん,n,,fixed number of regular personnel; capacity (e.g.; of boat),ĐỊNH VIÊN,,,,16,false,tanos
+v-n2-5916,定価,ていか,n,,established price,ĐỊNH GIÁ,,,,16,false,tanos
+v-n2-5917,低下,ていか,n;vs;vi,,fall; decline,ĐÊ HẠ,,,,16,false,tanos
+v-n2-5918,定期券,ていきけん,n,,commuter pass; season ticket,ĐỊNH KỲ KHOÁN,,,,16,false,tanos
+v-n2-5919,定休日,ていきゅうび,n,,regular holiday,ĐỊNH HƯU NHẬT,,,,16,false,tanos
+v-n2-5920,停止,ていし,n;vs;vt,,suspension; interruption; stoppage,ĐÌNH CHỈ,,,,16,false,tanos
+v-n2-5921,停車,ていしゃ,n;vs;vi,,stopping (e.g.; train),ĐÌNH XA,,,,16,false,tanos
+v-n2-5922,出入り,でいり,n;vs;vi,,in and out; coming and going,XUẤT NHẬP,,,,16,false,tanos
+v-n2-5923,出入口,でいりぐち,n,,exit and entrance,XUẤT NHẬP KHẨU,,,,16,false,tanos
+v-n2-5924,出入り口,でいりぐち,n,,exit and entrance,XUẤT NHẬP KHẨU,,,,16,false,tanos
+v-n2-5925,手入れ,ていれ,n;vs;vt,,repairs; maintenance,THỦ NHẬP,,,,16,false,tanos
+v-n2-5926,出来上がり,できあがり,n,,be finished; ready,XUẤT LAI THƯỢNG,,,,16,false,tanos
+v-n2-5927,出来上がる,できあがる,v5r;vi,,to be finished; to be ready,XUẤT LAI THƯỢNG,,,,16,false,tanos
+v-n2-5928,的確,てきかく,adj-na;n,,precise; accurate,ĐÍCH XÁC,,,,16,false,tanos
+v-n2-5929,適確,てきかく,adj-na;n,,precise; accurate,THÍCH XÁC,,,,16,false,tanos
+v-n2-5930,手首,てくび,n,,wrist,THỦ THỦ,,,,16,false,tanos
+v-n2-5931,凸凹,でこぼこ,n;adj-no;adj-na,,unevenness; roughness; ruggedness,ĐỘT AO,,,,16,false,tanos
+v-n2-5932,手頃,てごろ,adj-na;n,,moderate; handy,THỦ KHOẢNH,,,,16,false,tanos
+v-n2-5933,手ごろ,てごろ,adj-na;n,,handy; convenient suitable; reasoanble; moderate,THỦ,,,,16,false,tanos
+v-n2-5934,弟子,でし,n;adj-no,,pupil; disciple; apprentice,ĐỆ TỬ,,,,16,false,tanos
+v-n2-5935,手帳,てちょう,n,,notebook,THỦ TRƯỚNG,,,,16,false,tanos
+v-n2-5936,鉄橋,てっきょう,n,,iron bridge,THIẾT KIỀU,,,,16,false,tanos
+v-n2-5937,鉄砲,てっぽう,n,,gun,THIẾT PHÁO,,,,16,false,tanos
+v-n2-5938,テニスコート,テニスコート,n,,tennis court,,,,,16,false,tanos
+v-n2-5939,手拭い,てぬぐい,n,,(hand) towel,THỦ THỨC,,,,16,false,tanos
+v-n2-5940,手前,てまえ,n,,before; this side,THỦ TIỀN,,,,16,false,tanos
+v-n2-5941,出迎え,でむかえ,n,,meeting; reception,XUẤT NGHÊNH,,,,16,false,tanos
+v-n2-5942,出迎える,でむかえる,v1;vt,,to meet; to greet,XUẤT NGHÊNH,,,,16,false,tanos
+v-n2-5943,照らす,てらす,v5s;vt,,to shine on; to illuminate,CHIẾU,,,,16,false,tanos
+v-n2-5944,照る,てる,v5r;vi,,to shine,CHIẾU,,,,16,false,tanos
+v-n2-5945,展開,てんかい,n;vs;vt,,develop; expansion (opposite of compression),TRIỂN KHAI,,,,16,false,tanos
+v-n2-5946,伝記,でんき,n;adj-no,,biography; life story,TRUYỀN KÝ,,,,16,false,tanos
+v-n2-5947,電球,でんきゅう,n,,light bulb,ĐIỆN CẦU,,,,16,false,tanos
+v-n2-5948,点数,てんすう,n,,marks; points; score,ĐIỂM SỐ,,,,16,false,tanos
+v-n2-5949,伝染,でんせん,n;vs;vi,,contagion,TRUYỀN NHIỄM,,,,16,false,tanos
+v-n2-5950,電池,でんち,n,,battery,ĐIỆN TRÌ,,,,16,false,tanos
+v-n2-5951,電柱,でんちゅう,n,,telephone pole; telegraph pole; light pole,ĐIỆN TRỤ,,,,16,false,tanos
+v-n2-5952,転々,てんてん,adv;adv-to;n,,from one to another,CHUYỂN,,,,16,false,tanos
+v-n2-5953,天皇,てんのう,n,,Emperor of Japan,THIÊN HOÀNG,,,,16,false,tanos
+v-n2-5954,電波,でんぱ,n,,electro-magnetic wave,ĐIỆN BA,,,,16,false,tanos
+v-n2-5955,テンポ,テンポ,n,,tempo,,,,,16,false,tanos
+v-n2-5956,電流,でんりゅう,n,,electric current,ĐIỆN LƯU,,,,16,false,tanos
+v-n2-5957,電力,でんりょく,n,,electric power,ĐIỆN LỰC,,,,16,false,tanos
+v-n2-5958,問い合わせ,といあわせ,n,,inquiry,VẤN HỢP,,,,16,false,tanos
+v-n2-5959,銅,どう,n,,copper,ĐỒNG,,,,16,false,tanos
+v-n2-5960,同,どう,pref,,same ~,ĐỒNG,,,,16,false,tanos
+v-n2-5961,統一,とういつ,n;vs;vt,,unity; consolidation; uniformity,THỐNG NHẤT,,,,16,false,tanos
+v-n2-5962,峠,とうげ,n;n-suf,,ridge; (mountain) pass; difficult part,,,,,16,false,tanos
+v-n2-5963,統計,とうけい,n;vs;vt,,statistics,THỐNG KẾ,,,,16,false,tanos
+v-n2-5964,動作,どうさ,n,,action; movements; motions,ĐỘNG TÁC,,,,16,false,tanos
+v-n2-5965,東西,とうざい,n;adj-no,,East and West; whole country,ĐÔNG TÂY,,,,16,false,tanos
+v-n2-5966,当日,とうじつ,n;adv,,appointed day; very day,ĐƯƠNG NHẬT,,,,16,false,tanos
+v-n2-5967,投書,とうしょ,n;vs,,letter to the editor; letter from a reader; contribution,ĐẦU THƯ,,,,16,false,tanos
+v-n2-5968,登場,とうじょう,n;vs;vi,,entry (on stage),ĐĂNG TRƯỜNG,,,,16,false,tanos
+v-n2-5969,どうせ,どうせ,adv,,anyhow; in any case; at any rate,,,,,16,false,tanos
+v-n2-5970,灯台,とうだい,n,,lighthouse,ĐĂNG ĐÀI,,,,16,false,tanos
+v-n2-5971,盗難,とうなん,n,,theft; robbery,ĐẠO NAN,,,,16,false,tanos
+v-n2-5972,当番,とうばん,n;adj-no,,being on duty,ĐƯƠNG PHIÊN,,,,16,false,tanos
+v-n2-5973,等分,とうぶん,n;vs;vt,,division into equal parts,ĐẲNG PHÂN,,,,16,false,tanos
+v-n2-5974,透明,とうめい,adj-na;adj-no;n,,transparency; cleanness,THẤU MINH,,,,16,false,tanos
+v-n2-5975,灯油,とうゆ,n,,lamp oil; kerosene,ĐĂNG DU,,,,16,false,tanos
+v-n2-5976,童話,どうわ,n,,fairy tale,ĐỒNG THOẠI,,,,16,false,tanos
+v-n2-5977,溶かす,とかす,v5s;vt,,to melt; to dissolve,DUNG,,,,16,false,tanos
+v-n2-5978,尖る,とがる,v5r;vi,,to taper to a point; to become sharp,TIÊM,,,,16,false,tanos
+v-n2-5979,どきどき,どきどき,adv;adv-to,,throb; beat (fast),,,,,16,false,tanos
+v-n2-5980,特殊,とくしゅ,adj-na;adj-no;n,,special; unique,ĐẶC THÙ,,,,16,false,tanos
+v-n2-5981,特色,とくしょく,n,,characteristic; feature,ĐẶC SẮC,,,,17,false,tanos
+v-n2-5982,特定,とくてい,adj-no,,specific; special; particular,ĐẶC ĐỊNH,,,,17,false,tanos
+v-n2-5983,特売,とくばい,n;vs;vt,,special sale,ĐẶC MẠI,,,,17,false,tanos
+v-n2-5984,溶け込む,とけこむ,v5m;vi,,to melt into; to become a part of,,,,,17,false,tanos
+v-n2-5985,退ける,どける,v1;vt,,to dislodge; to put something out of the way,THOÁI,,,,17,false,tanos
+v-n2-5986,床の間,とこのま,n,,alcove,SÀNG GIAN,,,,17,false,tanos
+v-n2-5987,所々,ところどころ,adv;n,,here and there; some parts (of something),SỞ,,,,17,false,tanos
+v-n2-5988,都心,としん,n,,heart (of city),ĐÔ TÂM,,,,17,false,tanos
+v-n2-5989,戸棚,とだな,n,,cupboard; cabinet,HỘ BẰNG,,,,17,false,tanos
+v-n2-5990,どっと,どっと,adv,,suddenly,,,,,17,false,tanos
+v-n2-5991,整う,ととのう,v5u;vi,,to be prepared; to be in order; to be arranged,CHỈNH,,,,17,false,tanos
+v-n2-5992,留まる,とどまる,v5r;vi,,to be fixed; to abide; to stay (in the one place),LƯU,,,,17,false,tanos
+v-n2-5993,怒鳴る,どなる,v5r;vi,,to shout; to yell,NỘ MINH,,,,17,false,tanos
+v-n2-5994,殿,どの,suf,,Mister (mostly in addressing someone on an envelope),ĐIỆN,,,,17,false,tanos
+v-n2-5995,飛び込む,とびこむ,v5m;vi,,to jump in; to leap in; to plunge into,,,,,17,false,tanos
+v-n2-5996,捕える,とらえる,v1;vt,,to seize; to capture; to arrest,BỘ,,,,17,false,tanos
+v-n2-5997,取り入れる,とりいれる,v1;vt,,to harvest; to take in; to adopt,THỦ NHẬP,,,,17,false,tanos
+v-n2-5998,取り消す,とりけす,v5s;vt,,to cancel,THỦ TIÊU,,,,17,false,tanos
+v-n2-5999,取り出す,とりだす,v5s;vt,,to take out; to pick out,THỦ XUẤT,,,,17,false,tanos
+v-n2-6000,採る,とる,v5r;vt,,to adopt (measure; proposal); to pick (fruit),THẢI,,,,17,false,tanos
+v-n2-6001,捕る,とる,v5r;vt,,to take; to catch (fish),BỘ,,,,17,false,tanos
+v-n2-6002,丼,どんぶり,n,,porcelain bowl; bowl of rice with food on top,,,,,17,false,tanos
+v-n2-6003,内科,ないか,n,,internist clinic; internal medicine,NỘI KHOA,,,,17,false,tanos
+v-n2-6004,内線,ないせん,n,,phone extension,NỘI TUYẾN,,,,17,false,tanos
+v-n2-6005,ナイロン,ナイロン,n,,nylon,,,,,17,false,tanos
+v-n2-6006,仲直り,なかなおり,n;vs;vi,,reconciliation; make peace with,TRỌNG TRỰC,,,,17,false,tanos
+v-n2-6007,長引く,ながびく,v5k;vi,,to be prolonged; to drag on,TRƯỜNG DẪN,,,,17,false,tanos
+v-n2-6008,中指,なかゆび,n,,middle finger,TRUNG CHỈ,,,,17,false,tanos
+v-n2-6009,仲良し,なかよし,n;adj-no,,intimate friend; bosom buddy,TRỌNG LƯƠNG,,,,17,false,tanos
+v-n2-6010,慰める,なぐさめる,v1;vt,,to comfort; to console,ÚY,,,,17,false,tanos
+v-n2-6011,為す,なす,v5s;vt,,to accomplish; to do,VI,,,,17,false,tanos
+v-n2-6012,謎謎,なぞなぞ,n,,riddle,MÊ MÊ,,,,17,false,tanos
+v-n2-6013,懐かしい,なつかしい,adj-i,,dear; desired; missed,HOÀI,,,,17,false,tanos
+v-n2-6014,撫でる,なでる,v1;vt,,to brush gently; to stroke,PHỦ,,,,17,false,tanos
+v-n2-6015,斜め,ななめ,adj-no;adj-na;n,,diagonal; oblique,TÀ,,,,17,false,tanos
+v-n2-6016,何しろ,なにしろ,adv,,in any case; at any rate; anyhow; anyway; as you know; for you see; particularly,HÀ,,,,17,false,tanos
+v-n2-6017,何分,なにぶん,n;adj-no,,by all means; please,HÀ PHÂN,,,,17,false,tanos
+v-n2-6018,生意気,なまいき,adj-na;n,,impertinent; impudent,SINH Ý KHÍ,,,,17,false,tanos
+v-n2-6019,並木,なみき,n,,roadside tree; row of trees,TỊNH MỘC,,,,17,false,tanos
+v-n2-6020,倣う,ならう,v5u;vi,,to imitate; to follow; to emulate,PHỎNG,,,,17,false,tanos
+v-n2-6021,南極,なんきょく,n,,south pole; Antarctic,NAM CỰC,,,,17,false,tanos
+v-n2-6022,何とも,なんとも,adv,,really; very; extremely; terribly; awfully (not) anything; (not) at all; (not) a bit,HÀ,,,,17,false,tanos
+v-n2-6023,ナンバー,ナンバー,n,,number,,,,,17,false,tanos
+v-n2-6024,南米,なんべい,n,,South America,NAM MỄ,,,,17,false,tanos
+v-n2-6025,南北,なんぼく,n,,south and north,NAM BẮC,,,,17,false,tanos
+v-n2-6026,匂う,におう,v5u;vi,,to be fragrant; to smell,,,,,17,false,tanos
+v-n2-6027,逃がす,にがす,v5s;vt,,to let loose; to set free; to let escape,ĐÀO,,,,17,false,tanos
+v-n2-6028,憎い,にくい,adj-i,,hateful; abominable; detestable,TĂNG,,,,17,false,tanos
+v-n2-6029,憎む,にくむ,v5m;vt,,to hate; to detest,TĂNG,,,,17,false,tanos
+v-n2-6030,憎らしい,にくらしい,adj-i,,odious; hateful,TĂNG,,,,17,false,tanos
+v-n2-6031,にこにこ,にこにこ,adv;adv-to;vs,,smile sweetly; smiley,,,,,17,false,tanos
+v-n2-6032,濁る,にごる,v5r;vi,,to become muddy; to get cloudy,TRỌC,,,,17,false,tanos
+v-n2-6033,虹,にじ,adj-no;n,,rainbow,HỒNG,,,,17,false,tanos
+v-n2-6034,日時,にちじ,n,,date and time,NHẬT THỜI,,,,17,false,tanos
+v-n2-6035,日用品,にちようひん,n,,daily necessities,NHẬT DỤNG PHẨM,,,,17,false,tanos
+v-n2-6036,日課,にっか,n,,daily work; daily routine,NHẬT KHÓA,,,,17,false,tanos
+v-n2-6037,日程,にってい,n,,schedule,NHẬT TRÌNH,,,,17,false,tanos
+v-n2-6038,鈍い,にぶい,adj-i,,dull (e.g.; a knife); thickheaded; slow (opposite of fast); stupid,ĐỘN,,,,17,false,tanos
+v-n2-6039,入社,にゅうしゃ,n;vs;vi,,entry to a company,NHẬP XÃ,,,,17,false,tanos
+v-n2-6040,女房,にょうぼう,n,,wife,NỮ PHÒNG,,,,17,false,tanos
+v-n2-6041,睨む,にらむ,v5m;vt,,to glare at; to stare; to keep an eye on,NGHỄ,,,,17,false,tanos
+v-n2-6042,俄,にわか,adj-na;adj-no,,sudden; abrupt; unexpected,NGA,,,,17,false,tanos
+v-n2-6043,縫う,ぬう,v5u;vt,,to sew,PHÙNG,,,,17,false,tanos
+v-n2-6044,ネックレス,ネックレス,n,,necklace,,,,,17,false,tanos
+v-n2-6045,熱する,ねっする,vs-s;vt;vi,,to heat,NHIỆT,,,,17,false,tanos
+v-n2-6046,寝間着,ねまき,n,,sleep-wear; pajamas,TẨM GIAN TRƯỚC,,,,17,false,tanos
+v-n2-6047,寝巻,ねまき,n,,sleep-wear; pajamas,TẨM QUYỂN,,,,17,false,tanos
+v-n2-6048,狙い,ねらい,n,,aim,THƯ,,,,17,false,tanos
+v-n2-6049,狙う,ねらう,v5u;vt,,to aim at,THƯ,,,,17,false,tanos
+v-n2-6050,年度,ねんど,n;n-suf,,year; fiscal year,NIÊN ĐỘ,,,,17,false,tanos
+v-n2-6051,農産物,のうさんぶつ,n,,agricultural produce,NÔNG SẢN VẬT,,,,17,false,tanos
+v-n2-6052,農村,のうそん,n,,agricultural community,NÔNG THÔN,,,,17,false,tanos
+v-n2-6053,濃度,のうど,n,,concentration; density,NỒNG ĐỘ,,,,17,false,tanos
+v-n2-6054,農薬,のうやく,n,,agricultural chemicals,NÔNG DƯỢC,,,,17,false,tanos
+v-n2-6055,能率,のうりつ,n,,efficiency,NĂNG SUẤT,,,,17,false,tanos
+v-n2-6056,残らず,のこらず,adv,,completely; without exception,TÀN,,,,17,false,tanos
+v-n2-6057,上り,のぼり,n,,up-train (going to Tokyo); ascent,THƯỢNG,,,,17,false,tanos
+v-n2-6058,糊,のり,n,,glue; paste; starch,HỒ,,,,17,false,tanos
+v-n2-6059,乗換,のりかえ,n;vs;vi,,a transfer (e.g.; trains; buses),THỪA HOÁN,,,,17,false,tanos
+v-n2-6060,乗り換え,のりかえ,n;vs;vi,,(n) transfer (trains; buses; etc.),THỪA HOÁN,,,,17,false,tanos
+v-n2-6061,乗り越し,のりこし,n,,riding past (one's station),THỪA VIỆT,,,,17,false,tanos
+v-n2-6062,のろのろ,のろのろ,adv;adv-to;vs,,slowly; sluggishly,,,,,17,false,tanos
+v-n2-6063,呑気,のんき,adj-na;n,,carefree; optimistic; careless,THÔN KHÍ,,,,18,false,tanos
+v-n2-6064,灰色,はいいろ,n;adj-no,,grey; ashen,HÔI SẮC,,,,18,false,tanos
+v-n2-6065,俳句,はいく,n,,haiku poetry,BÀI CÚ,,,,18,false,tanos
+v-n2-6066,売店,ばいてん,n,,shop; stand,MẠI ĐIẾM,,,,18,false,tanos
+v-n2-6067,売買,ばいばい,n;vs;vt,,trade; buying and selling,MẠI MÃI,,,,18,false,tanos
+v-n2-6068,這う,はう,v5u;vi,,to creep; to crawl,GIÁ,,,,18,false,tanos
+v-n2-6069,剥す,はがす,v5s;vt,,to tear off; to peel off; to rip off,BÁC,,,,18,false,tanos
+v-n2-6070,剥がす,はがす,v5s;vt,,to tear off; to peel off; to rip off; to strip off; to skin; to flay; to disrobe; to deprive of; to detach; to disconnect,BÁC,,,,18,false,tanos
+v-n2-6071,秤,はかり,n,,scales; weighing machine,XỨNG,,,,18,false,tanos
+v-n2-6072,吐き気,はきけ,n,,nausea; sickness in the stomach,THỔ KHÍ,,,,18,false,tanos
+v-n2-6073,歯車,はぐるま,n,,gear; cog-wheel,XỈ XA,,,,18,false,tanos
+v-n2-6074,挟まる,はさまる,v5r;vi,,to get between; to be caught in,HIỆP,,,,18,false,tanos
+v-n2-6075,挟む,はさむ,v5m;vt,,to pinch; to hold between; to insert,HIỆP,,,,18,false,tanos
+v-n2-6076,梯子,はしご,n,,ladder; stairs,THÊ TỬ,,,,18,false,tanos
+v-n2-6077,始めに,はじめに,exp,,to begin with; first of all,THỦY,,,,18,false,tanos
+v-n2-6078,初めに,はじめに,exp,,to begin with; first of all,SƠ,,,,18,false,tanos
+v-n2-6079,パターン,パターン,n,,pattern,,,,,18,false,tanos
+v-n2-6080,肌着,はだぎ,n,,underwear,CƠ TRƯỚC,,,,18,false,tanos
+v-n2-6081,果して,はたして,adv,,as was expected; really,QUẢ,,,,18,false,tanos
+v-n2-6082,果たして,はたして,adv,,as was expected; just as one thought; sure enough,QUẢ,,,,18,false,tanos
+v-n2-6083,鉢,はち,n,,a bowl; a pot,BÁT,,,,18,false,tanos
+v-n2-6084,発揮,はっき,n;vs;vt,,exhibition; demonstration; display,PHÁT HUY,,,,18,false,tanos
+v-n2-6085,バック,バック,n,,back,,,,,18,false,tanos
+v-n2-6086,発想,はっそう,n;vs;vt,,idea; way of thinking (same as 考え方 (かんがえかた)),PHÁT TƯỞNG,,,,18,false,tanos
+v-n2-6087,発電,はつでん,n;vs;vt,,generation (e.g.; power),PHÁT ĐIỆN,,,,18,false,tanos
+v-n2-6088,発売,はつばい,n;vs;vt,,sale,PHÁT MẠI,,,,18,false,tanos
+v-n2-6089,話合い,はなしあい,n;vs,,discussion; talk,THOẠI HỢP,,,,18,false,tanos
+v-n2-6090,話し合い,はなしあい,n;vs,,discussion; talk; conference,THOẠI HỢP,,,,18,false,tanos
+v-n2-6091,話し掛ける,はなしかける,v1;vt,,to accost a person; to talk (to someone),THOẠI QUẢI,,,,18,false,tanos
+v-n2-6092,甚だしい,はなはだしい,adj-i,,extreme; excessive; terrible,THẬM,,,,18,false,tanos
+v-n2-6093,花火,はなび,n,,fireworks,HOA HỎA,,,,18,false,tanos
+v-n2-6094,花嫁,はなよめ,n,,bride,HOA GIÁ,,,,18,false,tanos
+v-n2-6095,跳ねる,はねる,v1;vi,,to jump; to leap,KHIÊU,,,,18,false,tanos
+v-n2-6096,破片,はへん,n,,fragment; broken piece,PHÁ PHIẾN,,,,18,false,tanos
+v-n2-6097,歯磨き,はみがき,n;vs;vi,,toothbrushing; toothpaste,XỈ MA,,,,18,false,tanos
+v-n2-6098,早口,はやくち,n;adj-no,,fast-talking,TẢO KHẨU,,,,18,false,tanos
+v-n2-6099,払い込む,はらいこむ,v5m;vt,,to deposit; to pay in,,,,,18,false,tanos
+v-n2-6100,払い戻す,はらいもどす,v5s;vt,,to repay; to pay back,PHẤT LỆ,,,,18,false,tanos
+v-n2-6101,針金,はりがね,n,,wire,CHÂM KIM,,,,18,false,tanos
+v-n2-6102,張り切る,はりきる,v5r,,to be in high spirits; to be full of vigor,TRƯƠNG THIẾT,,,,18,false,tanos
+v-n2-6103,反,はん,pref,,anti ~; counter ~,PHẢN,,,,18,false,tanos
+v-n2-6104,反映,はんえい,n;vs;vt,,reflection; influence,PHẢN ÁNH,,,,18,false,tanos
+v-n2-6105,半径,はんけい,n,,radius,BÁN KÍNH,,,,18,false,tanos
+v-n2-6106,判子,はんこ,n,,seal (used for signature),PHÁN TỬ,,,,18,false,tanos
+v-n2-6107,万歳,ばんざい,int;n;vs,,banzai; Long live ~!,VẠN TUẾ,,,,18,false,tanos
+v-n2-6108,判事,はんじ,n,,judge; justice,PHÁN SỰ,,,,18,false,tanos
+v-n2-6109,番地,ばんち,n,,house number; address,PHIÊN ĐỊA,,,,18,false,tanos
+v-n2-6110,パンツ,パンツ,n,,underpants,,,,,18,false,tanos
+v-n2-6111,バンド,バンド,n,,band,,,,,18,false,tanos
+v-n2-6112,半島,はんとう,n,,peninsula,BÁN ĐẢO,,,,18,false,tanos
+v-n2-6113,ハンドル,ハンドル,n,,handle; steering wheel,,,,,18,false,tanos
+v-n2-6114,非,ひ,n,,anti~; counter~; an~; non~,PHI,,,,18,false,tanos
+v-n2-6115,日当たり,ひあたり,n,,exposure to the sun; sunny place,NHẬT ĐƯƠNG,,,,18,false,tanos
+v-n2-6116,日帰り,ひがえり,n;vs;vi,,day trip,NHẬT QUY,,,,18,false,tanos
+v-n2-6117,日陰,ひかげ,n,,shadow,NHẬT ÂM,,,,18,false,tanos
+v-n2-6118,ぴかぴか,ぴかぴか,adv-to;adv;adj-no,,glitter; sparkle,,,,,18,false,tanos
+v-n2-6119,引受る,ひきうける,v1;vt,,to undertake; to take up; to take over,DẪN THỤ,,,,18,false,tanos
+v-n2-6120,引き返す,ひきかえす,v5s;vi,,to turn back; to go back; reverse,DẪN PHẢN,,,,18,false,tanos
+v-n2-6121,引算,ひきざん,n;vs;vt,,subtraction,DẪN TOÁN,,,,18,false,tanos
+v-n2-6122,引き出す,ひきだす,v5s;vt,,to pull out; to take out; to withdraw,DẪN XUẤT,,,,18,false,tanos
+v-n2-6123,引き止める,ひきとめる,v1;vt,,to keep back; to prevent; to hold back,DẪN CHỈ,,,,18,false,tanos
+v-n2-6124,卑怯,ひきょう,adj-na;n,,cowardice; meanness; unfairness,TI KHIẾP,,,,18,false,tanos
+v-n2-6125,引分け,ひきわけ,n,,a draw (in competition); tie game,DẪN PHÂN,,,,18,false,tanos
+v-n2-6126,引き分け,ひきわけ,n,,draw (in competition); tie game,DẪN PHÂN,,,,18,false,tanos
+v-n2-6127,陽射,ひざし,n,,sunlight; rays of the sun,DƯƠNG XẠ,,,,18,false,tanos
+v-n2-6128,日差し,ひざし,n,,sunlight,NHẬT SAI,,,,18,false,tanos
+v-n2-6129,肘,ひじ,n,,elbow,TRỬU,,,,18,false,tanos
+v-n2-6130,ピストル,ピストル,n,,pistol,,,,,18,false,tanos
+v-n2-6131,ビタミン,ビタミン,n,,vitamin,,,,,18,false,tanos
+v-n2-6132,ぴたり,ぴたり,adv;adv-to;vs,,exactly; close-fitting,,,,,18,false,tanos
+v-n2-6133,引っ掛かる,ひっかかる,v5r;vi,,to be caught in; to be stuck in,DẪN QUẢI,,,,18,false,tanos
+v-n2-6134,筆記,ひっき,n;vs;vt,,note taking; writing,BÚT KÝ,,,,18,false,tanos
+v-n2-6135,引っ繰り返る,ひっくりかえる,v5r;vi,,to be overturned; to be upset; to topple over; to be reversed,DẪN SÀO PHẢN,,,,18,false,tanos
+v-n2-6136,引っ越し,ひっこし,n;vs;vi,,moving (dwelling; office; etc.); changing residence,DẪN VIỆT,,,,18,false,tanos
+v-n2-6137,引っ込む,ひっこむ,v5m;vi,,to draw back; to sink; to cave in,,,,,18,false,tanos
+v-n2-6138,筆者,ひっしゃ,n,,writer; author,BÚT GIẢ,,,,18,false,tanos
+v-n2-6139,必需品,ひつじゅひん,n,,necessities; essential,TẤT NHU PHẨM,,,,18,false,tanos
+v-n2-6140,人差指,ひとさしゆび,n,,index finger,NHÂN SAI CHỈ,,,,18,false,tanos
+v-n2-6141,一通り,ひととおり,n;adj-no;adv,,general; briefly,NHẤT THÔNG,,,,18,false,tanos
+v-n2-6142,人通り,ひとどおり,n,,pedestrian traffic,NHÂN THÔNG,,,,18,false,tanos
+v-n2-6143,瞳,ひとみ,n,,pupil (of eye),ĐỒNG,,,,18,false,tanos
+v-n2-6144,一休み,ひとやすみ,n;vs;vi,,a rest,NHẤT HƯU,,,,19,false,tanos
+v-n2-6145,独り言,ひとりごと,n,,a soliloquy; a monologue; speaking to oneself,ĐỘC NGÔN,,,,19,false,tanos
+v-n2-6146,ビニール,ビニール,n;adj-no,,vinyl,,,,,19,false,tanos
+v-n2-6147,皮肉,ひにく,n;adj-na;adj-no,,cynicism; sarcasm,BÌ NHỤC,,,,19,false,tanos
+v-n2-6148,日日,ひにち,n,,date,NHẬT NHẬT,,,,19,false,tanos
+v-n2-6149,日にち,ひにち,n,,date (of a planned event; act; etc.); day,NHẬT,,,,19,false,tanos
+v-n2-6150,捻る,ひねる,v5r;vt,,to twist; to turn,NIỆP,,,,19,false,tanos
+v-n2-6151,日の入り,ひのいり,n,,sunset,NHẬT NHẬP,,,,19,false,tanos
+v-n2-6152,日の出,ひので,n,,sunrise,NHẬT XUẤT,,,,19,false,tanos
+v-n2-6153,響き,ひびき,n,,echo; sound,HƯỞNG,,,,19,false,tanos
+v-n2-6154,響く,ひびく,v5k;vi,,to resound; to affect,HƯỞNG,,,,19,false,tanos
+v-n2-6155,皮膚,ひふ,n,,skin,BÌ PHU,,,,19,false,tanos
+v-n2-6156,百科事典,ひゃっかじてん,n,,encyclopedia,BÁCH KHOA SỰ ĐIỂN,,,,19,false,tanos
+v-n2-6157,美容,びよう,n,,beauty of figure or form,MỸ DUNG,,,,19,false,tanos
+v-n2-6158,表紙,ひょうし,n,,front cover; binding,BIỂU CHỈ,,,,19,false,tanos
+v-n2-6159,標識,ひょうしき,n,,sign; mark,TIÊU THỨC,,,,19,false,tanos
+v-n2-6160,標準,ひょうじゅん,n,,standard; level,TIÊU CHUẨN,,,,19,false,tanos
+v-n2-6161,標本,ひょうほん,n,,example; specimen,TIÊU BẢN,,,,19,false,tanos
+v-n2-6162,評論,ひょうろん,n;vs;vt,,criticism; critique,BÌNH LUẬN,,,,19,false,tanos
+v-n2-6163,ビルディング,ビルディング,n,,building,,,,,19,false,tanos
+v-n2-6164,昼寝,ひるね,n;vs;vi,,nap (at home); siesta,TRÚ TẨM,,,,19,false,tanos
+v-n2-6165,広さ,ひろさ,n,,extent,QUẢNG,,,,19,false,tanos
+v-n2-6166,広場,ひろば,n,,plaza,QUẢNG TRƯỜNG,,,,19,false,tanos
+v-n2-6167,広々,ひろびろ,adv-to;adv;vs,,extensive; spacious,QUẢNG,,,,19,false,tanos
+v-n2-6168,ピンク,ピンク,n;adj-no,,pink,,,,,19,false,tanos
+v-n2-6169,便箋,びんせん,n,,writing paper; stationery,TIỆN TIÊN,,,,19,false,tanos
+v-n2-6170,瓶詰,びんづめ,n;vs;vt,,bottling; bottled,BÌNH CẬT,,,,19,false,tanos
+v-n2-6171,ファスナー,ファスナー,n,,fastener; zipper,,,,,19,false,tanos
+v-n2-6172,風船,ふうせん,n,,balloon,PHONG THUYỀN,,,,19,false,tanos
+v-n2-6173,不運,ふうん,n;adj-na,,unlucky; misfortune; bad luck,BẤT VẬN,,,,19,false,tanos
+v-n2-6174,不規則,ふきそく,adj-na;n,,irregularity; unsteadiness,BẤT QUY TẮC,,,,19,false,tanos
+v-n2-6175,普及,ふきゅう,n;vs;vt,,diffusion; spread,PHỔ CẬP,,,,19,false,tanos
+v-n2-6176,付近,ふきん,n;n-suf,,neighborhood; vicinity,PHÓ CẬN,,,,19,false,tanos
+v-n2-6177,副,ふく,n;pref,,vice ~,PHÓ,,,,19,false,tanos
+v-n2-6178,副詞,ふくし,n,,adverb,PHÓ TỪ,,,,19,false,tanos
+v-n2-6179,複写,ふくしゃ,n;vs;vt,,copy; duplicate,PHỨC TẢ,,,,19,false,tanos
+v-n2-6180,複数,ふくすう,adj-no;n,,plural; multiple,PHỨC SỐ,,,,19,false,tanos
+v-n2-6181,膨らます,ふくらます,v5s;vt,,to swell; to expand; to inflate,BÀNH,,,,19,false,tanos
+v-n2-6182,膨らむ,ふくらむ,v5m;vi,,to expand; to swell (out); to become inflated,BÀNH,,,,19,false,tanos
+v-n2-6183,不潔,ふけつ,adj-na;n,,unclean; dirty,BẤT KHIẾT,,,,19,false,tanos
+v-n2-6184,更ける,ふける,v1;vi,,to get late; to wear on,CANH,,,,19,false,tanos
+v-n2-6185,符号,ふごう,n,,sign; mark; symbol,PHÙ HIỆU,,,,19,false,tanos
+v-n2-6186,夫妻,ふさい,n,,man and wife; married couple,PHU THÊ,,,,19,false,tanos
+v-n2-6187,塞がる,ふさがる,v5r;vi,,to be plugged up; to be shut up,TẮC,,,,19,false,tanos
+v-n2-6188,塞ぐ,ふさぐ,v5g;vt,,to stuff; to close up; to block (up),TẮC,,,,19,false,tanos
+v-n2-6189,武士,ぶし,n,,warrior; samurai,VŨ SĨ,,,,19,false,tanos
+v-n2-6190,部首,ぶしゅ,n,,radical (of a kanji character),BỘ THỦ,,,,19,false,tanos
+v-n2-6191,襖,ふすま,n,,sliding screen,ÁO,,,,19,false,tanos
+v-n2-6192,附属,ふぞく,n;vs;vi,,attached; belonging; affiliated,PHỤ THUỘC,,,,19,false,tanos
+v-n2-6193,付属,ふぞく,n;vs;vi,,being attached (to); being affiliated (to); belonging (to); going with,PHÓ THUỘC,,,,19,false,tanos
+v-n2-6194,蓋,ふた,n,,cover; lid; cap,CÁI,,,,19,false,tanos
+v-n2-6195,物騒,ぶっそう,adj-na;n,,dangerous; disturbed; insecure,VẬT TAO,,,,19,false,tanos
+v-n2-6196,ぶつぶつ,ぶつぶつ,n;adv;adv-to,,grumbling; complaining in a small voice,,,,,19,false,tanos
+v-n2-6197,船便,ふなびん,n,,surface mail (ship),THUYỀN TIỆN,,,,19,false,tanos
+v-n2-6198,部品,ぶひん,n,,parts; accessories,BỘ PHẨM,,,,19,false,tanos
+v-n2-6199,吹雪,ふぶき,n,,snow storm,XUY TUYẾT,,,,19,false,tanos
+v-n2-6200,父母,ふぼ,n,,father and mother; parents,PHỤ MẪU,,,,19,false,tanos
+v-n2-6201,踏切,ふみきり,n,,railway crossing; level crossing; starting line; scratch; crossover,ĐẠP THIẾT,,,,19,false,tanos
+v-n2-6202,麓,ふもと,n,,the foot; the bottom; the base (of a mountain),LỘC,,,,19,false,tanos
+v-n2-6203,フライパン,フライパン,n,,fry pan; frying pan,,,,,19,false,tanos
+v-n2-6204,ブラウス,ブラウス,n,,blouse,,,,,19,false,tanos
+v-n2-6205,ブラシ,ブラシ,n,,brush,,,,,19,false,tanos
+v-n2-6206,プラットホーム,プラットホーム,n,,platform,,,,,19,false,tanos
+v-n2-6207,フリー,フリー,adj-na;n,,free,,,,,19,false,tanos
+v-n2-6208,振り仮名,ふりがな,n,,pronunciation key,CHẤN GIẢ DANH,,,,19,false,tanos
+v-n2-6209,振り向く,ふりむく,v5k;vt;vi,,to turn one's face; to turn around,CHẤN HƯỚNG,,,,19,false,tanos
+v-n2-6210,プリント,プリント,n;vs;vt,,print; handout,,,,,19,false,tanos
+v-n2-6211,古里,ふるさと,n,,home town; birthplace,CỔ LÝ,,,,19,false,tanos
+v-n2-6212,振舞う,ふるまう,v5u;vi,,to behave; to conduct,CHẤN VŨ,,,,19,false,tanos
+v-n2-6213,ブローチ,ブローチ,n,,brooch,,,,,19,false,tanos
+v-n2-6214,プログラム,プログラム,n,,program,,,,,19,false,tanos
+v-n2-6215,風呂敷,ふろしき,n,,wrapping cloth; cloth wrapper,PHONG LỮ PHU,,,,19,false,tanos
+v-n2-6216,ふわふわ,ふわふわ,adv-to;adv,,light; soft,,,,,19,false,tanos
+v-n2-6217,噴火,ふんか,n;vs;vi,,eruption,PHÚN HỎA,,,,19,false,tanos
+v-n2-6218,分解,ぶんかい,n;vs;vt,,analysis; disassembly,PHÂN GIẢI,,,,19,false,tanos
+v-n2-6219,文芸,ぶんげい,n,,literature; art and literature,VĂN NGHỆ,,,,19,false,tanos
+v-n2-6220,文献,ぶんけん,n,,literature; books (reference),VĂN HIẾN,,,,19,false,tanos
+v-n2-6221,噴水,ふんすい,n,,water fountain,PHÚN THỦY,,,,19,false,tanos
+v-n2-6222,分数,ぶんすう,n;adj-no,,fraction (in math),PHÂN SỐ,,,,19,false,tanos
+v-n2-6223,文体,ぶんたい,n,,literary style,VĂN THỂ,,,,19,false,tanos
+v-n2-6224,分布,ぶんぷ,n;vs;vi,,distribution,PHÂN BỐ,,,,19,false,tanos
+v-n2-6225,文房具,ぶんぼうぐ,n,,stationery,VĂN PHÒNG CỤ,,,,19,false,tanos
+v-n2-6226,文脈,ぶんみゃく,n,,context,VĂN MẠCH,,,,20,false,tanos
+v-n2-6227,分量,ぶんりょう,n,,amount; quantity,PHÂN LƯỢNG,,,,20,false,tanos
+v-n2-6228,分類,ぶんるい,n;vs;vt,,classification,PHÂN LOẠI,,,,20,false,tanos
+v-n2-6229,閉会,へいかい,n;vs;vt,,closure,BẾ HỘI,,,,20,false,tanos
+v-n2-6230,平気,へいき,adj-na;n,,coolness; calmness; unconcern,BÌNH KHÍ,,,,20,false,tanos
+v-n2-6231,並行,へいこう,n;vs;vi,,(going) side by side; concurrent; at the same time,TỊNH HÀNH,,,,20,false,tanos
+v-n2-6232,平日,へいじつ,adv;n,,weekday,BÌNH NHẬT,,,,20,false,tanos
+v-n2-6233,兵隊,へいたい,n,,soldier,BINH ĐỘI,,,,20,false,tanos
+v-n2-6234,平凡,へいぼん,adj-na;n,,common; ordinary,BÌNH PHÀM,,,,20,false,tanos
+v-n2-6235,平野,へいや,n,,plain; open field,BÌNH DÃ,,,,20,false,tanos
+v-n2-6236,凹む,へこむ,v5m;vi,,to be dented; to be indented,AO,,,,20,false,tanos
+v-n2-6237,隔てる,へだてる,v1;vt,,to be shut out,CÁCH,,,,20,false,tanos
+v-n2-6238,別荘,べっそう,n,,villa; vacation home; summer cottage,BIỆT TRANG,,,,20,false,tanos
+v-n2-6239,別々,べつべつ,adj-no;adj-na;n,,separately; individually,BIỆT,,,,20,false,tanos
+v-n2-6240,ベテラン,ベテラン,n;adj-no,,veteran,,,,,20,false,tanos
+v-n2-6241,ヘリコプター,ヘリコプター,n,,helicopter,,,,,20,false,tanos
+v-n2-6242,編集,へんしゅう,n;vs;vt,,editing; compilation; editorial (e.g.; committee),BIÊN TẬP,,,,20,false,tanos
+v-n2-6243,便所,べんじょ,n,,toilet; lavatory,TIỆN SỞ,,,,20,false,tanos
+v-n2-6244,ペンチ,ペンチ,n,,pliers (lit: pinchers),,,,,20,false,tanos
+v-n2-6245,ボーナス,ボーナス,n,,bonus,,,,,20,false,tanos
+v-n2-6246,望遠鏡,ぼうえんきょう,n,,telescope,VỌNG VIỄN KÍNH,,,,20,false,tanos
+v-n2-6247,方角,ほうがく,n,,direction; way,PHƯƠNG GIÁC,,,,20,false,tanos
+v-n2-6248,箒,ほうき,n,,broom,TRỬU,,,,20,false,tanos
+v-n2-6249,方言,ほうげん,n,,dialect,PHƯƠNG NGÔN,,,,20,false,tanos
+v-n2-6250,坊さん,ぼうさん,n,,Buddhist priest; monk,PHƯỜNG,,,,20,false,tanos
+v-n2-6251,防止,ぼうし,n;n-suf;vs,,prevention; check,PHÒNG CHỈ,,,,20,false,tanos
+v-n2-6252,法則,ほうそく,n,,law; rule,PHÁP TẮC,,,,20,false,tanos
+v-n2-6253,包帯,ほうたい,n;vs;vt,,bandage,BAO ĐỚI,,,,20,false,tanos
+v-n2-6254,膨大,ぼうだい,adj-na,,enormous; extensive,BÀNH ĐẠI,,,,20,false,tanos
+v-n2-6255,包丁,ほうちょう,n,,kitchen knife; carving knife,BAO ĐINH,,,,20,false,tanos
+v-n2-6256,方程式,ほうていしき,n,,equation,PHƯƠNG TRÌNH THỨC,,,,20,false,tanos
+v-n2-6257,防犯,ぼうはん,n;adj-no,,prevention of crime,PHÒNG PHẠM,,,,20,false,tanos
+v-n2-6258,方面,ほうめん,n;n-suf,,direction; area,PHƯƠNG DIỆN,,,,20,false,tanos
+v-n2-6259,放る,ほうる,v5r;vt,,to let go,PHÓNG,,,,20,false,tanos
+v-n2-6260,朗らか,ほがらか,adj-na,,bright; cheerful; melodious,LÃNG,,,,20,false,tanos
+v-n2-6261,牧場,ぼくじょう,n,,farm (livestock); pasture land,MỤC TRƯỜNG,,,,20,false,tanos
+v-n2-6262,牧畜,ぼくちく,n,,stock-farming,MỤC SÚC,,,,20,false,tanos
+v-n2-6263,保健,ほけん,n,,health preservation; hygiene; sanitation,BẢO KIỆN,,,,20,false,tanos
+v-n2-6264,募集,ぼしゅう,n;vs;vt,,recruitment,MỘ TẬP,,,,20,false,tanos
+v-n2-6265,干す,ほす,v5s;vt,,to air; to dry; to drink up,CAN,,,,20,false,tanos
+v-n2-6266,ポスター,ポスター,n,,poster,,,,,20,false,tanos
+v-n2-6267,北極,ほっきょく,n,,North Pole,BẮC CỰC,,,,20,false,tanos
+v-n2-6268,坊っちゃん,ぼっちゃん,n,,son (of others),PHƯỜNG,,,,20,false,tanos
+v-n2-6269,掘る,ほる,v5r;vt,,to dig; to excavate,QUẬT,,,,20,false,tanos
+v-n2-6270,彫る,ほる,v5r;vt,,to carve; to chisel,ĐIÊU,,,,20,false,tanos
+v-n2-6271,盆,ぼん,n,,Festival of the Dead; tray,BỒN,,,,20,false,tanos
+v-n2-6272,盆地,ぼんち,n,,basin (e.g.; between mountains),BỒN ĐỊA,,,,20,false,tanos
+v-n2-6273,本部,ほんぶ,n,,headquarters,BẢN BỘ,,,,20,false,tanos
+v-n2-6274,本来,ほんらい,adv;n;adj-no,,essentially; naturally; by nature,BẢN LAI,,,,20,false,tanos
+v-n2-6275,まあまあ,まあまあ,adj-no;adj-na;adv,,okay; so-so; decent,,,,,20,false,tanos
+v-n2-6276,枚数,まいすう,n,,the number of flat things,MAI SỐ,,,,20,false,tanos
+v-n2-6277,毎度,まいど,adv;n,,each time; common service-sector greeting,MỖI ĐỘ,,,,20,false,tanos
+v-n2-6278,枕,まくら,n;n-suf,,pillow,CHẨM,,,,20,false,tanos
+v-n2-6279,曲げる,まげる,v1;vt,,to bend; to crook; to lean,KHÚC,,,,20,false,tanos
+v-n2-6280,まごまご,まごまご,adv;vs,,confused; be at a loss,,,,,20,false,tanos
+v-n2-6281,摩擦,まさつ,n,,friction; rubbing; chafe,MA SÁT,,,,20,false,tanos
+v-n2-6282,マスク,マスク,n,,mask,,,,,20,false,tanos
+v-n2-6283,跨ぐ,またぐ,v5g;vt,,to step over/across; to stride over/across; to cross to stretch over; to span; to bridge; to saddle; to straddle,KHÓA,,,,20,false,tanos
+v-n2-6284,待合室,まちあいしつ,n,,waiting room,ĐÃI HỢP THẤT,,,,20,false,tanos
+v-n2-6285,待ち合わせる,まちあわせる,v1;vt;vi,,to rendezvous; to meet at a prearranged place and time,ĐÃI HỢP,,,,20,false,tanos
+v-n2-6286,街角,まちかど,n,,street corner,NHAI GIÁC,,,,20,false,tanos
+v-n2-6287,真っ暗,まっくら,adj-na;n,,total darkness,CHÂN ÁM,,,,20,false,tanos
+v-n2-6288,真っ黒,まっくろ,adj-na;adj-no;n,,pitch black,CHÂN HẮC,,,,20,false,tanos
+v-n2-6289,真っ青,まっさお,adj-na;n,,deep blue; ghastly pale,CHÂN THANH,,,,20,false,tanos
+v-n2-6290,真っ先,まっさき,n,,foremost; beginning,CHÂN TIÊN,,,,20,false,tanos
+v-n2-6291,真っ白,まっしろ,adj-na;adj-no;n,,pure white,CHÂN BẠCH,,,,20,false,tanos
+v-n2-6292,祭る,まつる,v5r;vt,,to deify; to enshrine,TẾ,,,,20,false,tanos
+v-n2-6293,窓口,まどぐち,n,,(ticket) window,SONG KHẨU,,,,20,false,tanos
+v-n2-6294,真似る,まねる,v1;vt,,to mimic; to imitate,CHÂN TỰ,,,,20,false,tanos
+v-n2-6295,マフラー,マフラー,n,,a winter scarf,,,,,20,false,tanos
+v-n2-6296,間も無く,まもなく,adv,,soon; in a short time,GIAN VÔ,,,,20,false,tanos
+v-n2-6297,間もなく,まもなく,adv,,soon; shortly; before long; in a short time; in a little while,GIAN,,,,20,false,tanos
+v-n2-6298,マラソン,マラソン,n,,marathon,,,,,20,false,tanos
+v-n2-6299,稀,まれ,adj-na,,rare; seldom,HY,,,,20,false,tanos
+v-n2-6300,回り道,まわりみち,n;vs,,detour,HỒI ĐẠO,,,,20,false,tanos
+v-n2-6301,満員,まんいん,n;adj-no,,full house; no vacancy; sold out,MÃN VIÊN,,,,20,false,tanos
+v-n2-6302,マンション,マンション,n,,multistory apartment house; condominium,,,,,20,false,tanos
+v-n2-6303,満点,まんてん,n,,perfect score,MÃN ĐIỂM,,,,20,false,tanos
+v-n2-6304,未,み,pref,,not yet ~,VỊ,,,,20,false,tanos
+v-n2-6305,見上げる,みあげる,v1;vt,,to look up at; to admire,KIẾN THƯỢNG,,,,20,false,tanos
+v-n2-6306,見送る,みおくる,v5r;vt,,to see off; to escort; to let pass,KIẾN TỐNG,,,,20,false,tanos
+v-n2-6307,見下ろす,みおろす,v5s;vt,,to overlook; to look down on something,KIẾN HẠ,,,,21,false,tanos
+v-n2-6308,見掛け,みかけ,n,,outward appearance,KIẾN QUẢI,,,,21,false,tanos
+v-n2-6309,三日月,みかづき,n,,crescent moon,TAM NHẬT NGUYỆT,,,,21,false,tanos
+v-n2-6310,岬,みさき,n,,cape (on coast),GIÁP,,,,21,false,tanos
+v-n2-6311,ミシン,ミシン,n,,sewing machine,,,,,21,false,tanos
+v-n2-6312,自ら,みずから,n,,for one's self; personally,TỰ,,,,21,false,tanos
+v-n2-6313,水着,みずぎ,n,,bathing suit (woman's),THỦY TRƯỚC,,,,21,false,tanos
+v-n2-6314,見出し,みだし,n,,heading; index,KIẾN XUẤT,,,,21,false,tanos
+v-n2-6315,道順,みちじゅん,n,,itinerary; route,ĐẠO THUẬN,,,,21,false,tanos
+v-n2-6316,見詰める,みつめる,v1;vt,,to stare at; to gaze at,KIẾN CẬT,,,,21,false,tanos
+v-n2-6317,見直す,みなおす,v5s;vt,,to look over again; to review,KIẾN TRỰC,,,,21,false,tanos
+v-n2-6318,見慣れる,みなれる,v1;vi,,to become used to seeing; to be familiar with,KIẾN QUÁN,,,,21,false,tanos
+v-n2-6319,醜い,みにくい,adj-i,,ugly,XÚ,,,,21,false,tanos
+v-n2-6320,実る,みのる,v5r;vi,,to bear fruit; to ripen,THỰC,,,,21,false,tanos
+v-n2-6321,身分,みぶん,n,,position; status,THÂN PHÂN,,,,21,false,tanos
+v-n2-6322,見本,みほん,n;adj-no,,sample,KIẾN BẢN,,,,21,false,tanos
+v-n2-6323,見舞う,みまう,v5u;vt,,to ask after (health); to visit,KIẾN VŨ,,,,21,false,tanos
+v-n2-6324,未満,みまん,n-suf;n;adv,,less than; insufficient,VỊ MÃN,,,,21,false,tanos
+v-n2-6325,名字,みょうじ,n,,surname; family name,DANH TỰ,,,,21,false,tanos
+v-n2-6326,ミリ,ミリ,pref,,milli-,,,,,21,false,tanos
+v-n2-6327,民間,みんかん,adj-no;n,,private; civilian,DÂN GIAN,,,,21,false,tanos
+v-n2-6328,民主,みんしゅ,n,,democratic,DÂN CHỦ,,,,21,false,tanos
+v-n2-6329,民謡,みんよう,n,,folk song; popular song,DÂN DAO,,,,21,false,tanos
+v-n2-6330,無限,むげん,n,,infinite,VÔ HẠN,,,,21,false,tanos
+v-n2-6331,無地,むじ,adj-no;n,,plain,VÔ ĐỊA,,,,21,false,tanos
+v-n2-6332,矛盾,むじゅん,n;vs;vi,,contradiction; inconsistency,MÂU THUẪN,,,,21,false,tanos
+v-n2-6333,無数,むすう,adj-no;adj-na;n,,countless number; infinite number,VÔ SỐ,,,,21,false,tanos
+v-n2-6334,紫,むらさき,n;adj-no,,purple color; violet,TỬ,,,,21,false,tanos
+v-n2-6335,群れ,むれ,n,,crowd; flock; herd,QUẦN,,,,21,false,tanos
+v-n2-6336,姪,めい,n,,niece,ĐIỆT,,,,21,false,tanos
+v-n2-6337,名作,めいさく,n,,masterpiece,DANH TÁC,,,,21,false,tanos
+v-n2-6338,名所,めいしょ,n,,famous place,DANH SỞ,,,,21,false,tanos
+v-n2-6339,迷信,めいしん,n,,superstition,MÊ TÍN,,,,21,false,tanos
+v-n2-6340,命ずる,めいずる,vz;vt,,to command; to appoint,MỆNH,,,,21,false,tanos
+v-n2-6341,名物,めいぶつ,n,,famous product; special product; speciality,DANH VẬT,,,,21,false,tanos
+v-n2-6342,銘々,めいめい,adv;adj-no;n,,each; individual,MINH,,,,21,false,tanos
+v-n2-6343,恵まれる,めぐまれる,v1;vi,,to be blessed with; to be rich in,HUỆ,,,,21,false,tanos
+v-n2-6344,巡る,めぐる,v5r;vi,,to go around,TUẦN,,,,21,false,tanos
+v-n2-6345,目指す,めざす,v5s;vt,,to aim at; to have an eye on,MỤC CHỈ,,,,21,false,tanos
+v-n2-6346,目覚し,めざまし,n,,alarm-clock,MỤC GIÁC,,,,21,false,tanos
+v-n2-6347,目下,めした,n,,at present; now,MỤC HẠ,,,,21,false,tanos
+v-n2-6348,目印,めじるし,n,,mark; sign; landmark,MỤC ẤN,,,,21,false,tanos
+v-n2-6349,目立つ,めだつ,v5t;vi,,to be conspicuous; to stand out,MỤC LẬP,,,,21,false,tanos
+v-n2-6350,めっきり,めっきり,adv;adv-to,,remarkably,,,,,21,false,tanos
+v-n2-6351,メニュー,メニュー,n,,menu,,,,,21,false,tanos
+v-n2-6352,目安,めやす,n,,criterion; aim,MỤC AN,,,,21,false,tanos
+v-n2-6353,免税,めんぜい,n;vs;vt,,tax exemption,MIỄN THUẾ,,,,21,false,tanos
+v-n2-6354,面積,めんせき,n,,area,DIỆN TÍCH,,,,21,false,tanos
+v-n2-6355,面倒臭い,めんどうくさい,adj-i,,bother to do; tiresome,DIỆN ĐẢO XÚ,,,,21,false,tanos
+v-n2-6356,モーター,モーター,n,,motor,,,,,21,false,tanos
+v-n2-6357,儲かる,もうかる,v5r;vi,,to be profitable; to yield a profit,TRỮ,,,,21,false,tanos
+v-n2-6358,儲ける,もうける,v1;vt,,to earn; to have (bear; beget) a child,TRỮ,,,,21,false,tanos
+v-n2-6359,申し訳ない,もうしわけない,exp;adj-i,,inexcusable; I am sorry,THÂN DỊCH,,,,21,false,tanos
+v-n2-6360,木材,もくざい,n,,lumber; timber; wood,MỘC TÀI,,,,21,false,tanos
+v-n2-6361,目次,もくじ,n,,table of contents,MỤC THỨ,,,,21,false,tanos
+v-n2-6362,凭れる,もたれる,v1;vi,,to lean against; to lean on; to recline on,BẰNG,,,,21,false,tanos
+v-n2-6363,モダン,モダン,adj-na,,modern,,,,,21,false,tanos
+v-n2-6364,餅,もち,n,,sticky rice cake,BÍNH,,,,21,false,tanos
+v-n2-6365,モデル,モデル,n,,a fashion model,,,,,21,false,tanos
+v-n2-6366,元々,もともと,adv;adj-no,,originally; by nature; from the start,NGUYÊN,,,,21,false,tanos
+v-n2-6367,物置,ものおき,n,,storage room,VẬT TRÍ,,,,21,false,tanos
+v-n2-6368,物語る,ものがたる,v5r;vt,,to tell; to indicate,VẬT NGỮ,,,,21,false,tanos
+v-n2-6369,物差し,ものさし,n,,ruler; measure,VẬT SAI,,,,21,false,tanos
+v-n2-6370,物凄い,ものすごい,adj-i,,earth-shattering; staggering; to a very great extent,VẬT THÊ,,,,21,false,tanos
+v-n2-6371,モノレール,モノレール,n,,monorail,,,,,21,false,tanos
+v-n2-6372,揉む,もむ,v5m;vt,,to rub; to crumple (up); to wrinkle,NHU,,,,21,false,tanos
+v-n2-6373,催し,もよおし,n,,event; festivities; function,THÔI,,,,21,false,tanos
+v-n2-6374,盛る,もる,v5r;vt,,to serve (food); to fill up; to prescribe,THỊNH,,,,21,false,tanos
+v-n2-6375,問答,もんどう,n;vs;vt,,questions and answers; dialogue,VẤN ĐÁP,,,,21,false,tanos
+v-n2-6376,喧しい,やかましい,adj-i,,noisy; loud; clamorous; boisterous,HUYÊN,,,,21,false,tanos
+v-n2-6377,夜間,やかん,n;adv,,at night; nighttime,DẠ GIAN,,,,21,false,tanos
+v-n2-6378,役者,やくしゃ,n,,actor,DỊCH GIẢ,,,,21,false,tanos
+v-n2-6379,役所,やくしょ,n,,government office; public office,DỊCH SỞ,,,,21,false,tanos
+v-n2-6380,役人,やくにん,n,,government official,DỊCH NHÂN,,,,21,false,tanos
+v-n2-6381,薬品,やくひん,n,,medicine(s); chemical(s),DƯỢC PHẨM,,,,21,false,tanos
+v-n2-6382,役目,やくめ,n,,duty; business,DỊCH MỤC,,,,21,false,tanos
+v-n2-6383,火傷,やけど,n;vs;vi,,burn; scald,HỎA THƯƠNG,,,,21,false,tanos
+v-n2-6384,夜行,やこう,n;vs;vi,,night train; night travel,DẠ HÀNH,,,,21,false,tanos
+v-n2-6385,矢印,やじるし,n,,directing arrow,THỈ ẤN,,,,21,false,tanos
+v-n2-6386,家主,やぬし,n,,landlord,GIA CHỦ,,,,21,false,tanos
+v-n2-6387,軟らかい,やわらかい,adj-i,,soft; tender; limp,NHUYỄN,,,,21,false,tanos
+v-n2-6388,遊園地,ゆうえんち,n,,amusement park,DU VIÊN ĐỊA,,,,21,false,tanos
+v-n2-6389,夕刊,ゆうかん,n,,evening paper,TỊCH SAN,,,,22,false,tanos
+v-n2-6390,郵送,ゆうそう,n;vs;vt,,mailing,BƯU TỐNG,,,,22,false,tanos
+v-n2-6391,夕立,ゆうだち,n,,(sudden) evening shower (rain),TỊCH LẬP,,,,22,false,tanos
+v-n2-6392,夕日,ゆうひ,n,,(in) the evening sun; setting sun,TỊCH NHẬT,,,,22,false,tanos
+v-n2-6393,悠々,ゆうゆう,adj-t;adv-to,,quiet; calm; leisurely,DU,,,,22,false,tanos
+v-n2-6394,有料,ゆうりょう,adj-no;n,,admission-paid; toll,HỮU LIỆU,,,,22,false,tanos
+v-n2-6395,浴衣,ゆかた,n,,bathrobe; informal summer kimono,DỤC Y,,,,22,false,tanos
+v-n2-6396,行方,ゆくえ,n,,one's whereabouts,HÀNH PHƯƠNG,,,,22,false,tanos
+v-n2-6397,湯気,ゆげ,n,,steam,THANG KHÍ,,,,22,false,tanos
+v-n2-6398,輸血,ゆけつ,n;vs;vt,,blood transfusion,THÂU HUYẾT,,,,22,false,tanos
+v-n2-6399,輸送,ゆそう,n;vs;vt,,transport; transportation,THÂU TỐNG,,,,22,false,tanos
+v-n2-6400,湯飲み,ゆのみ,n,,teacup,THANG ẨM,,,,22,false,tanos
+v-n2-6401,湯飲,ゆのみ,n,,teacup,THANG ẨM,,,,22,false,tanos
+v-n2-6402,緩い,ゆるい,adj-i,,loose; lenient; slow,HOÃN,,,,22,false,tanos
+v-n2-6403,溶岩,ようがん,n,,lava,DUNG NHAM,,,,22,false,tanos
+v-n2-6404,用語,ようご,n,,term; terminology,DỤNG NGỮ,,,,22,false,tanos
+v-n2-6405,要旨,ようし,n,,gist; essentials; summary,YẾU CHỈ,,,,22,false,tanos
+v-n2-6406,幼児,ようじ,n,,infant; baby; child,ẤU NHI,,,,22,false,tanos
+v-n2-6407,容積,ようせき,n,,capacity; volume,DUNG TÍCH,,,,22,false,tanos
+v-n2-6408,幼稚,ようち,n,,infancy; childish; infantile,ẤU TRĨ,,,,22,false,tanos
+v-n2-6409,幼稚園,ようちえん,n,,kindergarten,ẤU TRĨ VIÊN,,,,22,false,tanos
+v-n2-6410,用途,ようと,n,,use; usefulness,DỤNG ĐỒ,,,,22,false,tanos
+v-n2-6411,羊毛,ようもう,n;adj-no,,wool,DƯƠNG MAO,,,,22,false,tanos
+v-n2-6412,漸く,ようやく,adv,,at last; finally; hardly,TIỆM,,,,22,false,tanos
+v-n2-6413,要領,ようりょう,n,,gist; essentials; outline,YẾU LÃNH,,,,22,false,tanos
+v-n2-6414,欲張り,よくばり,n;adj-na,,greedy,DỤC TRƯƠNG,,,,22,false,tanos
+v-n2-6415,余計,よけい,adj-na,,too much; unnecessary; abundance; surplus; excess; superfluity,DƯ KẾ,,,,22,false,tanos
+v-n2-6416,余所,よそ,n;adj-no,,another place; somewhere else; strange parts,DƯ SỞ,,,,22,false,tanos
+v-n2-6417,四つ角,よつかど,n,,four corners; crossroads,TỨ GIÁC,,,,22,false,tanos
+v-n2-6418,酔っ払い,よっぱらい,n,,drunkard,TÚY PHẤT,,,,22,false,tanos
+v-n2-6419,予備,よび,n;adj-no,,preparation; spare,DỰ BỊ,,,,22,false,tanos
+v-n2-6420,呼び掛ける,よびかける,v1;vt,,to call out to; to accost; to address (crowd); to appeal,HÔ QUẢI,,,,22,false,tanos
+v-n2-6421,呼び出す,よびだす,v5s;vt,,to summon; to call (e.g.; phone),HÔ XUẤT,,,,22,false,tanos
+v-n2-6422,蘇る,よみがえる,v5r;vi,,to be resurrected; to be revived,TÔ,,,,22,false,tanos
+v-n2-6423,慶ぶ,よろこぶ,v5b;vt;vi,,to be delighted; to be glad,KHÁNH,,,,22,false,tanos
+v-n2-6424,来日,らいにち,n;vs;vi,,coming to Japan; visit to Japan,LAI NHẬT,,,,22,false,tanos
+v-n2-6425,落第,らくだい,n;vs;vi,,failure; dropping out of a class,LẠC ĐỆ,,,,22,false,tanos
+v-n2-6426,ラッシュアワー,ラッシュアワー,n,,rush hour,,,,,22,false,tanos
+v-n2-6427,欄,らん,n;n-suf,,column of text (e.g.; as in a newspaper),LAN,,,,22,false,tanos
+v-n2-6428,ランチ,ランチ,n,,lunch,,,,,22,false,tanos
+v-n2-6429,ランニング,ランニング,n,,running; tank top,,,,,22,false,tanos
+v-n2-6430,乱暴,らんぼう,n;adj-na;vs,,rude; violent; rough,LOẠN BẠO,,,,22,false,tanos
+v-n2-6431,理科,りか,n,,science,LÝ KHOA,,,,22,false,tanos
+v-n2-6432,利害,りがい,n,,advantages and disadvantages; interest,LỢI HẠI,,,,22,false,tanos
+v-n2-6433,リズム,リズム,n,,rhythm,,,,,22,false,tanos
+v-n2-6434,リットル,リットル,n,,liter,,,,,22,false,tanos
+v-n2-6435,リポート,リポート,n;vs;vt,,report; paper,,,,,22,false,tanos
+v-n2-6436,リボン,リボン,n,,ribbon,,,,,22,false,tanos
+v-n2-6437,略す,りゃくす,v5s;vt,,to abbreviate,LƯỢC,,,,22,false,tanos
+v-n2-6438,流域,りゅういき,n,,(river) basin,LƯU VỰC,,,,22,false,tanos
+v-n2-6439,両,りょう,pref;adj-no,,both ~,LƯỠNG,,,,22,false,tanos
+v-n2-6440,両側,りょうがわ,n;adj-no,,both sides,LƯỠNG TRẮC,,,,22,false,tanos
+v-n2-6441,漁師,りょうし,n,,fisherman,NGƯ SƯ,,,,22,false,tanos
+v-n2-6442,領事,りょうじ,n,,consul,LÃNH SỰ,,,,22,false,tanos
+v-n2-6443,領収,りょうしゅう,n;vs;vt,,receipt; voucher,LÃNH THU,,,,22,false,tanos
+v-n2-6444,臨時,りんじ,adj-no;n,,temporary; special; extraordinary,LÂM THỜI,,,,22,false,tanos
+v-n2-6445,留守番,るすばん,n;vs;vi,,care-taking; caretaker; house-watching,LƯU THỦ PHIÊN,,,,22,false,tanos
+v-n2-6446,零点,れいてん,n,,zero; no marks,LINH ĐIỂM,,,,22,false,tanos
+v-n2-6447,冷凍,れいとう,n;vs;vt,,freezing; cold storage; refrigeration,LÃNH ĐÔNG,,,,22,false,tanos
+v-n2-6448,レインコート,レインコート,n,,raincoat,,,,,22,false,tanos
+v-n2-6449,レクリェーション,レクリェーション,n,,recreation,,,,,22,false,tanos
+v-n2-6450,レジャー,レジャー,n,,leisure,,,,,22,false,tanos
+v-n2-6451,列島,れっとう,n,,chain of islands,LIỆT ĐẢO,,,,22,false,tanos
+v-n2-6452,煉瓦,れんが,n,,brick,LUYỆN NGÕA,,,,22,false,tanos
+v-n2-6453,連合,れんごう,n;vs;vt,,union; alliance,LIÊN HỢP,,,,22,false,tanos
+v-n2-6454,レンズ,レンズ,n,,lens,,,,,22,false,tanos
+v-n2-6455,ローマ字,ローマじ,n,,romanization; Roman letters (alphabet),TỰ,,,,22,false,tanos
+v-n2-6456,録音,ろくおん,n;vs;vt,,(audio) recording,LỤC ÂM,,,,22,false,tanos
+v-n2-6457,ロッカー,ロッカー,n,,locker,,,,,22,false,tanos
+v-n2-6458,ロビー,ロビー,n,,lobby,,,,,22,false,tanos
+v-n2-6459,論ずる,ろんずる,vz;vt,,to argue; to discuss,LUẬN,,,,22,false,tanos
+v-n2-6460,和,わ,n,,Japanese style,HÒA,,,,22,false,tanos
+v-n2-6461,和英,わえい,n,,Japanese-English,HÒA ANH,,,,22,false,tanos
+v-n2-6462,我,わが,adj-pn,,our ~,NGÃ,,,,22,false,tanos
+v-n2-6463,若々しい,わかわかしい,adj-i,,youthful; young,NHƯỢC,,,,22,false,tanos
+v-n2-6464,詫びる,わびる,v1;vt,,to apologize,SÁ,,,,22,false,tanos
+v-n2-6465,和服,わふく,n,,Japanese clothes,HÒA PHỤC,,,,22,false,tanos
+v-n2-6466,割合に,わりあいに,adv,,relatively; comparatively,CÁT HỢP,,,,22,false,tanos
+v-n2-6467,割算,わりざん,n;vs;vt,,division (math),CÁT TOÁN,,,,22,false,tanos
+v-n2-6468,割と,わりと,adv,,relatively; comparatively,CÁT,,,,22,false,tanos
+v-n2-6469,割引,わりびき,n,,discount,CÁT DẪN,,,,22,false,tanos
+v-n2-6470,ワンピース,ワンピース,n,,one-piece dress,,,,,22,false,tanos
+v-n2-6471,ごと,ごと,other,,whole ~; all of ~,,,,,23,false,tanos
+v-n2-6472,さす,さす,other,,to open; hold (an umbrella),,,,,23,false,tanos
+v-n2-6473,いち,いち,other,,No. 1 ~ (in),,,,,23,false,tanos
+v-n2-6474,おしまい,おしまい,other,,end up ~,,,,,23,false,tanos
+v-n2-6475,化,か,other,,action of making something,HÓA,,,,23,false,tanos
+v-n2-6476,難い,がたい,other,,hard (difficult) to do ~,NAN,,,,23,false,tanos
+v-n2-6477,がち,がち,other,,tend to do ~,,,,,23,false,tanos
+v-n2-6478,刊,かん,other,,~ issued (magazine; newspaper),SAN,,,,23,false,tanos
+v-n2-6479,巻,かん,other,,volume,QUYỂN,,,,23,false,tanos
+v-n2-6480,館,かん,other,,~ hall; ~ building,QUÁN,,,,23,false,tanos
+v-n2-6481,期,き,other,,~age; ~period,KỲ,,,,23,false,tanos
+v-n2-6482,器,き,other,,device; equipment,KHÍ,,,,23,false,tanos
+v-n2-6483,教,きょう,other,,religion,GIÁO,,,,23,false,tanos
+v-n2-6484,きる,きる,other,,nevertheless; to carry through,,,,,23,false,tanos
+v-n2-6485,圏,けん,other,,bloc; sphere; area,KHUYÊN,,,,23,false,tanos
+v-n2-6486,校,こう,other,,counter for school,HIỆU,,,,23,false,tanos
+v-n2-6487,産,さん,other,,made in ~,SẢN,,,,23,false,tanos
+v-n2-6488,時間目,じかんめ,other,,~th hour; ~th period,THỜI GIAN MỤC,,,,23,false,tanos
+v-n2-6489,社,しゃ,other,,counter for company,XÃ,,,,23,false,tanos
+v-n2-6490,省,しょう,other,,kind of ministry,TỈNH,,,,23,false,tanos
+v-n2-6491,勝,しょう,other,,count for victory,THẮNG,,,,23,false,tanos
+v-n2-6492,条,じょう,other,,counter for article,ĐIỀU,,,,23,false,tanos
+v-n2-6493,済,ずみ,other,,finished,TẾ,,,,23,false,tanos
+v-n2-6494,船,せん,other,,counter for ships,THUYỀN,,,,23,false,tanos
+v-n2-6495,戦,せん,other,,counter for games; matches,CHIẾN,,,,23,false,tanos
+v-n2-6496,沿い,そい,other,,along,DUYÊN,,,,23,false,tanos
+v-n2-6497,艘,そう,other,,counter for ships,TAO,,,,23,false,tanos
+v-n2-6498,団,だん,other,,group; corps; party,ĐOÀN,,,,23,false,tanos
+v-n2-6499,帳,ちょう,other,,~ book; notebook,TRƯỚNG,,,,23,false,tanos
+v-n2-6500,遣い,づかい,other,,use of ~,KHIỂN,,,,23,false,tanos
+v-n2-6501,滴,てき,other,,drop,TÍCH,,,,23,false,tanos
+v-n2-6502,等,とう,other,,level; place,ĐẲNG,,,,23,false,tanos
+v-n2-6503,ところ,ところ,other,,about to do ~,,,,,23,false,tanos
+v-n2-6504,泊,はく,other,,counter for staying (e.g.; 2 nights),BẠC,,,,23,false,tanos
+v-n2-6505,病,びょう,other,,kind of disease,BỆNH,,,,23,false,tanos
+v-n2-6506,遍,へん,other,,time,BIẾN,,,,23,false,tanos
+v-n2-6507,ほう,ほう,other,,(in comparison),,,,,23,false,tanos
+v-n2-6508,もち,もち,other,,person who has ~,,,,,23,false,tanos
+v-n2-6509,領,りょう,other,,territory,LÃNH,,,,23,false,tanos
+v-n2-6510,論,ろん,other,,theory,LUẬN,,,,23,false,tanos
+v-n2-6511,あいまい,あいまい,other,,vague; ambiguous,,,,,23,false,tanos
+v-n2-6512,あくび,あくび,other,,yawn,,,,,23,false,tanos
+v-n2-6513,飽くまで,あくまで,other,,to the end; to the last; stubbornly,BÃO,,,,23,false,tanos
+v-n2-6514,あちらこちら,あちらこちら,other,,here and there,,,,,23,false,tanos
+v-n2-6515,あぶる,あぶる,other,,to scorch; to roast,,,,,23,false,tanos
+v-n2-6516,あふれる,あふれる,other,,to flood; to overflow,,,,,23,false,tanos
+v-n2-6517,あみもの,あみもの,other,,knitting; web,,,,,23,false,tanos
+v-n2-6518,あらわす,あらわす,other,,to write; to publish,,,,,23,false,tanos
+v-n2-6519,あれこれ,あれこれ,other,,one thing or another; this and that,,,,,23,false,tanos
+v-n2-6520,言い付ける,いいつける,other,,to tell; to order,NGÔN PHÓ,,,,23,false,tanos
+v-n2-6521,いきなり,いきなり,other,,all of a sudden,,,,,23,false,tanos
+v-n2-6522,いちいち,いちいち,other,,one by one; separately,,,,,23,false,tanos
+v-n2-6523,一段と,いちだんと,other,,by far; greater,NHẤT ĐOẠN,,,,23,false,tanos
+v-n2-6524,行っていらっしゃい,いっていらっしゃい,other,,have a nice day; see you,HÀNH,,,,23,false,tanos
+v-n2-6525,いってきます,いってきます,other,,(Lit.) I'll go and come back; 'I'm going; see you later',,,,,23,false,tanos
+v-n2-6526,いってまいります,いってまいります,other,,(Lit.) I'll go and come back; 'I'm going; see you later',,,,,23,false,tanos
+v-n2-6527,いよいよ,いよいよ,other,,more and more; increasingly; at last,,,,,23,false,tanos
+v-n2-6528,うどん,うどん,other,,udon noodles (Japanese traditional noodles),,,,,23,false,tanos
+v-n2-6529,うなずく,うなずく,other,,to nod,,,,,23,false,tanos
+v-n2-6530,羨む,うらやむ,other,,to envy,TIỆN,,,,23,false,tanos
+v-n2-6531,うんと,うんと,other,,a great deal; very much,,,,,23,false,tanos
+v-n2-6532,おおざっぱ,おおざっぱ,other,,rough (not precise); broad; sketchy,,,,,23,false,tanos
+v-n2-6533,大凡,おおよそ,other,,about; approximately,ĐẠI PHÀM,,,,23,false,tanos
+v-n2-6534,おかけください,おかけください,other,,please sit down,,,,,23,false,tanos
+v-n2-6535,おかげさまで,おかげさまで,other,,Thanks to god; thanks to you,,,,,23,false,tanos
+v-n2-6536,おかず,おかず,other,,side dish; accompaniment for rice dishes,,,,,23,false,tanos
+v-n2-6537,おかまいなく,おかまいなく,other,,please don't fuss over me,,,,,23,false,tanos
+v-n2-6538,お気の毒に,おきのどくに,other,,I'm sorry to hear that…,KHÍ ĐỘC,,,,23,false,tanos
+v-n2-6539,お元気で,おげんきで,other,,Take care',NGUYÊN KHÍ,,,,23,false,tanos
+v-n2-6540,伯父さん,おじさん,other,,(hon.) middle-aged gentleman; uncle,BÁ PHỤ,,,,23,false,tanos
+v-n2-6541,小父さん,おじさん,other,,(hon.) middle-aged gentleman; uncle,TIỂU PHỤ,,,,23,false,tanos
+v-n2-6542,叔父さん,おじさん,other,,(hon.) middle-aged gentleman; uncle,THÚC PHỤ,,,,23,false,tanos
+v-n2-6543,お世話になりました,おせわになりました,other,,I've been in your care,THẾ THOẠI,,,,23,false,tanos
+v-n2-6544,小母さん,おばさん,other,,lady; woman; ma'am,TIỂU MẪU,,,,23,false,tanos
+v-n2-6545,おはよう,おはよう,other,,(abbr.) Good morning,,,,,23,false,tanos
+v-n2-6546,お待ちください,おまちください,other,,Please wait a moment,ĐÃI,,,,23,false,tanos
+v-n2-6547,おまちどおさま,おまちどおさま,other,,Sorry to have kept you waiting,,,,,23,false,tanos
+v-n2-6548,おめでたい,おめでたい,other,,happy event; matter for congratulation,,,,,23,false,tanos
+v-n2-6549,おやつ,おやつ,other,,between meal snack; afternoon refreshment,,,,,23,false,tanos
+v-n2-6550,かけざん,かけざん,other,,multiplication,,,,,23,false,tanos
+v-n2-6551,火口,かこう,other,,crater (of a volcano),HỎA KHẨU,,,,23,false,tanos
+v-n2-6552,かしこまりました,かしこまりました,other,,Certainly,,,,,24,false,tanos
+v-n2-6553,かしょ,かしょ,other,,passage; place,,,,,24,false,tanos
+v-n2-6554,かじる,かじる,other,,to chew; to bite (at),,,,,24,false,tanos
+v-n2-6555,下線,かせん,other,,underline; underscore,HẠ TUYẾN,,,,24,false,tanos
+v-n2-6556,加速度,かそくど,other,,acceleration,GIA TỐC ĐỘ,,,,24,false,tanos
+v-n2-6557,かたかな,かたかな,other,,katakana,,,,,24,false,tanos
+v-n2-6558,かたづく,かたづく,other,,to put in order; to dispose of; to solve,,,,,24,false,tanos
+v-n2-6559,勝手に,かってに,other,,arbitrarily; ,THẮNG THỦ,,,,24,false,tanos
+v-n2-6560,かび,かび,other,,mold; mildew,,,,,24,false,tanos
+v-n2-6561,構いません,かまいません,other,,it's all right; one doesn’t mind,CẤU,,,,24,false,tanos
+v-n2-6562,からかう,からかう,other,,to ridicule; to make fun of,,,,,24,false,tanos
+v-n2-6563,かるた,かるた,other,,playing cards (POR: carta),,,,,24,false,tanos
+v-n2-6564,寒帯,かんたい,other,,frigid zone,HÀN ĐỚI,,,,24,false,tanos
+v-n2-6565,きっかけ,きっかけ,other,,prompt; trigger; cue,,,,,24,false,tanos
+v-n2-6566,くしゃみ,くしゃみ,other,,sneeze,,,,,24,false,tanos
+v-n2-6567,くたびれる,くたびれる,other,,to get tired; to wear out,,,,,24,false,tanos
+v-n2-6568,くだらない,くだらない,other,,good-for-nothing; stupid; worthless,,,,,24,false,tanos
+v-n2-6569,くっつく,くっつく,other,,to adhere to; to keep close to,,,,,24,false,tanos
+v-n2-6570,くっつける,くっつける,other,,to attach,,,,,24,false,tanos
+v-n2-6571,くどい,くどい,other,,verbose; importunate; heavy (taste),,,,,24,false,tanos
+v-n2-6572,くるむ,くるむ,other,,to be enveloped by; to wrap up,,,,,24,false,tanos
+v-n2-6573,くれぐれも,くれぐれも,other,,repeatedly; sincerely; earnestly,,,,,24,false,tanos
+v-n2-6574,形容動詞,けいようどうし,other,,adjectival noun; quasi-adjective,HÌNH DUNG ĐỘNG TỪ,,,,24,false,tanos
+v-n2-6575,激増,げきぞう,other,,sudden increase,KÍCH TĂNG,,,,24,false,tanos
+v-n2-6576,現,げん,other,,present; incumbent,HIỆN,,,,24,false,tanos
+v-n2-6577,高,こう,other,,high (level) ~,CAO,,,,24,false,tanos
+v-n2-6578,こうして,こうして,other,,like this; with this,,,,,24,false,tanos
+v-n2-6579,こうようもみじ,こうようもみじ,other,,(Japanese) maple,,,,,24,false,tanos
+v-n2-6580,こくせき,こくせき,other,,nationality,,,,,24,false,tanos
+v-n2-6581,こしらえる,こしらえる,other,,to make; to manufacture,,,,,24,false,tanos
+v-n2-6582,ごちそうさま,ごちそうさま,other,,Thank you for the meal,,,,,24,false,tanos
+v-n2-6583,こちらこそ,こちらこそ,other,,it is I who should say so,,,,,24,false,tanos
+v-n2-6584,言付ける,ことづける,other,,to leave a message,NGÔN PHÓ,,,,24,false,tanos
+v-n2-6585,こないだ,こないだ,other,,the other day; lately; recently,,,,,24,false,tanos
+v-n2-6586,ゴム,ゴム,other,,gum; rubber,,,,,24,false,tanos
+v-n2-6587,ごめんください,ごめんください,other,,May I come in; Is anyone here,,,,,24,false,tanos
+v-n2-6588,堪える,こらえる,other,,to bear; to endure; to put up with,KHAM,,,,24,false,tanos
+v-n2-6589,コンクリート,コンクリート,other,,concrete,,,,,24,false,tanos
+v-n2-6590,こんばんは,こんばんは,other,,good evening,,,,,24,false,tanos
+v-n2-6591,最,さい,other,,the most ~,TỐI,,,,24,false,tanos
+v-n2-6592,逆様,さかさま,other,,reverse; upside down,NGHỊCH DẠNG,,,,24,false,tanos
+v-n2-6593,一昨昨日,さきおととい,other,,two days before yesterday; three days ago,NHẤT TẠC TẠC NHẬT,,,,24,false,tanos
+v-n2-6594,さようなら,さようなら,other,,good-bye,,,,,24,false,tanos
+v-n2-6595,さわやか,さわやか,other,,fresh; refreshing,,,,,24,false,tanos
+v-n2-6596,仕上がる,しあがる,other,,to be finished,SĨ THƯỢNG,,,,24,false,tanos
+v-n2-6597,しいんと,しいんと,other,,silent (as the grave); (deathly) quiet,,,,,24,false,tanos
+v-n2-6598,塩辛,しおから,other,,salty (taste),DIÊM TÂN,,,,24,false,tanos
+v-n2-6599,しかくしかくい,しかくしかくい,other,,square,,,,,24,false,tanos
+v-n2-6600,しつこい,しつこい,other,,insistent; obstinate,,,,,24,false,tanos
+v-n2-6601,しっぽ,しっぽ,other,,tail (animal),,,,,24,false,tanos
+v-n2-6602,しつれいしました,しつれいしました,other,,Excuse me.; I'm sorry.,,,,,24,false,tanos
+v-n2-6603,しびれる,しびれる,other,,to become numb,,,,,24,false,tanos
+v-n2-6604,しぼむ,しぼむ,other,,to wither; to shrivel,,,,,24,false,tanos
+v-n2-6605,しみじみ,しみじみ,other,,keenly; deeply; heartily,,,,,24,false,tanos
+v-n2-6606,しめた,しめた,other,,I've got it; all right; fine,,,,,24,false,tanos
+v-n2-6607,しめる,しめる,other,,to be wet; to become wet; to be damp,,,,,24,false,tanos
+v-n2-6608,しゃっくり,しゃっくり,other,,hiccough; hiccup,,,,,24,false,tanos
+v-n2-6609,しゃぶる,しゃぶる,other,,to suck; to chew,,,,,24,false,tanos
+v-n2-6610,じゃんけん,じゃんけん,other,,rock-scissors-paper game,,,,,24,false,tanos
+v-n2-6611,重,じゅう,other,,heavy ~,TRỌNG,,,,24,false,tanos
+v-n2-6612,じゅうたん,じゅうたん,other,,carpet,,,,,24,false,tanos
+v-n2-6613,述語,じゅつご,other,,predicate,THUẬT NGỮ,,,,24,false,tanos
+v-n2-6614,順々,じゅんじゅん,other,,in order; in turn,THUẬN,,,,24,false,tanos
+v-n2-6615,初,しょ,other,,first ~,SƠ,,,,24,false,tanos
+v-n2-6616,しょうがない,しょうがない,other,,It is not worth ~,,,,,24,false,tanos
+v-n2-6617,しわ,しわ,other,,wrinkles; creases,,,,,24,false,tanos
+v-n2-6618,針路,しんろ,other,,course; direction,CHÂM LỘ,,,,24,false,tanos
+v-n2-6619,すまない,すまない,other,,sorry (phrase),,,,,24,false,tanos
+v-n2-6620,ぜひとも,ぜひとも,other,,by all means (with sense of not taking 'no' for an answer),,,,,24,false,tanos
+v-n2-6621,台詞,せりふ,other,,speech; words; one's lines; remarks,ĐÀI TỪ,,,,24,false,tanos
+v-n2-6622,先々月,せんせんげつ,other,,month before last,TIÊN NGUYỆT,,,,24,false,tanos
+v-n2-6623,先々週,せんせんしゅう,other,,2 weeks before,TIÊN CHU,,,,24,false,tanos
+v-n2-6624,そういえば,そういえば,other,,which reminds me ..,,,,,24,false,tanos
+v-n2-6625,そのころ,そのころ,other,,in those days; at that time; then,,,,,24,false,tanos
+v-n2-6626,そのため,そのため,other,,hence; for that reason,,,,,24,false,tanos
+v-n2-6627,それなら,それなら,other,,If that's the case...; If so...; That being the case...,,,,,24,false,tanos
+v-n2-6628,それはいけませんね,それはいけませんね,other,,that's not good,,,,,24,false,tanos
+v-n2-6629,存ずる,ぞんずる,other,,(humble) to know,TỒN,,,,24,false,tanos
+v-n2-6630,だいいち,だいいち,other,,first; foremost; &nbsp;&nbsp;#1,,,,,24,false,tanos
+v-n2-6631,ただいま,ただいま,other,,Here I am; I'm home!,,,,,24,false,tanos
+v-n2-6632,たちまち,たちまち,other,,instantly; suddenly; all at once,,,,,24,false,tanos
+v-n2-6633,ためらう,ためらう,other,,to be hesitant,,,,,24,false,tanos
+v-n2-6634,だらしない,だらしない,other,,slovenly; loose; a slut,,,,,25,false,tanos
+v-n2-6635,短,たん,other,,short ~,ĐOẢN,,,,25,false,tanos
+v-n2-6636,たんす,たんす,other,,chest of drawers,,,,,25,false,tanos
+v-n2-6637,ちぎる,ちぎる,other,,to cut up fine; to pick (fruit),,,,,25,false,tanos
+v-n2-6638,茶色い,ちゃいろい,other,,brown,TRÀ SẮC,,,,25,false,tanos
+v-n2-6639,直流,ちょくりゅう,other,,direct current,TRỰC LƯU,,,,25,false,tanos
+v-n2-6640,ついで,ついで,other,,opportunity; occasion,,,,,25,false,tanos
+v-n2-6641,つうか,つうか,other,,currency,,,,,25,false,tanos
+v-n2-6642,通ずる,つうずる,other,,to lead; to run; to open,THÔNG,,,,25,false,tanos
+v-n2-6643,つまずく,つまずく,other,,to stumble; to trip,,,,,25,false,tanos
+v-n2-6644,低,てい,other,,low ~,ĐÊ,,,,25,false,tanos
+v-n2-6645,でたらめ,でたらめ,other,,irresponsible utterance; nonsense; random,,,,,25,false,tanos
+v-n2-6646,点々,てんてん,other,,here and there; little by little,ĐIỂM,,,,25,false,tanos
+v-n2-6647,どういたしまして,どういたしまして,other,,you are welcome; don't mention it,,,,,25,false,tanos
+v-n2-6648,同格,どうかく,other,,the same rank; equality; apposition,ĐỒNG CÁCH,,,,25,false,tanos
+v-n2-6649,通り掛かる,とおりかかる,other,,to happen to pass by,THÔNG QUẢI,,,,25,false,tanos
+v-n2-6650,とっくに,とっくに,other,,long ago; already; a long time ago,,,,,25,false,tanos
+v-n2-6651,ともかく,ともかく,other,,anyhow; at any rate; anyway,,,,,25,false,tanos
+v-n2-6652,傾らか,なだらか,other,,gradual; gentle,KHUYNH,,,,25,false,tanos
+v-n2-6653,なにしろ,なにしろ,other,,at any rate; in any case,,,,,25,false,tanos
+v-n2-6654,何々,なになに,other,,such and such; What?,HÀ,,,,25,false,tanos
+v-n2-6655,生意気な,なまいきな,other,,impertinent; saucy; cheeky; impudent; audacious; cocky; pert; brash,SINH Ý KHÍ,,,,25,false,tanos
+v-n2-6656,なんとなく,なんとなく,other,,somehow or other; for some reason or another,,,,,25,false,tanos
+v-n2-6657,なんとも,なんとも,other,,nothing (with neg. verb); quite; not a bit,,,,,25,false,tanos
+v-n2-6658,ねじ,ねじ,other,,(a) screw,,,,,25,false,tanos
+v-n2-6659,捩る,ねじる,other,,to twist,LIỆT,,,,25,false,tanos
+v-n2-6660,のこぎり,のこぎり,other,,saw,,,,,25,false,tanos
+v-n2-6661,バイバイ,バイバイ,other,,bye bye,,,,,25,false,tanos
+v-n2-6662,ばからしい,ばからしい,other,,absurd,,,,,25,false,tanos
+v-n2-6663,はきはき,はきはき,other,,clearly,,,,,25,false,tanos
+v-n2-6664,バケツ,バケツ,other,,bucket; pail,,,,,25,false,tanos
+v-n2-6665,はじめまして,はじめまして,other,,How do you do; I am glad to meet you,,,,,25,false,tanos
+v-n2-6666,斜,はす,other,,diagonal,TÀ,,,,25,false,tanos
+v-n2-6667,ばつ,ばつ,other,,cross,,,,,25,false,tanos
+v-n2-6668,話中,はなしちゅう,other,,while talking; the line is busy,THOẠI TRUNG,,,,25,false,tanos
+v-n2-6669,ばね,ばね,other,,spring (e.g.; coil; leaf),,,,,25,false,tanos
+v-n2-6670,はめる,はめる,other,,(col) to get in; to insert; to put on,,,,,25,false,tanos
+v-n2-6671,引っ繰り返す,ひっくりかえす,other,,to turn over; to overturn; to knock over,DẪN SÀO PHẢN,,,,25,false,tanos
+v-n2-6672,ひとまず,ひとまず,other,,for the present; once; for the time being,,,,,25,false,tanos
+v-n2-6673,ひとりでに,ひとりでに,other,,by itself; automatically; naturally,,,,,25,false,tanos
+v-n2-6674,ひゃっかじてん,ひゃっかじてん,other,,encyclopedia,,,,,25,false,tanos
+v-n2-6675,ふくめる,ふくめる,other,,to include; to instruct; to make one understand,,,,,25,false,tanos
+v-n2-6676,ふざける,ふざける,other,,to romp; to gambol; to frolic,,,,,25,false,tanos
+v-n2-6677,無沙汰,ぶさた,other,,neglecting to stay in contact,VÔ SA THÁI,,,,25,false,tanos
+v-n2-6678,ぶらさげる,ぶらさげる,other,,to hang; to suspend; to swing,,,,,25,false,tanos
+v-n2-6679,古,ふる,other,,old ~,CỔ,,,,25,false,tanos
+v-n2-6680,へそ,へそ,other,,navel; belly-button,,,,,25,false,tanos
+v-n2-6681,防,ぼう,other,,~ prevention,PHÒNG,,,,25,false,tanos
+v-n2-6682,坊や,ぼうや,other,,boy,PHƯỜNG,,,,25,false,tanos
+v-n2-6683,ぼろ,ぼろ,other,,rag; tattered clothes,,,,,25,false,tanos
+v-n2-6684,ほんの,ほんの,other,,mere; just,,,,,25,false,tanos
+v-n2-6685,まく,まく,other,,to wind; to coil; to roll,,,,,25,false,tanos
+v-n2-6686,まざる,まざる,other,,to be mixed; to be blended with; to associate with,,,,,25,false,tanos
+v-n2-6687,まじる,まじる,other,,to be mixed; to be blended with; to associate with,,,,,25,false,tanos
+v-n2-6688,まぜる,まぜる,other,,to mix; to stir,,,,,25,false,tanos
+v-n2-6689,またぐ,またぐ,other,,to straddle,,,,,25,false,tanos
+v-n2-6690,まぶた,まぶた,other,,eyelids,,,,,25,false,tanos
+v-n2-6691,みじめ,みじめ,other,,sad; pitiful; wretched,,,,,25,false,tanos
+v-n2-6692,惨めな,みじめな,other,,miserable; wretched; unhappy; sad; pitiable,THẢM,,,,25,false,tanos
+v-n2-6693,店屋,みせや,other,,store; shop,ĐIẾM ỐC,,,,25,false,tanos
+v-n2-6694,みっともない,みっともない,other,,shameful; indecent,,,,,25,false,tanos
+v-n2-6695,めちゃくちゃ,めちゃくちゃ,other,,absurd; messed up; wrecked,,,,,25,false,tanos
+v-n2-6696,めでたい,めでたい,other,,happy; propitious; joyous,,,,,25,false,tanos
+v-n2-6697,めまい,めまい,other,,dizziness; giddiness,,,,,25,false,tanos
+v-n2-6698,潜る,もぐる,other,,to dive; to pass through; to evade; to hide,TIỀM,,,,25,false,tanos
+v-n2-6699,もしかしたら,もしかしたら,other,,perhaps; maybe; by some chance,,,,,25,false,tanos
+v-n2-6700,もたれる,もたれる,other,,to lean against; to lean on,,,,,25,false,tanos
+v-n2-6701,もやす,もやす,other,,to burn,,,,,25,false,tanos
+v-n2-6702,やかましい,やかましい,other,,to be fussy; to be overly critical,,,,,25,false,tanos
+v-n2-6703,やかん,やかん,other,,kettle,,,,,25,false,tanos
+v-n2-6704,やたらに,やたらに,other,,randomly; recklessly; blindly,,,,,25,false,tanos
+v-n2-6705,やっつける,やっつける,other,,to attack (an enemy); to beat; to finish off,,,,,25,false,tanos
+v-n2-6706,やっぱり,やっぱり,other,,after all; anyway,,,,,25,false,tanos
+v-n2-6707,破く,やぶく,other,,to tear,PHÁ,,,,25,false,tanos
+v-n2-6708,やむをえない,やむをえない,other,,cannot be helped; unavoidable,,,,,25,false,tanos
+v-n2-6709,洋品店,ようひんてん,other,,clothes store,DƯƠNG PHẨM ĐIẾM,,,,25,false,tanos
+v-n2-6710,養分,ようぶん,other,,nourishment; nutrient,DƯỠNG PHÂN,,,,25,false,tanos
+v-n2-6711,翌,よく,other,,next ~,DỰC,,,,25,false,tanos
+v-n2-6712,よこす,よこす,other,,to send; to forward; to hand over (e.g.; money),,,,,25,false,tanos
+v-n2-6713,よごす,よごす,other,,(1) to disgrace; to dishonour; (2) to pollute; to contaminate; to soil; to make dirty; to stain,,,,,25,false,tanos
+v-n2-6714,ろうそく,ろうそく,other,,candle,,,,,25,false,tanos

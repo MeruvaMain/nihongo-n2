@@ -1,0 +1,288 @@
+# Nghĩa tiếng Việt cho kho Kanji (dạng: chữ|nghĩa). import-bulk.ts điền vào cột meaningVi.
+首|cổ; đầu; thủ (đứng đầu)
+法|phép, luật, phương pháp
+性|tính chất; giới tính
+制|chế độ, quy định
+務|nhiệm vụ, công việc
+期|kỳ, thời hạn
+取|lấy, nhận
+都|thủ đô; đô thị
+和|hòa bình; kiểu Nhật
+機|máy móc; cơ hội
+平|bằng phẳng; bình thường
+加|thêm, gia tăng
+進|tiến lên
+数|số
+記|ghi chép
+初|lần đầu, ban đầu
+指|ngón tay; chỉ
+権|quyền
+点|điểm
+報|báo, thông báo
+原|nguyên, gốc; cánh đồng
+共|cùng, chung
+得|được, lợi
+解|giải, hiểu
+向|hướng
+勝|thắng
+面|mặt; mặt nạ
+告|báo cáo, thông báo
+判|phán đoán; con dấu
+参|tham gia; đến (khiêm)
+利|lợi ích
+組|tổ, nhóm; lắp ráp
+信|tin
+在|tồn tại, ở
+件|vụ việc
+側|bên, phía
+引|kéo
+所|nơi, chỗ
+次|tiếp theo
+昨|hôm qua; trước
+論|luận, bàn luận
+官|quan chức
+感|cảm, cảm giác
+情|tình cảm
+投|ném
+示|chỉ ra, biểu thị
+打|đánh
+直|thẳng; sửa
+両|cả hai
+式|nghi thức; kiểu; công thức
+果|quả; kết quả
+容|dung chứa; dung mạo
+演|diễn
+歳|tuổi
+争|tranh giành
+能|năng lực
+位|vị trí; ngôi
+置|đặt
+疑|nghi ngờ
+過|quá, vượt qua
+局|cục
+放|thả, phóng
+常|thường
+球|cầu, bóng
+与|cho, trao
+供|cung cấp; đi theo
+役|vai trò, chức vụ
+構|cấu trúc; để tâm
+割|chia, cắt; tỉ lệ
+付|gắn, phó thác
+由|lý do
+難|khó
+優|ưu tú; dịu dàng
+夫|chồng
+石|đá
+消|tiêu, tắt
+神|thần
+番|lượt, số thứ tự
+規|quy tắc
+術|thuật, kỹ thuật
+宅|nhà
+害|hại
+配|phân phối
+警|cảnh báo, cảnh sát
+育|nuôi dưỡng
+席|chỗ ngồi
+訪|thăm
+乗|lên (xe)
+残|còn lại
+想|tưởng, nghĩ
+声|giọng
+念|niệm, ý nghĩ
+助|giúp
+労|lao động
+然|như thế
+限|giới hạn
+追|đuổi
+商|buôn bán
+葉|lá
+伝|truyền
+形|hình dạng
+景|cảnh
+落|rơi
+好|thích
+頭|đầu
+負|thua; gánh
+渡|băng qua; trao
+差|chênh lệch
+末|cuối
+守|giữ, bảo vệ
+若|trẻ
+種|loài, giống
+美|đẹp
+命|mệnh, sinh mạng
+福|phúc
+望|mong
+非|phi, không
+観|quan sát
+察|xét, đoán
+横|ngang
+深|sâu
+申|nói (khiêm)
+様|dạng; ngài
+財|tài sản
+港|cảng
+識|biết
+呼|gọi
+達|đạt
+良|tốt
+候|khí hậu
+程|mức độ
+満|đầy
+突|đột ngột; đâm
+光|ánh sáng
+路|đường
+科|khoa
+積|chất đống; tích
+他|khác
+処|xử lý
+太|béo, to
+客|khách
+否|phủ định
+師|thầy
+登|leo
+速|nhanh
+存|tồn tại; biết
+飛|bay
+殺|giết
+号|số hiệu
+単|đơn
+座|ngồi
+破|phá
+除|loại trừ
+完|hoàn thành
+降|xuống
+捕|bắt
+苦|khổ; đắng
+迎|đón
+園|vườn
+具|dụng cụ
+辞|từ; từ chức
+因|nguyên nhân
+馬|ngựa
+愛|yêu
+富|giàu
+彼|anh ấy
+未|chưa
+舞|múa
+亡|chết, mất
+冷|lạnh
+適|thích hợp
+婦|phụ nữ
+寄|ghé
+込|đông đúc; bao gồm
+顔|mặt
+類|loại
+余|dư
+王|vua
+返|trả lại
+妻|vợ
+背|lưng; chiều cao
+熱|nóng
+宿|trọ
+薬|thuốc
+頼|nhờ
+覚|nhớ; tỉnh
+船|thuyền
+途|đường
+許|cho phép
+抜|rút ra
+便|tiện
+罪|tội
+努|nỗ lực
+精|tinh thần; tinh
+散|tản ra
+静|yên tĩnh
+婚|hôn nhân
+喜|vui mừng
+浮|nổi
+幸|hạnh phúc
+押|đẩy
+倒|đổ, ngã
+等|vân vân; bằng nhau
+老|già
+曲|cong; bản nhạc
+庭|vườn
+徒|đồ đệ; đi bộ
+勤|làm việc
+居|ở
+雑|tạp
+招|mời
+困|khó khăn
+欠|thiếu
+更|thêm nữa; thay đổi
+刻|khắc
+抱|ôm
+犯|phạm
+恐|sợ
+息|hơi thở
+遠|xa
+戻|quay lại
+願|nguyện
+絵|tranh
+越|vượt qua
+欲|muốn
+笑|cười
+互|lẫn nhau
+似|giống
+列|hàng
+探|tìm
+逃|trốn
+遊|chơi
+迷|lạc
+夢|giấc mơ
+君|bạn (ngôi 2)
+閉|đóng
+緒|đầu mối; cùng
+折|gập, gãy
+草|cỏ
+暮|chiều tối; sống
+酒|rượu
+悲|buồn
+晴|nắng
+掛|treo
+到|đến
+寝|ngủ
+暗|tối
+盗|trộm
+吸|hút
+陽|mặt trời
+御|ngự, kính ngữ
+歯|răng
+忘|quên
+雪|tuyết
+吹|thổi
+娘|con gái
+誤|sai
+洗|rửa
+慣|quen
+礼|lễ
+窓|cửa sổ
+昔|ngày xưa
+貧|nghèo
+怒|giận
+泳|bơi
+祖|tổ tiên
+杯|chén, cốc
+皆|mọi người
+鳴|kêu
+腹|bụng
+煙|khói
+眠|ngủ
+怖|sợ hãi
+耳|tai
+頂|đỉnh; nhận (khiêm)
+箱|hộp
+晩|tối
+寒|lạnh
+髪|tóc
+忙|bận
+才|tài năng; tuổi
+靴|giày
+恥|xấu hổ
+偶|ngẫu nhiên
+偉|vĩ đại
+猫|mèo
+幾|bao nhiêu

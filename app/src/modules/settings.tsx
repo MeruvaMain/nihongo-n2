@@ -1,0 +1,143 @@
+// M9: dữ liệu & cài đặt (F-80 … F-82).
+import { useRef, useState } from 'react';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { Page } from '../components';
+import { useApp } from '../lib/app-context';
+import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
+import { checkForUpdate } from '../lib/data-loader';
+import { db } from '../lib/db';
+import { fmtVi } from '../lib/dates';
+import { updateSettings, type Settings } from '../lib/settings';
+
+export function SettingsPage() {
+  const { settings, store, week, reload } = useApp();
+  const [msg, setMsg] = useState('');
+  const file = useRef<HTMLInputElement>(null);
+  const counts = useLiveQuery(async () => ({ cards: await db.cards.count(), reviews: await db.reviews.count(), sessions: await db.sessions.count() }), []);
+  const set = (patch: Partial<Settings>) => void updateSettings(patch);
+  const num = (key: keyof Settings, label: string, min: number, max: number) => (
+    <label className="field">
+      <span className="grow">{label}</span>
+      <input className="num-input" type="number" min={min} max={max} value={settings[key] as number} onChange={(e) => set({ [key]: Math.min(max, Math.max(min, Number(e.target.value) || 0)) })} />
+    </label>
+  );
+  const check = (key: keyof Settings, label: string, hint?: string) => (
+    <label className="field">
+      <span className="grow">
+        {label}
+        {hint && <span className="small muted"> – {hint}</span>}
+      </span>
+      <input type="checkbox" checked={settings[key] as boolean} onChange={(e) => set({ [key]: e.target.checked })} />
+    </label>
+  );
+  const drafts = [...store.vocab.values(), ...store.kanji.values(), ...store.grammar.values(), ...store.reading.values(), ...store.questions.values()].filter((x) => !x.reviewed).length;
+
+  return (
+    <Page title="Cài đặt">
+      <section className="card">
+        <b>Học mỗi ngày</b>
+        {num('newVocabPerDay', 'Từ mới mỗi ngày', 0, 50)}
+        {num('newKanjiPerDay', 'Kanji mới mỗi ngày', 0, 20)}
+        {num('newGrammarPerDay', 'Mẫu ngữ pháp mới mỗi ngày', 0, 10)}
+        {num('maxReviewsPerDay', 'Trần thẻ ôn mỗi ngày (~25 phút)', 20, 500)}
+        {check('cardRecall', 'Thẻ nhớ lại (nghĩa → chữ)')}
+        {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
+        {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
+      </section>
+      <section className="card">
+        <b>Hiển thị</b>
+        {check('furigana', 'Hiện furigana')}
+        <label className="field">
+          <span className="grow">Giao diện</span>
+          <select value={settings.theme} onChange={(e) => set({ theme: e.target.value as Settings['theme'] })}>
+            <option value="auto">Theo hệ thống</option>
+            <option value="light">Sáng</option>
+            <option value="dark">Tối</option>
+          </select>
+        </label>
+        <label className="field">
+          <span className="grow">Tốc độ giọng đọc</span>
+          <select value={settings.ttsRate} onChange={(e) => set({ ttsRate: Number(e.target.value) })}>
+            <option value={0.8}>0.8x</option>
+            <option value={1}>1x</option>
+          </select>
+        </label>
+      </section>
+      <section className="card">
+        <b>Dữ liệu học</b>
+        <div className="small muted">
+          Phiên bản dữ liệu {store.version} · cấp: {store.levels.join(', ').toUpperCase()} · {store.vocab.size} từ, {store.kanji.size} Kanji, {store.grammar.size} ngữ pháp, {store.reading.size} bài đọc,{' '}
+          {store.questions.size} câu hỏi
+        </div>
+        {check('includeDraft', `Học cả dữ liệu nháp (${drafts} mục reviewed: false)`)}
+        <button
+          className="btn"
+          onClick={async () => {
+            setMsg('Đang kiểm tra…');
+            try {
+              const v = await checkForUpdate(week);
+              if (v) await reload();
+              setMsg(v ? `Đã cập nhật dữ liệu ${v}. Tiến độ ôn được giữ nguyên.` : 'Dữ liệu đã là bản mới nhất.');
+            } catch (e) {
+              setMsg(`Không kiểm tra được: ${(e as Error).message}`);
+            }
+          }}
+        >
+          Kiểm tra dữ liệu mới
+        </button>
+      </section>
+      <section className="card">
+        <b>Sao lưu tiến độ</b>
+        <div className="small muted">
+          Tiến độ chỉ nằm trên máy này (IndexedDB): {counts?.cards ?? 0} thẻ, {counts?.reviews ?? 0} lượt ôn, {counts?.sessions ?? 0} ngày học. Lần sao lưu gần nhất:{' '}
+          {settings.lastBackup ? fmtVi(settings.lastBackup) : 'chưa có'}. Trên iPhone hãy cài app lên màn hình chính để dữ liệu không bị xóa.
+        </div>
+        <div className="row wrap">
+          <button className="btn primary" onClick={() => void downloadBackup().then(() => setMsg('Đã xuất file sao lưu.'))}>
+            Xuất file JSON
+          </button>
+          <button className="btn" onClick={() => file.current?.click()}>
+            Nhập từ file…
+          </button>
+          <input
+            ref={file}
+            type="file"
+            accept="application/json,.json"
+            hidden
+            onChange={async (e) => {
+              const f = e.target.files?.[0];
+              if (!f) return;
+              if (!confirm('Nhập file sẽ thay toàn bộ tiến độ hiện tại trên máy này. Tiếp tục?')) return;
+              try {
+                const n = await importBackup(await f.text());
+                setMsg(`Đã khôi phục: ${n.cards} thẻ, ${n.reviews} lượt ôn, ${n.sessions} ngày học.`);
+                await reload();
+              } catch (err) {
+                setMsg(`Lỗi: ${(err as Error).message}`);
+              }
+              e.target.value = '';
+            }}
+          />
+        </div>
+      </section>
+      {msg && <div className="banner info">{msg}</div>}
+      <section className="card">
+        <b>Vùng nguy hiểm</b>
+        <button
+          className="btn danger"
+          onClick={async () => {
+            if (confirm('Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký) trên máy này? Không thể hoàn tác nếu chưa sao lưu.')) {
+              await resetProgress();
+              setMsg('Đã xóa tiến độ.');
+            }
+          }}
+        >
+          Xóa tiến độ
+        </button>
+      </section>
+      <p className="small muted center">
+        Nihongo N2 v0.1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không thu thập dữ liệu, không dùng công cụ phân tích.
+      </p>
+    </Page>
+  );
+}

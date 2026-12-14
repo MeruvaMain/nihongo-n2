@@ -1,0 +1,19 @@
+id: g-n3-093
+pattern: 〜きる／〜きれない
+level: N3
+connection:
+  - Vます + きる・きれる・きれない
+meaningVi: …hết, …trọn; không thể… hết
+nuance: Làm đến cùng (使いきる, 走りきる). 〜きれない = nhiều quá không thể hết.
+confusedWith:
+  - g-n3-092
+examples:
+  - ja: 一晩[ひとばん]でこの小説[しょうせつ]を読[よ]みきった。
+    vi: Tôi đọc hết cuốn tiểu thuyết này trong một đêm.
+  - ja: 料理[りょうり]が多[おお]すぎて、食[た]べきれない。
+    vi: Đồ ăn nhiều quá không thể ăn hết.
+  - ja: マラソンを最後[さいご]まで走[はし]りきった。
+    vi: Tôi đã chạy hết marathon đến cùng.
+week: 5
+source: curated
+reviewed: false

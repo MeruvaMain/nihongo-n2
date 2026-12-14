@@ -1,0 +1,331 @@
+# Nghĩa tiếng Việt cho kho từ vựng N3 (dạng: từ|nghĩa). import-bulk.ts điền vào cột meaningVi.
+作法|phép tắc, lễ nghi
+様々|nhiều loại, đa dạng
+冷ます|làm nguội
+覚ます|đánh thức, làm tỉnh
+冷める|nguội đi; (cảm xúc) phai nhạt
+覚める|tỉnh giấc, thức dậy
+左右|trái phải; chi phối, ảnh hưởng
+皿|cái đĩa
+更に|hơn nữa, thêm nữa
+去る|rời đi, rời khỏi
+猿|con khỉ
+騒ぎ|sự ồn ào, náo loạn
+参加|tham gia
+参考|tham khảo
+酸性|tính axit
+酸素|ôxy
+氏|họ; ông (kính ngữ sau tên)
+詩|thơ
+幸せ|hạnh phúc
+ジーンズ|quần jean
+ジェット機|máy bay phản lực
+四角|hình vuông, hình tứ giác
+直に|trực tiếp
+四季|bốn mùa
+直|ngay, sắp
+時期|thời kỳ, thời điểm
+支給|chi trả, cấp phát
+至急|gấp, khẩn cấp
+刺激|kích thích
+事件|vụ việc, sự kiện (vụ án)
+時刻|thời khắc, giờ
+自殺|tự sát
+事実|sự thật
+事情|hoàn cảnh, tình hình, lý do
+詩人|nhà thơ
+自身|bản thân
+沈む|chìm; (mặt trời) lặn; buồn bã
+思想|tư tưởng
+舌|cái lưỡi
+次第|tùy theo; ngay khi; thứ tự
+従う|tuân theo, làm theo
+親しい|thân thiết
+質|chất lượng; bản chất
+湿気|hơi ẩm, độ ẩm
+実現|thực hiện, biến thành hiện thực
+実行|thực hành, thi hành
+実に|thật sự, quả thật
+実は|thật ra là
+失望|thất vọng
+実力|thực lực
+支店|chi nhánh
+指導|chỉ đạo, hướng dẫn
+自動|tự động
+児童|nhi đồng, trẻ em
+品|hàng hóa, đồ vật
+支配|chi phối, thống trị
+芝居|kịch, vở diễn; giả vờ
+芝生|bãi cỏ
+支払|sự thanh toán
+死亡|tử vong
+資本|tư bản, vốn
+姉妹|chị em gái
+自慢|khoe khoang, tự hào
+地味|giản dị, mộc mạc
+示す|chỉ ra, biểu thị
+占める|chiếm (tỉ lệ, chỗ)
+湿る|ẩm ướt
+霜|sương giá
+借金|khoản nợ, vay tiền
+週|tuần
+州|bang, châu
+銃|súng
+周囲|xung quanh, chu vi
+収穫|thu hoạch
+宗教|tôn giáo
+重視|coi trọng
+ジュース|nước ép, nước ngọt
+修正|chỉnh sửa
+重体|tình trạng nguy kịch
+渋滞|tắc đường
+重大|trọng đại, nghiêm trọng
+住宅|nhà ở
+集団|tập thể, nhóm
+住民|cư dân
+修理|sửa chữa
+主義|chủ nghĩa
+首相|thủ tướng
+手段|phương tiện, cách thức
+主張|chủ trương, khẳng định
+出場|tham gia thi đấu
+出身|xuất thân, quê quán
+出版|xuất bản
+首都|thủ đô
+主婦|bà nội trợ
+主要|chủ yếu
+種類|chủng loại
+順|thứ tự, lượt
+瞬間|khoảnh khắc
+順調|thuận lợi, suôn sẻ
+順番|thứ tự, lượt
+使用|sử dụng
+小|nhỏ
+章|chương
+賞|giải thưởng
+障害|chướng ngại; khuyết tật
+奨学金|học bổng
+乗客|hành khách
+上京|lên thủ đô (Tokyo)
+正午|giữa trưa, 12 giờ trưa
+正直|thật thà; thành thật mà nói
+常識|lẽ thường, thường thức
+少女|thiếu nữ, bé gái
+少々|một chút
+生じる|phát sinh, nảy sinh
+上達|tiến bộ (kỹ năng)
+上等|hạng nhất, tốt
+衝突|va chạm, xung đột
+商人|thương nhân
+少年|thiếu niên, cậu bé
+商売|buôn bán, kinh doanh
+賞品|phần thưởng
+消防|phòng cháy chữa cháy
+情報|thông tin
+証明|chứng minh
+省略|lược bỏ, viết tắt
+女王|nữ hoàng
+職|công việc, chức vụ
+食卓|bàn ăn
+食品|thực phẩm
+植物|thực vật
+食物|đồ ăn
+食料|lương thực, thực phẩm
+食糧|lương thực
+書斎|phòng đọc sách
+女子|con gái, nữ
+助手|trợ lý
+徐々に|dần dần
+署名|chữ ký, ký tên
+書物|sách vở
+女優|nữ diễn viên
+処理|xử lý
+知らせ|thông báo, tin báo
+尻|mông
+知合い|người quen
+印|dấu hiệu, ký hiệu
+城|lâu đài, thành
+進学|học lên (cấp cao hơn)
+神経|thần kinh
+真剣|nghiêm túc, nghiêm chỉnh
+信仰|tín ngưỡng, đức tin
+信号|đèn giao thông, tín hiệu
+人工|nhân tạo
+深刻|nghiêm trọng
+人種|chủng tộc
+信じる|tin tưởng
+人生|cuộc đời
+親戚|họ hàng
+新鮮|tươi, mới mẻ
+心臓|tim
+身体|thân thể
+身長|chiều cao (người)
+慎重|thận trọng
+審判|trọng tài; phán xét
+人物|nhân vật, con người
+進歩|tiến bộ
+親友|bạn thân
+信用|tín nhiệm, tin dùng
+信頼|tin cậy
+心理|tâm lý
+人類|nhân loại
+巣|tổ (chim, ong)
+酢|giấm
+図|hình vẽ, sơ đồ
+水準|tiêu chuẩn, mức
+推薦|tiến cử, giới thiệu
+スイッチ|công tắc
+数|số
+数字|chữ số, con số
+スープ|súp
+末|cuối (tháng, năm…)
+姿|dáng vẻ, hình dáng
+スキー|trượt tuyết
+救う|cứu giúp
+優れる|xuất sắc, vượt trội
+スケート|trượt băng
+スケジュール|lịch trình
+少しも|(không) một chút nào
+過ごす|trải qua, sống (thời gian)
+筋|cơ; sợi; mạch (câu chuyện)
+進める|xúc tiến, tiến hành
+勧める|khuyên, mời
+スター|ngôi sao
+スタイル|phong cách; vóc dáng
+スタンド|khán đài; đèn bàn
+ずっと|suốt, mãi; hơn hẳn
+既に|đã, rồi
+スピーチ|bài phát biểu
+全て|tất cả
+済ませる|làm xong, giải quyết xong
+墨|mực tàu
+澄む|trong vắt
+清む|trong sạch
+刷る|in ấn
+為る|làm
+鋭い|sắc bén, nhạy bén
+ずれる|lệch, trật
+正|chính, đúng
+性|giới tính; tính chất
+姓|họ
+所為|lỗi, tại (ai đó)
+正確|chính xác
+世紀|thế kỷ
+請求|yêu cầu (thanh toán)
+清潔|sạch sẽ
+制限|giới hạn, hạn chế
+正式|chính thức
+性質|tính chất, tính cách
+精神|tinh thần
+成人|người trưởng thành
+精々|nhiều nhất là, cùng lắm
+成績|thành tích, kết quả học tập
+贅沢|xa xỉ
+生長|sinh trưởng (cây cối)
+青年|thanh niên
+生年月日|ngày tháng năm sinh
+政府|chính phủ
+生物|sinh vật
+生命|sinh mệnh
+整理|sắp xếp, chỉnh lý
+咳|ho
+石炭|than đá
+石油|dầu mỏ
+世間|xã hội, thế gian
+説|thuyết, giả thuyết
+積極的|tích cực
+設計|thiết kế
+セット|bộ, set
+愛|tình yêu
+相変わらず|vẫn như mọi khi
+愛情|tình cảm, tình yêu
+合図|ra hiệu, tín hiệu
+アイスクリーム|kem
+愛する|yêu
+遭う|gặp phải (chuyện xấu)
+明かり|ánh sáng, đèn
+空き|chỗ trống
+明らか|rõ ràng
+諦める|từ bỏ
+飽きる|chán
+握手|bắt tay
+悪魔|ác quỷ
+明ける|(trời) sáng; (năm) mới bắt đầu
+預かる|giữ hộ, trông nom
+預ける|gửi (đồ, tiền)
+汗|mồ hôi
+与える|cho, trao; gây ra
+温かい|ấm áp
+暖まる|ấm lên (không khí)
+温まる|ấm lên (đồ vật, cơ thể)
+暖める|làm ấm (phòng)
+温める|hâm nóng
+辺り|vùng lân cận, quanh đây
+当たり前|đương nhiên
+当たる|trúng, đụng; tương đương
+扱う|đối xử, xử lý
+集まり|cuộc họp mặt
+当てる|đánh trúng; đoán; áp vào
+跡|dấu vết
+穴|cái lỗ
+油|dầu
+脂|mỡ
+誤り|lỗi sai
+嵐|bão
+争う|tranh giành, tranh cãi
+新た|mới
+表す|biểu hiện, thể hiện
+現す|xuất hiện, lộ ra
+著す|viết, trứ tác
+現れ|biểu hiện
+現れる|xuất hiện
+或|nào đó
+アルバム|album
+泡|bọt
+合わせる|kết hợp, hợp lại
+慌てる|hoảng hốt, vội vàng
+哀れ|đáng thương
+案|đề án, phương án
+案外|ngoài dự đoán
+暗記|học thuộc lòng
+胃|dạ dày
+委員|ủy viên
+意外|bất ngờ, ngoài ý muốn
+行き|lượt đi
+息|hơi thở
+勢い|khí thế
+生き物|sinh vật
+医師|bác sĩ
+意思|ý định
+意志|ý chí
+維持|duy trì
+異常|bất thường
+意地悪|xấu tính, hay bắt nạt
+泉|suối
+以前|trước đây
+板|tấm ván
+偉大|vĩ đại
+抱く|ôm; ấp ủ
+痛み|cơn đau
+至る|đạt đến, dẫn đến
+位置|vị trí
+一時|tạm thời; một lúc
+一度に|cùng một lúc
+市場|chợ
+一家|một nhà, gia đình
+一種|một loại
+一瞬|một khoảnh khắc
+一生|cả đời
+一層|càng thêm
+一体|rốt cuộc, (cái gì) vậy
+一致|nhất trí, khớp
+一般|thông thường, phổ biến
+一方|mặt khác; một phía
+移動|di chuyển
+従兄弟|anh em họ
+従姉妹|chị em họ
+稲|cây lúa
+居眠り|ngủ gật
+命|sinh mạng
+衣服|quần áo
+居間|phòng khách

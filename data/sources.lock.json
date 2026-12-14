@@ -1,0 +1,14 @@
+{
+ "jmdict-simplified": {
+  "version": "3.6.2+20261208010459",
+  "downloadedAt": "2026-12-14",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/scriptin/jmdict-simplified"
+ },
+ "kanjivg": {
+  "version": "master",
+  "downloadedAt": "2026-12-14",
+  "license": "CC BY-SA 3.0",
+  "url": "https://github.com/KanjiVG/kanjivg"
+ }
+}

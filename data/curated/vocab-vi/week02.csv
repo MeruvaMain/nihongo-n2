@@ -1,0 +1,61 @@
+id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed
+v-n3-0071,例えば,たとえば,adv,"ví dụ như","for example",LỆ,好[す]きな果物[くだもの]、例[たと]えばりんごやみかんをよく食[た]べる。,"Tôi hay ăn trái cây mình thích, ví dụ như táo hay quýt.",chung,2,false
+v-n3-0072,例外,れいがい,n,"ngoại lệ","exception",LỆ NGOẠI,どんな規則[きそく]にも例外[れいがい]がある。,"Quy tắc nào cũng có ngoại lệ.",chung,2,false
+v-n3-0073,比べる,くらべる,v1,"so sánh","to compare",TỶ,去年[きょねん]と比[くら]べて、今年[ことし]は暑[あつ]い。,"So với năm ngoái, năm nay nóng hơn.",chung,2,false
+v-n3-0074,比較,ひかく,n;vs,"sự so sánh","comparison",TỶ GIẢO,二[ふた]つの商品[しょうひん]を比較[ひかく]してから買[か]う。,"So sánh hai sản phẩm rồi mới mua.",kinh tế,2,false
+v-n3-0075,比較的,ひかくてき,adv;adj-na,"tương đối","comparatively",TỶ GIẢO ĐÍCH,今日[きょう]は比較的[ひかくてき]暖[あたた]かい。,"Hôm nay tương đối ấm.",chung,2,false
+v-n3-0076,価格,かかく,n,"giá cả","price",GIÁ CÁCH,野菜[やさい]の価格[かかく]が上[あ]がっている。,"Giá rau đang tăng.",kinh tế,2,false
+v-n3-0077,物価,ぶっか,n,"vật giá; giá cả sinh hoạt","prices of commodities",VẬT GIÁ,東京[とうきょう]は物価[ぶっか]が高[たか]い。,"Tokyo vật giá đắt đỏ.",kinh tế,2,false
+v-n3-0078,価値,かち,n,"giá trị","value; worth",GIÁ TRỊ,この本[ほん]は読[よ]む価値[かち]がある。,"Cuốn sách này đáng đọc.",chung,2,false
+v-n3-0079,値段,ねだん,n,"giá tiền","price",TRỊ ĐOẠN,この服[ふく]の値段[ねだん]はいくらですか。,"Bộ đồ này giá bao nhiêu?",kinh tế,2,false
+v-n3-0080,値上がり,ねあがり,n;vs,"sự tăng giá","price rise",TRỊ THƯỢNG,電気代[でんきだい]の値上[ねあ]がりが心配[しんぱい]だ。,"Tôi lo chuyện giá điện tăng.",kinh tế,2,false
+v-n3-0081,段階,だんかい,n,"giai đoạn; bước","stage; step",ĐOẠN GIAI,計画[けいかく]はまだ最初[さいしょ]の段階[だんかい]だ。,"Kế hoạch vẫn ở giai đoạn đầu.",công việc,2,false
+v-n3-0082,普段,ふだん,n;adv,"thường ngày; bình thường","usually; everyday",PHỔ ĐOẠN,普段[ふだん]は自転車[じてんしゃ]で通勤[つうきん]している。,"Thường ngày tôi đi làm bằng xe đạp.",đời sống,2,false
+v-n3-0083,階段,かいだん,n,"cầu thang","stairs",GIAI ĐOẠN,エレベーターが故障[こしょう]したので、階段[かいだん]を使[つか]った。,"Thang máy hỏng nên tôi đi cầu thang bộ.",đời sống,2,false
+v-n3-0084,合格,ごうかく,n;vs,"đỗ; đạt","passing (an exam)",HỢP CÁCH,弟[おとうと]が大学[だいがく]に合格[ごうかく]した。,"Em trai tôi đã đỗ đại học.",học tập,2,false
+v-n3-0085,性格,せいかく,n,"tính cách","personality",TÍNH CÁCH,兄[あに]と私[わたし]は性格[せいかく]が全然[ぜんぜん]違[ちが]う。,"Anh trai và tôi tính cách hoàn toàn khác nhau.",con người,2,false
+v-n3-0086,資格,しかく,n,"chứng chỉ; tư cách","qualification",TƯ CÁCH,仕事[しごと]のために資格[しかく]を取[と]りたい。,"Tôi muốn lấy chứng chỉ phục vụ công việc.",công việc,2,false
+v-n3-0087,活動,かつどう,n;vs,"hoạt động","activity",HOẠT ĐỘNG,週末[しゅうまつ]はボランティア活動[かつどう]をしている。,"Cuối tuần tôi tham gia hoạt động tình nguyện.",xã hội,2,false
+v-n3-0088,生活,せいかつ,n;vs,"cuộc sống; sinh hoạt","life; living",SINH HOẠT,一人[ひとり]での生活[せいかつ]にも慣[な]れた。,"Tôi đã quen với cuộc sống một mình.",đời sống,2,false
+v-n3-0089,活躍,かつやく,n;vs,"hoạt động nổi bật; tỏa sáng","activity; being active",HOẠT DƯỢC,彼[かれ]は海外[かいがい]で活躍[かつやく]している。,"Anh ấy đang tỏa sáng ở nước ngoài.",xã hội,2,false
+v-n3-0090,動く,うごく,v5k,"chuyển động; (máy) chạy","to move; to work",ĐỘNG,パソコンが急[きゅう]に動[うご]かなくなった。,"Máy tính đột nhiên không chạy nữa.",đời sống,2,false
+v-n3-0091,動かす,うごかす,v5s,"di chuyển; vận hành","to move (something)",ĐỘNG,机[つくえ]を窓[まど]の近[ちか]くに動[うご]かした。,"Tôi đã dời bàn lại gần cửa sổ.",đời sống,2,false
+v-n3-0092,感動,かんどう,n;vs,"cảm động","being moved",CẢM ĐỘNG,その映画[えいが]に感動[かんどう]して泣[な]いた。,"Tôi cảm động đến khóc vì bộ phim đó.",giải trí,2,false
+v-n3-0093,行動,こうどう,n;vs,"hành động","action; behavior",HÀNH ĐỘNG,考[かんが]えるだけでなく、行動[こうどう]することが大切[たいせつ]だ。,"Không chỉ suy nghĩ, hành động mới là điều quan trọng.",chung,2,false
+v-n3-0094,働く,はたらく,v5k,"làm việc","to work",ĐỘNG,姉[あね]は銀行[ぎんこう]で働[はたら]いている。,"Chị tôi làm việc ở ngân hàng.",công việc,2,false
+v-n3-0095,共働き,ともばたらき,n,"vợ chồng cùng đi làm","dual income",CỘNG ĐỘNG,共働[ともばたら]きの家庭[かてい]が増[ふ]えている。,"Gia đình có hai vợ chồng cùng đi làm đang tăng lên.",xã hội,2,false
+v-n3-0096,職業,しょくぎょう,n,"nghề nghiệp","occupation",CHỨC NGHIỆP,書類[しょるい]に職業[しょくぎょう]を書[か]いてください。,"Hãy ghi nghề nghiệp vào giấy tờ.",công việc,2,false
+v-n3-0097,就職,しゅうしょく,n;vs,"xin được việc; vào làm","finding employment",TỰU CHỨC,卒業後[そつぎょうご]、IT企業[きぎょう]に就職[しゅうしょく]した。,"Sau khi tốt nghiệp, tôi vào làm ở một công ty IT.",công việc,2,false
+v-n3-0098,転職,てんしょく,n;vs,"chuyển việc","job change",CHUYỂN CHỨC,給料[きゅうりょう]を上[あ]げるために転職[てんしょく]を考[かんが]えている。,"Tôi đang tính chuyển việc để tăng lương.",công việc,2,false
+v-n3-0099,給料,きゅうりょう,n,"tiền lương","salary",CẤP LIỆU,給料[きゅうりょう]は毎月[まいつき]二十五日[にじゅうごにち]に出[で]る。,"Lương được trả vào ngày 25 hàng tháng.",công việc,2,false
+v-n3-0100,料金,りょうきん,n,"phí; cước","fee; charge",LIỆU KIM,携帯[けいたい]の料金[りょうきん]が高[たか]すぎる。,"Cước điện thoại quá đắt.",kinh tế,2,false
+v-n3-0101,材料,ざいりょう,n,"nguyên liệu; vật liệu","ingredients; materials",TÀI LIỆU,カレーの材料[ざいりょう]を買[か]いに行[い]く。,"Đi mua nguyên liệu nấu cà ri.",đời sống,2,false
+v-n3-0102,無料,むりょう,n,"miễn phí","free of charge",VÔ LIỆU,このアプリは無料[むりょう]で使[つか]える。,"Ứng dụng này dùng miễn phí.",kinh tế,2,false
+v-n3-0103,求める,もとめる,v1,"yêu cầu; tìm kiếm","to request; to seek",CẦU,会社[かいしゃ]は経験[けいけん]のある人[ひと]を求[もと]めている。,"Công ty đang tìm người có kinh nghiệm.",công việc,2,false
+v-n3-0104,要求,ようきゅう,n;vs,"yêu cầu; đòi hỏi","demand",YẾU CẦU,社員[しゃいん]は給料[きゅうりょう]を上[あ]げるよう要求[ようきゅう]した。,"Nhân viên đã yêu cầu tăng lương.",công việc,2,false
+v-n3-0105,収入,しゅうにゅう,n,"thu nhập","income",THU NHẬP,収入[しゅうにゅう]が増[ふ]えたら、引[ひ]っ越[こ]したい。,"Nếu thu nhập tăng, tôi muốn chuyển nhà.",kinh tế,2,false
+v-n3-0106,支出,ししゅつ,n;vs,"chi tiêu","expenditure",CHI XUẤT,毎月[まいつき]の支出[ししゅつ]を記録[きろく]している。,"Tôi ghi lại chi tiêu mỗi tháng.",kinh tế,2,false
+v-n3-0107,支える,ささえる,v1,"chống đỡ; ủng hộ","to support",CHI,家族[かぞく]がいつも私[わたし]を支[ささ]えてくれる。,"Gia đình luôn ủng hộ tôi.",con người,2,false
+v-n3-0108,支払う,しはらう,v5u,"thanh toán","to pay",CHI PHẤT,カードで支払[しはら]ってもいいですか。,"Thanh toán bằng thẻ có được không?",kinh tế,2,false
+v-n3-0109,払う,はらう,v5u,"trả (tiền)","to pay",PHẤT,家賃[やちん]を払[はら]うのを忘[わす]れていた。,"Tôi quên trả tiền nhà.",kinh tế,2,false
+v-n3-0110,節約,せつやく,n;vs,"tiết kiệm","saving; economizing",TIẾT ƯỚC,電気[でんき]を節約[せつやく]するために、こまめに消[け]す。,"Tôi tắt điện thường xuyên để tiết kiệm.",đời sống,2,false
+v-n3-0111,貯金,ちょきん,n;vs,"tiền để dành; để dành tiền","savings",TRỮ KIM,旅行[りょこう]のために毎月[まいつき]貯金[ちょきん]している。,"Mỗi tháng tôi để dành tiền đi du lịch.",kinh tế,2,false
+v-n3-0112,費用,ひよう,n,"chi phí","cost; expense",PHÍ DỤNG,留学[りゅうがく]の費用[ひよう]はどのくらいかかりますか。,"Chi phí du học khoảng bao nhiêu?",kinh tế,2,false
+v-n3-0113,税金,ぜいきん,n,"tiền thuế","tax",THUẾ KIM,税金[ぜいきん]は収入[しゅうにゅう]によって違[ちが]う。,"Tiền thuế khác nhau tùy thu nhập.",kinh tế,2,false
+v-n3-0114,景気,けいき,n,"tình hình kinh tế","economic conditions",CẢNH KHÍ,最近[さいきん]、景気[けいき]が少[すこ]しよくなってきた。,"Gần đây kinh tế đã khá lên một chút.",kinh tế,2,false
+v-n3-0115,商品,しょうひん,n,"hàng hóa; sản phẩm","goods; product",THƯƠNG PHẨM,新[あたら]しい商品[しょうひん]が来週[らいしゅう]発売[はつばい]される。,"Sản phẩm mới sẽ được bán từ tuần sau.",kinh tế,2,false
+v-n3-0116,製品,せいひん,n,"sản phẩm (chế tạo)","manufactured goods",CHẾ PHẨM,この工場[こうじょう]では電気製品[でんきせいひん]を作[つく]っている。,"Nhà máy này sản xuất đồ điện.",kinh tế,2,false
+v-n3-0117,販売,はんばい,n;vs,"bán hàng","sales; selling",PHIẾN MẠI,チケットの販売[はんばい]は明日[あした]から始[はじ]まる。,"Việc bán vé bắt đầu từ ngày mai.",kinh tế,2,false
+v-n3-0118,会議,かいぎ,n,"cuộc họp","meeting; conference",HỘI NGHỊ,午後[ごご]から会議[かいぎ]に出[で]なければならない。,"Từ chiều tôi phải dự họp.",công việc,2,false
+v-n3-0119,書類,しょるい,n,"giấy tờ; hồ sơ","documents",THƯ LOẠI,必要[ひつよう]な書類[しょるい]をメールで送[おく]ります。,"Tôi sẽ gửi giấy tờ cần thiết qua email.",công việc,2,false
+v-n3-0120,締め切り,しめきり,n,"hạn chót","deadline",ĐẾ THIẾT,レポートの締[し]め切[き]りは金曜日[きんようび]だ。,"Hạn nộp báo cáo là thứ Sáu.",công việc,2,false
+v-n3-0121,残業,ざんぎょう,n;vs,"làm thêm giờ","overtime",TÀN NGHIỆP,今日[きょう]は残業[ざんぎょう]しないで帰[かえ]る。,"Hôm nay tôi về luôn, không tăng ca.",công việc,2,false
+v-n3-0122,出張,しゅっちょう,n;vs,"đi công tác","business trip",XUẤT TRƯƠNG,来週[らいしゅう]、大阪[おおさか]へ出張[しゅっちょう]する。,"Tuần sau tôi đi công tác Osaka.",công việc,2,false
+v-n3-0123,担当,たんとう,n;vs,"phụ trách","being in charge",ĐẢM ĐƯƠNG,この仕事[しごと]の担当[たんとう]は田中[たなか]さんです。,"Người phụ trách việc này là anh Tanaka.",công việc,2,false
+v-n3-0124,上司,じょうし,n,"cấp trên","superior; boss",THƯỢNG TƯ,上司[じょうし]に休[やす]みを取[と]りたいと相談[そうだん]した。,"Tôi đã xin ý kiến cấp trên về việc nghỉ phép.",công việc,2,false
+v-n3-0125,部下,ぶか,n,"cấp dưới","subordinate",BỘ HẠ,部下[ぶか]の意見[いけん]もよく聞[き]くようにしている。,"Tôi cố gắng lắng nghe cả ý kiến của cấp dưới.",công việc,2,false
+v-n3-0126,指示,しじ,n;vs,"chỉ thị","instruction",CHỈ THỊ,上司[じょうし]の指示[しじ]どおりに作業[さぎょう]した。,"Tôi đã làm đúng theo chỉ thị của cấp trên.",công việc,2,false
+v-n3-0127,報告,ほうこく,n;vs,"báo cáo","report",BÁO CÁO,結果[けっか]をすぐに報告[ほうこく]してください。,"Hãy báo cáo kết quả ngay.",công việc,2,false
+v-n3-0128,計画,けいかく,n;vs,"kế hoạch","plan",KẾ HOẠCH,夏休[なつやす]みの計画[けいかく]を立[た]てた。,"Tôi đã lập kế hoạch cho kỳ nghỉ hè.",chung,2,false
+v-n3-0129,効果,こうか,n,"hiệu quả","effect",HIỆU QUẢ,この薬[くすり]はすぐに効果[こうか]が出[で]る。,"Thuốc này có hiệu quả ngay.",chung,2,false
+v-n3-0130,能力,のうりょく,n,"năng lực","ability",NĂNG LỰC,日本語能力試験[にほんごのうりょくしけん]を受[う]ける。,"Tôi sẽ thi năng lực tiếng Nhật.",học tập,2,false

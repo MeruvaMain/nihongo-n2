@@ -1,0 +1,19 @@
+id: g-n3-034
+pattern: 〜気味
+level: N3
+connection:
+  - Vます形 + 気味
+  - N + 気味
+meaningVi: Hơi…, có vẻ hơi… (cảm giác, dấu hiệu)
+nuance: Mức độ nhẹ, thường về sức khỏe hoặc trạng thái.
+confusedWith: [g-n3-033, g-n3-035]
+examples:
+  - ja: 今日[きょう]は風邪気味[かぜぎみ]なので、早[はや]く寝[ね]ます。
+    vi: Hôm nay tôi hơi bị cảm nên sẽ ngủ sớm.
+  - ja: 最近[さいきん]、少[すこ]し太[ふと]り気味[ぎみ]だ。
+    vi: Dạo này tôi hơi tăng cân.
+  - ja: 仕事[しごと]が多[おお]くて、疲[つか]れ気味[ぎみ]です。
+    vi: Việc nhiều nên tôi hơi mệt.
+week: 4
+source: curated
+reviewed: false

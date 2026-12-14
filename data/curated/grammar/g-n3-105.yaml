@@ -1,0 +1,19 @@
+id: g-n3-105
+pattern: 〜ようとしない
+level: N3
+connection:
+  - V意向形 + としない
+meaningVi: Không chịu…, không có ý định…
+nuance: Dùng cho người khác (ngôi thứ ba), thể hiện sự bất mãn của người nói.
+confusedWith:
+  - g-n3-024
+examples:
+  - ja: 息子[むすこ]は何度[なんど]言[い]っても勉強[べんきょう]しようとしない。
+    vi: Con trai tôi nói bao lần cũng không chịu học.
+  - ja: 彼[かれ]は自分[じぶん]の間違[まちが]いを認[みと]めようとしない。
+    vi: Anh ấy không chịu nhận lỗi của mình.
+  - ja: 猫[ねこ]は雨[あめ]の日[ひ]は外[そと]に出[で]ようとしない。
+    vi: Con mèo không chịu ra ngoài vào ngày mưa.
+week: 6
+source: curated
+reviewed: false

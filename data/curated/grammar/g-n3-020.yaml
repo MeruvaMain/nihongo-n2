@@ -1,0 +1,19 @@
+id: g-n3-020
+pattern: 〜たびに
+level: N3
+connection:
+  - V辞書形 + たびに
+  - Nの + たびに
+meaningVi: Mỗi lần… là (lại)…
+nuance: Lần nào cũng dẫn tới cùng một kết quả. Khác ついでに (nhân tiện làm thêm việc khác).
+confusedWith: [g-n3-021]
+examples:
+  - ja: この歌[うた]を聞[き]くたびに、高校時代[こうこうじだい]を思[おも]い出[だ]す。
+    vi: Mỗi lần nghe bài hát này tôi lại nhớ thời cấp ba.
+  - ja: 旅行[りょこう]のたびに、お土産[みやげ]を買[か]いすぎてしまう。
+    vi: Lần nào đi du lịch tôi cũng mua quá nhiều quà.
+  - ja: 会[あ]うたびに、彼女[かのじょ]はきれいになっている。
+    vi: Mỗi lần gặp cô ấy lại xinh hơn.
+week: 2
+source: curated
+reviewed: false

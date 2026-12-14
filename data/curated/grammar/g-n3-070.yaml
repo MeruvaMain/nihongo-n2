@@ -1,0 +1,20 @@
+id: g-n3-070
+pattern: 〜にしたがって
+level: N3
+connection:
+  - V辞書形 / N + にしたがって
+meaningVi: Theo…; cùng với… thì…
+nuance: 'Nghĩa 1: làm theo (指示にしたがって). Nghĩa 2: thay đổi song song như につれて.'
+confusedWith:
+  - g-n3-069
+  - g-n3-068
+examples:
+  - ja: 係員[かかりいん]の指示[しじ]にしたがって避難[ひなん]してください。
+    vi: Hãy sơ tán theo hướng dẫn của nhân viên.
+  - ja: 人口[じんこう]が増[ふ]えるにしたがって、住宅[じゅうたく]が不足[ふそく]してきた。
+    vi: Dân số tăng thì nhà ở dần thiếu.
+  - ja: 規則[きそく]にしたがって、ごみを分[わ]けて出[だ]す。
+    vi: Phân loại rác theo quy định rồi mới vứt.
+week: 3
+source: curated
+reviewed: false

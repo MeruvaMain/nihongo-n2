@@ -1,0 +1,21 @@
+id: g-n3-084
+pattern: 〜てほしい／〜てもらいたい
+level: N3
+connection:
+  - Vて + ほしい
+  - Vないで + ほしい
+meaningVi: Muốn (người khác) làm…; mong ai đừng…
+nuance: Mong muốn hành động của người khác. 〜ないでほしい = mong đừng…
+confusedWith:
+  - g-n3-106
+  - g-n3-039
+examples:
+  - ja: もう少[すこ]しゆっくり話[はな]してほしい。
+    vi: Tôi muốn bạn nói chậm hơn một chút.
+  - ja: この秘密[ひみつ]は誰[だれ]にも言[い]わないでほしい。
+    vi: Mong bạn đừng nói bí mật này với ai.
+  - ja: 早[はや]く春[はる]になってほしい。
+    vi: Mong mùa xuân mau đến.
+week: 4
+source: curated
+reviewed: false

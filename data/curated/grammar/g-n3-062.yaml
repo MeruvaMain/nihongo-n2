@@ -1,0 +1,19 @@
+id: g-n3-062
+pattern: 〜としても
+level: N3
+connection:
+  - 普通形 + としても
+meaningVi: Cho dù… đi nữa
+nuance: Giả định (kể cả khi điều đó xảy ra) thì kết quả vẫn không thay đổi.
+confusedWith:
+  - g-n3-063
+examples:
+  - ja: 今[いま]から急[いそ]いだとしても、間[ま]に合[あ]わないだろう。
+    vi: Dù bây giờ có vội thì chắc cũng không kịp.
+  - ja: 宝[たから]くじが当[あ]たったとしても、仕事[しごと]は続[つづ]けたい。
+    vi: Dù có trúng xổ số tôi vẫn muốn tiếp tục làm việc.
+  - ja: 冗談[じょうだん]だとしても、言[い]っていいことと悪[わる]いことがある。
+    vi: Dù là đùa thì cũng có điều nên nói và không nên nói.
+week: 3
+source: curated
+reviewed: false

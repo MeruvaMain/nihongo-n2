@@ -1,0 +1,74 @@
+// IndexedDB qua Dexie. Nội dung học (content/meta) tách khỏi tiến độ cá nhân (các bảng còn lại).
+import Dexie, { type EntityTable } from 'dexie';
+import type { ReviewEntry, StoredCard } from './fsrs';
+import type { ContentKind, Skill } from './types';
+
+export interface ContentRow { id: string; kind: ContentKind; level: string; data: unknown }
+export interface MetaRow { key: string; value: unknown }
+export interface SkillStat { correct: number; wrong: number }
+export interface SessionRow {
+  date: string;
+  mode: 'normal' | 'tired';
+  blocks: Record<string, { status: 'done' | 'skipped'; seconds: number }>;
+  stats: Partial<Record<Skill, SkillStat>>;
+  reviewed: number;
+  seconds: number;
+  finished: boolean;
+  updatedAt: number;
+}
+export interface TiktokRow { date: string; minutes: number }
+export interface MistakeRow {
+  id: string; // `${skill}:${refId}`
+  skill: Skill;
+  refId: string;
+  questionId?: string;
+  label: string; // hiển thị ngắn: câu hỏi / từ
+  detail?: string; // đáp án đúng, giải thích
+  count: number;
+  firstTs: number;
+  lastTs: number;
+  fixedCount: number;
+  note: string;
+}
+export interface AttemptRow {
+  id?: number;
+  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock';
+  refId?: string;
+  date: string;
+  ts: number;
+  correct: number;
+  total: number;
+  seconds: number;
+  unknownWords?: string[];
+}
+export interface TrackerRow { week: number; overrides: Record<string, boolean> }
+export interface SettingRow { key: string; value: unknown }
+
+export const db = new Dexie('nihongo-n2') as Dexie & {
+  content: EntityTable<ContentRow, 'id'>;
+  meta: EntityTable<MetaRow, 'key'>;
+  cards: EntityTable<StoredCard, 'id'>;
+  reviews: EntityTable<ReviewEntry, 'id'>;
+  sessions: EntityTable<SessionRow, 'date'>;
+  tiktok: EntityTable<TiktokRow, 'date'>;
+  mistakes: EntityTable<MistakeRow, 'id'>;
+  attempts: EntityTable<AttemptRow, 'id'>;
+  tracker: EntityTable<TrackerRow, 'week'>;
+  settings: EntityTable<SettingRow, 'key'>;
+};
+
+db.version(1).stores({
+  content: 'id, kind, level',
+  meta: 'key',
+  cards: 'id, itemId, kind, dueTs, state, introducedOn',
+  reviews: '++id, cardId, itemId, ts, date',
+  sessions: 'date',
+  tiktok: 'date',
+  mistakes: 'id, skill, lastTs',
+  attempts: '++id, kind, refId, date',
+  tracker: 'week',
+  settings: 'key'
+});
+
+/** Các bảng thuộc "tiến độ cá nhân" – được sao lưu/khôi phục. */
+export const PROGRESS_TABLES = ['cards', 'reviews', 'sessions', 'tiktok', 'mistakes', 'attempts', 'tracker', 'settings'] as const;

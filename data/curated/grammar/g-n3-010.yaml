@@ -1,0 +1,19 @@
+id: g-n3-010
+pattern: 〜ように（目的）
+level: N3
+connection:
+  - V辞書形（可能形・無意志動詞）+ ように
+  - Vない形 + ように
+meaningVi: Để (đạt được trạng thái)…; để không…
+nuance: Dùng với động từ khả năng, động từ không chủ ý hoặc thể phủ định.
+confusedWith: [g-n3-009]
+examples:
+  - ja: 後[うし]ろの人[ひと]にも聞[き]こえるように、大[おお]きい声[こえ]で話[はな]す。
+    vi: Nói to để người phía sau cũng nghe thấy.
+  - ja: 風邪[かぜ]をひかないように、よく手[て]を洗[あら]う。
+    vi: Rửa tay thường xuyên để không bị cảm.
+  - ja: 忘[わす]れないように、カレンダーに書[か]いておく。
+    vi: Ghi sẵn vào lịch để không quên.
+week: 1
+source: curated
+reviewed: false

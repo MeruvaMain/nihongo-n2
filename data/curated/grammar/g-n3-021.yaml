@@ -1,0 +1,19 @@
+id: g-n3-021
+pattern: 〜ついでに
+level: N3
+connection:
+  - V辞書形 / Vた + ついでに
+  - Nの + ついでに
+meaningVi: Nhân tiện…, tiện thể…
+nuance: Việc chính ở vế trước, việc phụ làm thêm ở vế sau.
+confusedWith: [g-n3-020]
+examples:
+  - ja: 買[か]い物[もの]のついでに、郵便局[ゆうびんきょく]に寄[よ]った。
+    vi: Nhân tiện đi mua sắm, tôi ghé bưu điện.
+  - ja: 駅[えき]へ行[い]くついでに、この手紙[てがみ]を出[だ]してくれない？
+    vi: Tiện đi ra ga, gửi giùm mình lá thư này được không?
+  - ja: 大阪[おおさか]に出張[しゅっちょう]したついでに、友達[ともだち]に会[あ]った。
+    vi: Nhân chuyến công tác Osaka, tôi gặp bạn.
+week: 2
+source: curated
+reviewed: false

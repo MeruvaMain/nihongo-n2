@@ -1,0 +1,19 @@
+id: g-n3-003
+pattern: 〜ことにする
+level: N3
+connection:
+  - V辞書形 + ことにする
+  - Vない形 + ことにする
+meaningVi: Quyết định (theo ý mình) sẽ…
+nuance: Người nói tự quyết. 〜ことにしている = quy tắc bản thân đặt ra.
+confusedWith: [g-n3-004]
+examples:
+  - ja: 来年[らいねん]、日本[にほん]に留学[りゅうがく]することにした。
+    vi: Tôi đã quyết định năm sau đi du học Nhật.
+  - ja: 今日[きょう]からお酒[さけ]を飲[の]まないことにした。
+    vi: Từ hôm nay tôi quyết định không uống rượu.
+  - ja: 毎朝[まいあさ]六時[ろくじ]に起[お]きることにしている。
+    vi: Tôi đặt cho mình quy tắc sáng nào cũng dậy lúc 6 giờ.
+week: 1
+source: curated
+reviewed: false

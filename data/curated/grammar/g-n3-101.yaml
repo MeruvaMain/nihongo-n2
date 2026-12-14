@@ -1,0 +1,20 @@
+id: g-n3-101
+pattern: 〜こそ
+level: N3
+connection:
+  - N + こそ
+  - Vて + こそ
+meaningVi: Chính là…; chính…
+nuance: Nhấn mạnh. 今年こそ = năm nay nhất định. 〜てこそ = chỉ khi… mới.
+confusedWith:
+  - g-n3-040
+examples:
+  - ja: 今年[ことし]こそN2に合格[ごうかく]するぞ。
+    vi: Năm nay nhất định phải đỗ N2.
+  - ja: こちらこそ、よろしくお願[ねが]いします。
+    vi: Chính tôi mới cần nhờ anh giúp đỡ.
+  - ja: 努力[どりょく]してこそ、夢[ゆめ]がかなう。
+    vi: Chỉ khi nỗ lực thì ước mơ mới thành hiện thực.
+week: 6
+source: curated
+reviewed: false

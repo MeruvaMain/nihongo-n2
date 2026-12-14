@@ -1,0 +1,19 @@
+id: g-n3-004
+pattern: 〜ことになる
+level: N3
+connection:
+  - V辞書形 + ことになる
+  - Vない形 + ことになる
+meaningVi: Được quyết định là…; rốt cuộc sẽ…
+nuance: Quyết định không do người nói (công ty, hoàn cảnh). 〜ことになっている = quy định.
+confusedWith: [g-n3-003]
+examples:
+  - ja: 来月[らいげつ]から大阪[おおさか]に転勤[てんきん]することになった。
+    vi: Tôi được điều chuyển công tác đến Osaka từ tháng sau.
+  - ja: 会議[かいぎ]は金曜日[きんようび]に行[おこな]うことになりました。
+    vi: Cuộc họp đã được quyết định tổ chức vào thứ Sáu.
+  - ja: この部屋[へや]では靴[くつ]を脱[ぬ]ぐことになっている。
+    vi: Ở phòng này quy định phải cởi giày.
+week: 1
+source: curated
+reviewed: false

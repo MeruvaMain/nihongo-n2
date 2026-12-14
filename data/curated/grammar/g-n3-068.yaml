@@ -1,0 +1,21 @@
+id: g-n3-068
+pattern: 〜とおり（に）／〜どおり（に）
+level: N3
+connection:
+  - V辞書形・Vた + とおり
+  - Nの + とおり
+  - N + どおり
+meaningVi: Đúng như…, theo như…
+nuance: 予定どおり, 説明のとおり, 言ったとおり.
+confusedWith:
+  - g-n3-070
+examples:
+  - ja: 先生[せんせい]が言[い]ったとおりに書[か]いてください。
+    vi: Hãy viết đúng như thầy đã nói.
+  - ja: 工事[こうじ]は予定[よてい]どおり終[お]わった。
+    vi: Công trình đã xong đúng kế hoạch.
+  - ja: 説明書[せつめいしょ]のとおりに組[く]み立[た]てた。
+    vi: Tôi đã lắp ráp theo đúng sách hướng dẫn.
+week: 3
+source: curated
+reviewed: false

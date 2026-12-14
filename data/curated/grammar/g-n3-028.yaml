@@ -1,0 +1,18 @@
+id: g-n3-028
+pattern: 〜ことはない
+level: N3
+connection:
+  - V辞書形 + ことはない
+meaningVi: Không cần phải…
+nuance: Khuyên nhủ, trấn an người nghe.
+confusedWith: [g-n3-029]
+examples:
+  - ja: 心配[しんぱい]することはないよ。
+    vi: Không cần lo đâu.
+  - ja: 急[いそ]ぐことはない。ゆっくりやってください。
+    vi: Không cần vội. Cứ làm từ từ.
+  - ja: わざわざ謝[あやま]りに来[く]ることはなかったのに。
+    vi: Đâu cần phải cất công đến xin lỗi.
+week: 3
+source: curated
+reviewed: false

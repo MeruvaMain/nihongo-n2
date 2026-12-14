@@ -1,0 +1,19 @@
+id: g-n3-056
+pattern: 〜べきだ／〜べきではない
+level: N3
+connection:
+  - V辞書形 + べきだ（する→すべき）
+meaningVi: Nên…, phải…; không nên…
+nuance: Lời khuyên/nghĩa vụ theo lẽ phải, mạnh hơn 〜たほうがいい. Không dùng cho quy định pháp luật.
+confusedWith:
+  - g-n3-107
+examples:
+  - ja: 学生[がくせい]はもっと本[ほん]を読[よ]むべきだ。
+    vi: Sinh viên nên đọc sách nhiều hơn.
+  - ja: 約束[やくそく]は守[まも]るべきだ。
+    vi: Đã hứa thì phải giữ lời.
+  - ja: 人[ひと]の悪口[わるくち]を言[い]うべきではない。
+    vi: Không nên nói xấu người khác.
+week: 3
+source: curated
+reviewed: false

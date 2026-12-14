@@ -1,0 +1,19 @@
+id: g-n3-035
+pattern: 〜っぽい
+level: N3
+connection:
+  - Vます形 + っぽい
+  - Aい（bỏ い）/ N + っぽい
+meaningVi: Có vẻ…, trông giống…; hay…
+nuance: Văn nói, thân mật. 忘れっぽい = hay quên; 子どもっぽい = trẻ con.
+confusedWith: [g-n3-034, g-n3-012]
+examples:
+  - ja: 最近[さいきん]、忘[わす]れっぽくなった。
+    vi: Dạo này tôi hay quên.
+  - ja: 彼[かれ]は大人[おとな]なのに、子[こ]どもっぽいところがある。
+    vi: Anh ấy là người lớn mà có nét trẻ con.
+  - ja: この服[ふく]は白[しろ]っぽい色[いろ]だ。
+    vi: Bộ đồ này màu trăng trắng.
+week: 4
+source: curated
+reviewed: false

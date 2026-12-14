@@ -1,0 +1,20 @@
+id: g-n3-089
+pattern: 〜ところに／〜ところへ／〜ところを
+level: N3
+connection:
+  - Vる・Vている・Vた + ところに・ところへ・ところを
+meaningVi: Đúng lúc… thì…; (bị bắt gặp) đúng lúc đang…
+nuance: 'ところに/へ: đúng lúc đó có việc xen vào. ところを: bị ai thấy/làm gì đúng lúc đó.'
+confusedWith:
+  - g-n3-006
+  - g-n3-019
+examples:
+  - ja: 出[で]かけようとしたところに、友達[ともだち]が来[き]た。
+    vi: Đúng lúc định ra ngoài thì bạn đến.
+  - ja: ちょうどいいところへ来[き]たね。
+    vi: Bạn đến đúng lúc lắm.
+  - ja: タバコを吸[す]っているところを先生[せんせい]に見[み]られた。
+    vi: Bị thầy bắt gặp đúng lúc đang hút thuốc.
+week: 5
+source: curated
+reviewed: false

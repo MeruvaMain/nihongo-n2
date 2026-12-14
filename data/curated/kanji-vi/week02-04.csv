@@ -1,0 +1,51 @@
+id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed
+k-n3-031,例,レイ,たと(える),LỆ,8,"ví dụ; lệ thường",2,false
+k-n3-032,比,ヒ,くら(べる),TỶ,4,"so sánh",2,false
+k-n3-033,較,カク,,GIẢO,13,"so sánh",2,false
+k-n3-034,価,カ,あたい,GIÁ,8,"giá trị; giá cả",2,false
+k-n3-035,格,カク;コウ,,CÁCH,10,"cách thức; tư cách",2,false
+k-n3-036,値,チ,ね;あたい,TRỊ,10,"giá trị; giá",2,false
+k-n3-037,段,ダン,,ĐOẠN,9,"bậc; giai đoạn",2,false
+k-n3-038,活,カツ,い(きる),HOẠT,9,"sống; hoạt động",2,false
+k-n3-039,動,ドウ,うご(く);うご(かす),ĐỘNG,11,"chuyển động",2,false
+k-n3-040,働,ドウ,はたら(く),ĐỘNG,13,"lao động; làm việc",2,false
+k-n3-041,職,ショク,,CHỨC,18,"chức vụ; nghề nghiệp",2,false
+k-n3-042,給,キュウ,,CẤP,12,"cấp; lương",2,false
+k-n3-043,料,リョウ,,LIỆU,10,"phí; nguyên liệu",2,false
+k-n3-044,求,キュウ,もと(める),CẦU,7,"yêu cầu; tìm kiếm",2,false
+k-n3-045,収,シュウ,おさ(める);おさ(まる),THU,4,"thu nhận; thu vào",2,false
+k-n3-046,支,シ,ささ(える),CHI,4,"chống đỡ; chi trả",2,false
+k-n3-047,払,フツ,はら(う),PHẤT,5,"trả; phẩy đi",2,false
+k-n3-048,際,サイ,きわ,TẾ,14,"bên cạnh; dịp; giao tế",3,false
+k-n3-049,交,コウ,まじ(わる);ま(ぜる);か(わす),GIAO,6,"giao lưu; qua lại",3,false
+k-n3-050,流,リュウ;ル,なが(れる);なが(す),LƯU,10,"dòng chảy; lưu hành",3,false
+k-n3-051,留,リュウ;ル,と(める);と(まる),LƯU,10,"lưu lại; giữ lại",3,false
+k-n3-052,険,ケン,けわ(しい),HIỂM,11,"hiểm trở; nguy hiểm",3,false
+k-n3-053,危,キ,あぶ(ない);あや(うい),NGUY,6,"nguy hiểm",3,false
+k-n3-054,退,タイ,しりぞ(く),THOÁI,9,"rút lui; lùi",3,false
+k-n3-055,遅,チ,おく(れる);おそ(い),TRÌ,12,"muộn; chậm",3,false
+k-n3-056,違,イ,ちが(う);ちが(える),VI,13,"khác; sai; vi phạm",3,false
+k-n3-057,断,ダン,ことわ(る);た(つ),ĐOẠN,11,"từ chối; cắt đứt; phán đoán",3,false
+k-n3-058,絶,ゼツ,た(える);た(つ),TUYỆT,12,"tuyệt; dứt",3,false
+k-n3-059,対,タイ;ツイ,,ĐỐI,7,"đối diện; đối với",3,false
+k-n3-060,反,ハン;タン,そ(る),PHẢN,4,"ngược lại; phản",3,false
+k-n3-061,賛,サン,,TÁN,15,"tán thành",3,false
+k-n3-062,成,セイ;ジョウ,な(る);な(す),THÀNH,6,"thành; trở thành",3,false
+k-n3-063,失,シツ,うしな(う),THẤT,5,"mất; thất",3,false
+k-n3-064,敗,ハイ,やぶ(れる),BẠI,11,"thua; thất bại",3,false
+k-n3-065,健,ケン,すこ(やか),KIỆN,11,"khỏe mạnh",4,false
+k-n3-066,康,コウ,,KHANG,11,"an khang; yên ổn",4,false
+k-n3-067,疲,ヒ,つか(れる),BÌ,10,"mệt",4,false
+k-n3-068,痛,ツウ,いた(い);いた(む),THỐNG,12,"đau",4,false
+k-n3-069,治,ジ;チ,なお(る);なお(す);おさ(める),TRỊ,8,"chữa bệnh; cai trị",4,false
+k-n3-070,療,リョウ,,LIỆU,17,"chữa bệnh",4,false
+k-n3-071,状,ジョウ,,TRẠNG,7,"trạng thái; thư",4,false
+k-n3-072,態,タイ,,THÁI,14,"tình trạng; thái độ",4,false
+k-n3-073,栄,エイ,さか(える),VINH,9,"phồn vinh; vinh quang",4,false
+k-n3-074,養,ヨウ,やしな(う),DƯỠNG,15,"nuôi dưỡng",4,false
+k-n3-075,環,カン,,HOÀN,17,"vòng; bao quanh",4,false
+k-n3-076,境,キョウ;ケイ,さかい,CẢNH,14,"ranh giới; cảnh ngộ",4,false
+k-n3-077,汚,オ,きたな(い);よご(れる),Ô,6,"bẩn; ô uế",4,false
+k-n3-078,染,セン,そ(める);し(みる),NHIỄM,9,"nhuộm; nhiễm",4,false
+k-n3-079,資,シ,,TƯ,13,"vốn; tư liệu",4,false
+k-n3-080,源,ゲン,みなもと,NGUYÊN,13,"nguồn gốc",4,false

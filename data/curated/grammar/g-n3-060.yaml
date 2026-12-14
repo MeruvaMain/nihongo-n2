@@ -1,0 +1,19 @@
+id: g-n3-060
+pattern: 〜ながら（も）（逆接）
+level: N3
+connection:
+  - Vます / Aい / なA / N + ながら（も）
+meaningVi: Mặc dù… nhưng…
+nuance: Khác ながら (vừa… vừa…). Thường đi với 残念ながら, 狭いながらも, 知っていながら.
+confusedWith:
+  - g-n3-061
+examples:
+  - ja: 悪[わる]いと知[し]りながら、嘘[うそ]をついてしまった。
+    vi: Dù biết là xấu nhưng tôi vẫn nói dối.
+  - ja: 狭[せま]いながらも、楽[たの]しい我[わ]が家[や]だ。
+    vi: Tuy chật nhưng là ngôi nhà vui vẻ của tôi.
+  - ja: 残念[ざんねん]ながら、今回[こんかい]は参加[さんか]できません。
+    vi: Rất tiếc lần này tôi không tham gia được.
+week: 3
+source: curated
+reviewed: false

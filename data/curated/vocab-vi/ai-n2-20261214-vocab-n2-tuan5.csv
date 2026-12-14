@@ -1,0 +1,50 @@
+id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed
+v-n2-0001,不景気,ふけいき,n,suy thoái kinh tế; kinh tế ảm đạm,recession,BẤT CẢNH KHÍ,不景気[ふけいき]の影響[えいきょう]で、多[おお]くの会社[かいしゃ]が人員[じんいん]を減[へ]らした。,"Do ảnh hưởng của suy thoái kinh tế, nhiều công ty đã cắt giảm nhân sự.",kinh tế,5,false
+v-n2-0002,好景気,こうけいき,n,thời kỳ kinh tế phát triển,economic boom,HẢO CẢNH KHÍ,好景気[こうけいき]が続[つづ]き、新[あたら]しい会社[かいしゃ]が次々[つぎつぎ]と設立[せつりつ]された。,"Thời kỳ kinh tế phát triển tiếp diễn, nhiều công ty mới lần lượt được thành lập.",kinh tế,5,false
+v-n2-0003,利益,りえき,n,lợi nhuận; lợi ích,profit; benefit,LỢI ÍCH,今年[ことし]は売上[うりあげ]が伸[の]び、利益[りえき]も増[ふ]えた。,Năm nay doanh thu tăng nên lợi nhuận cũng tăng.,kinh tế,5,false
+v-n2-0004,損失,そんしつ,n,tổn thất; thiệt hại,loss,TỔN THẤT,大[おお]きな損失[そんしつ]を防[ふせ]ぐために、計画[けいかく]を見直[みなお]した。,Chúng tôi đã xem xét lại kế hoạch để ngăn chặn tổn thất lớn.,kinh tế,5,false
+v-n2-0005,売上,うりあげ,n,doanh thu; doanh số,sales revenue,MẠI THƯỢNG,新商品[しんしょうひん]の売上[うりあげ]は予想[よそう]を上回[うわまわ]った。,Doanh thu của sản phẩm mới đã vượt dự kiến.,kinh tế,5,false
+v-n2-0006,経費,けいひ,n,chi phí kinh doanh; kinh phí,business expenses,KINH PHÍ,出張[しゅっちょう]に必要[ひつよう]な経費[けいひ]を会社[かいしゃ]に申請[しんせい]した。,Tôi đã đề nghị công ty thanh toán các chi phí cần thiết cho chuyến công tác.,công ty,5,false
+v-n2-0007,予算,よさん,n,ngân sách; dự toán,budget,DỰ TOÁN,限[かぎ]られた予算[よさん]の中[なか]で最善[さいぜん]の方法[ほうほう]を考[かんが]える。,Chúng tôi suy nghĩ phương án tốt nhất trong phạm vi ngân sách hạn chế.,công ty,5,false
+v-n2-0008,投資,とうし,n;vs,đầu tư,investment,ĐẦU TƯ,将来[しょうらい]の成長[せいちょう]を考[かんが]えて、新[あたら]しい設備[せつび]に投資[とうし]した。,"Xét đến sự phát triển trong tương lai, công ty đã đầu tư vào thiết bị mới.",kinh tế,5,false
+v-n2-0009,株式,かぶしき,n,cổ phiếu; cổ phần,stocks; shares,CHU THỨC,彼[かれ]は株式[かぶしき]への投資[とうし]に関心[かんしん]を持[も]っている。,Anh ấy quan tâm đến việc đầu tư cổ phiếu.,kinh tế,5,false
+v-n2-0010,株価,かぶか,n,giá cổ phiếu,stock price,CHU GIÁ,景気[けいき]の変化[へんか]によって株価[かぶか]が大[おお]きく動[うご]いた。,Giá cổ phiếu biến động mạnh do sự thay đổi của tình hình kinh tế.,kinh tế,5,false
+v-n2-0011,為替,かわせ,n,tỷ giá hối đoái,foreign exchange,VI THẾ,為替[かわせ]の変動[へんどう]が輸入品[ゆにゅうひん]の価格[かかく]に影響[えいきょう]する。,Biến động tỷ giá ảnh hưởng đến giá hàng nhập khẩu.,kinh tế,5,false
+v-n2-0012,消費,しょうひ,n;vs,tiêu dùng; tiêu thụ,consumption,TIÊU PHÍ,若者[わかもの]の消費[しょうひ]の傾向[けいこう]が変[か]わってきた。,Xu hướng tiêu dùng của giới trẻ đã dần thay đổi.,kinh tế,5,false
+v-n2-0013,供給,きょうきゅう,n;vs,cung cấp; nguồn cung,supply,CUNG CẤP,需要[じゅよう]に応[おう]じて商品[しょうひん]を供給[きょうきゅう]する必要[ひつよう]がある。,Cần cung cấp hàng hóa tùy theo nhu cầu.,kinh tế,5,false
+v-n2-0014,需要,じゅよう,n,nhu cầu,demand,NHU YẾU,海外[かいがい]で日本製品[にほんせいひん]の需要[じゅよう]が高[たか]まっている。,Nhu cầu đối với sản phẩm Nhật Bản ở nước ngoài đang tăng cao.,kinh tế,5,false
+v-n2-0015,競争,きょうそう,n;vs,cạnh tranh; thi đua,competition,CẠNH TRANH,企業[きぎょう]の間[あいだ]で価格[かかく]競争[きょうそう]が激[はげ]しくなっている。,Cạnh tranh về giá giữa các doanh nghiệp đang trở nên gay gắt.,kinh tế,5,false
+v-n2-0016,契約,けいやく,n;vs,hợp đồng; ký kết hợp đồng,contract,KHẾ ƯỚC,契約[けいやく]の内容[ないよう]を十分[じゅうぶん]に確認[かくにん]してから署名[しょめい]してください。,Hãy kiểm tra kỹ nội dung hợp đồng trước khi ký.,công ty,5,false
+v-n2-0017,取引,とりひき,n;vs,giao dịch; giao thương,transaction,THỦ DẪN,海外[かいがい]の企業[きぎょう]との取引[とりひき]が増[ふ]えている。,Giao dịch với các doanh nghiệp nước ngoài đang tăng lên.,công ty,5,false
+v-n2-0018,交渉,こうしょう,n;vs,đàm phán; thương lượng,negotiation,GIAO THIỆP,価格[かかく]について取引先[とりひきさき]と交渉[こうしょう]した。,Chúng tôi đã đàm phán giá cả với đối tác kinh doanh.,công ty,5,false
+v-n2-0019,提携,ていけい,n;vs,liên kết; hợp tác chiến lược,partnership,ĐỀ HUỀ,両社[りょうしゃ]は新[あたら]しい事業[じぎょう]で提携[ていけい]することになった。,Hai công ty đã quyết định hợp tác trong một dự án kinh doanh mới.,công ty,5,false
+v-n2-0020,設立,せつりつ,n;vs,thành lập; thiết lập tổ chức,establishment,THIẾT LẬP,彼[かれ]は大学[だいがく]を卒業[そつぎょう]した後[あと]、会社[かいしゃ]を設立[せつりつ]した。,"Sau khi tốt nghiệp đại học, anh ấy đã thành lập công ty.",công ty,5,false
+v-n2-0021,運営,うんえい,n;vs,điều hành; vận hành,management,VẬN DOANH,新[あたら]しいサービスの運営[うんえい]を担当[たんとう]することになった。,Tôi được giao phụ trách vận hành dịch vụ mới.,công ty,5,false
+v-n2-0022,管理,かんり,n;vs,quản lý; kiểm soát,management,QUẢN LÝ,社員[しゃいん]の勤務時間[きんむじかん]をシステムで管理[かんり]している。,Công ty quản lý thời gian làm việc của nhân viên bằng hệ thống.,công ty,5,false
+v-n2-0023,責任,せきにん,n,trách nhiệm,responsibility,TRÁCH NHIỆM,自分[じぶん]の仕事[しごと]に責任[せきにん]を持[も]つことが大切[たいせつ]だ。,Điều quan trọng là phải có trách nhiệm với công việc của mình.,công ty,5,false
+v-n2-0024,役割,やくわり,n,vai trò; chức năng,role,DỊCH CÁT,チームの中[なか]でそれぞれの役割[やくわり]を明確[めいかく]にした。,Chúng tôi đã làm rõ vai trò của từng người trong nhóm.,công ty,5,false
+v-n2-0025,方針,ほうしん,n,phương châm; chính sách; định hướng,policy,PHƯƠNG CHÂM,会社[かいしゃ]の方針[ほうしん]に従[したが]って行動[こうどう]する。,Hành động theo định hướng của công ty.,công ty,5,false
+v-n2-0026,条件,じょうけん,n,điều kiện,condition,ĐIỀU KIỆN,契約[けいやく]の条件[じょうけん]について双方[そうほう]が合意[ごうい]した。,Hai bên đã đồng ý về các điều kiện hợp đồng.,công ty,5,false
+v-n2-0027,申請,しんせい,n;vs,đăng ký; đề nghị; nộp đơn,application,THÂN THỈNH,休暇[きゅうか]を取[と]るために、上司[じょうし]に申請[しんせい]した。,Tôi đã xin cấp trên cho nghỉ phép.,công ty,5,false
+v-n2-0028,承認,しょうにん,n;vs,phê duyệt; chấp thuận,approval,THỪA NHẬN,部長[ぶちょう]の承認[しょうにん]を得[え]てから発注[はっちゅう]する。,Sau khi được trưởng phòng phê duyệt mới đặt hàng.,công ty,5,false
+v-n2-0029,提案,ていあん,n;vs,đề xuất; kiến nghị,proposal,ĐỀ ÁN,業務[ぎょうむ]を改善[かいぜん]するための提案[ていあん]を行[おこな]った。,Tôi đã đưa ra đề xuất nhằm cải thiện nghiệp vụ.,công ty,5,false
+v-n2-0030,実施,じっし,n;vs,thực hiện; triển khai,implementation,THỰC THI,来月[らいげつ]から新[あたら]しい制度[せいど]を実施[じっし]する予定[よてい]だ。,Dự kiến triển khai chế độ mới từ tháng sau.,công ty,5,false
+v-n2-0031,導入,どうにゅう,n;vs,đưa vào sử dụng; triển khai,introduction,ĐẠO NHẬP,業務[ぎょうむ]の効率[こうりつ]を上[あ]げるために、新[あたら]しいシステムを導入[どうにゅう]した。,Chúng tôi đã đưa hệ thống mới vào sử dụng để nâng cao hiệu quả công việc.,công ty,5,false
+v-n2-0032,改善,かいぜん,n;vs,cải thiện; cải tiến,improvement,CẢI THIỆN,社員[しゃいん]の意見[いけん]を参考[さんこう]にして、職場環境[しょくばかんきょう]を改善[かいぜん]した。,Chúng tôi đã cải thiện môi trường làm việc dựa trên ý kiến nhân viên.,công ty,5,false
+v-n2-0033,効率,こうりつ,n,hiệu suất; hiệu quả,efficiency,HIỆU SUẤT,作業[さぎょう]の効率[こうりつ]を高[たか]める方法[ほうほう]を検討[けんとう]している。,Chúng tôi đang xem xét phương pháp nâng cao hiệu suất công việc.,công ty,5,false
+v-n2-0034,生産,せいさん,n;vs,sản xuất,production,SẢN XUẤT,この工場[こうじょう]では自動車[じどうしゃ]の部品[ぶひん]を生産[せいさん]している。,Nhà máy này đang sản xuất linh kiện ô tô.,kinh tế,5,false
+v-n2-0035,製造,せいぞう,n;vs,chế tạo; sản xuất,manufacturing,CHẾ TẠO,製造[せいぞう]の過程[かてい]で品質[ひんしつ]を厳[きび]しく確認[かくにん]する。,Chúng tôi kiểm tra chất lượng nghiêm ngặt trong quá trình sản xuất.,kinh tế,5,false
+v-n2-0036,輸出,ゆしゅつ,n;vs,xuất khẩu,export,THÂU XUẤT,日本[にほん]から東南[とうなん]アジアへ食品[しょくひん]を輸出[ゆしゅつ]している。,Chúng tôi xuất khẩu thực phẩm từ Nhật Bản sang Đông Nam Á.,kinh tế,5,false
+v-n2-0037,輸入,ゆにゅう,n;vs,nhập khẩu,import,THÂU NHẬP,原材料[げんざいりょう]の多[おお]くを海外[かいがい]から輸入[ゆにゅう]している。,Phần lớn nguyên liệu được nhập khẩu từ nước ngoài.,kinh tế,5,false
+v-n2-0038,雇用,こよう,n;vs,tuyển dụng; việc làm,employment,CỐ DỤNG,地域[ちいき]の雇用[こよう]を増[ふ]やすことが重要[じゅうよう]な課題[かだい]となっている。,Tăng việc làm trong khu vực đang trở thành một vấn đề quan trọng.,xã hội,5,false
+v-n2-0039,採用,さいよう,n;vs,tuyển dụng; chấp nhận,recruitment; adoption,THẢI DỤNG,会社[かいしゃ]は経験[けいけん]よりも意欲[いよく]を重視[じゅうし]して採用[さいよう]している。,Công ty chú trọng động lực hơn kinh nghiệm khi tuyển dụng.,công ty,5,false
+v-n2-0040,退職,たいしょく,n;vs,nghỉ việc; nghỉ hưu,resignation,THOÁI CHỨC,彼女[かのじょ]は十年間[じゅうねんかん]勤[つと]めた会社[かいしゃ]を退職[たいしょく]した。,Cô ấy đã nghỉ việc tại công ty mình làm suốt mười năm.,công ty,5,false
+v-n2-0041,昇進,しょうしん,n;vs,thăng chức,promotion,THĂNG TIẾN,彼[かれ]は努力[どりょく]が認[みと]められ、課長[かちょう]に昇進[しょうしん]した。,Nỗ lực của anh ấy được công nhận và anh ấy đã được thăng chức trưởng phòng.,công ty,5,false
+v-n2-0042,勤務,きんむ,n;vs,làm việc; công tác,work; duty,CẦN VỤ,私[わたし]は平日[へいじつ]の九時[くじ]から六時[ろくじ]まで勤務[きんむ]している。,Tôi làm việc từ 9 giờ đến 6 giờ vào các ngày trong tuần.,công ty,5,false
+v-n2-0043,福利厚生,ふくりこうせい,n,phúc lợi nhân viên,employee benefits,PHÚC LỢI HẬU SINH,会社[かいしゃ]を選[えら]ぶ際[さい]、給与[きゅうよ]だけでなく福利厚生[ふくりこうせい]も確認[かくにん]する。,"Khi chọn công ty, tôi kiểm tra cả phúc lợi chứ không chỉ tiền lương.",công ty,5,false
+v-n2-0044,少子化,しょうしか,n,tình trạng tỷ lệ sinh giảm,declining birthrate,THIỂU TỬ HÓA,少子化[しょうしか]は日本[にほん]の社会[しゃかい]が抱[かか]える大[おお]きな問題[もんだい]だ。,Tỷ lệ sinh giảm là một vấn đề lớn mà xã hội Nhật Bản đang đối mặt.,xã hội,5,false
+v-n2-0045,高齢化,こうれいか,n;vs,già hóa dân số,aging population,CAO LINH HÓA,高齢化[こうれいか]が進[すす]み、医療[いりょう]や介護[かいご]の需要[じゅよう]が増[ふ]えている。,Già hóa dân số tiến triển khiến nhu cầu y tế và chăm sóc tăng lên.,xã hội,5,false
+v-n2-0046,人口,じんこう,n,dân số,population,NHÂN KHẨU,都市部[としぶ]に人口[じんこう]が集中[しゅうちゅう]する傾向[けいこう]がある。,Có xu hướng dân số tập trung vào khu vực đô thị.,xã hội,5,false
+v-n2-0047,格差,かくさ,n,chênh lệch; khoảng cách,disparity,CÁCH SAI,地域[ちいき]による教育[きょういく]の格差[かくさ]を減[へ]らす必要[ひつよう]がある。,Cần giảm chênh lệch giáo dục giữa các khu vực.,xã hội,5,false
+v-n2-0048,貧困,ひんこん,n,nghèo đói,poverty,BẦN KHỐN,貧困[ひんこん]をなくすために、社会[しゃかい]全体[ぜんたい]で取[と]り組[く]むべきだ。,Toàn xã hội nên cùng nỗ lực để xóa bỏ nghèo đói.,xã hội,5,false
+v-n2-0049,制度,せいど,n,chế độ; hệ thống,system,CHẾ ĐỘ,新[あたら]しい制度[せいど]について、政府[せいふ]が説明[せつめい]を行[おこな]った。,Chính phủ đã giải thích về chế độ mới.,xã hội,5,false

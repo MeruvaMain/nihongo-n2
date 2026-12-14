@@ -1,0 +1,19 @@
+id: g-n3-075
+pattern: 〜をこめて
+level: N3
+connection:
+  - N + をこめて
+meaningVi: Gửi gắm…, với tất cả…
+nuance: Thường đi với 心／愛／感謝／願い.
+confusedWith:
+  - g-n3-074
+examples:
+  - ja: 母[はは]のために心[こころ]をこめてケーキを焼[や]いた。
+    vi: Tôi nướng bánh cho mẹ bằng cả tấm lòng.
+  - ja: 感謝[かんしゃ]の気持[きも]ちをこめて手紙[てがみ]を書[か]いた。
+    vi: Tôi viết thư gửi gắm lòng biết ơn.
+  - ja: 平和[へいわ]への願[ねが]いをこめて、鶴[つる]を折[お]った。
+    vi: Tôi gấp hạc giấy với mong ước hòa bình.
+week: 4
+source: curated
+reviewed: false

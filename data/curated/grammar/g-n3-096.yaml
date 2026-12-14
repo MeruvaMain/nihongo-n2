@@ -1,0 +1,19 @@
+id: g-n3-096
+pattern: 〜づらい
+level: N3
+connection:
+  - Vます + づらい
+meaningVi: Khó… (vì tâm lý, thể chất)
+nuance: Gần với 〜にくい nhưng nhấn mạnh cảm giác khó chịu, ngại ngần (言いづらい).
+confusedWith:
+  - g-n3-033
+examples:
+  - ja: この靴[くつ]は小[ちい]さくて歩[ある]きづらい。
+    vi: Đôi giày này chật nên khó đi.
+  - ja: 先輩[せんぱい]には断[ことわ]りづらい。
+    vi: Khó từ chối đàn anh.
+  - ja: 字[じ]が小[ちい]さすぎて読[よ]みづらい。
+    vi: Chữ nhỏ quá nên khó đọc.
+week: 5
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-086
+pattern: 〜ばよかった
+level: N3
+connection:
+  - Vば + よかった
+  - Vなければ + よかった
+meaningVi: Giá mà… thì tốt rồi (hối tiếc)
+nuance: 'Hối tiếc vì đã không làm (hoặc đã làm). Thường có のに ở cuối: 〜ばよかったのに.'
+confusedWith:
+  - g-n3-084
+examples:
+  - ja: もっと早[はや]く家[いえ]を出[で]ればよかった。
+    vi: Giá mà tôi ra khỏi nhà sớm hơn.
+  - ja: あんなこと、言[い]わなければよかった。
+    vi: Giá mà tôi đã không nói điều đó.
+  - ja: 傘[かさ]を持[も]ってくればよかったのに。
+    vi: Giá mà mang theo ô thì tốt rồi.
+week: 5
+source: curated
+reviewed: false

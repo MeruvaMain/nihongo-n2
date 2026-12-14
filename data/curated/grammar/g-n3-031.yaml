@@ -1,0 +1,18 @@
+id: g-n3-031
+pattern: 〜として
+level: N3
+connection:
+  - N + として（は / も / の + N）
+meaningVi: Với tư cách là…, như là…
+nuance: Nêu vai trò, tư cách, mục đích sử dụng.
+confusedWith: [g-n3-030]
+examples:
+  - ja: 留学生[りゅうがくせい]として日本[にほん]に来[き]た。
+    vi: Tôi đến Nhật với tư cách du học sinh.
+  - ja: この部屋[へや]は物置[ものおき]として使[つか]っている。
+    vi: Căn phòng này tôi dùng làm kho.
+  - ja: 親[おや]として、子[こ]どもの将来[しょうらい]が心配[しんぱい]だ。
+    vi: Là cha mẹ, tôi lo cho tương lai của con.
+week: 3
+source: curated
+reviewed: false

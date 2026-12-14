@@ -1,0 +1,20 @@
+id: g-n3-042
+pattern: 〜ようだ／〜ような（比喩・例示）
+level: N3
+connection:
+  - Nの / V普通形 + ようだ・ような・ように
+meaningVi: Giống như…, cứ như là…; như (ví dụ)…
+nuance: Dùng để so sánh ví von (夢のようだ) hoặc nêu ví dụ (りんごのような果物). Văn nói hay dùng みたい.
+confusedWith:
+  - g-n3-012
+  - g-n3-011
+examples:
+  - ja: 合格[ごうかく]できたなんて、夢[ゆめ]のようだ。
+    vi: Đỗ được thì cứ như là mơ vậy.
+  - ja: りんごのような赤[あか]い果物[くだもの]が好[す]きだ。
+    vi: Tôi thích những loại quả màu đỏ như táo.
+  - ja: 彼[かれ]は何[なに]もなかったように笑[わら]っていた。
+    vi: Anh ấy cười như thể chưa có chuyện gì xảy ra.
+week: 2
+source: curated
+reviewed: false

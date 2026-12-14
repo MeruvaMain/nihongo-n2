@@ -1,0 +1,18 @@
+id: g-n3-024
+pattern: 〜(よ)うとする
+level: N3
+connection:
+  - V意向形 + とする
+meaningVi: Định…, sắp sửa…; cố gắng…
+nuance: Ngay trước khi hành động xảy ra, hoặc cố làm nhưng thường không thành. Khác ようにする (tạo thói quen).
+confusedWith: [g-n3-001]
+examples:
+  - ja: 家[いえ]を出[で]ようとしたとき、雨[あめ]が降[ふ]り出[だ]した。
+    vi: Đúng lúc tôi định ra khỏi nhà thì trời đổ mưa.
+  - ja: 思[おも]い出[だ]そうとしても、名前[なまえ]が出[で]てこない。
+    vi: Cố nhớ mà không ra được cái tên.
+  - ja: 赤[あか]ちゃんが立[た]とうとしている。
+    vi: Em bé đang cố đứng dậy.
+week: 3
+source: curated
+reviewed: false

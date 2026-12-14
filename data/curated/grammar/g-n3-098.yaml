@@ -1,0 +1,20 @@
+id: g-n3-098
+pattern: 〜ごとに
+level: N3
+connection:
+  - N / V辞書形 + ごとに
+meaningVi: Mỗi…, cứ mỗi lần…
+nuance: Lặp lại đều đặn theo từng đơn vị (一時間ごとに), hoặc mỗi khi (会うごとに).
+confusedWith:
+  - g-n3-097
+  - g-n3-020
+examples:
+  - ja: オリンピックは四年[よねん]ごとに開[ひら]かれる。
+    vi: Thế vận hội được tổ chức bốn năm một lần.
+  - ja: グループごとに発表[はっぴょう]してください。
+    vi: Hãy thuyết trình theo từng nhóm.
+  - ja: 会[あ]うごとに、彼女[かのじょ]はきれいになる。
+    vi: Mỗi lần gặp cô ấy lại đẹp hơn.
+week: 5
+source: curated
+reviewed: false

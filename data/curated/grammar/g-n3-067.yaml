@@ -1,0 +1,20 @@
+id: g-n3-067
+pattern: 〜ということだ
+level: N3
+connection:
+  - 普通形 + ということだ
+meaningVi: Nghe nói là…; tức là…, có nghĩa là…
+nuance: Vừa dùng để truyền đạt tin (≈そうだ), vừa để kết luận/diễn giải.
+confusedWith:
+  - g-n3-041
+  - g-n3-066
+examples:
+  - ja: ニュースによると、電車[でんしゃ]は午後[ごご]まで止[と]まるということだ。
+    vi: Theo tin tức thì tàu điện sẽ ngừng chạy đến chiều.
+  - ja: 返事[へんじ]がないということは、興味[きょうみ]がないということだ。
+    vi: Không trả lời tức là không quan tâm.
+  - ja: つまり、明日[あした]は休[やす]みということですね。
+    vi: Tóm lại tức là mai được nghỉ phải không.
+week: 3
+source: curated
+reviewed: false

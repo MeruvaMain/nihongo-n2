@@ -1,0 +1,19 @@
+id: g-n3-094
+pattern: 〜だらけ
+level: N3
+connection:
+  - N + だらけ
+meaningVi: Đầy…, toàn là… (không hay)
+nuance: Đầy những thứ không mong muốn (泥だらけ, 間違いだらけ).
+confusedWith:
+  - g-n3-047
+examples:
+  - ja: 子[こ]どもたちは泥[どろ]だらけになって遊[あそ]んでいた。
+    vi: Bọn trẻ chơi đến lấm lem đầy bùn.
+  - ja: この作文[さくぶん]は間違[まちが]いだらけだ。
+    vi: Bài văn này toàn lỗi sai.
+  - ja: 部屋[へや]がごみだらけで、足[あし]の踏[ふ]み場[ば]もない。
+    vi: Phòng đầy rác, không có chỗ đặt chân.
+week: 5
+source: curated
+reviewed: false

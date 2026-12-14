@@ -1,0 +1,19 @@
+id: g-n3-032
+pattern: 〜に関して
+level: N3
+connection:
+  - N + に関して（は / も）
+  - N + に関する + N
+meaningVi: Liên quan đến…, về…
+nuance: Trang trọng hơn について, hay dùng trong văn viết, thông báo.
+confusedWith: [g-n3-014]
+examples:
+  - ja: この件[けん]に関[かん]して、ご意見[いけん]をお聞[き]かせください。
+    vi: Xin cho biết ý kiến về việc này.
+  - ja: 環境[かんきょう]に関[かん]する本[ほん]を読[よ]んでいる。
+    vi: Tôi đang đọc sách liên quan đến môi trường.
+  - ja: 料金[りょうきん]に関[かん]しては、受付[うけつけ]でお尋[たず]ねください。
+    vi: Về chi phí, xin hỏi ở quầy lễ tân.
+week: 3
+source: curated
+reviewed: false

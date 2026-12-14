@@ -1,0 +1,19 @@
+id: g-n3-025
+pattern: 〜つもりで
+level: N3
+connection:
+  - V普通形 / Vた + つもりで
+  - Nの + つもりで
+meaningVi: Với ý định…; coi như là…
+nuance: Vたつもりで = coi như đã… (dù thực tế chưa). Khác ことにする (quyết định).
+confusedWith: [g-n3-003]
+examples:
+  - ja: 旅行[りょこう]に行[い]ったつもりで、そのお金[かね]を貯金[ちょきん]した。
+    vi: Coi như đã đi du lịch, tôi để dành số tiền đó.
+  - ja: 優勝[ゆうしょう]するつもりで練習[れんしゅう]している。
+    vi: Tôi luyện tập với quyết tâm vô địch.
+  - ja: 先生[せんせい]になったつもりで、友達[ともだち]に説明[せつめい]してみる。
+    vi: Thử giải thích cho bạn như thể mình là giáo viên.
+week: 3
+source: curated
+reviewed: false

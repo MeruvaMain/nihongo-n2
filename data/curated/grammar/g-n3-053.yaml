@@ -1,0 +1,20 @@
+id: g-n3-053
+pattern: 〜に違いない
+level: N3
+connection:
+  - 普通形（なA・N だ→×）+ に違いない
+meaningVi: Chắc chắn là…
+nuance: Phỏng đoán với độ chắc chắn cao dựa trên căn cứ; thiên về văn viết.
+confusedWith:
+  - g-n3-007
+  - g-n3-054
+examples:
+  - ja: 電気[でんき]がついている。彼[かれ]は家[いえ]にいるに違[ちが]いない。
+    vi: Đèn đang sáng. Chắc chắn anh ấy ở nhà.
+  - ja: あんなに練習[れんしゅう]したのだから、合格[ごうかく]するに違[ちが]いない。
+    vi: Đã luyện tập nhiều thế thì chắc chắn sẽ đỗ.
+  - ja: この絵[え]は有名[ゆうめい]な画家[がか]が描[か]いたものに違[ちが]いない。
+    vi: Bức tranh này chắc chắn do họa sĩ nổi tiếng vẽ.
+week: 2
+source: curated
+reviewed: false

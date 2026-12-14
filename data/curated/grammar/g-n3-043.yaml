@@ -1,0 +1,19 @@
+id: g-n3-043
+pattern: 〜っけ
+level: N3
+connection:
+  - 普通形（だ／た）+ っけ
+meaningVi: …nhỉ? (hỏi lại điều mình quên)
+nuance: Văn nói thân mật; dùng khi cố nhớ lại hoặc xác nhận điều không chắc.
+confusedWith:
+  - g-n3-044
+examples:
+  - ja: 会議[かいぎ]は何時[なんじ]からだっけ？
+    vi: Cuộc họp bắt đầu lúc mấy giờ nhỉ?
+  - ja: あの人[ひと]の名前[なまえ]、何[なん]だっけ。
+    vi: Tên người đó là gì ấy nhỉ.
+  - ja: もう宿題[しゅくだい]出[だ]したっけ？
+    vi: Mình đã nộp bài tập chưa nhỉ?
+week: 2
+source: curated
+reviewed: false

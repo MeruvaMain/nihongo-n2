@@ -1,0 +1,20 @@
+id: g-n3-092
+pattern: 〜かける／〜かけの
+level: N3
+connection:
+  - Vます + かける・かけの・かけだ
+meaningVi: Đang… dở, mới… được một nửa
+nuance: Hành động bắt đầu nhưng chưa xong.
+confusedWith:
+  - g-n3-093
+  - g-n3-036
+examples:
+  - ja: 読[よ]みかけの本[ほん]が机[つくえ]の上[うえ]にある。
+    vi: Cuốn sách đang đọc dở để trên bàn.
+  - ja: 何[なに]か言[い]いかけて、彼[かれ]は黙[だま]ってしまった。
+    vi: Anh ấy định nói gì đó rồi lại im lặng.
+  - ja: 食[た]べかけのパンを捨[す]てないで。
+    vi: Đừng vứt cái bánh đang ăn dở.
+week: 5
+source: curated
+reviewed: false

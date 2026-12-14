@@ -1,0 +1,31 @@
+{
+  "$id": "curriculum.schema.json",
+  "title": "Lộ trình 51 tuần (N2 → N1)",
+  "type": "object",
+  "required": ["start", "exam", "phases", "weeks"],
+  "properties": {
+    "start": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "exam": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "phases": { "type": "array", "items": { "type": "object", "required": ["phase", "name", "weeks", "level"] } },
+    "weeks": {
+      "type": "array", "minItems": 51, "maxItems": 51,
+      "items": {
+        "type": "object",
+        "required": ["week", "start", "phase", "focus", "targets", "content"],
+        "properties": {
+          "week": { "$ref": "common.schema.json#/$defs/week" },
+          "start": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "phase": { "type": "integer", "minimum": 1, "maximum": 9 },
+          "focus": { "type": "string" },
+          "mistakesReview": { "type": "boolean" },
+          "targets": { "type": "object", "required": ["vocab", "kanji", "grammar", "reading"] },
+          "content": {
+            "type": "object",
+            "required": ["vocab", "kanji", "grammar", "reading", "questions"],
+            "additionalProperties": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}

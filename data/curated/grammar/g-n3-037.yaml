@@ -1,0 +1,18 @@
+id: g-n3-037
+pattern: 〜っぱなし
+level: N3
+connection:
+  - Vます形 + っぱなし
+meaningVi: Để mặc…, … suốt (không làm việc cần làm tiếp theo)
+nuance: "Mang ý phê phán: bật mà không tắt, mở mà không đóng; hoặc liên tục mãi."
+confusedWith: [g-n3-036]
+examples:
+  - ja: 電気[でんき]をつけっぱなしで出[で]かけてしまった。
+    vi: Tôi lỡ đi ra ngoài mà để đèn bật nguyên.
+  - ja: 窓[まど]を開[あ]けっぱなしにしないで。
+    vi: Đừng để cửa sổ mở toang như thế.
+  - ja: 今日[きょう]は一日中[いちにちじゅう]立[た]ちっぱなしで疲[つか]れた。
+    vi: Hôm nay đứng suốt cả ngày nên mệt.
+week: 4
+source: curated
+reviewed: false

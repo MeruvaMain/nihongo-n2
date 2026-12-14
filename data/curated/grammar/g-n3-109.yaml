@@ -1,0 +1,19 @@
+id: g-n3-109
+pattern: 〜にしては
+level: N3
+connection:
+  - N / 普通形 + にしては
+meaningVi: So với (là)… thì…
+nuance: 'Kết quả khác với điều thường thấy ở N. Khác わりに: にしては đi với tiêu chuẩn cụ thể (子どもにしては).'
+confusedWith:
+  - g-n3-102
+examples:
+  - ja: 小学生[しょうがくせい]にしては、字[じ]が上手[じょうず]だ。
+    vi: So với học sinh tiểu học thì chữ viết đẹp.
+  - ja: 初[はじ]めてにしては、よくできた。
+    vi: Lần đầu mà làm được thế là tốt.
+  - ja: 十二月[じゅうにがつ]にしては暖[あたた]かい日[ひ]だ。
+    vi: Tháng Mười Hai mà là một ngày ấm áp.
+week: 6
+source: curated
+reviewed: false

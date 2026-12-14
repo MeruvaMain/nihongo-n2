@@ -1,0 +1,18 @@
+id: g-n3-039
+pattern: 〜させてもらう / させてください
+level: N3
+connection:
+  - V使役て形 + もらう / いただく / ください
+meaningVi: Được (cho phép) làm…; xin cho tôi được…
+nuance: Khiêm nhường, xin phép làm việc của bản thân. Khác ように言う (nhờ người khác làm).
+confusedWith: [g-n3-038]
+examples:
+  - ja: 今日[きょう]は早[はや]く帰[かえ]らせてください。
+    vi: Hôm nay xin cho tôi về sớm.
+  - ja: 社長[しゃちょう]に意見[いけん]を言[い]わせてもらった。
+    vi: Tôi được giám đốc cho phép nói ý kiến.
+  - ja: その仕事[しごと]、ぜひ私[わたし]にやらせてください。
+    vi: Việc đó xin nhất định để tôi làm.
+week: 4
+source: curated
+reviewed: false

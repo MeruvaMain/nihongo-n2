@@ -1,0 +1,17 @@
+# Ghi nguồn dữ liệu
+
+| Dữ liệu | Nguồn | Giấy phép | Dùng cho |
+|---|---|---|---|
+| Từ vựng (cách đọc, từ loại, nghĩa tiếng Anh) | JMdict – Electronic Dictionary Research and Development Group (EDRDG), bản JSON [jmdict-simplified](https://github.com/scriptin/jmdict-simplified) | CC BY-SA 4.0 ([điều khoản EDRDG](https://www.edrdg.org/edrdg/licence.html)) | id từ, cách đọc, nghĩa tham chiếu |
+| Thông tin Kanji | KANJIDIC2 – EDRDG, qua jmdict-simplified | CC BY-SA 4.0 | âm On/Kun, số nét |
+| Thứ tự nét | [KanjiVG](https://kanjivg.tagaini.net/) – Ulrich Apel | CC BY-SA 3.0 | hình nét viết (`app/public/kanjivg/`, tải bằng `npm run fetch`) |
+| Câu ví dụ | [Tatoeba](https://tatoeba.org/) | CC BY 2.0 FR | ví dụ có bản dịch (mục có `source: tatoeba:<id>`) |
+| Danh sách từ vựng JLPT N5–N1 (kho bulk) | tanos.co.uk – Jonathan Waller, qua jamsinclair/open-anki-jlpt-decks | CC BY | từ, cách đọc, nghĩa tiếng Anh, nhãn cấp độ – không phải danh sách chính thức |
+| Cấp độ JLPT + nghĩa Kanji | davidluzgouveia/kanji-data (gốc KANJIDIC2, nhãn JLPT của tanos) | MIT / CC BY-SA 4.0 | kho Kanji bulk |
+| Âm Hán Việt | tự soạn (data/curated/hanviet.txt) | CC BY-SA 4.0 | |
+| Nghĩa tiếng Việt, ngữ pháp, bài đọc, câu hỏi | Tự biên soạn (AI soạn nháp, người học duyệt) | CC BY-SA 4.0 | nội dung học chính |
+| Giọng đọc | Web Speech API của trình duyệt; tùy chọn VOICEVOX (đọc điều khoản từng giọng) | theo nhà cung cấp | phần nghe |
+
+Thư viện: [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) (MIT), [Dexie.js](https://dexie.org/) (Apache-2.0), [WanaKana](https://github.com/WaniKani/WanaKana) (MIT), React (MIT).
+
+Nội dung sách Shinkanzen Master, TRY! và đề mẫu JLPT chính thức **không** có trong repo; chỉ ghi tên sách và số trang để đối chiếu.

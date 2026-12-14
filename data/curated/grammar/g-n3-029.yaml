@@ -1,0 +1,18 @@
+id: g-n3-029
+pattern: 〜ないことはない
+level: N3
+connection:
+  - Vない / Aくない / Naでない + ことはない
+meaningVi: Không phải là không…, cũng có thể…
+nuance: Khẳng định yếu, còn do dự (phủ định của phủ định).
+confusedWith: [g-n3-028]
+examples:
+  - ja: 辛[から]い料理[りょうり]は食[た]べられないことはないが、得意[とくい]ではない。
+    vi: Không phải không ăn được đồ cay, nhưng tôi không giỏi ăn cay.
+  - ja: 急[いそ]げば、間[ま]に合[あ]わないことはない。
+    vi: Nếu nhanh lên thì không phải là không kịp.
+  - ja: 一人[ひとり]でできないことはないけど、手伝[てつだ]ってくれると助[たす]かる。
+    vi: Một mình cũng làm được, nhưng bạn giúp thì đỡ quá.
+week: 3
+source: curated
+reviewed: false

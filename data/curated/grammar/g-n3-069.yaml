@@ -1,0 +1,20 @@
+id: g-n3-069
+pattern: 〜につれて
+level: N3
+connection:
+  - V辞書形 / N + につれて
+meaningVi: Cùng với…, càng… thì càng…
+nuance: Hai sự thay đổi diễn ra song song, tự nhiên. Không dùng với ý chí của người nói ở vế sau.
+confusedWith:
+  - g-n3-070
+  - g-n3-023
+examples:
+  - ja: 時間[じかん]が経[た]つにつれて、悲[かな]しみも薄[うす]れていった。
+    vi: Cùng với thời gian, nỗi buồn cũng phai nhạt.
+  - ja: 山[やま]を登[のぼ]るにつれて、気温[きおん]が下[さ]がる。
+    vi: Càng lên núi nhiệt độ càng giảm.
+  - ja: 年[とし]をとるにつれて、体力[たいりょく]が落[お]ちてきた。
+    vi: Càng có tuổi thì thể lực càng giảm.
+week: 3
+source: curated
+reviewed: false

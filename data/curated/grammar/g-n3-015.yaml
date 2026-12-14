@@ -1,0 +1,19 @@
+id: g-n3-015
+pattern: 〜に対して
+level: N3
+connection:
+  - N + に対して / に対する + N
+  - 普通形（Naな / Nな）+ のに対して（đối lập）
+meaningVi: Đối với…; hướng tới…; trái lại…
+nuance: Văn viết. Chỉ đối tượng mà hành động/thái độ hướng tới.
+confusedWith: [g-n3-014]
+examples:
+  - ja: お客様[きゃくさま]に対[たい]して丁寧[ていねい]に話[はな]す。
+    vi: Nói chuyện lịch sự với khách hàng.
+  - ja: 彼[かれ]の意見[いけん]に対[たい]して反対[はんたい]する人[ひと]が多[おお]い。
+    vi: Có nhiều người phản đối ý kiến của anh ấy.
+  - ja: 兄[あに]はスポーツが得意[とくい]なのに対[たい]して、弟[おとうと]は音楽[おんがく]が得意[とくい]だ。
+    vi: Người anh giỏi thể thao, trái lại người em giỏi âm nhạc.
+week: 1
+source: curated
+reviewed: false

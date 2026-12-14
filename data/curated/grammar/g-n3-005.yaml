@@ -1,0 +1,18 @@
+id: g-n3-005
+pattern: 〜たばかり
+level: N3
+connection:
+  - Vた形 + ばかり
+meaningVi: Vừa mới… (theo cảm nhận của người nói)
+nuance: Khoảng thời gian có thể dài nhưng người nói cảm thấy "còn mới".
+confusedWith: [g-n3-006]
+examples:
+  - ja: 日本[にほん]に来[き]たばかりで、まだ何[なに]もわからない。
+    vi: Tôi mới đến Nhật nên chưa biết gì cả.
+  - ja: 買[か]ったばかりの傘[かさ]をなくした。
+    vi: Tôi làm mất cái ô vừa mới mua.
+  - ja: さっき食[た]べたばかりなのに、もうお腹[なか]がすいた。
+    vi: Vừa ăn xong mà đã đói rồi.
+week: 1
+source: curated
+reviewed: false

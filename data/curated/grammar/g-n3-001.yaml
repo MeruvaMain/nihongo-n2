@@ -1,0 +1,19 @@
+id: g-n3-001
+pattern: 〜ようにする
+level: N3
+connection:
+  - V辞書形 + ようにする
+  - Vない形 + ようにする
+meaningVi: Cố gắng (tạo thói quen) để…; chú ý để…
+nuance: Dùng cả văn nói và văn viết. 〜ようにしている = đang duy trì thói quen.
+confusedWith: [g-n3-002]
+examples:
+  - ja: 毎日[まいにち]三十分[さんじゅっぷん]は歩[ある]くようにしている。
+    vi: Tôi cố gắng mỗi ngày đi bộ ít nhất 30 phút.
+  - ja: 寝[ね]る前[まえ]にスマホを見[み]ないようにしている。
+    vi: Tôi cố không xem điện thoại trước khi ngủ.
+  - ja: 授業[じゅぎょう]に遅[おく]れないようにしてください。
+    vi: Hãy chú ý đừng đến lớp muộn.
+week: 1
+source: curated
+reviewed: false

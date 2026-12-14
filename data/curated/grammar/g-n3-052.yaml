@@ -1,0 +1,19 @@
+id: g-n3-052
+pattern: 〜に代わって／〜に代わり
+level: N3
+connection:
+  - N + に代わって
+meaningVi: Thay cho…, thay mặt…
+nuance: Thay thế người/vật khác làm việc gì. Khác かわりに ở chỗ trang trọng hơn và chỉ đi với N.
+confusedWith:
+  - g-n3-022
+examples:
+  - ja: 社長[しゃちょう]に代[か]わって、部長[ぶちょう]が挨拶[あいさつ]した。
+    vi: Trưởng phòng phát biểu thay giám đốc.
+  - ja: 最近[さいきん]は手紙[てがみ]に代[か]わって、メールがよく使[つか]われる。
+    vi: Gần đây email được dùng nhiều thay cho thư tay.
+  - ja: 病気[びょうき]の母[はは]に代[か]わり、私[わたし]が料理[りょうり]を作[つく]った。
+    vi: Tôi nấu ăn thay cho mẹ bị ốm.
+week: 2
+source: curated
+reviewed: false

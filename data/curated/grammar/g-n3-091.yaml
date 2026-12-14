@@ -1,0 +1,19 @@
+id: g-n3-091
+pattern: 〜一方だ
+level: N3
+connection:
+  - V辞書形 + 一方だ
+meaningVi: Ngày càng…, cứ thế mà… (một chiều)
+nuance: Thay đổi theo một chiều, thường theo hướng xấu.
+confusedWith:
+  - g-n3-069
+examples:
+  - ja: 物価[ぶっか]は上[あ]がる一方[いっぽう]だ。
+    vi: Vật giá ngày càng tăng.
+  - ja: この町[まち]の人口[じんこう]は減[へ]る一方[いっぽう]だ。
+    vi: Dân số thị trấn này cứ giảm mãi.
+  - ja: 仕事[しごと]が増[ふ]える一方[いっぽう]で、休[やす]む時間[じかん]がない。
+    vi: Công việc cứ tăng lên, không có thời gian nghỉ.
+week: 5
+source: curated
+reviewed: false

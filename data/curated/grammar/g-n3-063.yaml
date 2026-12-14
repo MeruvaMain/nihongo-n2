@@ -1,0 +1,19 @@
+id: g-n3-063
+pattern: 〜とは限らない
+level: N3
+connection:
+  - 普通形 + とは限らない
+meaningVi: Không hẳn là…, chưa chắc đã…
+nuance: Phủ định một phần, thường đi với 必ずしも／いつも／誰でも.
+confusedWith:
+  - g-n3-026
+examples:
+  - ja: 高[たか]い物[もの]がいい物[もの]だとは限[かぎ]らない。
+    vi: Đồ đắt chưa chắc đã là đồ tốt.
+  - ja: 日本人[にほんじん]なら誰[だれ]でも敬語[けいご]が上手[じょうず]だとは限[かぎ]らない。
+    vi: Không hẳn người Nhật nào cũng giỏi kính ngữ.
+  - ja: 天気予報[てんきよほう]が必[かなら]ず当[あ]たるとは限[かぎ]らない。
+    vi: Dự báo thời tiết không phải lúc nào cũng đúng.
+week: 3
+source: curated
+reviewed: false

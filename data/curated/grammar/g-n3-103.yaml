@@ -1,0 +1,19 @@
+id: g-n3-103
+pattern: 〜しかない
+level: N3
+connection:
+  - V辞書形 + しかない
+meaningVi: Chỉ còn cách…
+nuance: Không còn lựa chọn nào khác.
+confusedWith:
+  - g-n3-058
+examples:
+  - ja: 終電[しゅうでん]がないから、歩[ある]いて帰[かえ]るしかない。
+    vi: Hết chuyến tàu cuối nên chỉ còn cách đi bộ về.
+  - ja: 自分[じぶん]で決[き]めたことだから、やるしかない。
+    vi: Do mình tự quyết nên chỉ còn cách làm thôi.
+  - ja: 壊[こわ]れてしまったら、新[あたら]しいのを買[か]うしかない。
+    vi: Hỏng rồi thì chỉ còn cách mua cái mới.
+week: 6
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-012
+pattern: 〜みたいだ
+level: N3
+connection:
+  - V・Aい 普通形 + みたいだ
+  - Na / N（bỏ だ）+ みたいだ
+  - N + みたいな + N
+meaningVi: Hình như…; giống như…
+nuance: Văn nói, dựa trên cảm nhận trực tiếp của người nói.
+confusedWith: [g-n3-011]
+examples:
+  - ja: 電気[でんき]が消[き]えている。誰[だれ]もいないみたいだ。
+    vi: Đèn tắt rồi. Hình như không có ai.
+  - ja: 彼[かれ]は疲[つか]れているみたいだね。
+    vi: Anh ấy có vẻ mệt nhỉ.
+  - ja: 夢[ゆめ]みたいな話[はなし]だ。
+    vi: Chuyện cứ như mơ vậy.
+week: 1
+source: curated
+reviewed: false

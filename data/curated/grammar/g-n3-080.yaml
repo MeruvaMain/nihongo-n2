@@ -1,0 +1,20 @@
+id: g-n3-080
+pattern: 〜からといって
+level: N3
+connection:
+  - 普通形 + からといって
+meaningVi: Không phải chỉ vì… mà…
+nuance: 'Vế sau thường phủ định: 〜とは限らない／〜わけではない／〜てはいけない.'
+confusedWith:
+  - g-n3-063
+  - g-n3-026
+examples:
+  - ja: お金[かね]があるからといって、幸[しあわ]せだとは限[かぎ]らない。
+    vi: Không phải cứ có tiền là hạnh phúc.
+  - ja: 日本人[にほんじん]だからといって、漢字[かんじ]が全部[ぜんぶ]読[よ]めるわけではない。
+    vi: Không phải cứ là người Nhật thì đọc được hết kanji.
+  - ja: 忙[いそが]しいからといって、食事[しょくじ]を抜[ぬ]いてはいけない。
+    vi: Dù bận cũng không được bỏ bữa.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-085
+pattern: 〜てしょうがない／〜てたまらない
+level: N3
+connection:
+  - Vて / Aくて / なAで + しょうがない・たまらない
+meaningVi: …không chịu nổi, vô cùng…
+nuance: Cảm xúc/cảm giác rất mạnh không kìm được. しょうがない thiên về văn nói.
+confusedWith:
+  - g-n3-049
+examples:
+  - ja: のどが渇[かわ]いてたまらない。
+    vi: Khát nước không chịu nổi.
+  - ja: 試験[しけん]の結果[けっか]が気[き]になってしょうがない。
+    vi: Tôi lo về kết quả thi không chịu nổi.
+  - ja: 国[くに]の家族[かぞく]に会[あ]いたくてたまらない。
+    vi: Tôi nhớ gia đình ở quê vô cùng.
+week: 4
+source: curated
+reviewed: false

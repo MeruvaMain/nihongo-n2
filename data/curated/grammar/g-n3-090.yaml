@@ -1,0 +1,19 @@
+id: g-n3-090
+pattern: 〜うえ（に）
+level: N3
+connection:
+  - 普通形（なAな・Nの／である）+ うえ（に）
+meaningVi: Không những… mà còn…, thêm vào đó…
+nuance: Cộng dồn hai điều cùng chiều (tốt + tốt, xấu + xấu).
+confusedWith:
+  - g-n3-048
+examples:
+  - ja: この部屋[へや]は広[ひろ]いうえに、駅[えき]にも近[ちか]い。
+    vi: Phòng này đã rộng lại còn gần ga.
+  - ja: 道[みち]に迷[まよ]ったうえに、雨[あめ]まで降[ふ]ってきた。
+    vi: Đã lạc đường lại còn mưa nữa.
+  - ja: 彼女[かのじょ]は美人[びじん]のうえに、性格[せいかく]もいい。
+    vi: Cô ấy đã đẹp lại còn tốt tính.
+week: 5
+source: curated
+reviewed: false

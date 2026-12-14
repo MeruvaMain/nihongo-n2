@@ -1,0 +1,19 @@
+id: g-n3-079
+pattern: 〜から〜にかけて
+level: N3
+connection:
+  - N（時間・場所）+ から + N + にかけて
+meaningVi: Từ… đến… (khoảng thời gian/không gian rộng)
+nuance: Ranh giới không rõ ràng như から〜まで.
+confusedWith:
+  - g-n3-074
+examples:
+  - ja: 今夜[こんや]から明日[あした]の朝[あさ]にかけて、雨[あめ]が強[つよ]く降[ふ]るでしょう。
+    vi: Từ tối nay đến sáng mai mưa sẽ to.
+  - ja: 関東[かんとう]から東北[とうほく]にかけて地震[じしん]があった。
+    vi: Đã có động đất từ vùng Kanto đến Tohoku.
+  - ja: 三月[さんがつ]から四月[しがつ]にかけて桜[さくら]が咲[さ]く。
+    vi: Hoa anh đào nở trong khoảng tháng Ba đến tháng Tư.
+week: 4
+source: curated
+reviewed: false

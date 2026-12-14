@@ -1,0 +1,19 @@
+id: g-n3-074
+pattern: 〜を通じて／〜を通して
+level: N3
+connection:
+  - N + を通じて・を通して
+meaningVi: Thông qua…; suốt (khoảng thời gian)…
+nuance: 'Nghĩa 1: phương tiện, trung gian. Nghĩa 2: suốt cả (一年を通じて).'
+confusedWith:
+  - g-n3-013
+examples:
+  - ja: 友人[ゆうじん]を通[つう]じて、今[いま]の妻[つま]と知[し]り合[あ]った。
+    vi: Tôi quen vợ hiện tại thông qua bạn bè.
+  - ja: この島[しま]は一年[いちねん]を通[つう]じて暖[あたた]かい。
+    vi: Hòn đảo này ấm áp quanh năm.
+  - ja: ボランティアを通[とお]して、多[おお]くのことを学[まな]んだ。
+    vi: Thông qua hoạt động tình nguyện tôi đã học được nhiều điều.
+week: 4
+source: curated
+reviewed: false

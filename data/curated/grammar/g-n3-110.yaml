@@ -1,0 +1,19 @@
+id: g-n3-110
+pattern: 〜せいか
+level: N3
+connection:
+  - 普通形（なAな・Nの）+ せいか
+meaningVi: Có lẽ vì… mà…
+nuance: Nguyên nhân không chắc chắn, thường dẫn tới kết quả không tốt.
+confusedWith:
+  - g-n3-017
+examples:
+  - ja: 寝不足[ねぶそく]のせいか、頭[あたま]が痛[いた]い。
+    vi: Có lẽ vì thiếu ngủ nên đau đầu.
+  - ja: 年[とし]のせいか、最近[さいきん]疲[つか]れやすい。
+    vi: Có lẽ do tuổi tác mà gần đây dễ mệt.
+  - ja: 天気[てんき]が悪[わる]いせいか、今日[きょう]は客[きゃく]が少[すく]ない。
+    vi: Có lẽ do thời tiết xấu mà hôm nay ít khách.
+week: 6
+source: curated
+reviewed: false

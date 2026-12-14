@@ -1,0 +1,20 @@
+id: g-n3-055
+pattern: 〜はずがない
+level: N3
+connection:
+  - 普通形（なAな・Nの）+ はずがない
+meaningVi: Không lý nào…, không thể nào…
+nuance: Phủ định mạnh dựa trên căn cứ khách quan. Gần nghĩa わけがない.
+confusedWith:
+  - g-n3-007
+  - g-n3-027
+examples:
+  - ja: 鍵[かぎ]をかけたから、泥棒[どろぼう]が入[はい]れるはずがない。
+    vi: Đã khóa cửa rồi nên không lý nào trộm vào được.
+  - ja: 彼[かれ]がそんなことを言[い]うはずがない。
+    vi: Không thể nào anh ấy lại nói điều đó.
+  - ja: こんな簡単[かんたん]な問題[もんだい]、間違[まちが]えるはずがない。
+    vi: Câu dễ thế này không lý nào làm sai.
+week: 2
+source: curated
+reviewed: false

@@ -1,0 +1,25 @@
+{
+  "$id": "vocab.schema.json",
+  "title": "Từ vựng",
+  "type": "object",
+  "required": ["id", "word", "reading", "jlpt", "pos", "meaningVi", "meaningEn", "kanji", "examples", "topics", "week", "source", "reviewed"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^v-n[1-5]-\\d{4}$" },
+    "jmdictId": { "type": "string" },
+    "word": { "type": "string", "minLength": 1 },
+    "reading": { "type": "string", "pattern": "^[\\u3040-\\u30ff・ー]+$" },
+    "jlpt": { "$ref": "common.schema.json#/$defs/level" },
+    "pos": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "meaningVi": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+    "meaningEn": { "type": "array", "items": { "type": "string" } },
+    "hanViet": { "type": "string" },
+    "kanji": { "type": "array", "items": { "type": "string", "maxLength": 1 } },
+    "examples": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/example" }, "minItems": 0 },
+    "topics": { "type": "array", "items": { "type": "string" } },
+    "week": { "$ref": "common.schema.json#/$defs/week" },
+    "source": { "type": "string", "minLength": 1 },
+    "license": { "type": "string" },
+    "reviewed": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

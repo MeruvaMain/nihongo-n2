@@ -1,0 +1,20 @@
+id: g-n3-023
+pattern: 〜ば〜ほど
+level: N3
+connection:
+  - Vば + V辞書形 + ほど
+  - Aければ + Aい + ほど
+  - Naなら / であれば + Naな / である + ほど
+meaningVi: Càng… càng…
+nuance: Một yếu tố tăng thì yếu tố kia cũng thay đổi theo.
+confusedWith: [g-n3-040]
+examples:
+  - ja: 練習[れんしゅう]すればするほど、上手[じょうず]になる。
+    vi: Càng luyện tập càng giỏi.
+  - ja: 考[かんが]えれば考[かんが]えるほど、わからなくなる。
+    vi: Càng nghĩ càng không hiểu.
+  - ja: 部屋[へや]は駅[えき]に近[ちか]ければ近[ちか]いほど、家賃[やちん]が高[たか]い。
+    vi: Phòng càng gần ga thì tiền thuê càng đắt.
+week: 2
+source: curated
+reviewed: false

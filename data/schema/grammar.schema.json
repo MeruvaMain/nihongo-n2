@@ -1,0 +1,20 @@
+{
+  "$id": "grammar.schema.json",
+  "title": "Mẫu ngữ pháp",
+  "type": "object",
+  "required": ["id", "pattern", "level", "connection", "meaningVi", "nuance", "confusedWith", "examples", "week", "source", "reviewed"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^g-n[1-5]-\\d{3}$" },
+    "pattern": { "type": "string", "minLength": 1 },
+    "level": { "$ref": "common.schema.json#/$defs/level" },
+    "connection": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "meaningVi": { "type": "string", "minLength": 1 },
+    "nuance": { "type": "string", "minLength": 1 },
+    "confusedWith": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "examples": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/example" }, "minItems": 3 },
+    "week": { "$ref": "common.schema.json#/$defs/week" },
+    "source": { "type": "string", "minLength": 1 },
+    "reviewed": { "type": "boolean" }
+  },
+  "additionalProperties": false
+}

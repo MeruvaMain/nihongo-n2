@@ -1,0 +1,19 @@
+id: g-n3-033
+pattern: 〜がち
+level: N3
+connection:
+  - Vます形 + がち
+  - N + がち
+meaningVi: Hay…, có xu hướng… (thường là điều không tốt)
+nuance: Lặp lại nhiều lần một khuynh hướng xấu. Khác 気味 (có chút dấu hiệu).
+confusedWith: [g-n3-034]
+examples:
+  - ja: 冬[ふゆ]は運動不足[うんどうぶそく]になりがちだ。
+    vi: Mùa đông người ta hay bị thiếu vận động.
+  - ja: 彼[かれ]は最近[さいきん]、学校[がっこう]を休[やす]みがちだ。
+    vi: Gần đây cậu ấy hay nghỉ học.
+  - ja: 一人暮[ひとりぐ]らしだと、食事[しょくじ]が偏[かたよ]りがちになる。
+    vi: Sống một mình thì ăn uống dễ bị lệch.
+week: 4
+source: curated
+reviewed: false

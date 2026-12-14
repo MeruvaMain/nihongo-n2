@@ -1,0 +1,55 @@
+# Nihongo N2 – 60 phút mỗi ngày
+
+PWA cá nhân theo lộ trình 51 tuần: N2 (14/12/2026 – thi 04/07/2027, 60 phút/ngày) rồi N1 (thi 05/12/2027, khuyến nghị ~2 giờ/ngày). Chạy trên điện thoại và máy tính, học offline, tiến độ chỉ nằm trên máy (IndexedDB).
+
+## Chạy thử
+
+```bash
+npm install
+npm run dev        # build dữ liệu + validate + mở http://localhost:5173
+npm test           # unit test: lập lịch phiên học, FSRS, chuỗi ngày, validate dữ liệu
+npm run build      # dữ liệu + kiểm tra kiểu + bản PWA trong dist/
+npm run fetch      # (tùy chọn) tải JMdict/KANJIDIC2 + hình nét KanjiVG vào data/raw, app/public/kanjivg
+npm run icons      # (Windows) sinh lại icon PWA
+```
+
+## Đã có (v0.1 MVP + một phần v0.2)
+
+| Module | Tính năng |
+|---|---|
+| M1 Hôm nay | Phiên 60 phút tự sinh theo tuần/giai đoạn/thứ (F-01–03), đồng hồ mỗi khối, bỏ qua/+5 phút, chế độ "ngày mệt" 15 phút (F-04), nhật ký phiên (F-05), đếm ngược ngày thi + nhắc đăng ký (F-06) |
+| M2 Từ vựng & Kanji | FSRS (ts-fsrs) 4 nút Quên/Khó/Được/Dễ (F-10), hạn mức mới/ngày + trần ôn (F-11), 4 kiểu thẻ nhận diện/nhớ lại/đọc Kanji trong từ ghép/nghe (F-12), furigana bật/tắt, Hán Việt, ví dụ, phát âm (F-13), trang Kanji (F-14), tra cứu Kanji/kana/romaji/Hán Việt/nghĩa Việt (F-15) |
+| M3 Ngữ pháp | Thẻ mẫu đủ cấu trúc, cách nối, sắc thái, mẫu dễ nhầm, 3 ví dụ (F-20), bài tập chọn ngữ pháp + sắp xếp ★ (F-21), ôn FSRS (F-22) |
+| M4 Đọc hiểu | Bài đọc hẹn giờ, "đoán trước, tra sau" (F-31, F-32), giải thích đáp án, một chạm thêm từ vào lịch ôn (F-33) |
+| M5 Nghe | Bài hội thoại soạn sẵn theo 5 dạng đề (課題理解, ポイント理解, 概要理解, 発話表現, 即時応答), đọc bằng Web Speech API với giọng nam/nữ, lời thoại hiện sau khi trả lời; nghe câu ví dụ 0.8x/1x (F-40, F-42) |
+| M6 Thi thử | Đề rút gọn theo cấu trúc JLPT (câu hỏi có `set: mock-…`), bấm giờ, quy đổi điểm 60/phần, so với điểm đỗ; câu trong đề không xuất hiện ở phần luyện tập |
+| M7 Sổ lỗi sai | Câu sai tự vào sổ, theo kỹ năng, có ghi chú (F-60); khối ôn lỗi sai cho tuần 26, 28 (F-61) |
+| M8 Tiến độ | Bảng tuần 8 mục tự đo + đánh dấu tay (F-70), 5 cột mốc (F-71), nhật ký TikTok + giới hạn 28 ngày (F-72), chuỗi ngày "không bỏ quá 2 ngày" (F-73), thống kê (F-74) |
+| M9 Dữ liệu | Xuất/nhập JSON + nhắc sao lưu mỗi tuần (F-80), cập nhật gói dữ liệu giữ lịch sử nhờ khớp id (F-81), nhãn "nháp" + bật/tắt học nháp (F-82) |
+
+Chưa làm (theo lộ trình): nội dung N2/N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử (N3 đã đủ), phân tích điểm yếu (v1.0).
+
+## Dữ liệu
+
+```
+data/curated/   nguồn gốc chuẩn (tự biên soạn)  → scripts/build-*  → data/build/*.json → app/public/data/
+data/raw/       nguồn mở tải về (không commit)
+data/schema/    JSON Schema cho từng loại dữ liệu
+curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan điền)
+```
+
+- Gói tuần 1 (N3): 70 từ, 30 Kanji, 15 mẫu ngữ pháp, 1 bài đọc kiểm tra trình độ, 17 câu bài tập ngữ pháp, 10 câu kiểm tra tuần.
+- **Toàn bộ dữ liệu tuần 1 là nháp do AI soạn (`reviewed: false`)**. Duyệt từng file, sửa nếu cần, rồi đổi thành `reviewed: true`. Trong app có thể bật "Học cả dữ liệu nháp" để học ngay.
+- `npm run validate` kiểm tra schema, id trùng, tham chiếu id, ngữ pháp ≥ 3 ví dụ, câu hỏi có đúng 1 đáp án + giải thích, mọi mục có `source`.
+- Thêm tuần mới: thêm dòng vào `data/curated/vocab-vi/weekNN.csv`, `kanji-vi/weekNN.csv`, file YAML ngữ pháp/câu hỏi, Markdown bài đọc, rồi liệt kê id trong `curriculum/plan.yaml`.
+
+## Cách làm việc với Git
+
+- `main` luôn chạy được; tính năng trên `feat/<tên>`, dữ liệu trên `data/<tuần>`.
+- Commit dữ liệu tách khỏi commit mã: `data(vocab): thêm 70 từ N3 tuần 1`, `feat(srs): thêm thẻ nghe`.
+- Gói dữ liệu ổn định gắn tag `data-YYYY.MM.DD`. Mỗi phiên bản app là một Milestone, mỗi mã F-xx là một issue.
+- CI (`.github/workflows/ci.yml`) chạy validate + test; deploy GitHub Pages bằng `deploy.yml`.
+
+## Giấy phép
+
+Mã nguồn: MIT (`LICENSE`). Dữ liệu trong `data/`: CC BY-SA 4.0 (`data/LICENSE`). Nguồn dữ liệu mở: xem `ATTRIBUTION.md`.

@@ -1,0 +1,20 @@
+id: g-n3-087
+pattern: 〜たとたん（に）
+level: N3
+connection:
+  - Vた + とたん（に）
+meaningVi: Vừa… thì ngay lập tức…
+nuance: Sự việc bất ngờ xảy ra ngay sau hành động; vế sau không dùng ý chí của người nói.
+confusedWith:
+  - g-n3-005
+  - g-n3-006
+examples:
+  - ja: 窓[まど]を開[あ]けたとたん、強[つよ]い風[かぜ]が入[はい]ってきた。
+    vi: Vừa mở cửa sổ thì gió mạnh ùa vào.
+  - ja: 立[た]ち上[あ]がったとたんに、めまいがした。
+    vi: Vừa đứng dậy thì bị chóng mặt.
+  - ja: ベルが鳴[な]ったとたん、学生[がくせい]たちは教室[きょうしつ]を出[で]た。
+    vi: Chuông vừa reo là sinh viên ra khỏi lớp.
+week: 5
+source: curated
+reviewed: false

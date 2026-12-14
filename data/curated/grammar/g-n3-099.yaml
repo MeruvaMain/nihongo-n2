@@ -1,0 +1,19 @@
+id: g-n3-099
+pattern: 〜させられる（使役受身）
+level: N3
+connection:
+  - V使役受身形（書かせられる・書かされる、食べさせられる、させられる）
+meaningVi: Bị bắt phải…
+nuance: Bị người khác ép làm điều mình không muốn.
+confusedWith:
+  - g-n3-039
+examples:
+  - ja: 子[こ]どものころ、母[はは]に野菜[やさい]を食[た]べさせられた。
+    vi: Hồi nhỏ tôi bị mẹ bắt ăn rau.
+  - ja: 部長[ぶちょう]にお酒[さけ]を飲[の]まされた。
+    vi: Tôi bị trưởng phòng ép uống rượu.
+  - ja: 先生[せんせい]に作文[さくぶん]を書[か]き直[なお]させられた。
+    vi: Tôi bị thầy bắt viết lại bài văn.
+week: 6
+source: curated
+reviewed: false

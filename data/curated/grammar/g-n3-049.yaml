@@ -1,0 +1,19 @@
+id: g-n3-049
+pattern: 〜くらい／〜ぐらい（程度）
+level: N3
+connection:
+  - N / V普通形 / Aい + くらい・ぐらい
+meaningVi: Đến mức…; cỡ… (ít nhất là)
+nuance: Diễn tả mức độ (泣きたいくらい) hoặc mức tối thiểu (挨拶ぐらいしなさい).
+confusedWith:
+  - g-n3-050
+examples:
+  - ja: 泣[な]きたいくらい疲[つか]れた。
+    vi: Mệt đến mức muốn khóc.
+  - ja: 挨拶[あいさつ]ぐらいちゃんとしなさい。
+    vi: Ít nhất cũng phải chào hỏi đàng hoàng chứ.
+  - ja: 駅[えき]まで歩[ある]いて十分[じゅっぷん]ぐらいです。
+    vi: Đi bộ đến ga khoảng 10 phút.
+week: 2
+source: curated
+reviewed: false

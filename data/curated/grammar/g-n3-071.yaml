@@ -1,0 +1,20 @@
+id: g-n3-071
+pattern: 〜によると／〜によれば
+level: N3
+connection:
+  - N + によると・によれば
+meaningVi: Theo… (nguồn tin)
+nuance: Nêu nguồn thông tin; vế sau thường là 〜そうだ／〜ということだ／〜らしい.
+confusedWith:
+  - g-n3-013
+  - g-n3-041
+examples:
+  - ja: 新聞[しんぶん]によると、今年[ことし]は米[こめ]が値上[ねあ]がりするそうだ。
+    vi: Theo báo thì năm nay giá gạo sẽ tăng.
+  - ja: 医者[いしゃ]によれば、一週間[いっしゅうかん]で治[なお]るらしい。
+    vi: Theo bác sĩ thì hình như một tuần là khỏi.
+  - ja: 調査[ちょうさ]によると、若者[わかもの]の読書時間[どくしょじかん]が減[へ]っている。
+    vi: Theo khảo sát, thời gian đọc sách của giới trẻ đang giảm.
+week: 4
+source: curated
+reviewed: false

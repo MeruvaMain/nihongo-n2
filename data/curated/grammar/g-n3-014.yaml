@@ -1,0 +1,19 @@
+id: g-n3-014
+pattern: 〜について
+level: N3
+connection:
+  - N + について
+  - N + についての + N
+meaningVi: Về… (chủ đề)
+nuance: Trung tính; văn viết trang trọng hơn dùng 〜に関して.
+confusedWith: [g-n3-015]
+examples:
+  - ja: 日本[にほん]の文化[ぶんか]について調[しら]べている。
+    vi: Tôi đang tìm hiểu về văn hóa Nhật.
+  - ja: 将来[しょうらい]について両親[りょうしん]と相談[そうだん]した。
+    vi: Tôi đã trao đổi với bố mẹ về tương lai.
+  - ja: 環境問題[かんきょうもんだい]についての意見[いけん]を書[か]いてください。
+    vi: Hãy viết ý kiến về vấn đề môi trường.
+week: 1
+source: curated
+reviewed: false

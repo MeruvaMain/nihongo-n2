@@ -1,0 +1,20 @@
+id: g-n3-082
+pattern: 〜て以来
+level: N3
+connection:
+  - Vて + 以来
+  - N + 以来
+meaningVi: Kể từ khi… (đến nay vẫn…)
+nuance: Trạng thái kéo dài từ một mốc trong quá khứ đến hiện tại; không dùng cho quá khứ gần.
+confusedWith:
+  - g-n3-083
+examples:
+  - ja: 日本[にほん]に来[き]て以来[いらい]、一度[いちど]も国[くに]に帰[かえ]っていない。
+    vi: Từ khi sang Nhật tôi chưa về nước lần nào.
+  - ja: 卒業[そつぎょう]して以来[いらい]、彼[かれ]とは会[あ]っていない。
+    vi: Từ khi tốt nghiệp tôi chưa gặp lại anh ấy.
+  - ja: あの事故[じこ]以来[いらい]、車[くるま]の運転[うんてん]が怖[こわ]くなった。
+    vi: Kể từ vụ tai nạn đó tôi trở nên sợ lái xe.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n3-046
+pattern: 〜なんか／〜なんて
+level: N3
+connection:
+  - N + なんか・なんて
+  - 普通形 + なんて
+meaningVi: Như là… (ví dụ); …gì chứ (coi nhẹ); thật không ngờ…
+nuance: Dùng để nêu ví dụ nhẹ nhàng, hạ thấp sự vật (私なんか), hoặc bày tỏ ngạc nhiên (〜なんて信じられない).
+confusedWith:
+  - g-n3-045
+examples:
+  - ja: プレゼントなら、花[はな]なんかどうですか。
+    vi: Nếu là quà thì hoa chẳng hạn thì sao?
+  - ja: 私[わたし]なんか、まだまだ下手[へた]です。
+    vi: Tôi thì còn kém lắm.
+  - ja: 彼[かれ]が会社[かいしゃ]を辞[や]めるなんて、信[しん]じられない。
+    vi: Anh ấy bỏ việc ư, thật không tin nổi.
+week: 2
+source: curated
+reviewed: false

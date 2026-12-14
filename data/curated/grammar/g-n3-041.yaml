@@ -1,0 +1,20 @@
+id: g-n3-041
+pattern: 〜そうだ（伝聞）
+level: N3
+connection:
+  - 普通形 + そうだ
+meaningVi: Nghe nói là…, nghe bảo…
+nuance: Truyền đạt lại thông tin nghe/đọc được. Khác với そうだ (dáng vẻ) nối với Vます/Aい bỏ い.
+confusedWith:
+  - g-n3-011
+  - g-n3-044
+examples:
+  - ja: 天気予報[てんきよほう]によると、明日[あした]は雪[ゆき]が降[ふ]るそうだ。
+    vi: Theo dự báo thời tiết thì nghe nói ngày mai có tuyết.
+  - ja: 田中[たなか]さんは来月[らいげつ]結婚[けっこん]するそうです。
+    vi: Nghe nói tháng sau anh Tanaka kết hôn.
+  - ja: あの店[みせ]のラーメンはとてもおいしいそうだ。
+    vi: Nghe nói mì ramen của quán đó rất ngon.
+week: 2
+source: curated
+reviewed: false

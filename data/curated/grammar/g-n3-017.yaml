@@ -1,0 +1,19 @@
+id: g-n3-017
+pattern: 〜せいで
+level: N3
+connection:
+  - V・Aい 普通形 + せいで
+  - Naな / Nの + せいで
+meaningVi: Tại vì…, do… (kết quả xấu, đổ lỗi)
+nuance: Mang sắc thái trách móc. 〜せいか = có lẽ vì…
+confusedWith: [g-n3-016]
+examples:
+  - ja: 雨[あめ]のせいで、試合[しあい]が中止[ちゅうし]になった。
+    vi: Tại mưa mà trận đấu bị hủy.
+  - ja: 夜遅[よるおそ]くまでスマホを見[み]ていたせいで、寝坊[ねぼう]した。
+    vi: Tại xem điện thoại đến khuya nên tôi ngủ quên.
+  - ja: 私[わたし]のせいで、みんなに迷惑[めいわく]をかけてしまった。
+    vi: Vì tôi mà mọi người bị phiền.
+week: 2
+source: curated
+reviewed: false

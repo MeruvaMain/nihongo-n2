@@ -1,0 +1,20 @@
+id: g-n3-078
+pattern: 〜もの／〜もん（理由）
+level: N3
+connection:
+  - 普通形 + もの・もん
+  - 〜んだもの
+meaningVi: Vì… mà (biện minh)
+nuance: Văn nói thân mật, hay dùng bởi phụ nữ, trẻ em; mang sắc thái nũng nịu, biện hộ.
+confusedWith:
+  - g-n3-077
+examples:
+  - ja: だって、知[し]らなかったんだもの。
+    vi: Tại vì em không biết mà.
+  - ja: 行[い]きたくない。疲[つか]れてるもん。
+    vi: Không muốn đi đâu. Mệt mà.
+  - ja: 仕方[しかた]ないよ、子[こ]どもだもの。
+    vi: Đành chịu thôi, trẻ con mà.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-064
+pattern: 〜というより
+level: N3
+connection:
+  - 普通形（なA・N だ→×）+ というより
+meaningVi: Nói là… thì đúng hơn là…
+nuance: Đưa ra cách diễn đạt chính xác hơn. Hay đi với むしろ.
+confusedWith:
+  - g-n3-066
+examples:
+  - ja: 今日[きょう]は暖[あたた]かいというより、暑[あつ]いぐらいだ。
+    vi: Hôm nay nói là ấm thì đúng hơn là nóng.
+  - ja: 彼[かれ]は友達[ともだち]というより家族[かぞく]のような存在[そんざい]だ。
+    vi: Anh ấy giống như gia đình hơn là bạn bè.
+  - ja: これは料理[りょうり]というより芸術[げいじゅつ]だ。
+    vi: Đây là nghệ thuật chứ không chỉ là món ăn.
+week: 3
+source: curated
+reviewed: false

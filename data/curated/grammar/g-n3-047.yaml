@@ -1,0 +1,21 @@
+id: g-n3-047
+pattern: 〜てばかりいる／〜ばかり
+level: N3
+connection:
+  - Vて + ばかりいる
+  - N + ばかり
+meaningVi: Toàn…, chỉ toàn…
+nuance: Mang sắc thái phê phán việc lặp đi lặp lại quá mức.
+confusedWith:
+  - g-n3-005
+  - g-n3-048
+examples:
+  - ja: 弟[おとうと]はゲームをしてばかりいる。
+    vi: Em trai tôi toàn chơi game.
+  - ja: 最近[さいきん]、雨[あめ]ばかりで洗濯[せんたく]ができない。
+    vi: Dạo này toàn mưa nên không giặt được.
+  - ja: 文句[もんく]を言[い]ってばかりいないで、手伝[てつだ]ってよ。
+    vi: Đừng chỉ toàn phàn nàn, giúp một tay đi.
+week: 2
+source: curated
+reviewed: false

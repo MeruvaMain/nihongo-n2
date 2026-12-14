@@ -1,0 +1,19 @@
+id: g-n3-002
+pattern: 〜ようになる
+level: N3
+connection:
+  - V辞書形 / V可能形 + ようになる
+  - Vない形 + ようになる（なくなる）
+meaningVi: Trở nên (có thể)…; dần dần đã…
+nuance: Diễn tả sự thay đổi năng lực hoặc thói quen theo thời gian.
+confusedWith: [g-n3-001, g-n3-004]
+examples:
+  - ja: 日本語[にほんご]のニュースがわかるようになった。
+    vi: Tôi đã nghe hiểu được tin tức tiếng Nhật.
+  - ja: 練習[れんしゅう]して、泳[およ]げるようになった。
+    vi: Nhờ luyện tập mà tôi đã bơi được.
+  - ja: 最近[さいきん]、子[こ]どもが野菜[やさい]を食[た]べるようになった。
+    vi: Gần đây con tôi đã chịu ăn rau.
+week: 1
+source: curated
+reviewed: false

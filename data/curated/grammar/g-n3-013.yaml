@@ -1,0 +1,18 @@
+id: g-n3-013
+pattern: 〜によって
+level: N3
+connection:
+  - N + によって / による + N
+meaningVi: Tùy vào…; bởi (tác giả trong câu bị động); bằng (phương tiện)
+nuance: Văn viết, trang trọng.
+confusedWith: [g-n3-014]
+examples:
+  - ja: 国[くに]によって習慣[しゅうかん]が違[ちが]う。
+    vi: Phong tục khác nhau tùy theo quốc gia.
+  - ja: この小説[しょうせつ]は有名[ゆうめい]な作家[さっか]によって書[か]かれた。
+    vi: Cuốn tiểu thuyết này được viết bởi một nhà văn nổi tiếng.
+  - ja: 話[はな]し合[あ]いによって問題[もんだい]を解決[かいけつ]した。
+    vi: Vấn đề đã được giải quyết bằng thảo luận.
+week: 1
+source: curated
+reviewed: false

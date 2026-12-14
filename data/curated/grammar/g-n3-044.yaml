@@ -1,0 +1,21 @@
+id: g-n3-044
+pattern: 〜って
+level: N3
+connection:
+  - 普通形 + って（＝と言っていた）
+  - N + って（＝というのは）
+meaningVi: Nghe nói…; (ai đó) bảo là…; …là (cái gì)
+nuance: Văn nói của と／という／そうだ. 「〜って何？」= 〜というのは何？
+confusedWith:
+  - g-n3-041
+  - g-n3-066
+examples:
+  - ja: 山田[やまだ]さん、今日[きょう]休[やす]むって。
+    vi: Anh Yamada bảo hôm nay nghỉ đấy.
+  - ja: 「積読[つんどく]」って何[なん]ですか。
+    vi: Tsundoku là gì vậy?
+  - ja: この映画[えいが]、すごく面白[おもしろ]いんだって。
+    vi: Nghe nói phim này hay lắm.
+week: 2
+source: curated
+reviewed: false

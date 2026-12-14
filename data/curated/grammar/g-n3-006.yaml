@@ -1,0 +1,20 @@
+id: g-n3-006
+pattern: 〜ところだ
+level: N3
+connection:
+  - V辞書形 + ところだ（sắp）
+  - Vている + ところだ（đang）
+  - Vた形 + ところだ（vừa xong）
+meaningVi: Sắp / đang / vừa mới (đúng thời điểm đó)
+nuance: Chỉ chính xác thời điểm của hành động, thường dùng trong hội thoại.
+confusedWith: [g-n3-005]
+examples:
+  - ja: 今[いま]、家[いえ]に着[つ]いたところです。
+    vi: Tôi vừa mới về đến nhà.
+  - ja: これから出[で]かけるところです。
+    vi: Tôi chuẩn bị ra ngoài đây.
+  - ja: 今[いま]、レポートを書[か]いているところだ。
+    vi: Bây giờ tôi đang viết báo cáo.
+week: 1
+source: curated
+reviewed: false

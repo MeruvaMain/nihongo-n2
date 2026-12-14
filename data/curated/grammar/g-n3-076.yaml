@@ -1,0 +1,20 @@
+id: g-n3-076
+pattern: 〜ことになっている
+level: N3
+connection:
+  - V辞書形 / Vない形 + ことになっている
+meaningVi: Theo quy định thì…, đã được định là…
+nuance: Quy tắc, lịch trình đã được quyết định (không phải do người nói tự quyết).
+confusedWith:
+  - g-n3-004
+  - g-n3-003
+examples:
+  - ja: この寮[りょう]では夜[よる]十時[じゅうじ]以降[いこう]は外出[がいしゅつ]できないことになっている。
+    vi: Ở ký túc này quy định sau 10 giờ tối không được ra ngoài.
+  - ja: 会議[かいぎ]は毎週[まいしゅう]月曜日[げつようび]に開[ひら]かれることになっている。
+    vi: Họp được định tổ chức vào thứ Hai hàng tuần.
+  - ja: 日本[にほん]では車[くるま]は左側[ひだりがわ]を走[はし]ることになっている。
+    vi: Ở Nhật xe ô tô theo quy định chạy bên trái.
+week: 4
+source: curated
+reviewed: false

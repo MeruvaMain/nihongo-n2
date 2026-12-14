@@ -1,0 +1,21 @@
+id: g-n3-077
+pattern: 〜ものだ
+level: N3
+connection:
+  - V辞書形 + ものだ
+  - Vた + ものだ
+meaningVi: Lẽ thường là…, nên…; (Vたものだ) ngày xưa hay…
+nuance: '① Bản chất, lẽ thường (人は変わるものだ). ② Lời khuyên. ③ Vたものだ: hồi tưởng thói quen quá khứ.'
+confusedWith:
+  - g-n3-078
+  - g-n3-107
+examples:
+  - ja: 時間[じかん]が経[た]つのは早[はや]いものだ。
+    vi: Thời gian trôi thật nhanh.
+  - ja: 人[ひと]の話[はなし]は最後[さいご]まで聞[き]くものだ。
+    vi: Nghe người khác nói thì nên nghe đến cuối.
+  - ja: 子[こ]どものころ、よくこの川[かわ]で泳[およ]いだものだ。
+    vi: Hồi nhỏ tôi hay bơi ở con sông này.
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-045
+pattern: 〜とか（伝聞）
+level: N3
+connection:
+  - 普通形 + とか
+meaningVi: Nghe đâu là…, hình như là…
+nuance: Truyền đạt tin nghe được nhưng không chắc chắn, nhẹ hơn そうだ.
+confusedWith:
+  - g-n3-041
+examples:
+  - ja: 駅前[えきまえ]に新[あたら]しいカフェができたとか。
+    vi: Nghe đâu trước ga mới mở quán cà phê.
+  - ja: 部長[ぶちょう]は来週[らいしゅう]から出張[しゅっちょう]だとか。
+    vi: Hình như từ tuần sau trưởng phòng đi công tác.
+  - ja: 今年[ことし]の冬[ふゆ]は寒[さむ]くなるとか聞[き]いた。
+    vi: Tôi nghe đâu mùa đông năm nay sẽ lạnh.
+week: 2
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-054
+pattern: 〜に決まっている
+level: N3
+connection:
+  - 普通形（なA・N だ→×）+ に決まっている
+meaningVi: Chắc chắn là…, nhất định là…
+nuance: Khẳng định chủ quan, mạnh, thường dùng trong văn nói.
+confusedWith:
+  - g-n3-053
+examples:
+  - ja: そんなに食[た]べたら、太[ふと]るに決[き]まっている。
+    vi: Ăn nhiều thế thì nhất định sẽ béo.
+  - ja: 子[こ]どもにはこっちの方[ほう]がいいに決[き]まっている。
+    vi: Với trẻ con thì cái này chắc chắn tốt hơn.
+  - ja: あの二人[ふたり]が勝[か]つに決[き]まっているよ。
+    vi: Hai người đó nhất định sẽ thắng.
+week: 2
+source: curated
+reviewed: false

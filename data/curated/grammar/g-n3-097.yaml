@@ -1,0 +1,19 @@
+id: g-n3-097
+pattern: 〜おきに
+level: N3
+connection:
+  - 数量 + おきに
+meaningVi: Cách… một lần
+nuance: 一日おき = cách một ngày (ngày có, ngày không). Với khoảng cách/thời gian ngắn (5分おき) ≈ mỗi.
+confusedWith:
+  - g-n3-098
+examples:
+  - ja: この薬[くすり]は一日[いちにち]おきに飲[の]んでください。
+    vi: Thuốc này cách một ngày uống một lần.
+  - ja: バスは十分[じゅっぷん]おきに来[く]る。
+    vi: Cứ 10 phút có một chuyến xe buýt.
+  - ja: 二[ふた]つおきに席[せき]に座[すわ]ってください。
+    vi: Hãy ngồi cách hai ghế một người.
+week: 5
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n3-095
+pattern: 〜向け／〜向き
+level: N3
+connection:
+  - N + 向け・向き
+meaningVi: Dành cho…; phù hợp với…
+nuance: '向け: được làm ra nhắm tới đối tượng. 向き: (tự nhiên) phù hợp với.'
+confusedWith:
+  - g-n3-030
+examples:
+  - ja: これは子[こ]ども向[む]けの本[ほん]です。
+    vi: Đây là sách dành cho trẻ em.
+  - ja: この料理[りょうり]は辛[から]くないので、子[こ]ども向[む]きだ。
+    vi: Món này không cay nên hợp với trẻ con.
+  - ja: 外国人[がいこくじん]向[む]けのパンフレットを作[つく]った。
+    vi: Chúng tôi làm tờ rơi dành cho người nước ngoài.
+week: 5
+source: curated
+reviewed: false

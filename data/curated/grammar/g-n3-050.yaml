@@ -1,0 +1,20 @@
+id: g-n3-050
+pattern: 〜ほど〜ない
+level: N3
+connection:
+  - N + ほど〜ない
+meaningVi: Không… bằng…
+nuance: 'So sánh phủ định: A は B ほど〜ない = A không bằng B.'
+confusedWith:
+  - g-n3-049
+  - g-n3-051
+examples:
+  - ja: 今年[ことし]の夏[なつ]は去年[きょねん]ほど暑[あつ]くない。
+    vi: Mùa hè năm nay không nóng bằng năm ngoái.
+  - ja: 日本語[にほんご]は思[おも]ったほど難[むずか]しくなかった。
+    vi: Tiếng Nhật không khó như tôi nghĩ.
+  - ja: 彼[かれ]ほど真面目[まじめ]な人[ひと]はいない。
+    vi: Không có ai nghiêm túc bằng anh ấy.
+week: 2
+source: curated
+reviewed: false
