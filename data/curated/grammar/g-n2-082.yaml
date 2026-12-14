@@ -1,0 +1,19 @@
+id: g-n2-082
+pattern: 〜に越したことはない
+level: N2
+connection:
+  - Vる / Aい / なA・N + に越したことはない
+meaningVi: Tốt nhất là…, không gì bằng
+nuance: Đương nhiên A là tốt nhất (nhưng không bắt buộc).
+confusedWith:
+  - g-n2-114
+examples:
+  - ja: お金[かね]はあるに越[こ]したことはない。
+    vi: Tiền thì có vẫn hơn.
+  - ja: 準備[じゅんび]は早[はや]いに越[こ]したことはない。
+    vi: Chuẩn bị càng sớm càng tốt.
+  - ja: 体[からだ]は丈夫[じょうぶ]に越[こ]したことはない。
+    vi: Cơ thể khỏe mạnh thì không gì bằng.
+week: 14
+source: curated
+reviewed: false

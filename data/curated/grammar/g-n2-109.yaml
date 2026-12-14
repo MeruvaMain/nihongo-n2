@@ -1,0 +1,19 @@
+id: g-n2-109
+pattern: 〜一方（で）
+level: N2
+connection:
+  - 普通形（なAな・である／Nである） + 一方（で）
+meaningVi: Trong khi đó, mặt khác
+nuance: So sánh hai sự việc/hai mặt song song. Khác 〜一方だ (ngày càng).
+confusedWith:
+  - g-n2-108
+examples:
+  - ja: 都市[とし]の人口[じんこう]が増[ふ]える一方[いっぽう]で、地方[ちほう]の人口[じんこう]は減[へ]っている。
+    vi: Trong khi dân số thành phố tăng thì dân số địa phương giảm.
+  - ja: 彼[かれ]は仕事[しごと]に厳[きび]しい一方[いっぽう]、部下[ぶか]にはとても優[やさ]しい。
+    vi: Anh ấy nghiêm khắc trong công việc, mặt khác rất tử tế với cấp dưới.
+  - ja: ネットは便利[べんり]な一方[いっぽう]で、危険[きけん]もある。
+    vi: Internet tiện lợi, mặt khác cũng có nguy hiểm.
+week: 19
+source: curated
+reviewed: false

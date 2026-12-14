@@ -1,0 +1,20 @@
+id: g-n2-020
+pattern: 〜ばかりか
+level: N2
+connection:
+  - N / 普通形（なA な） + ばかりか
+meaningVi: Không những… mà còn (thêm điều bất ngờ hơn)
+nuance: Vế sau mức độ cao hơn, thường bất ngờ (cả tích cực và tiêu cực).
+confusedWith:
+  - g-n2-019
+  - g-n2-037
+examples:
+  - ja: 彼[かれ]は約束[やくそく]の時間[じかん]に遅[おく]れたばかりか、謝[あやま]りもしなかった。
+    vi: Anh ta không những đến trễ mà còn chẳng xin lỗi.
+  - ja: この薬[くすり]は効[き]かないばかりか、副作用[ふくさよう]まである。
+    vi: Thuốc này không những không hiệu quả mà còn có tác dụng phụ.
+  - ja: 彼女[かのじょ]は料理[りょうり]ばかりか、お菓子作[かしづく]りもプロ並[な]みだ。
+    vi: Cô ấy không chỉ nấu ăn mà làm bánh cũng giỏi như chuyên nghiệp.
+week: 8
+source: curated
+reviewed: false

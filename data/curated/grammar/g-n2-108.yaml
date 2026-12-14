@@ -1,0 +1,19 @@
+id: g-n2-108
+pattern: 〜反面／〜半面
+level: N2
+connection:
+  - 普通形（なAな・である／Nである） + 反面
+meaningVi: Mặt khác lại…
+nuance: Một sự vật có hai mặt trái ngược nhau.
+confusedWith:
+  - g-n2-109
+examples:
+  - ja: 都会[とかい]の生活[せいかつ]は便利[べんり]な反面[はんめん]、ストレスも多[おお]い。
+    vi: Cuộc sống thành thị tiện lợi nhưng mặt khác cũng nhiều căng thẳng.
+  - ja: この薬[くすり]はよく効[き]く反面[はんめん]、副作用[ふくさよう]もある。
+    vi: Thuốc này hiệu quả nhưng mặt khác cũng có tác dụng phụ.
+  - ja: 一人暮[ひとりぐ]らしは自由[じゆう]である反面[はんめん]、寂[さび]しいこともある。
+    vi: Sống một mình tự do nhưng mặt khác cũng có lúc cô đơn.
+week: 18
+source: curated
+reviewed: false

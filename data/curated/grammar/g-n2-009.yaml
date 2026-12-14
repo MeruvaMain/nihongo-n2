@@ -1,0 +1,19 @@
+id: g-n2-009
+pattern: 〜に沿って／〜に沿った
+level: N2
+connection:
+  - N + に沿って
+meaningVi: Dọc theo; theo đúng (kế hoạch, ý muốn)
+nuance: 'Nghĩa đen: dọc theo sông/đường. Nghĩa bóng: làm theo đúng phương châm, mong muốn.'
+confusedWith:
+  - g-n2-010
+examples:
+  - ja: 川[かわ]に沿って桜[さくら]の木[き]が並[なら]んでいる。
+    vi: Hàng cây anh đào trải dọc theo bờ sông.
+  - ja: 計画[けいかく]に沿って作業[さぎょう]を進[すす]めてください。
+    vi: Hãy tiến hành công việc theo đúng kế hoạch.
+  - ja: お客様[きゃくさま]のご希望[きぼう]に沿ったサービスを提供[ていきょう]します。
+    vi: Chúng tôi cung cấp dịch vụ đúng theo mong muốn của khách hàng.
+week: 7
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-071
+pattern: 〜とのことだ
+level: N2
+connection:
+  - 普通形 + とのことだ
+meaningVi: Nghe nói rằng, được biết là (truyền đạt lời nhắn)
+nuance: Truyền đạt lại thông tin/lời nhắn, trang trọng hơn 〜そうだ. Hay dùng trong thư, công việc.
+confusedWith:
+  - g-n3-067
+examples:
+  - ja: 部長[ぶちょう]は少[すこ]し遅[おく]れるとのことです。
+    vi: Trưởng phòng nhắn là sẽ đến muộn một chút.
+  - ja: ニュースによると、来週[らいしゅう]から電車[でんしゃ]の運賃[うんちん]が上[あ]がるとのことだ。
+    vi: Theo tin tức thì từ tuần sau giá vé tàu sẽ tăng.
+  - ja: 先生[せんせい]から、明日[あした]の授業[じゅぎょう]は休講[きゅうこう]とのことです。
+    vi: Thầy nhắn là buổi học ngày mai được nghỉ.
+week: 12
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-079
+pattern: 〜をよそに
+level: N2
+connection:
+  - N + をよそに
+meaningVi: Phớt lờ, mặc kệ (sự lo lắng, phản đối của người khác)
+nuance: Hành động không quan tâm đến A (thường là lo lắng, chỉ trích của người xung quanh).
+confusedWith:
+  - g-n2-015
+examples:
+  - ja: 親[おや]の心配[しんぱい]をよそに、彼[かれ]は一人[ひとり]で旅[たび]に出[で]た。
+    vi: Mặc kệ nỗi lo của cha mẹ, anh ấy một mình lên đường.
+  - ja: 住民[じゅうみん]の反対[はんたい]をよそに、工事[こうじ]が始[はじ]まった。
+    vi: Phớt lờ sự phản đối của cư dân, công trình đã khởi công.
+  - ja: 周囲[しゅうい]の期待[きたい]をよそに、彼女[かのじょ]は歌手[かしゅ]を辞[や]めた。
+    vi: Mặc kệ kỳ vọng của mọi người, cô ấy giải nghệ ca sĩ.
+week: 14
+source: curated
+reviewed: false

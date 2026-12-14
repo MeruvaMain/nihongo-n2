@@ -1,0 +1,430 @@
+# Nghĩa tiếng Việt cho kho từ vựng N2 (phần 1). Dạng: từ|nghĩa
+園|~ vườn (vườn bách thảo, nhà trẻ…)
+科|khoa; họ (sinh vật); môn
+画|tranh; họa
+感|cảm giác, cảm nhận
+機|máy; ~ cơ (đếm máy bay)
+行|dòng, hàng (chữ)
+業|ngành, nghề ~
+系|hệ ~, dòng ~
+号|số (tạp chí); hiệu (tàu)
+毎|mỗi ~, cứ mỗi ~
+史|lịch sử ~
+室|phòng ~
+集|tuyển tập ~
+商|thương nhân; kinh doanh
+だらけ|đầy ~, toàn là ~
+着|bộ (quần áo); về đích thứ ~
+庁|sở, cục
+兆|nghìn tỷ
+長|trưởng ~, người đứng đầu
+丁目|khu phố số ~
+通|bức (thư)
+付|kèm ~, có ~
+年生|học sinh năm thứ ~
+発|phát (đạn)
+番目|thứ ~
+費|chi phí ~
+部|phần ~, bộ phận
+弁|giọng (vùng); lời nói
+歩|bước
+ぽい|có vẻ ~, hơi ~
+みたい|giống như ~
+向け|dành cho ~
+問|câu (hỏi)
+流|kiểu ~, phong cách ~
+料|phí ~, tiền ~
+アイデア|ý tưởng
+扇ぐ|quạt
+青白い|xanh xao, nhợt nhạt
+呆れる|sửng sốt, ngán ngẩm
+アクセント|trọng âm, ngữ điệu
+明くる|tiếp theo, kế tiếp (ngày, năm)
+明け方|rạng sáng, bình minh
+憧れる|ngưỡng mộ, khao khát
+朝寝坊|ngủ dậy muộn
+足跡|dấu chân
+足元|dưới chân
+味わう|thưởng thức, nếm trải
+厚かましい|trơ trẽn, mặt dày
+圧縮|nén, ép
+宛名|tên người nhận
+当てはまる|phù hợp, áp dụng được
+当てはめる|áp dụng, đưa vào
+暴れる|quậy phá, nổi loạn
+雨戸|cửa chớp chắn mưa
+甘やかす|nuông chiều
+余る|thừa, dư
+編み物|đồ đan len; việc đan
+編む|đan
+危うい|nguy hiểm, suýt nữa
+怪しい|đáng ngờ, khả nghi
+荒い|thô bạo, dữ dội
+粗い|thô, không mịn
+粗筋|tóm tắt nội dung
+改めて|lại lần nữa, một dịp khác
+改める|sửa đổi, cải cách
+有難い|đáng biết ơn, quý
+荒れる|(trời) động, nổi bão; bị tàn phá
+慌ただしい|vội vã, bận rộn
+安易|dễ dãi, hời hợt
+アンテナ|ăng-ten
+言い出す|nói ra, đề xuất
+意義|ý nghĩa
+生き生き|sinh động, tươi tỉnh
+幾|vài ~, mấy ~
+育児|nuôi con
+幾分|phần nào, hơi
+生け花|nghệ thuật cắm hoa
+以後|từ sau đó, về sau
+イコール|bằng (dấu =)
+以降|từ ~ trở đi
+勇ましい|dũng cảm, hùng dũng
+衣食住|ăn, mặc, ở
+一応|tạm thời, đại khái
+一流|hàng đầu, hạng nhất
+一昨年|năm kia
+一斉|đồng loạt
+一旦|một khi; tạm thời
+一定|nhất định, cố định
+行ってらっしゃい|đi nhé (chào người ra khỏi nhà)
+移転|chuyển địa điểm
+井戸|giếng
+緯度|vĩ độ
+威張る|vênh váo, ra vẻ ta đây
+嫌がる|ghét, không muốn
+煎る|rang
+炒る|rang, sao
+入れ物|đồ đựng
+インキ|mực
+引力|lực hấp dẫn
+ウーマン|phụ nữ
+ウール|len
+ウエートレス|nữ phục vụ
+植木|cây trồng, cây cảnh
+飢える|đói khát
+浮ぶ|nổi lên; hiện ra (trong đầu)
+浮かべる|thả nổi; hiện lên (nét mặt)
+浮く|nổi
+承る|(khiêm nhường) nghe, nhận
+受取|biên nhận
+受け持つ|phụ trách
+薄暗い|tối mờ, lờ mờ
+薄める|pha loãng
+打合せ|họp bàn, trao đổi trước
+打ち消す|phủ nhận
+敬う|kính trọng
+裏返す|lộn trái, lật ngược
+裏口|cửa sau
+占う|bói, đoán
+恨み|mối hận
+恨む|oán hận
+売り上げ|doanh thu
+売り切れ|bán hết
+売り切れる|bị bán hết
+売行き|tình hình bán hàng
+売れ行き|tình hình bán, sức tiêu thụ
+うろうろ|lảng vảng, đi tới đi lui
+運河|kênh đào
+英文|câu, văn tiếng Anh
+英和|Anh – Nhật (từ điển)
+ええと|à, ờ… (ngập ngừng)
+液体|chất lỏng
+エチケット|phép lịch sự
+絵の具|màu vẽ
+エプロン|tạp dề
+偉い|vĩ đại, giỏi giang; (khẩu ngữ) kinh khủng
+宴会|tiệc
+園芸|làm vườn
+演劇|kịch
+円周|chu vi hình tròn
+遠足|dã ngoại, đi chơi xa
+延長|kéo dài, gia hạn
+煙突|ống khói
+オーケストラ|dàn nhạc
+オートメーション|tự động hóa
+追いかける|đuổi theo
+追い越す|vượt qua
+オイル|dầu
+王女|công chúa
+応ずる|đáp ứng, đáp lại
+応接|tiếp khách
+応対|tiếp đón, ứng đối
+往復|khứ hồi, đi về
+欧米|Âu Mỹ, phương Tây
+応用|ứng dụng
+大通り|đường lớn
+お帰り|mừng về nhà
+拝む|chắp tay vái, cầu khấn
+お代わり|thêm bát nữa, thêm cốc nữa
+補う|bù đắp, bổ sung
+屋外|ngoài trời
+送り仮名|kana đi kèm sau Kanji
+怠る|lơ là, sao nhãng
+押さえる|giữ chặt, đè xuống; nắm bắt
+お先に|xin phép đi trước
+叔父|chú, cậu (em của bố mẹ)
+惜しい|tiếc, đáng tiếc
+お邪魔します|xin phép làm phiền (khi vào nhà)
+お大事に|giữ gìn sức khỏe nhé
+落着く|bình tĩnh, ổn định
+お出掛け|đi ra ngoài
+お手伝いさん|người giúp việc
+脅かす|dọa, đe dọa
+落し物|đồ đánh rơi
+驚かす|làm giật mình
+お願いします|xin nhờ, làm ơn
+各々|mỗi người, từng cái
+伯母|bác gái (chị của bố mẹ)
+叔母|cô, dì (em của bố mẹ)
+お参り|đi lễ chùa, đền
+思い掛けない|không ngờ
+思い切り|hết sức, thỏa thích; sự quyết tâm
+思い込む|đinh ninh, tin chắc
+思いっ切り|hết sức, thỏa thích
+思いっきり|hết sức, thỏa thích
+重たい|nặng, nặng nề
+お休み|nghỉ; chúc ngủ ngon
+親指|ngón cái
+オルガン|đàn organ
+恩恵|ân huệ, lợi ích
+温室|nhà kính
+温泉|suối nước nóng
+温帯|ôn đới
+御中|kính gửi (cơ quan, công ty)
+女の人|người phụ nữ
+カーブ|khúc cua, đường cong
+開会|khai mạc
+会館|hội trường, nhà văn hóa
+改札|soát vé
+解散|giải tán
+海水浴|tắm biển
+回数|số lần
+回数券|vé nhiều lượt
+改正|sửa đổi (luật)
+快晴|trời quang đãng
+解説|giải thích, bình luận
+改造|cải tạo
+開通|thông xe, khai thông
+回転|xoay, quay vòng
+解答|lời giải, đáp án
+回答|trả lời, hồi đáp
+外部|bên ngoài
+解放|giải phóng
+開放|mở cửa, mở ra
+海洋|đại dương
+概論|khái luận, nhập môn
+却って|ngược lại, trái lại
+家屋|nhà cửa
+係わる|liên quan, dính líu
+書留|thư bảo đảm
+書取|chép chính tả
+垣根|hàng rào
+限り|giới hạn; chừng nào còn
+各|mỗi ~, các ~
+架空|hư cấu, tưởng tượng
+各自|mỗi người, từng cá nhân
+拡充|mở rộng và tăng cường
+学術|học thuật
+各地|các nơi
+拡張|mở rộng
+角度|góc độ
+学年|năm học, khối lớp
+格別|đặc biệt
+確率|xác suất
+学力|học lực
+掛け算|phép nhân
+可決|thông qua (nghị quyết)
+下降|giảm xuống, đi xuống
+火山|núi lửa
+貸し出し|cho mượn
+過失|sơ suất, lỗi
+果実|quả, trái cây
+貸間|phòng cho thuê
+貸家|nhà cho thuê
+箇所|chỗ, điểm
+過剰|dư thừa, quá mức
+課税|đánh thuế
+カセット|băng cát-sét
+加速|tăng tốc
+塊|khối, cục
+固まる|đông cứng, cứng lại
+片道|một chiều
+傾く|nghiêng
+片寄る|lệch, thiên lệch
+学科|khoa, môn học
+学会|hội nghị khoa học; hội học thuật
+学級|lớp học
+担ぐ|vác trên vai
+括弧|dấu ngoặc
+活字|chữ in
+活力|sức sống
+仮名|chữ kana
+仮名遣い|cách viết kana
+加熱|làm nóng
+兼ねる|kiêm, đồng thời
+カバー|vỏ bọc, bìa
+過半数|quá bán, đa số
+被せる|đậy, phủ lên
+釜|nồi, ấm
+紙屑|giấy vụn
+神様|thần, Chúa
+剃刀|dao cạo
+ガム|kẹo cao su
+貨物|hàng hóa
+カラー|màu; cổ áo
+空っぽ|trống rỗng
+枯れる|khô héo
+カロリー|calo
+可愛がる|yêu chiều, cưng
+瓦|ngói
+換気|thông gió
+感激|xúc động
+関西|vùng Kansai
+元日|ngày mùng 1 Tết
+鑑賞|thưởng thức (nghệ thuật)
+感ずる|cảm thấy
+間接|gián tiếp
+観測|quan sát, đo đạc
+勘違い|hiểu lầm
+官庁|cơ quan nhà nước
+缶詰|đồ hộp
+乾電池|pin khô
+関東|vùng Kanto
+観念|quan niệm, ý niệm
+乾杯|cạn ly
+看板|biển hiệu
+看病|chăm người bệnh
+冠|vương miện
+漢和|Hán – Nhật (từ điển)
+気圧|áp suất khí quyển
+着替え|thay đồ; đồ để thay
+着替える|thay quần áo
+機関車|đầu máy xe lửa
+飢饉|nạn đói
+器具|dụng cụ
+記号|ký hiệu
+刻む|thái nhỏ; khắc
+儀式|nghi lễ
+規準|tiêu chuẩn
+起床|thức dậy
+着せる|mặc cho (người khác)
+基礎|cơ sở, nền tảng
+基地|căn cứ
+切っ掛け|cơ hội, nguyên cớ
+ぎっしり|chật cứng, đầy ắp
+基盤|nền tảng
+客席|ghế khán giả
+客間|phòng khách
+ギャング|băng đảng
+キャンパス|khuôn viên trường
+休業|nghỉ kinh doanh
+休講|nghỉ tiết, buổi học bị hủy
+給与|tiền lương
+清い|trong sạch, trong trẻo
+強化|tăng cường
+境界|ranh giới
+共産|cộng sản
+行事|sự kiện, lễ hội
+恐縮|ngại quá, áy náy
+教養|học vấn, giáo dưỡng
+行列|hàng người; đoàn diễu hành
+漁業|ngư nghiệp
+曲線|đường cong
+規律|kỷ luật, quy tắc
+斬る|chém
+気を付ける|cẩn thận, chú ý
+金魚|cá vàng
+クーラー|máy lạnh
+区域|khu vực
+偶数|số chẵn
+空想|mơ mộng, tưởng tượng
+空中|trên không
+釘|đinh
+区切る|ngăn ra, chia đoạn
+櫛|cái lược
+苦情|lời phàn nàn
+苦心|khổ công
+屑|rác vụn
+崩す|phá vỡ; đổi tiền lẻ
+薬指|ngón áp út
+崩れる|sụp đổ
+砕く|đập vỡ
+砕ける|vỡ vụn
+唇|môi
+口紅|son môi
+句読点|dấu câu
+配る|phát, phân phát
+工夫|công phu, sáng kiến
+区分|phân chia, phân loại
+組合せ|sự kết hợp
+組み立てる|lắp ráp
+悔やむ|hối tiếc; chia buồn
+クリーニング|giặt là
+稽古|luyện tập
+敬語|kính ngữ
+蛍光灯|đèn huỳnh quang
+形式|hình thức
+継続|tiếp tục
+毛糸|sợi len
+経度|kinh độ
+系統|hệ thống, dòng
+芸能|nghệ thuật biểu diễn, giải trí
+競馬|đua ngựa
+警備|bảo vệ, canh gác
+形容詞|tính từ
+外科|khoa ngoại
+毛皮|da lông thú
+下車|xuống xe
+下旬|hạ tuần (cuối tháng)
+下水|nước thải, cống
+削る|gọt, cắt giảm
+桁|chữ số; xà ngang
+下駄|guốc gỗ
+血圧|huyết áp
+月給|lương tháng
+傑作|kiệt tác
+月末|cuối tháng
+気配|dấu hiệu, cảm giác có
+下品|thô tục
+煙い|đầy khói, cay khói
+険しい|dốc đứng, hiểm trở; nghiêm khắc
+見学|tham quan học tập
+謙虚|khiêm tốn
+原稿|bản thảo
+原産|nguồn gốc xuất xứ
+原始|nguyên thủy
+研修|đào tạo, tu nghiệp
+厳重|nghiêm ngặt
+謙遜|khiêm tốn, nhún nhường
+県庁|văn phòng tỉnh
+限度|giới hạn
+現に|thực tế là
+顕微鏡|kính hiển vi
+懸命|hết sức, chăm chỉ
+原理|nguyên lý
+コース|khóa học; lộ trình
+コーラス|hợp xướng
+恋しい|nhớ nhung, thương nhớ
+工員|công nhân
+強引|cưỡng ép, gượng ép
+公害|ô nhiễm môi trường
+高級|cao cấp
+公共|công cộng
+工芸|thủ công mỹ nghệ
+孝行|hiếu thảo
+交差|giao nhau
+講師|giảng viên
+工事|công trình, thi công
+公式|chính thức; công thức
+口実|cái cớ
+公衆|công chúng
+香水|nước hoa
+功績|công lao, thành tích
+光線|tia sáng
+高層|cao tầng
+構造|cấu trúc
+交替|thay phiên
+交代|luân phiên, thay người
+耕地|đất canh tác
+交通機関|phương tiện giao thông

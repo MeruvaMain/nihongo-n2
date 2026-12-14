@@ -1,0 +1,19 @@
+id: g-n2-005
+pattern: 〜をめぐって／〜をめぐる
+level: N2
+connection:
+  - N + をめぐって
+meaningVi: Xoay quanh (vấn đề gây tranh cãi)
+nuance: Vế sau thường là tranh luận, đối lập, xung đột. Khác 〜について (trung tính).
+confusedWith:
+  - g-n3-014
+examples:
+  - ja: 新[あたら]しい空港[くうこう]の建設[けんせつ]をめぐって、住民[じゅうみん]の意見[いけん]が分[わ]かれている。
+    vi: Xoay quanh việc xây sân bay mới, ý kiến người dân đang chia rẽ.
+  - ja: 遺産[いさん]をめぐる争[あらそ]いが続[つづ]いている。
+    vi: Cuộc tranh chấp xoay quanh tài sản thừa kế vẫn tiếp diễn.
+  - ja: その問題[もんだい]をめぐって、会議[かいぎ]で激[はげ]しい議論[ぎろん]になった。
+    vi: Xoay quanh vấn đề đó, cuộc họp đã tranh luận gay gắt.
+week: 7
+source: curated
+reviewed: false

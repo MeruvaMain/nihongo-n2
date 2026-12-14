@@ -1,0 +1,19 @@
+id: g-n2-072
+pattern: 〜からして
+level: N2
+connection:
+  - N + からして
+meaningVi: Ngay từ… (đã thấy); căn cứ vào
+nuance: Lấy một ví dụ cơ bản nhất để nói toàn bộ đều như vậy (thường tiêu cực).
+confusedWith:
+  - g-n2-073
+examples:
+  - ja: あの店[みせ]は店員[てんいん]の態度[たいど]からして良[よ]くない。
+    vi: Quán đó ngay từ thái độ nhân viên đã không tốt.
+  - ja: この映画[えいが]はタイトルからして面白[おもしろ]そうだ。
+    vi: Bộ phim này ngay từ cái tên đã thấy hấp dẫn.
+  - ja: 彼[かれ]の話[はな]し方[かた]からして、関西[かんさい]の人[ひと]だろう。
+    vi: Căn cứ vào cách nói chuyện thì chắc anh ấy là người Kansai.
+week: 12
+source: curated
+reviewed: false

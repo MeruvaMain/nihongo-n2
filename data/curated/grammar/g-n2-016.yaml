@@ -1,0 +1,19 @@
+id: g-n2-016
+pattern: 〜はともかく（として）
+level: N2
+connection:
+  - N + はともかく
+meaningVi: Khoan bàn đến A, (B mới quan trọng)
+nuance: Tạm gác A sang một bên để ưu tiên nói về B.
+confusedWith:
+  - g-n2-036
+examples:
+  - ja: 見[み]た目[め]はともかく、味[あじ]はとてもいい。
+    vi: Khoan nói vẻ ngoài, vị thì rất ngon.
+  - ja: 結果[けっか]はともかくとして、最後[さいご]まで頑張[がんば]ったことが大切[たいせつ]だ。
+    vi: Kết quả thế nào chưa bàn, điều quan trọng là đã cố gắng đến cùng.
+  - ja: 値段[ねだん]はともかく、デザインが気[き]に入[い]らない。
+    vi: Giá cả thì không nói, tôi không thích thiết kế.
+week: 8
+source: curated
+reviewed: false

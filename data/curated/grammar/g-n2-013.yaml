@@ -1,0 +1,20 @@
+id: g-n2-013
+pattern: 〜にかかわらず／〜にかかわりなく
+level: N2
+connection:
+  - N / Vる・Vない + にかかわらず
+meaningVi: Bất kể, không liên quan đến
+nuance: 'Hay đi với cặp đối lập: 晴雨, 参加するしないにかかわらず. Gần nghĩa 〜を問わず.'
+confusedWith:
+  - g-n2-012
+  - g-n2-014
+examples:
+  - ja: 天候[てんこう]にかかわらず、試合[しあい]は行[おこな]われます。
+    vi: Trận đấu sẽ diễn ra bất kể thời tiết.
+  - ja: 参加[さんか]するしないにかかわらず、返事[へんじ]をください。
+    vi: Dù tham gia hay không, xin hãy trả lời.
+  - ja: 金額[きんがく]の大小[だいしょう]にかかわらず、寄付[きふ]は大歓迎[だいかんげい]です。
+    vi: Bất kể số tiền lớn hay nhỏ, chúng tôi đều rất hoan nghênh đóng góp.
+week: 8
+source: curated
+reviewed: false

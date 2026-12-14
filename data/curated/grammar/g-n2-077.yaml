@@ -1,0 +1,19 @@
+id: g-n2-077
+pattern: 〜にこたえて／〜にこたえる
+level: N2
+connection:
+  - N + にこたえて
+meaningVi: Đáp ứng (kỳ vọng, yêu cầu)
+nuance: Đi với 期待, 要望, 声援, 希望. Viết bằng Kanji 応えて.
+confusedWith:
+  - g-n2-006
+examples:
+  - ja: ファンの声援[せいえん]にこたえて、選手[せんしゅ]は手[て]を振[ふ]った。
+    vi: Đáp lại sự cổ vũ của người hâm mộ, tuyển thủ vẫy tay.
+  - ja: お客様[きゃくさま]の要望[ようぼう]にこたえて、営業時間[えいぎょうじかん]を延長[えんちょう]した。
+    vi: Đáp ứng yêu cầu của khách hàng, chúng tôi kéo dài giờ mở cửa.
+  - ja: 両親[りょうしん]の期待[きたい]にこたえるために、一生懸命[いっしょうけんめい]勉強[べんきょう]した。
+    vi: Để đáp lại kỳ vọng của bố mẹ, tôi đã học hành chăm chỉ.
+week: 13
+source: curated
+reviewed: false

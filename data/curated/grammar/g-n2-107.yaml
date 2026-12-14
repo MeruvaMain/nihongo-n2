@@ -1,0 +1,20 @@
+id: g-n2-107
+pattern: 〜からこそ
+level: N2
+connection:
+  - 普通形 + からこそ
+meaningVi: Chính vì… nên
+nuance: Nhấn mạnh lý do, thường là lý do tích cực hoặc bất ngờ. Hay kết thúc bằng 〜のだ.
+confusedWith:
+  - g-n2-087
+  - g-n2-103
+examples:
+  - ja: あなたのことが大切[たいせつ]だからこそ、本当[ほんとう]のことを言[い]うのです。
+    vi: Chính vì quý bạn nên tôi mới nói thật.
+  - ja: 忙[いそが]しいからこそ、時間[じかん]の使[つか]い方[かた]を工夫[くふう]すべきだ。
+    vi: Chính vì bận nên càng phải khéo sắp xếp thời gian.
+  - ja: 失敗[しっぱい]したからこそ、学[まな]べたことがたくさんある。
+    vi: Chính vì thất bại nên tôi học được rất nhiều.
+week: 18
+source: curated
+reviewed: false

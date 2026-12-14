@@ -1,0 +1,19 @@
+id: g-n2-006
+pattern: 〜に応じて／〜に応じた
+level: N2
+connection:
+  - N + に応じて
+meaningVi: Tùy theo, đáp ứng theo
+nuance: Thay đổi tương ứng với điều kiện, nhu cầu, mức độ.
+confusedWith:
+  - g-n2-007
+examples:
+  - ja: 年齢[ねんれい]に応じて、料金[りょうきん]が変[か]わります。
+    vi: Giá vé thay đổi tùy theo độ tuổi.
+  - ja: お客様[きゃくさま]の予算[よさん]に応じたプランをご提案[ていあん]します。
+    vi: Chúng tôi đề xuất phương án phù hợp với ngân sách của quý khách.
+  - ja: 能力[のうりょく]に応じて仕事[しごと]を分担[ぶんたん]する。
+    vi: Phân chia công việc tùy theo năng lực.
+week: 7
+source: curated
+reviewed: false

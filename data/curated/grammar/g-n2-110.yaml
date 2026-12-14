@@ -1,0 +1,19 @@
+id: g-n2-110
+pattern: 〜としたら／〜とすれば
+level: N2
+connection:
+  - 普通形 + としたら
+meaningVi: Giả sử nếu…
+nuance: Giả định một tình huống (có thể không có thật) rồi suy luận.
+confusedWith:
+  - g-n2-111
+examples:
+  - ja: もし宝[たから]くじが当[あ]たったとしたら、何[なに]をしますか。
+    vi: Giả sử trúng xổ số thì bạn sẽ làm gì?
+  - ja: 彼[かれ]の話[はなし]が本当[ほんとう]だとすれば、大変[たいへん]なことだ。
+    vi: Nếu lời anh ấy là thật thì đó là chuyện lớn.
+  - ja: 留学[りゅうがく]するとしたら、どこの国[くに]がいいだろう。
+    vi: Nếu đi du học thì nước nào thì tốt nhỉ.
+week: 19
+source: curated
+reviewed: false

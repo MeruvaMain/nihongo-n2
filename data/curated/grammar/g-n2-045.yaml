@@ -1,0 +1,19 @@
+id: g-n2-045
+pattern: 〜がたい
+level: N2
+connection:
+  - Vます + がたい
+meaningVi: Khó mà… (về mặt tâm lý)
+nuance: 'Khó làm vì cảm xúc, không phải năng lực: 信じがたい, 許しがたい. Khác 〜にくい.'
+confusedWith:
+  - g-n2-046
+examples:
+  - ja: 彼[かれ]がそんなことをしたとは信[しん]じがたい。
+    vi: Thật khó tin là anh ấy đã làm chuyện như vậy.
+  - ja: 子[こ]どもへの暴力[ぼうりょく]は許[ゆる]しがたい。
+    vi: Bạo lực với trẻ em là khó có thể tha thứ.
+  - ja: あの日[ひ]の感動[かんどう]は忘[わす]れがたい。
+    vi: Niềm xúc động ngày hôm đó thật khó quên.
+week: 10
+source: curated
+reviewed: false

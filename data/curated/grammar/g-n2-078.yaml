@@ -1,0 +1,19 @@
+id: g-n2-078
+pattern: 〜のもとで／〜のもとに
+level: N2
+connection:
+  - N + のもとで
+meaningVi: Dưới (sự chỉ dẫn, điều kiện của)
+nuance: 'のもとで: dưới sự ảnh hưởng/chỉ đạo của ai. のもとに: dựa trên điều kiện, danh nghĩa.'
+confusedWith:
+  - g-n2-010
+examples:
+  - ja: 有名[ゆうめい]な先生[せんせい]のもとで、ピアノを学[まな]んだ。
+    vi: Tôi học piano dưới sự chỉ dạy của một thầy giáo nổi tiếng.
+  - ja: 厳[きび]しい条件[じょうけん]のもとで、実験[じっけん]が行[おこな]われた。
+    vi: Thí nghiệm được tiến hành dưới điều kiện nghiêm ngặt.
+  - ja: 自由[じゆう]の名[な]のもとに、他人[たにん]に迷惑[めいわく]をかけてはいけない。
+    vi: Không được nhân danh tự do mà gây phiền cho người khác.
+week: 13
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-051
+pattern: 〜次第だ／〜次第で（は）
+level: N2
+connection:
+  - N + 次第だ
+meaningVi: Tùy thuộc vào
+nuance: 'Kết quả phụ thuộc vào A. 〜次第では: tùy A mà có thể…'
+confusedWith:
+  - g-n2-050
+examples:
+  - ja: 成功[せいこう]するかどうかは、あなたの努力[どりょく]次第[しだい]だ。
+    vi: Thành công hay không là tùy vào nỗ lực của bạn.
+  - ja: 天気[てんき]次第[しだい]で、明日[あした]の予定[よてい]を決[き]めよう。
+    vi: Tùy thời tiết mà quyết định lịch ngày mai.
+  - ja: 考[かんが]え方[かた]次第[しだい]では、失敗[しっぱい]もいい経験[けいけん]になる。
+    vi: Tùy cách nghĩ, thất bại cũng có thể thành trải nghiệm tốt.
+week: 11
+source: curated
+reviewed: false

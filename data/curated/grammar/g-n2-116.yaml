@@ -1,0 +1,19 @@
+id: g-n2-116
+pattern: 〜とみえる／〜とみえて
+level: N2
+connection:
+  - 普通形 + とみえる
+meaningVi: Có vẻ như (phán đoán từ quan sát)
+nuance: Suy đoán dựa trên dấu hiệu nhìn thấy, chủ thể thường là người khác.
+confusedWith:
+  - g-n2-117
+examples:
+  - ja: 彼[かれ]はよほど疲[つか]れていたとみえて、電車[でんしゃ]の中[なか]でずっと寝[ね]ていた。
+    vi: Có vẻ anh ấy rất mệt, ngủ suốt trên tàu.
+  - ja: 子[こ]どもたちは楽[たの]しいとみえて、なかなか帰[かえ]ろうとしない。
+    vi: Có vẻ bọn trẻ đang vui nên mãi không chịu về.
+  - ja: あの店[みせ]は人気[にんき]があるとみえる。いつも行列[ぎょうれつ]ができている。
+    vi: Quán đó có vẻ được ưa chuộng. Lúc nào cũng có hàng dài.
+week: 20
+source: curated
+reviewed: false

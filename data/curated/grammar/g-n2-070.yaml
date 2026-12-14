@@ -1,0 +1,19 @@
+id: g-n2-070
+pattern: 〜といっても
+level: N2
+connection:
+  - 普通形 / N + といっても
+meaningVi: Tuy nói là… nhưng thực ra (không đến mức đó)
+nuance: Điều chỉnh, hạ mức kỳ vọng mà A có thể gợi ra.
+confusedWith:
+  - g-n2-025
+examples:
+  - ja: 料理[りょうり]ができるといっても、簡単[かんたん]なものだけです。
+    vi: Nói là biết nấu ăn nhưng chỉ món đơn giản thôi.
+  - ja: 旅行[りょこう]といっても、近[ちか]くの温泉[おんせん]に一泊[いっぱく]するだけだ。
+    vi: Gọi là du lịch nhưng chỉ đi suối nước nóng gần đây một đêm.
+  - ja: 社長[しゃちょう]といっても、社員[しゃいん]は三人[さんにん]しかいない。
+    vi: Nói là giám đốc nhưng công ty chỉ có ba nhân viên.
+week: 12
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-028
+pattern: 〜つつ（も）
+level: N2
+connection:
+  - Vます + つつ（も）
+meaningVi: Vừa… vừa; tuy… nhưng (つつも)
+nuance: つつ = ながら (văn viết). つつも = dù biết… nhưng vẫn (thường đi với 悪いと思いつつも).
+confusedWith:
+  - g-n2-059
+examples:
+  - ja: 体[からだ]に悪[わる]いと知[し]りつつも、たばこがやめられない。
+    vi: Dù biết là có hại cho sức khỏe nhưng không bỏ được thuốc lá.
+  - ja: 景色[けしき]を楽[たの]しみつつ、ゆっくり歩[ある]いた。
+    vi: Tôi vừa ngắm cảnh vừa thong thả bước đi.
+  - ja: 早[はや]く返事[へんじ]をしなければと思[おも]いつつ、一週間[いっしゅうかん]もたってしまった。
+    vi: Dù nghĩ phải trả lời sớm, thế mà đã trôi qua cả tuần.
+week: 9
+source: curated
+reviewed: false

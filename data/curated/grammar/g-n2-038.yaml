@@ -1,0 +1,19 @@
+id: g-n2-038
+pattern: 〜どころではない
+level: N2
+connection:
+  - N / Vる + どころではない
+meaningVi: Không phải lúc để…, không thể nào…
+nuance: Hoàn cảnh không cho phép làm việc gì đó (vì quá bận, quá lo).
+confusedWith:
+  - g-n2-037
+examples:
+  - ja: 仕事[しごと]が忙[いそが]しくて、旅行[りょこう]どころではない。
+    vi: Công việc bận quá, không phải lúc để đi du lịch.
+  - ja: 明日[あした]は試験[しけん]なので、遊[あそ]ぶどころではない。
+    vi: Mai thi rồi nên không phải lúc chơi bời.
+  - ja: 歯[は]が痛[いた]くて、食事[しょくじ]どころではなかった。
+    vi: Đau răng quá, ăn uống gì nổi.
+week: 10
+source: curated
+reviewed: false

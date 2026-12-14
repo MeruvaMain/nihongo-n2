@@ -1,0 +1,19 @@
+id: g-n2-023
+pattern: 〜からには
+level: N2
+connection:
+  - 普通形（Nである） + からには
+meaningVi: Một khi đã… thì nhất định
+nuance: 'Khẩu ngữ hơn 〜以上は. Vế sau: quyết tâm, nghĩa vụ, mong muốn mạnh.'
+confusedWith:
+  - g-n2-022
+examples:
+  - ja: やると決[き]めたからには、最後[さいご]まで頑張[がんば]ります。
+    vi: Một khi đã quyết làm thì tôi sẽ cố đến cùng.
+  - ja: 試合[しあい]に出[で]るからには、優勝[ゆうしょう]を目指[めざ]したい。
+    vi: Đã tham gia thi đấu thì tôi muốn nhắm đến chức vô địch.
+  - ja: 日本[にほん]に来[き]たからには、日本語[にほんご]をしっかり身[み]につけたい。
+    vi: Đã đến Nhật thì tôi muốn học tiếng Nhật thật vững.
+week: 8
+source: curated
+reviewed: false

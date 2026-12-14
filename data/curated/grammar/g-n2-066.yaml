@@ -1,0 +1,19 @@
+id: g-n2-066
+pattern: 〜ものがある
+level: N2
+connection:
+  - Vる / Aい / なAな + ものがある
+meaningVi: Có cái gì đó thật là…
+nuance: 'Người nói cảm nhận mạnh một đặc điểm: 心に響くものがある.'
+confusedWith:
+  - g-n3-077
+examples:
+  - ja: 彼[かれ]の演奏[えんそう]には人[ひと]の心[こころ]を動[うご]かすものがある。
+    vi: Màn trình diễn của anh ấy có điều gì đó lay động lòng người.
+  - ja: 毎日[まいにち]満員電車[まんいんでんしゃ]で通勤[つうきん]するのは、つらいものがある。
+    vi: Ngày nào cũng đi làm bằng tàu chật cứng thật là cực.
+  - ja: この絵[え]には何[なに]か不思議[ふしぎ]なものがある。
+    vi: Bức tranh này có điều gì đó thật kỳ lạ.
+week: 12
+source: curated
+reviewed: false

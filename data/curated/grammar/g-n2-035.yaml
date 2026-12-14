@@ -1,0 +1,20 @@
+id: g-n2-035
+pattern: 〜に加えて／〜に加え
+level: N2
+connection:
+  - N + に加えて
+meaningVi: Thêm vào, ngoài… ra còn
+nuance: Bổ sung thêm một yếu tố cùng chiều. Văn viết.
+confusedWith:
+  - g-n2-034
+  - g-n2-020
+examples:
+  - ja: 雨[あめ]に加[くわ]えて、風[かぜ]も強[つよ]くなってきた。
+    vi: Ngoài mưa ra, gió cũng mạnh lên.
+  - ja: 給料[きゅうりょう]に加[くわ]え、交通費[こうつうひ]も支給[しきゅう]されます。
+    vi: Ngoài lương còn được trả tiền đi lại.
+  - ja: 彼[かれ]は才能[さいのう]に加[くわ]えて、努力[どりょく]も惜[お]しまない。
+    vi: Ngoài tài năng, anh ấy còn không tiếc công sức.
+week: 9
+source: curated
+reviewed: false

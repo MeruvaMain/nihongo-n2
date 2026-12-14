@@ -1,0 +1,19 @@
+id: g-n2-092
+pattern: 〜抜く
+level: N2
+connection:
+  - Vます + 抜く
+meaningVi: Làm đến cùng, làm triệt để
+nuance: Hoàn thành dù khó khăn (走り抜く, やり抜く) hoặc cực độ (考え抜く, 困り抜く).
+confusedWith:
+  - g-n3-093
+examples:
+  - ja: 彼[かれ]は42キロを最後[さいご]まで走[はし]り抜[ぬ]いた。
+    vi: Anh ấy đã chạy hết 42 km đến tận cùng.
+  - ja: 考[かんが]え抜[ぬ]いた末[すえ]に出[だ]した結論[けつろん]だ。
+    vi: Đây là kết luận đưa ra sau khi suy nghĩ thấu đáo.
+  - ja: 一度[いちど]始[はじ]めたことは、最後[さいご]までやり抜[ぬ]くべきだ。
+    vi: Việc đã bắt đầu thì nên làm đến cùng.
+week: 16
+source: curated
+reviewed: false

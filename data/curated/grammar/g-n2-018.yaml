@@ -1,0 +1,20 @@
+id: g-n2-018
+pattern: 〜に限らず
+level: N2
+connection:
+  - N + に限らず
+meaningVi: Không chỉ giới hạn ở
+nuance: Phạm vi rộng hơn A. Gần nghĩa 〜だけでなく nhưng nhấn mạnh 'không giới hạn'.
+confusedWith:
+  - g-n2-017
+  - g-n2-019
+examples:
+  - ja: この歌[うた]は若者[わかもの]に限らず、幅広[はばひろ]い世代[せだい]に人気[にんき]がある。
+    vi: Bài hát này không chỉ giới trẻ mà nhiều thế hệ đều yêu thích.
+  - ja: 日曜日[にちようび]に限らず、祝日[しゅくじつ]も営業[えいぎょう]しています。
+    vi: Không chỉ Chủ nhật, ngày lễ chúng tôi cũng mở cửa.
+  - ja: 日本[にほん]に限らず、多[おお]くの国[くに]で少子化[しょうしか]が進[すす]んでいる。
+    vi: Không chỉ Nhật Bản, nhiều nước cũng đang giảm tỷ lệ sinh.
+week: 8
+source: curated
+reviewed: false

@@ -1,0 +1,431 @@
+# Nghĩa tiếng Việt cho kho từ vựng N2 (phần 3). Dạng: từ|nghĩa
+中旬|trung tuần (giữa tháng)
+抽象|trừu tượng
+中世|thời trung cổ
+中性|trung tính
+中途|giữa chừng
+中年|trung niên
+チョーク|phấn viết
+超過|vượt quá
+彫刻|điêu khắc
+長所|sở trường, ưu điểm
+長女|con gái cả
+調整|điều chỉnh
+調節|điều tiết
+長短|dài ngắn; ưu nhược điểm
+頂点|đỉnh điểm
+長男|con trai cả
+長方形|hình chữ nhật
+調味料|gia vị
+直後|ngay sau
+直線|đường thẳng
+直前|ngay trước
+直通|đi thẳng, trực tiếp
+貯蔵|tích trữ, bảo quản
+直角|góc vuông
+直径|đường kính
+散らかす|bày bừa
+散らかる|bừa bộn
+塵紙|giấy vệ sinh
+追加|bổ sung, thêm
+通知|thông báo
+通帳|sổ tài khoản ngân hàng
+通用|thông dụng, dùng được
+通路|lối đi
+突き当たり|cuối đường
+突き当たる|đâm vào; gặp phải
+月日|ngày tháng, thời gian
+突っ込む|đâm vào, thọc vào
+務める|đảm nhiệm (vai trò)
+努める|cố gắng
+綱|dây thừng
+繋がり|mối liên hệ
+粒|hạt
+潰す|đập nát; giết (thời gian)
+潰れる|bị nát; phá sản
+躓く|vấp ngã; thất bại
+詰まる|bị tắc; chật kín
+爪|móng tay, móng chân
+艶|độ bóng
+強気|cứng rắn, tự tin
+釣り合う|cân bằng, hài hòa
+吊る|treo
+吊す|treo lên
+テーマ|chủ đề
+手洗い|nhà vệ sinh; rửa tay
+定員|số người quy định
+定価|giá niêm yết
+低下|giảm sút
+定期券|vé tháng
+定休日|ngày nghỉ định kỳ
+停止|đình chỉ, dừng
+停車|dừng xe
+出入り|ra vào
+出入口|cửa ra vào
+出入り口|cửa ra vào
+手入れ|chăm sóc, bảo dưỡng
+出来上がり|hoàn thành
+出来上がる|hoàn thành, xong
+的確|chính xác
+適確|chính xác
+手首|cổ tay
+凸凹|lồi lõm, gồ ghề
+手頃|vừa phải, hợp túi tiền
+手ごろ|vừa phải, hợp túi tiền
+弟子|đệ tử
+手帳|sổ tay
+鉄橋|cầu sắt
+鉄砲|súng
+テニスコート|sân quần vợt
+手拭い|khăn tay
+手前|phía trước, phía bên này
+出迎え|đi đón
+出迎える|ra đón
+照らす|chiếu sáng
+照る|chiếu (nắng)
+展開|triển khai, diễn biến
+伝記|tiểu sử
+電球|bóng đèn
+点数|điểm số
+伝染|lây nhiễm
+電池|pin
+電柱|cột điện
+転々|chuyển hết chỗ này sang chỗ khác
+天皇|Thiên hoàng
+電波|sóng điện từ
+テンポ|nhịp độ
+電流|dòng điện
+電力|điện năng
+問い合わせ|hỏi thăm, liên hệ
+銅|đồng (kim loại)
+同|cùng ~, như trên
+統一|thống nhất
+峠|đèo; giai đoạn khó khăn nhất
+統計|thống kê
+動作|động tác
+東西|đông tây
+当日|ngày hôm đó
+投書|thư gửi báo
+登場|xuất hiện (trên sân khấu)
+どうせ|đằng nào thì cũng
+灯台|ngọn hải đăng
+盗難|mất trộm
+当番|phiên trực
+等分|chia đều
+透明|trong suốt
+灯油|dầu hỏa
+童話|truyện cổ tích
+溶かす|làm tan
+尖る|nhọn
+どきどき|hồi hộp, tim đập thình thịch
+特殊|đặc thù
+特色|đặc sắc
+特定|cụ thể, đặc định
+特売|bán giảm giá đặc biệt
+溶け込む|hòa nhập, tan vào
+退ける|dời đi, gạt ra
+床の間|hốc tường trang trí tokonoma
+所々|đây đó, chỗ này chỗ kia
+都心|trung tâm thành phố
+戸棚|tủ
+どっと|ùa vào, ồ lên
+整う|chuẩn bị xong, ngăn nắp
+留まる|dừng lại, ở lại
+怒鳴る|quát mắng
+殿|ngài (ghi trên phong bì)
+飛び込む|nhảy vào
+捕える|bắt giữ; nắm bắt
+取り入れる|thu hoạch; tiếp thu
+取り消す|hủy bỏ
+取り出す|lấy ra
+採る|áp dụng; hái
+捕る|bắt (cá, bóng)
+丼|bát tô; cơm tô
+内科|khoa nội
+内線|số máy lẻ
+ナイロン|nilông
+仲直り|làm lành
+長引く|kéo dài
+中指|ngón giữa
+仲良し|bạn thân
+慰める|an ủi
+為す|làm
+謎謎|câu đố
+懐かしい|nhớ nhung, hoài niệm
+撫でる|vuốt ve
+斜め|xiên, chéo
+何しろ|dù sao thì, bởi vì
+何分|xin vui lòng; dù sao
+生意気|hỗn láo, xấc xược
+並木|hàng cây ven đường
+倣う|bắt chước, noi theo
+南極|Nam Cực
+何とも|thật là; (không) gì cả
+ナンバー|số
+南米|Nam Mỹ
+南北|nam bắc
+匂う|tỏa hương, có mùi
+逃がす|thả, để sổng
+憎い|đáng ghét
+憎む|căm ghét
+憎らしい|đáng ghét
+にこにこ|tủm tỉm cười
+濁る|đục
+虹|cầu vồng
+日時|ngày giờ
+日用品|đồ dùng hằng ngày
+日課|việc làm hằng ngày
+日程|lịch trình
+鈍い|cùn; chậm chạp
+入社|vào công ty
+女房|vợ
+睨む|lườm, trừng mắt
+俄|đột ngột
+縫う|khâu, may
+ネックレス|dây chuyền
+熱する|đun nóng
+寝間着|đồ ngủ
+寝巻|đồ ngủ
+狙い|mục tiêu, ý đồ
+狙う|nhắm vào
+年度|năm tài chính, niên độ
+農産物|nông sản
+農村|nông thôn
+濃度|nồng độ
+農薬|thuốc trừ sâu
+能率|năng suất
+残らず|không sót, toàn bộ
+上り|lên dốc; chuyến về thủ đô
+糊|hồ dán
+乗換|chuyển tàu, chuyển xe
+乗り換え|chuyển tàu, chuyển xe
+乗り越し|đi quá ga
+のろのろ|chậm chạp
+呑気|vô tư, thong thả
+灰色|màu xám
+俳句|thơ haiku
+売店|quầy bán hàng
+売買|mua bán
+這う|bò
+剥す|bóc, lột
+剥がす|bóc, lột ra
+秤|cái cân
+吐き気|buồn nôn
+歯車|bánh răng
+挟まる|bị kẹp
+挟む|kẹp, chen vào
+梯子|cái thang
+始めに|trước hết
+初めに|trước hết, đầu tiên
+パターン|mẫu, kiểu
+肌着|đồ lót
+果して|quả nhiên; liệu có thật
+果たして|quả nhiên; liệu có thật
+鉢|chậu, bát
+発揮|phát huy
+バック|phía sau; lùi
+発想|ý tưởng, cách nghĩ
+発電|phát điện
+発売|phát hành, bán ra
+話合い|cuộc thảo luận
+話し合い|cuộc thảo luận
+話し掛ける|bắt chuyện
+甚だしい|cực kỳ, quá mức
+花火|pháo hoa
+花嫁|cô dâu
+跳ねる|nhảy, bắn tung
+破片|mảnh vỡ
+歯磨き|đánh răng; kem đánh răng
+早口|nói nhanh
+払い込む|nộp tiền vào
+払い戻す|hoàn tiền
+針金|dây kẽm
+張り切る|hăng hái
+反|phản ~, chống ~
+反映|phản ánh
+半径|bán kính
+判子|con dấu
+万歳|vạn tuế
+判事|thẩm phán
+番地|số nhà
+パンツ|quần lót; quần dài
+バンド|ban nhạc; dây đeo
+半島|bán đảo
+ハンドル|tay lái
+非|phi ~, không ~
+日当たり|đón nắng
+日帰り|đi về trong ngày
+日陰|bóng râm
+ぴかぴか|sáng bóng
+引受る|nhận lời, đảm nhận
+引き返す|quay lại
+引算|phép trừ
+引き出す|kéo ra; rút (tiền)
+引き止める|giữ lại, níu kéo
+卑怯|hèn nhát
+引分け|hòa
+引き分け|hòa (thi đấu)
+陽射|ánh nắng
+日差し|ánh nắng
+肘|khuỷu tay
+ピストル|súng lục
+ビタミン|vitamin
+ぴたり|vừa khít; đột ngột (dừng)
+引っ掛かる|bị mắc; bị lừa
+筆記|ghi chép
+引っ繰り返る|lật nhào
+引っ越し|chuyển nhà
+引っ込む|rút lui; lõm vào
+筆者|tác giả bài viết
+必需品|nhu yếu phẩm
+人差指|ngón trỏ
+一通り|sơ qua, đại khái
+人通り|người qua lại
+瞳|đồng tử, con ngươi
+一休み|nghỉ một lát
+独り言|nói một mình
+ビニール|nhựa vinyl, ni lông
+皮肉|mỉa mai
+日日|ngày
+日にち|ngày (định trước)
+捻る|vặn, xoắn
+日の入り|mặt trời lặn
+日の出|mặt trời mọc
+響き|tiếng vang
+響く|vang lên; ảnh hưởng
+皮膚|da
+百科事典|bách khoa toàn thư
+美容|làm đẹp
+表紙|bìa sách
+標識|biển báo
+標準|tiêu chuẩn
+標本|mẫu vật
+評論|bình luận, phê bình
+ビルディング|tòa nhà
+昼寝|ngủ trưa
+広さ|độ rộng
+広場|quảng trường
+広々|rộng rãi
+ピンク|màu hồng
+便箋|giấy viết thư
+瓶詰|đóng chai
+ファスナー|khóa kéo
+風船|bóng bay
+不運|không may
+不規則|không đều đặn
+普及|phổ biến
+付近|vùng lân cận
+副|phó ~
+副詞|phó từ
+複写|sao chép
+複数|số nhiều
+膨らます|làm phồng
+膨らむ|phồng lên
+不潔|bẩn thỉu
+更ける|về khuya
+符号|ký hiệu
+夫妻|vợ chồng
+塞がる|bị chặn, bị lấp
+塞ぐ|bịt, chặn
+武士|võ sĩ, samurai
+部首|bộ thủ
+襖|cửa kéo fusuma
+附属|trực thuộc
+付属|trực thuộc, đi kèm
+蓋|nắp
+物騒|nguy hiểm, bất an
+ぶつぶつ|lầm bầm
+船便|gửi đường biển
+部品|linh kiện
+吹雪|bão tuyết
+父母|cha mẹ
+踏切|chỗ chắn tàu
+麓|chân núi
+フライパン|chảo
+ブラウス|áo sơ mi nữ
+ブラシ|bàn chải
+プラットホーム|sân ga
+フリー|tự do; miễn phí
+振り仮名|furigana (chữ phiên âm nhỏ)
+振り向く|ngoảnh lại
+プリント|bản in, tài liệu phát
+古里|quê hương
+振舞う|cư xử; chiêu đãi
+ブローチ|trâm cài áo
+プログラム|chương trình
+風呂敷|khăn gói furoshiki
+ふわふわ|mềm mại, bồng bềnh
+噴火|phun trào (núi lửa)
+分解|phân giải, tháo rời
+文芸|văn nghệ
+文献|tài liệu
+噴水|đài phun nước
+分数|phân số
+文体|văn phong
+分布|phân bố
+文房具|văn phòng phẩm
+文脈|ngữ cảnh
+分量|lượng
+分類|phân loại
+閉会|bế mạc
+平気|bình thản, không sao
+並行|song song
+平日|ngày thường
+兵隊|binh lính
+平凡|bình thường
+平野|đồng bằng
+凹む|lõm; nản lòng
+隔てる|ngăn cách
+別荘|biệt thự nghỉ dưỡng
+別々|riêng rẽ
+ベテラン|người kỳ cựu
+ヘリコプター|trực thăng
+編集|biên tập
+便所|nhà vệ sinh
+ペンチ|kìm
+ボーナス|tiền thưởng
+望遠鏡|kính viễn vọng
+方角|phương hướng
+箒|cái chổi
+方言|tiếng địa phương
+坊さん|nhà sư
+防止|phòng ngừa
+法則|quy luật
+包帯|băng gạc
+膨大|khổng lồ
+包丁|dao làm bếp
+方程式|phương trình
+防犯|phòng chống tội phạm
+方面|phương diện, hướng
+放る|ném; bỏ mặc
+朗らか|vui vẻ, tươi tắn
+牧場|trang trại chăn nuôi
+牧畜|chăn nuôi
+保健|y tế, bảo vệ sức khỏe
+募集|tuyển dụng, chiêu mộ
+干す|phơi
+ポスター|áp phích
+北極|Bắc Cực
+坊っちゃん|cậu con trai (nhà người khác)
+掘る|đào
+彫る|khắc, chạm
+盆|lễ Obon; cái khay
+盆地|lòng chảo
+本部|trụ sở chính
+本来|vốn dĩ
+まあまあ|tàm tạm
+枚数|số tờ
+毎度|mỗi lần; cảm ơn quý khách
+枕|cái gối
+曲げる|bẻ cong
+まごまご|lúng túng
+摩擦|ma sát; xích mích
+マスク|khẩu trang
+跨ぐ|bước qua
+待合室|phòng chờ
+待ち合わせる|hẹn gặp
+街角|góc phố
+真っ暗|tối om
+真っ黒|đen kịt
+真っ青|xanh thẳm; tái mét
+真っ先|trước tiên

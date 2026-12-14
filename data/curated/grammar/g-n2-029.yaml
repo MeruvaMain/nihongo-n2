@@ -1,0 +1,19 @@
+id: g-n2-029
+pattern: 〜ものなら
+level: N2
+connection:
+  - V可能形 + ものなら / Vよう + ものなら
+meaningVi: Nếu có thể… thì; nếu lỡ… thì (hậu quả xấu)
+nuance: 'Với thể khả năng: mong ước khó thành (できるものなら). Với Vよう: nếu lỡ làm thì sẽ có chuyện lớn.'
+confusedWith:
+  - g-n2-110
+examples:
+  - ja: できるものなら、もう一度[いちど]学生時代[がくせいじだい]に戻[もど]りたい。
+    vi: Nếu có thể, tôi muốn quay lại thời sinh viên một lần nữa.
+  - ja: あの先生[せんせい]に口答[くちごた]えしようものなら、大変[たいへん]なことになる。
+    vi: Nếu lỡ cãi lại thầy ấy thì sẽ to chuyện.
+  - ja: 行[い]けるものなら行[い]ってみなさい。
+    vi: Đi được thì cứ thử đi xem.
+week: 9
+source: curated
+reviewed: false

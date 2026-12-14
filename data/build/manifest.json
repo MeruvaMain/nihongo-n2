@@ -1,6 +1,6 @@
 {
- "dataVersion": "2026.12.14-f72bcb8b",
- "builtAt": "2026-12-14T04:30:19.116Z",
+ "dataVersion": "2026.12.14-a399f544",
+ "builtAt": "2026-12-14T12:11:28.797Z",
  "curriculum": "curriculum.json",
  "packs": {
   "n3": {
@@ -17,7 +17,7 @@
     "kanji": 408,
     "grammar": 110,
     "reading": 18,
-    "questions": 266
+    "questions": 326
    }
   },
   "n2": {
@@ -32,9 +32,9 @@
    "counts": {
     "vocab": 1763,
     "kanji": 370,
-    "grammar": 0,
-    "reading": 0,
-    "questions": 0
+    "grammar": 120,
+    "reading": 27,
+    "questions": 196
    }
   },
   "n1": {

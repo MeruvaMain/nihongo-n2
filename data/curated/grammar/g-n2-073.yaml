@@ -1,0 +1,20 @@
+id: g-n2-073
+pattern: 〜からすると／〜からすれば
+level: N2
+connection:
+  - N + からすると
+meaningVi: Nhìn từ (lập trường, căn cứ)…
+nuance: Đứng trên quan điểm của ai đó, hoặc căn cứ vào A để phán đoán.
+confusedWith:
+  - g-n2-074
+  - g-n2-075
+examples:
+  - ja: 親[おや]からすると、子[こ]どもはいつまでも子[こ]どもだ。
+    vi: Nhìn từ phía cha mẹ, con cái mãi là con nít.
+  - ja: この足跡[あしあと]からすると、犯人[はんにん]は背[せ]が高[たか]い男[おとこ]だろう。
+    vi: Căn cứ vào dấu chân này thì hung thủ có lẽ là người đàn ông cao.
+  - ja: 専門家[せんもんか]からすれば、この程度[ていど]のミスは問題[もんだい]にならない。
+    vi: Đứng từ góc độ chuyên gia thì lỗi cỡ này chẳng thành vấn đề.
+week: 13
+source: curated
+reviewed: false

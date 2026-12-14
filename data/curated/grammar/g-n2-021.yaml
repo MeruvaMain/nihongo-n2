@@ -1,0 +1,19 @@
+id: g-n2-021
+pattern: 〜上（は／では／も）
+level: N2
+connection:
+  - N + 上
+meaningVi: Về mặt…, trên phương diện…
+nuance: 'Đọc là じょう: 法律上, 健康上, 計算上, 立場上.'
+confusedWith:
+  - g-n2-055
+examples:
+  - ja: 計算上[けいさんじょう]は問題[もんだい]ないが、実際[じっさい]にはうまくいかないかもしれない。
+    vi: Về mặt tính toán thì không vấn đề gì nhưng thực tế có thể không suôn sẻ.
+  - ja: 健康上[けんこうじょう]の理由[りゆう]で、会社[かいしゃ]を辞[や]めた。
+    vi: Tôi nghỉ việc vì lý do sức khỏe.
+  - ja: 立場上[たちばじょう]、その質問[しつもん]には答[こた]えられません。
+    vi: Ở vị trí của tôi, tôi không thể trả lời câu hỏi đó.
+week: 8
+source: curated
+reviewed: false

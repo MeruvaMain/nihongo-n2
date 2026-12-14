@@ -1,0 +1,20 @@
+id: g-n2-017
+pattern: 〜はもちろん／〜はもとより
+level: N2
+connection:
+  - N + はもちろん
+meaningVi: A thì đương nhiên rồi, (cả B cũng)
+nuance: A là điều hiển nhiên, B là phần bổ sung. はもとより trang trọng hơn.
+confusedWith:
+  - g-n2-018
+  - g-n2-019
+examples:
+  - ja: この店[みせ]は週末[しゅうまつ]はもちろん、平日[へいじつ]も混[こ]んでいる。
+    vi: Quán này cuối tuần thì đương nhiên, ngày thường cũng đông.
+  - ja: 彼[かれ]は英語[えいご]はもとより、中国語[ちゅうごくご]も話[はな]せる。
+    vi: Tiếng Anh thì khỏi nói, anh ấy còn nói được tiếng Trung.
+  - ja: この公園[こうえん]は子[こ]どもはもちろん、大人[おとな]も楽[たの]しめる。
+    vi: Công viên này trẻ em thì đương nhiên, người lớn cũng vui chơi được.
+week: 8
+source: curated
+reviewed: false

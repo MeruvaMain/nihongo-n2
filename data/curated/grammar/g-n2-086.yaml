@@ -1,0 +1,19 @@
+id: g-n2-086
+pattern: 〜ばかりに
+level: N2
+connection:
+  - 普通形（なAな・である／Nである） + ばかりに
+meaningVi: Chỉ vì… mà (dẫn đến kết quả xấu)
+nuance: Một nguyên nhân nhỏ gây hậu quả không mong muốn; mang sắc thái hối tiếc.
+confusedWith:
+  - g-n2-087
+examples:
+  - ja: 一言[ひとこと]多[おお]かったばかりに、彼女[かのじょ]を怒[おこ]らせてしまった。
+    vi: Chỉ vì nói thừa một câu mà tôi làm cô ấy giận.
+  - ja: 寝坊[ねぼう]したばかりに、大事[だいじ]な面接[めんせつ]に遅[おく]れた。
+    vi: Chỉ vì ngủ quên mà tôi trễ buổi phỏng vấn quan trọng.
+  - ja: お金[かね]がないばかりに、進学[しんがく]をあきらめた。
+    vi: Chỉ vì không có tiền mà tôi từ bỏ việc học lên.
+week: 15
+source: curated
+reviewed: false

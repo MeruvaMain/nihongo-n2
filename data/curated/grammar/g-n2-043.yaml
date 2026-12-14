@@ -1,0 +1,19 @@
+id: g-n2-043
+pattern: 〜かねる
+level: N2
+connection:
+  - Vます + かねる
+meaningVi: Khó mà…, không thể (lịch sự)
+nuance: 'Từ chối khéo trong kinh doanh: お答えしかねます. Nghĩa là ''không thể'', KHÔNG phải ''có thể''.'
+confusedWith:
+  - g-n2-044
+examples:
+  - ja: その件[けん]については、私[わたし]からはお答[こた]えしかねます。
+    vi: Về việc đó, tôi khó có thể trả lời.
+  - ja: 彼[かれ]の意見[いけん]には賛成[さんせい]しかねる。
+    vi: Tôi khó mà tán thành ý kiến của anh ấy.
+  - ja: 申[もう]し訳[わけ]ございませんが、ご希望[きぼう]には応[おう]じかねます。
+    vi: Rất xin lỗi, chúng tôi không thể đáp ứng yêu cầu của quý khách.
+week: 10
+source: curated
+reviewed: false

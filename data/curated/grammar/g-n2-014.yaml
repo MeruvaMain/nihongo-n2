@@ -1,0 +1,19 @@
+id: g-n2-014
+pattern: 〜にもかかわらず
+level: N2
+connection:
+  - 普通形（なAだ→である／Nだ→である） + にもかかわらず
+meaningVi: Mặc dù… nhưng (trái với dự đoán)
+nuance: 'Biểu thị ngạc nhiên, bất mãn: kết quả trái với điều đáng lẽ xảy ra. Khác 〜にかかわらず (bất kể).'
+confusedWith:
+  - g-n2-013
+examples:
+  - ja: 雨[あめ]にもかかわらず、たくさんの人[ひと]が集[あつ]まった。
+    vi: Mặc dù trời mưa nhưng rất nhiều người đã tập trung.
+  - ja: 彼[かれ]は努力[どりょく]したにもかかわらず、試験[しけん]に落[お]ちてしまった。
+    vi: Dù đã nỗ lực nhưng anh ấy vẫn trượt kỳ thi.
+  - ja: 注意[ちゅうい]されたにもかかわらず、彼[かれ]はまた遅刻[ちこく]した。
+    vi: Mặc dù đã bị nhắc nhở, anh ta lại đến muộn.
+week: 8
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n2-041
+pattern: 〜ざるを得ない
+level: N2
+connection:
+  - Vない（する→せ） + ざるを得ない
+meaningVi: Buộc phải, đành phải
+nuance: Không muốn nhưng vì hoàn cảnh nên phải làm. Văn viết.
+confusedWith:
+  - g-n2-042
+  - g-n2-040
+examples:
+  - ja: 台風[たいふう]が来[く]るので、旅行[りょこう]を中止[ちゅうし]せざるを得[え]ない。
+    vi: Vì bão đến nên đành phải hủy chuyến du lịch.
+  - ja: 上司[じょうし]の命令[めいれい]なら、従[したが]わざるを得[え]ない。
+    vi: Nếu là lệnh của cấp trên thì buộc phải tuân theo.
+  - ja: この結果[けっか]を見[み]ると、計画[けいかく]は失敗[しっぱい]だったと言[い]わざるを得[え]ない。
+    vi: Nhìn kết quả này thì phải nói rằng kế hoạch đã thất bại.
+week: 10
+source: curated
+reviewed: false

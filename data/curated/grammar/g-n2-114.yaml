@@ -1,0 +1,19 @@
+id: g-n2-114
+pattern: 〜に限り／〜に限る
+level: N2
+connection:
+  - N + に限り／Vる・N + に限る
+meaningVi: Chỉ dành riêng cho; …là nhất
+nuance: 'に限り: giới hạn đối tượng (先着10名に限り). に限る: là tốt nhất (夏はビールに限る).'
+confusedWith:
+  - g-n2-113
+examples:
+  - ja: 先着[せんちゃく]100名様[めいさま]に限[かぎ]り、プレゼントを差[さ]し上[あ]げます。
+    vi: Chỉ dành riêng cho 100 khách đầu tiên, chúng tôi xin tặng quà.
+  - ja: 疲[つか]れた時[とき]は、早[はや]く寝[ね]るに限[かぎ]る。
+    vi: Khi mệt thì đi ngủ sớm là tốt nhất.
+  - ja: 本日[ほんじつ]に限[かぎ]り、全品[ぜんぴん]半額[はんがく]です。
+    vi: Chỉ riêng hôm nay, toàn bộ sản phẩm giảm nửa giá.
+week: 19
+source: curated
+reviewed: false

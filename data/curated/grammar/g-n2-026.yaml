@@ -1,0 +1,19 @@
+id: g-n2-026
+pattern: 〜にしても
+level: N2
+connection:
+  - 普通形 / N + にしても
+meaningVi: Cho dù… thì cũng
+nuance: Thừa nhận A nhưng vẫn có ý kiến khác (thường không hài lòng). Gần nghĩa 〜としても.
+confusedWith:
+  - g-n2-027
+examples:
+  - ja: 忙[いそが]しかったにしても、連絡[れんらく]ぐらいはしてほしかった。
+    vi: Cho dù bận thì ít nhất cũng nên liên lạc chứ.
+  - ja: 冗談[じょうだん]にしても、言[い]っていいことと悪[わる]いことがある。
+    vi: Dù là đùa thì cũng có điều nên nói và không nên nói.
+  - ja: 行[い]くにしても、行[い]かないにしても、早[はや]く決[き]めてください。
+    vi: Dù đi hay không đi thì hãy quyết sớm.
+week: 9
+source: curated
+reviewed: false

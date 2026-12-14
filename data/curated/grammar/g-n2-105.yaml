@@ -1,0 +1,19 @@
+id: g-n2-105
+pattern: 〜ともなると／〜ともなれば
+level: N2
+connection:
+  - N / Vる + ともなると
+meaningVi: Một khi đã đến (mức, vị trí)… thì
+nuance: Khi đạt đến một vị trí/thời điểm đặc biệt thì đương nhiên khác hẳn.
+confusedWith:
+  - g-n2-098
+examples:
+  - ja: 社長[しゃちょう]ともなると、自由[じゆう]な時間[じかん]はほとんどない。
+    vi: Đã làm giám đốc thì hầu như không có thời gian rảnh.
+  - ja: 12月[じゅうにがつ]ともなれば、町[まち]はクリスマスの飾[かざ]りでいっぱいだ。
+    vi: Đến tháng 12 là phố phường tràn ngập đồ trang trí Giáng sinh.
+  - ja: 大学生[だいがくせい]ともなれば、自分[じぶん]のことは自分[じぶん]で決[き]めるべきだ。
+    vi: Đã là sinh viên đại học thì nên tự quyết chuyện của mình.
+week: 18
+source: curated
+reviewed: false

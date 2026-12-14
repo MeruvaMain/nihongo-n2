@@ -1,0 +1,19 @@
+id: g-n2-106
+pattern: 〜に至るまで
+level: N2
+connection:
+  - N + に至るまで
+meaningVi: Cho đến tận (cả những thứ nhỏ nhất)
+nuance: Nhấn mạnh phạm vi rộng, bao gồm cả điều không ngờ tới.
+confusedWith:
+  - g-n2-017
+examples:
+  - ja: この店[みせ]では、食料品[しょくりょうひん]から家具[かぐ]に至[いた]るまで何[なん]でも売[う]っている。
+    vi: Cửa hàng này bán mọi thứ từ thực phẩm đến tận đồ nội thất.
+  - ja: 子[こ]どもからお年寄[としよ]りに至[いた]るまで、誰[だれ]でも参加[さんか]できる。
+    vi: Từ trẻ em đến người già, ai cũng tham gia được.
+  - ja: 彼[かれ]は髪型[かみがた]から靴[くつ]に至[いた]るまで、おしゃれに気[き]を遣[つか]う。
+    vi: Anh ấy chăm chút từ kiểu tóc đến tận đôi giày.
+week: 18
+source: curated
+reviewed: false

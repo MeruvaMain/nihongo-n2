@@ -1,0 +1,19 @@
+id: g-n2-052
+pattern: 〜か〜ないかのうちに
+level: N2
+connection:
+  - Vる／Vた + か + Vない + かのうちに
+meaningVi: Vừa mới… (gần như chưa xong) thì đã
+nuance: Hai sự việc gần như đồng thời. Vế sau không dùng ý chí người nói.
+confusedWith:
+  - g-n2-053
+examples:
+  - ja: ベルが鳴[な]るか鳴[な]らないかのうちに、学生[がくせい]たちは教室[きょうしつ]を飛[と]び出[だ]した。
+    vi: Chuông vừa reo chưa dứt, học sinh đã lao ra khỏi lớp.
+  - ja: 横[よこ]になったかならないかのうちに、彼[かれ]は眠[ねむ]ってしまった。
+    vi: Vừa nằm xuống là anh ấy đã ngủ.
+  - ja: 夜[よる]が明[あ]けるか明[あ]けないかのうちに、出発[しゅっぱつ]した。
+    vi: Trời vừa hửng sáng là chúng tôi đã xuất phát.
+week: 11
+source: curated
+reviewed: false

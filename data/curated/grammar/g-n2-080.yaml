@@ -1,0 +1,19 @@
+id: g-n2-080
+pattern: 〜にすぎない
+level: N2
+connection:
+  - N / 普通形 + にすぎない
+meaningVi: Chỉ là, không hơn
+nuance: Nhấn mạnh mức độ thấp, ít quan trọng.
+confusedWith:
+  - g-n2-083
+examples:
+  - ja: これは私[わたし]の個人的[こじんてき]な意見[いけん]にすぎない。
+    vi: Đây chỉ là ý kiến cá nhân của tôi.
+  - ja: 彼[かれ]は冗談[じょうだん]を言[い]ったにすぎない。
+    vi: Anh ấy chỉ nói đùa thôi.
+  - ja: 合格者[ごうかくしゃ]は受験者[じゅけんしゃ]の一割[いちわり]にすぎなかった。
+    vi: Số người đỗ chỉ chiếm một phần mười số thí sinh.
+week: 14
+source: curated
+reviewed: false

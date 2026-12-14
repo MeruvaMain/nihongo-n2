@@ -1,0 +1,19 @@
+id: g-n2-103
+pattern: 〜てこそ
+level: N2
+connection:
+  - Vて + こそ
+meaningVi: Chỉ khi… thì mới
+nuance: Nhấn mạnh điều kiện cần để đạt giá trị thực sự.
+confusedWith:
+  - g-n2-107
+examples:
+  - ja: 自分[じぶん]でやってみてこそ、その難[むずか]しさがわかる。
+    vi: Phải tự mình làm thử thì mới hiểu được cái khó của nó.
+  - ja: 苦労[くろう]してこそ、成功[せいこう]の喜[よろこ]びは大[おお]きい。
+    vi: Có vất vả thì niềm vui thành công mới lớn.
+  - ja: 健康[けんこう]であってこそ、仕事[しごと]も楽[たの]しめる。
+    vi: Có sức khỏe thì mới tận hưởng được công việc.
+week: 18
+source: curated
+reviewed: false

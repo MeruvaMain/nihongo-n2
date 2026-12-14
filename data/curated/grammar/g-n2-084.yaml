@@ -1,0 +1,19 @@
+id: g-n2-084
+pattern: 〜までもない
+level: N2
+connection:
+  - Vる + までもない
+meaningVi: Không cần phải…
+nuance: 'Việc quá rõ ràng hoặc đơn giản, không cần làm đến mức đó. Thường: 言うまでもない.'
+confusedWith:
+  - g-n2-085
+examples:
+  - ja: 言[い]うまでもなく、健康[けんこう]は何[なに]より大切[たいせつ]だ。
+    vi: Khỏi phải nói, sức khỏe quan trọng hơn tất cả.
+  - ja: こんな簡単[かんたん]な計算[けいさん]は、電卓[でんたく]を使[つか]うまでもない。
+    vi: Phép tính đơn giản thế này không cần dùng máy tính.
+  - ja: わざわざ行[い]くまでもない。電話[でんわ]で済[す]むことだ。
+    vi: Không cần mất công đi. Gọi điện là xong.
+week: 14
+source: curated
+reviewed: false

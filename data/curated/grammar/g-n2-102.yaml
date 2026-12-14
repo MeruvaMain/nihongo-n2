@@ -1,0 +1,19 @@
+id: g-n2-102
+pattern: 〜ことだし
+level: N2
+connection:
+  - 普通形（なAな・である／Nである） + ことだし
+meaningVi: Vì (cũng) đã… nên
+nuance: Nêu một lý do nhẹ nhàng cho đề nghị, quyết định. Khẩu ngữ.
+confusedWith:
+  - g-n2-101
+examples:
+  - ja: 雨[あめ]もやんだことだし、散歩[さんぽ]にでも行[い]こうか。
+    vi: Mưa cũng tạnh rồi, đi dạo chút nhé.
+  - ja: みんな集[あつ]まったことだし、そろそろ始[はじ]めましょう。
+    vi: Mọi người cũng đủ rồi, ta bắt đầu thôi.
+  - ja: 今日[きょう]は給料日[きゅうりょうび]のことだし、おいしいものでも食[た]べよう。
+    vi: Hôm nay cũng là ngày lĩnh lương, đi ăn gì ngon đi.
+week: 17
+source: curated
+reviewed: false

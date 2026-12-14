@@ -1,0 +1,19 @@
+id: g-n2-076
+pattern: 〜に反して／〜に反する
+level: N2
+connection:
+  - N + に反して
+meaningVi: Trái với (dự đoán, mong đợi, quy định)
+nuance: Đi với 予想, 期待, 意思, 規則. Kết quả ngược lại.
+confusedWith:
+  - g-n2-014
+examples:
+  - ja: 予想[よそう]に反[はん]して、試験[しけん]はとても簡単[かんたん]だった。
+    vi: Trái với dự đoán, bài thi rất dễ.
+  - ja: 親[おや]の期待[きたい]に反[はん]して、彼[かれ]は大学[だいがく]を辞[や]めた。
+    vi: Trái với kỳ vọng của bố mẹ, anh ấy bỏ đại học.
+  - ja: 規則[きそく]に反[はん]する行為[こうい]は許[ゆる]されない。
+    vi: Hành vi vi phạm quy định không được chấp nhận.
+week: 13
+source: curated
+reviewed: false

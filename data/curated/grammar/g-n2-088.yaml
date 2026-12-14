@@ -1,0 +1,19 @@
+id: g-n2-088
+pattern: 〜ものを
+level: N2
+connection:
+  - 普通形（なAな） + ものを
+meaningVi: Giá mà… thì đã (tiếc nuối, trách móc)
+nuance: Vế trước là điều lẽ ra nên làm, thường có 〜ば〜ものを. Mang ý bất mãn.
+confusedWith:
+  - g-n2-086
+examples:
+  - ja: 言[い]ってくれれば手伝[てつだ]ったものを。
+    vi: Giá mà nói với tôi thì tôi đã giúp rồi.
+  - ja: 早[はや]く病院[びょういん]に行[い]けば治[なお]ったものを、我慢[がまん]したから悪[わる]くなった。
+    vi: Giá đi viện sớm thì đã khỏi, vì cố chịu nên mới nặng thêm.
+  - ja: 黙[だま]っていればいいものを、彼[かれ]はまた余計[よけい]なことを言[い]った。
+    vi: Giá im lặng thì tốt, vậy mà anh ta lại nói điều thừa thãi.
+week: 15
+source: curated
+reviewed: false

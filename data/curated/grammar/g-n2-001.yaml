@@ -1,0 +1,19 @@
+id: g-n2-001
+pattern: 〜にわたって／〜にわたる
+level: N2
+connection:
+  - N（期間・範囲） + にわたって
+meaningVi: Suốt, trải dài khắp (một khoảng thời gian, phạm vi)
+nuance: Nhấn mạnh quy mô lớn của khoảng thời gian/không gian. Khác 〜から〜にかけて (mốc đầu–cuối, không nhấn mạnh toàn bộ).
+confusedWith:
+  - g-n2-008
+examples:
+  - ja: 会議[かいぎ]は三日間[みっかかん]にわたって行[おこな]われた。
+    vi: Hội nghị được tổ chức suốt ba ngày.
+  - ja: 台風[たいふう]のため、広[ひろ]い範囲[はんい]にわたって停電[ていでん]した。
+    vi: Do bão, mất điện trên một phạm vi rộng.
+  - ja: 彼[かれ]は十年[じゅうねん]にわたる研究[けんきゅう]の結果[けっか]を発表[はっぴょう]した。
+    vi: Anh ấy công bố kết quả của công trình nghiên cứu kéo dài mười năm.
+week: 7
+source: curated
+reviewed: false

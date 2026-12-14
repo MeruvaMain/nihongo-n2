@@ -1,0 +1,19 @@
+id: g-n2-112
+pattern: 〜くらいなら／〜ぐらいなら
+level: N2
+connection:
+  - Vる + くらいなら
+meaningVi: Nếu phải… thì thà (còn hơn)
+nuance: A là điều cực kỳ không muốn; vế sau là lựa chọn tốt hơn, thường kết thúc bằng 〜ほうがいい.
+confusedWith:
+  - g-n2-110
+examples:
+  - ja: あんな人[ひと]に頼[たの]むくらいなら、自分[じぶん]でやったほうがましだ。
+    vi: Nếu phải nhờ người như thế thì thà tự làm còn hơn.
+  - ja: 途中[とちゅう]でやめるくらいなら、最初[さいしょ]からやらないほうがいい。
+    vi: Nếu bỏ giữa chừng thì thà đừng làm từ đầu.
+  - ja: 満員電車[まんいんでんしゃ]に乗[の]るぐらいなら、歩[ある]いて行[い]く。
+    vi: Nếu phải đi tàu chật cứng thì tôi thà đi bộ.
+week: 19
+source: curated
+reviewed: false

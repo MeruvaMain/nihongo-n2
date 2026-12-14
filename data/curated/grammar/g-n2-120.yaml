@@ -1,0 +1,19 @@
+id: g-n2-120
+pattern: 〜ずじまい
+level: N2
+connection:
+  - Vない（する→せ） + ずじまい
+meaningVi: Rốt cuộc đã không… (để lỡ mất)
+nuance: Định làm nhưng cuối cùng không làm được, kèm tiếc nuối. Thường ở thì quá khứ.
+confusedWith:
+  - g-n2-057
+examples:
+  - ja: 忙[いそが]しくて、結局[けっきょく]その本[ほん]は読[よ]まずじまいだった。
+    vi: Bận quá, rốt cuộc tôi đã không đọc cuốn sách đó.
+  - ja: 京都[きょうと]に行[い]ったのに、金閣寺[きんかくじ]は見[み]ずじまいだった。
+    vi: Đi Kyoto mà rốt cuộc không xem được chùa Vàng.
+  - ja: 彼女[かのじょ]に本当[ほんとう]の気持[きも]ちを言[い]えずじまいで別[わか]れた。
+    vi: Tôi chia tay mà rốt cuộc không nói được lòng mình với cô ấy.
+week: 20
+source: curated
+reviewed: false

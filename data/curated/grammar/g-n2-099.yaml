@@ -1,0 +1,19 @@
+id: g-n2-099
+pattern: 〜だけの
+level: N2
+connection:
+  - Vる・Vた / Vられる + だけの + N
+meaningVi: Đủ để…, tất cả những gì có thể
+nuance: 'Lượng/mức độ tương xứng: 生活できるだけの給料, できるだけのこと.'
+confusedWith:
+  - g-n2-097
+examples:
+  - ja: 家族[かぞく]が生活[せいかつ]できるだけの収入[しゅうにゅう]がほしい。
+    vi: Tôi muốn có thu nhập đủ để gia đình sống.
+  - ja: できるだけのことはしたので、後悔[こうかい]はない。
+    vi: Tôi đã làm hết những gì có thể nên không hối tiếc.
+  - ja: 彼[かれ]には一人[ひとり]で生[い]きていけるだけの力[ちから]がある。
+    vi: Anh ấy có đủ sức để sống một mình.
+week: 17
+source: curated
+reviewed: false

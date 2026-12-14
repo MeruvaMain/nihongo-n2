@@ -1,0 +1,19 @@
+id: g-n2-042
+pattern: 〜ほかない／〜よりほかない
+level: N2
+connection:
+  - Vる + ほかない
+meaningVi: Chỉ còn cách…
+nuance: Không có lựa chọn nào khác. Gần nghĩa 〜しかない (N3), trang trọng hơn.
+confusedWith:
+  - g-n2-041
+examples:
+  - ja: 終電[しゅうでん]に乗[の]り遅[おく]れたので、タクシーで帰[かえ]るほかない。
+    vi: Lỡ chuyến tàu cuối nên chỉ còn cách về bằng taxi.
+  - ja: 誰[だれ]も手伝[てつだ]ってくれないなら、自分[じぶん]でやるよりほかない。
+    vi: Nếu không ai giúp thì chỉ còn cách tự làm.
+  - ja: ここまで来[き]たら、最後[さいご]まで頑張[がんば]るほかない。
+    vi: Đã đến nước này thì chỉ còn cách cố gắng đến cùng.
+week: 10
+source: curated
+reviewed: false

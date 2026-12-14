@@ -1,0 +1,19 @@
+id: g-n2-100
+pattern: 〜あまり（に）
+level: N2
+connection:
+  - Nの / Vる・Vた / なAな + あまり
+meaningVi: Vì quá… nên (kết quả không bình thường)
+nuance: 'Cảm xúc hoặc trạng thái quá mức dẫn đến hậu quả: 緊張のあまり, 心配するあまり.'
+confusedWith:
+  - g-n2-086
+examples:
+  - ja: 緊張[きんちょう]のあまり、言[い]うことを忘[わす]れてしまった。
+    vi: Vì quá căng thẳng mà tôi quên mất điều định nói.
+  - ja: 子[こ]どもを心配[しんぱい]するあまり、つい口[くち]を出[だ]してしまう。
+    vi: Vì quá lo cho con nên tôi hay xen vào.
+  - ja: うれしさのあまり、彼女[かのじょ]は泣[な]き出[だ]した。
+    vi: Vì quá vui sướng, cô ấy bật khóc.
+week: 17
+source: curated
+reviewed: false

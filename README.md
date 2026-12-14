@@ -21,13 +21,13 @@ npm run icons      # (Windows) sinh lại icon PWA
 | M2 Từ vựng & Kanji | FSRS (ts-fsrs) 4 nút Quên/Khó/Được/Dễ (F-10), hạn mức mới/ngày + trần ôn (F-11), 4 kiểu thẻ nhận diện/nhớ lại/đọc Kanji trong từ ghép/nghe (F-12), furigana bật/tắt, Hán Việt, ví dụ, phát âm (F-13), trang Kanji (F-14), tra cứu Kanji/kana/romaji/Hán Việt/nghĩa Việt (F-15) |
 | M3 Ngữ pháp | Thẻ mẫu đủ cấu trúc, cách nối, sắc thái, mẫu dễ nhầm, 3 ví dụ (F-20), bài tập chọn ngữ pháp + sắp xếp ★ (F-21), ôn FSRS (F-22) |
 | M4 Đọc hiểu | Bài đọc hẹn giờ, "đoán trước, tra sau" (F-31, F-32), giải thích đáp án, một chạm thêm từ vào lịch ôn (F-33) |
-| M5 Nghe | Bài hội thoại soạn sẵn theo 5 dạng đề (課題理解, ポイント理解, 概要理解, 発話表現, 即時応答), đọc bằng Web Speech API với giọng nam/nữ, lời thoại hiện sau khi trả lời; nghe câu ví dụ 0.8x/1x (F-40, F-42) |
+| M5 Nghe | Bài hội thoại soạn sẵn theo 5 dạng đề (課題理解, ポイント理解, 概要理解, 発話表現, 即時応答; N2 thêm 統合理解), đọc bằng Web Speech API với giọng nam/nữ, lời thoại hiện sau khi trả lời; nghe câu ví dụ 0.8x/1x (F-40, F-42) |
 | M6 Thi thử | Đề rút gọn theo cấu trúc JLPT (câu hỏi có `set: mock-…`), bấm giờ, quy đổi điểm 60/phần, so với điểm đỗ; câu trong đề không xuất hiện ở phần luyện tập |
 | M7 Sổ lỗi sai | Câu sai tự vào sổ, theo kỹ năng, có ghi chú (F-60); khối ôn lỗi sai cho tuần 26, 28 (F-61) |
 | M8 Tiến độ | Bảng tuần 8 mục tự đo + đánh dấu tay (F-70), 5 cột mốc (F-71), nhật ký TikTok + giới hạn 28 ngày (F-72), chuỗi ngày "không bỏ quá 2 ngày" (F-73), thống kê (F-74) |
 | M9 Dữ liệu | Xuất/nhập JSON + nhắc sao lưu mỗi tuần (F-80), cập nhật gói dữ liệu giữ lịch sử nhờ khớp id (F-81), nhãn "nháp" + bật/tắt học nháp (F-82) |
 
-Chưa làm (theo lộ trình): nội dung N2/N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử (N3 đã đủ), phân tích điểm yếu (v1.0).
+Chưa làm (theo lộ trình): nội dung N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử (N3, N2 đã đủ: N2 có 120 mẫu ngữ pháp, 24 bài đọc + 3 bài trong đề, 20 bài nghe, 1 đề thi thử 46 câu), phân tích điểm yếu (v1.0).
 
 ## Dữ liệu
 

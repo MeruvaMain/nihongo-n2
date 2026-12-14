@@ -1,0 +1,19 @@
+id: g-n2-060
+pattern: 〜げ
+level: N2
+connection:
+  - Aい（い） / なA / Vます + げ
+meaningVi: Có vẻ… (nhìn từ bên ngoài)
+nuance: 'Miêu tả cảm xúc người khác qua vẻ mặt: 悲しげ, 楽しげ, 不安げ.'
+confusedWith:
+  - g-n3-035
+examples:
+  - ja: 彼女[かのじょ]は寂[さび]しげに窓[まど]の外[そと]を見[み]ていた。
+    vi: Cô ấy buồn bã nhìn ra ngoài cửa sổ.
+  - ja: 子[こ]どもたちは楽[たの]しげに歌[うた]っている。
+    vi: Bọn trẻ đang hát với vẻ vui vẻ.
+  - ja: 彼[かれ]は何[なに]か言[い]いたげな顔[かお]をしていた。
+    vi: Anh ấy có vẻ mặt như muốn nói điều gì đó.
+week: 11
+source: curated
+reviewed: false

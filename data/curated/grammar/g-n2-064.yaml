@@ -1,0 +1,19 @@
+id: g-n2-064
+pattern: 〜ことから
+level: N2
+connection:
+  - 普通形（なAな・である／Nである） + ことから
+meaningVi: Vì (căn cứ vào việc)… nên
+nuance: Nêu căn cứ, nguồn gốc của tên gọi hoặc phán đoán. Văn viết.
+confusedWith:
+  - g-n2-063
+examples:
+  - ja: 富士山[ふじさん]が見[み]えることから、この坂[さか]は富士見坂[ふじみざか]と呼[よ]ばれている。
+    vi: Vì nhìn thấy núi Phú Sĩ nên con dốc này được gọi là Fujimizaka.
+  - ja: 指紋[しもん]が一致[いっち]したことから、犯人[はんにん]が特定[とくてい]された。
+    vi: Vì dấu vân tay trùng khớp nên đã xác định được hung thủ.
+  - ja: 道[みち]がぬれていることから、夜[よる]の間[あいだ]に雨[あめ]が降[ふ]ったとわかる。
+    vi: Vì đường ướt nên biết đêm qua đã mưa.
+week: 12
+source: curated
+reviewed: false

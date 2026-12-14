@@ -1,0 +1,19 @@
+id: g-n2-089
+pattern: 〜ようでは
+level: N2
+connection:
+  - Vる・Vない + ようでは
+meaningVi: Nếu cứ… như thế thì (không được)
+nuance: 'Đánh giá tiêu cực: nếu tình trạng A tiếp diễn thì kết quả xấu.'
+confusedWith:
+  - g-n2-090
+examples:
+  - ja: こんな問題[もんだい]もわからないようでは、合格[ごうかく]は難[むずか]しい。
+    vi: Nếu đến bài này cũng không hiểu thì khó mà đỗ.
+  - ja: 毎朝[まいあさ]遅刻[ちこく]するようでは、信用[しんよう]されないよ。
+    vi: Nếu sáng nào cũng đi muộn thì sẽ không được tin tưởng đâu.
+  - ja: すぐあきらめるようでは、何[なに]をやっても成功[せいこう]しない。
+    vi: Nếu cứ dễ bỏ cuộc thì làm gì cũng không thành công.
+week: 15
+source: curated
+reviewed: false

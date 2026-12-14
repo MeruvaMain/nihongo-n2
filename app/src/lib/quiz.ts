@@ -37,7 +37,8 @@ export const LISTEN_FORMATS: Record<string, string> = {
   'listen-point': 'Hiểu điểm chính (ポイント理解): đọc câu hỏi trước rồi nghe',
   'listen-gist': 'Hiểu khái quát (概要理解): nghe cả đoạn rồi chọn ý chính',
   'listen-say': 'Diễn đạt bằng lời (発話表現): chọn câu nên nói trong tình huống',
-  'listen-reply': 'Phản hồi tức thì (即時応答): chọn câu đáp phù hợp'
+  'listen-reply': 'Phản hồi tức thì (即時応答): chọn câu đáp phù hợp',
+  'listen-integrated': 'Hiểu tổng hợp (統合理解): nghe đoạn dài nhiều thông tin rồi so sánh, chọn'
 };
 
 export const fromQuestion = (q: Question): Mcq => ({

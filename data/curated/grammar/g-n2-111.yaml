@@ -1,0 +1,19 @@
+id: g-n2-111
+pattern: 〜たところで
+level: N2
+connection:
+  - Vた + ところで
+meaningVi: Cho dù có… thì cũng (vô ích)
+nuance: Vế sau là kết quả vô ích, không đáng kể. Thường đi với 今さら, いくら.
+confusedWith:
+  - g-n2-110
+examples:
+  - ja: 今[いま]から急[いそ]いだところで、間[ま]に合[あ]わないだろう。
+    vi: Giờ có vội thì cũng không kịp đâu.
+  - ja: いくら説明[せつめい]したところで、彼[かれ]はわかってくれない。
+    vi: Có giải thích bao nhiêu thì anh ta cũng không hiểu.
+  - ja: 謝[あやま]ったところで、壊[こわ]れた物[もの]は元[もと]に戻[もど]らない。
+    vi: Có xin lỗi thì đồ vỡ cũng không trở lại như cũ.
+week: 19
+source: curated
+reviewed: false

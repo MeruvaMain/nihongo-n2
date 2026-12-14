@@ -540,7 +540,7 @@
   ],
   "hanViet": "ĐẢNG",
   "strokes": 10,
-  "meaningVi": "Party; Faction; Clique",
+  "meaningVi": "đảng, phe phái",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0515a.svg",
   "words": [
@@ -550,7 +550,7 @@
    "v-n3-6787"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -563,7 +563,7 @@
   "kun": [],
   "hanViet": "HIỆP",
   "strokes": 8,
-  "meaningVi": "Co-; Cooperation",
+  "meaningVi": "hiệp, hợp tác",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05354.svg",
   "words": [
@@ -575,7 +575,7 @@
    "v-n3-6048"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -592,7 +592,7 @@
   ],
   "hanViet": "TỔNG",
   "strokes": 14,
-  "meaningVi": "General; Whole; All; Full",
+  "meaningVi": "tổng, toàn bộ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07dcf.svg",
   "words": [
@@ -602,7 +602,7 @@
    "v-n2-5778"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -617,7 +617,7 @@
   "kun": [],
   "hanViet": "KHU",
   "strokes": 4,
-  "meaningVi": "Ward; District",
+  "meaningVi": "khu, quận",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0533a.svg",
   "words": [
@@ -631,7 +631,7 @@
    "v-n3-6215"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -646,7 +646,7 @@
   ],
   "hanViet": "LÃNH",
   "strokes": 14,
-  "meaningVi": "Jurisdiction; Dominion; Territory; Fief",
+  "meaningVi": "lãnh thổ; lĩnh (nhận)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09818.svg",
   "words": [
@@ -662,7 +662,7 @@
    "v-n3-6138"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -677,7 +677,7 @@
   ],
   "hanViet": "HUYỆN",
   "strokes": 9,
-  "meaningVi": "Prefecture",
+  "meaningVi": "tỉnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0770c.svg",
   "words": [
@@ -685,7 +685,7 @@
    "v-n3-5703"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -700,7 +700,7 @@
   ],
   "hanViet": "THIẾT",
   "strokes": 11,
-  "meaningVi": "Establishment; Provision; Prepare",
+  "meaningVi": "thiết lập, xây dựng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08a2d.svg",
   "words": [
@@ -714,7 +714,7 @@
    "v-n3-6077"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -730,7 +730,7 @@
   ],
   "hanViet": "CẢI",
   "strokes": 7,
-  "meaningVi": "Reformation; Change; Modify; Mend",
+  "meaningVi": "cải, sửa đổi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06539.svg",
   "words": [
@@ -749,7 +749,7 @@
    "v-n2-5207"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -762,14 +762,14 @@
   "kun": [],
   "hanViet": "PHỦ",
   "strokes": 8,
-  "meaningVi": "Borough; Urban Prefecture; Govt Office; Representative Body",
+  "meaningVi": "phủ (đơn vị hành chính); cơ quan nhà nước",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e9c.svg",
   "words": [
    "v-n3-5226"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -784,7 +784,7 @@
   ],
   "hanViet": "ỦY",
   "strokes": 8,
-  "meaningVi": "Committee; Entrust To; Leave To; Devote",
+  "meaningVi": "ủy, giao phó",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/059d4.svg",
   "words": [
@@ -792,7 +792,7 @@
    "v-n3-5291"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -807,7 +807,7 @@
   ],
   "hanViet": "QUÂN",
   "strokes": 9,
-  "meaningVi": "Army; Force; Troops; War",
+  "meaningVi": "quân đội",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ecd.svg",
   "words": [
@@ -819,7 +819,7 @@
    "v-n3-5678"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -836,7 +836,7 @@
   ],
   "hanViet": "ĐOÀN",
   "strokes": 6,
-  "meaningVi": "Group; Association",
+  "meaningVi": "đoàn, nhóm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/056e3.svg",
   "words": [
@@ -851,7 +851,7 @@
    "v-n3-6201"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -866,7 +866,7 @@
   ],
   "hanViet": "CÁC",
   "strokes": 6,
-  "meaningVi": "Each; Every; Either",
+  "meaningVi": "các, mỗi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05404.svg",
   "words": [
@@ -877,7 +877,7 @@
    "v-n2-5229"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -892,7 +892,7 @@
   ],
   "hanViet": "ĐẢO",
   "strokes": 10,
-  "meaningVi": "Island",
+  "meaningVi": "đảo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05cf6.svg",
   "words": [
@@ -900,7 +900,7 @@
    "v-n2-6451"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -915,7 +915,7 @@
   ],
   "hanViet": "CÁCH",
   "strokes": 9,
-  "meaningVi": "Leather; Skin; Reform; Become Serious",
+  "meaningVi": "da thuộc; cải cách",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09769.svg",
   "words": [
@@ -927,7 +927,7 @@
    "v-n3-5532"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -942,7 +942,7 @@
   ],
   "hanViet": "THÔN",
   "strokes": 7,
-  "meaningVi": "Village; Town",
+  "meaningVi": "làng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06751.svg",
   "words": [
@@ -950,7 +950,7 @@
    "v-n2-6052"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -967,7 +967,7 @@
   ],
   "hanViet": "THẾ",
   "strokes": 13,
-  "meaningVi": "Forces; Energy; Military Strength",
+  "meaningVi": "thế, sức mạnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/052e2.svg",
   "words": [
@@ -980,7 +980,7 @@
    "v-n3-5295"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -996,7 +996,7 @@
   ],
   "hanViet": "TÁI",
   "strokes": 6,
-  "meaningVi": "Again; Twice; Second Time",
+  "meaningVi": "tái, lại lần nữa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0518d.svg",
   "words": [
@@ -1011,7 +1011,7 @@
    "v-n3-0245"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1026,7 +1026,7 @@
   ],
   "hanViet": "PHÒNG",
   "strokes": 7,
-  "meaningVi": "Ward Off; Defend; Protect; Resist",
+  "meaningVi": "phòng, ngăn ngừa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09632.svg",
   "words": [
@@ -1043,7 +1043,7 @@
    "v-n3-0229"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1058,7 +1058,7 @@
   ],
   "hanViet": "BỔ",
   "strokes": 12,
-  "meaningVi": "Supplement; Supply; Make Good; Offset",
+  "meaningVi": "bổ sung",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/088dc.svg",
   "words": [
@@ -1072,7 +1072,7 @@
    "v-n3-6777"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1087,7 +1087,7 @@
   ],
   "hanViet": "ĐẠO",
   "strokes": 15,
-  "meaningVi": "Guidance; Leading; Conduct; Usher",
+  "meaningVi": "dẫn dắt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c0e.svg",
   "words": [
@@ -1098,7 +1098,7 @@
    "v-n3-5052"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1111,7 +1111,7 @@
   "kun": [],
   "hanViet": "PHÓ",
   "strokes": 11,
-  "meaningVi": "Vice-; Assistant; Aide; Duplicate",
+  "meaningVi": "phó, phụ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0526f.svg",
   "words": [
@@ -1119,7 +1119,7 @@
    "v-n2-6178"
   ],
   "week": 5,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1134,7 +1134,7 @@
   ],
   "hanViet": "TOÁN",
   "strokes": 14,
-  "meaningVi": "Calculate; Divining; Number; Abacus",
+  "meaningVi": "tính toán",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07b97.svg",
   "words": [
@@ -1153,7 +1153,7 @@
    "v-n3-6707"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1168,7 +1168,7 @@
   ],
   "hanViet": "THUẬT",
   "strokes": 8,
-  "meaningVi": "Mention; State; Speak; Relate",
+  "meaningVi": "thuật, trình bày",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ff0.svg",
   "words": [
@@ -1178,7 +1178,7 @@
    "v-n3-6447"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1193,7 +1193,7 @@
   ],
   "hanViet": "TUYẾN",
   "strokes": 15,
-  "meaningVi": "Line; Track",
+  "meaningVi": "đường, tuyến",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07dda.svg",
   "words": [
@@ -1214,7 +1214,7 @@
    "v-n3-6220"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1227,7 +1227,7 @@
   "kun": [],
   "hanViet": "NÔNG",
   "strokes": 13,
-  "meaningVi": "Agriculture; Farmers",
+  "meaningVi": "nông nghiệp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08fb2.svg",
   "words": [
@@ -1243,7 +1243,7 @@
    "v-n3-6432"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1259,14 +1259,14 @@
   ],
   "hanViet": "CHÂU",
   "strokes": 6,
-  "meaningVi": "State; Province",
+  "meaningVi": "châu, bang",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05dde.svg",
   "words": [
    "v-n3-5071"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1283,7 +1283,7 @@
   ],
   "hanViet": "VŨ",
   "strokes": 8,
-  "meaningVi": "Warrior; Military; Chivalry; Arms",
+  "meaningVi": "võ, quân sự",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06b66.svg",
   "words": [
@@ -1293,7 +1293,7 @@
    "v-n3-6564"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1309,7 +1309,7 @@
   ],
   "hanViet": "TƯỢNG",
   "strokes": 12,
-  "meaningVi": "Elephant; Pattern After; Imitate; Image",
+  "meaningVi": "voi; hình tượng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08c61.svg",
   "words": [
@@ -1322,7 +1322,7 @@
    "v-n3-0172"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1335,7 +1335,7 @@
   "kun": [],
   "hanViet": "VỰC",
   "strokes": 11,
-  "meaningVi": "Range; Region; Limits; Stage",
+  "meaningVi": "vực, vùng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/057df.svg",
   "words": [
@@ -1345,7 +1345,7 @@
    "v-n3-6206"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1361,14 +1361,14 @@
   ],
   "hanViet": "ÂU",
   "strokes": 8,
-  "meaningVi": "Europe",
+  "meaningVi": "châu Âu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06b27.svg",
   "words": [
    "v-n2-5153"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1384,7 +1384,7 @@
   ],
   "hanViet": "ĐẢM",
   "strokes": 8,
-  "meaningVi": "Shouldering; Carry; Raise; Bear",
+  "meaningVi": "đảm nhận, gánh vác",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/062c5.svg",
   "words": [
@@ -1396,7 +1396,7 @@
    "v-n3-0123"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1411,7 +1411,7 @@
   ],
   "hanViet": "THƯỞNG",
   "strokes": 15,
-  "meaningVi": "Prize; Reward; Praise",
+  "meaningVi": "giải thưởng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08cde.svg",
   "words": [
@@ -1423,7 +1423,7 @@
    "v-n3-5121"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1440,7 +1440,7 @@
   ],
   "hanViet": "BIÊN",
   "strokes": 5,
-  "meaningVi": "Environs; Boundary; Border; Vicinity",
+  "meaningVi": "vùng xung quanh, biên",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08fba.svg",
   "words": [
@@ -1449,7 +1449,7 @@
    "v-n3-5262"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1466,7 +1466,7 @@
   ],
   "hanViet": "TẠO",
   "strokes": 10,
-  "meaningVi": "Create; Make; Structure; Physique",
+  "meaningVi": "tạo, chế tạo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09020.svg",
   "words": [
@@ -1481,7 +1481,7 @@
    "v-n3-6723"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1499,7 +1499,7 @@
   ],
   "hanViet": "BỊ",
   "strokes": 10,
-  "meaningVi": "Incur; Cover; Veil; Brood Over",
+  "meaningVi": "bị; che phủ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/088ab.svg",
   "words": [
@@ -1508,7 +1508,7 @@
    "v-n3-0227"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1523,7 +1523,7 @@
   ],
   "hanViet": "KỸ",
   "strokes": 7,
-  "meaningVi": "Skill; Art; Craft; Ability",
+  "meaningVi": "kỹ thuật, tay nghề",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06280.svg",
   "words": [
@@ -1535,7 +1535,7 @@
    "v-n3-5613"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1552,7 +1552,7 @@
   ],
   "hanViet": "ĐÊ",
   "strokes": 7,
-  "meaningVi": "Lower; Short; Humble",
+  "meaningVi": "thấp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04f4e.svg",
   "words": [
@@ -1561,7 +1561,7 @@
    "v-n3-5799"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1576,7 +1576,7 @@
   ],
   "hanViet": "PHỤC",
   "strokes": 12,
-  "meaningVi": "Restore; Return To; Revert; Resume",
+  "meaningVi": "phục hồi, trở lại",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05fa9.svg",
   "words": [
@@ -1587,7 +1587,7 @@
    "v-n3-5454"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1603,7 +1603,7 @@
   ],
   "hanViet": "DI",
   "strokes": 11,
-  "meaningVi": "Shift; Move; Change; Drift",
+  "meaningVi": "di chuyển",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/079fb.svg",
   "words": [
@@ -1614,7 +1614,7 @@
    "v-n3-5323"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1628,7 +1628,7 @@
   "kun": [],
   "hanViet": "CÁ",
   "strokes": 10,
-  "meaningVi": "Individual; Counter For Articles",
+  "meaningVi": "cá thể; cái (đếm đồ vật)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0500b.svg",
   "words": [
@@ -1639,7 +1639,7 @@
    "v-n3-6070"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1655,7 +1655,7 @@
   ],
   "hanViet": "MÔN",
   "strokes": 8,
-  "meaningVi": "Gate; Counter For Cannons",
+  "meaningVi": "cổng, môn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09580.svg",
   "words": [
@@ -1663,7 +1663,7 @@
    "v-n2-5735"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1676,7 +1676,7 @@
   "kun": [],
   "hanViet": "KHÓA",
   "strokes": 15,
-  "meaningVi": "Chapter; Lesson; Section; Department",
+  "meaningVi": "khóa, bài; phòng ban",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ab2.svg",
   "words": [
@@ -1688,7 +1688,7 @@
    "v-n3-6029"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1704,7 +1704,7 @@
   ],
   "hanViet": "NÃO",
   "strokes": 11,
-  "meaningVi": "Brain; Memory",
+  "meaningVi": "não",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08133.svg",
   "words": [
@@ -1713,7 +1713,7 @@
    "v-n3-6757"
   ],
   "week": 6,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1732,7 +1732,7 @@
   ],
   "hanViet": "CỰC",
   "strokes": 12,
-  "meaningVi": "Poles; Settlement; Conclusion; End",
+  "meaningVi": "cực, tột cùng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06975.svg",
   "words": [
@@ -1748,7 +1748,7 @@
    "v-n3-5758"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1764,7 +1764,7 @@
   ],
   "hanViet": "HÀM",
   "strokes": 7,
-  "meaningVi": "Contain; Include; Hold In The Mouth; Bear In Mind",
+  "meaningVi": "bao hàm, chứa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0542b.svg",
   "words": [
@@ -1772,7 +1772,7 @@
    "v-n3-6568"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1790,7 +1790,7 @@
   ],
   "hanViet": "TÀNG",
   "strokes": 15,
-  "meaningVi": "Storehouse; Hide; Own; Have",
+  "meaningVi": "kho, tàng trữ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08535.svg",
   "words": [
@@ -1802,7 +1802,7 @@
    "v-n2-5883"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1817,7 +1817,7 @@
   ],
   "hanViet": "LƯỢNG",
   "strokes": 12,
-  "meaningVi": "Quantity; Measure; Weight; Amount",
+  "meaningVi": "lượng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/091cf.svg",
   "words": [
@@ -1831,7 +1831,7 @@
    "v-n3-6466"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1847,7 +1847,7 @@
   ],
   "hanViet": "HÌNH",
   "strokes": 9,
-  "meaningVi": "Mould; Type; Model",
+  "meaningVi": "khuôn, kiểu mẫu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0578b.svg",
   "words": [
@@ -1857,7 +1857,7 @@
    "v-n3-6306"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1874,7 +1874,7 @@
   ],
   "hanViet": "HUỐNG",
   "strokes": 8,
-  "meaningVi": "Condition; Situation",
+  "meaningVi": "tình hình",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cc1.svg",
   "words": [
@@ -1883,7 +1883,7 @@
    "v-n3-0203"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1898,7 +1898,7 @@
   ],
   "hanViet": "CHÂM",
   "strokes": 10,
-  "meaningVi": "Needle; Pin; Staple; Stinger",
+  "meaningVi": "kim",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/091dd.svg",
   "words": [
@@ -1908,7 +1908,7 @@
    "v-n3-6513"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1923,7 +1923,7 @@
   ],
   "hanViet": "CHUYÊN",
   "strokes": 9,
-  "meaningVi": "Specialty; Exclusive; Mainly; Solely",
+  "meaningVi": "chuyên",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c02.svg",
   "words": [
@@ -1934,7 +1934,7 @@
    "v-n3-6084"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1950,14 +1950,14 @@
   ],
   "hanViet": "CỐC",
   "strokes": 7,
-  "meaningVi": "Valley",
+  "meaningVi": "thung lũng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08c37.svg",
   "words": [
    "v-n3-6177"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1970,7 +1970,7 @@
   "kun": [],
   "hanViet": "SỬ",
   "strokes": 5,
-  "meaningVi": "History; Chronicle",
+  "meaningVi": "lịch sử",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/053f2.svg",
   "words": [
@@ -1978,7 +1978,7 @@
    "v-n3-6694"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -1993,7 +1993,7 @@
   ],
   "hanViet": "GIAI",
   "strokes": 12,
-  "meaningVi": "Storey; Stair; Counter For Storeys Of A Building",
+  "meaningVi": "tầng, bậc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0968e.svg",
   "words": [
@@ -2003,7 +2003,7 @@
    "v-n3-0083"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2018,7 +2018,7 @@
   ],
   "hanViet": "QUẢN",
   "strokes": 14,
-  "meaningVi": "Pipe; Tube; Wind Instrument; Drunken Talk",
+  "meaningVi": "ống; quản lý",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07ba1.svg",
   "words": [
@@ -2028,7 +2028,7 @@
    "v-n3-6059"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2044,7 +2044,7 @@
   ],
   "hanViet": "BINH",
   "strokes": 7,
-  "meaningVi": "Soldier; Private; Troops; Army",
+  "meaningVi": "binh lính",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05175.svg",
   "words": [
@@ -2053,7 +2053,7 @@
    "v-n2-6233"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2069,7 +2069,7 @@
   ],
   "hanViet": "TIẾP",
   "strokes": 11,
-  "meaningVi": "Touch; Contact; Adjoin; Piece Together",
+  "meaningVi": "tiếp xúc, nối",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/063a5.svg",
   "words": [
@@ -2086,7 +2086,7 @@
    "v-n3-6922"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2104,7 +2104,7 @@
   ],
   "hanViet": "TẾ",
   "strokes": 11,
-  "meaningVi": "Dainty; Get Thin; Taper; Slender",
+  "meaningVi": "nhỏ, mảnh, chi tiết",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07d30.svg",
   "words": [
@@ -2116,7 +2116,7 @@
    "v-n1-7247"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2133,7 +2133,7 @@
   ],
   "hanViet": "HIỆU",
   "strokes": 8,
-  "meaningVi": "Merit; Efficacy; Efficiency; Benefit",
+  "meaningVi": "hiệu quả",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/052b9.svg",
   "words": [
@@ -2146,7 +2146,7 @@
    "v-n3-0129"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2163,7 +2163,7 @@
   ],
   "hanViet": "HOÀN",
   "strokes": 3,
-  "meaningVi": "Round; Full (month); Perfection; -ship",
+  "meaningVi": "tròn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e38.svg",
   "words": [
@@ -2175,7 +2175,7 @@
    "v-n3-5833"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2190,14 +2190,14 @@
   ],
   "hanViet": "LOAN",
   "strokes": 12,
-  "meaningVi": "Gulf; Bay; Inlet",
+  "meaningVi": "vịnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e7e.svg",
   "words": [
    "v-n3-5998"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2213,7 +2213,7 @@
   ],
   "hanViet": "LỤC",
   "strokes": 16,
-  "meaningVi": "Record",
+  "meaningVi": "ghi lại",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09332.svg",
   "words": [
@@ -2224,7 +2224,7 @@
    "v-n3-5629"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2241,7 +2241,7 @@
   ],
   "hanViet": "TỈNH",
   "strokes": 9,
-  "meaningVi": "Focus; Government Ministry; Conserve",
+  "meaningVi": "tỉnh (lược bớt); bộ (chính phủ)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07701.svg",
   "words": [
@@ -2252,7 +2252,7 @@
    "v-n3-0159"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2268,7 +2268,7 @@
   ],
   "hanViet": "CỰU",
   "strokes": 5,
-  "meaningVi": "Old Times; Old Things; Old Friend; Former",
+  "meaningVi": "cũ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/065e7.svg",
   "words": [
@@ -2277,7 +2277,7 @@
    "v-n3-5600"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2292,7 +2292,7 @@
   ],
   "hanViet": "KIỀU",
   "strokes": 16,
-  "meaningVi": "Bridge",
+  "meaningVi": "cây cầu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06a4b.svg",
   "words": [
@@ -2301,7 +2301,7 @@
    "v-n2-5936"
   ],
   "week": 7,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2316,7 +2316,7 @@
   ],
   "hanViet": "NGẠN",
   "strokes": 8,
-  "meaningVi": "Beach",
+  "meaningVi": "bờ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05cb8.svg",
   "words": [
@@ -2324,7 +2324,7 @@
    "v-n3-5571"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2339,7 +2339,7 @@
   ],
   "hanViet": "CHU",
   "strokes": 8,
-  "meaningVi": "Circumference; Circuit; Lap",
+  "meaningVi": "chu vi, vòng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05468.svg",
   "words": [
@@ -2349,7 +2349,7 @@
    "v-n3-5073"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2362,7 +2362,7 @@
   "kun": [],
   "hanViet": "TÀI",
   "strokes": 7,
-  "meaningVi": "Lumber; Log; Timber; Wood",
+  "meaningVi": "vật liệu, gỗ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06750.svg",
   "words": [
@@ -2375,7 +2375,7 @@
    "v-n3-0101"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2390,7 +2390,7 @@
   ],
   "hanViet": "HỘ",
   "strokes": 4,
-  "meaningVi": "Door; Counter For Houses; Door Radical (no. 63)",
+  "meaningVi": "cửa; hộ (nhà)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06238.svg",
   "words": [
@@ -2402,7 +2402,7 @@
    "v-n2-5989"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2415,14 +2415,14 @@
   "kun": [],
   "hanViet": "ƯƠNG",
   "strokes": 5,
-  "meaningVi": "Center; Middle",
+  "meaningVi": "trung tâm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0592e.svg",
   "words": [
    "v-n3-6226"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2435,7 +2435,7 @@
   "kun": [],
   "hanViet": "KHOÁN",
   "strokes": 8,
-  "meaningVi": "Ticket",
+  "meaningVi": "vé",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05238.svg",
   "words": [
@@ -2445,7 +2445,7 @@
    "v-n3-5702"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2461,7 +2461,7 @@
   ],
   "hanViet": "BIÊN",
   "strokes": 15,
-  "meaningVi": "Compilation; Knit; Plait; Braid",
+  "meaningVi": "biên soạn; đan",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07de8.svg",
   "words": [
@@ -2472,7 +2472,7 @@
    "v-n2-6242"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2489,7 +2489,7 @@
   ],
   "hanViet": "SƯU",
   "strokes": 10,
-  "meaningVi": "Search; Look For; Locate",
+  "meaningVi": "tìm kiếm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0635c.svg",
   "words": [
@@ -2498,7 +2498,7 @@
    "v-n3-6721"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2513,14 +2513,14 @@
   ],
   "hanViet": "TRÚC",
   "strokes": 6,
-  "meaningVi": "Bamboo",
+  "meaningVi": "tre",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07af9.svg",
   "words": [
    "v-n2-5823"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2536,7 +2536,7 @@
   ],
   "hanViet": "SIÊU",
   "strokes": 12,
-  "meaningVi": "Transcend; Super-; Ultra-",
+  "meaningVi": "siêu, vượt quá",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08d85.svg",
   "words": [
@@ -2546,7 +2546,7 @@
    "v-n3-5769"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2565,7 +2565,7 @@
   ],
   "hanViet": "TỊNH",
   "strokes": 8,
-  "meaningVi": "Row; And; Besides; As Well As",
+  "meaningVi": "xếp hàng; bình thường",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e26.svg",
   "words": [
@@ -2578,7 +2578,7 @@
    "v-n3-6752"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2593,7 +2593,7 @@
   ],
   "hanViet": "THẢI",
   "strokes": 11,
-  "meaningVi": "Pick; Take; Fetch; Take Up",
+  "meaningVi": "hái, tuyển chọn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/063a1.svg",
   "words": [
@@ -2607,7 +2607,7 @@
    "v-n3-6074"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2622,14 +2622,14 @@
   ],
   "hanViet": "SÂM",
   "strokes": 12,
-  "meaningVi": "Forest; Woods",
+  "meaningVi": "rừng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/068ee.svg",
   "words": [
    "v-n2-5669"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2647,7 +2647,7 @@
   ],
   "hanViet": "CẠNH",
   "strokes": 20,
-  "meaningVi": "Emulate; Compete With; Bid; Sell At Auction",
+  "meaningVi": "cạnh tranh, thi đấu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07af6.svg",
   "words": [
@@ -2656,7 +2656,7 @@
    "v-n3-5613"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2669,7 +2669,7 @@
   "kun": [],
   "hanViet": "GIỚI",
   "strokes": 4,
-  "meaningVi": "Jammed In; Shellfish; Mediate; Concern Oneself With",
+  "meaningVi": "giới thiệu, trung gian",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04ecb.svg",
   "words": [
@@ -2679,7 +2679,7 @@
    "v-n3-5906"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2694,7 +2694,7 @@
   ],
   "hanViet": "CĂN",
   "strokes": 10,
-  "meaningVi": "Root; Radical; Head (pimple)",
+  "meaningVi": "rễ, gốc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06839.svg",
   "words": [
@@ -2710,7 +2710,7 @@
    "v-n3-6504"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2723,14 +2723,14 @@
   "kun": [],
   "hanViet": "PHIẾN",
   "strokes": 11,
-  "meaningVi": "Marketing; Sell; Trade",
+  "meaningVi": "buôn bán",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ca9.svg",
   "words": [
    "v-n3-0117"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2744,7 +2744,7 @@
   "kun": [],
   "hanViet": "LỊCH",
   "strokes": 14,
-  "meaningVi": "Curriculum; Continuation; Passage Of Time",
+  "meaningVi": "lịch sử, trải qua",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06b74.svg",
   "words": [
@@ -2753,7 +2753,7 @@
    "v-n3-6026"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2772,7 +2772,7 @@
   ],
   "hanViet": "TƯƠNG",
   "strokes": 10,
-  "meaningVi": "Leader; Commander; General; Admiral",
+  "meaningVi": "tướng; sắp sửa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c06.svg",
   "words": [
@@ -2780,7 +2780,7 @@
    "v-n3-0068"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2795,7 +2795,7 @@
   ],
   "hanViet": "PHÚC",
   "strokes": 12,
-  "meaningVi": "Hanging Scroll; Width",
+  "meaningVi": "chiều rộng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e45.svg",
   "words": [
@@ -2803,7 +2803,7 @@
    "v-n3-6505"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2816,7 +2816,7 @@
   "kun": [],
   "hanViet": "BAN",
   "strokes": 10,
-  "meaningVi": "Carrier; Carry; All; General",
+  "meaningVi": "chung, thông thường",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0822c.svg",
   "words": [
@@ -2824,7 +2824,7 @@
    "v-n3-5321"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2837,7 +2837,7 @@
   "kun": [],
   "hanViet": "GIẢNG",
   "strokes": 17,
-  "meaningVi": "Lecture; Club; Association",
+  "meaningVi": "giảng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08b1b.svg",
   "words": [
@@ -2849,7 +2849,7 @@
    "v-n3-5725"
   ],
   "week": 8,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2864,7 +2864,7 @@
   ],
   "hanViet": "LÂM",
   "strokes": 8,
-  "meaningVi": "Grove; Forest",
+  "meaningVi": "rừng thưa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06797.svg",
   "words": [
@@ -2873,7 +2873,7 @@
    "v-n2-5669"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2890,7 +2890,7 @@
   ],
   "hanViet": "TRANG",
   "strokes": 12,
-  "meaningVi": "Attire; Dress; Pretend; Disguise",
+  "meaningVi": "trang phục, trang bị",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/088c5.svg",
   "words": [
@@ -2905,7 +2905,7 @@
    "v-n3-6618"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2920,7 +2920,7 @@
   ],
   "hanViet": "CHƯ",
   "strokes": 15,
-  "meaningVi": "Various; Many; Several; Together",
+  "meaningVi": "chư, nhiều",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08af8.svg",
   "words": [
@@ -2928,7 +2928,7 @@
    "v-n2-5609"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2941,7 +2941,7 @@
   "kun": [],
   "hanViet": "KỊCH",
   "strokes": 15,
-  "meaningVi": "Drama; Play",
+  "meaningVi": "kịch",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05287.svg",
   "words": [
@@ -2953,7 +2953,7 @@
    "v-n3-6522"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2968,7 +2968,7 @@
   ],
   "hanViet": "HÀ",
   "strokes": 8,
-  "meaningVi": "River",
+  "meaningVi": "sông",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cb3.svg",
   "words": [
@@ -2977,7 +2977,7 @@
    "v-n3-5530"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -2990,7 +2990,7 @@
   "kun": [],
   "hanViet": "HÀNG",
   "strokes": 10,
-  "meaningVi": "Navigate; Sail; Cruise; Fly",
+  "meaningVi": "hàng hải, bay",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0822a.svg",
   "words": [
@@ -2998,7 +2998,7 @@
    "v-n3-6064"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3013,7 +3013,7 @@
   ],
   "hanViet": "THIẾT",
   "strokes": 13,
-  "meaningVi": "Iron",
+  "meaningVi": "sắt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09244.svg",
   "words": [
@@ -3027,7 +3027,7 @@
    "v-n3-6302"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3045,7 +3045,7 @@
   ],
   "hanViet": "NHI",
   "strokes": 7,
-  "meaningVi": "Newborn Babe; Child; Young Of Animals",
+  "meaningVi": "nhi đồng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05150.svg",
   "words": [
@@ -3056,7 +3056,7 @@
    "v-n3-5054"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3069,7 +3069,7 @@
   "kun": [],
   "hanViet": "CẤM",
   "strokes": 13,
-  "meaningVi": "Prohibition; Ban; Forbid",
+  "meaningVi": "cấm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07981.svg",
   "words": [
@@ -3079,7 +3079,7 @@
    "v-n3-0236"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3096,7 +3096,7 @@
   ],
   "hanViet": "ẤN",
   "strokes": 6,
-  "meaningVi": "Stamp; Seal; Mark; Imprint",
+  "meaningVi": "dấu, ấn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05370.svg",
   "words": [
@@ -3109,7 +3109,7 @@
    "v-n3-0172"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3127,7 +3127,7 @@
   ],
   "hanViet": "NGHỊCH",
   "strokes": 9,
-  "meaningVi": "Inverted; Reverse; Opposite; Wicked",
+  "meaningVi": "ngược",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09006.svg",
   "words": [
@@ -3139,7 +3139,7 @@
    "v-n3-5805"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3155,7 +3155,7 @@
   ],
   "hanViet": "HOÁN",
   "strokes": 12,
-  "meaningVi": "Interchange; Period; Change; Convert",
+  "meaningVi": "hoán đổi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/063db.svg",
   "words": [
@@ -3168,7 +3168,7 @@
    "v-n3-0134"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3184,7 +3184,7 @@
   ],
   "hanViet": "CỬU",
   "strokes": 3,
-  "meaningVi": "Long Time; Old Story",
+  "meaningVi": "lâu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e45.svg",
   "words": [
@@ -3192,7 +3192,7 @@
    "v-n3-5371"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3207,7 +3207,7 @@
   ],
   "hanViet": "ĐOẢN",
   "strokes": 12,
-  "meaningVi": "Short; Brevity; Fault; Defect",
+  "meaningVi": "ngắn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/077ed.svg",
   "words": [
@@ -3223,7 +3223,7 @@
    "v-n2-6635"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3239,7 +3239,7 @@
   ],
   "hanViet": "DU",
   "strokes": 8,
-  "meaningVi": "Oil; Fat",
+  "meaningVi": "dầu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cb9.svg",
   "words": [
@@ -3251,7 +3251,7 @@
    "v-n3-0154"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3268,7 +3268,7 @@
   ],
   "hanViet": "BẠO",
   "strokes": 15,
-  "meaningVi": "Outburst; Rave; Fret; Force",
+  "meaningVi": "bạo lực",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/066b4.svg",
   "words": [
@@ -3280,7 +3280,7 @@
    "v-n2-6430"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3295,7 +3295,7 @@
   ],
   "hanViet": "LUÂN",
   "strokes": 15,
-  "meaningVi": "Wheel; Ring; Circle; Link",
+  "meaningVi": "bánh xe, vòng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08f2a.svg",
   "words": [
@@ -3305,7 +3305,7 @@
    "v-n3-5985"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3321,7 +3321,7 @@
   ],
   "hanViet": "CHIẾM",
   "strokes": 5,
-  "meaningVi": "Fortune-telling; Divining; Forecasting; Occupy",
+  "meaningVi": "bói; chiếm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05360.svg",
   "words": [
@@ -3331,7 +3331,7 @@
    "v-n3-5066"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3347,7 +3347,7 @@
   ],
   "hanViet": "THỰC",
   "strokes": 12,
-  "meaningVi": "Plant",
+  "meaningVi": "trồng cây",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0690d.svg",
   "words": [
@@ -3358,7 +3358,7 @@
    "v-n3-5130"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3377,7 +3377,7 @@
   ],
   "hanViet": "THANH",
   "strokes": 11,
-  "meaningVi": "Pure; Purify; Cleanse; Exorcise",
+  "meaningVi": "trong sạch",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e05.svg",
   "words": [
@@ -3392,7 +3392,7 @@
    "v-n3-5214"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3405,14 +3405,14 @@
   "kun": [],
   "hanViet": "BỘI",
   "strokes": 10,
-  "meaningVi": "Double; Twice; Times; Fold",
+  "meaningVi": "gấp bội",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0500d.svg",
   "words": [
    "v-n1-5442"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3427,7 +3427,7 @@
   ],
   "hanViet": "QUÂN",
   "strokes": 7,
-  "meaningVi": "Level; Average",
+  "meaningVi": "đều, bình quân",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05747.svg",
   "words": [
@@ -3435,7 +3435,7 @@
    "v-n3-6607"
   ],
   "week": 9,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3448,12 +3448,12 @@
   "kun": [],
   "hanViet": "ỨC",
   "strokes": 15,
-  "meaningVi": "Hundred Million; 10**8",
+  "meaningVi": "trăm triệu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05104.svg",
   "words": [],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3473,7 +3473,7 @@
   ],
   "hanViet": "ÁP",
   "strokes": 5,
-  "meaningVi": "Pressure; Push; Overwhelm; Oppress",
+  "meaningVi": "áp lực",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05727.svg",
   "words": [
@@ -3486,7 +3486,7 @@
    "v-n2-5384"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3504,7 +3504,7 @@
   ],
   "hanViet": "NGHỆ",
   "strokes": 7,
-  "meaningVi": "Technique; Art; Craft; Performance",
+  "meaningVi": "nghệ thuật",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/082b8.svg",
   "words": [
@@ -3518,7 +3518,7 @@
    "v-n3-5688"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3531,7 +3531,7 @@
   "kun": [],
   "hanViet": "THỰ",
   "strokes": 13,
-  "meaningVi": "Signature; Govt Office; Police Station",
+  "meaningVi": "ký tên; sở (cảnh sát)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07f72.svg",
   "words": [
@@ -3541,7 +3541,7 @@
    "v-n3-5138"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3559,7 +3559,7 @@
   ],
   "hanViet": "THÂN",
   "strokes": 7,
-  "meaningVi": "Expand; Stretch; Extend; Lengthen",
+  "meaningVi": "kéo dài, vươn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04f38.svg",
   "words": [
@@ -3567,7 +3567,7 @@
    "v-n3-6445"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3583,7 +3583,7 @@
   ],
   "hanViet": "ĐÌNH",
   "strokes": 11,
-  "meaningVi": "Halt; Stopping",
+  "meaningVi": "dừng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0505c.svg",
   "words": [
@@ -3595,7 +3595,7 @@
    "v-n3-6288"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3610,7 +3610,7 @@
   ],
   "hanViet": "BẠO",
   "strokes": 19,
-  "meaningVi": "Bomb; Burst Open; Pop; Split",
+  "meaningVi": "nổ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07206.svg",
   "words": [
@@ -3620,7 +3620,7 @@
    "v-n3-6472"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3636,7 +3636,7 @@
   ],
   "hanViet": "LỤC",
   "strokes": 11,
-  "meaningVi": "Land; Six",
+  "meaningVi": "đất liền",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09678.svg",
   "words": [
@@ -3647,7 +3647,7 @@
    "v-n3-6149"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3663,14 +3663,14 @@
   ],
   "hanViet": "NGỌC",
   "strokes": 5,
-  "meaningVi": "Jewel; Ball",
+  "meaningVi": "ngọc; viên tròn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07389.svg",
   "words": [
    "v-n3-6183"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3685,7 +3685,7 @@
   ],
   "hanViet": "BA",
   "strokes": 8,
-  "meaningVi": "Waves; Billows; Poland",
+  "meaningVi": "sóng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06ce2.svg",
   "words": [
@@ -3695,7 +3695,7 @@
    "v-n3-6391"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3711,7 +3711,7 @@
   ],
   "hanViet": "ĐỚI",
   "strokes": 10,
-  "meaningVi": "Sash; Belt; Obi; Zone",
+  "meaningVi": "đai; vùng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e2f.svg",
   "words": [
@@ -3728,7 +3728,7 @@
    "v-n3-6422"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3746,7 +3746,7 @@
   ],
   "hanViet": "DIÊN",
   "strokes": 8,
-  "meaningVi": "Prolong; Stretching",
+  "meaningVi": "kéo dài, hoãn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05ef6.svg",
   "words": [
@@ -3757,7 +3757,7 @@
    "v-n3-6446"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3774,7 +3774,7 @@
   ],
   "hanViet": "VŨ",
   "strokes": 6,
-  "meaningVi": "Feathers; Counter For Birds, Rabbits",
+  "meaningVi": "lông vũ; con (đếm chim)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07fbd.svg",
   "words": [
@@ -3782,7 +3782,7 @@
    "v-n3-6504"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3800,7 +3800,7 @@
   ],
   "hanViet": "CỐ",
   "strokes": 8,
-  "meaningVi": "Harden; Set; Clot; Curdle",
+  "meaningVi": "cứng, cố định",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/056fa.svg",
   "words": [
@@ -3811,7 +3811,7 @@
    "v-n2-5251"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3826,7 +3826,7 @@
   ],
   "hanViet": "TẮC",
   "strokes": 9,
-  "meaningVi": "Rule; Follow; Based On; Model After",
+  "meaningVi": "quy tắc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05247.svg",
   "words": [
@@ -3835,7 +3835,7 @@
    "v-n2-6252"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3854,7 +3854,7 @@
   ],
   "hanViet": "LOẠN",
   "strokes": 7,
-  "meaningVi": "Riot; War; Disorder; Disturb",
+  "meaningVi": "loạn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e71.svg",
   "words": [
@@ -3866,7 +3866,7 @@
    "v-n3-5791"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3882,7 +3882,7 @@
   ],
   "hanViet": "PHỔ",
   "strokes": 12,
-  "meaningVi": "Universal; Wide(ly); Generally; Prussia",
+  "meaningVi": "phổ biến",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0666e.svg",
   "words": [
@@ -3891,7 +3891,7 @@
    "v-n3-0082"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3906,7 +3906,7 @@
   ],
   "hanViet": "TRẮC",
   "strokes": 12,
-  "meaningVi": "Fathom; Plan; Scheme; Measure",
+  "meaningVi": "đo lường",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e2c.svg",
   "words": [
@@ -3918,7 +3918,7 @@
    "v-n3-6467"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3935,7 +3935,7 @@
   ],
   "hanViet": "PHONG",
   "strokes": 13,
-  "meaningVi": "Bountiful; Excellent; Rich",
+  "meaningVi": "phong phú",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08c4a.svg",
   "words": [
@@ -3944,7 +3944,7 @@
    "v-n3-6619"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3960,7 +3960,7 @@
   ],
   "hanViet": "HẬU",
   "strokes": 9,
-  "meaningVi": "Thick; Heavy; Rich; Kind",
+  "meaningVi": "dày",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0539a.svg",
   "words": [
@@ -3968,7 +3968,7 @@
    "v-n2-5048"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -3984,7 +3984,7 @@
   ],
   "hanViet": "LINH",
   "strokes": 17,
-  "meaningVi": "Age",
+  "meaningVi": "tuổi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09f62.svg",
   "words": [
@@ -3992,7 +3992,7 @@
    "v-n3-6427"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4009,7 +4009,7 @@
   ],
   "hanViet": "VI",
   "strokes": 7,
-  "meaningVi": "Surround; Besiege; Store; Paling",
+  "meaningVi": "bao quanh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/056f2.svg",
   "words": [
@@ -4019,7 +4019,7 @@
    "v-n3-6602"
   ],
   "week": 10,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4038,14 +4038,14 @@
   ],
   "hanViet": "TỐT",
   "strokes": 8,
-  "meaningVi": "Graduate; Soldier; Private; Die",
+  "meaningVi": "tốt nghiệp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05352.svg",
   "words": [
    "v-n2-5789"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4063,7 +4063,7 @@
   ],
   "hanViet": "LƯỢC",
   "strokes": 11,
-  "meaningVi": "Abbreviation; Omission; Outline; Shorten",
+  "meaningVi": "lược bỏ, tóm tắt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07565.svg",
   "words": [
@@ -4075,7 +4075,7 @@
    "v-n3-5125"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4092,7 +4092,7 @@
   ],
   "hanViet": "THỪA",
   "strokes": 8,
-  "meaningVi": "Acquiesce; Hear; Listen To; Be Informed",
+  "meaningVi": "thừa nhận, nghe",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0627f.svg",
   "words": [
@@ -4102,7 +4102,7 @@
    "v-n2-5108"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4115,7 +4115,7 @@
   "kun": [],
   "hanViet": "THUẬN",
   "strokes": 12,
-  "meaningVi": "Obey; Order; Turn; Right",
+  "meaningVi": "thứ tự",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09806.svg",
   "words": [
@@ -4129,7 +4129,7 @@
    "v-n3-5100"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4144,7 +4144,7 @@
   ],
   "hanViet": "NHAM",
   "strokes": 8,
-  "meaningVi": "Boulder; Rock; Cliff",
+  "meaningVi": "đá",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05ca9.svg",
   "words": [
@@ -4153,7 +4153,7 @@
    "v-n3-5338"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4169,7 +4169,7 @@
   ],
   "hanViet": "LUYỆN",
   "strokes": 14,
-  "meaningVi": "Practice; Gloss; Train; Drill",
+  "meaningVi": "luyện tập",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07df4.svg",
   "words": [
@@ -4178,7 +4178,7 @@
    "v-n3-5679"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4197,7 +4197,7 @@
   ],
   "hanViet": "KHINH",
   "strokes": 12,
-  "meaningVi": "Lightly; Trifling; Unimportant",
+  "meaningVi": "nhẹ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08efd.svg",
   "words": [
@@ -4209,7 +4209,7 @@
    "v-n1-6491"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4222,7 +4222,7 @@
   "kun": [],
   "hanViet": "LIỄU",
   "strokes": 2,
-  "meaningVi": "Complete; Finish",
+  "meaningVi": "hoàn tất",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e86.svg",
   "words": [
@@ -4232,7 +4232,7 @@
    "v-n3-5557"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4248,7 +4248,7 @@
   ],
   "hanViet": "SẢNH",
   "strokes": 5,
-  "meaningVi": "Government Office",
+  "meaningVi": "sảnh, cơ quan",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e81.svg",
   "words": [
@@ -4257,7 +4257,7 @@
    "v-n2-5400"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4273,7 +4273,7 @@
   ],
   "hanViet": "THÀNH",
   "strokes": 9,
-  "meaningVi": "Castle",
+  "meaningVi": "thành, lâu đài",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/057ce.svg",
   "words": [
@@ -4281,7 +4281,7 @@
    "v-n3-5146"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4296,14 +4296,14 @@
   ],
   "hanViet": "HOẠN",
   "strokes": 11,
-  "meaningVi": "Afflicted; Disease; Suffer From; Be Ill",
+  "meaningVi": "mắc bệnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/060a3.svg",
   "words": [
    "v-n3-5548"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4316,7 +4316,7 @@
   "kun": [],
   "hanViet": "TẦNG",
   "strokes": 14,
-  "meaningVi": "Stratum; Social Class; Layer; Story",
+  "meaningVi": "tầng lớp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c64.svg",
   "words": [
@@ -4326,7 +4326,7 @@
    "v-n3-5318"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4339,7 +4339,7 @@
   "kun": [],
   "hanViet": "BẢN",
   "strokes": 8,
-  "meaningVi": "Printing Block; Printing Plate; Edition; Impression",
+  "meaningVi": "bản in",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07248.svg",
   "words": [
@@ -4350,7 +4350,7 @@
    "v-n3-6766"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4363,7 +4363,7 @@
   "kun": [],
   "hanViet": "LỆNH",
   "strokes": 5,
-  "meaningVi": "Orders; Ancient Laws; Command; Decree",
+  "meaningVi": "lệnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04ee4.svg",
   "words": [
@@ -4371,7 +4371,7 @@
    "v-n3-5870"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4387,7 +4387,7 @@
   ],
   "hanViet": "GIÁC",
   "strokes": 7,
-  "meaningVi": "Angle; Corner; Square; Horn",
+  "meaningVi": "góc; sừng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/089d2.svg",
   "words": [
@@ -4402,7 +4402,7 @@
    "v-n3-5022"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4417,7 +4417,7 @@
   ],
   "hanViet": "MỘ",
   "strokes": 12,
-  "meaningVi": "Recruit; Campaign; Gather (contributions); Enlist",
+  "meaningVi": "tuyển mộ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/052df.svg",
   "words": [
@@ -4428,7 +4428,7 @@
    "v-n2-6264"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4443,7 +4443,7 @@
   ],
   "hanViet": "LÝ",
   "strokes": 13,
-  "meaningVi": "Back; Amidst; In; Reverse",
+  "meaningVi": "mặt sau",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/088cf.svg",
   "words": [
@@ -4453,7 +4453,7 @@
    "v-n3-5364"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4469,7 +4469,7 @@
   ],
   "hanViet": "PHẬT",
   "strokes": 4,
-  "meaningVi": "Buddha; The Dead; France",
+  "meaningVi": "Phật; nước Pháp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04ecf.svg",
   "words": [
@@ -4477,7 +4477,7 @@
    "v-n3-6632"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4490,7 +4490,7 @@
   "kun": [],
   "hanViet": "TÍCH",
   "strokes": 17,
-  "meaningVi": "Exploits; Achievements; Unreeling Cocoons",
+  "meaningVi": "thành tích",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07e3e.svg",
   "words": [
@@ -4501,7 +4501,7 @@
    "v-n3-5221"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4516,7 +4516,7 @@
   ],
   "hanViet": "TRÚC",
   "strokes": 16,
-  "meaningVi": "Fabricate; Build; Construct",
+  "meaningVi": "xây dựng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07bc9.svg",
   "words": [
@@ -4525,7 +4525,7 @@
    "v-n3-6043"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4540,7 +4540,7 @@
   ],
   "hanViet": "HÓA",
   "strokes": 11,
-  "meaningVi": "Freight; Goods; Property",
+  "meaningVi": "hàng hóa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ca8.svg",
   "words": [
@@ -4553,7 +4553,7 @@
    "v-n3-6317"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4571,7 +4571,7 @@
   ],
   "hanViet": "HỖN",
   "strokes": 11,
-  "meaningVi": "Mix; Blend; Confuse",
+  "meaningVi": "trộn lẫn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06df7.svg",
   "words": [
@@ -4586,7 +4586,7 @@
    "v-n3-6660"
   ],
   "week": 11,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4601,7 +4601,7 @@
   ],
   "hanViet": "THĂNG",
   "strokes": 8,
-  "meaningVi": "Rise Up",
+  "meaningVi": "lên cao",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06607.svg",
   "words": [
@@ -4610,7 +4610,7 @@
    "v-n3-6449"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4625,7 +4625,7 @@
   ],
   "hanViet": "TRÌ",
   "strokes": 6,
-  "meaningVi": "Pond; Cistern; Pool; Reservoir",
+  "meaningVi": "ao",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06c60.svg",
   "words": [
@@ -4633,7 +4633,7 @@
    "v-n2-5950"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4648,7 +4648,7 @@
   ],
   "hanViet": "HUYẾT",
   "strokes": 6,
-  "meaningVi": "Blood",
+  "meaningVi": "máu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08840.svg",
   "words": [
@@ -4660,7 +4660,7 @@
    "v-n3-6059"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4678,7 +4678,7 @@
   ],
   "hanViet": "ÔN",
   "strokes": 12,
-  "meaningVi": "Warm",
+  "meaningVi": "ấm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e29.svg",
   "words": [
@@ -4698,7 +4698,7 @@
    "v-n3-0222"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4711,7 +4711,7 @@
   "kun": [],
   "hanViet": "QUÝ",
   "strokes": 8,
-  "meaningVi": "Seasons",
+  "meaningVi": "mùa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05b63.svg",
   "words": [
@@ -4720,7 +4720,7 @@
    "v-n3-0224"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4737,7 +4737,7 @@
   ],
   "hanViet": "TINH",
   "strokes": 9,
-  "meaningVi": "Star; Spot; Dot; Mark",
+  "meaningVi": "ngôi sao",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0661f.svg",
   "words": [
@@ -4747,7 +4747,7 @@
    "v-n3-5374"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4762,7 +4762,7 @@
   ],
   "hanViet": "VĨNH",
   "strokes": 5,
-  "meaningVi": "Eternity; Long; Lengthy",
+  "meaningVi": "vĩnh cửu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06c38.svg",
   "words": [
@@ -4770,7 +4770,7 @@
    "v-n3-5371"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4787,7 +4787,7 @@
   ],
   "hanViet": "TRỨ",
   "strokes": 11,
-  "meaningVi": "Renowned; Publish; Write; Remarkable",
+  "meaningVi": "trứ danh; tác (viết sách)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08457.svg",
   "words": [
@@ -4799,7 +4799,7 @@
    "v-n3-6238"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4812,12 +4812,12 @@
   "kun": [],
   "hanViet": "CHÍ",
   "strokes": 14,
-  "meaningVi": "Document; Records",
+  "meaningVi": "tạp chí, ghi chép",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08a8c.svg",
   "words": [],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4833,7 +4833,7 @@
   ],
   "hanViet": "KHỐ",
   "strokes": 10,
-  "meaningVi": "Warehouse; Storehouse",
+  "meaningVi": "kho",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05eab.svg",
   "words": [
@@ -4843,7 +4843,7 @@
    "v-n3-5633"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4856,7 +4856,7 @@
   "kun": [],
   "hanViet": "SAN",
   "strokes": 5,
-  "meaningVi": "Publish; Carve; Engrave",
+  "meaningVi": "ấn hành",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0520a.svg",
   "words": [
@@ -4867,7 +4867,7 @@
    "v-n3-6040"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4880,7 +4880,7 @@
   "kun": [],
   "hanViet": "TƯỢNG",
   "strokes": 14,
-  "meaningVi": "Statue; Picture; Image; Figure",
+  "meaningVi": "tượng, hình ảnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/050cf.svg",
   "words": [
@@ -4891,7 +4891,7 @@
    "v-n3-0174"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4909,7 +4909,7 @@
   ],
   "hanViet": "HƯƠNG",
   "strokes": 9,
-  "meaningVi": "Incense; Smell; Perfume",
+  "meaningVi": "hương thơm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09999.svg",
   "words": [
@@ -4918,7 +4918,7 @@
    "v-n3-5461"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4933,12 +4933,12 @@
   ],
   "hanViet": "PHẢN",
   "strokes": 7,
-  "meaningVi": "Slope; Incline; Hill",
+  "meaningVi": "con dốc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05742.svg",
   "words": [],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4953,7 +4953,7 @@
   ],
   "hanViet": "ĐỂ",
   "strokes": 8,
-  "meaningVi": "Bottom; Sole; Depth; Bottom Price",
+  "meaningVi": "đáy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e95.svg",
   "words": [
@@ -4963,7 +4963,7 @@
    "v-n3-6301"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -4978,7 +4978,7 @@
   ],
   "hanViet": "BỐ",
   "strokes": 5,
-  "meaningVi": "Linen; Cloth; Spread; Distribute",
+  "meaningVi": "vải",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e03.svg",
   "words": [
@@ -4991,7 +4991,7 @@
    "v-n3-6416"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5006,14 +5006,14 @@
   ],
   "hanViet": "TỰ",
   "strokes": 6,
-  "meaningVi": "Buddhist Temple",
+  "meaningVi": "chùa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05bfa.svg",
   "words": [
    "v-n2-5523"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5026,14 +5026,14 @@
   "kun": [],
   "hanViet": "VŨ",
   "strokes": 6,
-  "meaningVi": "Eaves; Roof; House; Heaven",
+  "meaningVi": "vũ trụ; mái nhà",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05b87.svg",
   "words": [
    "v-n3-5350"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5046,14 +5046,14 @@
   "kun": [],
   "hanViet": "CỰ",
   "strokes": 5,
-  "meaningVi": "Gigantic; Big; Large; Great",
+  "meaningVi": "khổng lồ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05de8.svg",
   "words": [
    "v-n3-5624"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5069,7 +5069,7 @@
   ],
   "hanViet": "CHẤN",
   "strokes": 15,
-  "meaningVi": "Quake; Shake; Tremble; Quiver",
+  "meaningVi": "rung động, động đất",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09707.svg",
   "words": [
@@ -5078,7 +5078,7 @@
    "v-n3-0225"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5094,14 +5094,14 @@
   ],
   "hanViet": "HY",
   "strokes": 7,
-  "meaningVi": "Hope; Beg; Request; Pray",
+  "meaningVi": "hy vọng; hiếm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e0c.svg",
   "words": [
    "v-n3-5590"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5118,7 +5118,7 @@
   ],
   "hanViet": "XÚC",
   "strokes": 13,
-  "meaningVi": "Contact; Touch; Feel; Hit",
+  "meaningVi": "chạm, xúc giác",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/089e6.svg",
   "words": [
@@ -5127,7 +5127,7 @@
    "v-n3-6599"
   ],
   "week": 12,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5143,7 +5143,7 @@
   ],
   "hanViet": "Y",
   "strokes": 8,
-  "meaningVi": "Reliant; Depend On; Consequently; Therefore",
+  "meaningVi": "dựa vào",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04f9d.svg",
   "words": [
@@ -5152,7 +5152,7 @@
    "v-n3-6008"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5165,7 +5165,7 @@
   "kun": [],
   "hanViet": "TỊCH",
   "strokes": 20,
-  "meaningVi": "Enroll; Domiciliary Register; Membership",
+  "meaningVi": "hộ tịch, quốc tịch",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07c4d.svg",
   "words": [
@@ -5174,7 +5174,7 @@
    "v-n3-5760"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5188,14 +5188,14 @@
   "kun": [],
   "hanViet": "MAI",
   "strokes": 8,
-  "meaningVi": "Sheet Of...; Counter For Flat Thin Objects Or Sheets",
+  "meaningVi": "tờ (đếm vật mỏng)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0679a.svg",
   "words": [
    "v-n2-6276"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5208,7 +5208,7 @@
   "kun": [],
   "hanViet": "PHỨC",
   "strokes": 14,
-  "meaningVi": "Duplicate; Double; Compound; Multiple",
+  "meaningVi": "phức, nhiều lớp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08907.svg",
   "words": [
@@ -5218,7 +5218,7 @@
    "v-n2-6180"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5231,7 +5231,7 @@
   "kun": [],
   "hanViet": "BƯU",
   "strokes": 11,
-  "meaningVi": "Mail; Stagecoach Stop",
+  "meaningVi": "bưu điện",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/090f5.svg",
   "words": [
@@ -5239,7 +5239,7 @@
    "v-n3-5922"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5254,7 +5254,7 @@
   ],
   "hanViet": "TRỌNG",
   "strokes": 6,
-  "meaningVi": "Go-between; Relationship",
+  "meaningVi": "quan hệ, trung gian",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04ef2.svg",
   "words": [
@@ -5265,7 +5265,7 @@
    "v-n3-6377"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5280,7 +5280,7 @@
   ],
   "hanViet": "TRÁT",
   "strokes": 5,
-  "meaningVi": "Tag; Paper Money; Counter For Bonds; Placard",
+  "meaningVi": "thẻ; tiền giấy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0672d.svg",
   "words": [
@@ -5289,7 +5289,7 @@
    "v-n3-5822"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5305,7 +5305,7 @@
   ],
   "hanViet": "BẢN",
   "strokes": 8,
-  "meaningVi": "Plank; Board; Plate; Stage",
+  "meaningVi": "tấm ván",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0677f.svg",
   "words": [
@@ -5314,7 +5314,7 @@
    "v-n3-5761"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5329,7 +5329,7 @@
   ],
   "hanViet": "CỐT",
   "strokes": 10,
-  "meaningVi": "Skeleton; Bone; Remains; Frame",
+  "meaningVi": "xương",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09aa8.svg",
   "words": [
@@ -5339,7 +5339,7 @@
    "v-n3-6633"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5357,7 +5357,7 @@
   ],
   "hanViet": "KHUYNH",
   "strokes": 13,
-  "meaningVi": "Lean; Incline; Tilt; Trend",
+  "meaningVi": "nghiêng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/050be.svg",
   "words": [
@@ -5368,7 +5368,7 @@
    "v-n3-5683"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5386,7 +5386,7 @@
   ],
   "hanViet": "QUYỂN",
   "strokes": 9,
-  "meaningVi": "Scroll; Volume; Book; Part",
+  "meaningVi": "cuộn; tập (sách)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05dfb.svg",
   "words": [
@@ -5396,7 +5396,7 @@
    "v-n3-6647"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5413,7 +5413,7 @@
   ],
   "hanViet": "NHIÊN",
   "strokes": 16,
-  "meaningVi": "Burn; Blaze; Glow",
+  "meaningVi": "cháy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/071c3.svg",
   "words": [
@@ -5423,7 +5423,7 @@
    "v-n3-5900"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5438,7 +5438,7 @@
   ],
   "hanViet": "TÍCH",
   "strokes": 13,
-  "meaningVi": "Tracks; Mark; Print; Impression",
+  "meaningVi": "dấu vết",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08de1.svg",
   "words": [
@@ -5449,7 +5449,7 @@
    "v-n3-5268"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5465,7 +5465,7 @@
   ],
   "hanViet": "BAO",
   "strokes": 5,
-  "meaningVi": "Wrap; Pack Up; Cover; Conceal",
+  "meaningVi": "bao bọc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05305.svg",
   "words": [
@@ -5476,7 +5476,7 @@
    "v-n3-6618"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5489,14 +5489,14 @@
   "kun": [],
   "hanViet": "TRÚ",
   "strokes": 15,
-  "meaningVi": "Stop-over; Reside In; Resident",
+  "meaningVi": "đóng (quân), đỗ (xe)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/099d0.svg",
   "words": [
    "v-n3-6230"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5514,7 +5514,7 @@
   ],
   "hanViet": "NHƯỢC",
   "strokes": 10,
-  "meaningVi": "Weak; Frail",
+  "meaningVi": "yếu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05f31.svg",
   "words": [
@@ -5527,7 +5527,7 @@
    "v-n3-6793"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5540,12 +5540,12 @@
   "kun": [],
   "hanViet": "THIỆU",
   "strokes": 11,
-  "meaningVi": "Introduce; Inherit; Help",
+  "meaningVi": "giới thiệu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07d39.svg",
   "words": [],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5560,7 +5560,7 @@
   ],
   "hanViet": "CỐ",
   "strokes": 12,
-  "meaningVi": "Employ; Hire",
+  "meaningVi": "thuê mướn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/096c7.svg",
   "words": [
@@ -5568,7 +5568,7 @@
    "v-n3-5908"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5585,7 +5585,7 @@
   ],
   "hanViet": "THẾ",
   "strokes": 12,
-  "meaningVi": "Exchange; Spare; Substitute; Per-",
+  "meaningVi": "thay thế",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/066ff.svg",
   "words": [
@@ -5600,7 +5600,7 @@
    "v-n3-0189"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5616,7 +5616,7 @@
   ],
   "hanViet": "DỰ",
   "strokes": 13,
-  "meaningVi": "Deposit; Custody; Leave With; Entrust To",
+  "meaningVi": "gửi, giữ hộ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09810.svg",
   "words": [
@@ -5625,7 +5625,7 @@
    "v-n3-5254"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5642,7 +5642,7 @@
   ],
   "hanViet": "THIÊU",
   "strokes": 12,
-  "meaningVi": "Bake; Burning",
+  "meaningVi": "nướng, đốt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0713c.svg",
   "words": [
@@ -5651,7 +5651,7 @@
    "v-n1-7224"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5668,7 +5668,7 @@
   ],
   "hanViet": "GIẢN",
   "strokes": 18,
-  "meaningVi": "Simplicity; Brevity",
+  "meaningVi": "đơn giản",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07c21.svg",
   "words": [
@@ -5677,7 +5677,7 @@
    "v-n1-5737"
   ],
   "week": 13,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5690,14 +5690,14 @@
   "kun": [],
   "hanViet": "CHƯƠNG",
   "strokes": 11,
-  "meaningVi": "Badge; Chapter; Composition; Poem",
+  "meaningVi": "chương",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07ae0.svg",
   "words": [
    "v-n3-5103"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5712,14 +5712,14 @@
   ],
   "hanViet": "TẠNG",
   "strokes": 19,
-  "meaningVi": "Entrails; Viscera; Bowels",
+  "meaningVi": "nội tạng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/081d3.svg",
   "words": [
    "v-n3-5159"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5734,7 +5734,7 @@
   "kun": [],
   "hanViet": "LUẬT",
   "strokes": 9,
-  "meaningVi": "Rhythm; Law; Regulation; Gauge",
+  "meaningVi": "luật",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05f8b.svg",
   "words": [
@@ -5742,7 +5742,7 @@
    "v-n2-5334"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5758,7 +5758,7 @@
   ],
   "hanViet": "TẶNG",
   "strokes": 18,
-  "meaningVi": "Presents; Send; Give To; Award To",
+  "meaningVi": "tặng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08d08.svg",
   "words": [
@@ -5766,7 +5766,7 @@
    "v-n3-5402"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5783,7 +5783,7 @@
   ],
   "hanViet": "CHIẾU",
   "strokes": 13,
-  "meaningVi": "Illuminate; Shine; Compare; Bashful",
+  "meaningVi": "chiếu sáng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07167.svg",
   "words": [
@@ -5796,7 +5796,7 @@
    "v-n3-6693"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5814,7 +5814,7 @@
   ],
   "hanViet": "BẠC",
   "strokes": 16,
-  "meaningVi": "Dilute; Thin; Weak (tea); Pampas Grass",
+  "meaningVi": "mỏng, nhạt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08584.svg",
   "words": [
@@ -5823,7 +5823,7 @@
    "v-n2-5112"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5841,7 +5841,7 @@
   ],
   "hanViet": "QUẦN",
   "strokes": 13,
-  "meaningVi": "Flock; Group; Crowd; Herd",
+  "meaningVi": "bầy, nhóm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07fa4.svg",
   "words": [
@@ -5852,7 +5852,7 @@
    "v-n3-6052"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5865,14 +5865,14 @@
   "kun": [],
   "hanViet": "MIỂU",
   "strokes": 9,
-  "meaningVi": "Second (1/60 Minute)",
+  "meaningVi": "giây",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/079d2.svg",
   "words": [
    "v-n3-6545"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5889,14 +5889,14 @@
   ],
   "hanViet": "ÁO",
   "strokes": 12,
-  "meaningVi": "Heart; Interior",
+  "meaningVi": "bên trong, sâu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05965.svg",
   "words": [
    "v-n3-5401"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5915,7 +5915,7 @@
   ],
   "hanViet": "CẬT",
   "strokes": 13,
-  "meaningVi": "Packed; Close; Pressed; Reprove",
+  "meaningVi": "nhồi, lấp đầy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08a70.svg",
   "words": [
@@ -5927,7 +5927,7 @@
    "v-n3-6274"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5945,14 +5945,14 @@
   ],
   "hanViet": "SONG",
   "strokes": 4,
-  "meaningVi": "Pair; Set; Comparison; Counter For Pairs",
+  "meaningVi": "đôi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/053cc.svg",
   "words": [
    "v-n3-6580"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5970,7 +5970,7 @@
   ],
   "hanViet": "THÍCH",
   "strokes": 8,
-  "meaningVi": "Thorn; Pierce; Stab; Prick",
+  "meaningVi": "đâm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0523a.svg",
   "words": [
@@ -5982,7 +5982,7 @@
    "v-n3-5866"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -5995,7 +5995,7 @@
   "kun": [],
   "hanViet": "THUẦN",
   "strokes": 10,
-  "meaningVi": "Genuine; Purity; Innocence; Net (profit)",
+  "meaningVi": "thuần khiết",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07d14.svg",
   "words": [
@@ -6005,7 +6005,7 @@
    "v-n3-6198"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6018,14 +6018,14 @@
   "kun": [],
   "hanViet": "DỰC",
   "strokes": 11,
-  "meaningVi": "The Following; Next",
+  "meaningVi": "hôm sau, kế tiếp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07fcc.svg",
   "words": [
    "v-n2-6711"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6040,7 +6040,7 @@
   ],
   "hanViet": "KHOÁI",
   "strokes": 7,
-  "meaningVi": "Cheerful; Pleasant; Agreeable; Comfortable",
+  "meaningVi": "khoái, dễ chịu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05feb.svg",
   "words": [
@@ -6052,7 +6052,7 @@
    "v-n3-0250"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6067,7 +6067,7 @@
   ],
   "hanViet": "PHIẾN",
   "strokes": 4,
-  "meaningVi": "One-sided; Leaf; Sheet; Right-side Kata Radical (no. 91)",
+  "meaningVi": "mảnh, một phía",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07247.svg",
   "words": [
@@ -6080,7 +6080,7 @@
    "v-n3-6870"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6096,7 +6096,7 @@
   ],
   "hanViet": "KÍNH",
   "strokes": 12,
-  "meaningVi": "Awe; Respect; Honor; Revere",
+  "meaningVi": "kính trọng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0656c.svg",
   "words": [
@@ -6107,7 +6107,7 @@
    "v-n3-6118"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6125,7 +6125,7 @@
   ],
   "hanViet": "NÃO",
   "strokes": 10,
-  "meaningVi": "Trouble; Worry; In Pain; Distress",
+  "meaningVi": "phiền não",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/060a9.svg",
   "words": [
@@ -6135,7 +6135,7 @@
    "v-n3-6393"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6150,7 +6150,7 @@
   ],
   "hanViet": "TUYỀN",
   "strokes": 9,
-  "meaningVi": "Spring; Fountain",
+  "meaningVi": "suối",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cc9.svg",
   "words": [
@@ -6158,7 +6158,7 @@
    "v-n3-5303"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6173,7 +6173,7 @@
   ],
   "hanViet": "BÌ",
   "strokes": 5,
-  "meaningVi": "Pelt; Skin; Hide; Leather",
+  "meaningVi": "da",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/076ae.svg",
   "words": [
@@ -6183,7 +6183,7 @@
    "v-n3-5531"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6199,7 +6199,7 @@
   ],
   "hanViet": "NGƯ",
   "strokes": 14,
-  "meaningVi": "Fishing; Fishery",
+  "meaningVi": "đánh cá",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06f01.svg",
   "words": [
@@ -6209,7 +6209,7 @@
    "v-n2-6441"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6227,7 +6227,7 @@
   ],
   "hanViet": "HOANG",
   "strokes": 9,
-  "meaningVi": "Laid Waste; Rough; Rude; Wild",
+  "meaningVi": "hoang, thô bạo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08352.svg",
   "words": [
@@ -6238,7 +6238,7 @@
    "v-n3-6066"
   ],
   "week": 14,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6254,7 +6254,7 @@
   ],
   "hanViet": "TRỮ",
   "strokes": 12,
-  "meaningVi": "Savings; Store; Lay In; Keep",
+  "meaningVi": "tích trữ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08caf.svg",
   "words": [
@@ -6263,7 +6263,7 @@
    "v-n3-0111"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6278,7 +6278,7 @@
   ],
   "hanViet": "NGẠNH",
   "strokes": 12,
-  "meaningVi": "Stiff; Hard",
+  "meaningVi": "cứng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0786c.svg",
   "words": [
@@ -6287,7 +6287,7 @@
    "v-n3-5726"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6305,7 +6305,7 @@
   ],
   "hanViet": "MAI",
   "strokes": 10,
-  "meaningVi": "Bury; Be Filled Up; Embedded",
+  "meaningVi": "chôn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/057cb.svg",
   "words": [
@@ -6315,7 +6315,7 @@
    "v-n3-6015"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6330,14 +6330,14 @@
   ],
   "hanViet": "TRỤ",
   "strokes": 9,
-  "meaningVi": "Pillar; Post; Cylinder; Support",
+  "meaningVi": "cột",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/067f1.svg",
   "words": [
    "v-n2-5951"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6354,7 +6354,7 @@
   ],
   "hanViet": "TẾ",
   "strokes": 11,
-  "meaningVi": "Ritual; Offer Prayers; Celebrate; Deify",
+  "meaningVi": "lễ hội",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0796d.svg",
   "words": [
@@ -6364,7 +6364,7 @@
    "v-n3-6667"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6380,7 +6380,7 @@
   ],
   "hanViet": "ĐẠI",
   "strokes": 11,
-  "meaningVi": "Sack; Bag; Pouch",
+  "meaningVi": "túi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0888b.svg",
   "words": [
@@ -6389,7 +6389,7 @@
    "v-n3-6569"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6404,7 +6404,7 @@
   ],
   "hanViet": "BÚT",
   "strokes": 12,
-  "meaningVi": "Writing Brush; Writing; Painting Brush; Handwriting",
+  "meaningVi": "bút",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07b46.svg",
   "words": [
@@ -6415,7 +6415,7 @@
    "v-n3-6586"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6433,7 +6433,7 @@
   ],
   "hanViet": "HUẤN",
   "strokes": 10,
-  "meaningVi": "Instruction; Japanese Character Reading; Explanation; Read",
+  "meaningVi": "huấn; âm Kun",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08a13.svg",
   "words": [
@@ -6442,7 +6442,7 @@
    "v-n3-5679"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6458,7 +6458,7 @@
   ],
   "hanViet": "DỤC",
   "strokes": 10,
-  "meaningVi": "Bathe; Be Favored With; Bask In",
+  "meaningVi": "tắm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06d74.svg",
   "words": [
@@ -6468,7 +6468,7 @@
    "v-n2-6395"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6483,7 +6483,7 @@
   ],
   "hanViet": "ĐỒNG",
   "strokes": 12,
-  "meaningVi": "Juvenile; Child",
+  "meaningVi": "trẻ em",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07ae5.svg",
   "words": [
@@ -6492,7 +6492,7 @@
    "v-n3-6325"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6507,7 +6507,7 @@
   ],
   "hanViet": "BẢO",
   "strokes": 8,
-  "meaningVi": "Treasure; Wealth; Valuables",
+  "meaningVi": "báu vật",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05b9d.svg",
   "words": [
@@ -6516,7 +6516,7 @@
    "v-n3-6617"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6530,7 +6530,7 @@
   "kun": [],
   "hanViet": "PHONG",
   "strokes": 9,
-  "meaningVi": "Seal; Closing",
+  "meaningVi": "niêm phong",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c01.svg",
   "words": [
@@ -6540,7 +6540,7 @@
    "v-n1-7540"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6556,14 +6556,14 @@
   ],
   "hanViet": "HUNG",
   "strokes": 10,
-  "meaningVi": "Bosom; Breast; Chest; Heart",
+  "meaningVi": "ngực",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/080f8.svg",
   "words": [
    "v-n3-5863"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6579,7 +6579,7 @@
   ],
   "hanViet": "SA",
   "strokes": 9,
-  "meaningVi": "Sand",
+  "meaningVi": "cát",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07802.svg",
   "words": [
@@ -6587,7 +6587,7 @@
    "v-n3-5827"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6602,7 +6602,7 @@
   ],
   "hanViet": "DIÊM",
   "strokes": 13,
-  "meaningVi": "Salt",
+  "meaningVi": "muối",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05869.svg",
   "words": [
@@ -6611,7 +6611,7 @@
    "v-n2-6598"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6626,7 +6626,7 @@
   ],
   "hanViet": "HIỀN",
   "strokes": 16,
-  "meaningVi": "Intelligent; Wise; Wisdom; Cleverness",
+  "meaningVi": "hiền, khôn ngoan",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ce2.svg",
   "words": [
@@ -6634,7 +6634,7 @@
    "v-n3-5495"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6649,14 +6649,14 @@
   ],
   "hanViet": "OẢN",
   "strokes": 12,
-  "meaningVi": "Arm; Ability; Talent",
+  "meaningVi": "cánh tay; tay nghề",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08155.svg",
   "words": [
    "v-n1-5499"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6672,14 +6672,14 @@
   ],
   "hanViet": "TRIỆU",
   "strokes": 6,
-  "meaningVi": "Portent; 10**12; Trillion; Sign",
+  "meaningVi": "nghìn tỷ; điềm báo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05146.svg",
   "words": [
    "v-n2-5018"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6695,7 +6695,7 @@
   ],
   "hanViet": "SÀNG",
   "strokes": 7,
-  "meaningVi": "Bed; Counter For Beds; Floor; Padding",
+  "meaningVi": "sàn; giường",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e8a.svg",
   "words": [
@@ -6704,7 +6704,7 @@
    "v-n3-5925"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6719,7 +6719,7 @@
   ],
   "hanViet": "MAO",
   "strokes": 4,
-  "meaningVi": "Fur; Hair; Feather; Down",
+  "meaningVi": "lông, tóc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06bdb.svg",
   "words": [
@@ -6730,7 +6730,7 @@
    "v-n3-5884"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6746,12 +6746,12 @@
   ],
   "hanViet": "LỤC",
   "strokes": 14,
-  "meaningVi": "Green",
+  "meaningVi": "màu xanh lá",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07dd1.svg",
   "words": [],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6769,7 +6769,7 @@
   ],
   "hanViet": "TÔN",
   "strokes": 12,
-  "meaningVi": "Revered; Valuable; Precious; Noble",
+  "meaningVi": "tôn quý",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05c0a.svg",
   "words": [
@@ -6780,7 +6780,7 @@
    "v-n3-6120"
   ],
   "week": 15,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6796,7 +6796,7 @@
   ],
   "hanViet": "CHÚC",
   "strokes": 9,
-  "meaningVi": "Celebrate; Congratulate",
+  "meaningVi": "chúc mừng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0795d.svg",
   "words": [
@@ -6806,7 +6806,7 @@
    "v-n3-5340"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6825,14 +6825,14 @@
   ],
   "hanViet": "NHU",
   "strokes": 9,
-  "meaningVi": "Tender; Weakness; Gentleness; Softness",
+  "meaningVi": "mềm mại",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/067d4.svg",
   "words": [
    "v-n1-6641"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6849,7 +6849,7 @@
   ],
   "hanViet": "ĐIỆN",
   "strokes": 13,
-  "meaningVi": "Mr.; Hall; Mansion; Palace",
+  "meaningVi": "điện; ngài",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06bbf.svg",
   "words": [
@@ -6860,7 +6860,7 @@
    "v-n2-5994"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6875,7 +6875,7 @@
   ],
   "hanViet": "NỒNG",
   "strokes": 16,
-  "meaningVi": "Concentrated; Thick; Dark; Undiluted",
+  "meaningVi": "đậm, đặc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06fc3.svg",
   "words": [
@@ -6883,7 +6883,7 @@
    "v-n3-5722"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6896,7 +6896,7 @@
   "kun": [],
   "hanViet": "DỊCH",
   "strokes": 11,
-  "meaningVi": "Fluid; Liquid; Juice; Sap",
+  "meaningVi": "chất lỏng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06db2.svg",
   "words": [
@@ -6906,7 +6906,7 @@
    "v-n3-5693"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6924,7 +6924,7 @@
   ],
   "hanViet": "Y",
   "strokes": 6,
-  "meaningVi": "Garment; Clothes; Dressing",
+  "meaningVi": "y phục",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08863.svg",
   "words": [
@@ -6936,7 +6936,7 @@
    "v-n3-6013"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6951,14 +6951,14 @@
   ],
   "hanViet": "KIÊN",
   "strokes": 8,
-  "meaningVi": "Shoulder",
+  "meaningVi": "vai",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/080a9.svg",
   "words": [
    "v-n3-5500"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6975,14 +6975,14 @@
   ],
   "hanViet": "LINH",
   "strokes": 13,
-  "meaningVi": "Zero; Spill; Overflow; Nothing",
+  "meaningVi": "số không",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/096f6.svg",
   "words": [
    "v-n2-6446"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -6997,7 +6997,7 @@
   ],
   "hanViet": "ẤU",
   "strokes": 5,
-  "meaningVi": "Infancy; Childhood",
+  "meaningVi": "ấu thơ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e7c.svg",
   "words": [
@@ -7007,7 +7007,7 @@
    "v-n3-5405"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7022,7 +7022,7 @@
   ],
   "hanViet": "HÀ",
   "strokes": 10,
-  "meaningVi": "Baggage; Shoulder-pole Load; Bear (a Burden); Shoulder (a Gun)",
+  "meaningVi": "hành lý",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08377.svg",
   "words": [
@@ -7031,7 +7031,7 @@
    "v-n3-0187"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7047,7 +7047,7 @@
   ],
   "hanViet": "BẠC",
   "strokes": 8,
-  "meaningVi": "Overnight Stay; Put Up At; Ride At Anchor",
+  "meaningVi": "ngủ trọ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cca.svg",
   "words": [
@@ -7056,7 +7056,7 @@
    "v-n3-0188"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7073,14 +7073,14 @@
   ],
   "hanViet": "HOÀNG",
   "strokes": 11,
-  "meaningVi": "Yellow",
+  "meaningVi": "màu vàng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09ec4.svg",
   "words": [
    "v-n1-5543"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7098,7 +7098,7 @@
   ],
   "hanViet": "CAM",
   "strokes": 5,
-  "meaningVi": "Sweet; Coax; Pamper; Be Content",
+  "meaningVi": "ngọt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07518.svg",
   "words": [
@@ -7107,7 +7107,7 @@
    "v-n2-5055"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7121,7 +7121,7 @@
   "kun": [],
   "hanViet": "THẦN",
   "strokes": 7,
-  "meaningVi": "Retainer; Subject",
+  "meaningVi": "bề tôi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/081e3.svg",
   "words": [
@@ -7129,7 +7129,7 @@
    "v-n3-6135"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7144,14 +7144,14 @@
   ],
   "hanViet": "THIỂN",
   "strokes": 9,
-  "meaningVi": "Shallow; Superficial; Frivolous; Wretched",
+  "meaningVi": "nông, cạn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06d45.svg",
   "words": [
    "v-n1-7416"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7167,7 +7167,7 @@
   ],
   "hanViet": "TẢO",
   "strokes": 11,
-  "meaningVi": "Sweep; Brush",
+  "meaningVi": "quét",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06383.svg",
   "words": [
@@ -7175,7 +7175,7 @@
    "v-n3-6468"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7191,12 +7191,12 @@
   ],
   "hanViet": "VÂN",
   "strokes": 12,
-  "meaningVi": "Cloud",
+  "meaningVi": "mây",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/096f2.svg",
   "words": [],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7211,7 +7211,7 @@
   ],
   "hanViet": "QUẬT",
   "strokes": 11,
-  "meaningVi": "Dig; Delve; Excavate",
+  "meaningVi": "đào",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06398.svg",
   "words": [
@@ -7220,7 +7220,7 @@
    "v-n2-6269"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7235,14 +7235,14 @@
   ],
   "hanViet": "XẢ",
   "strokes": 11,
-  "meaningVi": "Discard; Throw Away; Abandon; Resign",
+  "meaningVi": "vứt bỏ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06368.svg",
   "words": [
    "v-n2-5535"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7258,7 +7258,7 @@
   ],
   "hanViet": "NHUYỄN",
   "strokes": 11,
-  "meaningVi": "Soft",
+  "meaningVi": "mềm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08edf.svg",
   "words": [
@@ -7266,7 +7266,7 @@
    "v-n2-6387"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7283,7 +7283,7 @@
   ],
   "hanViet": "TRẦM",
   "strokes": 7,
-  "meaningVi": "Sink; Be Submerged; Subside; Be Depressed",
+  "meaningVi": "chìm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06c88.svg",
   "words": [
@@ -7294,7 +7294,7 @@
    "v-n3-5037"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7312,7 +7312,7 @@
   ],
   "hanViet": "ĐÔNG",
   "strokes": 10,
-  "meaningVi": "Frozen; Congeal; Refrigerate",
+  "meaningVi": "đông lạnh",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/051cd.svg",
   "words": [
@@ -7321,7 +7321,7 @@
    "v-n3-5752"
   ],
   "week": 16,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7337,14 +7337,14 @@
   ],
   "hanViet": "NHŨ",
   "strokes": 8,
-  "meaningVi": "Milk; Breasts",
+  "meaningVi": "sữa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e73.svg",
   "words": [
    "v-n1-6388"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7361,7 +7361,7 @@
   ],
   "hanViet": "LUYẾN",
   "strokes": 10,
-  "meaningVi": "Romance; In Love; Yearn For; Miss",
+  "meaningVi": "yêu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0604b.svg",
   "words": [
@@ -7373,7 +7373,7 @@
    "v-n3-5723"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7391,7 +7391,7 @@
   ],
   "hanViet": "HỒNG",
   "strokes": 9,
-  "meaningVi": "Crimson; Deep Red",
+  "meaningVi": "đỏ thẫm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07d05.svg",
   "words": [
@@ -7399,7 +7399,7 @@
    "v-n2-5441"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7412,14 +7412,14 @@
   "kun": [],
   "hanViet": "GIAO",
   "strokes": 9,
-  "meaningVi": "Outskirts; Suburbs; Rural Area",
+  "meaningVi": "ngoại ô",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/090ca.svg",
   "words": [
    "v-n1-5857"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7434,7 +7434,7 @@
   ],
   "hanViet": "YÊU",
   "strokes": 13,
-  "meaningVi": "Loins; Hips; Waist; Low Wainscoting",
+  "meaningVi": "eo, hông",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08170.svg",
   "words": [
@@ -7444,7 +7444,7 @@
    "v-n3-5765"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7459,7 +7459,7 @@
   ],
   "hanViet": "THÁN",
   "strokes": 9,
-  "meaningVi": "Charcoal; Coal",
+  "meaningVi": "than",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/070ad.svg",
   "words": [
@@ -7468,7 +7468,7 @@
    "v-n3-5231"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7483,12 +7483,12 @@
   ],
   "hanViet": "DŨNG",
   "strokes": 14,
-  "meaningVi": "Jump; Dance; Leap; Skip",
+  "meaningVi": "nhảy múa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08e0a.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7504,12 +7504,12 @@
   ],
   "hanViet": "SÁCH",
   "strokes": 5,
-  "meaningVi": "Tome; Counter For Books; Volume",
+  "meaningVi": "cuốn (đếm sách)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0518a.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7524,7 +7524,7 @@
   ],
   "hanViet": "DŨNG",
   "strokes": 9,
-  "meaningVi": "Courage; Cheer Up; Be In High Spirits; Bravery",
+  "meaningVi": "dũng cảm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/052c7.svg",
   "words": [
@@ -7533,7 +7533,7 @@
    "v-n3-5914"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7548,7 +7548,7 @@
   ],
   "hanViet": "GIỚI",
   "strokes": 11,
-  "meaningVi": "Contraption; Fetter; Machine; Instrument",
+  "meaningVi": "máy móc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/068b0.svg",
   "words": [
@@ -7556,7 +7556,7 @@
    "v-n3-5562"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7571,12 +7571,12 @@
   ],
   "hanViet": "THÁI",
   "strokes": 11,
-  "meaningVi": "Vegetable; Side Dish; Greens",
+  "meaningVi": "rau",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/083dc.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7592,12 +7592,12 @@
   ],
   "hanViet": "TRÂN",
   "strokes": 9,
-  "meaningVi": "Rare; Curious; Strange",
+  "meaningVi": "hiếm, lạ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/073cd.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7612,12 +7612,12 @@
   ],
   "hanViet": "NOÃN",
   "strokes": 7,
-  "meaningVi": "Egg; Ovum; Spawn; Roe",
+  "meaningVi": "trứng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05375.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7632,12 +7632,12 @@
   ],
   "hanViet": "HỒ",
   "strokes": 12,
-  "meaningVi": "Lake",
+  "meaningVi": "hồ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e56.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7652,12 +7652,12 @@
   ],
   "hanViet": "KHIẾT",
   "strokes": 12,
-  "meaningVi": "Consume; Eat; Drink; Smoke",
+  "meaningVi": "ăn uống, hút",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/055ab.svg",
   "words": [],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7675,7 +7675,7 @@
   ],
   "hanViet": "CAN",
   "strokes": 3,
-  "meaningVi": "Dry; Parch; Ebb; Recede",
+  "meaningVi": "khô, phơi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e72.svg",
   "words": [
@@ -7687,7 +7687,7 @@
    "v-n2-6265"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7703,7 +7703,7 @@
   ],
   "hanViet": "TRÙNG",
   "strokes": 6,
-  "meaningVi": "Insect; Bug; Temper",
+  "meaningVi": "côn trùng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0866b.svg",
   "words": [
@@ -7711,7 +7711,7 @@
    "v-n3-5858"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7729,7 +7729,7 @@
   ],
   "hanViet": "LOÁT",
   "strokes": 8,
-  "meaningVi": "Printing; Print; Brush",
+  "meaningVi": "in ấn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05237.svg",
   "words": [
@@ -7737,7 +7737,7 @@
    "v-n3-5343"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7752,7 +7752,7 @@
   ],
   "hanViet": "THANG",
   "strokes": 12,
-  "meaningVi": "Hot Water; Bath; Hot Spring",
+  "meaningVi": "nước nóng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e6f.svg",
   "words": [
@@ -7763,7 +7763,7 @@
    "v-n2-6401"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7780,7 +7780,7 @@
   ],
   "hanViet": "DUNG",
   "strokes": 13,
-  "meaningVi": "Melt; Dissolve; Thaw",
+  "meaningVi": "tan chảy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06eb6.svg",
   "words": [
@@ -7792,7 +7792,7 @@
    "v-n3-6342"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7807,7 +7807,7 @@
   ],
   "hanViet": "KHOÁNG",
   "strokes": 13,
-  "meaningVi": "Mineral; Ore",
+  "meaningVi": "khoáng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09271.svg",
   "words": [
@@ -7817,7 +7817,7 @@
    "v-n2-5835"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7833,14 +7833,14 @@
   ],
   "hanViet": "LỆ",
   "strokes": 10,
-  "meaningVi": "Tears; Sympathy",
+  "meaningVi": "nước mắt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06d99.svg",
   "words": [
    "v-n3-6392"
   ],
   "week": 17,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7855,14 +7855,14 @@
   ],
   "hanViet": "THẤT",
   "strokes": 4,
-  "meaningVi": "Equal; Head; Counter For Small Animals; Roll Of Cloth",
+  "meaningVi": "con (đếm động vật nhỏ)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05339.svg",
   "words": [
    "v-n1-7207"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7877,7 +7877,7 @@
   ],
   "hanViet": "TÔN",
   "strokes": 10,
-  "meaningVi": "Grandchild; Descendants",
+  "meaningVi": "cháu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05b6b.svg",
   "words": [
@@ -7885,7 +7885,7 @@
    "v-n3-6652"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7900,14 +7900,14 @@
   ],
   "hanViet": "DUỆ",
   "strokes": 15,
-  "meaningVi": "Pointed; Sharpness; Edge; Weapon",
+  "meaningVi": "sắc bén",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/092ed.svg",
   "words": [
    "v-n3-5205"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7922,12 +7922,12 @@
   ],
   "hanViet": "CHI",
   "strokes": 8,
-  "meaningVi": "Bough; Branch; Twig; Limb",
+  "meaningVi": "cành",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0679d.svg",
   "words": [],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7944,12 +7944,12 @@
   ],
   "hanViet": "ĐỒ",
   "strokes": 13,
-  "meaningVi": "Paint; Plaster; Daub; Smear",
+  "meaningVi": "sơn, bôi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05857.svg",
   "words": [],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7964,14 +7964,14 @@
   ],
   "hanViet": "HIÊN",
   "strokes": 10,
-  "meaningVi": "Flats; Counter For Houses; Eaves",
+  "meaningVi": "căn (đếm nhà); mái hiên",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08ed2.svg",
   "words": [
    "v-n1-5414"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -7984,7 +7984,7 @@
   "kun": [],
   "hanViet": "ĐỘC",
   "strokes": 8,
-  "meaningVi": "Poison; Virus; Venom; Germ",
+  "meaningVi": "độc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06bd2.svg",
   "words": [
@@ -7995,7 +7995,7 @@
    "v-n3-6334"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8010,7 +8010,7 @@
   ],
   "hanViet": "KHIẾU",
   "strokes": 6,
-  "meaningVi": "Shout; Exclaim; Yell",
+  "meaningVi": "hét",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/053eb.svg",
   "words": [
@@ -8018,7 +8018,7 @@
    "v-n3-5813"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8034,7 +8034,7 @@
   ],
   "hanViet": "BÁI",
   "strokes": 8,
-  "meaningVi": "Worship; Adore; Pray To",
+  "meaningVi": "bái, vái lạy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/062dd.svg",
   "words": [
@@ -8044,7 +8044,7 @@
    "v-n2-5157"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8061,14 +8061,14 @@
   ],
   "hanViet": "BĂNG",
   "strokes": 5,
-  "meaningVi": "Icicle; Ice; Hail; Freeze",
+  "meaningVi": "băng, đá",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06c37.svg",
   "words": [
    "v-n3-5751"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8087,7 +8087,7 @@
   ],
   "hanViet": "CAN",
   "strokes": 11,
-  "meaningVi": "Drought; Dry; Dessicate; Drink Up",
+  "meaningVi": "khô",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04e7e.svg",
   "words": [
@@ -8097,7 +8097,7 @@
    "v-n3-5555"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8110,7 +8110,7 @@
   "kun": [],
   "hanViet": "BỔNG",
   "strokes": 12,
-  "meaningVi": "Rod; Stick; Cane; Pole",
+  "meaningVi": "gậy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/068d2.svg",
   "words": [
@@ -8118,7 +8118,7 @@
    "v-n3-6615"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8133,14 +8133,14 @@
   ],
   "hanViet": "KỲ",
   "strokes": 8,
-  "meaningVi": "Pray; Wish",
+  "meaningVi": "cầu nguyện",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07948.svg",
   "words": [
    "v-n1-5465"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8156,12 +8156,12 @@
   ],
   "hanViet": "THẬP",
   "strokes": 9,
-  "meaningVi": "Pick Up; Gather; Find; Go On Foot",
+  "meaningVi": "nhặt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/062fe.svg",
   "words": [],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8178,7 +8178,7 @@
   ],
   "hanViet": "PHẤN",
   "strokes": 10,
-  "meaningVi": "Flour; Powder; Dust",
+  "meaningVi": "bột",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07c89.svg",
   "words": [
@@ -8188,7 +8188,7 @@
    "v-n3-5777"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8203,14 +8203,14 @@
   ],
   "hanViet": "MỊCH",
   "strokes": 6,
-  "meaningVi": "Thread",
+  "meaningVi": "sợi chỉ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07cf8.svg",
   "words": [
    "v-n2-5369"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8225,14 +8225,14 @@
   ],
   "hanViet": "MIÊN",
   "strokes": 14,
-  "meaningVi": "Cotton",
+  "meaningVi": "bông",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07dbf.svg",
   "words": [
    "v-n3-5877"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8247,14 +8247,14 @@
   ],
   "hanViet": "HÃN",
   "strokes": 6,
-  "meaningVi": "Sweat; Perspire",
+  "meaningVi": "mồ hôi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06c57.svg",
   "words": [
    "v-n3-5255"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8269,7 +8269,7 @@
   ],
   "hanViet": "ĐỒNG",
   "strokes": 14,
-  "meaningVi": "Copper",
+  "meaningVi": "đồng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09285.svg",
   "words": [
@@ -8277,7 +8277,7 @@
    "v-n3-6317"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8296,7 +8296,7 @@
   ],
   "hanViet": "THẤP",
   "strokes": 12,
-  "meaningVi": "Damp; Wet; Moist",
+  "meaningVi": "ẩm ướt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06e7f.svg",
   "words": [
@@ -8306,7 +8306,7 @@
    "v-n3-0223"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8321,7 +8321,7 @@
   ],
   "hanViet": "BÌNH",
   "strokes": 11,
-  "meaningVi": "Bottle; Vial; Jar; Jug",
+  "meaningVi": "bình, chai",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/074f6.svg",
   "words": [
@@ -8329,7 +8329,7 @@
    "v-n3-6555"
   ],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8345,12 +8345,12 @@
   ],
   "hanViet": "TIẾU",
   "strokes": 9,
-  "meaningVi": "Blossom; Bloom",
+  "meaningVi": "nở hoa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/054b2.svg",
   "words": [],
   "week": 18,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8365,14 +8365,14 @@
   ],
   "hanViet": "TRIỆU",
   "strokes": 5,
-  "meaningVi": "Seduce; Call; Send For; Wear",
+  "meaningVi": "triệu tập; mặc, dùng (kính ngữ)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/053ec.svg",
   "words": [
    "v-n1-6979"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8387,7 +8387,7 @@
   ],
   "hanViet": "PHẪU",
   "strokes": 6,
-  "meaningVi": "Tin Can; Container; Jar Radical (no. 121)",
+  "meaningVi": "lon, hộp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07f36.svg",
   "words": [
@@ -8395,7 +8395,7 @@
    "v-n3-5538"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8408,12 +8408,12 @@
   "kun": [],
   "hanViet": "CHÍCH",
   "strokes": 10,
-  "meaningVi": "Vessels; Counter For Ships; Fish; Birds",
+  "meaningVi": "chiếc (đếm tàu)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/096bb.svg",
   "words": [],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8428,7 +8428,7 @@
   ],
   "hanViet": "CHI",
   "strokes": 10,
-  "meaningVi": "Fat; Grease; Tallow; Lard",
+  "meaningVi": "mỡ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08102.svg",
   "words": [
@@ -8436,7 +8436,7 @@
    "v-n3-6684"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8454,7 +8454,7 @@
   ],
   "hanViet": "CHƯNG",
   "strokes": 13,
-  "meaningVi": "Steam; Heat; Sultry; Foment",
+  "meaningVi": "hấp, oi bức",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/084b8.svg",
   "words": [
@@ -8466,7 +8466,7 @@
    "v-n3-5860"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8481,7 +8481,7 @@
   ],
   "hanViet": "CƠ",
   "strokes": 6,
-  "meaningVi": "Texture; Skin; Body; Grain",
+  "meaningVi": "da",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0808c.svg",
   "words": [
@@ -8489,7 +8489,7 @@
    "v-n3-6483"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8504,7 +8504,7 @@
   ],
   "hanViet": "CANH",
   "strokes": 10,
-  "meaningVi": "Till; Plow; Cultivate",
+  "meaningVi": "cày cấy",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08015.svg",
   "words": [
@@ -8514,7 +8514,7 @@
    "v-n2-5820"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8532,7 +8532,7 @@
   ],
   "hanViet": "ĐỘN",
   "strokes": 12,
-  "meaningVi": "Dull; Slow; Foolish; Blunt",
+  "meaningVi": "cùn, chậm",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0920d.svg",
   "words": [
@@ -8541,7 +8541,7 @@
    "v-n2-6038"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8559,14 +8559,14 @@
   ],
   "hanViet": "NÊ",
   "strokes": 8,
-  "meaningVi": "Mud; Mire; Adhere To; Be Attached To",
+  "meaningVi": "bùn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06ce5.svg",
   "words": [
    "v-n3-6369"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8581,12 +8581,12 @@
   ],
   "hanViet": "NGUNG",
   "strokes": 12,
-  "meaningVi": "Corner; Nook",
+  "meaningVi": "góc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09685.svg",
   "words": [],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8604,7 +8604,7 @@
   ],
   "hanViet": "ĐĂNG",
   "strokes": 6,
-  "meaningVi": "Lamp; A Light; Light; Counter For Lights",
+  "meaningVi": "đèn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0706f.svg",
   "words": [
@@ -8614,7 +8614,7 @@
    "v-n3-6519"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8632,7 +8632,7 @@
   ],
   "hanViet": "TÂN",
   "strokes": 7,
-  "meaningVi": "Spicy; Bitter; Hot; Acrid",
+  "meaningVi": "cay; vất vả",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08f9b.svg",
   "words": [
@@ -8642,7 +8642,7 @@
    "v-n2-6598"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8658,14 +8658,14 @@
   ],
   "hanViet": "MA",
   "strokes": 16,
-  "meaningVi": "Grind; Polish; Scour; Improve",
+  "meaningVi": "mài, đánh bóng",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/078e8.svg",
   "words": [
    "v-n2-6097"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8680,7 +8680,7 @@
   ],
   "hanViet": "MẠCH",
   "strokes": 7,
-  "meaningVi": "Barley; Wheat",
+  "meaningVi": "lúa mạch",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09ea6.svg",
   "words": [
@@ -8688,7 +8688,7 @@
    "v-n3-6111"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8702,7 +8702,7 @@
   "kun": [],
   "hanViet": "TÍNH",
   "strokes": 8,
-  "meaningVi": "Surname",
+  "meaningVi": "họ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/059d3.svg",
   "words": [
@@ -8710,7 +8710,7 @@
    "v-n3-6710"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8725,7 +8725,7 @@
   ],
   "hanViet": "ĐỒNG",
   "strokes": 12,
-  "meaningVi": "Cylinder; Pipe; Tube; Gun Barrel",
+  "meaningVi": "ống",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07b52.svg",
   "words": [
@@ -8733,7 +8733,7 @@
    "v-n2-5679"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8748,14 +8748,14 @@
   ],
   "hanViet": "TỴ",
   "strokes": 14,
-  "meaningVi": "Nose; Snout",
+  "meaningVi": "mũi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/09f3b.svg",
   "words": [
    "v-n1-6602"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8770,14 +8770,14 @@
   ],
   "hanViet": "LẠP",
   "strokes": 11,
-  "meaningVi": "Grains; Drop; Counter For Tiny Particles",
+  "meaningVi": "hạt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07c92.svg",
   "words": [
    "v-n2-5902"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8792,7 +8792,7 @@
   ],
   "hanViet": "TỪ",
   "strokes": 12,
-  "meaningVi": "Part Of Speech; Words; Poetry",
+  "meaningVi": "từ ngữ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08a5e.svg",
   "words": [
@@ -8810,7 +8810,7 @@
    "v-n3-6695"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8823,14 +8823,14 @@
   "kun": [],
   "hanViet": "VỊ",
   "strokes": 9,
-  "meaningVi": "Stomach; Paunch; Crop; Craw",
+  "meaningVi": "dạ dày",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/080c3.svg",
   "words": [
    "v-n3-5290"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8848,14 +8848,14 @@
   ],
   "hanViet": "ĐIỆP",
   "strokes": 12,
-  "meaningVi": "Tatami Mat; Counter For Tatami Mats; Fold; Shut Up",
+  "meaningVi": "chiếu tatami",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07573.svg",
   "words": [
    "v-n3-6169"
   ],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8870,12 +8870,12 @@
   ],
   "hanViet": "KỶ",
   "strokes": 6,
-  "meaningVi": "Desk; Table",
+  "meaningVi": "bàn",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0673a.svg",
   "words": [],
   "week": 19,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8890,14 +8890,14 @@
   ],
   "hanViet": "PHU",
   "strokes": 15,
-  "meaningVi": "Skin; Body; Grain; Texture",
+  "meaningVi": "da",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0819a.svg",
   "words": [
    "v-n2-6155"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8913,14 +8913,14 @@
   ],
   "hanViet": "TRẠC",
   "strokes": 17,
-  "meaningVi": "Laundry; Wash; Pour On; Rinse",
+  "meaningVi": "giặt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06fef.svg",
   "words": [
    "v-n1-7450"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8933,14 +8933,14 @@
   "kun": [],
   "hanViet": "THÁP",
   "strokes": 12,
-  "meaningVi": "Pagoda; Tower; Steeple",
+  "meaningVi": "tháp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05854.svg",
   "words": [
    "v-n3-6314"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8956,14 +8956,14 @@
   ],
   "hanViet": "PHÍ",
   "strokes": 8,
-  "meaningVi": "Seethe; Boil; Ferment; Uproar",
+  "meaningVi": "sôi",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06cb8.svg",
   "words": [
    "v-n1-6720"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8978,7 +8978,7 @@
   ],
   "hanViet": "HÔI",
   "strokes": 6,
-  "meaningVi": "Ashes; Puckery Juice; Cremate",
+  "meaningVi": "tro",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07070.svg",
   "words": [
@@ -8986,7 +8986,7 @@
    "v-n3-6454"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -8999,14 +8999,14 @@
   "kun": [],
   "hanViet": "QUẢ",
   "strokes": 11,
-  "meaningVi": "Candy; Cakes; Fruit",
+  "meaningVi": "bánh kẹo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/083d3.svg",
   "words": [
    "v-n3-5493"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9023,12 +9023,12 @@
   ],
   "hanViet": "MẠO",
   "strokes": 12,
-  "meaningVi": "Cap; Headgear",
+  "meaningVi": "mũ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/05e3d.svg",
   "words": [],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9044,14 +9044,14 @@
   ],
   "hanViet": "KHÔ",
   "strokes": 9,
-  "meaningVi": "Wither; Die; Dry Up; Be Seasoned",
+  "meaningVi": "khô héo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/067af.svg",
   "words": [
    "v-n2-5277"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9069,14 +9069,14 @@
   ],
   "hanViet": "LƯƠNG",
   "strokes": 11,
-  "meaningVi": "Refreshing; Nice And Cool",
+  "meaningVi": "mát mẻ",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06dbc.svg",
   "words": [
    "v-n2-5701"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9093,12 +9093,12 @@
   ],
   "hanViet": "CHU",
   "strokes": 6,
-  "meaningVi": "Boat; Ship",
+  "meaningVi": "thuyền",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0821f.svg",
   "words": [],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9113,7 +9113,7 @@
   ],
   "hanViet": "BỐI",
   "strokes": 7,
-  "meaningVi": "Shellfish",
+  "meaningVi": "vỏ sò",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/08c9d.svg",
   "words": [
@@ -9121,7 +9121,7 @@
    "v-n3-5443"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9134,14 +9134,14 @@
   "kun": [],
   "hanViet": "PHÙ",
   "strokes": 11,
-  "meaningVi": "Token; Sign; Mark; Tally",
+  "meaningVi": "phù hiệu, ký hiệu",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/07b26.svg",
   "words": [
    "v-n2-6185"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9159,7 +9159,7 @@
   ],
   "hanViet": "TĂNG",
   "strokes": 14,
-  "meaningVi": "Hate; Detest",
+  "meaningVi": "ghét",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0618e.svg",
   "words": [
@@ -9169,7 +9169,7 @@
    "v-n2-6030"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9184,14 +9184,14 @@
   ],
   "hanViet": "MÃNH",
   "strokes": 5,
-  "meaningVi": "Dish; A Helping; Plate",
+  "meaningVi": "đĩa",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/076bf.svg",
   "words": [
    "v-n3-5008"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9206,14 +9206,14 @@
   ],
   "hanViet": "KHẲNG",
   "strokes": 8,
-  "meaningVi": "Agreement; Consent; Comply With",
+  "meaningVi": "đồng ý",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/080af.svg",
   "words": [
    "v-n2-5432"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9228,14 +9228,14 @@
   ],
   "hanViet": "TÁO",
   "strokes": 17,
-  "meaningVi": "Parch; Dry Up",
+  "meaningVi": "khô ráo",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/071e5.svg",
   "words": [
    "v-n3-5555"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9248,7 +9248,7 @@
   "kun": [],
   "hanViet": "SÚC",
   "strokes": 10,
-  "meaningVi": "Livestock; Domestic Fowl And Animals",
+  "meaningVi": "gia súc",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0755c.svg",
   "words": [
@@ -9258,7 +9258,7 @@
    "v-n2-6262"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9277,7 +9277,7 @@
   ],
   "hanViet": "HIỆP",
   "strokes": 9,
-  "meaningVi": "Pinch; Between",
+  "meaningVi": "kẹp",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/0631f.svg",
   "words": [
@@ -9285,7 +9285,7 @@
    "v-n2-6075"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9300,12 +9300,12 @@
   ],
   "hanViet": "ĐÀM",
   "strokes": 16,
-  "meaningVi": "Cloudy Weather; Cloud Up",
+  "meaningVi": "trời âm u",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/066c7.svg",
   "words": [],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9321,7 +9321,7 @@
   ],
   "hanViet": "TÍCH",
   "strokes": 14,
-  "meaningVi": "Drip; Drop",
+  "meaningVi": "giọt",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/06ef4.svg",
   "words": [
@@ -9329,7 +9329,7 @@
    "v-n2-6501"
   ],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  },
@@ -9344,12 +9344,12 @@
   ],
   "hanViet": "TỨ",
   "strokes": 7,
-  "meaningVi": "Pay Respects; Visit; Ask; Inquire",
+  "meaningVi": "hỏi thăm, đến thăm (khiêm nhường)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04f3a.svg",
   "words": [],
   "week": 20,
-  "source": "kanjidic-en",
+  "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
   "reviewed": false
  }

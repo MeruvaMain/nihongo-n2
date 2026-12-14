@@ -1,0 +1,19 @@
+id: g-n2-095
+pattern: 〜やら〜やら
+level: N2
+connection:
+  - N / Vる / Aい + やら
+meaningVi: Nào là… nào là (liệt kê, bận rộn, lẫn lộn)
+nuance: Liệt kê vài ví dụ, ngụ ý còn nhiều nữa và tình huống vất vả hoặc cảm xúc lẫn lộn.
+confusedWith:
+  - g-n2-096
+examples:
+  - ja: 引[ひ]っ越[こ]しの準備[じゅんび]やら仕事[しごと]やらで、とても忙[いそが]しい。
+    vi: Nào là chuẩn bị chuyển nhà nào là công việc, bận tối mắt.
+  - ja: 合格[ごうかく]して、うれしいやら恥[は]ずかしいやらで、涙[なみだ]が出[で]た。
+    vi: Đỗ rồi, vừa mừng vừa ngượng, nước mắt trào ra.
+  - ja: 財布[さいふ]をなくすやら、電車[でんしゃ]に遅[おく]れるやら、今日[きょう]は散々[さんざん]だった。
+    vi: Nào là mất ví, nào là lỡ tàu, hôm nay thật tệ.
+week: 16
+source: curated
+reviewed: false

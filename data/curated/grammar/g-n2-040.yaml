@@ -1,0 +1,19 @@
+id: g-n2-040
+pattern: 〜ずにはいられない／〜ないではいられない
+level: N2
+connection:
+  - Vない（する→せず） + にはいられない
+meaningVi: Không thể không…, không kìm được
+nuance: Cảm xúc tự nhiên trào ra, không cưỡng lại được.
+confusedWith:
+  - g-n2-041
+examples:
+  - ja: その映画[えいが]を見[み]て、泣[な]かずにはいられなかった。
+    vi: Xem bộ phim đó, tôi không kìm được nước mắt.
+  - ja: 彼[かれ]の話[はなし]がおかしくて、笑[わら]わないではいられなかった。
+    vi: Câu chuyện của anh ấy buồn cười quá, tôi không nhịn cười được.
+  - ja: 困[こま]っている人[ひと]を見[み]ると、声[こえ]をかけずにはいられない。
+    vi: Thấy người gặp khó khăn, tôi không thể không hỏi han.
+week: 10
+source: curated
+reviewed: false

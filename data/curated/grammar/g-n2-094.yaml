@@ -1,0 +1,19 @@
+id: g-n2-094
+pattern: 〜ないものか／〜ないものだろうか
+level: N2
+connection:
+  - Vない + ものか
+meaningVi: Không có cách nào để… sao (mong mỏi)
+nuance: 'Mong muốn mạnh mẽ điều khó thực hiện: なんとかならないものか.'
+confusedWith:
+  - g-n2-039
+examples:
+  - ja: なんとかして彼[かれ]を助[たす]けられないものか。
+    vi: Không có cách nào giúp được anh ấy sao?
+  - ja: もう少[すこ]し安[やす]く旅行[りょこう]できないものだろうか。
+    vi: Không có cách nào đi du lịch rẻ hơn chút sao?
+  - ja: 毎朝[まいあさ]の満員電車[まんいんでんしゃ]、どうにかならないものか。
+    vi: Tàu chật cứng mỗi sáng, chẳng lẽ không cải thiện được sao.
+week: 16
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-087
+pattern: 〜ばこそ
+level: N2
+connection:
+  - Vば / Aければ / なA・Nであれば + こそ
+meaningVi: Chính vì… nên mới
+nuance: Nhấn mạnh lý do tích cực, thường kèm 〜のだ. Văn viết.
+confusedWith:
+  - g-n2-086
+examples:
+  - ja: 子[こ]どものことを思[おも]えばこそ、厳[きび]しく叱[しか]るのだ。
+    vi: Chính vì nghĩ cho con nên mới mắng nghiêm khắc.
+  - ja: 健康[けんこう]であればこそ、好[す]きな仕事[しごと]ができる。
+    vi: Chính vì khỏe mạnh nên mới làm được công việc mình thích.
+  - ja: 信頼[しんらい]していればこそ、この仕事[しごと]を任[まか]せたのだ。
+    vi: Chính vì tin tưởng nên tôi mới giao việc này.
+week: 15
+source: curated
+reviewed: false

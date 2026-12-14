@@ -1,0 +1,19 @@
+id: g-n2-096
+pattern: 〜といった
+level: N2
+connection:
+  - N + といった + N
+meaningVi: Như là… (liệt kê ví dụ)
+nuance: Liệt kê ví dụ tiêu biểu rồi gom lại bằng danh từ chung.
+confusedWith:
+  - g-n2-095
+examples:
+  - ja: この店[みせ]ではすし、てんぷらといった日本料理[にほんりょうり]が食[た]べられる。
+    vi: Ở quán này có thể ăn món Nhật như sushi, tempura.
+  - ja: テニスやゴルフといったスポーツが好[す]きだ。
+    vi: Tôi thích các môn thể thao như tennis hay golf.
+  - ja: 京都[きょうと]や奈良[なら]といった古[ふる]い町[まち]を旅[たび]したい。
+    vi: Tôi muốn du lịch những thành phố cổ như Kyoto hay Nara.
+week: 16
+source: curated
+reviewed: false

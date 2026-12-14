@@ -1,0 +1,19 @@
+id: g-n2-049
+pattern: 〜ようがない／〜ようもない
+level: N2
+connection:
+  - Vます + ようがない
+meaningVi: Không có cách nào để…
+nuance: 'Muốn làm nhưng không có phương pháp, điều kiện. Thường: 連絡しようがない.'
+confusedWith:
+  - g-n2-042
+examples:
+  - ja: 住所[じゅうしょ]がわからないので、連絡[れんらく]のしようがない。
+    vi: Không biết địa chỉ nên không có cách nào liên lạc.
+  - ja: こんなに壊[こわ]れていては、直[なお]しようがない。
+    vi: Hỏng đến mức này thì không cách nào sửa được.
+  - ja: 言[い]いようもないほど美[うつく]しい景色[けしき]だった。
+    vi: Đó là một cảnh đẹp không lời nào tả xiết.
+week: 11
+source: curated
+reviewed: false

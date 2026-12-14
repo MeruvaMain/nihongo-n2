@@ -1,0 +1,19 @@
+id: g-n2-057
+pattern: 〜あげく（に）
+level: N2
+connection:
+  - Vた / Nの + あげく
+meaningVi: Rốt cuộc (sau nhiều phiền phức) thì lại…
+nuance: Kết quả không mong muốn sau quá trình dài. Mang sắc thái tiêu cực.
+confusedWith:
+  - g-n2-056
+examples:
+  - ja: さんざん迷[まよ]ったあげく、何[なに]も買[か]わずに帰[かえ]った。
+    vi: Phân vân mãi, rốt cuộc chẳng mua gì mà về.
+  - ja: 長時間[ちょうじかん]待[ま]たされたあげく、中止[ちゅうし]になった。
+    vi: Bị bắt chờ hàng tiếng đồng hồ, rốt cuộc lại bị hủy.
+  - ja: 口論[こうろん]のあげく、二人[ふたり]は別[わか]れてしまった。
+    vi: Sau trận cãi vã, rốt cuộc hai người chia tay.
+week: 11
+source: curated
+reviewed: false

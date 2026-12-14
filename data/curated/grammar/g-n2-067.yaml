@@ -1,0 +1,19 @@
+id: g-n2-067
+pattern: 〜ものだから／〜もんだから
+level: N2
+connection:
+  - 普通形（なAな／Nな） + ものだから
+meaningVi: Vì (lý do biện minh)
+nuance: Giải thích, biện hộ cho hành vi của mình. Không dùng với mệnh lệnh ở vế sau.
+confusedWith:
+  - g-n3-078
+examples:
+  - ja: 道[みち]が混[こ]んでいたものだから、遅[おく]れてしまいました。
+    vi: Vì đường đông quá nên tôi bị muộn.
+  - ja: あまりに安[やす]かったものだから、つい二[ふた]つも買[か]ってしまった。
+    vi: Vì rẻ quá nên tôi lỡ mua đến hai cái.
+  - ja: 子[こ]どもが熱[ねつ]を出[だ]したもんだから、昨日[きのう]は休[やす]みました。
+    vi: Vì con bị sốt nên hôm qua tôi nghỉ.
+week: 12
+source: curated
+reviewed: false

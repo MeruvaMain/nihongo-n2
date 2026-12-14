@@ -1,0 +1,19 @@
+id: g-n2-098
+pattern: 〜だけに
+level: N2
+connection:
+  - 普通形（なAな／N） + だけに
+meaningVi: Chính vì… nên càng
+nuance: Lý do đặc biệt khiến kết quả càng rõ rệt (có thể tích cực hoặc tiêu cực).
+confusedWith:
+  - g-n2-097
+examples:
+  - ja: 期待[きたい]していただけに、負[ま]けたときのショックは大[おお]きかった。
+    vi: Chính vì kỳ vọng nhiều nên cú sốc khi thua càng lớn.
+  - ja: 彼[かれ]は若[わか]いだけに、覚[おぼ]えるのが早[はや]い。
+    vi: Chính vì còn trẻ nên cậu ấy học càng nhanh.
+  - ja: 初[はじ]めての海外旅行[かいがいりょこう]だけに、楽[たの]しみでしかたがない。
+    vi: Chính vì là chuyến đi nước ngoài đầu tiên nên càng háo hức.
+week: 17
+source: curated
+reviewed: false

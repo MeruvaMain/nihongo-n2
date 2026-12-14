@@ -1,0 +1,19 @@
+id: g-n2-047
+pattern: 〜っこない
+level: N2
+connection:
+  - Vます + っこない
+meaningVi: Không đời nào, làm sao mà… được
+nuance: Khẩu ngữ, phủ định mạnh khả năng. Dùng với người thân.
+confusedWith:
+  - g-n2-039
+examples:
+  - ja: こんなにたくさんの宿題[しゅくだい]、一日[いちにち]で終[お]わりっこない。
+    vi: Ngần này bài tập, làm sao xong trong một ngày được.
+  - ja: 彼[かれ]に言[い]っても、わかりっこないよ。
+    vi: Có nói với anh ta cũng không đời nào hiểu đâu.
+  - ja: 宝[たから]くじなんて、当[あ]たりっこない。
+    vi: Xổ số thì làm gì mà trúng được.
+week: 10
+source: curated
+reviewed: false

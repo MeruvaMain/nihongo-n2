@@ -1,0 +1,19 @@
+id: g-n2-034
+pattern: 〜を除いて／〜を除き
+level: N2
+connection:
+  - N + を除いて
+meaningVi: Ngoại trừ
+nuance: Trang trọng hơn 〜以外. Thường dùng trong thông báo.
+confusedWith:
+  - g-n2-035
+examples:
+  - ja: 日曜日[にちようび]を除[のぞ]いて、毎日[まいにち]営業[えいぎょう]しています。
+    vi: Chúng tôi mở cửa hằng ngày, trừ Chủ nhật.
+  - ja: 一部[いちぶ]の地域[ちいき]を除き、明日[あした]は晴[は]れるでしょう。
+    vi: Trừ một số khu vực, ngày mai trời sẽ nắng.
+  - ja: 彼[かれ]を除[のぞ]いて、全員[ぜんいん]が賛成[さんせい]した。
+    vi: Ngoại trừ anh ấy, tất cả đều tán thành.
+week: 9
+source: curated
+reviewed: false

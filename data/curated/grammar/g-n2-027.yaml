@@ -1,0 +1,19 @@
+id: g-n2-027
+pattern: 〜にしろ〜にしろ／〜にせよ
+level: N2
+connection:
+  - 普通形 / N + にしろ・にせよ
+meaningVi: Dù là A hay B thì đều…; cho dù
+nuance: 'Văn viết hơn 〜にしても. Dạng liệt kê: 行くにしろ行かないにしろ.'
+confusedWith:
+  - g-n2-026
+examples:
+  - ja: 肉[にく]にしろ魚[さかな]にしろ、新鮮[しんせん]なものを選[えら]びたい。
+    vi: Dù thịt hay cá, tôi đều muốn chọn đồ tươi.
+  - ja: どんな理由[りゆう]があるにせよ、暴力[ぼうりょく]は許[ゆる]されない。
+    vi: Dù có lý do gì thì bạo lực cũng không được tha thứ.
+  - ja: 賛成[さんせい]にしろ反対[はんたい]にしろ、意見[いけん]を言[い]ってください。
+    vi: Dù tán thành hay phản đối, xin hãy nói ý kiến.
+week: 9
+source: curated
+reviewed: false

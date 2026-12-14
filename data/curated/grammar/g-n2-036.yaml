@@ -1,0 +1,19 @@
+id: g-n2-036
+pattern: 〜はさておき
+level: N2
+connection:
+  - N + はさておき
+meaningVi: Tạm gác… sang một bên
+nuance: Chuyển trọng tâm sang chuyện quan trọng hơn. Gần 〜はともかく.
+confusedWith:
+  - g-n2-016
+examples:
+  - ja: 冗談[じょうだん]はさておき、本題[ほんだい]に入[はい]りましょう。
+    vi: Đùa thế đủ rồi, vào vấn đề chính thôi.
+  - ja: 費用[ひよう]の問題[もんだい]はさておき、まず計画[けいかく]を立[た]てよう。
+    vi: Tạm gác vấn đề chi phí, trước hết hãy lập kế hoạch.
+  - ja: 誰[だれ]がやるかはさておき、何[なに]をやるかを決[き]めましょう。
+    vi: Ai làm thì để sau, hãy quyết định làm gì trước.
+week: 9
+source: curated
+reviewed: false

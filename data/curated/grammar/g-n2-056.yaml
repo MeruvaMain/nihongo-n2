@@ -1,0 +1,19 @@
+id: g-n2-056
+pattern: 〜末（に）／〜の末
+level: N2
+connection:
+  - Vた / Nの + 末（に）
+meaningVi: Sau một thời gian dài (cố gắng, suy nghĩ) cuối cùng
+nuance: Quá trình vất vả rồi đi đến kết quả (thường trung tính/tích cực). Khác 〜あげく (kết quả xấu).
+confusedWith:
+  - g-n2-057
+examples:
+  - ja: 長[なが]い話[はな]し合[あ]いの末[すえ]、ようやく結論[けつろん]が出[で]た。
+    vi: Sau cuộc thảo luận dài, cuối cùng cũng có kết luận.
+  - ja: いろいろ悩[なや]んだ末[すえ]に、留学[りゅうがく]することにした。
+    vi: Sau nhiều đắn đo, tôi quyết định đi du học.
+  - ja: 激[はげ]しい戦[たたか]いの末[すえ]、私[わたし]たちのチームが勝[か]った。
+    vi: Sau trận đấu căng thẳng, đội chúng tôi đã thắng.
+week: 11
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-117
+pattern: 〜かのようだ／〜かのように
+level: N2
+connection:
+  - 普通形（なA・N（である）） + かのようだ
+meaningVi: Cứ như thể là (thực ra không phải)
+nuance: So sánh với điều không có thật. Mạnh hơn 〜ようだ (ví von).
+confusedWith:
+  - g-n2-116
+examples:
+  - ja: 彼[かれ]は何[なに]も知[し]らないかのような顔[かお]をしている。
+    vi: Anh ta làm mặt cứ như thể không biết gì.
+  - ja: 今日[きょう]は春[はる]が来[き]たかのように暖[あたた]かい。
+    vi: Hôm nay ấm cứ như mùa xuân đã đến.
+  - ja: 彼女[かのじょ]は自分[じぶん]が社長[しゃちょう]であるかのように話[はな]す。
+    vi: Cô ta nói chuyện cứ như thể mình là giám đốc.
+week: 20
+source: curated
+reviewed: false

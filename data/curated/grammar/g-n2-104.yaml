@@ -1,0 +1,19 @@
+id: g-n2-104
+pattern: 〜にかけては
+level: N2
+connection:
+  - N + にかけては
+meaningVi: Về mặt… thì (không ai bằng)
+nuance: 'Khen kỹ năng nổi trội ở một lĩnh vực: 料理の腕にかけては誰にも負けない.'
+confusedWith:
+  - g-n2-021
+examples:
+  - ja: 足[あし]の速[はや]さにかけては、彼[かれ]はクラスで一番[いちばん]だ。
+    vi: Về tốc độ chạy thì cậu ấy nhất lớp.
+  - ja: 料理[りょうり]の腕[うで]にかけては、母[はは]にかなう人[ひと]はいない。
+    vi: Về tay nghề nấu ăn thì không ai bằng mẹ tôi.
+  - ja: 数学[すうがく]にかけては、彼女[かのじょ]の右[みぎ]に出[で]る者[もの]はいない。
+    vi: Về toán học thì không ai vượt được cô ấy.
+week: 18
+source: curated
+reviewed: false

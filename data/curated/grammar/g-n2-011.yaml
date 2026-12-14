@@ -1,0 +1,19 @@
+id: g-n2-011
+pattern: 〜をもとに（して）
+level: N2
+connection:
+  - N + をもとに
+meaningVi: Lấy… làm cơ sở, chất liệu
+nuance: Dùng A làm nguyên liệu, gợi ý để tạo ra B (thường là tác phẩm, kế hoạch).
+confusedWith:
+  - g-n2-010
+examples:
+  - ja: この小説[しょうせつ]は作者[さくしゃ]の体験[たいけん]をもとに書[か]かれている。
+    vi: Cuốn tiểu thuyết này được viết dựa trên trải nghiệm của tác giả.
+  - ja: アンケートの結果[けっか]をもとにして、新商品[しんしょうひん]を開発[かいはつ]した。
+    vi: Dựa vào kết quả khảo sát, chúng tôi phát triển sản phẩm mới.
+  - ja: 昔話[むかしばなし]をもとにした映画[えいが]が人気[にんき]だ。
+    vi: Bộ phim dựa trên truyện cổ tích đang được yêu thích.
+week: 7
+source: curated
+reviewed: false

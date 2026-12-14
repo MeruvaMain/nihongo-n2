@@ -1,0 +1,19 @@
+id: g-n2-048
+pattern: 〜まい
+level: N2
+connection:
+  - "Vる（nhóm II, III: Vない／Vる） + まい"
+meaningVi: Quyết không…; chắc là không…
+nuance: 'Hai nghĩa: ý chí phủ định (二度と行くまい) và suy đoán phủ định (雨は降るまい). Văn viết.'
+confusedWith:
+  - g-n2-039
+examples:
+  - ja: あんな失敗[しっぱい]は二度[にど]と繰[く]り返[かえ]すまいと決心[けっしん]した。
+    vi: Tôi quyết tâm sẽ không lặp lại thất bại như thế lần nữa.
+  - ja: この空[そら]なら、雨[あめ]は降[ふ]るまい。
+    vi: Trời thế này thì chắc không mưa đâu.
+  - ja: 彼[かれ]はもう戻[もど]って来[こ]まい。
+    vi: Chắc anh ấy sẽ không quay lại nữa.
+week: 10
+source: curated
+reviewed: false

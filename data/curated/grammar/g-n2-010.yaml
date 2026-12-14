@@ -1,0 +1,19 @@
+id: g-n2-010
+pattern: 〜に基づいて／〜に基づく
+level: N2
+connection:
+  - N + に基づいて
+meaningVi: Dựa trên (căn cứ, dữ liệu, quy định)
+nuance: Căn cứ chính xác, khách quan. Khác 〜をもとに (lấy làm chất liệu để sáng tạo).
+confusedWith:
+  - g-n2-011
+examples:
+  - ja: この映画[えいが]は事実[じじつ]に基づいて作[つく]られた。
+    vi: Bộ phim này được làm dựa trên sự thật.
+  - ja: 調査[ちょうさ]の結果[けっか]に基づき、計画[けいかく]を修正[しゅうせい]した。
+    vi: Dựa trên kết quả khảo sát, chúng tôi đã điều chỉnh kế hoạch.
+  - ja: 法律[ほうりつ]に基づく手続[てつづ]きが必要[ひつよう]だ。
+    vi: Cần thủ tục dựa theo pháp luật.
+week: 7
+source: curated
+reviewed: false

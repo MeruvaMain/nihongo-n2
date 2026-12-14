@@ -1,0 +1,19 @@
+id: g-n2-054
+pattern: 〜際（に）／〜際は
+level: N2
+connection:
+  - N の / Vる・Vた + 際（に）
+meaningVi: Khi, lúc (trang trọng)
+nuance: Trang trọng hơn 〜とき; hay dùng trong thông báo, hướng dẫn.
+confusedWith:
+  - g-n2-002
+examples:
+  - ja: お帰[かえ]りの際[さい]は、忘[わす]れ物[もの]にご注意[ちゅうい]ください。
+    vi: Khi ra về, xin chú ý đừng để quên đồ.
+  - ja: 非常[ひじょう]の際[さい]は、このボタンを押[お]してください。
+    vi: Khi khẩn cấp, xin hãy nhấn nút này.
+  - ja: 前回[ぜんかい]お会[あ]いした際[さい]に、名刺[めいし]をいただきました。
+    vi: Lần gặp trước, tôi đã nhận danh thiếp của anh.
+week: 11
+source: curated
+reviewed: false

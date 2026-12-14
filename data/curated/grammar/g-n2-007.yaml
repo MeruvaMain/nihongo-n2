@@ -1,0 +1,20 @@
+id: g-n2-007
+pattern: 〜に伴って／〜に伴い／〜に伴う
+level: N2
+connection:
+  - N / Vる + に伴って
+meaningVi: Cùng với, kéo theo (sự thay đổi)
+nuance: Thay đổi lớn A kéo theo thay đổi B. Văn viết, trang trọng hơn 〜につれて.
+confusedWith:
+  - g-n2-008
+  - g-n2-006
+examples:
+  - ja: 人口[じんこう]の増加[ぞうか]に伴って、住宅[じゅうたく]が不足[ふそく]してきた。
+    vi: Cùng với sự gia tăng dân số, nhà ở bắt đầu thiếu.
+  - ja: 工事[こうじ]に伴い、この道[みち]は通行止[つうこうど]めになります。
+    vi: Do thi công, con đường này sẽ bị cấm lưu thông.
+  - ja: 経済[けいざい]の発展[はってん]に伴う環境問題[かんきょうもんだい]が深刻[しんこく]だ。
+    vi: Các vấn đề môi trường đi kèm phát triển kinh tế đang nghiêm trọng.
+week: 7
+source: curated
+reviewed: false

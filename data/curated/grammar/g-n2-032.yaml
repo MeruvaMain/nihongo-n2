@@ -1,0 +1,19 @@
+id: g-n2-032
+pattern: 〜をきっかけに（して）
+level: N2
+connection:
+  - N / Vた + の + をきっかけに
+meaningVi: Nhân dịp, nhờ cơ hội… mà bắt đầu
+nuance: Sự kiện A là cơ hội dẫn đến thay đổi B. Khẩu ngữ hơn 〜を契機に.
+confusedWith:
+  - g-n2-033
+examples:
+  - ja: 留学[りゅうがく]をきっかけに、日本[にほん]の文化[ぶんか]に興味[きょうみ]を持[も]った。
+    vi: Nhân dịp du học, tôi bắt đầu quan tâm văn hóa Nhật.
+  - ja: 病気[びょうき]をきっかけにして、たばこをやめた。
+    vi: Nhân lần bị bệnh, tôi đã bỏ thuốc lá.
+  - ja: 彼女[かのじょ]と知[し]り合[あ]ったのは、友人[ゆうじん]の結婚式[けっこんしき]がきっかけだった。
+    vi: Tôi quen cô ấy là nhờ đám cưới của một người bạn.
+week: 9
+source: curated
+reviewed: false

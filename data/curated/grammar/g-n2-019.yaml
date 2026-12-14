@@ -1,0 +1,20 @@
+id: g-n2-019
+pattern: 〜のみならず
+level: N2
+connection:
+  - N / 普通形 + のみならず
+meaningVi: Không chỉ… mà còn (văn viết)
+nuance: Văn viết, trang trọng của 〜だけでなく. Vế sau thường có も.
+confusedWith:
+  - g-n2-020
+  - g-n2-018
+examples:
+  - ja: この問題[もんだい]は日本[にほん]のみならず、世界全体[せかいぜんたい]の問題[もんだい]だ。
+    vi: Vấn đề này không chỉ của Nhật mà là của toàn thế giới.
+  - ja: 彼[かれ]は勉強[べんきょう]のみならず、スポーツも得意[とくい]だ。
+    vi: Cậu ấy không chỉ học giỏi mà còn giỏi thể thao.
+  - ja: 環境[かんきょう]を守[まも]ることは、自分[じぶん]のためのみならず、子孫[しそん]のためでもある。
+    vi: Bảo vệ môi trường không chỉ vì bản thân mà còn vì con cháu.
+week: 8
+source: curated
+reviewed: false

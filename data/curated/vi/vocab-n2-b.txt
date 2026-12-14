@@ -1,0 +1,431 @@
+# Nghĩa tiếng Việt cho kho từ vựng N2 (phần 2). Dạng: từ|nghĩa
+校庭|sân trường
+肯定|khẳng định
+高度|độ cao; cao cấp, tiên tiến
+高等|cao cấp, bậc cao
+合同|hợp nhất, chung
+高等学校|trường trung học phổ thông
+公表|công bố
+鉱物|khoáng vật
+公務|công vụ
+項目|hạng mục
+紅葉|lá đỏ mùa thu
+合理|hợp lý
+合流|hợp lưu, nhập vào
+効力|hiệu lực
+焦がす|làm cháy, làm khét
+国王|quốc vương
+国立|quốc lập
+ご苦労様|cảm ơn anh/chị đã vất vả
+焦げる|bị cháy, khét
+凍える|lạnh cóng
+心当たり|có manh mối, biết sơ qua
+心得る|hiểu rõ, nắm vững
+腰掛け|ghế ngồi
+腰掛|ghế ngồi
+腰掛ける|ngồi xuống
+五十音|bảng 50 âm
+個体|cá thể
+小遣い|tiền tiêu vặt
+コック|đầu bếp; vòi nước
+こっそり|lén lút, rón rén
+古典|cổ điển, tác phẩm kinh điển
+言葉遣い|cách ăn nói
+御無沙汰|lâu không liên lạc
+御免|xin lỗi; từ chối
+小指|ngón út
+娯楽|giải trí
+御覧|(kính ngữ) xem
+コレクション|bộ sưu tập
+転がす|lăn
+転がる|lăn; ngã lăn
+紺|màu xanh đậm
+コンクール|cuộc thi
+混合|hỗn hợp, trộn lẫn
+コンセント|ổ cắm điện
+献立|thực đơn
+サークル|câu lạc bộ
+再|tái ~, ~ lại
+在学|đang học (tại trường)
+再三|nhiều lần
+祭日|ngày lễ
+催促|hối thúc
+採点|chấm điểm
+災難|tai nạn, tai họa
+裁縫|may vá
+材木|gỗ xây dựng
+サイレン|còi báo động
+逆さ|ngược, lộn ngược
+捜す|tìm kiếm
+遡る|ngược dòng; truy ngược về
+酒場|quán rượu
+先程|lúc nãy
+索引|mục lục tra cứu
+作者|tác giả
+削除|xóa bỏ
+作成|soạn, lập (tài liệu)
+作製|chế tạo
+探る|dò tìm, thăm dò
+囁く|thì thầm
+匙|cái thìa
+座敷|phòng trải chiếu tatami
+差し支え|trở ngại
+差し引き|khấu trừ; số dư
+刺身|gỏi cá sống
+流石|quả là, đúng là
+撮影|chụp ảnh, quay phim
+雑音|tạp âm
+さっさと|nhanh gọn
+早速|ngay lập tức
+錆|gỉ sét
+錆びる|bị gỉ
+座布団|đệm ngồi
+妨げる|cản trở
+サラリーマン|nhân viên văn phòng
+騒がしい|ồn ào
+三角|hình tam giác
+算数|số học
+産地|nơi sản xuất
+サンプル|mẫu
+山林|rừng núi
+シーズン|mùa
+シーツ|ga trải giường
+明明後日|ngày kìa (3 ngày nữa)
+寺院|chùa chiền
+自衛|tự vệ
+塩辛い|mặn
+司会|dẫn chương trình
+四角い|vuông
+仕方がない|đành chịu, không còn cách nào
+時間割|thời khóa biểu
+敷地|khu đất
+敷く|trải
+茂る|um tùm
+持参|mang theo
+磁石|nam châm
+四捨五入|làm tròn số
+始終|suốt, luôn luôn
+自習|tự học
+静まる|lắng xuống, yên tĩnh lại
+姿勢|tư thế; thái độ
+自然科学|khoa học tự nhiên
+時速|tốc độ theo giờ
+子孫|con cháu
+死体|xác chết
+下書き|bản nháp
+自宅|nhà riêng
+下町|khu phố cổ bình dân
+自治|tự trị
+実感|cảm nhận thực sự
+実習|thực tập
+実績|thành tích thực tế
+執筆|viết (bài, sách)
+実物|vật thật
+実用|thực dụng
+実例|ví dụ thực tế
+失恋|thất tình
+指定|chỉ định
+私鉄|đường sắt tư nhân
+縛る|trói, buộc
+地盤|nền đất
+紙幣|tiền giấy
+萎む|héo, xẹp
+絞る|vắt; thu hẹp
+縞|sọc
+氏名|họ tên
+締切|hạn chót
+締め切る|đóng, hết hạn
+地面|mặt đất
+ジャーナリスト|nhà báo
+社会科学|khoa học xã hội
+しゃがむ|ngồi xổm
+蛇口|vòi nước
+弱点|điểm yếu
+車庫|nhà để xe
+車掌|nhân viên soát vé tàu
+写生|vẽ ký họa
+社説|xã luận
+シャッター|cửa cuốn; màn trập
+車輪|bánh xe
+洒落|câu đùa chơi chữ
+集会|cuộc họp mặt
+住居|nơi ở
+集金|thu tiền
+集合|tập hợp
+習字|tập viết chữ
+修繕|sửa chữa
+終点|bến cuối
+重点|trọng điểm
+就任|nhậm chức
+周辺|xung quanh, vùng lân cận
+重役|ban giám đốc
+終了|kết thúc
+重量|trọng lượng
+重力|trọng lực
+熟語|thành ngữ; từ ghép Hán
+祝日|ngày lễ
+縮小|thu nhỏ, cắt giảm
+受験|dự thi
+主語|chủ ngữ
+主人|chồng (tôi); chủ
+出勤|đi làm
+寿命|tuổi thọ
+主役|vai chính
+受話器|ống nghe điện thoại
+循環|tuần hoàn
+巡査|cảnh sát tuần tra
+順序|thứ tự
+純情|trong sáng, ngây thơ
+純粋|thuần khiết
+諸|các ~, nhiều ~
+消化|tiêu hóa
+小学生|học sinh tiểu học
+将棋|cờ tướng Nhật
+蒸気|hơi nước
+定規|thước kẻ
+上級|cao cấp
+商業|thương nghiệp
+消極的|tiêu cực, thụ động
+賞金|tiền thưởng
+上下|trên dưới, lên xuống
+障子|cửa giấy shoji
+商社|công ty thương mại
+乗車|lên xe
+上旬|thượng tuần (đầu tháng)
+小数|số thập phân
+生ずる|phát sinh
+商店|cửa hàng
+焦点|tiêu điểm
+消毒|khử trùng
+勝敗|thắng bại
+蒸発|bốc hơi; biến mất
+上品|thanh lịch
+勝負|thắng thua; cuộc đấu
+小便|nước tiểu
+消防署|trạm cứu hỏa
+正味|khối lượng tịnh
+正面|chính diện
+消耗|tiêu hao
+初級|sơ cấp
+助教授|phó giáo sư
+食塩|muối ăn
+職人|thợ thủ công
+職場|nơi làm việc
+初旬|đầu tháng
+書籍|sách vở
+食器|bát đĩa
+ショップ|cửa hàng
+書店|hiệu sách
+書道|thư pháp
+初歩|bước đầu, cơ bản
+白髪|tóc bạc
+シリーズ|loạt, bộ
+知り合い|người quen
+私立|tư thục, tư lập
+汁|nước canh; nước ép
+素人|người nghiệp dư
+芯|lõi, ruột (bút chì)
+新幹線|tàu cao tốc Shinkansen
+真空|chân không
+人事|nhân sự
+心身|thân tâm
+信ずる|tin tưởng
+人造|nhân tạo
+寝台|giường
+診断|chẩn đoán
+侵入|xâm nhập
+人文科学|khoa học nhân văn
+人命|sinh mạng con người
+深夜|đêm khuya
+森林|rừng
+親類|họ hàng
+神話|thần thoại
+水産|thủy sản
+炊事|nấu nướng
+水蒸気|hơi nước
+水素|hydro
+垂直|thẳng đứng, vuông góc
+推定|ước đoán
+水滴|giọt nước
+水筒|bình nước
+随筆|tùy bút
+水分|độ ẩm, nước
+水平|nằm ngang
+水平線|đường chân trời (trên biển)
+水面|mặt nước
+水曜|thứ Tư
+図々しい|trơ tráo
+ずうっと|suốt, mãi
+末っ子|con út
+スカーフ|khăn quàng
+図鑑|sách tranh minh họa
+隙|kẽ hở; sơ hở
+杉|cây tuyết tùng
+好き嫌い|thích và ghét; kén chọn
+好き好き|tùy sở thích
+透き通る|trong suốt
+隙間|khe hở
+スクール|trường học
+少なくとも|ít nhất
+図形|hình vẽ
+鈴|chuông nhỏ
+涼む|hóng mát
+スタート|bắt đầu
+スチュワーデス|tiếp viên hàng không
+すっきり|sảng khoái, gọn gàng
+ステージ|sân khấu
+ストッキング|tất da
+ストップ|dừng
+素直|ngoan ngoãn, thẳng thắn
+頭脳|đầu óc, trí tuệ
+スピーカー|loa
+図表|biểu đồ
+スマート|thon gọn; thông minh, sành điệu
+住まい|chỗ ở
+相撲|vật sumo
+スライド|trang chiếu
+ずらす|dời, lệch đi
+ずらり|xếp thành hàng dài
+スリッパ|dép đi trong nhà
+狡い|ranh mãnh, không công bằng
+寸法|kích thước
+税関|hải quan
+製作|chế tạo, sản xuất
+制作|sáng tác (phim, tác phẩm)
+清書|chép sạch
+青少年|thanh thiếu niên
+整数|số nguyên
+清掃|dọn dẹp vệ sinh
+生存|sinh tồn
+政党|đảng chính trị
+性能|tính năng
+整備|bảo dưỡng; hoàn thiện
+成分|thành phần
+性別|giới tính
+正方形|hình vuông
+正門|cổng chính
+成立|thành lập; được thông qua
+西暦|dương lịch
+背負う|cõng, gánh vác
+赤道|xích đạo
+折角|mất công; hiếm khi có
+接近|tiếp cận
+接する|tiếp xúc
+せっせと|cần mẫn, chăm chỉ
+接続|kết nối; nối chuyến
+瀬戸物|đồ gốm sứ
+迫る|đến gần; ép buộc
+ゼミ|lớp chuyên đề, seminar
+せめて|ít nhất thì
+セメント|xi măng
+栓|nút, nắp
+前後|trước sau; khoảng
+全集|toàn tập
+扇子|quạt xếp
+専制|chuyên chế
+先祖|tổ tiên
+先端|đầu mút; tiên tiến
+センチ|xen-ti-mét
+先頭|đầu (hàng), dẫn đầu
+全般|toàn bộ, chung
+扇風機|quạt điện
+洗面|rửa mặt
+全力|toàn lực
+線路|đường ray
+総|tổng ~, toàn ~
+相違|khác biệt
+雑巾|giẻ lau
+増減|tăng giảm
+倉庫|nhà kho
+相互|lẫn nhau
+創作|sáng tác
+葬式|đám tang
+造船|đóng tàu
+騒々しい|ồn ào náo nhiệt
+増大|gia tăng
+そうっと|nhẹ nhàng, khẽ khàng
+送別|tiễn biệt
+草履|dép rơm Nhật
+総理大臣|thủ tướng
+送料|phí vận chuyển
+属する|thuộc về
+続々|liên tiếp
+速達|chuyển phát nhanh
+測定|đo đạc
+測量|đo đạc, khảo sát
+速力|tốc độ
+素質|tố chất
+祖先|tổ tiên
+そそっかしい|hấp tấp, cẩu thả
+卒直|thẳng thắn
+率直|thẳng thắn
+その他|ngoài ra, khác
+剃る|cạo
+それなのに|thế mà
+逸れる|lệch hướng, lạc đề
+算盤|bàn tính
+存じる|(khiêm nhường) biết, nghĩ
+損得|được mất, lời lỗ
+第|thứ ~
+タイア|lốp xe
+大学院|cao học
+大工|thợ mộc
+体系|hệ thống
+太鼓|trống
+対策|đối sách
+大して|(không) mấy, (không) lắm
+大小|lớn nhỏ
+体制|thể chế
+体積|thể tích
+大層|rất, vô cùng
+体操|thể dục
+大木|cây to
+代名詞|đại từ
+ダイヤグラム|biểu đồ (lịch chạy tàu)
+ダイヤモンド|kim cương
+ダイヤル|quay số
+対立|đối lập
+田植え|cấy lúa
+絶えず|không ngừng
+楕円|hình elip
+耕す|cày cấy
+滝|thác nước
+蓄える|tích trữ
+竹|tre
+但し|tuy nhiên, với điều kiện
+立ち止まる|đứng lại
+脱線|trật bánh; lạc đề
+妥当|thỏa đáng
+例える|ví von, so sánh
+頼もしい|đáng tin cậy
+ダブル|đôi
+ダム|đập nước
+溜息|tiếng thở dài
+足る|đủ
+短期|ngắn hạn
+炭鉱|mỏ than
+短所|khuyết điểm
+淡水|nước ngọt
+断水|cúp nước
+単数|số ít
+団地|khu chung cư
+断定|khẳng định dứt khoát
+短編|truyện ngắn, phim ngắn
+田ぼ|ruộng lúa
+誓う|thề
+地下水|nước ngầm
+近々|sắp tới
+近付ける|đưa lại gần
+近寄る|lại gần
+力強い|mạnh mẽ
+地質|địa chất
+知人|người quen
+地帯|vùng, khu vực
+縮む|co lại
+縮める|rút ngắn
+縮れる|xoăn
+チップ|tiền boa
+地点|địa điểm
+地名|địa danh
+着々|đều đặn, từng bước
+中間|ở giữa, trung gian

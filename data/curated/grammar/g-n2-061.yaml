@@ -1,0 +1,19 @@
+id: g-n2-061
+pattern: 〜まみれ
+level: N2
+connection:
+  - N + まみれ
+meaningVi: Bê bết, dính đầy (chất lỏng, bụi)
+nuance: 'Dính bẩn khắp bề mặt: 汗まみれ, 泥まみれ, 血まみれ. Khác 〜だらけ (nhiều, lộn xộn).'
+confusedWith:
+  - g-n3-094
+examples:
+  - ja: 子[こ]どもたちは泥[どろ]まみれになって遊[あそ]んでいた。
+    vi: Lũ trẻ chơi đến người bê bết bùn.
+  - ja: 汗[あせ]まみれのシャツを着替[きが]えた。
+    vi: Tôi thay chiếc áo ướt đẫm mồ hôi.
+  - ja: 倉庫[そうこ]の荷物[にもつ]はほこりまみれだった。
+    vi: Đồ trong nhà kho phủ đầy bụi.
+week: 12
+source: curated
+reviewed: false

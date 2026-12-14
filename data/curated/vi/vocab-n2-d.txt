@@ -1,0 +1,426 @@
+# Nghĩa tiếng Việt cho kho từ vựng N2 (phần 4). Dạng: từ|nghĩa
+真っ白|trắng tinh
+祭る|thờ cúng
+窓口|quầy giao dịch
+真似る|bắt chước
+マフラー|khăn quàng cổ
+間も無く|chẳng bao lâu nữa
+間もなく|chẳng bao lâu nữa, sắp
+マラソン|marathon
+稀|hiếm
+回り道|đường vòng
+満員|chật kín người
+マンション|căn hộ chung cư
+満点|điểm tuyệt đối
+未|chưa ~
+見上げる|ngước nhìn; ngưỡng mộ
+見送る|tiễn; bỏ qua (cơ hội)
+見下ろす|nhìn xuống
+見掛け|vẻ bề ngoài
+三日月|trăng lưỡi liềm
+岬|mũi đất
+ミシン|máy khâu
+自ら|tự mình
+水着|đồ bơi
+見出し|tiêu đề
+道順|lộ trình
+見詰める|nhìn chằm chằm
+見直す|xem lại; đánh giá lại
+見慣れる|quen mắt
+醜い|xấu xí
+実る|ra quả; có kết quả
+身分|thân phận
+見本|hàng mẫu
+見舞う|thăm (người ốm)
+未満|chưa đến, dưới
+名字|họ
+ミリ|mi-li
+民間|dân sự, tư nhân
+民主|dân chủ
+民謡|dân ca
+無限|vô hạn
+無地|trơn (không hoa văn)
+矛盾|mâu thuẫn
+無数|vô số
+紫|màu tím
+群れ|bầy, đàn
+姪|cháu gái
+名作|danh tác
+名所|danh lam thắng cảnh
+迷信|mê tín
+命ずる|ra lệnh; bổ nhiệm
+名物|đặc sản
+銘々|mỗi người
+恵まれる|được ban cho, may mắn có
+巡る|đi vòng quanh
+目指す|nhắm đến
+目覚し|đồng hồ báo thức
+目下|hiện tại
+目印|dấu hiệu, mốc
+目立つ|nổi bật
+めっきり|rõ rệt
+メニュー|thực đơn
+目安|tiêu chuẩn tham khảo
+免税|miễn thuế
+面積|diện tích
+面倒臭い|phiền phức, ngại làm
+モーター|động cơ
+儲かる|có lời
+儲ける|kiếm lời
+申し訳ない|thật có lỗi
+木材|gỗ
+目次|mục lục
+凭れる|dựa vào; đầy bụng
+モダン|hiện đại
+餅|bánh dày mochi
+モデル|người mẫu; mô hình
+元々|vốn dĩ
+物置|nhà kho
+物語る|kể; nói lên
+物差し|thước đo
+物凄い|khủng khiếp, ghê gớm
+モノレール|tàu một ray
+揉む|xoa bóp; vò
+催し|sự kiện
+盛る|xới, bày (đồ ăn)
+問答|hỏi đáp
+喧しい|ồn ào; khó tính
+夜間|ban đêm
+役者|diễn viên
+役所|cơ quan hành chính
+役人|công chức
+薬品|dược phẩm, hóa chất
+役目|nhiệm vụ
+火傷|bỏng
+夜行|tàu đêm; đi đêm
+矢印|mũi tên
+家主|chủ nhà
+軟らかい|mềm
+遊園地|công viên giải trí
+夕刊|báo chiều
+郵送|gửi bưu điện
+夕立|mưa rào chiều
+夕日|mặt trời lặn
+悠々|thong thả, ung dung
+有料|mất phí
+浴衣|áo yukata
+行方|tung tích
+湯気|hơi nước bốc lên
+輸血|truyền máu
+輸送|vận chuyển
+湯飲み|chén uống trà
+湯飲|chén uống trà
+緩い|lỏng; thoai thoải; dễ dãi
+溶岩|dung nham
+用語|thuật ngữ
+要旨|ý chính
+幼児|trẻ nhỏ
+容積|dung tích
+幼稚|ấu trĩ
+幼稚園|mẫu giáo
+用途|công dụng
+羊毛|lông cừu
+漸く|cuối cùng thì
+要領|điểm mấu chốt; cách làm
+欲張り|tham lam
+余計|thừa, không cần thiết
+余所|nơi khác
+四つ角|ngã tư
+酔っ払い|người say rượu
+予備|dự bị
+呼び掛ける|kêu gọi
+呼び出す|gọi ra
+蘇る|hồi sinh
+慶ぶ|vui mừng
+来日|đến Nhật
+落第|thi trượt, lưu ban
+ラッシュアワー|giờ cao điểm
+欄|cột, mục (trên báo)
+ランチ|bữa trưa
+ランニング|chạy bộ; áo ba lỗ
+乱暴|thô bạo
+理科|môn khoa học
+利害|lợi hại
+リズム|nhịp điệu
+リットル|lít
+リポート|báo cáo
+リボン|ruy băng
+略す|viết tắt, lược bỏ
+流域|lưu vực
+両|cả hai ~
+両側|hai bên
+漁師|ngư dân
+領事|lãnh sự
+領収|nhận tiền
+臨時|lâm thời
+留守番|trông nhà
+零点|điểm không
+冷凍|đông lạnh
+レインコート|áo mưa
+レクリェーション|giải trí
+レジャー|giải trí
+列島|quần đảo
+煉瓦|gạch
+連合|liên hiệp
+レンズ|thấu kính
+ローマ字|chữ Latinh (romaji)
+録音|ghi âm
+ロッカー|tủ khóa
+ロビー|sảnh
+論ずる|bàn luận
+和|kiểu Nhật; hòa
+和英|Nhật – Anh
+我|của chúng ta, của tôi
+若々しい|trẻ trung
+詫びる|xin lỗi
+和服|trang phục Nhật
+割合に|tương đối
+割算|phép chia
+割と|tương đối
+割引|giảm giá
+ワンピース|váy liền
+ごと|cả ~ (ăn cả vỏ…)
+さす|che (ô)
+いち|số một ~
+おしまい|kết thúc, xong đời
+化|~ hóa
+難い|khó mà ~
+がち|hay ~, thường ~
+刊|ấn bản ~
+巻|tập (sách)
+館|~ quán, tòa nhà
+期|thời kỳ ~
+器|dụng cụ ~
+教|đạo ~, tôn giáo
+きる|làm xong hết ~
+圏|vùng ~, khu vực ~
+校|trường ~
+産|sản xuất tại ~
+時間目|tiết thứ ~
+社|công ty ~
+省|bộ ~
+勝|trận thắng
+条|điều (luật)
+済|đã ~ xong
+船|tàu ~
+戦|trận đấu ~
+沿い|dọc theo ~
+艘|chiếc (thuyền)
+団|đoàn ~
+帳|sổ ~
+遣い|cách dùng ~
+滴|giọt
+等|hạng ~
+ところ|sắp ~, đang ~
+泊|đêm (lưu trú)
+病|bệnh ~
+遍|lần
+ほう|phía (so sánh)
+もち|người có ~
+領|lãnh thổ ~
+論|lý luận ~
+あいまい|mơ hồ
+あくび|ngáp
+飽くまで|đến cùng
+あちらこちら|chỗ này chỗ kia
+あぶる|nướng, hơ lửa
+あふれる|tràn ra
+あみもの|đồ đan
+あらわす|viết, xuất bản (sách)
+あれこれ|cái này cái kia
+言い付ける|ra lệnh; mách
+いきなり|đột ngột
+いちいち|từng cái một
+一段と|hơn hẳn
+行っていらっしゃい|đi nhé
+いってきます|con đi đây
+いってまいります|tôi đi đây (lịch sự)
+いよいよ|cuối cùng thì; càng ngày càng
+うどん|mì udon
+うなずく|gật đầu
+羨む|ghen tị
+うんと|rất nhiều
+おおざっぱ|qua loa, đại khái
+大凡|khoảng, đại khái
+おかけください|xin mời ngồi
+おかげさまで|nhờ trời, nhờ anh chị
+おかず|thức ăn kèm cơm
+おかまいなく|xin đừng bận tâm
+お気の毒に|thật đáng tiếc cho anh/chị
+お元気で|giữ gìn sức khỏe nhé
+伯父さん|bác (trai)
+小父さん|chú (người lạ)
+叔父さん|chú, cậu
+お世話になりました|cảm ơn đã giúp đỡ
+小母さん|cô, bác gái (người lạ)
+おはよう|chào buổi sáng
+お待ちください|xin vui lòng chờ
+おまちどおさま|xin lỗi đã để chờ
+おめでたい|đáng mừng
+おやつ|đồ ăn vặt
+かけざん|phép nhân
+火口|miệng núi lửa
+かしこまりました|vâng, tôi hiểu rồi
+かしょ|chỗ, đoạn
+かじる|gặm
+下線|gạch chân
+加速度|gia tốc
+かたかな|chữ katakana
+かたづく|được dọn gọn; được giải quyết
+勝手に|tự tiện
+かび|nấm mốc
+構いません|không sao
+からかう|trêu chọc
+かるた|bài karuta
+寒帯|hàn đới
+きっかけ|cơ hội, nguyên cớ
+くしゃみ|hắt hơi
+くたびれる|mệt mỏi; sờn cũ
+くだらない|vớ vẩn, vô giá trị
+くっつく|dính vào
+くっつける|gắn vào
+くどい|dài dòng; đậm (vị)
+くるむ|bọc, gói
+くれぐれも|mong rằng, hết sức
+形容動詞|tính từ đuôi na
+激増|tăng vọt
+現|hiện ~, đương nhiệm
+高|cao ~
+こうして|như thế này
+こうようもみじ|cây phong lá đỏ
+こくせき|quốc tịch
+こしらえる|làm, chế tạo
+ごちそうさま|cảm ơn vì bữa ăn
+こちらこそ|chính tôi mới phải (cảm ơn)
+言付ける|nhắn lại
+こないだ|hôm nọ
+ゴム|cao su
+ごめんください|xin lỗi có ai ở nhà không
+堪える|chịu đựng, nhịn
+コンクリート|bê tông
+こんばんは|chào buổi tối
+最|nhất ~
+逆様|lộn ngược
+一昨昨日|ba ngày trước
+さようなら|tạm biệt
+さわやか|sảng khoái
+仕上がる|hoàn thành
+しいんと|im phăng phắc
+塩辛|mắm (mực)
+しかくしかくい|vuông vức
+しつこい|dai dẳng, lằng nhằng
+しっぽ|đuôi
+しつれいしました|xin lỗi
+しびれる|tê
+しぼむ|héo, xẹp
+しみじみ|thấm thía
+しめた|tốt rồi, được rồi
+しめる|ẩm ướt
+しゃっくり|nấc cụt
+しゃぶる|mút
+じゃんけん|oẳn tù tì
+重|nặng ~, trùng ~
+じゅうたん|thảm
+述語|vị ngữ
+順々|lần lượt
+初|đầu tiên ~
+しょうがない|đành chịu
+しわ|nếp nhăn
+針路|hướng đi
+すまない|xin lỗi
+ぜひとも|nhất định
+台詞|lời thoại
+先々月|tháng trước nữa
+先々週|tuần trước nữa
+そういえば|nói mới nhớ
+そのころ|hồi đó
+そのため|vì vậy
+それなら|nếu vậy thì
+それはいけませんね|thế thì không được rồi
+存ずる|(khiêm nhường) biết, nghĩ
+だいいち|trước hết, thứ nhất
+ただいま|tôi về rồi; ngay bây giờ
+たちまち|ngay lập tức
+ためらう|do dự
+だらしない|luộm thuộm
+短|ngắn ~
+たんす|tủ ngăn kéo
+ちぎる|xé nhỏ
+茶色い|màu nâu
+直流|dòng điện một chiều
+ついで|nhân tiện
+つうか|tiền tệ
+通ずる|thông tới; hiểu được
+つまずく|vấp ngã
+低|thấp ~
+でたらめ|bậy bạ, linh tinh
+点々|lấm tấm; rải rác
+どういたしまして|không có gì
+同格|ngang hàng
+通り掛かる|tình cờ đi ngang
+とっくに|từ lâu rồi
+ともかく|dù sao đi nữa
+傾らか|thoai thoải
+なにしろ|dù sao thì
+何々|cái gì cơ; như thế này thế kia
+生意気な|hỗn hào
+なんとなく|không hiểu sao
+なんとも|(không) gì cả; thật là
+ねじ|đinh vít
+捩る|vặn
+のこぎり|cái cưa
+バイバイ|tạm biệt
+ばからしい|ngớ ngẩn
+はきはき|rõ ràng, lưu loát
+バケツ|cái xô
+はじめまして|rất vui được gặp
+斜|xiên chéo
+ばつ|dấu X (sai)
+話中|đang nói chuyện; máy bận
+ばね|lò xo
+はめる|lắp vào; đeo (nhẫn, găng)
+引っ繰り返す|lật ngược
+ひとまず|tạm thời
+ひとりでに|tự nhiên, tự động
+ひゃっかじてん|bách khoa toàn thư
+ふくめる|bao gồm
+ふざける|đùa cợt
+無沙汰|lâu không liên lạc
+ぶらさげる|đeo lủng lẳng
+古|cũ ~
+へそ|rốn
+防|phòng ~
+坊や|cậu bé
+ぼろ|giẻ rách
+ほんの|chỉ là, chút xíu
+まく|cuộn, quấn
+まざる|lẫn vào
+まじる|lẫn vào
+まぜる|trộn
+またぐ|bước qua
+まぶた|mí mắt
+みじめ|khốn khổ
+惨めな|khổ sở, thảm hại
+店屋|cửa hàng
+みっともない|đáng xấu hổ
+めちゃくちゃ|lung tung, bét nhè
+めでたい|đáng chúc mừng
+めまい|chóng mặt
+潜る|lặn; chui vào
+もしかしたら|có lẽ
+もたれる|dựa vào
+もやす|đốt
+やかましい|ồn ào; khó tính
+やかん|ấm đun nước
+やたらに|bừa bãi, quá mức
+やっつける|đánh bại; làm xong
+やっぱり|quả nhiên, rốt cuộc
+破く|xé
+やむをえない|bất đắc dĩ
+洋品店|cửa hàng quần áo
+養分|chất dinh dưỡng
+翌|~ tiếp theo
+よこす|gửi tới, đưa cho
+よごす|làm bẩn
+ろうそく|nến
+お待たせしました|xin lỗi đã để quý khách chờ

@@ -1,0 +1,19 @@
+id: g-n2-085
+pattern: 〜までだ／〜までのことだ
+level: N2
+connection:
+  - Vる + までだ / Vた + までだ
+meaningVi: Chỉ cần… là xong; chỉ là… thôi
+nuance: 'Vる: nếu không được thì chỉ còn cách đó (quyết tâm). Vた: chỉ làm thế thôi, không có ý gì khác.'
+confusedWith:
+  - g-n2-084
+examples:
+  - ja: 電車[でんしゃ]が動[うご]かないなら、歩[ある]いて帰[かえ]るまでだ。
+    vi: Nếu tàu không chạy thì đi bộ về là xong.
+  - ja: 失敗[しっぱい]したら、またやり直[なお]すまでのことだ。
+    vi: Nếu thất bại thì làm lại là được.
+  - ja: 気[き]になったので聞[き]いてみたまでです。
+    vi: Tôi chỉ thấy tò mò nên hỏi thử thôi.
+week: 15
+source: curated
+reviewed: false

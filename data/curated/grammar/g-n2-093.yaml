@@ -1,0 +1,19 @@
+id: g-n2-093
+pattern: 〜てならない
+level: N2
+connection:
+  - Vて / Aくて / なAで + ならない
+meaningVi: … không chịu nổi; cứ thấy… (tự nhiên)
+nuance: Cảm giác tự nhiên dâng lên, không kiềm được. Hay đi với 気がする, 思われる, 心配.
+confusedWith:
+  - g-n2-040
+examples:
+  - ja: 母[はは]の病気[びょうき]が心配[しんぱい]でならない。
+    vi: Tôi lo cho bệnh tình của mẹ không chịu nổi.
+  - ja: 彼[かれ]が何[なに]か隠[かく]しているような気[き]がしてならない。
+    vi: Tôi cứ có cảm giác anh ấy đang giấu điều gì.
+  - ja: 試合[しあい]に負[ま]けたことが悔[くや]しくてならない。
+    vi: Tôi tiếc vô cùng vì đã thua trận.
+week: 16
+source: curated
+reviewed: false

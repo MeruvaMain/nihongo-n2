@@ -1,0 +1,19 @@
+id: g-n2-022
+pattern: 〜以上（は）／〜上は
+level: N2
+connection:
+  - 普通形（Nである） + 以上（は）
+meaningVi: Một khi đã… thì (phải)
+nuance: 'Vế sau là nghĩa vụ, quyết tâm, phán đoán: べきだ, つもりだ, はずだ. Gần nghĩa 〜からには.'
+confusedWith:
+  - g-n2-023
+examples:
+  - ja: 約束[やくそく]した以上[いじょう]、守[まも]らなければならない。
+    vi: Một khi đã hứa thì phải giữ lời.
+  - ja: 学生[がくせい]である以上[いじょう]、勉強[べんきょう]を第一[だいいち]にすべきだ。
+    vi: Đã là sinh viên thì nên đặt việc học lên hàng đầu.
+  - ja: 引[ひ]き受[う]けた上[うえ]は、最後[さいご]までやり遂[と]げるつもりだ。
+    vi: Một khi đã nhận lời, tôi định làm đến cùng.
+week: 8
+source: curated
+reviewed: false

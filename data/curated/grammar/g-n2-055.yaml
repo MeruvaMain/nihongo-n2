@@ -1,0 +1,19 @@
+id: g-n2-055
+pattern: 〜た上で／〜の上で
+level: N2
+connection:
+  - Vた / Nの + 上で
+meaningVi: Sau khi (làm xong A) rồi mới (B)
+nuance: 'A là bước chuẩn bị cần thiết trước B: よく考えた上で決める.'
+confusedWith:
+  - g-n2-021
+examples:
+  - ja: よく考[かんが]えた上[うえ]で、お返事[へんじ]します。
+    vi: Sau khi suy nghĩ kỹ, tôi sẽ trả lời.
+  - ja: 家族[かぞく]と相談[そうだん]の上[うえ]で、決[き]めたいと思[おも]います。
+    vi: Tôi muốn quyết định sau khi bàn với gia đình.
+  - ja: 内容[ないよう]を確認[かくにん]した上[うえ]で、サインしてください。
+    vi: Hãy ký sau khi đã kiểm tra nội dung.
+week: 11
+source: curated
+reviewed: false

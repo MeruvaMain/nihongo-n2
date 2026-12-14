@@ -1,0 +1,19 @@
+id: g-n2-044
+pattern: 〜かねない
+level: N2
+connection:
+  - Vます + かねない
+meaningVi: Có khả năng (xấu) xảy ra
+nuance: Chỉ dùng cho kết quả tiêu cực. Hình phủ định nhưng nghĩa là 'có thể xảy ra'.
+confusedWith:
+  - g-n2-043
+examples:
+  - ja: そんな運転[うんてん]をしていたら、事故[じこ]を起[お]こしかねない。
+    vi: Lái xe như thế thì có thể gây tai nạn.
+  - ja: 無理[むり]をすると、病気[びょうき]になりかねない。
+    vi: Làm quá sức thì có thể đổ bệnh.
+  - ja: その発言[はつげん]は誤解[ごかい]を招[まね]きかねない。
+    vi: Phát ngôn đó có thể gây hiểu lầm.
+week: 10
+source: curated
+reviewed: false

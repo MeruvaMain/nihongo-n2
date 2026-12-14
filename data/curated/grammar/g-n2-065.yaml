@@ -1,0 +1,19 @@
+id: g-n2-065
+pattern: 〜ことなく
+level: N2
+connection:
+  - Vる + ことなく
+meaningVi: Mà không…
+nuance: Văn viết của 〜ないで／〜ずに; nhấn mạnh việc bình thường hay xảy ra nhưng lần này không.
+confusedWith:
+  - g-n3-059
+examples:
+  - ja: 彼[かれ]は一日[いちにち]も休[やす]むことなく、練習[れんしゅう]を続[つづ]けた。
+    vi: Anh ấy tiếp tục luyện tập mà không nghỉ ngày nào.
+  - ja: 失敗[しっぱい]を恐[おそ]れることなく、挑戦[ちょうせん]してほしい。
+    vi: Tôi mong bạn thử thách mà không sợ thất bại.
+  - ja: 電車[でんしゃ]は止[と]まることなく、終点[しゅうてん]まで走[はし]った。
+    vi: Tàu chạy thẳng đến ga cuối mà không dừng.
+week: 12
+source: curated
+reviewed: false

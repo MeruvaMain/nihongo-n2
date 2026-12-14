@@ -1,0 +1,19 @@
+id: g-n2-063
+pattern: 〜ことに（は）
+level: N2
+connection:
+  - Vた / Aい / なAな + ことに
+meaningVi: Thật là… (đáng ngạc nhiên/vui/buồn) là
+nuance: 'Nêu cảm xúc của người nói trước khi kể sự việc: 驚いたことに, 残念なことに.'
+confusedWith:
+  - g-n2-062
+examples:
+  - ja: 驚[おどろ]いたことに、彼[かれ]は一人[ひとり]で富士山[ふじさん]に登[のぼ]ったそうだ。
+    vi: Thật ngạc nhiên là nghe nói anh ấy đã một mình leo núi Phú Sĩ.
+  - ja: 残念[ざんねん]なことに、雨[あめ]で花火大会[はなびたいかい]は中止[ちゅうし]になった。
+    vi: Thật đáng tiếc, lễ hội pháo hoa bị hủy vì mưa.
+  - ja: うれしいことに、昔[むかし]の友達[ともだち]から手紙[てがみ]が届[とど]いた。
+    vi: Thật vui là tôi nhận được thư từ người bạn cũ.
+week: 12
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-074
+pattern: 〜から見ると／〜から見れば／〜から見て
+level: N2
+connection:
+  - N + から見ると
+meaningVi: Nhìn từ góc độ…
+nuance: Đánh giá theo một góc nhìn cụ thể. Gần nghĩa 〜からすると.
+confusedWith:
+  - g-n2-073
+examples:
+  - ja: 外国人[がいこくじん]から見[み]ると、日本[にほん]の習慣[しゅうかん]は不思議[ふしぎ]なものが多[おお]い。
+    vi: Nhìn từ người nước ngoài, nhiều phong tục Nhật thật lạ.
+  - ja: 子[こ]どもから見[み]れば、大人[おとな]の世界[せかい]は複雑[ふくざつ]だ。
+    vi: Nhìn từ trẻ em, thế giới người lớn thật phức tạp.
+  - ja: 今[いま]の状況[じょうきょう]から見[み]て、計画[けいかく]の変更[へんこう]は避[さ]けられない。
+    vi: Nhìn tình hình hiện nay thì không tránh khỏi thay đổi kế hoạch.
+week: 13
+source: curated
+reviewed: false

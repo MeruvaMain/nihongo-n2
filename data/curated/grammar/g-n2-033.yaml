@@ -1,0 +1,19 @@
+id: g-n2-033
+pattern: 〜を契機に（して）
+level: N2
+connection:
+  - N + を契機に
+meaningVi: Lấy… làm bước ngoặt
+nuance: Văn viết, trang trọng; thường dùng cho thay đổi lớn của xã hội, tổ chức.
+confusedWith:
+  - g-n2-032
+examples:
+  - ja: オリンピックを契機[けいき]に、町[まち]の交通網[こうつうもう]が整備[せいび]された。
+    vi: Nhân dịp Olympic, mạng lưới giao thông thành phố được hoàn thiện.
+  - ja: 合併[がっぺい]を契機[けいき]として、会社[かいしゃ]の組織[そしき]を見直[みなお]した。
+    vi: Lấy việc sáp nhập làm bước ngoặt, công ty đã xem xét lại cơ cấu.
+  - ja: 震災[しんさい]を契機[けいき]に、防災意識[ぼうさいいしき]が高[たか]まった。
+    vi: Sau trận động đất, ý thức phòng chống thiên tai được nâng cao.
+week: 9
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-115
+pattern: 〜おそれがある
+level: N2
+connection:
+  - Nの / Vる + おそれがある
+meaningVi: Có nguy cơ, e rằng (điều xấu)
+nuance: Văn viết, dùng trong tin tức, dự báo. Chỉ dùng cho điều không mong muốn.
+confusedWith:
+  - g-n2-044
+examples:
+  - ja: 明日[あした]は大雨[おおあめ]のおそれがあります。
+    vi: Ngày mai có nguy cơ mưa lớn.
+  - ja: この橋[はし]は古[ふる]くて、崩[くず]れるおそれがある。
+    vi: Cây cầu này cũ, có nguy cơ sập.
+  - ja: このままでは、病気[びょうき]が広[ひろ]がるおそれがある。
+    vi: Cứ thế này thì có nguy cơ dịch bệnh lan rộng.
+week: 20
+source: curated
+reviewed: false

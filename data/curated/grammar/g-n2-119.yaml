@@ -1,0 +1,19 @@
+id: g-n2-119
+pattern: 〜てはいられない
+level: N2
+connection:
+  - Vて + はいられない
+meaningVi: Không thể cứ… mãi được
+nuance: Tình hình gấp gáp, không thể duy trì trạng thái hiện tại.
+confusedWith:
+  - g-n2-040
+examples:
+  - ja: 試験[しけん]まであと一週間[いっしゅうかん]だ。遊[あそ]んではいられない。
+    vi: Còn một tuần nữa là thi. Không thể chơi bời mãi được.
+  - ja: こんなことで泣[な]いてはいられない。
+    vi: Không thể khóc mãi vì chuyện thế này.
+  - ja: みんなが働[はたら]いているのに、私[わたし]だけ休[やす]んではいられない。
+    vi: Mọi người đều đang làm việc, tôi không thể nghỉ mãi một mình.
+week: 20
+source: curated
+reviewed: false

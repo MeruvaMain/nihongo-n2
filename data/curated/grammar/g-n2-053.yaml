@@ -1,0 +1,19 @@
+id: g-n2-053
+pattern: 〜かと思うと／〜かと思ったら
+level: N2
+connection:
+  - Vた + かと思うと
+meaningVi: Vừa mới… thì ngay lập tức
+nuance: Hai sự việc trái ngược xảy ra liên tiếp, gây ngạc nhiên. Không dùng cho bản thân người nói.
+confusedWith:
+  - g-n2-052
+examples:
+  - ja: 空[そら]が暗[くら]くなったかと思[おも]うと、激[はげ]しい雨[あめ]が降[ふ]り出[だ]した。
+    vi: Trời vừa tối sầm thì mưa lớn đổ xuống.
+  - ja: 赤[あか]ちゃんは泣[な]いていたかと思[おも]ったら、もう笑[わら]っている。
+    vi: Em bé vừa khóc đó mà giờ đã cười rồi.
+  - ja: 彼[かれ]は帰[かえ]ってきたかと思[おも]うと、また出[で]かけて行[い]った。
+    vi: Anh ấy vừa về đến lại đi ra ngoài ngay.
+week: 11
+source: curated
+reviewed: false

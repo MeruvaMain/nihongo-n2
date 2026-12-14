@@ -1,0 +1,20 @@
+id: g-n2-083
+pattern: 〜にほかならない
+level: N2
+connection:
+  - N / 普通形 + にほかならない
+meaningVi: Không gì khác chính là
+nuance: 'Khẳng định mạnh: A chính là B. Hay đi với 〜からにほかならない (chính vì).'
+confusedWith:
+  - g-n2-080
+  - g-n2-081
+examples:
+  - ja: 今回[こんかい]の成功[せいこう]は、皆[みな]さんの協力[きょうりょく]のおかげにほかならない。
+    vi: Thành công lần này chính là nhờ sự hợp tác của mọi người.
+  - ja: 彼[かれ]が厳[きび]しく言[い]うのは、あなたのことを思[おも]っているからにほかならない。
+    vi: Anh ấy nói gay gắt chính là vì nghĩ cho bạn.
+  - ja: 教育[きょういく]とは、人[ひと]を育[そだ]てることにほかならない。
+    vi: Giáo dục không gì khác chính là nuôi dưỡng con người.
+week: 14
+source: curated
+reviewed: false

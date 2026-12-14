@@ -1,0 +1,19 @@
+id: g-n2-012
+pattern: 〜を問わず
+level: N2
+connection:
+  - N + を問わず
+meaningVi: Bất kể, không phân biệt
+nuance: Thường đi với cặp đối lập (男女, 昼夜, 経験の有無) hoặc danh từ chỉ loại (年齢, 国籍).
+confusedWith:
+  - g-n2-013
+examples:
+  - ja: この仕事[しごと]は年齢[ねんれい]を問わず応募[おうぼ]できます。
+    vi: Công việc này ai cũng có thể ứng tuyển, không kể tuổi tác.
+  - ja: 昼夜[ちゅうや]を問わず、工事[こうじ]が続[つづ]いている。
+    vi: Công trình vẫn tiếp tục bất kể ngày đêm.
+  - ja: 経験[けいけん]の有無[うむ]を問わず、やる気[き]のある人[ひと]を募集[ぼしゅう]しています。
+    vi: Chúng tôi tuyển người có nhiệt huyết, không phân biệt có kinh nghiệm hay không.
+week: 7
+source: curated
+reviewed: false

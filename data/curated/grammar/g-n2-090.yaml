@@ -1,0 +1,20 @@
+id: g-n2-090
+pattern: 〜ない限り
+level: N2
+connection:
+  - Vない + 限り
+meaningVi: Chừng nào còn chưa…, trừ khi
+nuance: Nếu điều kiện A không xảy ra thì B vẫn giữ nguyên.
+confusedWith:
+  - g-n2-091
+  - g-n2-030
+examples:
+  - ja: 本人[ほんにん]が努力[どりょく]しない限[かぎ]り、成績[せいせき]は上[あ]がらない。
+    vi: Chừng nào bản thân chưa nỗ lực thì điểm sẽ không tăng.
+  - ja: 雨[あめ]が降[ふ]らない限[かぎ]り、試合[しあい]は予定通[よていどお]り行[おこな]われる。
+    vi: Trừ khi trời mưa, trận đấu sẽ diễn ra như kế hoạch.
+  - ja: 謝[あやま]らない限[かぎ]り、許[ゆる]さないつもりだ。
+    vi: Chừng nào chưa xin lỗi thì tôi sẽ không tha thứ.
+week: 15
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-002
+pattern: 〜に際して／〜に際し
+level: N2
+connection:
+  - N / Vる + に際して
+meaningVi: Nhân dịp, khi (làm việc gì quan trọng)
+nuance: Trang trọng, dùng cho sự kiện đặc biệt, ít xảy ra. Gần nghĩa với 〜にあたって.
+confusedWith:
+  - g-n2-003
+examples:
+  - ja: 入学[にゅうがく]に際して、必要[ひつよう]な書類[しょるい]を提出[ていしゅつ]してください。
+    vi: Khi nhập học, hãy nộp các giấy tờ cần thiết.
+  - ja: 出発[しゅっぱつ]に際し、注意事項[ちゅういじこう]を説明[せつめい]します。
+    vi: Trước khi khởi hành, tôi xin giải thích các điểm cần lưu ý.
+  - ja: 契約[けいやく]するに際して、内容[ないよう]をよく確認[かくにん]した。
+    vi: Khi ký hợp đồng, tôi đã kiểm tra kỹ nội dung.
+week: 7
+source: curated
+reviewed: false

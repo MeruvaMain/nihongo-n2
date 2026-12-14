@@ -1,0 +1,19 @@
+id: g-n2-101
+pattern: 〜のことだから
+level: N2
+connection:
+  - N（人） + のことだから
+meaningVi: Vì là (người đó) nên chắc là
+nuance: Dựa vào tính cách quen thuộc của ai đó để phán đoán.
+confusedWith:
+  - g-n2-102
+examples:
+  - ja: まじめな彼[かれ]のことだから、きっと時間通[じかんどお]りに来[く]るだろう。
+    vi: Anh ấy nghiêm túc như thế nên chắc chắn sẽ đến đúng giờ.
+  - ja: あの子[こ]のことだから、また忘[わす]れ物[もの]をするに違[ちが]いない。
+    vi: Đứa bé đó thì chắc chắn lại quên đồ.
+  - ja: 優[やさ]しい田中[たなか]さんのことだから、手伝[てつだ]ってくれるはずだ。
+    vi: Anh Tanaka tốt bụng như vậy chắc chắn sẽ giúp.
+week: 17
+source: curated
+reviewed: false

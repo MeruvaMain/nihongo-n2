@@ -1,0 +1,19 @@
+id: g-n2-031
+pattern: 〜を抜きにして（は）／〜抜きで
+level: N2
+connection:
+  - N + を抜きにして
+meaningVi: Bỏ qua, không có… (thì không thể)
+nuance: '〜を抜きにしては〜ない: thiếu A thì không thể B. 〜抜きで: không kèm A.'
+confusedWith:
+  - g-n2-030
+examples:
+  - ja: この町[まち]の歴史[れきし]は、お寺[てら]を抜[ぬ]きにしては語[かた]れない。
+    vi: Lịch sử thị trấn này không thể kể mà bỏ qua ngôi chùa.
+  - ja: 堅[かた]い話[はなし]は抜[ぬ]きにして、楽[たの]しく飲[の]みましょう。
+    vi: Bỏ chuyện nghiêm túc sang một bên, hãy uống vui vẻ nào.
+  - ja: 朝[あさ]ご飯[はん]抜[ぬ]きで会社[かいしゃ]に行[い]った。
+    vi: Tôi đi làm mà không ăn sáng.
+week: 9
+source: curated
+reviewed: false

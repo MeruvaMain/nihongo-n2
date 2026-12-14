@@ -1,0 +1,19 @@
+id: g-n2-069
+pattern: 〜というものではない／〜というものでもない
+level: N2
+connection:
+  - 普通形 + というものではない
+meaningVi: Không hẳn là…, không phải cứ… là được
+nuance: 'Phủ định một cách nghĩ phổ biến, cực đoan: 高ければいいというものではない.'
+confusedWith:
+  - g-n2-068
+examples:
+  - ja: 値段[ねだん]が高[たか]ければいいというものではない。
+    vi: Không phải cứ đắt là tốt.
+  - ja: 長[なが]く勉強[べんきょう]すれば成績[せいせき]が上[あ]がるというものでもない。
+    vi: Không phải cứ học lâu là điểm sẽ tăng.
+  - ja: お金[かね]があれば幸[しあわ]せだというものではない。
+    vi: Không phải cứ có tiền là hạnh phúc.
+week: 12
+source: curated
+reviewed: false

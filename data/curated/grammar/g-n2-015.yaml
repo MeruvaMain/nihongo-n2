@@ -1,0 +1,19 @@
+id: g-n2-015
+pattern: 〜もかまわず
+level: N2
+connection:
+  - N / 普通形 + の + もかまわず
+meaningVi: Bất chấp, không để ý đến
+nuance: Hành động không bận tâm đến điều lẽ ra nên để ý (ánh mắt người khác, quần áo bẩn…). Thường mang ý phê phán.
+confusedWith:
+  - g-n2-014
+examples:
+  - ja: 彼女[かのじょ]は人目[ひとめ]もかまわず泣[な]き出[だ]した。
+    vi: Cô ấy bật khóc bất chấp ánh mắt người xung quanh.
+  - ja: 服[ふく]が汚[よご]れるのもかまわず、子[こ]どもたちは泥[どろ]の中[なか]で遊[あそ]んだ。
+    vi: Bất chấp quần áo bẩn, lũ trẻ chơi trong bùn.
+  - ja: 夜中[よなか]なのもかまわず、隣[となり]の人[ひと]は大声[おおごえ]で歌[うた]っている。
+    vi: Bất chấp lúc nửa đêm, người hàng xóm vẫn hát to.
+week: 8
+source: curated
+reviewed: false

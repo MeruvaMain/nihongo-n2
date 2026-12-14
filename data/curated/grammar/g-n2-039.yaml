@@ -1,0 +1,19 @@
+id: g-n2-039
+pattern: 〜ものか／〜もんか
+level: N2
+connection:
+  - 普通形（なAな／Nな） + ものか
+meaningVi: Lẽ nào lại…, nhất định không…
+nuance: 'Phủ định mạnh mang cảm xúc. Dạng lịch sự: 〜ものですか.'
+confusedWith:
+  - g-n2-048
+examples:
+  - ja: あんな店[みせ]、二度[にど]と行[い]くものか。
+    vi: Cái quán đó, tôi nhất định không đến lần thứ hai.
+  - ja: こんな難[むずか]しい問題[もんだい]、私[わたし]にわかるものか。
+    vi: Câu khó thế này làm sao tôi hiểu được.
+  - ja: 負[ま]けるもんか。最後[さいご]まで頑張[がんば]るぞ。
+    vi: Thua sao được. Phải cố đến cùng.
+week: 10
+source: curated
+reviewed: false

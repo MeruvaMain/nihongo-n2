@@ -1,0 +1,20 @@
+id: g-n2-037
+pattern: 〜どころか
+level: N2
+connection:
+  - N / 普通形（なA／N） + どころか
+meaningVi: Đâu chỉ…, ngược lại còn…
+nuance: Thực tế hoàn toàn trái ngược hoặc vượt xa A. Thường mang sắc thái ngạc nhiên.
+confusedWith:
+  - g-n2-020
+  - g-n2-038
+examples:
+  - ja: 薬[くすり]を飲[の]んだのに、良[よ]くなるどころか、もっと悪[わる]くなった。
+    vi: Đã uống thuốc mà không những không đỡ, ngược lại còn tệ hơn.
+  - ja: 彼[かれ]は漢字[かんじ]どころか、ひらがなも書[か]けない。
+    vi: Đừng nói Kanji, anh ta còn không viết được hiragana.
+  - ja: 貯金[ちょきん]どころか、借金[しゃっきん]がある。
+    vi: Đâu có tiết kiệm gì, còn đang nợ nữa.
+week: 10
+source: curated
+reviewed: false

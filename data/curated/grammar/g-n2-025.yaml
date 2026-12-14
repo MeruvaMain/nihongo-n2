@@ -1,0 +1,20 @@
+id: g-n2-025
+pattern: 〜とはいえ
+level: N2
+connection:
+  - 普通形 / N + とはいえ
+meaningVi: Tuy nói là… nhưng
+nuance: Thừa nhận sự thật A nhưng thực tế B khác với điều A gợi ra. Văn viết.
+confusedWith:
+  - g-n2-024
+  - g-n2-070
+examples:
+  - ja: 春[はる]とはいえ、まだ寒[さむ]い日[ひ]が続[つづ]いている。
+    vi: Tuy nói là mùa xuân nhưng những ngày lạnh vẫn kéo dài.
+  - ja: 仕事[しごと]とはいえ、毎日[まいにち]残業[ざんぎょう]するのはつらい。
+    vi: Tuy là công việc nhưng ngày nào cũng làm thêm thì thật mệt.
+  - ja: 安[やす]いとはいえ、使[つか]わない物[もの]を買[か]うのは無駄[むだ]だ。
+    vi: Dù rẻ nhưng mua đồ không dùng đến là lãng phí.
+week: 9
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-059
+pattern: 〜つつある
+level: N2
+connection:
+  - Vます + つつある
+meaningVi: Đang dần dần…
+nuance: Sự thay đổi đang tiến triển theo một hướng. Văn viết, trang trọng hơn 〜ている.
+confusedWith:
+  - g-n2-028
+examples:
+  - ja: 地球[ちきゅう]の気温[きおん]は上昇[じょうしょう]しつつある。
+    vi: Nhiệt độ Trái Đất đang dần tăng lên.
+  - ja: 景気[けいき]は回復[かいふく]しつつある。
+    vi: Kinh tế đang dần hồi phục.
+  - ja: この町[まち]の伝統[でんとう]は失[うしな]われつつある。
+    vi: Truyền thống của thị trấn này đang dần mai một.
+week: 11
+source: curated
+reviewed: false

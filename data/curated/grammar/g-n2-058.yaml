@@ -1,0 +1,19 @@
+id: g-n2-058
+pattern: 〜きり
+level: N2
+connection:
+  - Vた + きり / これ・それ・あれ + きり
+meaningVi: Từ sau khi… thì không (tiếp diễn) nữa; chỉ
+nuance: 'Vたきり〜ない: một việc xảy ra rồi trạng thái dừng hẳn. 二人きり: chỉ có hai người.'
+confusedWith:
+  - g-n3-093
+examples:
+  - ja: 彼[かれ]とは去年[きょねん]会[あ]ったきり、連絡[れんらく]していない。
+    vi: Từ lần gặp anh ấy năm ngoái, tôi không liên lạc nữa.
+  - ja: 息子[むすこ]は朝[あさ]出[で]かけたきり、まだ帰[かえ]ってこない。
+    vi: Con trai đi từ sáng mà vẫn chưa về.
+  - ja: 二人[ふたり]きりで話[はな]したいことがある。
+    vi: Tôi có chuyện muốn nói riêng hai người.
+week: 11
+source: curated
+reviewed: false

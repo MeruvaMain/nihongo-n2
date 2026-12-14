@@ -1,0 +1,19 @@
+id: g-n2-030
+pattern: 〜ないことには
+level: N2
+connection:
+  - Vない / Aくない / Nでない + ことには
+meaningVi: Nếu không… thì (không thể)
+nuance: 'Vế sau là phủ định: không làm A thì B không thực hiện được.'
+confusedWith:
+  - g-n2-031
+examples:
+  - ja: 実際[じっさい]に使[つか]ってみないことには、良[よ]いかどうかわからない。
+    vi: Nếu không thử dùng thực tế thì không biết tốt hay không.
+  - ja: 社長[しゃちょう]の許可[きょか]がないことには、何[なに]も始[はじ]められない。
+    vi: Không có sự cho phép của giám đốc thì không thể bắt đầu gì.
+  - ja: 体[からだ]が丈夫[じょうぶ]でないことには、この仕事[しごと]は続[つづ]けられない。
+    vi: Nếu cơ thể không khỏe mạnh thì không thể tiếp tục công việc này.
+week: 9
+source: curated
+reviewed: false

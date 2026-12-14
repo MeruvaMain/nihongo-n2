@@ -1,0 +1,19 @@
+id: g-n2-062
+pattern: 〜ことか
+level: N2
+connection:
+  - 疑問詞 + 普通形（なAな） + ことか
+meaningVi: Biết bao nhiêu, đến nhường nào
+nuance: Cảm thán mạnh, thường đi với どんなに, 何度, どれほど.
+confusedWith:
+  - g-n2-063
+examples:
+  - ja: 合格[ごうかく]の知[し]らせを聞[き]いて、どんなにうれしかったことか。
+    vi: Nghe tin đỗ, tôi đã vui biết bao.
+  - ja: 何度[なんど]同[おな]じ注意[ちゅうい]をしたことか。
+    vi: Không biết bao nhiêu lần tôi đã nhắc cùng một điều.
+  - ja: 家族[かぞく]の存在[そんざい]がどれほど支[ささ]えになったことか。
+    vi: Sự có mặt của gia đình đã là chỗ dựa lớn đến nhường nào.
+week: 12
+source: curated
+reviewed: false

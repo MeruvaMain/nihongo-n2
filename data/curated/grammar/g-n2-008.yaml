@@ -1,0 +1,19 @@
+id: g-n2-008
+pattern: 〜とともに
+level: N2
+connection:
+  - N / Vる + とともに
+meaningVi: Cùng với; đồng thời với; càng… càng
+nuance: 'Có 3 nghĩa: cùng ai (家族とともに), đồng thời, và thay đổi song song (年齢とともに).'
+confusedWith:
+  - g-n2-007
+examples:
+  - ja: 家族[かぞく]とともに新年[しんねん]を迎[むか]えた。
+    vi: Tôi đón năm mới cùng gia đình.
+  - ja: 年[とし]をとるとともに、体力[たいりょく]が落[お]ちてきた。
+    vi: Cùng với tuổi tác, thể lực giảm sút.
+  - ja: 試験[しけん]が終[お]わるとともに、夏休[なつやす]みが始[はじ]まった。
+    vi: Kỳ thi kết thúc thì đồng thời kỳ nghỉ hè bắt đầu.
+week: 7
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-046
+pattern: 〜得る／〜得ない
+level: N2
+connection:
+  - Vます + 得る（える／うる）・得ない（えない）
+meaningVi: Có thể…/ không thể…
+nuance: 'Khả năng xảy ra (không phải năng lực cá nhân): ありうる, ありえない.'
+confusedWith:
+  - g-n2-045
+examples:
+  - ja: 事故[じこ]は誰[だれ]にでも起[お]こり得[う]る。
+    vi: Tai nạn có thể xảy ra với bất kỳ ai.
+  - ja: 彼[かれ]が約束[やくそく]を破[やぶ]るなんて、あり得[え]ない。
+    vi: Anh ấy mà thất hứa thì không thể nào.
+  - ja: 考[かんが]え得[う]るすべての方法[ほうほう]を試[ため]した。
+    vi: Tôi đã thử mọi cách có thể nghĩ ra.
+week: 10
+source: curated
+reviewed: false

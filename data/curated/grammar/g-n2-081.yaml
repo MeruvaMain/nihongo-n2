@@ -1,0 +1,19 @@
+id: g-n2-081
+pattern: 〜に相違ない
+level: N2
+connection:
+  - 普通形（なA・N） + に相違ない
+meaningVi: Chắc chắn là (văn viết)
+nuance: Văn viết của 〜に違いない; thể hiện phán đoán chắc chắn.
+confusedWith:
+  - g-n2-083
+examples:
+  - ja: この字[じ]は彼[かれ]が書[か]いたものに相違[そうい]ない。
+    vi: Chữ này chắc chắn là do anh ấy viết.
+  - ja: 犯人[はんにん]はこの町[まち]に住[す]んでいる人物[じんぶつ]に相違[そうい]ない。
+    vi: Hung thủ chắc chắn là người sống ở thị trấn này.
+  - ja: 彼女[かのじょ]の言[い]うことは事実[じじつ]に相違[そうい]ない。
+    vi: Điều cô ấy nói chắc chắn là sự thật.
+week: 14
+source: curated
+reviewed: false

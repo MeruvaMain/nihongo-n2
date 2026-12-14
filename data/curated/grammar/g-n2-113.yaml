@@ -1,0 +1,19 @@
+id: g-n2-113
+pattern: 〜に限って
+level: N2
+connection:
+  - N + に限って
+meaningVi: Riêng (lúc/người) đó thì lại…; (người đó) thì không đời nào
+nuance: 'Hai nghĩa: đúng lúc ấy lại xảy ra chuyện xấu (急いでいる時に限って); tin tưởng ''riêng con tôi thì không''.'
+confusedWith:
+  - g-n2-114
+examples:
+  - ja: 急[いそ]いでいる時[とき]に限[かぎ]って、電車[でんしゃ]が遅[おく]れる。
+    vi: Đúng lúc đang vội thì tàu lại trễ.
+  - ja: うちの子[こ]に限[かぎ]って、そんなことをするはずがない。
+    vi: Riêng con tôi thì không đời nào làm chuyện đó.
+  - ja: 傘[かさ]を持[も]っていない日[ひ]に限[かぎ]って、雨[あめ]が降[ふ]る。
+    vi: Cứ hôm nào không mang ô là y như rằng trời mưa.
+week: 19
+source: curated
+reviewed: false

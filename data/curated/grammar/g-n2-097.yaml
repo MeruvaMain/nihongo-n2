@@ -1,0 +1,19 @@
+id: g-n2-097
+pattern: 〜だけあって／〜だけのことはある
+level: N2
+connection:
+  - 普通形（なAな／N） + だけあって
+meaningVi: Quả không hổ danh là…, đúng là… nên
+nuance: 'Đánh giá tích cực: kết quả xứng đáng với danh tiếng, nỗ lực.'
+confusedWith:
+  - g-n2-098
+examples:
+  - ja: プロだけあって、彼[かれ]の料理[りょうり]は本当[ほんとう]においしい。
+    vi: Đúng là dân chuyên nghiệp, món ăn của anh ấy ngon thật.
+  - ja: 十年[じゅうねん]も日本[にほん]に住[す]んでいるだけあって、日本語[にほんご]がペラペラだ。
+    vi: Quả là sống ở Nhật mười năm, tiếng Nhật trôi chảy.
+  - ja: 高[たか]かっただけのことはあって、このかばんは丈夫[じょうぶ]だ。
+    vi: Không uổng tiền đắt, chiếc túi này rất bền.
+week: 17
+source: curated
+reviewed: false

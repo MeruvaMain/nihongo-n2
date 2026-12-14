@@ -1,0 +1,19 @@
+id: g-n2-024
+pattern: 〜ものの
+level: N2
+connection:
+  - 普通形（なAな／Nである） + ものの
+meaningVi: Tuy… nhưng (thực tế không như mong đợi)
+nuance: 'Thừa nhận A nhưng B không theo kỳ vọng. Văn viết. Thường: Vたものの.'
+confusedWith:
+  - g-n2-025
+examples:
+  - ja: 免許[めんきょ]は取[と]ったものの、ほとんど運転[うんてん]していない。
+    vi: Tuy đã lấy bằng lái nhưng tôi hầu như không lái xe.
+  - ja: 新[あたら]しいパソコンを買[か]ったものの、使[つか]い方[かた]がよくわからない。
+    vi: Tuy đã mua máy tính mới nhưng tôi không rõ cách dùng.
+  - ja: 頭[あたま]ではわかっているものの、なかなかやめられない。
+    vi: Tuy trong đầu hiểu rõ nhưng mãi không bỏ được.
+week: 8
+source: curated
+reviewed: false

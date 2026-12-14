@@ -1,0 +1,20 @@
+id: g-n2-003
+pattern: 〜にあたって／〜にあたり
+level: N2
+connection:
+  - N / Vる + にあたって
+meaningVi: Khi bắt đầu, trước thềm (việc quan trọng)
+nuance: Thường nói về việc chuẩn bị, quyết tâm trước một bước ngoặt. Trang trọng như 〜に際して.
+confusedWith:
+  - g-n2-002
+  - g-n2-004
+examples:
+  - ja: 新[あたら]しい事業[じぎょう]を始[はじ]めるにあたって、市場調査[しじょうちょうさ]を行[おこな]った。
+    vi: Trước khi bắt đầu dự án kinh doanh mới, chúng tôi đã khảo sát thị trường.
+  - ja: 卒業[そつぎょう]にあたり、先生方[せんせいがた]にお礼[れい]を申[もう]し上[あ]げます。
+    vi: Nhân dịp tốt nghiệp, em xin gửi lời cảm ơn đến các thầy cô.
+  - ja: 留学[りゅうがく]するにあたって、両親[りょうしん]とよく話[はな]し合[あ]った。
+    vi: Trước khi đi du học, tôi đã bàn bạc kỹ với bố mẹ.
+week: 7
+source: curated
+reviewed: false

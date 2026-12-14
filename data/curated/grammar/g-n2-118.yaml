@@ -1,0 +1,19 @@
+id: g-n2-118
+pattern: 〜ようにも〜ない
+level: N2
+connection:
+  - Vよう + にも + V可能形（ない）
+meaningVi: Muốn… cũng không thể
+nuance: Có ý muốn làm nhưng vì hoàn cảnh nên không làm được. Lặp cùng một động từ.
+confusedWith:
+  - g-n2-049
+examples:
+  - ja: 熱[ねつ]があって、起[お]きようにも起[お]きられない。
+    vi: Bị sốt nên muốn dậy cũng không dậy nổi.
+  - ja: 電話番号[でんわばんごう]がわからないので、連絡[れんらく]しようにもできない。
+    vi: Không biết số điện thoại nên muốn liên lạc cũng không được.
+  - ja: お金[かね]がなくて、買[か]おうにも買[か]えない。
+    vi: Không có tiền nên muốn mua cũng không mua được.
+week: 20
+source: curated
+reviewed: false

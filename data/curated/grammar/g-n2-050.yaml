@@ -1,0 +1,20 @@
+id: g-n2-050
+pattern: 〜次第（すぐに）
+level: N2
+connection:
+  - Vます / N（する動詞） + 次第
+meaningVi: Ngay sau khi… (thì làm ngay)
+nuance: Vế sau là hành động có chủ ý (sẽ liên lạc, sẽ gửi). Không dùng cho quá khứ.
+confusedWith:
+  - g-n2-051
+  - g-n2-052
+examples:
+  - ja: 結果[けっか]がわかり次第[しだい]、お知[し]らせします。
+    vi: Ngay khi có kết quả, tôi sẽ thông báo.
+  - ja: 準備[じゅんび]ができ次第[しだい]、出発[しゅっぱつ]しましょう。
+    vi: Chuẩn bị xong là xuất phát ngay nhé.
+  - ja: 到着[とうちゃく]次第[しだい]、ご連絡[れんらく]ください。
+    vi: Đến nơi xin hãy liên lạc ngay.
+week: 11
+source: curated
+reviewed: false

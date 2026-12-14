@@ -1,0 +1,19 @@
+id: g-n2-075
+pattern: 〜にしたら／〜にすれば／〜にしてみれば
+level: N2
+connection:
+  - N（人） + にしたら
+meaningVi: Đối với (ai đó), nếu đặt mình vào vị trí của
+nuance: Suy đoán cảm nhận của người khác. Chủ thể là người, không dùng cho bản thân.
+confusedWith:
+  - g-n2-073
+examples:
+  - ja: 母[はは]にしたら、私[わたし]が一人暮[ひとりぐ]らしをするのは心配[しんぱい]なのだろう。
+    vi: Với mẹ thì việc tôi sống một mình chắc là đáng lo.
+  - ja: 店[みせ]にすれば、雨[あめ]の日[ひ]は客[きゃく]が減[へ]って困[こま]るだろう。
+    vi: Với cửa hàng thì ngày mưa khách giảm chắc là khó khăn.
+  - ja: 新入社員[しんにゅうしゃいん]にしてみれば、何[なに]もかもが初[はじ]めてだ。
+    vi: Đối với nhân viên mới thì cái gì cũng là lần đầu.
+week: 13
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-068
+pattern: 〜というものだ
+level: N2
+connection:
+  - 普通形（N／なA） + というものだ
+meaningVi: Đó chính là… (bản chất, lẽ thường)
+nuance: Người nói khẳng định một nhận xét chung, thường mang tính phê phán.
+confusedWith:
+  - g-n2-069
+examples:
+  - ja: 困[こま]っている人[ひと]を助[たす]けるのが友達[ともだち]というものだ。
+    vi: Giúp người gặp khó khăn, đó mới là bạn bè.
+  - ja: 一日[いちにち]でこの量[りょう]を終[お]わらせろなんて、無理[むり]というものだ。
+    vi: Bắt làm xong ngần này trong một ngày thì đúng là bất khả.
+  - ja: 他人[たにん]の物[もの]を勝手[かって]に使[つか]うのは、わがままというものだ。
+    vi: Tự tiện dùng đồ người khác thì đó là ích kỷ.
+week: 12
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n2-091
+pattern: 〜限り（は）
+level: N2
+connection:
+  - Vる・Vている / Aい / なAな・Nである + 限り
+meaningVi: Chừng nào còn…; trong phạm vi…
+nuance: 'Điều kiện còn duy trì thì kết quả còn tiếp diễn. 私の知る限り: theo chỗ tôi biết.'
+confusedWith:
+  - g-n2-090
+examples:
+  - ja: 体[からだ]が動[うご]く限[かぎ]り、仕事[しごと]を続[つづ]けたい。
+    vi: Chừng nào cơ thể còn cử động được, tôi muốn tiếp tục làm việc.
+  - ja: 私[わたし]の知[し]る限[かぎ]り、彼[かれ]は嘘[うそ]をつく人[ひと]ではない。
+    vi: Theo những gì tôi biết, anh ấy không phải người nói dối.
+  - ja: この島[しま]にいる限[かぎ]り、安全[あんぜん]だ。
+    vi: Chừng nào còn ở trên đảo này thì vẫn an toàn.
+week: 16
+source: curated
+reviewed: false
