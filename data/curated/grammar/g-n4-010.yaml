@@ -1,0 +1,20 @@
+id: g-n4-010
+pattern: お〜する・お〜いたす
+level: N4
+connection:
+  - お + V（ます形, bỏ ます）+ する ／ いたす
+meaningVi: (Khiêm nhường) tôi làm ~ (cho / vì người trên).
+nuance: Hành động phải có người được tác động (tôi cầm hộ, tôi gửi, tôi chờ anh…). × お歩きします (không liên quan người khác). いたす khiêm nhường hơn する. Đừng nhầm với お〜になる (tôn kính).
+confusedWith:
+  - g-n4-003
+  - g-n4-011
+examples:
+  - ja: 荷物[にもつ]をお持[も]ちします。
+    vi: Để tôi cầm hành lý giúp anh/chị.
+  - ja: 資料[しりょう]は明日[あした]お送[おく]りいたします。
+    vi: Tôi sẽ gửi tài liệu vào ngày mai.
+  - ja: 駅[えき]の前[まえ]でお待[ま]ちしております。
+    vi: Tôi sẽ chờ anh/chị ở trước ga.
+week: 3
+source: curated
+reviewed: false

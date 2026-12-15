@@ -1,0 +1,21 @@
+id: g-n4-012
+pattern: 〜ております・〜てまいります
+level: N4
+connection:
+  - V（て形）+ おります（khiêm nhường của 〜ています）
+  - V（て形）+ まいります（khiêm nhường của 〜ていきます／〜てきます）
+meaningVi: (Khiêm nhường / trang trọng) tôi đang ~; tôi sẽ đi ~ rồi về.
+nuance: Dùng cho bản thân hoặc phe mình — お待ちしております・担当しております・行ってまいります. Không dùng cho hành động của khách (× お客様が待っております → お待ちになっています).
+confusedWith:
+  - g-n4-007
+  - g-n4-009
+examples:
+  - ja: 私[わたし]は営業部[えいぎょうぶ]で働[はたら]いております。
+    vi: Tôi đang làm việc ở phòng kinh doanh.
+  - ja: 皆様[みなさま]のお越[こ]しを心[こころ]よりお待[ま]ちしております。
+    vi: Chúng tôi chân thành mong đợi quý vị ghé thăm.
+  - ja: では、銀行[ぎんこう]に行[い]ってまいります。
+    vi: Vậy tôi xin phép đi ngân hàng rồi về.
+week: 3
+source: curated
+reviewed: false

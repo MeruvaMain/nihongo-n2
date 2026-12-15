@@ -32,4 +32,4 @@ export const splitList = (s: string | undefined) => (s ? s.split(';').map((x) =>
 export const KANJI_RE = /[\u4e00-\u9fff\u3400-\u4dbf々]/g;
 /** Bỏ furigana dạng 漢字[かんじ] để đếm ký tự hoặc đọc TTS. */
 export const stripFurigana = (s: string) => s.replace(/\[[^\]]*\]/g, '');
-export const levelFromId = (id: string) => (id.match(/-(n\d)-/)?.[1] ?? 'n3').toUpperCase() as 'N3' | 'N2' | 'N1';
+export const levelFromId = (id: string) => (id.match(/-(n\d)-/)?.[1] ?? 'n3').toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';

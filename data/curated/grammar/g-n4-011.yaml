@@ -1,0 +1,20 @@
+id: g-n4-011
+pattern: ご〜する・ご〜いたす
+level: N4
+connection:
+  - ご + N（gốc Hán 案内・説明・連絡・紹介…）+ する ／ いたす
+meaningVi: (Khiêm nhường) tôi làm ~ (cho người trên), dùng với danh động từ gốc Hán.
+nuance: ご案内いたします・ご説明します・ご連絡いたします. Ngoại lệ dùng お：お電話します・お約束します. Không nói ご〜させていただく một cách tùy tiện (xem g-n3-111).
+confusedWith:
+  - g-n4-010
+  - g-n4-004
+examples:
+  - ja: 会場[かいじょう]までご案内[あんない]いたします。
+    vi: Tôi xin hướng dẫn quý khách đến hội trường.
+  - ja: 結果[けっか]が出[で]ましたら、すぐにご連絡[れんらく]します。
+    vi: Khi có kết quả, tôi sẽ liên lạc ngay.
+  - ja: 新[あたら]しい担当者[たんとうしゃ]をご紹介[しょうかい]いたします。
+    vi: Tôi xin giới thiệu người phụ trách mới.
+week: 3
+source: curated
+reviewed: false

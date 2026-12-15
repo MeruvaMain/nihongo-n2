@@ -4211,15 +4211,10 @@
   "strokeSvg": "kanjivg/081f4.svg",
   "words": [
    "v-n1-5688",
-   "v-n3-5320"
+   "v-n3-5320",
+   "v-n4-0015"
   ],
-  "basicWords": [
-   {
-    "word": "致す",
-    "reading": "いたす",
-    "meaningVi": "làm (khiêm nhường)"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic-en",
   "license": "CC BY-SA 4.0",
@@ -6435,7 +6430,8 @@
    "v-n2-6359",
    "v-n3-5883",
    "v-n3-5904",
-   "v-n3-6249"
+   "v-n3-6249",
+   "v-n4-0038"
   ],
   "basicWords": [
    {
@@ -13565,7 +13561,8 @@
    "v-n1-5523",
    "v-n1-5637",
    "v-n1-5749",
-   "v-n2-5467"
+   "v-n2-5467",
+   "v-n4-0004"
   ],
   "basicWords": [
    {
@@ -17315,7 +17312,9 @@
   "meaningVi": "Abuse; Evil; Vice; Breakage",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05f0a.svg",
-  "words": [],
+  "words": [
+   "v-n4-0029"
+  ],
   "basicWords": [],
   "week": 41,
   "source": "kanjidic-en",

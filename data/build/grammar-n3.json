@@ -3707,5 +3707,74 @@
   "week": 6,
   "source": "curated",
   "reviewed": false
+ },
+ {
+  "id": "g-n3-111",
+  "pattern": "〜させていただく",
+  "level": "N3",
+  "connection": [
+   "V（使役て形）+ いただく（休む → 休ませていただく; する → させていただく）"
+  ],
+  "meaningVi": "(Khiêm nhường) cho phép tôi ~ / tôi xin được ~.",
+  "nuance": "Đúng khi việc làm cần sự cho phép hoặc nhận ơn từ đối phương (早退させていただけませんか). Lạm dụng cho mọi việc nghe thừa và vụng (× 私は山田と申させていただきます). Nhóm 1 dùng 〜せていただく (× 読まさせていただく → 読ませていただく).",
+  "confusedWith": [
+   "g-n4-010",
+   "g-n3-112"
+  ],
+  "examples": [
+   {
+    "ja": "体調[たいちょう]が悪[わる]いので、今日[きょう]は早[はや]めに帰[かえ]らせていただけませんか。",
+    "vi": "Vì tôi không khỏe, hôm nay cho phép tôi về sớm được không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "では、会議[かいぎ]を始[はじ]めさせていただきます。",
+    "vi": "Vậy, tôi xin phép bắt đầu cuộc họp.",
+    "source": "curated"
+   },
+   {
+    "ja": "この写真[しゃしん]、使[つか]わせていただいてもよろしいでしょうか。",
+    "vi": "Tôi có thể dùng bức ảnh này được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n3-112",
+  "pattern": "お〜いただく・ご〜いただく",
+  "level": "N3",
+  "connection": [
+   "お + V（ます形, bỏ ます）+ いただく",
+   "ご + N（gốc Hán）+ いただく"
+  ],
+  "meaningVi": "(Khiêm nhường, trang trọng) được người trên / khách làm ~ cho (lịch sự hơn 〜ていただく).",
+  "nuance": "Hay gặp trong thông báo, email công việc — ご利用いただき、ありがとうございます / お越しいただく / ご確認いただけますか. Chủ ngữ là mình (hoặc phía công ty mình), người làm hành động là khách.",
+  "confusedWith": [
+   "g-n4-008",
+   "g-n2-121"
+  ],
+  "examples": [
+   {
+    "ja": "本日[ほんじつ]はご来店[らいてん]いただき、ありがとうございます。",
+    "vi": "Cảm ơn quý khách hôm nay đã ghé cửa hàng.",
+    "source": "curated"
+   },
+   {
+    "ja": "資料[しりょう]をお送[おく]りしましたので、ご確認[かくにん]いただけますか。",
+    "vi": "Tôi đã gửi tài liệu, anh/chị kiểm tra giúp được không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "遠[とお]いところをお越[こ]しいただき、恐[おそ]れ入[い]ります。",
+    "vi": "Thật ngại vì anh/chị đã đến từ xa.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
  }
 ]

@@ -1,0 +1,20 @@
+id: g-n4-004
+pattern: ご〜になる
+level: N4
+connection:
+  - ご + N（động từ する gốc Hán 利用・出席・説明…）+ になる
+meaningVi: (Tôn kính) người trên làm ~, dùng với danh động từ gốc Hán.
+nuance: お đi với từ gốc Nhật, ご đi với từ gốc Hán (ご利用・ご出席・ご説明・ご心配). Ngoại lệ hay gặp — お電話・お食事・お約束 dùng お dù là từ Hán.
+confusedWith:
+  - g-n4-003
+  - g-n4-011
+examples:
+  - ja: 会議[かいぎ]にはご出席[しゅっせき]になりますか。
+    vi: Anh/chị có tham dự cuộc họp không ạ?
+  - ja: このサービスは二十四時間[にじゅうよじかん]ご利用[りよう]になれます。
+    vi: Quý khách có thể sử dụng dịch vụ này 24 giờ.
+  - ja: 部長[ぶちょう]が新[あたら]しい計画[けいかく]についてご説明[せつめい]になりました。
+    vi: Trưởng phòng đã giải thích về kế hoạch mới.
+week: 1
+source: curated
+reviewed: false

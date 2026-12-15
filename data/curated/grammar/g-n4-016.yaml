@@ -1,0 +1,21 @@
+id: g-n4-016
+pattern: 〜ていただけませんか・〜ていただけないでしょうか
+level: N4
+connection:
+  - V（て形）+ いただけませんか ／ いただけないでしょうか
+  - お／ご〜いただけませんか（trang trọng hơn）
+meaningVi: Anh/chị có thể ~ giúp tôi được không ạ? (nhờ vả lịch sự)
+nuance: Mức lịch sự tăng dần — 〜てください < 〜てくださいませんか < 〜ていただけませんか < 〜ていただけないでしょうか. Dùng thể khả năng いただける, không phải いただきませんか.
+confusedWith:
+  - g-n4-006
+  - g-n4-008
+examples:
+  - ja: すみません、もう一度[いちど]説明[せつめい]していただけませんか。
+    vi: Xin lỗi, anh/chị giải thích lại một lần nữa được không ạ?
+  - ja: この書類[しょるい]を見[み]ていただけないでしょうか。
+    vi: Anh/chị có thể xem giúp tôi tài liệu này được không ạ?
+  - ja: お名前[なまえ]をお聞[き]かせいただけませんか。
+    vi: Cho tôi xin quý danh được không ạ?
+week: 4
+source: curated
+reviewed: false

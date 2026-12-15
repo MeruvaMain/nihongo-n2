@@ -1,0 +1,41 @@
+id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed,source
+v-n4-0001,いらっしゃる,いらっしゃる,v5aru;vi,"(tôn kính) ở, đi, đến",to be; to go; to come (honorific),,先生は今、研究室にいらっしゃいます。,Thầy giáo bây giờ đang ở phòng nghiên cứu.,kính ngữ,1,false,curated
+v-n4-0002,おっしゃる,おっしゃる,v5aru;vt,(tôn kính) nói,to say (honorific),,社長がそうおっしゃいました。,Giám đốc đã nói như vậy.,kính ngữ,1,false,curated
+v-n4-0003,召し上がる,めしあがる,v5r;vt,"(tôn kính) ăn, uống",to eat; to drink (honorific),TRIỆU THƯỢNG,どうぞ、温かいうちに召し上がってください。,"Xin mời dùng khi còn nóng.",kính ngữ,1,false,curated
+v-n4-0004,ご覧になる,ごらんになる,exp;v5r,(tôn kính) xem,to see; to look (honorific),LÃM,こちらの資料をご覧になりましたか。,Anh/chị đã xem tài liệu này chưa ạ?,kính ngữ,1,false,curated
+v-n4-0005,なさる,なさる,v5aru;vt,(tôn kính) làm,to do (honorific),,週末は何をなさいますか。,Cuối tuần anh/chị làm gì ạ?,kính ngữ,1,false,curated
+v-n4-0006,下さる,くださる,v5aru;vt,"(tôn kính) cho (mình), làm cho (mình)",to give (to me) (honorific),HẠ,先生が本を貸してくださいました。,Thầy đã cho tôi mượn sách.,kính ngữ,2,false,curated
+v-n4-0007,ご存じ,ごぞんじ,n;adj-na,(tôn kính) biết,knowing (honorific),TỒN,田中さんの電話番号をご存じですか。,Anh/chị có biết số điện thoại của anh Tanaka không ạ?,kính ngữ,1,false,curated
+v-n4-0008,お休みになる,おやすみになる,exp;v5r,"(tôn kính) ngủ, nghỉ",to sleep; to rest (honorific),HƯU,部長はもうお休みになりました。,Trưởng phòng đã đi nghỉ rồi.,kính ngữ,2,false,curated
+v-n4-0009,お見えになる,おみえになる,exp;v5r,(tôn kính) đến,to come (honorific),KIẾN,お客様がお見えになりました。,Khách đã đến rồi ạ.,kính ngữ,2,false,curated
+v-n4-0010,お越しになる,おこしになる,exp;v5r,"(tôn kính) đến, đi",to come; to go (honorific),VIỆT,明日は何時ごろお越しになりますか。,Ngày mai khoảng mấy giờ anh/chị đến ạ?,kính ngữ,2,false,curated
+v-n4-0011,お召しになる,おめしになる,exp;v5r,(tôn kính) mặc,to wear (honorific),TRIỆU,すてきな着物をお召しになっていますね。,Chị đang mặc bộ kimono đẹp quá.,kính ngữ,2,false,curated
+v-n4-0012,参る,まいる,v5r;vi,"(khiêm nhường) đi, đến",to go; to come (humble),THAM,明日、私がそちらに参ります。,Ngày mai tôi sẽ đến chỗ anh/chị.,kính ngữ,3,false,curated
+v-n4-0013,申す,もうす,v5s;vt,"(khiêm nhường) nói, tên là",to say; to be called (humble),THÂN,はじめまして、山田と申します。,"Xin chào, tôi tên là Yamada.",kính ngữ,3,false,curated
+v-n4-0014,申し上げる,もうしあげる,v1;vt,"(khiêm nhường) nói, thưa (với người trên)",to say; to tell (humble),THÂN THƯỢNG,心からお礼を申し上げます。,Tôi xin chân thành cảm ơn.,kính ngữ,3,false,curated
+v-n4-0015,致す,いたす,v5s;vt,(khiêm nhường) làm,to do (humble),TRÍ,では、ご案内いたします。,"Vậy, tôi xin phép hướng dẫn ạ.",kính ngữ,3,false,curated
+v-n4-0016,頂く,いただく,v5k;vt,"(khiêm nhường) nhận, ăn, uống",to receive; to eat; to drink (humble),ĐÍNH,先生にお土産をいただきました。,Tôi đã nhận quà từ thầy.,kính ngữ,3,false,curated
+v-n4-0017,拝見,はいけん,n;vs;vt,(khiêm nhường) xem,seeing; looking at (humble),BÁI KIẾN,お手紙、拝見しました。,Tôi đã đọc thư của anh/chị.,kính ngữ,3,false,curated
+v-n4-0018,伺う,うかがう,v5u;vt,"(khiêm nhường) hỏi, nghe, đến thăm",to ask; to hear; to visit (humble),TÝ,明日の午後、お宅に伺ってもよろしいですか。,Chiều mai tôi đến nhà anh/chị có được không ạ?,kính ngữ,3,false,curated
+v-n4-0019,おる,おる,v5r-i;vi,"(khiêm nhường) ở, có mặt",to be (humble),,父は今、出かけております。,Bố tôi hiện đang đi vắng.,kính ngữ,3,false,curated
+v-n4-0020,差し上げる,さしあげる,v1;vt,"(khiêm nhường) biếu, tặng",to give (humble),SAI THƯỢNG,先生にお花を差し上げました。,Tôi đã tặng hoa cho thầy.,kính ngữ,3,false,curated
+v-n4-0021,お目にかかる,おめにかかる,exp;v5r,(khiêm nhường) gặp,to meet (humble),MỤC,社長にお目にかかるのは初めてです。,Đây là lần đầu tôi được gặp giám đốc.,kính ngữ,3,false,curated
+v-n4-0022,お目にかける,おめにかける,exp;v1,(khiêm nhường) cho xem,to show (humble),MỤC,新しい商品をお目にかけましょう。,Tôi xin cho quý khách xem sản phẩm mới.,kính ngữ,4,false,curated
+v-n4-0023,存じ上げる,ぞんじあげる,v1;vt,(khiêm nhường) biết (về một người),to know (a person) (humble),TỒN THƯỢNG,お名前は前から存じ上げております。,Tôi đã biết tên của anh/chị từ trước.,kính ngữ,4,false,curated
+v-n4-0024,拝読,はいどく,n;vs;vt,(khiêm nhường) đọc,reading (humble),BÁI ĐỘC,先生のご本を拝読しました。,Tôi đã đọc cuốn sách của thầy.,kính ngữ,4,false,curated
+v-n4-0025,ござる,ござる,v5aru;vi,"(lịch sự) có, ở (dạng ございます)",to be; to exist (polite),,お手洗いはあちらにございます。,Nhà vệ sinh ở phía kia ạ.,kính ngữ,4,false,curated
+v-n4-0026,かしこまりました,かしこまりました,exp,"(khiêm nhường) vâng, tôi hiểu rồi ạ",certainly; understood (humble),,かしこまりました。少々お待ちください。,"Vâng, tôi hiểu rồi ạ. Xin đợi một chút.",kính ngữ,4,false,curated
+v-n4-0027,承知,しょうち,n;vs;vt,"sự hiểu rõ, đồng ý (承知しました: tôi đã rõ)",knowledge; consent,THỪA TRI,ご注文の件、承知しました。,Tôi đã rõ về đơn hàng của quý khách.,kính ngữ,4,false,curated
+v-n4-0028,お客様,おきゃくさま,n,quý khách,customer; guest (honorific),KHÁCH DẠNG,お客様、こちらへどうぞ。,"Mời quý khách đi lối này.",kính ngữ,4,false,curated
+v-n4-0029,弊社,へいしゃ,n,công ty chúng tôi (khiêm nhường),our company (humble),TỆ XÃ,弊社の新しい商品をご紹介します。,Tôi xin giới thiệu sản phẩm mới của công ty chúng tôi.,kính ngữ,4,false,curated
+v-n4-0030,御社,おんしゃ,n,quý công ty (dùng khi nói),your company (honorific; spoken),NGỰ XÃ,御社の製品にとても興味があります。,Tôi rất quan tâm đến sản phẩm của quý công ty.,kính ngữ,4,false,curated
+v-n4-0031,本日,ほんじつ,n,hôm nay (trang trọng),today (formal),BẢN NHẬT,本日はお忙しいところ、ありがとうございます。,Cảm ơn anh/chị hôm nay đã dành thời gian dù bận rộn.,kính ngữ,4,false,curated
+v-n4-0032,後ほど,のちほど,adv,"lát nữa, sau (trang trọng)",later on,HẬU,では、後ほどお電話いたします。,"Vậy, lát nữa tôi sẽ gọi điện lại ạ.",kính ngữ,4,false,curated
+v-n4-0033,よろしい,よろしい,adj-i,"được, tốt (lịch sự của いい)",good; all right (polite),,こちらの席でよろしいですか。,Ghế này có được không ạ?,kính ngữ,1,false,curated
+v-n4-0034,方,かた,n,"vị, người (lịch sự của 人)",person (honorific),PHƯƠNG,あちらの方はどなたですか。,Vị kia là ai vậy ạ?,kính ngữ,1,false,curated
+v-n4-0035,様,さま,suf,"ngài, quý (hậu tố tôn kính sau tên)",Mr.; Mrs. (honorific suffix),DẠNG,田中様、お待たせいたしました。,"Ông Tanaka, xin lỗi đã để ông chờ.",kính ngữ,2,false,curated
+v-n4-0036,明日,あす,n,ngày mai (trang trọng),tomorrow (formal),MINH NHẬT,明日、改めてご連絡いたします。,Ngày mai tôi sẽ liên lạc lại ạ.,kính ngữ,4,false,curated
+v-n4-0037,昨日,さくじつ,n,hôm qua (trang trọng),yesterday (formal),TẠC NHẬT,昨日は大変失礼いたしました。,Hôm qua tôi thật thất lễ.,kính ngữ,4,false,curated
+v-n4-0038,申し訳ございません,もうしわけございません,exp,thành thật xin lỗi (rất lịch sự),I am terribly sorry,THÂN DỊCH,ご迷惑をおかけして、申し訳ございません。,Thành thật xin lỗi vì đã gây phiền phức cho anh/chị.,kính ngữ,4,false,curated
+v-n4-0039,失礼いたします,しつれいいたします,exp,"xin phép (khi vào, ra, cúp máy)",excuse me (humble),THẤT LỄ,それでは、失礼いたします。,"Vậy, tôi xin phép ạ.",kính ngữ,3,false,curated
+v-n4-0040,恐れ入りますが,おそれいりますが,exp,"xin lỗi đã làm phiền, nhưng…",excuse me but… (very polite),KHỦNG NHẬP,恐れ入りますが、お名前を伺ってもよろしいですか。,"Xin lỗi, cho tôi hỏi tên anh/chị được không ạ?",kính ngữ,4,false,curated

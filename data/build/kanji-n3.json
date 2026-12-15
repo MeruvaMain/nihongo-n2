@@ -1055,7 +1055,9 @@
    "v-n3-5886",
    "v-n3-6233",
    "v-n3-6838",
-   "v-n3-0063"
+   "v-n3-0063",
+   "v-n4-0021",
+   "v-n4-0022"
   ],
   "basicWords": [
    {
@@ -3453,15 +3455,10 @@
    "v-n2-5179",
    "v-n2-5533",
    "v-n3-5013",
-   "v-n3-5014"
+   "v-n3-5014",
+   "v-n4-0012"
   ],
-  "basicWords": [
-   {
-    "word": "参る",
-    "reading": "まいる",
-    "meaningVi": "đi, đến (khiêm nhường)"
-   }
-  ],
+  "basicWords": [],
   "week": 1,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -3866,18 +3863,14 @@
   "words": [
    "v-n2-5085",
    "v-n2-6593",
-   "v-n3-6851"
+   "v-n3-6851",
+   "v-n4-0037"
   ],
   "basicWords": [
    {
     "word": "一昨日",
     "reading": "おととい",
     "meaningVi": "hôm kia"
-   },
-   {
-    "word": "昨日",
-    "reading": "きのう",
-    "meaningVi": "hôm qua"
    },
    {
     "word": "昨夜",
@@ -6498,18 +6491,14 @@
    "v-n2-6140",
    "v-n2-6369",
    "v-n3-5792",
-   "v-n3-5828"
+   "v-n3-5828",
+   "v-n4-0020"
   ],
   "basicWords": [
    {
     "word": "交差点",
     "reading": "こうさてん",
     "meaningVi": "ngã tư"
-   },
-   {
-    "word": "差し上げる",
-    "reading": "さしあげる",
-    "meaningVi": "biếu, tặng (khiêm nhường)"
    }
   ],
   "week": 3,
@@ -6993,20 +6982,12 @@
    "v-n2-6359",
    "v-n3-5882",
    "v-n3-5883",
-   "v-n3-6700"
+   "v-n3-6700",
+   "v-n4-0013",
+   "v-n4-0014",
+   "v-n4-0038"
   ],
-  "basicWords": [
-   {
-    "word": "申し上げる",
-    "reading": "もうしあげる",
-    "meaningVi": "nói (khiêm nhường)"
-   },
-   {
-    "word": "申す",
-    "reading": "もうす",
-    "meaningVi": "nói, tên là (khiêm nhường)"
-   }
-  ],
+  "basicWords": [],
   "week": 4,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -7043,15 +7024,11 @@
    "v-n3-5901",
    "v-n3-5937",
    "v-n3-6324",
-   "v-n3-6689"
+   "v-n3-6689",
+   "v-n4-0028",
+   "v-n4-0035"
   ],
-  "basicWords": [
-   {
-    "word": "様",
-    "reading": "さま",
-    "meaningVi": "ngài (kính ngữ)"
-   }
-  ],
+  "basicWords": [],
   "week": 4,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -7641,7 +7618,8 @@
    "v-n2-5317",
    "v-n2-5318",
    "v-n3-5107",
-   "v-n3-5543"
+   "v-n3-5543",
+   "v-n4-0028"
   ],
   "basicWords": [
    {
@@ -7817,7 +7795,9 @@
    "v-n2-5796",
    "v-n2-6629",
    "v-n3-6119",
-   "v-n3-6630"
+   "v-n3-6630",
+   "v-n4-0007",
+   "v-n4-0023"
   ],
   "basicWords": [],
   "week": 5,
@@ -10328,7 +10308,8 @@
    "v-n3-5412",
    "v-n3-5413",
    "v-n3-5414",
-   "v-n3-5619"
+   "v-n3-5619",
+   "v-n4-0040"
   ],
   "basicWords": [],
   "week": 7,
@@ -10532,7 +10513,8 @@
    "v-n2-6061",
    "v-n3-5747",
    "v-n3-5768",
-   "v-n3-6528"
+   "v-n3-6528",
+   "v-n4-0010"
   ],
   "basicWords": [
    {
@@ -11452,7 +11434,8 @@
    "v-n2-5194",
    "v-n2-5463",
    "v-n2-5464",
-   "v-n2-5467"
+   "v-n2-5467",
+   "v-n4-0030"
   ],
   "basicWords": [
    {
@@ -11765,7 +11748,8 @@
    "v-n1-6740",
    "v-n3-5971",
    "v-n3-5972",
-   "v-n3-0166"
+   "v-n3-0166",
+   "v-n4-0039"
   ],
   "basicWords": [
    {
@@ -12252,7 +12236,8 @@
   "strokeSvg": "kanjivg/09802.svg",
   "words": [
    "v-n2-5875",
-   "v-n3-6236"
+   "v-n3-6236",
+   "v-n4-0016"
   ],
   "basicWords": [],
   "week": 8,
@@ -13236,18 +13221,14 @@
    "v-n3-6709",
    "v-n3-0030",
    "v-n3-0032",
-   "v-n3-0033"
+   "v-n3-0033",
+   "v-n4-0036"
   ],
   "basicWords": [
    {
     "word": "明後日",
     "reading": "あさって",
     "meaningVi": "ngày kia"
-   },
-   {
-    "word": "明日",
-    "reading": "あした",
-    "meaningVi": "ngày mai"
    }
   ],
   "week": 1,
@@ -14812,7 +14793,8 @@
    "v-n3-0164",
    "v-n3-0165",
    "v-n3-0166",
-   "v-n3-0167"
+   "v-n3-0167",
+   "v-n4-0039"
   ],
   "basicWords": [],
   "week": 3,

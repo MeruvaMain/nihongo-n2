@@ -1,0 +1,916 @@
+# Câu luyện kính ngữ – khiêm nhường ngữ (N4 nền, thêm N3/N2), tự soạn, CC BY-SA 4.0.
+- id: q-g-n4-001
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: 先生[せんせい]は今[いま]、研究室[けんきゅうしつ]に（　）。
+  options:
+    - いらっしゃいます
+    - 参[まい]ります
+    - おります
+    - ございます
+  answer: 0
+  explanationVi: Người ở là thầy (người trên) → tôn kính いらっしゃる. 参る/おる là khiêm nhường, ございます dùng cho đồ vật.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-002
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: 社長[しゃちょう]が「明日[あした]は休[やす]みだ」と（　）。
+  options:
+    - おっしゃいました
+    - 申[もう]しました
+    - 申[もう]し上[あ]げました
+    - お言[い]いになりました
+  answer: 0
+  explanationVi: Giám đốc nói → おっしゃる. 申す/申し上げる là khiêm nhường; không dùng お言いになる vì đã có từ đặc biệt.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-003
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: お客様[きゃくさま]、どうぞ温[あたた]かいうちに（　）ください。
+  options:
+    - 召[め]し上[あ]がって
+    - いただいて
+    - お食[た]べして
+    - 拝見[はいけん]して
+  answer: 0
+  explanationVi: Khách ăn → tôn kính 召し上がる. いただく là khiêm nhường (mình ăn) — lỗi rất hay gặp.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-004
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: 部長[ぶちょう]、この写真[しゃしん]を（　）か。
+  options:
+    - ご覧[らん]になりました
+    - 拝見[はいけん]しました
+    - お見[み]になりました
+    - 見[み]ていただきました
+  answer: 0
+  explanationVi: Trưởng phòng xem → ご覧になる. Không có dạng お見になる; 拝見する là khiêm nhường.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-005
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: 週末[しゅうまつ]は何[なに]を（　）か。
+  options:
+    - なさいます
+    - いたします
+    - させます
+    - なさります
+  answer: 0
+  explanationVi: Hỏi người trên làm gì → なさる, thể ます là なさいます (không phải なさります). いたす là khiêm nhường.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-006
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-002
+  stem: 山田[やまだ]さんの新[あたら]しい住所[じゅうしょ]を（　）か。
+  options:
+    - ご存[ぞん]じです
+    - 存[ぞん]じております
+    - お知[し]りします
+    - 知[し]らせます
+  answer: 0
+  explanationVi: Hỏi đối phương có biết không → ご存じですか (tôn kính). 存じております là khiêm nhường (mình biết).
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-007
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-003
+  stem: 社長[しゃちょう]はもう（　）になりました。
+  options:
+    - お帰[かえ]り
+    - お帰[かえ]る
+    - ご帰[き]
+    - 帰[かえ]られ
+  answer: 0
+  explanationVi: お + Vます(bỏ ます) + になる → お帰りになる.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-008
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-003
+  stem: 先生[せんせい]、この本[ほん]はもうお（　）になりましたか。
+  options:
+    - 読[よ]み
+    - 読[よ]む
+    - 読[よ]んで
+    - 読[よ]まれ
+  answer: 0
+  explanationVi: お〜になる dùng thể ます bỏ ます → お読みになる.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-009
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-004
+  stem: 明日[あした]の会議[かいぎ]には（　）になりますか。
+  options:
+    - ご出席[しゅっせき]
+    - お出席[しゅっせき]
+    - ご出席[しゅっせき]し
+    - 出席[しゅっせき]され
+  answer: 0
+  explanationVi: Danh động từ gốc Hán 出席 → ご出席になる.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-010
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-004
+  stem: この部屋[へや]は、どなたでも自由[じゆう]に（　）になれます。
+  options:
+    - ご利用[りよう]
+    - お利用[りよう]
+    - ご利用[りよう]し
+    - 利用[りよう]して
+  answer: 0
+  explanationVi: '利用 là từ Hán → ご利用になる (khả năng: ご利用になれます).'
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n4-011
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-005
+  stem: 部長[ぶちょう]は毎朝[まいあさ]、七時[しちじ]に会社[かいしゃ]に（　）。
+  options:
+    - 来[こ]られます
+    - 参[まい]ります
+    - 来[き]させます
+    - 来[こ]させられます
+  answer: 0
+  explanationVi: 'Tôn kính bằng 〜られる: 来る → 来られる. 参る là khiêm nhường.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-012
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-005
+  stem: 先生[せんせい]はいつ京都[きょうと]へ（　）か。
+  options:
+    - 行[い]かれます
+    - お行[い]きになります
+    - 参[まい]ります
+    - 伺[うかが]います
+  answer: 0
+  explanationVi: 行く → 行かれる (tôn kính). không có dạng お行きになる (đã có いらっしゃる); 参る/伺う là khiêm nhường.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-013
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-006
+  stem: 係[かかり]の者[もの]が参[まい]りますので、こちらで少々（　）ください。
+  options:
+    - お待[ま]ち
+    - お待[ま]ちして
+    - 待[ま]たれて
+    - お待[ま]ちいたして
+  answer: 0
+  explanationVi: Đề nghị khách chờ → お待ちください.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-014
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-006
+  stem: 足元[あしもと]が滑[すべ]りやすくなっておりますので、（　）ください。
+  options:
+    - ご注意[ちゅうい]
+    - お注意[ちゅうい]
+    - 注意[ちゅうい]されて
+    - ご注意[ちゅうい]して
+  answer: 0
+  explanationVi: 注意 là từ Hán → ご注意ください.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-015
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-006
+  stem: 詳[くわ]しくは、こちらのパンフレットを（　）ください。
+  options:
+    - ご覧[らん]
+    - お見[み]
+    - 拝見[はいけん]
+    - 見[み]られて
+  answer: 0
+  explanationVi: Mời xem → ご覧ください (không có お見ください). 拝見 là khiêm nhường.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-016
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-007
+  stem: 失礼[しつれい]ですが、田中[たなか]様[さま]（　）か。
+  options:
+    - でいらっしゃいます
+    - でございます
+    - でおります
+    - でまいります
+  answer: 0
+  explanationVi: Hỏi danh tính người khác → でいらっしゃいますか. でございます không dùng cho người được tôn kính.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-017
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-007
+  stem: （社員同士[しゃいんどうし]の会話[かいわ]）社長[しゃちょう]は今[いま]、お客様[きゃくさま]と話[はな]して（　）。
+  options:
+    - いらっしゃいます
+    - おります
+    - まいります
+    - ございます
+  answer: 0
+  explanationVi: 〜ている của người trên → 〜ていらっしゃる. 〜ております dùng cho mình/phe mình.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-018
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-008
+  stem: 先生[せんせい]が私[わたし]の作文[さくぶん]を直[なお]して（　）。
+  options:
+    - くださいました
+    - いただきました
+    - さしあげました
+    - まいりました
+  answer: 0
+  explanationVi: Chủ ngữ là thầy (先生が) làm cho mình → 〜てくださる. 〜ていただく cần chủ ngữ là mình (先生に).
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-019
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-008
+  stem: 私[わたし]は部長[ぶちょう]に駅[えき]まで送[おく]って（　）。
+  options:
+    - いただきました
+    - くださいました
+    - さしあげました
+    - なさいました
+  answer: 0
+  explanationVi: '私は部長に〜ていただく: mình được trưởng phòng đưa đi.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-020
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-008
+  stem: 山田[やまだ]先生[せんせい]（　）推薦状[すいせんじょう]を書[か]いていただきました。
+  options:
+    - に
+    - が
+    - を
+    - で
+  answer: 0
+  explanationVi: '〜ていただく: người làm hành động đi với に.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-021
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 明日[あした]の十時[じゅうじ]に、私[わたし]がそちらへ（　）。
+  options:
+    - 参[まい]ります
+    - いらっしゃいます
+    - お越[こ]しになります
+    - お見[み]えになります
+  answer: 0
+  explanationVi: Mình đi → khiêm nhường 参る. Ba lựa chọn còn lại là tôn kính.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-022
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: はじめまして。ABC商事[しょうじ]のグエンと（　）。
+  options:
+    - 申[もう]します
+    - おっしゃいます
+    - 言[い]われます
+    - 申[もう]されます
+  answer: 0
+  explanationVi: Giới thiệu tên mình → 〜と申します. 申されます là sai (trộn khiêm nhường với tôn kính).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-023
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 先生[せんせい]からいただいたお手紙[てがみ]、うれしく（　）。
+  options:
+    - 拝見[はいけん]しました
+    - ご覧[らん]になりました
+    - お見[み]えになりました
+    - 見[み]られました
+  answer: 0
+  explanationVi: Mình xem thư của thầy → 拝見する (khiêm nhường).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-024
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 来週[らいしゅう]の月曜日[げつようび]、お宅[たく]に（　）もよろしいでしょうか。
+  options:
+    - 伺[うかが]って
+    - いらっしゃって
+    - お越[こ]しになって
+    - 参[まい]られて
+  answer: 0
+  explanationVi: Mình đến thăm nhà người trên → 伺う. 参られる là sai (trộn hai loại kính ngữ).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-025
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 私[わたし]は先日[せんじつ]、社長[しゃちょう]から珍[めずら]しいお菓子[かし]を（　）。
+  options:
+    - いただきました
+    - くださいました
+    - 召[め]し上[あ]がりました
+    - 差[さ]し上[あ]げました
+  answer: 0
+  explanationVi: Mình nhận từ giám đốc → いただく. くださる cần chủ ngữ là giám đốc (社長が).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-026
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 父[ちち]は今[いま]、出[で]かけて（　）。
+  options:
+    - おります
+    - いらっしゃいます
+    - ございます
+    - お出[で]かけです
+  answer: 0
+  explanationVi: Nói với người ngoài về bố mình → khiêm nhường 〜ております.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-027
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-009
+  stem: 先生[せんせい]のお誕生日[たんじょうび]に、花束[はなたば]を（　）。
+  options:
+    - 差[さ]し上[あ]げました
+    - くださいました
+    - いただきました
+    - あげられました
+  answer: 0
+  explanationVi: Mình tặng cho thầy → 差し上げる.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-028
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-010
+  stem: 重[おも]そうですね。その荷物[にもつ]、（　）しましょうか。
+  options:
+    - お持[も]ち
+    - お持[も]って
+    - 持[も]たれ
+    - 持[も]って
+  answer: 0
+  explanationVi: 'Đề nghị làm giúp → お + Vます + する: お持ちしましょうか.'
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-029
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-010
+  stem: 資料[しりょう]は、明日[あした]までにメールでお（　）いたします。
+  options:
+    - 送[おく]り
+    - 送[おく]る
+    - 送[おく]って
+    - 送[おく]られ
+  answer: 0
+  explanationVi: お + Vます(bỏ ます) + いたす → お送りいたします.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-030
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-010
+  stem: 社長[しゃちょう]、駅[えき]の改札[かいさつ]の前[まえ]で（　）しております。
+  options:
+    - お待[ま]ち
+    - お待[ま]ちになって
+    - 待[ま]たれて
+    - 待[ま]って
+  answer: 0
+  explanationVi: Mình chờ (vì người trên) → お待ちしております.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-031
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-011
+  stem: 会場[かいじょう]までは、私[わたし]が（　）いたします。
+  options:
+    - ご案内[あんない]
+    - お案内[あんない]
+    - ご案内[あんない]に
+    - 案内[あんない]され
+  answer: 0
+  explanationVi: 案内 là từ Hán → ご案内いたします.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-032
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-011
+  stem: 結果[けっか]が分[わ]かりましたら、すぐにお（　）します。
+  options:
+    - 電話[でんわ]
+    - 連絡[れんらく]
+    - 説明[せつめい]
+    - 紹介[しょうかい]
+  answer: 0
+  explanationVi: 'Ngoại lệ: 電話 dùng お (お電話します). 連絡・説明・紹介 đi với ご.'
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-033
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-012
+  stem: （電話[でんわ]で）申[もう]し訳[わけ]ございません。田中[たなか]は今[いま]、会議[かいぎ]に出[で]て（　）。
+  options:
+    - おります
+    - いらっしゃいます
+    - ございます
+    - くださいます
+  answer: 0
+  explanationVi: Nói với khách về đồng nghiệp công ty mình → khiêm nhường 〜ております, gọi tên không có さん.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-034
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-012
+  stem: では、郵便局[ゆうびんきょく]に行[い]って（　）。すぐ戻[もど]ります。
+  options:
+    - まいります
+    - いらっしゃいます
+    - おります
+    - ございます
+  answer: 0
+  explanationVi: Mình đi rồi về → 行ってまいります.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-035
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-013
+  stem: お手洗[てあら]いは、エレベーターの横[よこ]に（　）。
+  options:
+    - ございます
+    - いらっしゃいます
+    - おります
+    - なさいます
+  answer: 0
+  explanationVi: Đồ vật/địa điểm tồn tại → ございます.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-036
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-013
+  stem: こちらが、当店[とうてん]で一番[いちばん]人気[にんき]の商品[しょうひん]（　）。
+  options:
+    - でございます
+    - でいらっしゃいます
+    - でおります
+    - でなさいます
+  answer: 0
+  explanationVi: Đồ vật → でございます. でいらっしゃる chỉ dùng cho người.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-037
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-014
+  stem: こちらに、お名前[なまえ]と（　）住所[じゅうしょ]をお書[か]きください。
+  options:
+    - ご
+    - お
+    - 貴[き]
+    - 様[さま]
+  answer: 0
+  explanationVi: 住所 là từ Hán → ご住所.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-038
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-014
+  stem: 次[つぎ]のうち、「お」をつけないことばはどれですか。
+  options:
+    - コーヒー
+    - 茶[ちゃ]
+    - 名前[なまえ]
+    - 金[かね]
+  answer: 0
+  explanationVi: Không thêm お vào từ ngoại lai (× おコーヒー). お茶・お名前・お金 đều tự nhiên.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-039
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-015
+  stem: 店員[てんいん]：「お客様[きゃくさま]、こちらのケーキは、こちらで（　）か、お持[も]ち帰[かえ]りですか。」
+  options:
+    - 召[め]し上[あ]がります
+    - いただきます
+    - 拝見[はいけん]します
+    - 申[もう]し上[あ]げます
+  answer: 0
+  explanationVi: Khách ăn tại chỗ → 召し上がる. いただく là khiêm nhường, dùng cho khách là sai.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-040
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-015
+  stem: 分[わ]からないことがあれば、受付[うけつけ]で（　）ください。
+  options:
+    - お尋[たず]ね
+    - 伺[うかが]って
+    - 申[もう]して
+    - 拝見[はいけん]して
+  answer: 0
+  explanationVi: Khách hỏi → tôn kính お尋ねください. 伺う là khiêm nhường, dùng cho hành động của khách là sai.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-041
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-015
+  stem: （会社[かいしゃ]の受付[うけつけ]で、お客様[きゃくさま]に）「部長[ぶちょう]の佐藤[さとう]は、すぐに（　）。」
+  options:
+    - 参[まい]ります
+    - いらっしゃいます
+    - お越[こ]しになります
+    - 来[こ]られます
+  answer: 0
+  explanationVi: Nói với khách về sếp công ty mình → dùng khiêm nhường 参ります, không dùng tôn kính.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-042
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-016
+  stem: すみません、もう一度[いちど]説明[せつめい]して（　）。
+  options:
+    - いただけませんか
+    - いただきませんか
+    - さしあげませんか
+    - くださいましょうか
+  answer: 0
+  explanationVi: Nhờ vả lịch sự → 〜ていただけませんか (thể khả năng いただける).
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-043
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-016
+  stem: 申[もう]し訳[わけ]ありませんが、この書類[しょるい]に目[め]を通[とお]して（　）でしょうか。
+  options:
+    - いただけない
+    - いただかない
+    - なさらない
+    - さしあげない
+  answer: 0
+  explanationVi: 'Mức lịch sự cao: 〜ていただけないでしょうか.'
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-044
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-001
+  stem: 次[つぎ]の文[ぶん]のうち、敬語[けいご]の使[つか]い方[かた]が正[ただ]しいものはどれですか。
+  options:
+    - 先生[せんせい]がおっしゃったことを、メモしました。
+    - 私[わたし]が先生[せんせい]の資料[しりょう]をご覧[らん]になります。
+    - お客様[きゃくさま]が、ケーキをいただきます。
+    - 私[わたし]は明日[あした]、そちらにいらっしゃいます。
+  answer: 0
+  explanationVi: 'Câu đúng: thầy nói → おっしゃった. Các câu còn lại dùng tôn kính cho mình hoặc khiêm nhường cho khách.'
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-045
+  skill: grammar
+  format: grammar-select
+  refId: g-n4-001
+  stem: 「拝見[はいけん]する」の普通[ふつう]の言[い]い方[かた]はどれですか。
+  options:
+    - 見[み]る
+    - 聞[き]く
+    - 言[い]う
+    - 会[あ]う
+  answer: 0
+  explanationVi: 拝見する = khiêm nhường của 見る.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-046
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-003
+  stem: 社長[しゃちょう]は ＿＿ ＿＿ ★ ＿＿。
+  options:
+    - 先[さき]ほど
+    - お
+    - 帰[かえ]りに
+    - なりました
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 先ほど お 帰りに なりました → ô ★ là 帰りに.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-047
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-006
+  stem: こちらの ＿＿ ★ ＿＿ ＿＿ ください。
+  options:
+    - 用紙[ようし]に
+    - お名前[なまえ]を
+    - お
+    - 書[か]き
+  answer: 1
+  explanationVi: 'Thứ tự đúng: 用紙に お名前を お 書き(ください) → ô ★ là お名前を.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-048
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-010
+  stem: 重[おも]そうですね。 ＿＿ ＿＿ ★ ＿＿ か。
+  options:
+    - その
+    - 荷物[にもつ]を
+    - お持[も]ち
+    - しましょう
+  answer: 2
+  explanationVi: 'Thứ tự đúng: その 荷物を お持ち しましょう(か) → ô ★ là お持ち.'
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-049
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-009
+  stem: 明日[あした]の ＿＿ ★ ＿＿ ＿＿。
+  options:
+    - 午後[ごご]
+    - 三時[さんじ]に
+    - そちらへ
+    - 参[まい]ります
+  answer: 1
+  explanationVi: 'Thứ tự đúng: 午後 三時に そちらへ 参ります → ô ★ là 三時に.'
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-g-n4-050
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-008
+  stem: 先生[せんせい]に ＿＿ ＿＿ ★ ＿＿。
+  options:
+    - 日本語[にほんご]の
+    - 作文[さくぶん]を
+    - 直[なお]して
+    - いただきました
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 日本語の 作文を 直して いただきました → ô ★ là 直して.'
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-g-n4-051
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-016
+  stem: すみませんが、 ＿＿ ＿＿ ★ ＿＿ か。
+  options:
+    - もう少[すこ]し
+    - ゆっくり
+    - 話[はな]して
+    - いただけません
+  answer: 2
+  explanationVi: 'Thứ tự đúng: もう少し ゆっくり 話して いただけません(か) → ô ★ là 話して.'
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-052
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-013
+  stem: お客様[きゃくさま]、 ＿＿ ★ ＿＿ ＿＿。
+  options:
+    - お手洗[てあら]いは
+    - 二階[にかい]の
+    - 奥[おく]に
+    - ございます
+  answer: 1
+  explanationVi: 'Thứ tự đúng: お手洗いは 二階の 奥に ございます → ô ★ là 二階の.'
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n4-053
+  skill: grammar
+  format: grammar-order
+  refId: g-n4-004
+  stem: 当館[とうかん]の ＿＿ ＿＿ ★ ＿＿ 方[かた]は、受付[うけつけ]にお越[こ]しください。
+  options:
+    - 駐車場[ちゅうしゃじょう]を
+    - ご
+    - 利用[りよう]に
+    - なる
+  answer: 2
+  explanationVi: 'Thứ tự đúng: 駐車場を ご 利用に なる(方は) → ô ★ là 利用に.'
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-g-n3-229
+  skill: grammar
+  format: grammar-select
+  refId: g-n3-111
+  stem: 体調[たいちょう]が悪[わる]いので、今日[きょう]は早[はや]めに帰[かえ]（　）いただけませんか。
+  options:
+    - らせて
+    - らさせて
+    - って
+    - られて
+  answer: 0
+  explanationVi: Xin phép làm → 使役て形 + いただく. 帰る (nhóm 1) → 帰らせて; × 帰らさせて (thừa さ).
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n3-230
+  skill: grammar
+  format: grammar-select
+  refId: g-n3-111
+  stem: それでは、ただいまから会議[かいぎ]を始[はじ]め（　）。
+  options:
+    - させていただきます
+    - ていただきます
+    - てくださいます
+    - させてくださいます
+  answer: 0
+  explanationVi: Xin phép bắt đầu → 始めさせていただきます.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n3-231
+  skill: grammar
+  format: grammar-select
+  refId: g-n3-112
+  stem: 本日[ほんじつ]はご来店[らいてん]（　）、誠[まこと]にありがとうございます。
+  options:
+    - いただき
+    - いたし
+    - させていただき
+    - なさり
+  answer: 0
+  explanationVi: Cửa hàng cảm ơn khách đã đến → ご来店いただき (chủ ngữ là phía cửa hàng). (ご来店くださり cũng đúng nhưng không có trong lựa chọn.)
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n3-232
+  skill: grammar
+  format: grammar-select
+  refId: g-n3-112
+  stem: 資料[しりょう]をお送[おく]りしましたので、ご確認[かくにん]（　）でしょうか。
+  options:
+    - いただけます
+    - いたします
+    - させていただけます
+    - さしあげます
+  answer: 0
+  explanationVi: Nhờ đối phương kiểm tra → ご確認いただけますでしょうか.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-g-n2-145
+  skill: grammar
+  format: grammar-select
+  refId: g-n2-121
+  stem: 工事中[こうじちゅう]はご不便[ふべん]をおかけしますが、ご理解[りかい]（　）。
+  options:
+    - 願[ねが]います
+    - 申[もう]し上[あ]げます
+    - なさいます
+    - 差[さ]し上[あ]げます
+  answer: 0
+  explanationVi: Kính mong quý vị thông cảm → ご理解願います (lời yêu cầu trong thông báo).
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-g-n2-146
+  skill: grammar
+  format: grammar-select
+  refId: g-n2-121
+  stem: このたびは大変[たいへん]ご迷惑[めいわく]をおかけし、心[こころ]よりお詫[わ]び（　）。
+  options:
+    - 申[もう]し上[あ]げます
+    - 願[ねが]います
+    - いただきます
+    - なさいます
+  answer: 0
+  explanationVi: Xin lỗi trang trọng → お詫び申し上げます.
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-g-n2-147
+  skill: grammar
+  format: grammar-select
+  refId: g-n2-122
+  stem: 次[つぎ]のうち、正[ただ]しい敬語[けいご]はどれですか。
+  options:
+    - 社長[しゃちょう]がおっしゃったとおりです。
+    - 社長[しゃちょう]がおっしゃられたとおりです。
+    - 社長[しゃちょう]がお申[もう]しになったとおりです。
+    - 社長[しゃちょう]が申[もう]されたとおりです。
+  answer: 0
+  explanationVi: おっしゃる đã là tôn kính → không thêm られる (kính ngữ kép). 申す là khiêm nhường nên không dùng cho giám đốc.
+  week: 5
+  source: curated
+  reviewed: false
+- id: q-g-n2-148
+  skill: grammar
+  format: grammar-select
+  refId: g-n2-122
+  stem: お送[おく]りいただいた資料[しりょう]、（　）。
+  options:
+    - 拝見[はいけん]しました
+    - 拝見[はいけん]させていただきました
+    - ご覧[らん]になりました
+    - お拝見[はいけん]しました
+  answer: 0
+  explanationVi: 拝見する đã là khiêm nhường; 拝見させていただく là kính ngữ kép, đề thi coi là chưa tự nhiên.
+  week: 5
+  source: curated
+  reviewed: false

@@ -1,0 +1,575 @@
+[
+ {
+  "id": "g-n4-001",
+  "pattern": "敬語の種類（尊敬語・謙譲語・丁寧語）",
+  "level": "N4",
+  "connection": [
+   "尊敬語：nâng hành động của người trên (いらっしゃる・お〜になる)",
+   "謙譲語：hạ hành động của mình / người phe mình (参る・お〜する)",
+   "丁寧語：nói lịch sự với người nghe (です・ます・ございます)"
+  ],
+  "meaningVi": "Ba loại kính ngữ. Tôn kính ngữ đề cao người được nói tới; khiêm nhường ngữ hạ mình xuống; thể lịch sự giữ phép với người nghe.",
+  "nuance": "Quy tắc vàng — hành động của người trên/khách → 尊敬語; hành động của mình/người cùng công ty với mình (khi nói với người ngoài) → 謙譲語. Không bao giờ dùng 尊敬語 cho chính mình.",
+  "confusedWith": [
+   "g-n4-002",
+   "g-n4-009"
+  ],
+  "examples": [
+   {
+    "ja": "先生[せんせい]は明日[あした]学校[がっこう]にいらっしゃいます。（尊敬語[そんけいご]）",
+    "vi": "Ngày mai thầy sẽ đến trường. (tôn kính ngữ)",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]、私[わたし]が先生[せんせい]の研究室[けんきゅうしつ]に参[まい]ります。（謙譲語[けんじょうご]）",
+    "vi": "Ngày mai tôi sẽ đến phòng nghiên cứu của thầy. (khiêm nhường ngữ)",
+    "source": "curated"
+   },
+   {
+    "ja": "こちらが会議室[かいぎしつ]でございます。（丁寧語[ていねいご]）",
+    "vi": "Đây là phòng họp ạ. (thể lịch sự)",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-002",
+  "pattern": "尊敬の特別な動詞（いらっしゃる・おっしゃる・召し上がる…）",
+  "level": "N4",
+  "connection": [
+   "いる・行く・来る → いらっしゃる",
+   "言う → おっしゃる ／ 食べる・飲む → 召し上がる",
+   "見る → ご覧になる ／ する → なさる ／ くれる → くださる",
+   "知っている → ご存じだ ／ 寝る → お休みになる"
+  ],
+  "meaningVi": "Động từ tôn kính đặc biệt — thay hẳn động từ thường khi nói về hành động của người trên.",
+  "nuance": "Thể ます của いらっしゃる・おっしゃる・なさる・くださる là いらっしゃいます・おっしゃいます・なさいます・くださいます (không phải 〜ります). Đã có từ đặc biệt thì không dùng お〜になる (× お行きになる → いらっしゃる).",
+  "confusedWith": [
+   "g-n4-009",
+   "g-n4-003"
+  ],
+  "examples": [
+   {
+    "ja": "部長[ぶちょう]は今[いま]、会議室[かいぎしつ]にいらっしゃいます。",
+    "vi": "Trưởng phòng bây giờ đang ở phòng họp.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]がそうおっしゃいました。",
+    "vi": "Thầy đã nói như vậy.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]を召[め]し上[あ]がりますか。",
+    "vi": "Anh/chị dùng món gì ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "この映画[えいが]をご覧[らん]になりましたか。",
+    "vi": "Anh/chị đã xem bộ phim này chưa ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-003",
+  "pattern": "お〜になる",
+  "level": "N4",
+  "connection": [
+   "お + V（ます形, bỏ ます）+ になる"
+  ],
+  "meaningVi": "(Tôn kính) người trên làm ~. Cách chung để biến động từ thường thành tôn kính ngữ.",
+  "nuance": "Dùng với động từ gốc Nhật (和語) như 待つ・書く・帰る・読む. Động từ đã có dạng đặc biệt thì dùng dạng đặc biệt (見る → ご覧になる, không nói お見になる). Không dùng với động từ 1 âm tiết như 見る・寝る・いる.",
+  "confusedWith": [
+   "g-n4-004",
+   "g-n4-010"
+  ],
+  "examples": [
+   {
+    "ja": "社長[しゃちょう]はもうお帰[かえ]りになりました。",
+    "vi": "Giám đốc đã về rồi ạ.",
+    "source": "curated"
+   },
+   {
+    "ja": "この本[ほん]はもうお読[よ]みになりましたか。",
+    "vi": "Anh/chị đã đọc cuốn sách này chưa ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]は今[いま]、お手紙[てがみ]をお書[か]きになっています。",
+    "vi": "Thầy giáo bây giờ đang viết thư.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-004",
+  "pattern": "ご〜になる",
+  "level": "N4",
+  "connection": [
+   "ご + N（động từ する gốc Hán 利用・出席・説明…）+ になる"
+  ],
+  "meaningVi": "(Tôn kính) người trên làm ~, dùng với danh động từ gốc Hán.",
+  "nuance": "お đi với từ gốc Nhật, ご đi với từ gốc Hán (ご利用・ご出席・ご説明・ご心配). Ngoại lệ hay gặp — お電話・お食事・お約束 dùng お dù là từ Hán.",
+  "confusedWith": [
+   "g-n4-003",
+   "g-n4-011"
+  ],
+  "examples": [
+   {
+    "ja": "会議[かいぎ]にはご出席[しゅっせき]になりますか。",
+    "vi": "Anh/chị có tham dự cuộc họp không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "このサービスは二十四時間[にじゅうよじかん]ご利用[りよう]になれます。",
+    "vi": "Quý khách có thể sử dụng dịch vụ này 24 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "部長[ぶちょう]が新[あたら]しい計画[けいかく]についてご説明[せつめい]になりました。",
+    "vi": "Trưởng phòng đã giải thích về kế hoạch mới.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-005",
+  "pattern": "〜れる・〜られる（尊敬）",
+  "level": "N4",
+  "connection": [
+   "Nhóm 1：V（ない形）+ れる（書く → 書かれる）",
+   "Nhóm 2：V（bỏ る）+ られる（見る → 見られる）",
+   "する → される ／ 来る → 来られる"
+  ],
+  "meaningVi": "(Tôn kính, mức nhẹ) người trên làm ~. Hình thức giống thể bị động.",
+  "nuance": "Mức kính trọng thấp hơn お〜になる và từ đặc biệt; hay dùng trong công việc, tin tức. Phân biệt với bị động/khả năng bằng ngữ cảnh — chủ ngữ là người trên, không có đối tượng tác động.",
+  "confusedWith": [
+   "g-n4-003",
+   "g-n4-002"
+  ],
+  "examples": [
+   {
+    "ja": "社長[しゃちょう]は毎朝[まいあさ]八時[はちじ]に会社[かいしゃ]に来[こ]られます。",
+    "vi": "Giám đốc mỗi sáng đến công ty lúc 8 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]はいつ日本[にほん]へ行[い]かれますか。",
+    "vi": "Khi nào thầy đi Nhật ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "部長[ぶちょう]は新聞[しんぶん]を読[よ]まれています。",
+    "vi": "Trưởng phòng đang đọc báo.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-006",
+  "pattern": "お〜ください・ご〜ください",
+  "level": "N4",
+  "connection": [
+   "お + V（ます形, bỏ ます）+ ください",
+   "ご + N（gốc Hán）+ ください"
+  ],
+  "meaningVi": "Xin mời / xin hãy ~ (lời đề nghị lịch sự hơn 〜てください).",
+  "nuance": "Thường thấy ở thông báo, cửa hàng — お待ちください・お入りください・ご注意ください・ご利用ください. Không dùng với từ đặc biệt (× お見ください → ご覧ください; × お来ください → お越しください / いらっしゃってください).",
+  "confusedWith": [
+   "g-n4-016",
+   "g-n4-003"
+  ],
+  "examples": [
+   {
+    "ja": "少々[しょうしょう]お待[ま]ちください。",
+    "vi": "Xin vui lòng đợi một chút.",
+    "source": "curated"
+   },
+   {
+    "ja": "足元[あしもと]にご注意[ちゅうい]ください。",
+    "vi": "Xin chú ý bước chân.",
+    "source": "curated"
+   },
+   {
+    "ja": "どうぞこちらをご覧[らん]ください。",
+    "vi": "Xin mời xem cái này ạ.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-007",
+  "pattern": "〜でいらっしゃる・〜ていらっしゃる",
+  "level": "N4",
+  "connection": [
+   "N / Aな + でいらっしゃる（tôn kính của です）",
+   "V（て形）+ いらっしゃる（tôn kính của 〜ている）"
+  ],
+  "meaningVi": "(Tôn kính) là ~ / đang ~ — dùng cho người trên.",
+  "nuance": "Chỉ dùng cho người, không dùng cho đồ vật (× この本は高価でいらっしゃいます → でございます). 〜ていらっしゃる = 〜ている của người trên (読んでいらっしゃる).",
+  "confusedWith": [
+   "g-n4-013",
+   "g-n4-012"
+  ],
+  "examples": [
+   {
+    "ja": "失礼[しつれい]ですが、山田様[やまださま]でいらっしゃいますか。",
+    "vi": "Xin lỗi, có phải ông Yamada không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]はいつもお元気[げんき]でいらっしゃいますね。",
+    "vi": "Thầy lúc nào cũng khỏe mạnh nhỉ.",
+    "source": "curated"
+   },
+   {
+    "ja": "社長[しゃちょう]は今[いま]、お客様[きゃくさま]と話[はな]していらっしゃいます。",
+    "vi": "Giám đốc bây giờ đang nói chuyện với khách.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-008",
+  "pattern": "〜てくださる・〜ていただく",
+  "level": "N4",
+  "connection": [
+   "V（て形）+ くださる（người trên làm cho mình; chủ ngữ là người trên）",
+   "V（て形）+ いただく（mình được người trên làm cho; chủ ngữ là mình）"
+  ],
+  "meaningVi": "(Kính ngữ của 〜てくれる / 〜てもらう) Được người trên làm cho ~.",
+  "nuance": "先生が教えてくださった = 先生に教えていただいた (cùng sự việc, khác chủ ngữ). Trợ từ — 〜が〜てくださる / 〜に〜ていただく. Mình làm cho người trên → 〜てさしあげる (nhưng nói thẳng với người trên dễ bị coi là kể ơn, nên tránh).",
+  "confusedWith": [
+   "g-n4-016",
+   "g-n3-112"
+  ],
+  "examples": [
+   {
+    "ja": "先生[せんせい]が作文[さくぶん]を直[なお]してくださいました。",
+    "vi": "Thầy đã sửa bài văn cho tôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "部長[ぶちょう]に駅[えき]まで送[おく]っていただきました。",
+    "vi": "Tôi được trưởng phòng đưa ra tận ga.",
+    "source": "curated"
+   },
+   {
+    "ja": "社長[しゃちょう]にお土産[みやげ]を買[か]ってきていただきました。",
+    "vi": "Tôi được giám đốc mua quà mang về cho.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-009",
+  "pattern": "謙譲の特別な動詞（参る・申す・いただく・伺う…）",
+  "level": "N4",
+  "connection": [
+   "行く・来る → 参る ／ 言う → 申す・申し上げる",
+   "する → いたす ／ 食べる・飲む・もらう → いただく",
+   "見る → 拝見する ／ 聞く・訪ねる → 伺う",
+   "いる → おる ／ 知っている → 存じている ／ 会う → お目にかかる ／ あげる → 差し上げる"
+  ],
+  "meaningVi": "Động từ khiêm nhường đặc biệt — hạ hành động của mình để tỏ lòng tôn trọng người nghe / người liên quan.",
+  "nuance": "Dễ nhầm cặp tôn kính–khiêm nhường của cùng một động từ — 食べる：召し上がる (người trên) ↔ いただく (mình); 行く：いらっしゃる ↔ 参る; 言う：おっしゃる ↔ 申す; 見る：ご覧になる ↔ 拝見する. Nói với khách về người cùng công ty (kể cả sếp) cũng dùng khiêm nhường ngữ (部長の田中は今、外出しております).",
+  "confusedWith": [
+   "g-n4-002",
+   "g-n4-010"
+  ],
+  "examples": [
+   {
+    "ja": "明日[あした]、三時[さんじ]にそちらへ参[まい]ります。",
+    "vi": "Ngày mai tôi sẽ đến chỗ anh/chị lúc 3 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "はじめまして、リンと申[もう]します。",
+    "vi": "Xin chào, tôi tên là Linh.",
+    "source": "curated"
+   },
+   {
+    "ja": "お手紙[てがみ]、拝見[はいけん]しました。",
+    "vi": "Tôi đã đọc thư của anh/chị.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]、お宅[たく]に伺[うかが]ってもよろしいでしょうか。",
+    "vi": "Ngày mai tôi đến nhà anh/chị có được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-010",
+  "pattern": "お〜する・お〜いたす",
+  "level": "N4",
+  "connection": [
+   "お + V（ます形, bỏ ます）+ する ／ いたす"
+  ],
+  "meaningVi": "(Khiêm nhường) tôi làm ~ (cho / vì người trên).",
+  "nuance": "Hành động phải có người được tác động (tôi cầm hộ, tôi gửi, tôi chờ anh…). × お歩きします (không liên quan người khác). いたす khiêm nhường hơn する. Đừng nhầm với お〜になる (tôn kính).",
+  "confusedWith": [
+   "g-n4-003",
+   "g-n4-011"
+  ],
+  "examples": [
+   {
+    "ja": "荷物[にもつ]をお持[も]ちします。",
+    "vi": "Để tôi cầm hành lý giúp anh/chị.",
+    "source": "curated"
+   },
+   {
+    "ja": "資料[しりょう]は明日[あした]お送[おく]りいたします。",
+    "vi": "Tôi sẽ gửi tài liệu vào ngày mai.",
+    "source": "curated"
+   },
+   {
+    "ja": "駅[えき]の前[まえ]でお待[ま]ちしております。",
+    "vi": "Tôi sẽ chờ anh/chị ở trước ga.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-011",
+  "pattern": "ご〜する・ご〜いたす",
+  "level": "N4",
+  "connection": [
+   "ご + N（gốc Hán 案内・説明・連絡・紹介…）+ する ／ いたす"
+  ],
+  "meaningVi": "(Khiêm nhường) tôi làm ~ (cho người trên), dùng với danh động từ gốc Hán.",
+  "nuance": "ご案内いたします・ご説明します・ご連絡いたします. Ngoại lệ dùng お：お電話します・お約束します. Không nói ご〜させていただく một cách tùy tiện (xem g-n3-111).",
+  "confusedWith": [
+   "g-n4-010",
+   "g-n4-004"
+  ],
+  "examples": [
+   {
+    "ja": "会場[かいじょう]までご案内[あんない]いたします。",
+    "vi": "Tôi xin hướng dẫn quý khách đến hội trường.",
+    "source": "curated"
+   },
+   {
+    "ja": "結果[けっか]が出[で]ましたら、すぐにご連絡[れんらく]します。",
+    "vi": "Khi có kết quả, tôi sẽ liên lạc ngay.",
+    "source": "curated"
+   },
+   {
+    "ja": "新[あたら]しい担当者[たんとうしゃ]をご紹介[しょうかい]いたします。",
+    "vi": "Tôi xin giới thiệu người phụ trách mới.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-012",
+  "pattern": "〜ております・〜てまいります",
+  "level": "N4",
+  "connection": [
+   "V（て形）+ おります（khiêm nhường của 〜ています）",
+   "V（て形）+ まいります（khiêm nhường của 〜ていきます／〜てきます）"
+  ],
+  "meaningVi": "(Khiêm nhường / trang trọng) tôi đang ~; tôi sẽ đi ~ rồi về.",
+  "nuance": "Dùng cho bản thân hoặc phe mình — お待ちしております・担当しております・行ってまいります. Không dùng cho hành động của khách (× お客様が待っております → お待ちになっています).",
+  "confusedWith": [
+   "g-n4-007",
+   "g-n4-009"
+  ],
+  "examples": [
+   {
+    "ja": "私[わたし]は営業部[えいぎょうぶ]で働[はたら]いております。",
+    "vi": "Tôi đang làm việc ở phòng kinh doanh.",
+    "source": "curated"
+   },
+   {
+    "ja": "皆様[みなさま]のお越[こ]しを心[こころ]よりお待[ま]ちしております。",
+    "vi": "Chúng tôi chân thành mong đợi quý vị ghé thăm.",
+    "source": "curated"
+   },
+   {
+    "ja": "では、銀行[ぎんこう]に行[い]ってまいります。",
+    "vi": "Vậy tôi xin phép đi ngân hàng rồi về.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-013",
+  "pattern": "ございます・でございます",
+  "level": "N4",
+  "connection": [
+   "ある → ございます",
+   "N / Aな + です → でございます",
+   "Aい + です → 〜うございます（ít dùng おはようございます・ありがとうございます）"
+  ],
+  "meaningVi": "(Thể lịch sự trang trọng) có / là ~. Hay dùng ở cửa hàng, khách sạn, công ty.",
+  "nuance": "Dùng được cho đồ vật và cho phe mình (こちらがお部屋でございます). Với người trên làm chủ ngữ → でいらっしゃる (× 田中様でございますか → 田中様でいらっしゃいますか).",
+  "confusedWith": [
+   "g-n4-007",
+   "g-n4-014"
+  ],
+  "examples": [
+   {
+    "ja": "お手洗[てあら]いは二階[にかい]にございます。",
+    "vi": "Nhà vệ sinh ở tầng hai ạ.",
+    "source": "curated"
+   },
+   {
+    "ja": "こちらが本日[ほんじつ]のおすすめでございます。",
+    "vi": "Đây là món đề xuất của hôm nay ạ.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]かご質問[しつもん]はございますか。",
+    "vi": "Quý khách có câu hỏi gì không ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-014",
+  "pattern": "美化語の「お」と「ご」",
+  "level": "N4",
+  "connection": [
+   "お + từ gốc Nhật（お茶・お金・お名前・お仕事）",
+   "ご + từ gốc Hán（ご住所・ご家族・ご意見・ご両親）"
+  ],
+  "meaningVi": "Tiền tố お／ご làm lời nói đẹp hơn, hoặc tỏ ý tôn trọng đồ vật/việc của đối phương.",
+  "nuance": "Ngoại lệ thường gặp — お電話・お時間・お食事・お約束 (Hán nhưng dùng お). Không thêm vào từ ngoại lai (× おコーヒー), từ bắt đầu bằng お (× おおかね) hay đồ của mình khi nói với người khác (× 私のお名前).",
+  "confusedWith": [
+   "g-n4-013",
+   "g-n4-004"
+  ],
+  "examples": [
+   {
+    "ja": "お名前[なまえ]とご住所[じゅうしょ]をお書[か]きください。",
+    "vi": "Xin hãy ghi họ tên và địa chỉ.",
+    "source": "curated"
+   },
+   {
+    "ja": "ご家族[かぞく]はお元気[げんき]ですか。",
+    "vi": "Gia đình anh/chị vẫn khỏe chứ ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "お時間[じかん]のあるときに、お電話[でんわ]ください。",
+    "vi": "Khi nào có thời gian, xin hãy gọi điện cho tôi.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-015",
+  "pattern": "尊敬語と謙譲語の取り違え",
+  "level": "N4",
+  "connection": [
+   "Người trên/khách làm → 尊敬語（召し上がる・いらっしゃる・ご覧になる）",
+   "Mình/phe mình làm → 謙譲語（いただく・参る・拝見する）"
+  ],
+  "meaningVi": "Lỗi thường gặp — dùng nhầm khiêm nhường ngữ cho hành động của khách, hoặc tôn kính ngữ cho mình.",
+  "nuance": "× お客様がいただきます → 召し上がります. × 受付で伺ってください → お尋ねください / お聞きください. × 私がご覧になります → 拝見します. × 部長がおっしゃっています (nói với khách về sếp mình) → 部長の田中が申しております.",
+  "confusedWith": [
+   "g-n4-002",
+   "g-n4-009"
+  ],
+  "examples": [
+   {
+    "ja": "お客様[きゃくさま]、冷[さ]めないうちに召[め]し上[あ]がってください。",
+    "vi": "Xin quý khách dùng khi còn nóng. (× いただいてください)",
+    "source": "curated"
+   },
+   {
+    "ja": "詳[くわ]しいことは受付[うけつけ]でお尋[たず]ねください。",
+    "vi": "Chi tiết xin hỏi ở quầy lễ tân. (× 伺ってください)",
+    "source": "curated"
+   },
+   {
+    "ja": "申[もう]し訳[わけ]ございません、田中[たなか]はただいま席[せき]を外[はず]しております。",
+    "vi": "Xin lỗi, anh Tanaka hiện không có ở chỗ ngồi. (nói với khách về đồng nghiệp — khiêm nhường)",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n4-016",
+  "pattern": "〜ていただけませんか・〜ていただけないでしょうか",
+  "level": "N4",
+  "connection": [
+   "V（て形）+ いただけませんか ／ いただけないでしょうか",
+   "お／ご〜いただけませんか（trang trọng hơn）"
+  ],
+  "meaningVi": "Anh/chị có thể ~ giúp tôi được không ạ? (nhờ vả lịch sự)",
+  "nuance": "Mức lịch sự tăng dần — 〜てください < 〜てくださいませんか < 〜ていただけませんか < 〜ていただけないでしょうか. Dùng thể khả năng いただける, không phải いただきませんか.",
+  "confusedWith": [
+   "g-n4-006",
+   "g-n4-008"
+  ],
+  "examples": [
+   {
+    "ja": "すみません、もう一度[いちど]説明[せつめい]していただけませんか。",
+    "vi": "Xin lỗi, anh/chị giải thích lại một lần nữa được không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "この書類[しょるい]を見[み]ていただけないでしょうか。",
+    "vi": "Anh/chị có thể xem giúp tôi tài liệu này được không ạ?",
+    "source": "curated"
+   },
+   {
+    "ja": "お名前[なまえ]をお聞[き]かせいただけませんか。",
+    "vi": "Cho tôi xin quý danh được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ }
+]

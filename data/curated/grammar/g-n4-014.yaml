@@ -1,0 +1,21 @@
+id: g-n4-014
+pattern: 美化語の「お」と「ご」
+level: N4
+connection:
+  - お + từ gốc Nhật（お茶・お金・お名前・お仕事）
+  - ご + từ gốc Hán（ご住所・ご家族・ご意見・ご両親）
+meaningVi: Tiền tố お／ご làm lời nói đẹp hơn, hoặc tỏ ý tôn trọng đồ vật/việc của đối phương.
+nuance: Ngoại lệ thường gặp — お電話・お時間・お食事・お約束 (Hán nhưng dùng お). Không thêm vào từ ngoại lai (× おコーヒー), từ bắt đầu bằng お (× おおかね) hay đồ của mình khi nói với người khác (× 私のお名前).
+confusedWith:
+  - g-n4-013
+  - g-n4-004
+examples:
+  - ja: お名前[なまえ]とご住所[じゅうしょ]をお書[か]きください。
+    vi: Xin hãy ghi họ tên và địa chỉ.
+  - ja: ご家族[かぞく]はお元気[げんき]ですか。
+    vi: Gia đình anh/chị vẫn khỏe chứ ạ?
+  - ja: お時間[じかん]のあるときに、お電話[でんわ]ください。
+    vi: Khi nào có thời gian, xin hãy gọi điện cho tôi.
+week: 4
+source: curated
+reviewed: false

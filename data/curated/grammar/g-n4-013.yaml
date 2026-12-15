@@ -1,0 +1,22 @@
+id: g-n4-013
+pattern: ございます・でございます
+level: N4
+connection:
+  - ある → ございます
+  - N / Aな + です → でございます
+  - Aい + です → 〜うございます（ít dùng おはようございます・ありがとうございます）
+meaningVi: (Thể lịch sự trang trọng) có / là ~. Hay dùng ở cửa hàng, khách sạn, công ty.
+nuance: Dùng được cho đồ vật và cho phe mình (こちらがお部屋でございます). Với người trên làm chủ ngữ → でいらっしゃる (× 田中様でございますか → 田中様でいらっしゃいますか).
+confusedWith:
+  - g-n4-007
+  - g-n4-014
+examples:
+  - ja: お手洗[てあら]いは二階[にかい]にございます。
+    vi: Nhà vệ sinh ở tầng hai ạ.
+  - ja: こちらが本日[ほんじつ]のおすすめでございます。
+    vi: Đây là món đề xuất của hôm nay ạ.
+  - ja: 何[なに]かご質問[しつもん]はございますか。
+    vi: Quý khách có câu hỏi gì không ạ?
+week: 4
+source: curated
+reviewed: false

@@ -4615,15 +4615,10 @@
    "v-n1-6079",
    "v-n1-7117",
    "v-n2-0028",
-   "v-n2-5108"
+   "v-n2-5108",
+   "v-n4-0027"
   ],
-  "basicWords": [
-   {
-    "word": "承知",
-    "reading": "しょうち",
-    "meaningVi": "biết, đồng ý"
-   }
-  ],
+  "basicWords": [],
   "week": 11,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9166,15 +9161,11 @@
    "v-n1-5429",
    "v-n1-5433",
    "v-n1-6151",
-   "v-n2-5157"
+   "v-n2-5157",
+   "v-n4-0017",
+   "v-n4-0024"
   ],
-  "basicWords": [
-   {
-    "word": "拝見",
-    "reading": "はいけん",
-    "meaningVi": "xem (khiêm nhường)"
-   }
-  ],
+  "basicWords": [],
   "week": 18,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9562,15 +9553,11 @@
   "jlpt": "N2",
   "strokeSvg": "kanjivg/053ec.svg",
   "words": [
-   "v-n1-6979"
+   "v-n1-6979",
+   "v-n4-0003",
+   "v-n4-0011"
   ],
-  "basicWords": [
-   {
-    "word": "召し上がる",
-    "reading": "めしあがる",
-    "meaningVi": "ăn, uống (tôn kính)"
-   }
-  ],
+  "basicWords": [],
   "week": 19,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -10723,14 +10710,10 @@
   "meaningVi": "hỏi thăm, đến thăm (khiêm nhường)",
   "jlpt": "N2",
   "strokeSvg": "kanjivg/04f3a.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "伺う",
-    "reading": "うかがう",
-    "meaningVi": "hỏi, thăm (khiêm nhường)"
-   }
+  "words": [
+   "v-n4-0018"
   ],
+  "basicWords": [],
   "week": 20,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",

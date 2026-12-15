@@ -1,0 +1,21 @@
+id: g-n4-006
+pattern: お〜ください・ご〜ください
+level: N4
+connection:
+  - お + V（ます形, bỏ ます）+ ください
+  - ご + N（gốc Hán）+ ください
+meaningVi: Xin mời / xin hãy ~ (lời đề nghị lịch sự hơn 〜てください).
+nuance: Thường thấy ở thông báo, cửa hàng — お待ちください・お入りください・ご注意ください・ご利用ください. Không dùng với từ đặc biệt (× お見ください → ご覧ください; × お来ください → お越しください / いらっしゃってください).
+confusedWith:
+  - g-n4-016
+  - g-n4-003
+examples:
+  - ja: 少々[しょうしょう]お待[ま]ちください。
+    vi: Xin vui lòng đợi một chút.
+  - ja: 足元[あしもと]にご注意[ちゅうい]ください。
+    vi: Xin chú ý bước chân.
+  - ja: どうぞこちらをご覧[らん]ください。
+    vi: Xin mời xem cái này ạ.
+week: 2
+source: curated
+reviewed: false

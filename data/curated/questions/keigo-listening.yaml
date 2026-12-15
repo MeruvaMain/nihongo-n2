@@ -1,0 +1,482 @@
+# Câu nghe kính ngữ N4 (発話表現・即時応答・hội thoại công ty/cửa hàng), tự soạn, CC BY-SA 4.0.
+- id: q-l-n4-001
+  skill: listening
+  format: listen-say
+  stem: 先生に、この本を読んだかどうか聞きたいです。何と言いますか。
+  script: 先生に、この本を読んだかどうか聞きたいです。何と言いますか。
+  options:
+    - 先生、この本はもうお読みになりましたか
+    - 先生、この本はもう拝見しましたか
+    - 先生、この本はもうお読みしましたか
+    - 先生、この本はもう読んでさしあげましたか
+  answer: 0
+  explanationVi: Hỏi hành động của thầy → tôn kính お読みになる.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-002
+  skill: listening
+  format: listen-say
+  stem: 会社に電話して、自分の名前を言います。何と言いますか。
+  script: 会社に電話して、自分の名前を言います。何と言いますか。
+  options:
+    - ABC商事のリンと申します
+    - ABC商事のリンとおっしゃいます
+    - ABC商事のリン様でいらっしゃいます
+    - ABC商事のリンとお呼びになります
+  answer: 0
+  explanationVi: Tự giới thiệu → 〜と申します.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-003
+  skill: listening
+  format: listen-say
+  stem: お客様に、料理を食べるようにすすめます。何と言いますか。
+  script: お客様に、料理を食べるようにすすめます。何と言いますか。
+  options:
+    - どうぞ、召し上がってください
+    - どうぞ、いただいてください
+    - どうぞ、お食べしてください
+    - どうぞ、ちょうだいしてください
+  answer: 0
+  explanationVi: Mời khách ăn → 召し上がってください. いただく là khiêm nhường.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-004
+  skill: listening
+  format: listen-say
+  stem: 店で、お客様に少し待ってもらいたいです。何と言いますか。
+  script: 店で、お客様に少し待ってもらいたいです。何と言いますか。
+  options:
+    - 少々お待ちください
+    - 少々お待ちしてください
+    - 少々お待ちいたします
+    - 少々待たせてください
+  answer: 0
+  explanationVi: Đề nghị khách chờ → お待ちください.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-005
+  skill: listening
+  format: listen-say
+  stem: 先生の荷物が重そうです。手伝いたいです。何と言いますか。
+  script: 先生の荷物が重そうです。手伝いたいです。何と言いますか。
+  options:
+    - 先生、お持ちしましょうか
+    - 先生、お持ちになりましょうか
+    - 先生、持ってくださいませんか
+    - 先生、持っていただけますか
+  answer: 0
+  explanationVi: Đề nghị làm giúp → お持ちしましょうか (khiêm nhường).
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-006
+  skill: listening
+  format: listen-say
+  stem: 部長に、明日の会議に出るかどうか聞きます。何と言いますか。
+  script: 部長に、明日の会議に出るかどうか聞きます。何と言いますか。
+  options:
+    - 部長、明日の会議にはご出席になりますか
+    - 部長、明日の会議にはご出席しますか
+    - 部長、明日の会議には参りますか
+    - 部長、明日の会議には出席いたしますか
+  answer: 0
+  explanationVi: Hỏi trưởng phòng → ご出席になりますか (tôn kính).
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-007
+  skill: listening
+  format: listen-say
+  stem: 先生の家に、あした行ってもいいか聞きたいです。何と言いますか。
+  script: 先生の家に、あした行ってもいいか聞きたいです。何と言いますか。
+  options:
+    - 明日、お宅に伺ってもよろしいですか
+    - 明日、お宅にいらっしゃってもいいですか
+    - 明日、お宅にお越しになってもいいですか
+    - 明日、お宅に行かれてもよろしいですか
+  answer: 0
+  explanationVi: Mình đến thăm → 伺う (khiêm nhường).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-008
+  skill: listening
+  format: listen-say
+  stem: 会社で、外に出かけます。何と言いますか。
+  script: 会社で、外に出かけます。何と言いますか。
+  options:
+    - 銀行に行ってまいります
+    - 銀行に行っていらっしゃいます
+    - 銀行にお行きになります
+    - 銀行に行ってくださいます
+  answer: 0
+  explanationVi: Mình đi ra ngoài rồi về → 行ってまいります.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-009
+  skill: listening
+  format: listen-say
+  stem: お客様から電話です。山田課長は会議中です。何と言いますか。
+  script: お客様から電話です。山田課長は会議中です。何と言いますか。
+  options:
+    - 申し訳ございません、山田は会議に出ております
+    - 申し訳ございません、山田課長は会議にいらっしゃいます
+    - 申し訳ございません、山田さんは会議中でいらっしゃいます
+    - 申し訳ございません、山田課長は会議をなさっています
+  answer: 0
+  explanationVi: 'Nói với khách về sếp công ty mình → khiêm nhường, gọi tên không kèm chức danh: 山田は〜ております.'
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-010
+  skill: listening
+  format: listen-say
+  stem: お客様に、資料をあとで送ると伝えます。何と言いますか。
+  script: お客様に、資料をあとで送ると伝えます。何と言いますか。
+  options:
+    - 資料は後ほどお送りいたします
+    - 資料は後ほどお送りになります
+    - 資料は後ほど送ってくださいます
+    - 資料は後ほど送られます
+  answer: 0
+  explanationVi: Mình gửi cho khách → お送りいたします.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-011
+  skill: listening
+  format: listen-say
+  stem: 店で、お客様にトイレの場所を教えます。何と言いますか。
+  script: 店で、お客様にトイレの場所を教えます。何と言いますか。
+  options:
+    - お手洗いはあちらにございます
+    - お手洗いはあちらにいらっしゃいます
+    - お手洗いはあちらにおります
+    - お手洗いはあちらでございますか
+  answer: 0
+  explanationVi: Địa điểm tồn tại → ございます.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-012
+  skill: listening
+  format: listen-say
+  stem: 先生に、もう一度説明してほしいです。何と言いますか。
+  script: 先生に、もう一度説明してほしいです。何と言いますか。
+  options:
+    - もう一度説明していただけませんか
+    - もう一度説明してさしあげませんか
+    - もう一度ご説明しましょうか
+    - もう一度説明させていただけませんか
+  answer: 0
+  explanationVi: Nhờ thầy giải thích lại → 〜ていただけませんか.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-013
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：失礼ですが、田中様でいらっしゃいますか。
+  options:
+    - はい、田中でございます
+    - はい、田中様でございます
+    - はい、田中でいらっしゃいます
+    - いいえ、田中様です
+  answer: 0
+  explanationVi: Xác nhận tên mình → はい、田中でございます (không tự gọi mình là 様).
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-014
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：どうぞ、冷めないうちに召し上がってください。
+  options:
+    - ありがとうございます。いただきます
+    - はい、では私が召し上がります
+    - では、どうぞ召し上がってください
+    - はい、では先にいただいてください
+  answer: 0
+  explanationVi: Được mời ăn → いただきます (khiêm nhường của mình).
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-015
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：ABC商事の木村です。御社の山田課長は、明日何時ごろこちらにいらっしゃいますか。
+  options:
+    - 山田は十時ごろ伺う予定です
+    - 山田課長は十時ごろいらっしゃいます
+    - 山田課長は十時ごろお越しになります
+    - 山田は十時ごろいらっしゃる予定です
+  answer: 0
+  explanationVi: Khách công ty khác hỏi về sếp mình → gọi tên không kèm chức danh + khiêm nhường 伺う (đến thăm công ty khách).
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-016
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：この資料、もうご覧になりましたか。
+  options:
+    - はい、先ほど拝見しました
+    - はい、先ほどご覧になりました
+    - はい、先ほど見られました
+    - はい、先ほどお見せしました
+  answer: 0
+  explanationVi: Mình đã xem → 拝見しました.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-017
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：お荷物、お持ちしましょうか。
+  options:
+    - ありがとうございます。助かります
+    - はい、お持ちします
+    - いいえ、お持ちになってください
+    - はい、持っていただきました
+  answer: 0
+  explanationVi: Được đề nghị giúp → cảm ơn.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-018
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：明日の午後、そちらに伺ってもよろしいでしょうか。
+  options:
+    - はい、お待ちしております
+    - はい、伺ってください
+    - はい、参ってください
+    - はい、お伺いしております
+  answer: 0
+  explanationVi: Khách xin đến → はい、お待ちしております.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-019
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：部長、昨日お願いした書類、見ていただけましたか。
+  options:
+    - ああ、見たよ。よくできていたね
+    - ああ、拝見したよ
+    - うん、見ていただいたよ
+    - うん、ご覧になったよ
+  answer: 0
+  explanationVi: Sếp trả lời cấp dưới → thể thường 見たよ. Sếp không dùng khiêm nhường với cấp dưới.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-020
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：山田さん、ご両親はお元気でいらっしゃいますか。
+  options:
+    - はい、おかげさまで元気にしております
+    - はい、元気でいらっしゃいます
+    - はい、お元気でございます
+    - はい、元気になさっています
+  answer: 0
+  explanationVi: Nói về bố mẹ mình → khiêm nhường 〜ております.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-021
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：恐れ入りますが、お名前を伺ってもよろしいですか。
+  options:
+    - はい、グエンと申します
+    - はい、グエン様です
+    - はい、グエンとおっしゃいます
+    - はい、お名前はグエンです
+  answer: 0
+  explanationVi: Được hỏi tên → 〜と申します.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-022
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：コーヒーと紅茶、どちらになさいますか。
+  options:
+    - では、コーヒーをお願いします
+    - では、コーヒーになさいます
+    - では、コーヒーをいたしましょうか
+    - では、コーヒーを召し上がります
+  answer: 0
+  explanationVi: Được hỏi chọn món → コーヒーをお願いします.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-023
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 女：本日はお忙しいところ、ありがとうございました。
+  options:
+    - こちらこそ、ありがとうございました
+    - はい、とても忙しかったです
+    - いいえ、忙しくなかったです
+    - では、また忙しいときに
+  answer: 0
+  explanationVi: Đáp lời cảm ơn → こちらこそ.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-024
+  skill: listening
+  format: listen-reply
+  stem: 最[もっと]もよい返事[へんじ]を選[えら]んでください。
+  script: 男：先日は、大変お世話になりました。
+  options:
+    - いえいえ、こちらこそお世話になりました
+    - はい、お世話をしてさしあげました
+    - ええ、大変でしたね
+    - いえ、お世話になりませんでした
+  answer: 0
+  explanationVi: Đáp lời cảm ơn vì đã giúp đỡ → こちらこそお世話になりました.
+  week: 4
+  source: curated
+  reviewed: false
+- id: q-l-n4-025
+  skill: listening
+  format: listen-task
+  stem: 男の人はこのあとまず何をしますか。
+  script: |-
+    女：田中さん、午後に山本商事の木村様がいらっしゃるの。三時のお約束よ。
+    男：はい。会議室の準備をしておきます。
+    女：会議室はもう私が予約しておいたから大丈夫。それより、木村様は駅からいらっしゃるでしょう。初めてお越しになるから、道がお分かりにならないかもしれないの。
+    男：では、駅までお迎えに参りましょうか。
+    女：ええ、お願い。二時四十分ごろに駅の改札でお待ちしてくれる？お茶は私が用意するから。
+    男：かしこまりました。
+  options:
+    - 駅まで木村様を迎えに行く
+    - 会議室を予約する
+    - お茶を用意する
+    - 木村様に道を説明する電話をする
+  answer: 0
+  explanationVi: Phòng họp đã đặt, trà người nữ lo → anh Tanaka ra ga đón khách.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-026
+  skill: listening
+  format: listen-task
+  stem: 店の人は、お客様に何を渡しますか。
+  script: |-
+    男：いらっしゃいませ。ご予約のお客様でいらっしゃいますか。
+    女：はい、鈴木と申します。七時から二名で予約しております。
+    男：鈴木様でございますね。お待ちしておりました。お席へご案内いたします。お荷物はこちらでお預かりいたしましょうか。
+    女：ありがとうございます。じゃあ、このかばんをお願いします。コートは寒いので、着たままでいいです。
+    男：かしこまりました。では、こちらの番号札をお持ちください。お帰りの際にお渡しいたします。
+  options:
+    - 番号札
+    - コート
+    - かばん
+    - メニュー
+  answer: 0
+  explanationVi: Nhân viên giữ túi, khách mặc áo khoác; nhân viên đưa cho khách thẻ số.
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-027
+  skill: listening
+  format: listen-point
+  stem: 部長は、どうして会議に来られませんか。
+  script: |-
+    女：あれ、部長はまだいらっしゃいませんね。もう会議が始まる時間ですけど。
+    男：さっきお電話がありました。部長は今朝、お客様の会社にいらっしゃったんですが、電車が止まってしまって、まだそちらにいらっしゃるそうです。
+    女：そうですか。では、会議は始めてもよろしいでしょうか。
+    男：はい、先に始めていてくださいとおっしゃっていました。資料は昨日ご覧になったので、ご意見はあとでメールでくださるそうです。
+  options:
+    - 電車が止まって、お客様の会社から戻れないから
+    - お客様と会う約束が急に入ったから
+    - 資料をまだご覧になっていないから
+    - 体の具合がお悪いから
+  answer: 0
+  explanationVi: Trưởng phòng ở công ty khách, tàu dừng nên chưa về được.
+  week: 1
+  source: curated
+  reviewed: false
+- id: q-l-n4-028
+  skill: listening
+  format: listen-point
+  stem: 先生は、学生に何をするようにおっしゃいましたか。
+  script: |-
+    男：先生、レポートを見ていただいて、ありがとうございました。
+    女：いいえ。よく書けていましたよ。調べたこともよくまとめてありました。
+    男：ありがとうございます。何か直したほうがいいところはございますか。
+    女：そうですね、漢字の間違いは少しありましたが、それは私が直しておきました。ただ、最後のあなたの意見がとても短いので、もう少し詳しく書いてください。来週の月曜日までに、もう一度見せてくださいね。
+    男：かしこまりました。
+  options:
+    - 最後の意見を詳しく書き直すこと
+    - 漢字の間違いを直すこと
+    - 調べたことをまとめ直すこと
+    - 月曜日に先生の研究室に伺うこと
+  answer: 0
+  explanationVi: Lỗi kanji thầy đã sửa; cần viết lại phần ý kiến cuối cho chi tiết.
+  week: 2
+  source: curated
+  reviewed: false
+- id: q-l-n4-029
+  skill: listening
+  format: listen-point
+  stem: 女の人は、どうして電話をしましたか。
+  script: |-
+    男：はい、さくらホテルでございます。
+    女：もしもし、明日から二泊で予約しております、林と申します。
+    男：林様でいらっしゃいますね。いつもありがとうございます。
+    女：あの、明日はそちらに夕方五時ごろ伺う予定だったんですが、仕事が遅くなりそうで、夜の九時ごろになってしまいそうなんです。
+    男：かしこまりました。九時ごろのご到着ですね。夕食はいかがなさいますか。
+    女：夕食はけっこうです。外で食べてから参ります。
+  options:
+    - ホテルに着く時間が遅くなることを伝えるため
+    - 予約を二泊から一泊に変えてもらうため
+    - ホテルの夕食が何時からか聞くため
+    - 仕事が忙しいので予約をやめるため
+  answer: 0
+  explanationVi: Gọi để báo giờ đến muộn (9 giờ tối thay vì 5 giờ).
+  week: 3
+  source: curated
+  reviewed: false
+- id: q-l-n4-030
+  skill: listening
+  format: listen-point
+  stem: 社長は、明日何時に空港にお着きになりますか。
+  script: |-
+    女：田中さん、社長の明日のご予定だけど、確認できた？
+    男：はい。社長は明日の朝、大阪をお立ちになって、飛行機で東京にお戻りになります。
+    女：何時の飛行機？
+    男：九時の飛行機で、羽田空港には十時半にお着きになる予定です。空港から会社までお車でいらっしゃるので、会社には十二時ごろになるそうです。
+    女：じゃあ、午後一時の会議には間に合うわね。
+  options:
+    - 十時半
+    - 九時
+    - 十二時
+    - 一時
+  answer: 0
+  explanationVi: Bay lúc 9 giờ, đến Haneda 10 giờ 30; về công ty khoảng 12 giờ; họp 1 giờ.
+  week: 4
+  source: curated
+  reviewed: false

@@ -3974,5 +3974,76 @@
   "week": 20,
   "source": "curated",
   "reviewed": false
+ },
+ {
+  "id": "g-n2-121",
+  "pattern": "お〜願う・ご〜願う／お〜申し上げる",
+  "level": "N2",
+  "connection": [
+   "お／ご + V（ます形）/ N + 願います（yêu cầu trang trọng）",
+   "お／ご + V（ます形）/ N + 申し上げます（khiêm nhường rất trang trọng）"
+  ],
+  "meaningVi": "Kính mong quý vị ~ / Tôi xin trân trọng ~. Thường thấy ở thông báo, thư từ, phát biểu.",
+  "nuance": "ご協力をお願いいたします・ご理解願います・お詫び申し上げます・心よりお祝い申し上げます. 申し上げる chỉ đi với hành động hướng tới đối phương (お礼・お詫び・お祝い・ご案内).",
+  "confusedWith": [
+   "g-n3-112",
+   "g-n4-011"
+  ],
+  "examples": [
+   {
+    "ja": "工事中[こうじちゅう]はご迷惑[めいわく]をおかけしますが、ご理解[りかい]願[ねが]います。",
+    "vi": "Trong thời gian thi công sẽ gây phiền phức, kính mong quý vị thông cảm.",
+    "source": "curated"
+   },
+   {
+    "ja": "心[こころ]よりお詫[わ]び申[もう]し上[あ]げます。",
+    "vi": "Chúng tôi thành thật xin lỗi.",
+    "source": "curated"
+   },
+   {
+    "ja": "ご結婚[けっこん]、心[こころ]よりお祝[いわ]い申[もう]し上[あ]げます。",
+    "vi": "Xin chân thành chúc mừng đám cưới của anh/chị.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "g-n2-122",
+  "pattern": "二重敬語に注意（おっしゃられる・お召し上がりになる）",
+  "level": "N2",
+  "connection": [
+   "× おっしゃられる → おっしゃる",
+   "× お召し上がりになる → 召し上がる（chấp nhận được trong thực tế nhưng là kính ngữ kép）",
+   "× 拝見させていただく → 拝見する"
+  ],
+  "meaningVi": "Kính ngữ kép — chồng hai hình thức kính ngữ lên một từ. Nghe thừa, trong đề thi thường là đáp án sai.",
+  "nuance": "Mỗi động từ chỉ cần một lớp kính ngữ. Từ đặc biệt (おっしゃる・ご覧になる・拝見する) đã là kính ngữ nên không thêm 〜れる／お〜になる／させていただく.",
+  "confusedWith": [
+   "g-n4-015",
+   "g-n3-111"
+  ],
+  "examples": [
+   {
+    "ja": "社長[しゃちょう]がおっしゃったとおりです。（× おっしゃられた）",
+    "vi": "Đúng như giám đốc đã nói.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]はもうお帰[かえ]りになりました。（× お帰りになられました）",
+    "vi": "Thầy đã về rồi.",
+    "source": "curated"
+   },
+   {
+    "ja": "資料[しりょう]を拝見[はいけん]しました。（× 拝見させていただきました）",
+    "vi": "Tôi đã xem tài liệu.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
  }
 ]

@@ -1,0 +1,20 @@
+id: g-n4-003
+pattern: お〜になる
+level: N4
+connection:
+  - お + V（ます形, bỏ ます）+ になる
+meaningVi: (Tôn kính) người trên làm ~. Cách chung để biến động từ thường thành tôn kính ngữ.
+nuance: Dùng với động từ gốc Nhật (和語) như 待つ・書く・帰る・読む. Động từ đã có dạng đặc biệt thì dùng dạng đặc biệt (見る → ご覧になる, không nói お見になる). Không dùng với động từ 1 âm tiết như 見る・寝る・いる.
+confusedWith:
+  - g-n4-004
+  - g-n4-010
+examples:
+  - ja: 社長[しゃちょう]はもうお帰[かえ]りになりました。
+    vi: Giám đốc đã về rồi ạ.
+  - ja: この本[ほん]はもうお読[よ]みになりましたか。
+    vi: Anh/chị đã đọc cuốn sách này chưa ạ?
+  - ja: 先生[せんせい]は今[いま]、お手紙[てがみ]をお書[か]きになっています。
+    vi: Thầy giáo bây giờ đang viết thư.
+week: 1
+source: curated
+reviewed: false

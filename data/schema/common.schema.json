@@ -7,7 +7,7 @@
       "properties": { "ja": { "type": "string", "minLength": 1 }, "vi": { "type": "string", "minLength": 1 }, "source": { "type": "string", "minLength": 1 } },
       "additionalProperties": false
     },
-    "level": { "enum": ["N3", "N2", "N1"] },
+    "level": { "enum": ["N4", "N3", "N2", "N1"] },
     "week": { "type": "integer", "minimum": 1, "maximum": 51 }
   }
 }

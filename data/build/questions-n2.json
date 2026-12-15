@@ -2862,6 +2862,78 @@
   "reviewed": false
  },
  {
+  "id": "q-g-n2-145",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n2-121",
+  "stem": "工事中[こうじちゅう]はご不便[ふべん]をおかけしますが、ご理解[りかい]（　）。",
+  "options": [
+   "願[ねが]います",
+   "申[もう]し上[あ]げます",
+   "なさいます",
+   "差[さ]し上[あ]げます"
+  ],
+  "answer": 0,
+  "explanationVi": "Kính mong quý vị thông cảm → ご理解願います (lời yêu cầu trong thông báo).",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n2-146",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n2-121",
+  "stem": "このたびは大変[たいへん]ご迷惑[めいわく]をおかけし、心[こころ]よりお詫[わ]び（　）。",
+  "options": [
+   "申[もう]し上[あ]げます",
+   "願[ねが]います",
+   "いただきます",
+   "なさいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Xin lỗi trang trọng → お詫び申し上げます.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n2-147",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n2-122",
+  "stem": "次[つぎ]のうち、正[ただ]しい敬語[けいご]はどれですか。",
+  "options": [
+   "社長[しゃちょう]がおっしゃったとおりです。",
+   "社長[しゃちょう]がおっしゃられたとおりです。",
+   "社長[しゃちょう]がお申[もう]しになったとおりです。",
+   "社長[しゃちょう]が申[もう]されたとおりです。"
+  ],
+  "answer": 0,
+  "explanationVi": "おっしゃる đã là tôn kính → không thêm られる (kính ngữ kép). 申す là khiêm nhường nên không dùng cho giám đốc.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n2-148",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n2-122",
+  "stem": "お送[おく]りいただいた資料[しりょう]、（　）。",
+  "options": [
+   "拝見[はいけん]しました",
+   "拝見[はいけん]させていただきました",
+   "ご覧[らん]になりました",
+   "お拝見[はいけん]しました"
+  ],
+  "answer": 0,
+  "explanationVi": "拝見する đã là khiêm nhường; 拝見させていただく là kính ngữ kép, đề thi coi là chưa tự nhiên.",
+  "week": 5,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-l-n2-036",
   "skill": "listening",
   "format": "listen-reply",

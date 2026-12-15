@@ -1,0 +1,22 @@
+id: g-n4-001
+pattern: 敬語の種類（尊敬語・謙譲語・丁寧語）
+level: N4
+connection:
+  - 尊敬語：nâng hành động của người trên (いらっしゃる・お〜になる)
+  - 謙譲語：hạ hành động của mình / người phe mình (参る・お〜する)
+  - 丁寧語：nói lịch sự với người nghe (です・ます・ございます)
+meaningVi: Ba loại kính ngữ. Tôn kính ngữ đề cao người được nói tới; khiêm nhường ngữ hạ mình xuống; thể lịch sự giữ phép với người nghe.
+nuance: Quy tắc vàng — hành động của người trên/khách → 尊敬語; hành động của mình/người cùng công ty với mình (khi nói với người ngoài) → 謙譲語. Không bao giờ dùng 尊敬語 cho chính mình.
+confusedWith:
+  - g-n4-002
+  - g-n4-009
+examples:
+  - ja: 先生[せんせい]は明日[あした]学校[がっこう]にいらっしゃいます。（尊敬語[そんけいご]）
+    vi: Ngày mai thầy sẽ đến trường. (tôn kính ngữ)
+  - ja: 明日[あした]、私[わたし]が先生[せんせい]の研究室[けんきゅうしつ]に参[まい]ります。（謙譲語[けんじょうご]）
+    vi: Ngày mai tôi sẽ đến phòng nghiên cứu của thầy. (khiêm nhường ngữ)
+  - ja: こちらが会議室[かいぎしつ]でございます。（丁寧語[ていねいご]）
+    vi: Đây là phòng họp ạ. (thể lịch sự)
+week: 1
+source: curated
+reviewed: false

@@ -112,3 +112,5 @@ set|v-n2-6026|hanViet=匂 (quốc tự)
 set|v-n2-6099|hanViet=PHẤT + 込 (quốc tự)
 set|v-n2-6137|hanViet=DẪN + 込 (quốc tự)
 set|v-n2-6472|hanViet=SAI
+# Kính ngữ N4: gộp từ trùng ở kho N2 vào mục N4
+merge|v-n2-6552|v-n4-0026

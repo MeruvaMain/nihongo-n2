@@ -56141,36 +56141,6 @@
   "reviewed": false
  },
  {
-  "id": "v-n2-6552",
-  "word": "かしこまりました",
-  "reading": "かしこまりました",
-  "jlpt": "N2",
-  "pos": [
-   "other"
-  ],
-  "meaningVi": [
-   "vâng, tôi hiểu rồi"
-  ],
-  "meaningEn": [
-   "Certainly"
-  ],
-  "kanji": [],
-  "examples": [
-   {
-    "ja": "かしこまりました。すぐにお持ちします。",
-    "vi": "Vâng, tôi hiểu rồi. Tôi sẽ mang đến ngay.",
-    "source": "curated"
-   }
-  ],
-  "topics": [
-   "chung"
-  ],
-  "week": 24,
-  "source": "tanos+vi",
-  "license": "CC BY-SA 4.0",
-  "reviewed": false
- },
- {
   "id": "v-n2-6554",
   "word": "かじる",
   "reading": "かじる",

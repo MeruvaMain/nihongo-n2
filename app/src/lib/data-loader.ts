@@ -23,9 +23,9 @@ async function getJson<T>(file: string): Promise<T> {
 }
 
 /** Cấp cần có theo tuần hiện tại: N3 luôn có; N2 tải trước 1 tuần khi sắp vào giai đoạn 2 (tuần 5). */
-/** Nạp sẵn cả N3–N1 để tra cứu/tự học trước; lộ trình vẫn chỉ đưa mục mới theo tuần. */
+/** Nạp sẵn cả N4 (kính ngữ nền) và N3–N1 để tra cứu/tự học trước; lộ trình vẫn chỉ đưa mục mới theo tuần. */
 export function levelsNeeded(_week: number): string[] {
-  return ['n3', 'n2', 'n1'];
+  return ['n4', 'n3', 'n2', 'n1'];
 }
 
 async function installPack(manifest: Manifest, lvl: string) {

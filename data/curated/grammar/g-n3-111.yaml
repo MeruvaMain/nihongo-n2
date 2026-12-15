@@ -1,0 +1,20 @@
+id: g-n3-111
+pattern: 〜させていただく
+level: N3
+connection:
+  - V（使役て形）+ いただく（休む → 休ませていただく; する → させていただく）
+meaningVi: (Khiêm nhường) cho phép tôi ~ / tôi xin được ~.
+nuance: Đúng khi việc làm cần sự cho phép hoặc nhận ơn từ đối phương (早退させていただけませんか). Lạm dụng cho mọi việc nghe thừa và vụng (× 私は山田と申させていただきます). Nhóm 1 dùng 〜せていただく (× 読まさせていただく → 読ませていただく).
+confusedWith:
+  - g-n4-010
+  - g-n3-112
+examples:
+  - ja: 体調[たいちょう]が悪[わる]いので、今日[きょう]は早[はや]めに帰[かえ]らせていただけませんか。
+    vi: Vì tôi không khỏe, hôm nay cho phép tôi về sớm được không ạ?
+  - ja: では、会議[かいぎ]を始[はじ]めさせていただきます。
+    vi: Vậy, tôi xin phép bắt đầu cuộc họp.
+  - ja: この写真[しゃしん]、使[つか]わせていただいてもよろしいでしょうか。
+    vi: Tôi có thể dùng bức ảnh này được không ạ?
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,1392 @@
+[
+ {
+  "id": "v-n4-0001",
+  "word": "いらっしゃる",
+  "reading": "いらっしゃる",
+  "jlpt": "N4",
+  "pos": [
+   "v5aru",
+   "vi"
+  ],
+  "meaningVi": [
+   "(tôn kính) ở, đi, đến"
+  ],
+  "meaningEn": [
+   "to be",
+   "to go",
+   "to come (honorific)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "先生は今、研究室にいらっしゃいます。",
+    "vi": "Thầy giáo bây giờ đang ở phòng nghiên cứu.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0002",
+  "word": "おっしゃる",
+  "reading": "おっしゃる",
+  "jlpt": "N4",
+  "pos": [
+   "v5aru",
+   "vt"
+  ],
+  "meaningVi": [
+   "(tôn kính) nói"
+  ],
+  "meaningEn": [
+   "to say (honorific)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "社長がそうおっしゃいました。",
+    "vi": "Giám đốc đã nói như vậy.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0003",
+  "word": "召し上がる",
+  "reading": "めしあがる",
+  "jlpt": "N4",
+  "pos": [
+   "v5r",
+   "vt"
+  ],
+  "meaningVi": [
+   "(tôn kính) ăn, uống"
+  ],
+  "meaningEn": [
+   "to eat",
+   "to drink (honorific)"
+  ],
+  "hanViet": "TRIỆU THƯỢNG",
+  "kanji": [
+   "召",
+   "上"
+  ],
+  "examples": [
+   {
+    "ja": "どうぞ、温かいうちに召し上がってください。",
+    "vi": "Xin mời dùng khi còn nóng.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1346370"
+ },
+ {
+  "id": "v-n4-0004",
+  "word": "ご覧になる",
+  "reading": "ごらんになる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(tôn kính) xem"
+  ],
+  "meaningEn": [
+   "to see",
+   "to look (honorific)"
+  ],
+  "hanViet": "LÃM",
+  "kanji": [
+   "覧"
+  ],
+  "examples": [
+   {
+    "ja": "こちらの資料をご覧になりましたか。",
+    "vi": "Anh/chị đã xem tài liệu này chưa ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "2217040"
+ },
+ {
+  "id": "v-n4-0005",
+  "word": "なさる",
+  "reading": "なさる",
+  "jlpt": "N4",
+  "pos": [
+   "v5aru",
+   "vt"
+  ],
+  "meaningVi": [
+   "(tôn kính) làm"
+  ],
+  "meaningEn": [
+   "to do (honorific)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "週末は何をなさいますか。",
+    "vi": "Cuối tuần anh/chị làm gì ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0006",
+  "word": "下さる",
+  "reading": "くださる",
+  "jlpt": "N4",
+  "pos": [
+   "v5aru",
+   "vt"
+  ],
+  "meaningVi": [
+   "(tôn kính) cho (mình), làm cho (mình)"
+  ],
+  "meaningEn": [
+   "to give (to me) (honorific)"
+  ],
+  "hanViet": "HẠ",
+  "kanji": [
+   "下"
+  ],
+  "examples": [
+   {
+    "ja": "先生が本を貸してくださいました。",
+    "vi": "Thầy đã cho tôi mượn sách.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1184280"
+ },
+ {
+  "id": "v-n4-0007",
+  "word": "ご存じ",
+  "reading": "ごぞんじ",
+  "jlpt": "N4",
+  "pos": [
+   "n",
+   "adj-na"
+  ],
+  "meaningVi": [
+   "(tôn kính) biết"
+  ],
+  "meaningEn": [
+   "knowing (honorific)"
+  ],
+  "hanViet": "TỒN",
+  "kanji": [
+   "存"
+  ],
+  "examples": [
+   {
+    "ja": "田中さんの電話番号をご存じですか。",
+    "vi": "Anh/chị có biết số điện thoại của anh Tanaka không ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1593570"
+ },
+ {
+  "id": "v-n4-0008",
+  "word": "お休みになる",
+  "reading": "おやすみになる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(tôn kính) ngủ, nghỉ"
+  ],
+  "meaningEn": [
+   "to sleep",
+   "to rest (honorific)"
+  ],
+  "hanViet": "HƯU",
+  "kanji": [
+   "休"
+  ],
+  "examples": [
+   {
+    "ja": "部長はもうお休みになりました。",
+    "vi": "Trưởng phòng đã đi nghỉ rồi.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0009",
+  "word": "お見えになる",
+  "reading": "おみえになる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(tôn kính) đến"
+  ],
+  "meaningEn": [
+   "to come (honorific)"
+  ],
+  "hanViet": "KIẾN",
+  "kanji": [
+   "見"
+  ],
+  "examples": [
+   {
+    "ja": "お客様がお見えになりました。",
+    "vi": "Khách đã đến rồi ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0010",
+  "word": "お越しになる",
+  "reading": "おこしになる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(tôn kính) đến, đi"
+  ],
+  "meaningEn": [
+   "to come",
+   "to go (honorific)"
+  ],
+  "hanViet": "VIỆT",
+  "kanji": [
+   "越"
+  ],
+  "examples": [
+   {
+    "ja": "明日は何時ごろお越しになりますか。",
+    "vi": "Ngày mai khoảng mấy giờ anh/chị đến ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0011",
+  "word": "お召しになる",
+  "reading": "おめしになる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(tôn kính) mặc"
+  ],
+  "meaningEn": [
+   "to wear (honorific)"
+  ],
+  "hanViet": "TRIỆU",
+  "kanji": [
+   "召"
+  ],
+  "examples": [
+   {
+    "ja": "すてきな着物をお召しになっていますね。",
+    "vi": "Chị đang mặc bộ kimono đẹp quá.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0012",
+  "word": "参る",
+  "reading": "まいる",
+  "jlpt": "N4",
+  "pos": [
+   "v5r",
+   "vi"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) đi, đến"
+  ],
+  "meaningEn": [
+   "to go",
+   "to come (humble)"
+  ],
+  "hanViet": "THAM",
+  "kanji": [
+   "参"
+  ],
+  "examples": [
+   {
+    "ja": "明日、私がそちらに参ります。",
+    "vi": "Ngày mai tôi sẽ đến chỗ anh/chị.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1302070"
+ },
+ {
+  "id": "v-n4-0013",
+  "word": "申す",
+  "reading": "もうす",
+  "jlpt": "N4",
+  "pos": [
+   "v5s",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) nói, tên là"
+  ],
+  "meaningEn": [
+   "to say",
+   "to be called (humble)"
+  ],
+  "hanViet": "THÂN",
+  "kanji": [
+   "申"
+  ],
+  "examples": [
+   {
+    "ja": "はじめまして、山田と申します。",
+    "vi": "Xin chào, tôi tên là Yamada.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1363090"
+ },
+ {
+  "id": "v-n4-0014",
+  "word": "申し上げる",
+  "reading": "もうしあげる",
+  "jlpt": "N4",
+  "pos": [
+   "v1",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) nói, thưa (với người trên)"
+  ],
+  "meaningEn": [
+   "to say",
+   "to tell (humble)"
+  ],
+  "hanViet": "THÂN THƯỢNG",
+  "kanji": [
+   "申",
+   "上"
+  ],
+  "examples": [
+   {
+    "ja": "心からお礼を申し上げます。",
+    "vi": "Tôi xin chân thành cảm ơn.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1362950"
+ },
+ {
+  "id": "v-n4-0015",
+  "word": "致す",
+  "reading": "いたす",
+  "jlpt": "N4",
+  "pos": [
+   "v5s",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) làm"
+  ],
+  "meaningEn": [
+   "to do (humble)"
+  ],
+  "hanViet": "TRÍ",
+  "kanji": [
+   "致"
+  ],
+  "examples": [
+   {
+    "ja": "では、ご案内いたします。",
+    "vi": "Vậy, tôi xin phép hướng dẫn ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1421900"
+ },
+ {
+  "id": "v-n4-0016",
+  "word": "頂く",
+  "reading": "いただく",
+  "jlpt": "N4",
+  "pos": [
+   "v5k",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) nhận, ăn, uống"
+  ],
+  "meaningEn": [
+   "to receive",
+   "to eat",
+   "to drink (humble)"
+  ],
+  "hanViet": "ĐÍNH",
+  "kanji": [
+   "頂"
+  ],
+  "examples": [
+   {
+    "ja": "先生にお土産をいただきました。",
+    "vi": "Tôi đã nhận quà từ thầy.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1587290"
+ },
+ {
+  "id": "v-n4-0017",
+  "word": "拝見",
+  "reading": "はいけん",
+  "jlpt": "N4",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) xem"
+  ],
+  "meaningEn": [
+   "seeing",
+   "looking at (humble)"
+  ],
+  "hanViet": "BÁI KIẾN",
+  "kanji": [
+   "拝",
+   "見"
+  ],
+  "examples": [
+   {
+    "ja": "お手紙、拝見しました。",
+    "vi": "Tôi đã đọc thư của anh/chị.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1472270"
+ },
+ {
+  "id": "v-n4-0018",
+  "word": "伺う",
+  "reading": "うかがう",
+  "jlpt": "N4",
+  "pos": [
+   "v5u",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) hỏi, nghe, đến thăm"
+  ],
+  "meaningEn": [
+   "to ask",
+   "to hear",
+   "to visit (humble)"
+  ],
+  "hanViet": "TÝ",
+  "kanji": [
+   "伺"
+  ],
+  "examples": [
+   {
+    "ja": "明日の午後、お宅に伺ってもよろしいですか。",
+    "vi": "Chiều mai tôi đến nhà anh/chị có được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1305700"
+ },
+ {
+  "id": "v-n4-0019",
+  "word": "おる",
+  "reading": "おる",
+  "jlpt": "N4",
+  "pos": [
+   "v5r-i",
+   "vi"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) ở, có mặt"
+  ],
+  "meaningEn": [
+   "to be (humble)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "父は今、出かけております。",
+    "vi": "Bố tôi hiện đang đi vắng.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0020",
+  "word": "差し上げる",
+  "reading": "さしあげる",
+  "jlpt": "N4",
+  "pos": [
+   "v1",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) biếu, tặng"
+  ],
+  "meaningEn": [
+   "to give (humble)"
+  ],
+  "hanViet": "SAI THƯỢNG",
+  "kanji": [
+   "差",
+   "上"
+  ],
+  "examples": [
+   {
+    "ja": "先生にお花を差し上げました。",
+    "vi": "Tôi đã tặng hoa cho thầy.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1291270"
+ },
+ {
+  "id": "v-n4-0021",
+  "word": "お目にかかる",
+  "reading": "おめにかかる",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v5r"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) gặp"
+  ],
+  "meaningEn": [
+   "to meet (humble)"
+  ],
+  "hanViet": "MỤC",
+  "kanji": [
+   "目"
+  ],
+  "examples": [
+   {
+    "ja": "社長にお目にかかるのは初めてです。",
+    "vi": "Đây là lần đầu tôi được gặp giám đốc.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0022",
+  "word": "お目にかける",
+  "reading": "おめにかける",
+  "jlpt": "N4",
+  "pos": [
+   "exp",
+   "v1"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) cho xem"
+  ],
+  "meaningEn": [
+   "to show (humble)"
+  ],
+  "hanViet": "MỤC",
+  "kanji": [
+   "目"
+  ],
+  "examples": [
+   {
+    "ja": "新しい商品をお目にかけましょう。",
+    "vi": "Tôi xin cho quý khách xem sản phẩm mới.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0023",
+  "word": "存じ上げる",
+  "reading": "ぞんじあげる",
+  "jlpt": "N4",
+  "pos": [
+   "v1",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) biết (về một người)"
+  ],
+  "meaningEn": [
+   "to know (a person) (humble)"
+  ],
+  "hanViet": "TỒN THƯỢNG",
+  "kanji": [
+   "存",
+   "上"
+  ],
+  "examples": [
+   {
+    "ja": "お名前は前から存じ上げております。",
+    "vi": "Tôi đã biết tên của anh/chị từ trước.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0024",
+  "word": "拝読",
+  "reading": "はいどく",
+  "jlpt": "N4",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) đọc"
+  ],
+  "meaningEn": [
+   "reading (humble)"
+  ],
+  "hanViet": "BÁI ĐỘC",
+  "kanji": [
+   "拝",
+   "読"
+  ],
+  "examples": [
+   {
+    "ja": "先生のご本を拝読しました。",
+    "vi": "Tôi đã đọc cuốn sách của thầy.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0025",
+  "word": "ござる",
+  "reading": "ござる",
+  "jlpt": "N4",
+  "pos": [
+   "v5aru",
+   "vi"
+  ],
+  "meaningVi": [
+   "(lịch sự) có, ở (dạng ございます)"
+  ],
+  "meaningEn": [
+   "to be",
+   "to exist (polite)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "お手洗いはあちらにございます。",
+    "vi": "Nhà vệ sinh ở phía kia ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0026",
+  "word": "かしこまりました",
+  "reading": "かしこまりました",
+  "jlpt": "N4",
+  "pos": [
+   "exp"
+  ],
+  "meaningVi": [
+   "(khiêm nhường) vâng, tôi hiểu rồi ạ"
+  ],
+  "meaningEn": [
+   "certainly",
+   "understood (humble)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "かしこまりました。少々お待ちください。",
+    "vi": "Vâng, tôi hiểu rồi ạ. Xin đợi một chút.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "variants": [],
+  "formerIds": [
+   "v-n2-6552"
+  ]
+ },
+ {
+  "id": "v-n4-0027",
+  "word": "承知",
+  "reading": "しょうち",
+  "jlpt": "N4",
+  "pos": [
+   "n",
+   "vs",
+   "vt"
+  ],
+  "meaningVi": [
+   "sự hiểu rõ, đồng ý (承知しました: tôi đã rõ)"
+  ],
+  "meaningEn": [
+   "knowledge",
+   "consent"
+  ],
+  "hanViet": "THỪA TRI",
+  "kanji": [
+   "承",
+   "知"
+  ],
+  "examples": [
+   {
+    "ja": "ご注文の件、承知しました。",
+    "vi": "Tôi đã rõ về đơn hàng của quý khách.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1349480"
+ },
+ {
+  "id": "v-n4-0028",
+  "word": "お客様",
+  "reading": "おきゃくさま",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "quý khách"
+  ],
+  "meaningEn": [
+   "customer",
+   "guest (honorific)"
+  ],
+  "hanViet": "KHÁCH DẠNG",
+  "kanji": [
+   "客",
+   "様"
+  ],
+  "examples": [
+   {
+    "ja": "お客様、こちらへどうぞ。",
+    "vi": "Mời quý khách đi lối này.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1001770"
+ },
+ {
+  "id": "v-n4-0029",
+  "word": "弊社",
+  "reading": "へいしゃ",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "công ty chúng tôi (khiêm nhường)"
+  ],
+  "meaningEn": [
+   "our company (humble)"
+  ],
+  "hanViet": "TỆ XÃ",
+  "kanji": [
+   "弊",
+   "社"
+  ],
+  "examples": [
+   {
+    "ja": "弊社の新しい商品をご紹介します。",
+    "vi": "Tôi xin giới thiệu sản phẩm mới của công ty chúng tôi.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1508280"
+ },
+ {
+  "id": "v-n4-0030",
+  "word": "御社",
+  "reading": "おんしゃ",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "quý công ty (dùng khi nói)"
+  ],
+  "meaningEn": [
+   "your company (honorific",
+   "spoken)"
+  ],
+  "hanViet": "NGỰ XÃ",
+  "kanji": [
+   "御",
+   "社"
+  ],
+  "examples": [
+   {
+    "ja": "御社の製品にとても興味があります。",
+    "vi": "Tôi rất quan tâm đến sản phẩm của quý công ty.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1270380"
+ },
+ {
+  "id": "v-n4-0031",
+  "word": "本日",
+  "reading": "ほんじつ",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "hôm nay (trang trọng)"
+  ],
+  "meaningEn": [
+   "today (formal)"
+  ],
+  "hanViet": "BẢN NHẬT",
+  "kanji": [
+   "本",
+   "日"
+  ],
+  "examples": [
+   {
+    "ja": "本日はお忙しいところ、ありがとうございます。",
+    "vi": "Cảm ơn anh/chị hôm nay đã dành thời gian dù bận rộn.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1523110"
+ },
+ {
+  "id": "v-n4-0032",
+  "word": "後ほど",
+  "reading": "のちほど",
+  "jlpt": "N4",
+  "pos": [
+   "adv"
+  ],
+  "meaningVi": [
+   "lát nữa, sau (trang trọng)"
+  ],
+  "meaningEn": [
+   "later on"
+  ],
+  "hanViet": "HẬU",
+  "kanji": [
+   "後"
+  ],
+  "examples": [
+   {
+    "ja": "では、後ほどお電話いたします。",
+    "vi": "Vậy, lát nữa tôi sẽ gọi điện lại ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0033",
+  "word": "よろしい",
+  "reading": "よろしい",
+  "jlpt": "N4",
+  "pos": [
+   "adj-i"
+  ],
+  "meaningVi": [
+   "được, tốt (lịch sự của いい)"
+  ],
+  "meaningEn": [
+   "good",
+   "all right (polite)"
+  ],
+  "kanji": [],
+  "examples": [
+   {
+    "ja": "こちらの席でよろしいですか。",
+    "vi": "Ghế này có được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0034",
+  "word": "方",
+  "reading": "かた",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "vị, người (lịch sự của 人)"
+  ],
+  "meaningEn": [
+   "person (honorific)"
+  ],
+  "hanViet": "PHƯƠNG",
+  "kanji": [
+   "方"
+  ],
+  "examples": [
+   {
+    "ja": "あちらの方はどなたですか。",
+    "vi": "Vị kia là ai vậy ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 1,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1516925"
+ },
+ {
+  "id": "v-n4-0035",
+  "word": "様",
+  "reading": "さま",
+  "jlpt": "N4",
+  "pos": [
+   "suf"
+  ],
+  "meaningVi": [
+   "ngài, quý (hậu tố tôn kính sau tên)"
+  ],
+  "meaningEn": [
+   "Mr.",
+   "Mrs. (honorific suffix)"
+  ],
+  "hanViet": "DẠNG",
+  "kanji": [
+   "様"
+  ],
+  "examples": [
+   {
+    "ja": "田中様、お待たせいたしました。",
+    "vi": "Ông Tanaka, xin lỗi đã để ông chờ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 2,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1545790"
+ },
+ {
+  "id": "v-n4-0036",
+  "word": "明日",
+  "reading": "あす",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "ngày mai (trang trọng)"
+  ],
+  "meaningEn": [
+   "tomorrow (formal)"
+  ],
+  "hanViet": "MINH NHẬT",
+  "kanji": [
+   "明",
+   "日"
+  ],
+  "examples": [
+   {
+    "ja": "明日、改めてご連絡いたします。",
+    "vi": "Ngày mai tôi sẽ liên lạc lại ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1584660"
+ },
+ {
+  "id": "v-n4-0037",
+  "word": "昨日",
+  "reading": "さくじつ",
+  "jlpt": "N4",
+  "pos": [
+   "n"
+  ],
+  "meaningVi": [
+   "hôm qua (trang trọng)"
+  ],
+  "meaningEn": [
+   "yesterday (formal)"
+  ],
+  "hanViet": "TẠC NHẬT",
+  "kanji": [
+   "昨",
+   "日"
+  ],
+  "examples": [
+   {
+    "ja": "昨日は大変失礼いたしました。",
+    "vi": "Hôm qua tôi thật thất lễ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "jmdict+curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false,
+  "jmdictId": "1579260"
+ },
+ {
+  "id": "v-n4-0038",
+  "word": "申し訳ございません",
+  "reading": "もうしわけございません",
+  "jlpt": "N4",
+  "pos": [
+   "exp"
+  ],
+  "meaningVi": [
+   "thành thật xin lỗi (rất lịch sự)"
+  ],
+  "meaningEn": [
+   "I am terribly sorry"
+  ],
+  "hanViet": "THÂN DỊCH",
+  "kanji": [
+   "申",
+   "訳"
+  ],
+  "examples": [
+   {
+    "ja": "ご迷惑をおかけして、申し訳ございません。",
+    "vi": "Thành thật xin lỗi vì đã gây phiền phức cho anh/chị.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0039",
+  "word": "失礼いたします",
+  "reading": "しつれいいたします",
+  "jlpt": "N4",
+  "pos": [
+   "exp"
+  ],
+  "meaningVi": [
+   "xin phép (khi vào, ra, cúp máy)"
+  ],
+  "meaningEn": [
+   "excuse me (humble)"
+  ],
+  "hanViet": "THẤT LỄ",
+  "kanji": [
+   "失",
+   "礼"
+  ],
+  "examples": [
+   {
+    "ja": "それでは、失礼いたします。",
+    "vi": "Vậy, tôi xin phép ạ.",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 3,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ },
+ {
+  "id": "v-n4-0040",
+  "word": "恐れ入りますが",
+  "reading": "おそれいりますが",
+  "jlpt": "N4",
+  "pos": [
+   "exp"
+  ],
+  "meaningVi": [
+   "xin lỗi đã làm phiền, nhưng…"
+  ],
+  "meaningEn": [
+   "excuse me but… (very polite)"
+  ],
+  "hanViet": "KHỦNG NHẬP",
+  "kanji": [
+   "恐",
+   "入"
+  ],
+  "examples": [
+   {
+    "ja": "恐れ入りますが、お名前を伺ってもよろしいですか。",
+    "vi": "Xin lỗi, cho tôi hỏi tên anh/chị được không ạ?",
+    "source": "curated"
+   }
+  ],
+  "topics": [
+   "kính ngữ"
+  ],
+  "week": 4,
+  "source": "curated",
+  "license": "CC BY-SA 4.0",
+  "reviewed": false
+ }
+]

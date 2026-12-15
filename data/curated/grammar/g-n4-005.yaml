@@ -1,0 +1,22 @@
+id: g-n4-005
+pattern: 〜れる・〜られる（尊敬）
+level: N4
+connection:
+  - Nhóm 1：V（ない形）+ れる（書く → 書かれる）
+  - Nhóm 2：V（bỏ る）+ られる（見る → 見られる）
+  - する → される ／ 来る → 来られる
+meaningVi: (Tôn kính, mức nhẹ) người trên làm ~. Hình thức giống thể bị động.
+nuance: Mức kính trọng thấp hơn お〜になる và từ đặc biệt; hay dùng trong công việc, tin tức. Phân biệt với bị động/khả năng bằng ngữ cảnh — chủ ngữ là người trên, không có đối tượng tác động.
+confusedWith:
+  - g-n4-003
+  - g-n4-002
+examples:
+  - ja: 社長[しゃちょう]は毎朝[まいあさ]八時[はちじ]に会社[かいしゃ]に来[こ]られます。
+    vi: Giám đốc mỗi sáng đến công ty lúc 8 giờ.
+  - ja: 先生[せんせい]はいつ日本[にほん]へ行[い]かれますか。
+    vi: Khi nào thầy đi Nhật ạ?
+  - ja: 部長[ぶちょう]は新聞[しんぶん]を読[よ]まれています。
+    vi: Trưởng phòng đang đọc báo.
+week: 2
+source: curated
+reviewed: false

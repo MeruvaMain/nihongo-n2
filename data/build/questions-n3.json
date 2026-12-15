@@ -2664,6 +2664,78 @@
   "reviewed": false
  },
  {
+  "id": "q-g-n3-229",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n3-111",
+  "stem": "体調[たいちょう]が悪[わる]いので、今日[きょう]は早[はや]めに帰[かえ]（　）いただけませんか。",
+  "options": [
+   "らせて",
+   "らさせて",
+   "って",
+   "られて"
+  ],
+  "answer": 0,
+  "explanationVi": "Xin phép làm → 使役て形 + いただく. 帰る (nhóm 1) → 帰らせて; × 帰らさせて (thừa さ).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n3-230",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n3-111",
+  "stem": "それでは、ただいまから会議[かいぎ]を始[はじ]め（　）。",
+  "options": [
+   "させていただきます",
+   "ていただきます",
+   "てくださいます",
+   "させてくださいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Xin phép bắt đầu → 始めさせていただきます.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n3-231",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n3-112",
+  "stem": "本日[ほんじつ]はご来店[らいてん]（　）、誠[まこと]にありがとうございます。",
+  "options": [
+   "いただき",
+   "いたし",
+   "させていただき",
+   "なさり"
+  ],
+  "answer": 0,
+  "explanationVi": "Cửa hàng cảm ơn khách đã đến → ご来店いただき (chủ ngữ là phía cửa hàng). (ご来店くださり cũng đúng nhưng không có trong lựa chọn.)",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n3-232",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n3-112",
+  "stem": "資料[しりょう]をお送[おく]りしましたので、ご確認[かくにん]（　）でしょうか。",
+  "options": [
+   "いただけます",
+   "いたします",
+   "させていただけます",
+   "さしあげます"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhờ đối phương kiểm tra → ご確認いただけますでしょうか.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
   "id": "q-l-n3-030",
   "skill": "listening",
   "format": "listen-task",

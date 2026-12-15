@@ -1,0 +1,21 @@
+id: g-n2-121
+pattern: お〜願う・ご〜願う／お〜申し上げる
+level: N2
+connection:
+  - お／ご + V（ます形）/ N + 願います（yêu cầu trang trọng）
+  - お／ご + V（ます形）/ N + 申し上げます（khiêm nhường rất trang trọng）
+meaningVi: Kính mong quý vị ~ / Tôi xin trân trọng ~. Thường thấy ở thông báo, thư từ, phát biểu.
+nuance: ご協力をお願いいたします・ご理解願います・お詫び申し上げます・心よりお祝い申し上げます. 申し上げる chỉ đi với hành động hướng tới đối phương (お礼・お詫び・お祝い・ご案内).
+confusedWith:
+  - g-n3-112
+  - g-n4-011
+examples:
+  - ja: 工事中[こうじちゅう]はご迷惑[めいわく]をおかけしますが、ご理解[りかい]願[ねが]います。
+    vi: Trong thời gian thi công sẽ gây phiền phức, kính mong quý vị thông cảm.
+  - ja: 心[こころ]よりお詫[わ]び申[もう]し上[あ]げます。
+    vi: Chúng tôi thành thật xin lỗi.
+  - ja: ご結婚[けっこん]、心[こころ]よりお祝[いわ]い申[もう]し上[あ]げます。
+    vi: Xin chân thành chúc mừng đám cưới của anh/chị.
+week: 5
+source: curated
+reviewed: false

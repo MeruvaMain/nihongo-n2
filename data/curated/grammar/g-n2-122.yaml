@@ -1,0 +1,22 @@
+id: g-n2-122
+pattern: 二重敬語に注意（おっしゃられる・お召し上がりになる）
+level: N2
+connection:
+  - × おっしゃられる → おっしゃる
+  - × お召し上がりになる → 召し上がる（chấp nhận được trong thực tế nhưng là kính ngữ kép）
+  - × 拝見させていただく → 拝見する
+meaningVi: Kính ngữ kép — chồng hai hình thức kính ngữ lên một từ. Nghe thừa, trong đề thi thường là đáp án sai.
+nuance: Mỗi động từ chỉ cần một lớp kính ngữ. Từ đặc biệt (おっしゃる・ご覧になる・拝見する) đã là kính ngữ nên không thêm 〜れる／お〜になる／させていただく.
+confusedWith:
+  - g-n4-015
+  - g-n3-111
+examples:
+  - ja: 社長[しゃちょう]がおっしゃったとおりです。（× おっしゃられた）
+    vi: Đúng như giám đốc đã nói.
+  - ja: 先生[せんせい]はもうお帰[かえ]りになりました。（× お帰りになられました）
+    vi: Thầy đã về rồi.
+  - ja: 資料[しりょう]を拝見[はいけん]しました。（× 拝見させていただきました）
+    vi: Tôi đã xem tài liệu.
+week: 5
+source: curated
+reviewed: false

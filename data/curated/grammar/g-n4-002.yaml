@@ -1,0 +1,25 @@
+id: g-n4-002
+pattern: 尊敬の特別な動詞（いらっしゃる・おっしゃる・召し上がる…）
+level: N4
+connection:
+  - いる・行く・来る → いらっしゃる
+  - 言う → おっしゃる ／ 食べる・飲む → 召し上がる
+  - 見る → ご覧になる ／ する → なさる ／ くれる → くださる
+  - 知っている → ご存じだ ／ 寝る → お休みになる
+meaningVi: Động từ tôn kính đặc biệt — thay hẳn động từ thường khi nói về hành động của người trên.
+nuance: Thể ます của いらっしゃる・おっしゃる・なさる・くださる là いらっしゃいます・おっしゃいます・なさいます・くださいます (không phải 〜ります). Đã có từ đặc biệt thì không dùng お〜になる (× お行きになる → いらっしゃる).
+confusedWith:
+  - g-n4-009
+  - g-n4-003
+examples:
+  - ja: 部長[ぶちょう]は今[いま]、会議室[かいぎしつ]にいらっしゃいます。
+    vi: Trưởng phòng bây giờ đang ở phòng họp.
+  - ja: 先生[せんせい]がそうおっしゃいました。
+    vi: Thầy đã nói như vậy.
+  - ja: 何[なに]を召[め]し上[あ]がりますか。
+    vi: Anh/chị dùng món gì ạ?
+  - ja: この映画[えいが]をご覧[らん]になりましたか。
+    vi: Anh/chị đã xem bộ phim này chưa ạ?
+week: 1
+source: curated
+reviewed: false

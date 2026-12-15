@@ -1,0 +1,21 @@
+id: g-n4-015
+pattern: 尊敬語と謙譲語の取り違え
+level: N4
+connection:
+  - Người trên/khách làm → 尊敬語（召し上がる・いらっしゃる・ご覧になる）
+  - Mình/phe mình làm → 謙譲語（いただく・参る・拝見する）
+meaningVi: Lỗi thường gặp — dùng nhầm khiêm nhường ngữ cho hành động của khách, hoặc tôn kính ngữ cho mình.
+nuance: × お客様がいただきます → 召し上がります. × 受付で伺ってください → お尋ねください / お聞きください. × 私がご覧になります → 拝見します. × 部長がおっしゃっています (nói với khách về sếp mình) → 部長の田中が申しております.
+confusedWith:
+  - g-n4-002
+  - g-n4-009
+examples:
+  - ja: お客様[きゃくさま]、冷[さ]めないうちに召[め]し上[あ]がってください。
+    vi: Xin quý khách dùng khi còn nóng. (× いただいてください)
+  - ja: 詳[くわ]しいことは受付[うけつけ]でお尋[たず]ねください。
+    vi: Chi tiết xin hỏi ở quầy lễ tân. (× 伺ってください)
+  - ja: 申[もう]し訳[わけ]ございません、田中[たなか]はただいま席[せき]を外[はず]しております。
+    vi: Xin lỗi, anh Tanaka hiện không có ở chỗ ngồi. (nói với khách về đồng nghiệp — khiêm nhường)
+week: 4
+source: curated
+reviewed: false

@@ -1,0 +1,21 @@
+id: g-n4-007
+pattern: 〜でいらっしゃる・〜ていらっしゃる
+level: N4
+connection:
+  - N / Aな + でいらっしゃる（tôn kính của です）
+  - V（て形）+ いらっしゃる（tôn kính của 〜ている）
+meaningVi: (Tôn kính) là ~ / đang ~ — dùng cho người trên.
+nuance: Chỉ dùng cho người, không dùng cho đồ vật (× この本は高価でいらっしゃいます → でございます). 〜ていらっしゃる = 〜ている của người trên (読んでいらっしゃる).
+confusedWith:
+  - g-n4-013
+  - g-n4-012
+examples:
+  - ja: 失礼[しつれい]ですが、山田様[やまださま]でいらっしゃいますか。
+    vi: Xin lỗi, có phải ông Yamada không ạ?
+  - ja: 先生[せんせい]はいつもお元気[げんき]でいらっしゃいますね。
+    vi: Thầy lúc nào cũng khỏe mạnh nhỉ.
+  - ja: 社長[しゃちょう]は今[いま]、お客様[きゃくさま]と話[はな]していらっしゃいます。
+    vi: Giám đốc bây giờ đang nói chuyện với khách.
+week: 2
+source: curated
+reviewed: false

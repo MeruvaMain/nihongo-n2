@@ -1,0 +1,25 @@
+id: g-n4-009
+pattern: 謙譲の特別な動詞（参る・申す・いただく・伺う…）
+level: N4
+connection:
+  - 行く・来る → 参る ／ 言う → 申す・申し上げる
+  - する → いたす ／ 食べる・飲む・もらう → いただく
+  - 見る → 拝見する ／ 聞く・訪ねる → 伺う
+  - いる → おる ／ 知っている → 存じている ／ 会う → お目にかかる ／ あげる → 差し上げる
+meaningVi: Động từ khiêm nhường đặc biệt — hạ hành động của mình để tỏ lòng tôn trọng người nghe / người liên quan.
+nuance: Dễ nhầm cặp tôn kính–khiêm nhường của cùng một động từ — 食べる：召し上がる (người trên) ↔ いただく (mình); 行く：いらっしゃる ↔ 参る; 言う：おっしゃる ↔ 申す; 見る：ご覧になる ↔ 拝見する. Nói với khách về người cùng công ty (kể cả sếp) cũng dùng khiêm nhường ngữ (部長の田中は今、外出しております).
+confusedWith:
+  - g-n4-002
+  - g-n4-010
+examples:
+  - ja: 明日[あした]、三時[さんじ]にそちらへ参[まい]ります。
+    vi: Ngày mai tôi sẽ đến chỗ anh/chị lúc 3 giờ.
+  - ja: はじめまして、リンと申[もう]します。
+    vi: Xin chào, tôi tên là Linh.
+  - ja: お手紙[てがみ]、拝見[はいけん]しました。
+    vi: Tôi đã đọc thư của anh/chị.
+  - ja: 明日[あした]、お宅[たく]に伺[うかが]ってもよろしいでしょうか。
+    vi: Ngày mai tôi đến nhà anh/chị có được không ạ?
+week: 3
+source: curated
+reviewed: false

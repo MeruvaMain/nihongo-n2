@@ -1,6 +1,6 @@
 // Kiểu dữ liệu dùng chung cho app và script dữ liệu.
 
-export type Level = 'N3' | 'N2' | 'N1';
+export type Level = 'N4' | 'N3' | 'N2' | 'N1';
 
 export interface Example {
   ja: string; // có thể chứa furigana dạng 漢字[かんじ]

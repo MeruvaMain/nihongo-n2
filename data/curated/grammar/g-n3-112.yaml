@@ -1,0 +1,21 @@
+id: g-n3-112
+pattern: お〜いただく・ご〜いただく
+level: N3
+connection:
+  - お + V（ます形, bỏ ます）+ いただく
+  - ご + N（gốc Hán）+ いただく
+meaningVi: (Khiêm nhường, trang trọng) được người trên / khách làm ~ cho (lịch sự hơn 〜ていただく).
+nuance: Hay gặp trong thông báo, email công việc — ご利用いただき、ありがとうございます / お越しいただく / ご確認いただけますか. Chủ ngữ là mình (hoặc phía công ty mình), người làm hành động là khách.
+confusedWith:
+  - g-n4-008
+  - g-n2-121
+examples:
+  - ja: 本日[ほんじつ]はご来店[らいてん]いただき、ありがとうございます。
+    vi: Cảm ơn quý khách hôm nay đã ghé cửa hàng.
+  - ja: 資料[しりょう]をお送[おく]りしましたので、ご確認[かくにん]いただけますか。
+    vi: Tôi đã gửi tài liệu, anh/chị kiểm tra giúp được không ạ?
+  - ja: 遠[とお]いところをお越[こ]しいただき、恐[おそ]れ入[い]ります。
+    vi: Thật ngại vì anh/chị đã đến từ xa.
+week: 4
+source: curated
+reviewed: false

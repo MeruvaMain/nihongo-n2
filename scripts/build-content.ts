@@ -22,14 +22,14 @@ const questions = listFiles(p('data/curated/questions'), '.yaml')
   .map((q) => (q.script && q.format.startsWith('listen') ? { ...q, script: stripFurigana(q.script) } : q));
 const curriculum = readYaml<Curriculum>(p('curriculum/plan.yaml'));
 
-const levels = ['n3', 'n2', 'n1'];
+const levels = ['n4', 'n3', 'n2', 'n1'];
 const manifest: Manifest = { dataVersion: '', builtAt: new Date().toISOString(), curriculum: 'curriculum.json', packs: {} };
 const hash = createHash('sha256');
 writeJson(p('data/build/curriculum.json'), curriculum);
 hash.update(JSON.stringify(curriculum));
 
 for (const lvl of levels) {
-  const L = lvl.toUpperCase() as 'N3' | 'N2' | 'N1';
+  const L = lvl.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
   const files = {
     vocab: `vocab-${lvl}.json`,
     kanji: `kanji-${lvl}.json`,
@@ -57,11 +57,11 @@ function safeRead(file: string): unknown[] {
   try { return readJson<unknown[]>(p('data/build', file)); } catch { return []; }
 }
 /** Cấp của câu hỏi: id có -n2-/-n3-, rồi đề thi thử (set mock-n2-…, id q-m2…), rồi mục được hỏi; mặc định N3. */
-function levelOfQuestion(q: Question): 'N3' | 'N2' | 'N1' {
+function levelOfQuestion(q: Question): 'N4' | 'N3' | 'N2' | 'N1' {
   const fromId = q.id.match(/-(n\d)-/)?.[1];
-  if (fromId) return fromId.toUpperCase() as 'N3' | 'N2' | 'N1';
+  if (fromId) return fromId.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
   const mock = q.set?.match(/^mock-(n\d)/)?.[1] ?? q.id.match(/^q-m(\d)/)?.[1]?.replace(/^/, 'n');
-  if (mock) return mock.toUpperCase() as 'N3' | 'N2' | 'N1';
+  if (mock) return mock.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
   if (q.refId) return levelFromId(q.refId);
   return 'N3';
 }

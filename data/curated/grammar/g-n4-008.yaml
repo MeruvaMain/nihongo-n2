@@ -1,0 +1,21 @@
+id: g-n4-008
+pattern: 〜てくださる・〜ていただく
+level: N4
+connection:
+  - V（て形）+ くださる（người trên làm cho mình; chủ ngữ là người trên）
+  - V（て形）+ いただく（mình được người trên làm cho; chủ ngữ là mình）
+meaningVi: (Kính ngữ của 〜てくれる / 〜てもらう) Được người trên làm cho ~.
+nuance: 先生が教えてくださった = 先生に教えていただいた (cùng sự việc, khác chủ ngữ). Trợ từ — 〜が〜てくださる / 〜に〜ていただく. Mình làm cho người trên → 〜てさしあげる (nhưng nói thẳng với người trên dễ bị coi là kể ơn, nên tránh).
+confusedWith:
+  - g-n4-016
+  - g-n3-112
+examples:
+  - ja: 先生[せんせい]が作文[さくぶん]を直[なお]してくださいました。
+    vi: Thầy đã sửa bài văn cho tôi.
+  - ja: 部長[ぶちょう]に駅[えき]まで送[おく]っていただきました。
+    vi: Tôi được trưởng phòng đưa ra tận ga.
+  - ja: 社長[しゃちょう]にお土産[みやげ]を買[か]ってきていただきました。
+    vi: Tôi được giám đốc mua quà mang về cho.
+week: 2
+source: curated
+reviewed: false
