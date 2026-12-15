@@ -1,0 +1,75 @@
+{
+ "dataVersion": "2026.12.15-a93538e4",
+ "builtAt": "2026-12-15T01:30:18.181Z",
+ "curriculum": "curriculum.json",
+ "packs": {
+  "n4": {
+   "level": "N4",
+   "files": {
+    "vocab": "vocab-n4.json",
+    "kanji": "kanji-n4.json",
+    "grammar": "grammar-n4.json",
+    "reading": "reading-n4.json",
+    "questions": "questions-n4.json"
+   },
+   "counts": {
+    "vocab": 40,
+    "kanji": 0,
+    "grammar": 16,
+    "reading": 0,
+    "questions": 83
+   }
+  },
+  "n3": {
+   "level": "N3",
+   "files": {
+    "vocab": "vocab-n3.json",
+    "kanji": "kanji-n3.json",
+    "grammar": "grammar-n3.json",
+    "reading": "reading-n3.json",
+    "questions": "questions-n3.json"
+   },
+   "counts": {
+    "vocab": 2164,
+    "kanji": 408,
+    "grammar": 112,
+    "reading": 30,
+    "questions": 496
+   }
+  },
+  "n2": {
+   "level": "N2",
+   "files": {
+    "vocab": "vocab-n2.json",
+    "kanji": "kanji-n2.json",
+    "grammar": "grammar-n2.json",
+    "reading": "reading-n2.json",
+    "questions": "questions-n2.json"
+   },
+   "counts": {
+    "vocab": 1707,
+    "kanji": 370,
+    "grammar": 122,
+    "reading": 42,
+    "questions": 509
+   }
+  },
+  "n1": {
+   "level": "N1",
+   "files": {
+    "vocab": "vocab-n1.json",
+    "kanji": "kanji-n1.json",
+    "grammar": "grammar-n1.json",
+    "reading": "reading-n1.json",
+    "questions": "questions-n1.json"
+   },
+   "counts": {
+    "vocab": 2612,
+    "kanji": 972,
+    "grammar": 0,
+    "reading": 0,
+    "questions": 0
+   }
+  }
+ }
+}

@@ -15,7 +15,8 @@
     "preview": "vite preview",
     "serve": "vite --port 5173 --strictPort",
     "test": "vitest run",
-    "icons": "powershell -ExecutionPolicy Bypass -File scripts/make-icons.ps1"
+    "icons": "powershell -ExecutionPolicy Bypass -File scripts/make-icons.ps1",
+    "site": "npm run build && node -e \"const fs=require('fs');fs.rmSync('site',{recursive:true,force:true});fs.cpSync('dist','site',{recursive:true})\""
   },
   "dependencies": {
     "dexie": "^4.4.7",

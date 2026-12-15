@@ -1,0 +1,1496 @@
+[
+ {
+  "id": "q-g-n4-001",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "先生[せんせい]は今[いま]、研究室[けんきゅうしつ]に（　）。",
+  "options": [
+   "いらっしゃいます",
+   "参[まい]ります",
+   "おります",
+   "ございます"
+  ],
+  "answer": 0,
+  "explanationVi": "Người ở là thầy (người trên) → tôn kính いらっしゃる. 参る/おる là khiêm nhường, ございます dùng cho đồ vật.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-002",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "社長[しゃちょう]が「明日[あした]は休[やす]みだ」と（　）。",
+  "options": [
+   "おっしゃいました",
+   "申[もう]しました",
+   "申[もう]し上[あ]げました",
+   "お言[い]いになりました"
+  ],
+  "answer": 0,
+  "explanationVi": "Giám đốc nói → おっしゃる. 申す/申し上げる là khiêm nhường; không dùng お言いになる vì đã có từ đặc biệt.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-003",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "お客様[きゃくさま]、どうぞ温[あたた]かいうちに（　）ください。",
+  "options": [
+   "召[め]し上[あ]がって",
+   "いただいて",
+   "お食[た]べして",
+   "拝見[はいけん]して"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách ăn → tôn kính 召し上がる. いただく là khiêm nhường (mình ăn) — lỗi rất hay gặp.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-004",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "部長[ぶちょう]、この写真[しゃしん]を（　）か。",
+  "options": [
+   "ご覧[らん]になりました",
+   "拝見[はいけん]しました",
+   "お見[み]になりました",
+   "見[み]ていただきました"
+  ],
+  "answer": 0,
+  "explanationVi": "Trưởng phòng xem → ご覧になる. Không có dạng お見になる; 拝見する là khiêm nhường.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-005",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "週末[しゅうまつ]は何[なに]を（　）か。",
+  "options": [
+   "なさいます",
+   "いたします",
+   "させます",
+   "なさります"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi người trên làm gì → なさる, thể ます là なさいます (không phải なさります). いたす là khiêm nhường.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-006",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-002",
+  "stem": "山田[やまだ]さんの新[あたら]しい住所[じゅうしょ]を（　）か。",
+  "options": [
+   "ご存[ぞん]じです",
+   "存[ぞん]じております",
+   "お知[し]りします",
+   "知[し]らせます"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi đối phương có biết không → ご存じですか (tôn kính). 存じております là khiêm nhường (mình biết).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-007",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-003",
+  "stem": "社長[しゃちょう]はもう（　）になりました。",
+  "options": [
+   "お帰[かえ]り",
+   "お帰[かえ]る",
+   "ご帰[き]",
+   "帰[かえ]られ"
+  ],
+  "answer": 0,
+  "explanationVi": "お + Vます(bỏ ます) + になる → お帰りになる.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-008",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-003",
+  "stem": "先生[せんせい]、この本[ほん]はもうお（　）になりましたか。",
+  "options": [
+   "読[よ]み",
+   "読[よ]む",
+   "読[よ]んで",
+   "読[よ]まれ"
+  ],
+  "answer": 0,
+  "explanationVi": "お〜になる dùng thể ます bỏ ます → お読みになる.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-009",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-004",
+  "stem": "明日[あした]の会議[かいぎ]には（　）になりますか。",
+  "options": [
+   "ご出席[しゅっせき]",
+   "お出席[しゅっせき]",
+   "ご出席[しゅっせき]し",
+   "出席[しゅっせき]され"
+  ],
+  "answer": 0,
+  "explanationVi": "Danh động từ gốc Hán 出席 → ご出席になる.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-010",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-004",
+  "stem": "この部屋[へや]は、どなたでも自由[じゆう]に（　）になれます。",
+  "options": [
+   "ご利用[りよう]",
+   "お利用[りよう]",
+   "ご利用[りよう]し",
+   "利用[りよう]して"
+  ],
+  "answer": 0,
+  "explanationVi": "利用 là từ Hán → ご利用になる (khả năng: ご利用になれます).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-011",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-005",
+  "stem": "部長[ぶちょう]は毎朝[まいあさ]、七時[しちじ]に会社[かいしゃ]に（　）。",
+  "options": [
+   "来[こ]られます",
+   "参[まい]ります",
+   "来[き]させます",
+   "来[こ]させられます"
+  ],
+  "answer": 0,
+  "explanationVi": "Tôn kính bằng 〜られる: 来る → 来られる. 参る là khiêm nhường.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-012",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-005",
+  "stem": "先生[せんせい]はいつ京都[きょうと]へ（　）か。",
+  "options": [
+   "行[い]かれます",
+   "お行[い]きになります",
+   "参[まい]ります",
+   "伺[うかが]います"
+  ],
+  "answer": 0,
+  "explanationVi": "行く → 行かれる (tôn kính). không có dạng お行きになる (đã có いらっしゃる); 参る/伺う là khiêm nhường.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-013",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-006",
+  "stem": "係[かかり]の者[もの]が参[まい]りますので、こちらで少々（　）ください。",
+  "options": [
+   "お待[ま]ち",
+   "お待[ま]ちして",
+   "待[ま]たれて",
+   "お待[ま]ちいたして"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị khách chờ → お待ちください.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-014",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-006",
+  "stem": "足元[あしもと]が滑[すべ]りやすくなっておりますので、（　）ください。",
+  "options": [
+   "ご注意[ちゅうい]",
+   "お注意[ちゅうい]",
+   "注意[ちゅうい]されて",
+   "ご注意[ちゅうい]して"
+  ],
+  "answer": 0,
+  "explanationVi": "注意 là từ Hán → ご注意ください.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-015",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-006",
+  "stem": "詳[くわ]しくは、こちらのパンフレットを（　）ください。",
+  "options": [
+   "ご覧[らん]",
+   "お見[み]",
+   "拝見[はいけん]",
+   "見[み]られて"
+  ],
+  "answer": 0,
+  "explanationVi": "Mời xem → ご覧ください (không có お見ください). 拝見 là khiêm nhường.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-016",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-007",
+  "stem": "失礼[しつれい]ですが、田中[たなか]様[さま]（　）か。",
+  "options": [
+   "でいらっしゃいます",
+   "でございます",
+   "でおります",
+   "でまいります"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi danh tính người khác → でいらっしゃいますか. でございます không dùng cho người được tôn kính.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-017",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-007",
+  "stem": "（社員同士[しゃいんどうし]の会話[かいわ]）社長[しゃちょう]は今[いま]、お客様[きゃくさま]と話[はな]して（　）。",
+  "options": [
+   "いらっしゃいます",
+   "おります",
+   "まいります",
+   "ございます"
+  ],
+  "answer": 0,
+  "explanationVi": "〜ている của người trên → 〜ていらっしゃる. 〜ております dùng cho mình/phe mình.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-018",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-008",
+  "stem": "先生[せんせい]が私[わたし]の作文[さくぶん]を直[なお]して（　）。",
+  "options": [
+   "くださいました",
+   "いただきました",
+   "さしあげました",
+   "まいりました"
+  ],
+  "answer": 0,
+  "explanationVi": "Chủ ngữ là thầy (先生が) làm cho mình → 〜てくださる. 〜ていただく cần chủ ngữ là mình (先生に).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-019",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-008",
+  "stem": "私[わたし]は部長[ぶちょう]に駅[えき]まで送[おく]って（　）。",
+  "options": [
+   "いただきました",
+   "くださいました",
+   "さしあげました",
+   "なさいました"
+  ],
+  "answer": 0,
+  "explanationVi": "私は部長に〜ていただく: mình được trưởng phòng đưa đi.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-020",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-008",
+  "stem": "山田[やまだ]先生[せんせい]（　）推薦状[すいせんじょう]を書[か]いていただきました。",
+  "options": [
+   "に",
+   "が",
+   "を",
+   "で"
+  ],
+  "answer": 0,
+  "explanationVi": "〜ていただく: người làm hành động đi với に.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-021",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "明日[あした]の十時[じゅうじ]に、私[わたし]がそちらへ（　）。",
+  "options": [
+   "参[まい]ります",
+   "いらっしゃいます",
+   "お越[こ]しになります",
+   "お見[み]えになります"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đi → khiêm nhường 参る. Ba lựa chọn còn lại là tôn kính.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-022",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "はじめまして。ABC商事[しょうじ]のグエンと（　）。",
+  "options": [
+   "申[もう]します",
+   "おっしゃいます",
+   "言[い]われます",
+   "申[もう]されます"
+  ],
+  "answer": 0,
+  "explanationVi": "Giới thiệu tên mình → 〜と申します. 申されます là sai (trộn khiêm nhường với tôn kính).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-023",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "先生[せんせい]からいただいたお手紙[てがみ]、うれしく（　）。",
+  "options": [
+   "拝見[はいけん]しました",
+   "ご覧[らん]になりました",
+   "お見[み]えになりました",
+   "見[み]られました"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình xem thư của thầy → 拝見する (khiêm nhường).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-024",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "来週[らいしゅう]の月曜日[げつようび]、お宅[たく]に（　）もよろしいでしょうか。",
+  "options": [
+   "伺[うかが]って",
+   "いらっしゃって",
+   "お越[こ]しになって",
+   "参[まい]られて"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đến thăm nhà người trên → 伺う. 参られる là sai (trộn hai loại kính ngữ).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-025",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "私[わたし]は先日[せんじつ]、社長[しゃちょう]から珍[めずら]しいお菓子[かし]を（　）。",
+  "options": [
+   "いただきました",
+   "くださいました",
+   "召[め]し上[あ]がりました",
+   "差[さ]し上[あ]げました"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình nhận từ giám đốc → いただく. くださる cần chủ ngữ là giám đốc (社長が).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-026",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "父[ちち]は今[いま]、出[で]かけて（　）。",
+  "options": [
+   "おります",
+   "いらっしゃいます",
+   "ございます",
+   "お出[で]かけです"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói với người ngoài về bố mình → khiêm nhường 〜ております.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-027",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-009",
+  "stem": "先生[せんせい]のお誕生日[たんじょうび]に、花束[はなたば]を（　）。",
+  "options": [
+   "差[さ]し上[あ]げました",
+   "くださいました",
+   "いただきました",
+   "あげられました"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình tặng cho thầy → 差し上げる.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-028",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-010",
+  "stem": "重[おも]そうですね。その荷物[にもつ]、（　）しましょうか。",
+  "options": [
+   "お持[も]ち",
+   "お持[も]って",
+   "持[も]たれ",
+   "持[も]って"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị làm giúp → お + Vます + する: お持ちしましょうか.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-029",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-010",
+  "stem": "資料[しりょう]は、明日[あした]までにメールでお（　）いたします。",
+  "options": [
+   "送[おく]り",
+   "送[おく]る",
+   "送[おく]って",
+   "送[おく]られ"
+  ],
+  "answer": 0,
+  "explanationVi": "お + Vます(bỏ ます) + いたす → お送りいたします.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-030",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-010",
+  "stem": "社長[しゃちょう]、駅[えき]の改札[かいさつ]の前[まえ]で（　）しております。",
+  "options": [
+   "お待[ま]ち",
+   "お待[ま]ちになって",
+   "待[ま]たれて",
+   "待[ま]って"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình chờ (vì người trên) → お待ちしております.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-031",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-011",
+  "stem": "会場[かいじょう]までは、私[わたし]が（　）いたします。",
+  "options": [
+   "ご案内[あんない]",
+   "お案内[あんない]",
+   "ご案内[あんない]に",
+   "案内[あんない]され"
+  ],
+  "answer": 0,
+  "explanationVi": "案内 là từ Hán → ご案内いたします.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-032",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-011",
+  "stem": "結果[けっか]が分[わ]かりましたら、すぐにお（　）します。",
+  "options": [
+   "電話[でんわ]",
+   "連絡[れんらく]",
+   "説明[せつめい]",
+   "紹介[しょうかい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngoại lệ: 電話 dùng お (お電話します). 連絡・説明・紹介 đi với ご.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-033",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-012",
+  "stem": "（電話[でんわ]で）申[もう]し訳[わけ]ございません。田中[たなか]は今[いま]、会議[かいぎ]に出[で]て（　）。",
+  "options": [
+   "おります",
+   "いらっしゃいます",
+   "ございます",
+   "くださいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói với khách về đồng nghiệp công ty mình → khiêm nhường 〜ております, gọi tên không có さん.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-034",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-012",
+  "stem": "では、郵便局[ゆうびんきょく]に行[い]って（　）。すぐ戻[もど]ります。",
+  "options": [
+   "まいります",
+   "いらっしゃいます",
+   "おります",
+   "ございます"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đi rồi về → 行ってまいります.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-035",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-013",
+  "stem": "お手洗[てあら]いは、エレベーターの横[よこ]に（　）。",
+  "options": [
+   "ございます",
+   "いらっしゃいます",
+   "おります",
+   "なさいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Đồ vật/địa điểm tồn tại → ございます.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-036",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-013",
+  "stem": "こちらが、当店[とうてん]で一番[いちばん]人気[にんき]の商品[しょうひん]（　）。",
+  "options": [
+   "でございます",
+   "でいらっしゃいます",
+   "でおります",
+   "でなさいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Đồ vật → でございます. でいらっしゃる chỉ dùng cho người.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-037",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-014",
+  "stem": "こちらに、お名前[なまえ]と（　）住所[じゅうしょ]をお書[か]きください。",
+  "options": [
+   "ご",
+   "お",
+   "貴[き]",
+   "様[さま]"
+  ],
+  "answer": 0,
+  "explanationVi": "住所 là từ Hán → ご住所.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-038",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-014",
+  "stem": "次[つぎ]のうち、「お」をつけないことばはどれですか。",
+  "options": [
+   "コーヒー",
+   "茶[ちゃ]",
+   "名前[なまえ]",
+   "金[かね]"
+  ],
+  "answer": 0,
+  "explanationVi": "Không thêm お vào từ ngoại lai (× おコーヒー). お茶・お名前・お金 đều tự nhiên.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-039",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-015",
+  "stem": "店員[てんいん]：「お客様[きゃくさま]、こちらのケーキは、こちらで（　）か、お持[も]ち帰[かえ]りですか。」",
+  "options": [
+   "召[め]し上[あ]がります",
+   "いただきます",
+   "拝見[はいけん]します",
+   "申[もう]し上[あ]げます"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách ăn tại chỗ → 召し上がる. いただく là khiêm nhường, dùng cho khách là sai.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-040",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-015",
+  "stem": "分[わ]からないことがあれば、受付[うけつけ]で（　）ください。",
+  "options": [
+   "お尋[たず]ね",
+   "伺[うかが]って",
+   "申[もう]して",
+   "拝見[はいけん]して"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách hỏi → tôn kính お尋ねください. 伺う là khiêm nhường, dùng cho hành động của khách là sai.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-041",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-015",
+  "stem": "（会社[かいしゃ]の受付[うけつけ]で、お客様[きゃくさま]に）「部長[ぶちょう]の佐藤[さとう]は、すぐに（　）。」",
+  "options": [
+   "参[まい]ります",
+   "いらっしゃいます",
+   "お越[こ]しになります",
+   "来[こ]られます"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói với khách về sếp công ty mình → dùng khiêm nhường 参ります, không dùng tôn kính.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-042",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-016",
+  "stem": "すみません、もう一度[いちど]説明[せつめい]して（　）。",
+  "options": [
+   "いただけませんか",
+   "いただきませんか",
+   "さしあげませんか",
+   "くださいましょうか"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhờ vả lịch sự → 〜ていただけませんか (thể khả năng いただける).",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-043",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-016",
+  "stem": "申[もう]し訳[わけ]ありませんが、この書類[しょるい]に目[め]を通[とお]して（　）でしょうか。",
+  "options": [
+   "いただけない",
+   "いただかない",
+   "なさらない",
+   "さしあげない"
+  ],
+  "answer": 0,
+  "explanationVi": "Mức lịch sự cao: 〜ていただけないでしょうか.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-044",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-001",
+  "stem": "次[つぎ]の文[ぶん]のうち、敬語[けいご]の使[つか]い方[かた]が正[ただ]しいものはどれですか。",
+  "options": [
+   "先生[せんせい]がおっしゃったことを、メモしました。",
+   "私[わたし]が先生[せんせい]の資料[しりょう]をご覧[らん]になります。",
+   "お客様[きゃくさま]が、ケーキをいただきます。",
+   "私[わたし]は明日[あした]、そちらにいらっしゃいます。"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu đúng: thầy nói → おっしゃった. Các câu còn lại dùng tôn kính cho mình hoặc khiêm nhường cho khách.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-045",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "refId": "g-n4-001",
+  "stem": "「拝見[はいけん]する」の普通[ふつう]の言[い]い方[かた]はどれですか。",
+  "options": [
+   "見[み]る",
+   "聞[き]く",
+   "言[い]う",
+   "会[あ]う"
+  ],
+  "answer": 0,
+  "explanationVi": "拝見する = khiêm nhường của 見る.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-046",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-003",
+  "stem": "社長[しゃちょう]は ＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "先[さき]ほど",
+   "お",
+   "帰[かえ]りに",
+   "なりました"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 先ほど お 帰りに なりました → ô ★ là 帰りに.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-047",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-006",
+  "stem": "こちらの ＿＿ ★ ＿＿ ＿＿ ください。",
+  "options": [
+   "用紙[ようし]に",
+   "お名前[なまえ]を",
+   "お",
+   "書[か]き"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 用紙に お名前を お 書き(ください) → ô ★ là お名前を.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-048",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-010",
+  "stem": "重[おも]そうですね。 ＿＿ ＿＿ ★ ＿＿ か。",
+  "options": [
+   "その",
+   "荷物[にもつ]を",
+   "お持[も]ち",
+   "しましょう"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: その 荷物を お持ち しましょう(か) → ô ★ là お持ち.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-049",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-009",
+  "stem": "明日[あした]の ＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "午後[ごご]",
+   "三時[さんじ]に",
+   "そちらへ",
+   "参[まい]ります"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 午後 三時に そちらへ 参ります → ô ★ là 三時に.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-050",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-008",
+  "stem": "先生[せんせい]に ＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "日本語[にほんご]の",
+   "作文[さくぶん]を",
+   "直[なお]して",
+   "いただきました"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 日本語の 作文を 直して いただきました → ô ★ là 直して.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-051",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-016",
+  "stem": "すみませんが、 ＿＿ ＿＿ ★ ＿＿ か。",
+  "options": [
+   "もう少[すこ]し",
+   "ゆっくり",
+   "話[はな]して",
+   "いただけません"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: もう少し ゆっくり 話して いただけません(か) → ô ★ là 話して.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-052",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-013",
+  "stem": "お客様[きゃくさま]、 ＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "お手洗[てあら]いは",
+   "二階[にかい]の",
+   "奥[おく]に",
+   "ございます"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: お手洗いは 二階の 奥に ございます → ô ★ là 二階の.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-g-n4-053",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n4-004",
+  "stem": "当館[とうかん]の ＿＿ ＿＿ ★ ＿＿ 方[かた]は、受付[うけつけ]にお越[こ]しください。",
+  "options": [
+   "駐車場[ちゅうしゃじょう]を",
+   "ご",
+   "利用[りよう]に",
+   "なる"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 駐車場を ご 利用に なる(方は) → ô ★ là 利用に.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-001",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "先生に、この本を読んだかどうか聞きたいです。何と言いますか。",
+  "script": "先生に、この本を読んだかどうか聞きたいです。何と言いますか。",
+  "options": [
+   "先生、この本はもうお読みになりましたか",
+   "先生、この本はもう拝見しましたか",
+   "先生、この本はもうお読みしましたか",
+   "先生、この本はもう読んでさしあげましたか"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi hành động của thầy → tôn kính お読みになる.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-002",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "会社に電話して、自分の名前を言います。何と言いますか。",
+  "script": "会社に電話して、自分の名前を言います。何と言いますか。",
+  "options": [
+   "ABC商事のリンと申します",
+   "ABC商事のリンとおっしゃいます",
+   "ABC商事のリン様でいらっしゃいます",
+   "ABC商事のリンとお呼びになります"
+  ],
+  "answer": 0,
+  "explanationVi": "Tự giới thiệu → 〜と申します.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-003",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "お客様に、料理を食べるようにすすめます。何と言いますか。",
+  "script": "お客様に、料理を食べるようにすすめます。何と言いますか。",
+  "options": [
+   "どうぞ、召し上がってください",
+   "どうぞ、いただいてください",
+   "どうぞ、お食べしてください",
+   "どうぞ、ちょうだいしてください"
+  ],
+  "answer": 0,
+  "explanationVi": "Mời khách ăn → 召し上がってください. いただく là khiêm nhường.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-004",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "店で、お客様に少し待ってもらいたいです。何と言いますか。",
+  "script": "店で、お客様に少し待ってもらいたいです。何と言いますか。",
+  "options": [
+   "少々お待ちください",
+   "少々お待ちしてください",
+   "少々お待ちいたします",
+   "少々待たせてください"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị khách chờ → お待ちください.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-005",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "先生の荷物が重そうです。手伝いたいです。何と言いますか。",
+  "script": "先生の荷物が重そうです。手伝いたいです。何と言いますか。",
+  "options": [
+   "先生、お持ちしましょうか",
+   "先生、お持ちになりましょうか",
+   "先生、持ってくださいませんか",
+   "先生、持っていただけますか"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị làm giúp → お持ちしましょうか (khiêm nhường).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-006",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "部長に、明日の会議に出るかどうか聞きます。何と言いますか。",
+  "script": "部長に、明日の会議に出るかどうか聞きます。何と言いますか。",
+  "options": [
+   "部長、明日の会議にはご出席になりますか",
+   "部長、明日の会議にはご出席しますか",
+   "部長、明日の会議には参りますか",
+   "部長、明日の会議には出席いたしますか"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi trưởng phòng → ご出席になりますか (tôn kính).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-007",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "先生の家に、あした行ってもいいか聞きたいです。何と言いますか。",
+  "script": "先生の家に、あした行ってもいいか聞きたいです。何と言いますか。",
+  "options": [
+   "明日、お宅に伺ってもよろしいですか",
+   "明日、お宅にいらっしゃってもいいですか",
+   "明日、お宅にお越しになってもいいですか",
+   "明日、お宅に行かれてもよろしいですか"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đến thăm → 伺う (khiêm nhường).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-008",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "会社で、外に出かけます。何と言いますか。",
+  "script": "会社で、外に出かけます。何と言いますか。",
+  "options": [
+   "銀行に行ってまいります",
+   "銀行に行っていらっしゃいます",
+   "銀行にお行きになります",
+   "銀行に行ってくださいます"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đi ra ngoài rồi về → 行ってまいります.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-009",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "お客様から電話です。山田課長は会議中です。何と言いますか。",
+  "script": "お客様から電話です。山田課長は会議中です。何と言いますか。",
+  "options": [
+   "申し訳ございません、山田は会議に出ております",
+   "申し訳ございません、山田課長は会議にいらっしゃいます",
+   "申し訳ございません、山田さんは会議中でいらっしゃいます",
+   "申し訳ございません、山田課長は会議をなさっています"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói với khách về sếp công ty mình → khiêm nhường, gọi tên không kèm chức danh: 山田は〜ております.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-010",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "お客様に、資料をあとで送ると伝えます。何と言いますか。",
+  "script": "お客様に、資料をあとで送ると伝えます。何と言いますか。",
+  "options": [
+   "資料は後ほどお送りいたします",
+   "資料は後ほどお送りになります",
+   "資料は後ほど送ってくださいます",
+   "資料は後ほど送られます"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình gửi cho khách → お送りいたします.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-011",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "店で、お客様にトイレの場所を教えます。何と言いますか。",
+  "script": "店で、お客様にトイレの場所を教えます。何と言いますか。",
+  "options": [
+   "お手洗いはあちらにございます",
+   "お手洗いはあちらにいらっしゃいます",
+   "お手洗いはあちらにおります",
+   "お手洗いはあちらでございますか"
+  ],
+  "answer": 0,
+  "explanationVi": "Địa điểm tồn tại → ございます.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-012",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "先生に、もう一度説明してほしいです。何と言いますか。",
+  "script": "先生に、もう一度説明してほしいです。何と言いますか。",
+  "options": [
+   "もう一度説明していただけませんか",
+   "もう一度説明してさしあげませんか",
+   "もう一度ご説明しましょうか",
+   "もう一度説明させていただけませんか"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhờ thầy giải thích lại → 〜ていただけませんか.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-013",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：失礼ですが、田中様でいらっしゃいますか。",
+  "options": [
+   "はい、田中でございます",
+   "はい、田中様でございます",
+   "はい、田中でいらっしゃいます",
+   "いいえ、田中様です"
+  ],
+  "answer": 0,
+  "explanationVi": "Xác nhận tên mình → はい、田中でございます (không tự gọi mình là 様).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-014",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：どうぞ、冷めないうちに召し上がってください。",
+  "options": [
+   "ありがとうございます。いただきます",
+   "はい、では私が召し上がります",
+   "では、どうぞ召し上がってください",
+   "はい、では先にいただいてください"
+  ],
+  "answer": 0,
+  "explanationVi": "Được mời ăn → いただきます (khiêm nhường của mình).",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-015",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：ABC商事の木村です。御社の山田課長は、明日何時ごろこちらにいらっしゃいますか。",
+  "options": [
+   "山田は十時ごろ伺う予定です",
+   "山田課長は十時ごろいらっしゃいます",
+   "山田課長は十時ごろお越しになります",
+   "山田は十時ごろいらっしゃる予定です"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách công ty khác hỏi về sếp mình → gọi tên không kèm chức danh + khiêm nhường 伺う (đến thăm công ty khách).",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-016",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：この資料、もうご覧になりましたか。",
+  "options": [
+   "はい、先ほど拝見しました",
+   "はい、先ほどご覧になりました",
+   "はい、先ほど見られました",
+   "はい、先ほどお見せしました"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình đã xem → 拝見しました.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-017",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：お荷物、お持ちしましょうか。",
+  "options": [
+   "ありがとうございます。助かります",
+   "はい、お持ちします",
+   "いいえ、お持ちになってください",
+   "はい、持っていただきました"
+  ],
+  "answer": 0,
+  "explanationVi": "Được đề nghị giúp → cảm ơn.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-018",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：明日の午後、そちらに伺ってもよろしいでしょうか。",
+  "options": [
+   "はい、お待ちしております",
+   "はい、伺ってください",
+   "はい、参ってください",
+   "はい、お伺いしております"
+  ],
+  "answer": 0,
+  "explanationVi": "Khách xin đến → はい、お待ちしております.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-019",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：部長、昨日お願いした書類、見ていただけましたか。",
+  "options": [
+   "ああ、見たよ。よくできていたね",
+   "ああ、拝見したよ",
+   "うん、見ていただいたよ",
+   "うん、ご覧になったよ"
+  ],
+  "answer": 0,
+  "explanationVi": "Sếp trả lời cấp dưới → thể thường 見たよ. Sếp không dùng khiêm nhường với cấp dưới.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-020",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：山田さん、ご両親はお元気でいらっしゃいますか。",
+  "options": [
+   "はい、おかげさまで元気にしております",
+   "はい、元気でいらっしゃいます",
+   "はい、お元気でございます",
+   "はい、元気になさっています"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói về bố mẹ mình → khiêm nhường 〜ております.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-021",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：恐れ入りますが、お名前を伺ってもよろしいですか。",
+  "options": [
+   "はい、グエンと申します",
+   "はい、グエン様です",
+   "はい、グエンとおっしゃいます",
+   "はい、お名前はグエンです"
+  ],
+  "answer": 0,
+  "explanationVi": "Được hỏi tên → 〜と申します.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-022",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：コーヒーと紅茶、どちらになさいますか。",
+  "options": [
+   "では、コーヒーをお願いします",
+   "では、コーヒーになさいます",
+   "では、コーヒーをいたしましょうか",
+   "では、コーヒーを召し上がります"
+  ],
+  "answer": 0,
+  "explanationVi": "Được hỏi chọn món → コーヒーをお願いします.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-023",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "女：本日はお忙しいところ、ありがとうございました。",
+  "options": [
+   "こちらこそ、ありがとうございました",
+   "はい、とても忙しかったです",
+   "いいえ、忙しくなかったです",
+   "では、また忙しいときに"
+  ],
+  "answer": 0,
+  "explanationVi": "Đáp lời cảm ơn → こちらこそ.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-024",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "script": "男：先日は、大変お世話になりました。",
+  "options": [
+   "いえいえ、こちらこそお世話になりました",
+   "はい、お世話をしてさしあげました",
+   "ええ、大変でしたね",
+   "いえ、お世話になりませんでした"
+  ],
+  "answer": 0,
+  "explanationVi": "Đáp lời cảm ơn vì đã giúp đỡ → こちらこそお世話になりました.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-025",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男の人はこのあとまず何をしますか。",
+  "script": "女：田中さん、午後に山本商事の木村様がいらっしゃるの。三時のお約束よ。\n男：はい。会議室の準備をしておきます。\n女：会議室はもう私が予約しておいたから大丈夫。それより、木村様は駅からいらっしゃるでしょう。初めてお越しになるから、道がお分かりにならないかもしれないの。\n男：では、駅までお迎えに参りましょうか。\n女：ええ、お願い。二時四十分ごろに駅の改札でお待ちしてくれる？お茶は私が用意するから。\n男：かしこまりました。",
+  "options": [
+   "駅まで木村様を迎えに行く",
+   "会議室を予約する",
+   "お茶を用意する",
+   "木村様に道を説明する電話をする"
+  ],
+  "answer": 0,
+  "explanationVi": "Phòng họp đã đặt, trà người nữ lo → anh Tanaka ra ga đón khách.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-026",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "店の人は、お客様に何を渡しますか。",
+  "script": "男：いらっしゃいませ。ご予約のお客様でいらっしゃいますか。\n女：はい、鈴木と申します。七時から二名で予約しております。\n男：鈴木様でございますね。お待ちしておりました。お席へご案内いたします。お荷物はこちらでお預かりいたしましょうか。\n女：ありがとうございます。じゃあ、このかばんをお願いします。コートは寒いので、着たままでいいです。\n男：かしこまりました。では、こちらの番号札をお持ちください。お帰りの際にお渡しいたします。",
+  "options": [
+   "番号札",
+   "コート",
+   "かばん",
+   "メニュー"
+  ],
+  "answer": 0,
+  "explanationVi": "Nhân viên giữ túi, khách mặc áo khoác; nhân viên đưa cho khách thẻ số.",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-027",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "部長は、どうして会議に来られませんか。",
+  "script": "女：あれ、部長はまだいらっしゃいませんね。もう会議が始まる時間ですけど。\n男：さっきお電話がありました。部長は今朝、お客様の会社にいらっしゃったんですが、電車が止まってしまって、まだそちらにいらっしゃるそうです。\n女：そうですか。では、会議は始めてもよろしいでしょうか。\n男：はい、先に始めていてくださいとおっしゃっていました。資料は昨日ご覧になったので、ご意見はあとでメールでくださるそうです。",
+  "options": [
+   "電車が止まって、お客様の会社から戻れないから",
+   "お客様と会う約束が急に入ったから",
+   "資料をまだご覧になっていないから",
+   "体の具合がお悪いから"
+  ],
+  "answer": 0,
+  "explanationVi": "Trưởng phòng ở công ty khách, tàu dừng nên chưa về được.",
+  "week": 1,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-028",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "先生は、学生に何をするようにおっしゃいましたか。",
+  "script": "男：先生、レポートを見ていただいて、ありがとうございました。\n女：いいえ。よく書けていましたよ。調べたこともよくまとめてありました。\n男：ありがとうございます。何か直したほうがいいところはございますか。\n女：そうですね、漢字の間違いは少しありましたが、それは私が直しておきました。ただ、最後のあなたの意見がとても短いので、もう少し詳しく書いてください。来週の月曜日までに、もう一度見せてくださいね。\n男：かしこまりました。",
+  "options": [
+   "最後の意見を詳しく書き直すこと",
+   "漢字の間違いを直すこと",
+   "調べたことをまとめ直すこと",
+   "月曜日に先生の研究室に伺うこと"
+  ],
+  "answer": 0,
+  "explanationVi": "Lỗi kanji thầy đã sửa; cần viết lại phần ý kiến cuối cho chi tiết.",
+  "week": 2,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-029",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女の人は、どうして電話をしましたか。",
+  "script": "男：はい、さくらホテルでございます。\n女：もしもし、明日から二泊で予約しております、林と申します。\n男：林様でいらっしゃいますね。いつもありがとうございます。\n女：あの、明日はそちらに夕方五時ごろ伺う予定だったんですが、仕事が遅くなりそうで、夜の九時ごろになってしまいそうなんです。\n男：かしこまりました。九時ごろのご到着ですね。夕食はいかがなさいますか。\n女：夕食はけっこうです。外で食べてから参ります。",
+  "options": [
+   "ホテルに着く時間が遅くなることを伝えるため",
+   "予約を二泊から一泊に変えてもらうため",
+   "ホテルの夕食が何時からか聞くため",
+   "仕事が忙しいので予約をやめるため"
+  ],
+  "answer": 0,
+  "explanationVi": "Gọi để báo giờ đến muộn (9 giờ tối thay vì 5 giờ).",
+  "week": 3,
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "q-l-n4-030",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "社長は、明日何時に空港にお着きになりますか。",
+  "script": "女：田中さん、社長の明日のご予定だけど、確認できた？\n男：はい。社長は明日の朝、大阪をお立ちになって、飛行機で東京にお戻りになります。\n女：何時の飛行機？\n男：九時の飛行機で、羽田空港には十時半にお着きになる予定です。空港から会社までお車でいらっしゃるので、会社には十二時ごろになるそうです。\n女：じゃあ、午後一時の会議には間に合うわね。",
+  "options": [
+   "十時半",
+   "九時",
+   "十二時",
+   "一時"
+  ],
+  "answer": 0,
+  "explanationVi": "Bay lúc 9 giờ, đến Haneda 10 giờ 30; về công ty khoảng 12 giờ; họp 1 giờ.",
+  "week": 4,
+  "source": "curated",
+  "reviewed": false
+ }
+]
