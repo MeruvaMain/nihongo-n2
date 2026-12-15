@@ -1,5 +1,6 @@
 # Đăng bản app đã build sẵn (thư mục site/) lên GitHub Pages mỗi khi site/ thay đổi trên main.
-# Build ở máy vì dữ liệu cần nguồn mở trong data/raw (không commit). Tạo site/ bằng: npm run site
+# Build ở máy vì dữ liệu cần nguồn mở trong data/raw (không commit).
+# Cập nhật trang: npm run site, commit site/, rồi push.
 name: Đăng app lên GitHub Pages
 
 on:
