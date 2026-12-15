@@ -36,6 +36,11 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
+/* Cố định như app: không phóng to, không kéo nảy trang, chữ không tự phóng to */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; overscroll-behavior: none; }
+body { overscroll-behavior: none; overflow-x: hidden; }
+/* iOS tự phóng to khi ô nhập có chữ < 16px */
+input, select, textarea { font-size: max(16px, 1em); }
 body {
   font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   -webkit-tap-highlight-color: transparent;
