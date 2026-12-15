@@ -1,0 +1,21 @@
+id: g-n1-076
+pattern: 〜ながらに（して）／〜ながらの
+level: N1
+connection:
+  - N／Vます + ながらに（して）
+  - N + ながらの + N
+meaningVi: Trong khi vẫn…, giữ nguyên trạng thái…
+nuance: 'Đi với số ít từ cố định: 生まれながら, 涙ながら, 昔ながら, 居ながら. Văn viết.'
+confusedWith:
+  - g-n2-028
+  - g-n1-015
+examples:
+  - ja: 彼女は涙ながらに事故の様子を語った。
+    vi: Cô ấy vừa khóc vừa kể lại vụ tai nạn.
+  - ja: この町には昔ながらの店が並んでいる。
+    vi: Thị trấn này có những cửa hàng vẫn giữ nét xưa.
+  - ja: インターネットで、家にいながらにして世界中の買い物ができる。
+    vi: Nhờ Internet, ngồi ở nhà vẫn mua sắm được khắp thế giới.
+week: 43
+source: curated
+reviewed: false

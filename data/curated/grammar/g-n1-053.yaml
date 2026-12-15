@@ -1,0 +1,22 @@
+id: g-n1-053
+pattern: 〜なくして（は）
+level: N1
+connection:
+  - N + なくして（は）
+  - Vる + ことなくして（は）
+meaningVi: Nếu không có… thì không thể…
+nuance: Văn viết; N là điều kiện không thể thiếu. Vế sau là phủ định/khả năng thấp.
+confusedWith:
+  - g-n1-023
+  - g-n2-030
+  - g-n2-031
+examples:
+  - ja: 努力なくして成功はない。
+    vi: Không có nỗ lực thì không có thành công.
+  - ja: 皆さんの協力なくしては、この計画は実現できなかった。
+    vi: Nếu không có sự hợp tác của mọi người, kế hoạch này đã không thể thực hiện.
+  - ja: 愛なくして、人は生きられない。
+    vi: Không có tình yêu, con người không thể sống.
+week: 41
+source: curated
+reviewed: false

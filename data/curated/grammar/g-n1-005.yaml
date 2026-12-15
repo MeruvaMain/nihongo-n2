@@ -1,0 +1,19 @@
+id: g-n1-005
+pattern: 〜てからというもの
+level: N1
+connection:
+  - Vて + からというもの
+meaningVi: Kể từ khi… (thay đổi lớn và kéo dài)
+nuance: Sau một sự kiện, trạng thái thay đổi hẳn và tiếp diễn đến nay. Trang trọng, cảm xúc hơn 〜て以来.
+confusedWith:
+  - g-n3-082
+examples:
+  - ja: 子どもが生まれてからというもの、生活が大きく変わった。
+    vi: Từ khi con chào đời, cuộc sống đã thay đổi hẳn.
+  - ja: 彼女に会ってからというもの、彼は毎日楽しそうだ。
+    vi: Từ hôm gặp cô ấy, ngày nào anh ta cũng vui vẻ.
+  - ja: 日本に来てからというもの、一度も国に帰っていない。
+    vi: Từ khi sang Nhật đến nay, tôi chưa về nước lần nào.
+week: 38
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-092
+pattern: 〜まじき
+level: N1
+connection:
+  - Vる（する→する／す） + まじき + N
+meaningVi: Không được phép, không nên (trái đạo lý)
+nuance: 'Văn viết; hành vi không thể chấp nhận với tư cách của người đó. Thường: Nにあるまじき行為.'
+confusedWith:
+  - g-n1-094
+  - g-n1-040
+examples:
+  - ja: 教師にあるまじき行為だ。
+    vi: Đó là hành vi không thể chấp nhận ở một giáo viên.
+  - ja: 人を裏切るなど、許すまじきことだ。
+    vi: Phản bội người khác là việc không thể tha thứ.
+  - ja: 公務員としてあるまじき発言が問題になった。
+    vi: Phát ngôn không thể chấp nhận của một công chức đã trở thành vấn đề.
+week: 44
+source: curated
+reviewed: false

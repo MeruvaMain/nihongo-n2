@@ -1,0 +1,21 @@
+id: g-n1-035
+pattern: 〜極まる／〜極まりない
+level: N1
+connection:
+  - ナ形容詞語幹 + 極まる／極まりない
+  - N + の極み
+meaningVi: Cực kỳ, hết sức (thường tiêu cực)
+nuance: Văn viết nhấn mạnh mức độ tột cùng. 極まりない và 極まる cùng nghĩa. Hay đi với 失礼・危険・不愉快.
+confusedWith:
+  - g-n1-036
+  - g-n1-037
+examples:
+  - ja: 彼の態度は失礼極まりない。
+    vi: Thái độ của anh ta vô lễ hết mức.
+  - ja: 雨の中、山道を運転するのは危険極まる。
+    vi: Lái xe đường núi trong mưa cực kỳ nguy hiểm.
+  - ja: あんな対応は不愉快極まりない。
+    vi: Cách xử lý như vậy khó chịu vô cùng.
+week: 40
+source: curated
+reviewed: false

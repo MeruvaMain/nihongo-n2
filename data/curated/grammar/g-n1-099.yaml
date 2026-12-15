@@ -1,0 +1,19 @@
+id: g-n1-099
+pattern: 〜こそすれ
+level: N1
+connection:
+  - Vます／N + こそすれ（〜ない）
+meaningVi: Chỉ có thể… chứ không hề…
+nuance: 'Khẳng định mạnh A, phủ định B: 感謝こそすれ、恨むことはない.'
+confusedWith:
+  - g-n3-101
+examples:
+  - ja: 彼には感謝こそすれ、恨む気持ちはまったくない。
+    vi: Tôi chỉ biết ơn anh ấy chứ không hề oán trách.
+  - ja: この薬は効果が遅れこそすれ、害はない。
+    vi: Thuốc này có thể chậm có tác dụng chứ không có hại.
+  - ja: 努力は報われこそすれ、無駄にはならない。
+    vi: Nỗ lực chỉ có thể được đền đáp chứ không bao giờ uổng phí.
+week: 44
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-051
+pattern: 〜ようものなら
+level: N1
+connection:
+  - Vよう（意向形） + ものなら
+meaningVi: Nếu lỡ… thì (sẽ có hậu quả xấu)
+nuance: 'Giả định một hành động nhỏ sẽ dẫn đến kết quả tồi tệ. Khác 〜ものなら (N2: nếu có thể).'
+confusedWith:
+  - g-n2-029
+  - g-n1-052
+examples:
+  - ja: あの先生に口答えしようものなら、大変なことになる。
+    vi: Nếu lỡ cãi lại thầy ấy thì sẽ to chuyện.
+  - ja: 少しでも遅刻しようものなら、部長に怒鳴られる。
+    vi: Chỉ cần đến muộn một chút là bị trưởng phòng quát ngay.
+  - ja: この秘密を話そうものなら、友達を失うだろう。
+    vi: Nếu lỡ nói bí mật này ra, chắc sẽ mất bạn.
+week: 41
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-016
+pattern: 〜をおいて（ほかに）〜ない
+level: N1
+connection:
+  - N + をおいて（ほかに）〜ない
+meaningVi: Ngoài… ra thì không có ai/cái gì khác
+nuance: 'Đánh giá rất cao: chỉ có người/vật đó là phù hợp nhất.'
+confusedWith:
+  - g-n1-021
+  - g-n2-034
+examples:
+  - ja: このチームのリーダーは、彼をおいてほかにいない。
+    vi: Trưởng nhóm này thì ngoài anh ấy ra không còn ai khác.
+  - ja: この問題を解決できるのは、山田さんをおいていない。
+    vi: Người giải quyết được vấn đề này chỉ có anh Yamada.
+  - ja: 留学するなら、今をおいてチャンスはない。
+    vi: Nếu muốn đi du học thì không có cơ hội nào tốt hơn bây giờ.
+week: 39
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n1-071
+pattern: 〜にはあたらない
+level: N1
+connection:
+  - Vる／N + にはあたらない
+meaningVi: Không đáng để…, không cần phải…
+nuance: 'Đi với 驚く・非難する・心配する; ý: việc đó không đáng để phản ứng như vậy.'
+confusedWith:
+  - g-n1-061
+examples:
+  - ja: 彼が合格したのは驚くにはあたらない。毎日努力していたから。
+    vi: Việc anh ấy đỗ không có gì đáng ngạc nhiên, vì ngày nào cũng cố gắng.
+  - ja: 小さなミスだから、非難するにはあたらない。
+    vi: Chỉ là lỗi nhỏ, không đáng để chỉ trích.
+  - ja: 子どもが泣くのは当然で、心配するにはあたらない。
+    vi: Trẻ con khóc là chuyện thường, không cần lo lắng.
+week: 42
+source: curated
+reviewed: false

@@ -1,0 +1,21 @@
+id: g-n1-094
+pattern: 〜べからず／〜べからざる
+level: N1
+connection:
+  - Vる（する→する／す） + べからず
+  - Vる + べからざる + N
+meaningVi: Cấm…; không được phép…
+nuance: 'べからず: biển cấm, quy định (cổ). べからざる + N: không thể/không được (欠くべからざる = không thể thiếu).'
+confusedWith:
+  - g-n1-092
+  - g-n1-050
+examples:
+  - ja: 芝生に入るべからず。
+    vi: Cấm đi vào bãi cỏ.
+  - ja: 水は人間にとって欠くべからざるものだ。
+    vi: Nước là thứ không thể thiếu đối với con người.
+  - ja: それは許すべからざる行為だ。
+    vi: Đó là hành vi không thể tha thứ.
+week: 44
+source: curated
+reviewed: false

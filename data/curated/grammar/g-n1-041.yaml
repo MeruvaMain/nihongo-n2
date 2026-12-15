@@ -1,0 +1,20 @@
+id: g-n1-041
+pattern: 〜たるや
+level: N1
+connection:
+  - N + たるや
+meaningVi: Nói đến… thì (thật đáng kinh ngạc)
+nuance: Nêu chủ đề để nhấn mạnh mức độ khác thường, văn viết.
+confusedWith:
+  - g-n1-022
+  - g-n1-039
+examples:
+  - ja: その迫力たるや、言葉では表せないほどだった。
+    vi: Nói đến sự mãnh liệt ấy thì không lời nào tả xiết.
+  - ja: 彼の練習量たるや、他の選手の倍以上だ。
+    vi: Lượng luyện tập của anh ấy thì gấp đôi các vận động viên khác.
+  - ja: 初日の混雑たるや、すさまじいものだった。
+    vi: Sự đông đúc ngày đầu tiên thật khủng khiếp.
+week: 40
+source: curated
+reviewed: false

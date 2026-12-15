@@ -1,0 +1,973 @@
+# Nghĩa tiếng Việt cho kho Kanji N1 (dạng: chữ|nghĩa).
+氏|họ, dòng họ; ông (kính xưng)
+統|thống nhất, tổng thể, cai quản
+保|bảo vệ, giữ gìn, bảo đảm
+第|thứ (thứ tự), đệ
+結|buộc, kết nối, kết thúc
+派|phái, phe, nhóm
+案|phương án, dự thảo, suy tính
+策|sách lược, kế hoạch, biện pháp
+基|nền tảng, cơ sở, gốc
+提|đưa ra, đề xuất, xách
+挙|nêu lên, cử hành, cử chỉ
+応|ứng đáp, đáp lại, ứng phó
+企|xí nghiệp, mưu tính, kế hoạch
+検|kiểm tra, điều tra
+藤|cây tử đằng
+沢|đầm lầy; dồi dào
+裁|cắt may; phán xử, tòa án
+援|cứu viện, giúp đỡ
+施|thi hành, ban phát
+井|cái giếng
+護|bảo hộ, che chở
+展|mở rộng, triển khai, trưng bày
+鮮|tươi, rõ nét; Triều Tiên
+視|nhìn, xem xét, coi là
+条|điều khoản, điều mục, vệt
+幹|thân cây, cốt cán, chủ chốt
+独|một mình, độc lập; nước Đức
+宮|cung điện, đền thờ; hoàng tử, công chúa
+衛|bảo vệ, phòng vệ
+張|giương, căng ra, kéo dài
+監|giám sát, quản lý
+審|thẩm tra, xét xử
+義|nghĩa, chính nghĩa, ý nghĩa
+訴|kiện tụng, tố cáo, kêu (đau)
+株|cổ phần; gốc cây
+姿|dáng vẻ, hình dáng
+閣|lầu gác; nội các
+衆|đông người, quần chúng
+評|bình luận, đánh giá
+影|bóng, hình bóng; ảnh hưởng
+松|cây thông
+撃|đánh, tấn công, bắn
+佐|phụ tá, giúp đỡ
+核|hạt nhân, cốt lõi
+整|chỉnh đốn, sắp xếp
+融|tan chảy, hòa hợp; xoay vốn
+製|chế tạo, sản xuất (tại)
+票|phiếu, lá phiếu
+渉|lội qua; giao thiệp
+響|âm vang, vang dội; ảnh hưởng
+推|suy đoán, đẩy, tiến cử
+請|thỉnh cầu, yêu cầu
+器|đồ dùng, khí cụ; tài năng
+士|kẻ sĩ, người có học; võ sĩ
+討|đánh dẹp; thảo luận
+攻|tấn công; chuyên nghiên cứu
+崎|mũi đất
+督|đốc thúc, chỉ huy, giám sát
+授|truyền thụ, trao cho
+催|tổ chức (sự kiện); thúc giục
+及|đạt tới, cùng với, lan đến
+憲|hiến pháp, luật lệ
+離|rời xa, tách ra, li biệt
+激|kịch liệt, dữ dội, kích động
+摘|hái, ngắt; trích ra, chỉ ra
+系|hệ thống, dòng dõi
+批|phê bình, phê phán
+郎|chàng trai, con trai (dùng trong tên)
+盟|đồng minh, liên minh, thề ước
+従|theo, tuân theo, tòng
+修|tu sửa, rèn luyện, học tập
+隊|đội, đoàn
+織|dệt, tổ chức
+拡|mở rộng, khuếch trương
+故|cố ý, nguyên do; cũ, đã mất
+振|vung, lắc; chấn động
+弁|lời nói, hùng biện; van; hộp cơm
+就|đảm nhận, nhậm chức; về việc
+異|khác, lạ, dị thường
+献|dâng hiến, cống hiến
+厳|nghiêm khắc, nghiêm trọng
+維|duy trì; sợi
+浜|bãi biển, bờ biển
+遺|để lại, di sản, sót
+塁|thành lũy; chốt (bóng chày)
+邦|nước nhà, quốc gia; Nhật Bản
+素|nguyên tố, mộc mạc, vốn có
+遣|phái cử, sai khiến; dùng
+抗|chống lại, kháng cự
+模|mô phỏng, khuôn mẫu, quy mô
+雄|giống đực, anh hùng, hùng mạnh
+緊|khẩn cấp, căng thẳng, chặt
+標|tiêu chuẩn, mốc, dấu hiệu
+宣|tuyên bố, tuyên truyền
+昭|sáng sủa (niên hiệu Chiêu Hòa)
+廃|bãi bỏ, phế bỏ, hoang phế
+江|sông lớn, vịnh
+僚|đồng liêu, quan chức
+吉|tốt lành, may mắn
+盛|thịnh vượng; đơm đầy (bát)
+皇|hoàng đế, thiên hoàng
+臨|đối mặt, lâm thời
+踏|giẫm, đạp; bước
+壊|phá hoại, làm hỏng
+興|hưng thịnh, hứng thú
+儀|nghi lễ, nghi thức
+創|sáng tạo, khởi đầu; vết thương
+障|chướng ngại, trở ngại
+継|kế thừa, nối tiếp
+筋|cơ bắp, gân; mạch lạc, cốt truyện
+闘|chiến đấu, đấu tranh
+葬|tang lễ, chôn cất
+避|tránh, lánh, né
+司|cai quản, ty (cơ quan)
+善|thiện, tốt lành
+逮|bắt giữ
+迫|áp sát, thúc ép, cấp bách
+惑|mê hoặc, bối rối, làm phiền
+崩|sụp đổ, lở
+紀|kỷ (thế kỷ), kỷ luật, ghi chép
+聴|nghe, lắng nghe
+脱|cởi, thoát ra
+級|cấp bậc, lớp
+博|uyên bác; tiến sĩ; hội chợ; cờ bạc
+締|thắt chặt, ký kết, khóa
+救|cứu giúp, cứu nạn
+執|chấp hành, cố chấp, nắm giữ
+房|phòng, buồng; chùm (nho)
+撤|rút lui, triệt thoái
+削|gọt, cắt giảm
+密|bí mật, mật độ, dày đặc
+措|đặt để, xử trí (biện pháp)
+志|chí hướng, ý chí
+載|chở, đăng tải, chất lên
+陣|trận, doanh trại
+我|ta, tôi, bản ngã
+為|vì, làm, hành vi
+抑|kiềm chế, đè nén
+幕|màn, rèm; hồi (kịch); Mạc phủ
+奈|Nại (địa danh Nara)
+傷|vết thương, làm tổn thương
+択|lựa chọn
+秀|ưu tú, xuất sắc
+徴|dấu hiệu, đặc trưng; trưng thu
+弾|viên đạn; nảy; gảy đàn
+償|đền bù, bồi thường
+功|công lao, thành tích
+拠|căn cứ, dựa vào
+秘|bí mật
+拒|cự tuyệt, từ chối
+刑|hình phạt
+塚|gò đất, mộ
+致|gửi đến, gây ra; làm (khiêm)
+繰|kéo sợi; lặp lại; lật (trang)
+尾|đuôi, phần cuối
+描|vẽ, miêu tả
+鈴|cái chuông nhỏ
+盤|cái mâm; nền; bàn (cờ)
+項|hạng mục, điều khoản
+喪|tang, mất mát
+伴|đi cùng, kèm theo
+懸|treo; mong mỏi; cách biệt
+街|phố, đường phố
+契|khế ước, hợp đồng
+掲|treo lên, đăng, giương
+躍|nhảy vọt, khiêu vũ
+棄|vứt bỏ, từ bỏ
+邸|dinh thự
+縮|co lại, rút ngắn
+還|trở về, hoàn trả
+属|thuộc về, phụ thuộc
+慮|lo nghĩ, cân nhắc
+枠|khung, giới hạn
+恵|ân huệ, ban phát
+露|sương; lộ ra; nước Nga
+沖|ngoài khơi
+緩|chậm rãi, lỏng, nới lỏng
+節|đốt, tiết (mùa), tiết kiệm
+需|nhu cầu
+射|bắn, chiếu (tia)
+購|mua
+揮|vung, chỉ huy, phát huy
+充|đầy đủ, sung túc; dùng vào
+貢|cống nạp, đóng góp
+鹿|con hươu
+却|trái lại; từ chối, lùi lại
+端|đầu mút, mép; ngay ngắn
+賃|tiền thuê, tiền công
+獲|giành được, săn bắt
+郡|quận, huyện
+併|gộp lại, hợp nhất, đồng thời
+徹|thấu suốt, triệt để
+貴|quý, cao quý
+衝|xung đột, va chạm
+焦|cháy sém; sốt ruột, nóng vội
+奪|cướp đoạt
+災|tai họa
+浦|bến, vịnh nhỏ
+析|phân tích, tách ra
+譲|nhường, chuyển nhượng
+称|xưng, gọi là; khen
+納|nộp, thu vào, chấp nhận
+樹|cây cối; thiết lập
+挑|khiêu khích, thách thức
+誘|mời, rủ rê, dụ dỗ
+紛|rối ren, lẫn lộn
+至|đến, đạt tới, cực điểm
+宗|tôn giáo, tông phái
+促|thúc giục, xúc tiến
+慎|thận trọng, kiêng
+控|kiềm chế; chờ sẵn; ghi chép
+握|nắm, cầm
+宙|không trung, vũ trụ
+俊|tuấn tú, tài giỏi
+銭|tiền, đồng xu (1/100 yên)
+渋|chát; ngập ngừng; tắc nghẽn
+銃|súng
+操|thao tác, điều khiển; tiết tháo
+携|mang theo, cầm tay; dắt
+診|khám bệnh, chẩn đoán
+託|ủy thác, gửi gắm
+撮|chụp (ảnh)
+誕|ra đời, sinh nhật
+侵|xâm lấn, xâm phạm
+括|gói gọn, buộc, tổng hợp
+謝|cảm tạ, xin lỗi, từ chối
+駆|chạy, lái; xua đuổi
+透|trong suốt, thấm qua
+津|bến cảng
+壁|bức tường; vách
+稲|cây lúa
+仮|giả, tạm thời
+裂|xé, rách, nứt
+敏|nhanh nhạy, mẫn cảm
+是|đúng, phải
+排|bài trừ, loại bỏ; bày xếp
+裕|dư dả, giàu có
+堅|kiên cố, vững chắc
+訳|dịch; lý do
+芝|bãi cỏ, cỏ
+綱|dây thừng lớn; cương lĩnh
+典|điển lễ, kinh điển, sách
+賀|chúc mừng
+扱|xử lý, đối xử, đối đãi
+顧|nhìn lại, chiếu cố
+看|trông nom, xem
+訟|kiện tụng
+戒|răn, giới luật; đề phòng
+祉|phúc lợi, hạnh phúc
+誉|danh dự, khen ngợi
+歓|vui mừng, hoan nghênh
+奏|tấu (nhạc), diễn tấu
+勧|khuyên, khuyến khích
+騒|ồn ào, náo động
+閥|phe phái, bè phái (tài phiệt)
+甲|giáp, mai; hạng nhất
+縄|dây thừng (rơm)
+郷|quê hương, làng
+揺|lắc, rung, lay động
+免|miễn, tha
+既|đã, rồi
+薦|tiến cử, giới thiệu
+隣|bên cạnh, láng giềng
+華|hoa lệ, lộng lẫy; Trung Hoa
+範|khuôn mẫu, phạm vi
+隠|giấu, ẩn
+徳|đức, đạo đức
+哲|triết học, sáng suốt
+杉|cây tuyết tùng
+釈|giải thích, thích nghĩa
+己|bản thân, mình
+妥|thỏa đáng, thỏa hiệp
+威|uy quyền, uy hiếp
+豪|hào hoa, hào phóng; mạnh mẽ; nước Úc
+熊|con gấu
+滞|đình trệ, lưu lại
+微|nhỏ bé, tinh vi
+隆|hưng thịnh, nhô cao
+症|chứng bệnh, triệu chứng
+暫|tạm thời, một lúc
+忠|trung thành
+倉|nhà kho
+肝|gan; điều cốt yếu
+喚|kêu gọi, la hét
+沿|dọc theo, ven
+妙|kỳ diệu, khéo; kỳ lạ
+唱|hát, xướng, đề xướng
+索|dây; tìm kiếm
+誠|thành thật, chân thành
+襲|tập kích; kế thừa
+懇|thân mật, ân cần
+俳|diễn viên; thơ haiku
+柄|hoa văn; tính cách; tay cầm
+驚|ngạc nhiên, kinh hãi
+麻|cây gai; tê
+剤|thuốc, dược tễ
+瀬|chỗ nước nông, ghềnh
+趣|thú vị, ý vị
+陥|sa vào, rơi vào; thất thủ
+斎|trai giới; phòng (học)
+貫|xuyên qua, quán triệt
+仙|tiên, thần tiên
+慰|an ủi, khuây khỏa
+序|thứ tự; mở đầu
+旬|tuần (10 ngày); mùa (đúng vụ)
+兼|kiêm, đồng thời
+聖|thánh, thiêng liêng
+旨|ý chỉ, chủ ý; ngon
+即|tức thì, tức là
+柳|cây liễu
+舎|nhà, quán trọ, ký túc
+偽|giả, ngụy tạo
+覇|bá chủ, bá quyền
+詳|tường tận, chi tiết
+抵|chống, kháng cự; chạm tới
+脅|uy hiếp, đe dọa
+茂|rậm rạp, um tùm
+犠|hy sinh
+旗|lá cờ
+距|cự ly, khoảng cách
+雅|thanh nhã, tao nhã
+飾|trang trí, trang sức
+網|lưới, mạng lưới
+竜|con rồng
+詩|thơ, thi ca
+繁|phồn thịnh, rậm rạp; thường xuyên
+翼|cánh (chim, máy bay)
+潟|đầm phá (địa danh Niigata)
+敵|kẻ thù, địch
+魅|quyến rũ, mê hoặc
+嫌|ghét, không thích
+斉|đồng đều, cùng lúc
+敷|trải, lát
+擁|ôm, ủng hộ, bảo vệ
+圏|vùng, phạm vi, khu vực
+酸|axit, chua
+罰|phạt, hình phạt
+滅|diệt vong, tiêu diệt
+礎|đá móng, nền móng
+腐|thối rữa, mục nát
+脚|chân, cẳng
+潮|thủy triều; trào lưu
+梅|cây mơ (mai)
+尽|hết, cạn; tận tụy
+僕|tôi (nam giới dùng); bộc, đầy tớ
+桜|hoa anh đào
+滑|trơn trượt, trượt
+孤|cô đơn, mồ côi
+炎|ngọn lửa; viêm
+賠|bồi thường
+句|câu, cụm từ
+鋼|thép
+頑|ngoan cố, cứng đầu
+鎖|dây xích, xiềng; phong tỏa
+彩|màu sắc, tô màu
+摩|cọ xát, xoa
+励|khích lệ, cố gắng
+縦|chiều dọc; buông thả
+輝|tỏa sáng, rực rỡ
+蓄|tích trữ, tích lũy
+軸|trục
+巡|đi tuần, đi vòng quanh
+稼|kiếm tiền, làm việc
+瞬|nháy mắt, khoảnh khắc
+砲|pháo, súng lớn
+噴|phun ra, phụt ra
+誇|kiêu hãnh, tự hào
+祥|điềm lành, cát tường
+牲|vật tế, hy sinh
+秩|trật tự
+帝|hoàng đế, đế
+唆|xúi giục
+阻|ngăn cản, trở ngại
+泰|bình yên, thái bình; nước Thái
+賄|hối lộ; chu cấp, trang trải
+撲|đánh, đập; (sumo)
+堀|hào, mương
+菊|hoa cúc
+絞|vắt, siết; thu hẹp
+縁|duyên, mối quan hệ; mép
+唯|duy nhất, chỉ
+膨|phồng lên, phình ra
+矢|mũi tên
+耐|chịu đựng, chịu (nhiệt…)
+塾|lớp học thêm, trường tư
+漏|rò rỉ, lọt ra
+慶|chúc mừng, mừng vui
+猛|mãnh liệt, dữ dội
+芳|thơm, hương thơm
+懲|trừng phạt, răn đe
+剣|kiếm, gươm
+彰|biểu dương, làm rõ
+棋|cờ tướng (shogi)
+丁|khu phố; con dao (đếm); đinh
+恒|thường xuyên, bền vững
+揚|giương lên; rán (đồ chiên)
+冒|mạo hiểm; xâm phạm
+倫|luân lý, đạo đức
+陳|trưng bày, trình bày
+憶|nhớ, ký ức
+潜|lặn, ẩn nấp, tiềm ẩn
+梨|cây lê
+仁|nhân từ, lòng nhân
+克|khắc phục, vượt qua
+岳|núi cao, đỉnh núi
+概|đại khái, khái quát
+拘|câu nệ; bắt giữ
+墓|mộ, mồ mả
+黙|im lặng
+須|nhất thiết, cần phải
+偏|thiên lệch; bộ (bên trái chữ)
+雰|bầu không khí
+遇|gặp gỡ, đối đãi
+諮|hỏi ý kiến, tư vấn
+狭|hẹp
+卓|bàn; xuất sắc
+亀|con rùa
+糧|lương thực
+簿|sổ sách
+炉|lò
+牧|chăn nuôi, mục đồng
+殊|đặc biệt, khác thường
+殖|sinh sôi, tăng thêm
+艦|chiến hạm
+輩|bối (lớp người), đồng bối
+穴|cái lỗ, hang
+奇|kỳ lạ, lẻ (số)
+慢|kiêu ngạo; chậm chạp, lười
+鶴|con hạc
+謀|mưu kế, âm mưu
+暖|ấm áp
+拍|vỗ (tay), nhịp
+朗|trong sáng, vui vẻ
+寛|khoan dung, rộng lượng
+覆|che phủ; lật đổ
+胞|bào (tế bào), màng
+泣|khóc
+隔|cách ly, ngăn cách
+浄|thanh tịnh, sạch
+没|chìm, mất; không có
+暇|thời gian rảnh, nghỉ
+肺|phổi
+貞|trinh tiết, ngay thẳng
+鑑|gương, giám định, soi xét
+飼|nuôi (động vật)
+陰|bóng râm, âm; sau lưng
+銘|khắc chữ, minh; danh tiếng
+随|theo, tùy theo
+烈|mãnh liệt, kịch liệt
+尋|hỏi, tìm kiếm
+稿|bản thảo
+丹|màu đỏ son; viên thuốc; tận tâm
+啓|khai sáng, kính thưa
+丘|ngọn đồi
+棟|nóc nhà; tòa (đếm tòa nhà)
+壌|đất, thổ nhưỡng
+漫|truyện tranh; tràn lan, tản mạn
+玄|huyền bí; màu đen
+粘|dính; bền bỉ
+悟|giác ngộ, nhận ra
+舗|cửa hàng; lát đường
+妊|có thai
+熟|chín; thành thạo; say (ngủ)
+恩|ơn, ân huệ
+騰|tăng vọt, sôi
+往|đi, qua lại
+豆|đậu
+遂|hoàn thành, đạt được
+狂|điên cuồng, cuồng
+岐|rẽ nhánh, ngã ba
+陛|bệ hạ
+緯|vĩ tuyến; sợi ngang
+培|bồi dưỡng, vun trồng
+衰|suy yếu
+艇|thuyền nhỏ
+屈|khuất phục, uốn cong
+径|đường kính; đường đi
+淡|nhạt, thanh đạm
+抽|rút ra, trừu tượng
+披|mở ra, công bố
+廷|triều đình, tòa án
+錦|gấm
+准|chuẩn (gần như), phó
+暑|nóng (mùa hè)
+奨|khuyến khích, ban thưởng
+浸|ngâm, thấm
+剰|thặng dư
+胆|mật (túi mật); can đảm
+繊|sợi, mảnh mai
+駒|ngựa con; quân cờ
+虚|hư không, trống rỗng
+霊|linh hồn, linh thiêng
+帳|sổ, sổ tay; màn
+悔|hối hận
+諭|khuyên bảo, dạy dỗ
+惨|thảm khốc, bi thảm
+虐|ngược đãi, tàn bạo
+翻|lật, phiên dịch, phấp phới
+墜|rơi, rớt
+沼|đầm lầy, ao
+据|đặt, lắp đặt, để yên
+肥|béo, phì; phân bón; màu mỡ
+徐|từ từ, thong thả
+糖|đường (ăn)
+搭|đáp (xe, tàu), chất lên
+盾|cái khiên, tấm chắn
+脈|mạch máu, mạch
+滝|thác nước
+軌|quỹ đạo, đường ray
+俵|bao, kiện (gạo, rơm)
+妨|cản trở, phương hại
+擦|cọ, chà xát
+鯨|cá voi
+荘|trang trại, biệt thự; trang nghiêm
+諾|ưng thuận, đồng ý
+雷|sấm sét
+漂|trôi nổi, phiêu dạt
+懐|nhớ nhung; túi áo; ôm ấp
+勘|trực giác; suy xét; tha thứ
+栽|trồng trọt
+拐|bắt cóc
+駄|vô dụng, tầm thường; ngựa thồ
+添|thêm vào, kèm theo
+冠|mũ miện, vương miện
+斜|nghiêng, xiên
+鏡|gương soi
+浪|sóng; lang thang, lãng phí
+亜|Á (châu Á), thứ cấp
+覧|xem, ngắm
+詐|lừa đảo, gian trá
+壇|bục, đàn (diễn đàn)
+勲|huân chương, công lao
+魔|ma quỷ
+酬|đáp lại, thù lao
+紫|màu tím
+紋|hoa văn, gia huy
+卸|bán buôn; hạ xuống
+奮|phấn khởi, hăng hái
+欄|cột, mục (báo); lan can
+逸|thoát khỏi, lạc mất; xuất chúng
+涯|bờ, giới hạn; cả đời
+拓|khai hoang, khai thác
+眼|con mắt, nhãn
+獄|nhà tù, ngục
+尚|còn, vẫn; tôn trọng
+彫|khắc, chạm trổ
+穏|ôn hòa, yên ổn
+顕|hiển hiện, rõ ràng
+巧|khéo léo, xảo
+矛|cây giáo; mâu thuẫn
+垣|hàng rào
+欺|lừa dối
+釣|câu cá; tiền thối lại
+粛|nghiêm túc, trang nghiêm
+愚|ngu ngốc
+遭|gặp phải (tai nạn)
+架|gác lên, bắc (cầu); giá đỡ
+鬼|quỷ, ma
+庶|thứ dân, dân thường
+稚|non nớt, ấu trĩ
+滋|bổ dưỡng
+幻|ảo ảnh, huyễn
+煮|nấu, luộc, ninh
+姫|công chúa
+誓|thề nguyện
+把|nắm, cầm; bó (đếm)
+践|thực hành, giẫm
+呈|trình, dâng
+疎|thưa thớt, xa lánh; lơ là
+仰|ngước nhìn, kính ngưỡng
+剛|cương cường, cứng rắn
+疾|bệnh tật; nhanh
+征|chinh phạt
+砕|đập vỡ, vỡ vụn
+謡|bài hát (dân ca, kịch Noh)
+嫁|cô dâu, gả chồng
+謙|khiêm tốn
+后|hoàng hậu
+嘆|thở dài, than thở
+菌|vi khuẩn, nấm
+鎌|cái liềm
+巣|tổ (chim, ong)
+頻|thường xuyên, lặp lại
+琴|đàn cầm (đàn koto)
+班|ban, nhóm
+棚|cái kệ, giá
+潔|trong sạch, thanh khiết
+酷|tàn khốc, khắc nghiệt
+宰|chủ trì, cai quản (tể tướng)
+廊|hành lang
+寂|tịch mịch, cô đơn
+伏|nằm sấp, cúi; ẩn nấp
+碁|cờ vây
+俗|thế tục, thông tục
+漠|mơ hồ; sa mạc
+邪|tà ác; cảm (cúm)
+晶|tinh thể, sáng
+墨|mực tàu
+鎮|trấn áp, làm dịu
+洞|hang động
+履|đi (giày); thực hiện; lý lịch
+劣|kém, thua kém
+那|cái gì; Na (phiên âm)
+殴|đánh đập
+娠|có thai
+奉|phụng sự, dâng
+憂|lo âu, u sầu
+朴|chất phác, mộc mạc
+亭|đình, quán; nhà hàng
+怪|quái lạ, kỳ quái; nghi ngờ
+酔|say
+惜|tiếc, quý trọng
+穫|thu hoạch
+佳|đẹp, tốt
+潤|ẩm ướt, nhuận; hưởng lợi
+悼|thương tiếc
+乏|thiếu thốn
+該|thuộc về (trường hợp) đó, tương ứng
+赴|đi đến, nhậm chức
+桑|cây dâu tằm
+髄|tủy, cốt tủy
+虎|con hổ
+盆|cái khay, chậu; lễ Obon
+穂|bông (lúa)
+壮|tráng kiện, hùng tráng
+堤|đê
+飢|đói
+傍|bên cạnh
+疫|dịch bệnh
+累|chồng chất, liên lụy
+痴|ngu si, si mê
+搬|vận chuyển, khuân vác
+癒|chữa lành
+寸|tấc (đơn vị), một chút
+郭|thành quách, khu phố
+尿|nước tiểu
+凶|hung, xấu, điềm dữ
+吐|nôn, nhổ; thổ lộ
+宴|yến tiệc
+賓|khách quý
+虜|tù binh
+陶|đồ gốm; hun đúc
+鐘|chuông (lớn)
+憾|ân hận, đáng tiếc
+磁|từ tính; sứ
+弥|càng thêm
+昆|côn trùng; anh, con cháu
+粗|thô, sơ sài
+訂|đính chính, sửa
+芽|mầm, chồi
+傘|cái ô
+騎|cưỡi ngựa, kỵ binh
+寧|an ninh, yên ổn; thà
+循|tuần hoàn, tuân theo
+忍|nhẫn nhịn, nhẫn giả (ninja)
+怠|lười biếng, lơ là
+如|như, giống như
+寮|ký túc xá
+鉛|chì
+珠|châu ngọc, hạt ngọc
+凝|ngưng tụ, đông lại; mải mê
+苗|cây giống, mạ
+獣|thú vật
+哀|bi ai, buồn thương
+跳|nhảy, bật
+匠|thợ thủ công, nghệ nhân
+垂|rủ xuống, treo
+蛇|con rắn
+澄|trong vắt, thanh khiết
+縫|may, khâu
+僧|nhà sư
+眺|ngắm nhìn
+呉|cho (đồ); nước Ngô
+凡|bình thường, tầm thường
+憩|nghỉ ngơi
+媛|người con gái đẹp (địa danh Ehime)
+溝|rãnh, mương; khoảng cách
+恭|cung kính
+刈|cắt (cỏ, tóc), gặt
+睡|ngủ
+錯|sai lầm, lẫn lộn
+伯|bác (chú bác); bá tước
+穀|ngũ cốc
+陵|lăng mộ; gò đồi
+霧|sương mù
+魂|linh hồn
+弊|tệ hại; (tiền tố khiêm nhường)
+妃|phi (vợ vua), công chúa
+舶|tàu lớn
+餓|đói khát
+窮|cùng cực, khốn cùng
+掌|lòng bàn tay; nắm quyền
+麗|đẹp, mỹ lệ
+臭|mùi, hôi thối
+悦|vui sướng
+刃|lưỡi dao
+縛|trói buộc
+暦|lịch (năm tháng)
+宜|thích đáng, tốt
+盲|mù
+粋|tinh túy, thuần; lịch lãm
+辱|sỉ nhục
+轄|quản hạt, quản lý
+猿|con khỉ
+弦|dây cung, dây đàn
+窒|nghẹt, tắc; nitơ
+炊|nấu (cơm)
+洪|lũ lụt, mênh mông
+摂|hấp thụ; nhiếp chính
+飽|no, chán ngấy
+冗|thừa, dư thừa
+桃|quả đào
+狩|săn bắn
+朱|màu đỏ son
+渦|xoáy nước
+紳|thân sĩ, quý ông
+枢|then chốt, trục
+碑|bia đá
+鍛|rèn luyện
+刀|đao, dao
+鼓|cái trống; cổ vũ
+裸|trần truồng, khỏa thân
+猶|còn, vẫn; do dự
+塊|cục, khối
+旋|xoay vòng
+弓|cây cung
+幣|tiền tệ
+膜|màng
+扇|cái quạt
+腸|ruột
+槽|thùng, bể
+慈|từ bi, thương yêu
+伐|chặt (cây); chinh phạt
+漬|ngâm, muối (dưa)
+糾|tra hỏi, làm rõ; xoắn
+墳|mộ, gò mả
+坪|tsubo (đơn vị diện tích ~3,3 m²)
+紺|màu xanh đậm
+娯|vui chơi, giải trí
+舌|cái lưỡi
+羅|lụa mỏng; la liệt; La Mã
+峡|eo, hẻm núi
+俸|bổng lộc, lương
+厘|ly (đơn vị rất nhỏ)
+峰|đỉnh núi
+醸|ủ, cất (rượu); gây ra
+弔|viếng, phúng điếu
+乙|ất; thứ hai
+汁|nước canh, súp
+尼|ni cô
+遍|khắp nơi, phổ biến; lần
+衡|cân bằng, đo lường
+薫|tỏa hương, thơm ngát
+猟|săn bắn
+羊|con cừu
+款|khoản, điều khoản; thành khẩn
+閲|duyệt, xem xét
+偵|trinh thám, dò xét
+喝|quát mắng, hét
+敢|dám, mạnh dạn
+胎|thai, bào thai
+酵|lên men
+憤|phẫn nộ, căm phẫn
+豚|con lợn
+遮|che chắn, ngăn chặn
+扉|cánh cửa; trang bìa
+硫|lưu huỳnh
+赦|ân xá, tha thứ
+窃|ăn trộm; lén lút
+泡|bọt, bong bóng
+又|lại, nữa
+慨|cảm khái, than thở
+紡|kéo sợi
+恨|oán hận
+肪|mỡ (chất béo)
+扶|giúp đỡ, nâng đỡ
+戯|đùa giỡn, vui chơi; kịch
+忌|kiêng kỵ, ghét; giỗ
+濁|đục; âm đục (tiếng Nhật)
+奔|chạy vội, bôn ba
+斗|cái đấu (đơn vị đo); sao Bắc Đẩu
+迅|nhanh chóng
+肖|giống, tương tự (chân dung)
+鉢|cái bát, chậu
+朽|mục nát
+殻|vỏ (cứng)
+享|hưởng thụ
+藩|phiên (lãnh địa thời Edo)
+沙|cát
+媒|môi giới, trung gian
+鶏|con gà
+禅|thiền
+嘱|ủy thác, nhờ
+胴|thân mình
+迭|thay phiên, luân phiên
+挿|cắm vào, chèn vào
+嵐|bão
+椎|xương sống; cây dẻ
+絹|lụa
+陪|bồi (đi cùng, hầu)
+剖|mổ xẻ, giải phẫu
+譜|bản nhạc; phổ hệ
+悠|xa xăm, thong dong
+淑|hiền thục, thục nữ
+帆|cánh buồm
+暁|bình minh; khi (điều gì xảy ra)
+傑|kiệt xuất, hào kiệt
+笛|ống sáo, còi
+奴|nô lệ; thằng, gã
+錠|ổ khóa; viên thuốc
+拳|nắm tay, quyền (võ)
+遷|dời đổi, biến thiên
+拙|vụng về, kém
+侍|thị vệ, samurai
+尺|thước (đơn vị), quy mô
+峠|đèo núi; đỉnh điểm
+篤|đốc hậu, thành thật; (bệnh) nặng
+渇|khát, khô cạn
+叔|chú, cô (em của bố mẹ)
+雌|giống cái
+堪|chịu đựng, kham
+叙|tự thuật; ban (huân chương)
+酢|giấm
+吟|ngâm (thơ), ngâm nga
+逓|lần lượt, chuyển (thư)
+甚|rất, quá; thậm tệ
+崇|sùng bái, tôn kính
+漆|sơn mài
+岬|mũi đất
+癖|thói quen, tật
+愉|vui sướng
+礁|đá ngầm, rạn san hô
+屯|đồn trú, doanh trại
+姻|hôn nhân
+擬|mô phỏng, phỏng theo
+塀|tường rào, hàng rào
+唇|môi
+睦|hòa thuận, thân mật
+閑|nhàn rỗi, yên tĩnh
+幽|u tối, sâu kín; ma
+曹|quan chức; bạn đồng sự
+詠|ngâm vịnh, sáng tác thơ
+卑|thấp hèn, đê tiện
+侮|khinh miệt
+鋳|đúc (kim loại)
+抹|xóa bỏ; bột (trà xanh)
+尉|úy (cấp bậc quân đội)
+隷|nô lệ, lệ thuộc
+禍|tai họa
+酪|sữa, chế phẩm từ sữa
+茎|thân cây (cỏ), cuống
+帥|nguyên soái, thống lĩnh
+逝|qua đời, đi mất
+汽|hơi nước
+匿|giấu giếm, nặc danh
+襟|cổ áo; lòng dạ
+蛍|đom đóm
+寡|góa; ít ỏi
+痢|bệnh lỵ, tiêu chảy
+庸|tầm thường, trung dung
+坑|hố, hầm mỏ
+藍|màu chàm
+賊|giặc, kẻ trộm
+搾|vắt, ép
+畔|bờ (sông, hồ), bờ ruộng
+唄|bài hát dân gian
+孔|lỗ; Khổng (Khổng Tử)
+呂|xương sống; âm luật
+拷|tra tấn, đánh đập
+嬢|cô gái, tiểu thư
+渓|khe suối, thung lũng
+翁|ông lão
+廉|rẻ; liêm khiết
+謹|kính cẩn
+瞳|con ngươi
+湧|tuôn ra, trào lên
+窯|lò nung
+褒|khen ngợi, biểu dương
+醜|xấu xí, xấu xa
+升|thăng (đơn vị đo ~1,8 lít)
+殉|tuẫn tiết, hy sinh vì
+煩|phiền muộn, phiền phức
+劾|đàn hặc, buộc tội
+堕|sa đọa
+租|thuế ruộng, tô; thuê
+桟|giá đỡ, cầu tàu, bậc thang
+婿|con rể
+慕|ngưỡng mộ, nhớ thương
+罷|bãi (bãi công), thôi
+矯|uốn nắn, sửa chữa
+某|người nọ, cái gì đó
+囚|tù nhân
+虹|cầu vồng
+泌|tiết ra
+漸|dần dần
+蚊|con muỗi
+厄|tai ách, vận hạn
+藻|rong, tảo
+嫡|đích (con vợ cả)
+嚇|đe dọa, dọa nạt
+凸|lồi
+韻|vần (thơ), âm vận
+霜|sương giá
+硝|diêm tiêu; thủy tinh
+勅|sắc lệnh (của vua)
+棺|quan tài
+儒|Nho giáo
+愁|sầu muộn
+楼|lầu, tháp
+眉|lông mày
+薪|củi
+褐|màu nâu
+賜|ban tặng (của bề trên)
+繕|sửa sang, tu sửa
+栓|nút chặn, chốt
+凹|lõm
+艶|bóng loáng; diễm lệ
+錬|luyện (kim loại), rèn luyện
+衷|nội tâm, lòng thành
+逐|đuổi theo; lần lượt
+斥|bài xích, gạt bỏ
+詔|chiếu chỉ
+憧|khát khao, ngưỡng mộ
+宵|chập tối, đêm
+妄|vọng tưởng, càn bậy
+酌|rót (rượu); cân nhắc
+蚕|con tằm
+頒|phân phát
+肢|tứ chi, chân tay
+謄|sao chép (văn bản)
+嗣|nối dõi, kế tự
+畝|luống đất; đơn vị diện tích (~1 a)
+抄|trích lục, sao chép
+爽|sảng khoái
+惰|lười nhác
+蛮|man rợ, dã man
+旺|thịnh vượng
+壱|một (dùng trong giấy tờ)
+瑠|ngọc lưu ly
+侯|hầu tước, chư hầu
+弧|đường cong, cung
+附|kèm theo, phụ thêm
+但|nhưng, tuy nhiên
+芋|khoai
+婆|bà lão
+倣|bắt chước, noi theo
+倹|tiết kiệm, cần kiệm
+繭|kén tằm
+伎|kỹ năng, kỹ nghệ (kịch Kabuki)
+瞭|rõ ràng
+且|và, hơn nữa
+旦|bình minh, buổi sáng
+璃|ngọc lưu ly, thủy tinh
+汰|đào thải, chọn lọc
+謁|yết kiến
+箇|cái, mục (đếm)
+斤|cân (đơn vị); cái rìu
+虞|e sợ, lo ngại
+墾|khai khẩn (đất)
+采|lấy, chọn; xúc xắc
+爵|tước vị
+遵|tuân theo
+塑|tạc tượng, nặn
+朕|trẫm (vua tự xưng)
+痘|bệnh đậu mùa
+弐|hai (dùng trong giấy tờ)
+賦|ban phát; phú (thể thơ); thuế
+丙|bính; thứ ba
+耗|hao mòn, tiêu hao
+冶|luyện kim
+濫|lạm dụng, tràn
+吏|quan lại

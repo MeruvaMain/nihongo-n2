@@ -1,0 +1,21 @@
+id: g-n1-077
+pattern: 〜ずくめ
+level: N1
+connection:
+  - N + ずくめ
+meaningVi: Toàn là…, chỉ toàn…
+nuance: 'Bao trùm bởi một thứ; hay dùng: いいことずくめ, 黒ずくめ, ごちそうずくめ. Khác だらけ (thường tiêu cực).'
+confusedWith:
+  - g-n3-094
+  - g-n2-061
+  - g-n1-078
+examples:
+  - ja: 今年はいいことずくめの一年だった。
+    vi: Năm nay là một năm toàn chuyện tốt.
+  - ja: 彼はいつも黒ずくめの服を着ている。
+    vi: Anh ấy lúc nào cũng mặc toàn đồ đen.
+  - ja: 結婚式はごちそうずくめだった。
+    vi: Tiệc cưới toàn món ngon.
+week: 43
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n1-066
+pattern: 〜ばそれまでだ
+level: N1
+connection:
+  - Vば + それまでだ
+meaningVi: Nếu… thì hết (mọi thứ trở nên vô nghĩa)
+nuance: Một khi xảy ra điều đó thì mọi nỗ lực/giá trị đều mất.
+confusedWith:
+  - g-n2-085
+examples:
+  - ja: いくらお金があっても、死んでしまえばそれまでだ。
+    vi: Có bao nhiêu tiền đi nữa, chết là hết.
+  - ja: どんなに準備しても、雨が降ればそれまでだ。
+    vi: Chuẩn bị kỹ đến đâu, trời mưa là coi như xong.
+  - ja: いい機械も、使い方を知らなければそれまでだ。
+    vi: Máy tốt mấy mà không biết dùng thì cũng vô ích.
+week: 42
+source: curated
+reviewed: false

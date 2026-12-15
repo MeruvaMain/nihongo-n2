@@ -1,0 +1,19 @@
+id: g-n1-084
+pattern: 〜といわず〜といわず
+level: N1
+connection:
+  - N + といわず + N + といわず
+meaningVi: Không kể… hay…, khắp cả
+nuance: Nhấn mạnh "toàn bộ, không phân biệt"; thường dùng cho chỗ/thời gian.
+confusedWith:
+  - g-n1-083
+examples:
+  - ja: 子どもは顔といわず手といわず、泥だらけになって遊んでいた。
+    vi: Đứa bé chơi đến mức mặt mũi tay chân chỗ nào cũng lấm bùn.
+  - ja: 彼は昼といわず夜といわず、研究に打ち込んでいる。
+    vi: Anh ấy miệt mài nghiên cứu, chẳng kể ngày hay đêm.
+  - ja: 部屋といわず廊下といわず、家中に荷物が置かれていた。
+    vi: Khắp nhà, nào phòng nào hành lang, chỗ nào cũng để đồ đạc.
+week: 43
+source: curated
+reviewed: false

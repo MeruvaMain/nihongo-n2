@@ -1,0 +1,21 @@
+id: g-n1-017
+pattern: 〜にとどまらず
+level: N1
+connection:
+  - N／普通形 + にとどまらず
+meaningVi: Không chỉ dừng lại ở…, mà còn lan rộng
+nuance: Phạm vi vượt ra ngoài giới hạn ban đầu. Văn viết, tin tức.
+confusedWith:
+  - g-n2-018
+  - g-n2-019
+  - g-n1-018
+examples:
+  - ja: その影響は国内にとどまらず、世界中に広がった。
+    vi: Ảnh hưởng đó không chỉ trong nước mà lan ra toàn thế giới.
+  - ja: 彼の活動は音楽にとどまらず、映画や文学にも及ぶ。
+    vi: Hoạt động của anh ấy không dừng ở âm nhạc mà còn ở điện ảnh, văn học.
+  - ja: 被害は一つの町にとどまらず、県全体に及んだ。
+    vi: Thiệt hại không chỉ ở một thị trấn mà lan ra toàn tỉnh.
+week: 39
+source: curated
+reviewed: false

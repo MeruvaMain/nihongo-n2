@@ -1,0 +1,20 @@
+id: g-n1-004
+pattern: 〜そばから
+level: N1
+connection:
+  - Vる／Vた + そばから
+meaningVi: Vừa… xong thì lại (lặp lại, phiền)
+nuance: 'Diễn tả việc lặp đi lặp lại: vừa làm xong thì kết quả bị xóa bỏ ngay. Thường mang sắc thái bất mãn.'
+confusedWith:
+  - g-n1-001
+  - g-n2-053
+examples:
+  - ja: 片付けるそばから、子どもが部屋を散らかす。
+    vi: Vừa dọn xong là bọn trẻ lại bày bừa ra.
+  - ja: 単語を覚えたそばから忘れてしまう。
+    vi: Vừa thuộc từ xong là lại quên mất.
+  - ja: 雪かきをするそばから、また雪が積もる。
+    vi: Vừa xúc tuyết xong là tuyết lại phủ đầy.
+week: 38
+source: curated
+reviewed: false

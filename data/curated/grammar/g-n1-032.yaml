@@ -1,0 +1,20 @@
+id: g-n1-032
+pattern: 〜に足る／〜に足りない
+level: N1
+connection:
+  - Vる／N + に足る
+  - Vる + に足りない／に足らない
+meaningVi: Đáng để…; không đáng để…
+nuance: 'Đánh giá giá trị: 信頼に足る人物 (người đáng tin). 取るに足りない (không đáng kể).'
+confusedWith:
+  - g-n1-031
+examples:
+  - ja: 彼は信頼するに足る人物だ。
+    vi: Anh ấy là người đáng để tin cậy.
+  - ja: そんなことは取るに足りない問題だ。
+    vi: Chuyện đó là vấn đề không đáng bận tâm.
+  - ja: 満足に足る結果は得られなかった。
+    vi: Không đạt được kết quả đủ để hài lòng.
+week: 40
+source: curated
+reviewed: false

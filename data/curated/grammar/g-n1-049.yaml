@@ -1,0 +1,20 @@
+id: g-n1-049
+pattern: 〜んがため（に）
+level: N1
+connection:
+  - Vない（する→せ） + んがため（に）
+meaningVi: Để mà… (mục đích mạnh mẽ)
+nuance: Văn viết cổ, nhấn mạnh quyết tâm đạt mục đích. Không dùng cho mục đích thường ngày.
+confusedWith:
+  - g-n1-050
+  - g-n3-009
+examples:
+  - ja: 彼は夢を実現せんがため、毎日努力している。
+    vi: Để thực hiện ước mơ, anh ấy nỗ lực mỗi ngày.
+  - ja: 勝たんがために、厳しい練習に耐えた。
+    vi: Để chiến thắng, họ đã chịu đựng luyện tập khắc nghiệt.
+  - ja: 家族を守らんがため、彼は必死に働いた。
+    vi: Để bảo vệ gia đình, anh ấy làm việc quần quật.
+week: 41
+source: curated
+reviewed: false

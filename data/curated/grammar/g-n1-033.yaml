@@ -1,0 +1,19 @@
+id: g-n1-033
+pattern: 〜にかたくない
+level: N1
+connection:
+  - N／Vる + にかたくない
+meaningVi: Không khó để (hình dung, đoán)…
+nuance: Đi với 想像・察する・理解. Văn viết, thể hiện sự cảm thông.
+confusedWith:
+  - g-n1-030
+examples:
+  - ja: 家族を失った彼の悲しみは想像にかたくない。
+    vi: Không khó để hình dung nỗi đau của anh ấy khi mất gia đình.
+  - ja: 彼女がどれほど苦労したか、察するにかたくない。
+    vi: Không khó để đoán cô ấy đã vất vả thế nào.
+  - ja: 親の気持ちは理解にかたくない。
+    vi: Tâm trạng của bố mẹ không khó để hiểu.
+week: 40
+source: curated
+reviewed: false

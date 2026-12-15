@@ -1,0 +1,21 @@
+id: g-n1-097
+pattern: 〜と相まって
+level: N1
+connection:
+  - N + と相まって
+  - N + も相まって
+meaningVi: Kết hợp với… (cùng tạo nên hiệu quả)
+nuance: Hai yếu tố cùng tác động, tạo kết quả lớn hơn.
+confusedWith:
+  - g-n2-035
+  - g-n1-096
+examples:
+  - ja: 彼の才能は努力と相まって、大きな成功につながった。
+    vi: Tài năng của anh ấy kết hợp với nỗ lực đã dẫn đến thành công lớn.
+  - ja: 好天も相まって、会場は大勢の人でにぎわった。
+    vi: Cộng thêm thời tiết đẹp, hội trường đông nghịt người.
+  - ja: 景色の美しさと料理のおいしさが相まって、最高の旅になった。
+    vi: Cảnh đẹp cùng món ăn ngon đã làm nên chuyến đi tuyệt vời nhất.
+week: 44
+source: curated
+reviewed: false

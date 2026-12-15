@@ -1,0 +1,20 @@
+id: g-n1-059
+pattern: 〜と思いきや
+level: N1
+connection:
+  - 普通形 + と思いきや
+meaningVi: Cứ tưởng… ai ngờ…
+nuance: Kết quả trái với dự đoán; văn viết, sắc thái bất ngờ.
+confusedWith:
+  - g-n2-053
+  - g-n1-038
+examples:
+  - ja: 簡単な試験だと思いきや、とても難しかった。
+    vi: Cứ tưởng bài thi dễ, ai ngờ rất khó.
+  - ja: もう帰ったと思いきや、彼はまだ会社にいた。
+    vi: Cứ tưởng anh ấy về rồi, ai ngờ vẫn còn ở công ty.
+  - ja: 晴れると思いきや、午後から雨が降り出した。
+    vi: Tưởng trời nắng, ai ngờ chiều lại mưa.
+week: 41
+source: curated
+reviewed: false

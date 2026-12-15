@@ -1,0 +1,20 @@
+id: g-n1-083
+pattern: 〜といい〜といい
+level: N1
+connection:
+  - N + といい + N + といい
+meaningVi: Cả… lẫn… (đều đáng nói)
+nuance: Nêu hai ví dụ tiêu biểu để đánh giá chung (khen hoặc chê).
+confusedWith:
+  - g-n2-095
+  - g-n1-084
+examples:
+  - ja: この服は色といいデザインといい、申し分ない。
+    vi: Bộ đồ này cả màu sắc lẫn thiết kế đều không chê vào đâu được.
+  - ja: 味といい値段といい、この店は最高だ。
+    vi: Cả hương vị lẫn giá cả, quán này là tuyệt nhất.
+  - ja: 兄といい弟といい、あの家の息子はみな背が高い。
+    vi: Cả anh lẫn em, con trai nhà ấy đều cao.
+week: 43
+source: curated
+reviewed: false

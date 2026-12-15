@@ -1,0 +1,21 @@
+id: g-n1-087
+pattern: 〜に即して／〜に即した
+level: N1
+connection:
+  - N + に即して／に即した + N
+meaningVi: Phù hợp với, bám sát (thực tế, quy định)
+nuance: Hành động theo đúng thực tế/sự thật/quy tắc. Văn viết.
+confusedWith:
+  - g-n2-009
+  - g-n1-086
+  - g-n1-088
+examples:
+  - ja: 実態に即して、規則を見直す必要がある。
+    vi: Cần xem xét lại quy định cho phù hợp với thực tế.
+  - ja: 事実に即した報告をしてください。
+    vi: Hãy báo cáo đúng theo sự thật.
+  - ja: 法律に即して処理します。
+    vi: Chúng tôi sẽ xử lý theo đúng pháp luật.
+week: 43
+source: curated
+reviewed: false

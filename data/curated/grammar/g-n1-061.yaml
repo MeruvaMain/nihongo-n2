@@ -1,0 +1,19 @@
+id: g-n1-061
+pattern: 〜には及ばない
+level: N1
+connection:
+  - Vる／N + には及ばない
+meaningVi: Không cần phải…; không bằng…
+nuance: '(1) Không cần thiết: 心配には及ばない. (2) Không sánh bằng: 彼には及ばない.'
+confusedWith:
+  - g-n2-084
+examples:
+  - ja: 軽いけがなので、心配するには及びません。
+    vi: Chỉ là vết thương nhẹ, không cần phải lo.
+  - ja: わざわざ来ていただくには及びません。
+    vi: Anh không cần phải cất công đến đâu.
+  - ja: 料理の腕では、母には到底及ばない。
+    vi: Về tài nấu ăn thì tôi hoàn toàn không bằng mẹ.
+week: 42
+source: curated
+reviewed: false

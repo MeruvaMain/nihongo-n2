@@ -1,0 +1,21 @@
+id: g-n1-009
+pattern: 〜に至って（は）／〜に至っても
+level: N1
+connection:
+  - N／Vる + に至って（は）
+  - N／Vる + に至っても
+meaningVi: Đến mức…; mãi đến khi… mới; ngay cả khi đã đến…
+nuance: 'に至って: đến khi tình hình tới mức đó mới… に至っては: nêu ví dụ cực đoan. に至っても: dù đến mức đó vẫn không…'
+confusedWith:
+  - g-n2-106
+  - g-n1-033
+examples:
+  - ja: 事故が起きるに至って、ようやく市は対策を始めた。
+    vi: Đến khi xảy ra tai nạn, thành phố mới bắt đầu có biện pháp.
+  - ja: 家族全員が反対した。弟に至っては、口もきいてくれない。
+    vi: Cả nhà đều phản đối. Em trai thì đến mức không thèm nói chuyện với tôi.
+  - ja: 倒産寸前に至っても、社長は問題を認めなかった。
+    vi: Ngay cả khi công ty sắp phá sản, giám đốc vẫn không thừa nhận vấn đề.
+week: 38
+source: curated
+reviewed: false

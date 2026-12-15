@@ -1,0 +1,19 @@
+id: g-n1-029
+pattern: 〜にかかわる
+level: N1
+connection:
+  - N + にかかわる
+meaningVi: Liên quan, ảnh hưởng đến (điều hệ trọng)
+nuance: 'Đi với danh từ quan trọng: 命・名誉・将来・信用. Nhấn mạnh ảnh hưởng nghiêm trọng.'
+confusedWith:
+  - g-n3-032
+examples:
+  - ja: これは命にかかわる問題だ。
+    vi: Đây là vấn đề liên quan đến tính mạng.
+  - ja: そんなことをしたら、会社の信用にかかわる。
+    vi: Làm như thế sẽ ảnh hưởng đến uy tín công ty.
+  - ja: 将来にかかわる大事な決断をした。
+    vi: Tôi đã đưa ra một quyết định quan trọng ảnh hưởng đến tương lai.
+week: 39
+source: curated
+reviewed: false

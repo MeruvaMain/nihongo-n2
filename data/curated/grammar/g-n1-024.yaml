@@ -1,0 +1,20 @@
+id: g-n1-024
+pattern: 〜いかんで（は）／〜いかんによっては
+level: N1
+connection:
+  - N（の） + いかんで（は）／いかんによって（は）
+meaningVi: Tùy thuộc vào…; tùy… mà có thể
+nuance: 'Văn trang trọng của 〜次第で. いかんによっては: tùy trường hợp có thể xảy ra điều đặc biệt.'
+confusedWith:
+  - g-n2-051
+  - g-n1-025
+examples:
+  - ja: 結果いかんで、今後の方針を決める。
+    vi: Tùy kết quả mà sẽ quyết định phương châm sau này.
+  - ja: 対応のいかんによっては、大きな問題になりかねない。
+    vi: Tùy cách xử lý mà có thể thành vấn đề lớn.
+  - ja: 成績いかんでは、奨学金がもらえないこともある。
+    vi: Tùy thành tích mà cũng có khi không nhận được học bổng.
+week: 39
+source: curated
+reviewed: false

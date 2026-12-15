@@ -1,0 +1,19 @@
+id: g-n1-042
+pattern: 〜ならまだしも
+level: N1
+connection:
+  - N／普通形 + ならまだしも
+meaningVi: Nếu… thì còn chấp nhận được, chứ…
+nuance: So sánh với trường hợp nhẹ hơn để phê phán trường hợp hiện tại.
+confusedWith:
+  - g-n1-020
+examples:
+  - ja: 一度ならまだしも、何度も同じミスをするのは困る。
+    vi: Một lần thì còn được, chứ mắc cùng một lỗi nhiều lần thì phiền lắm.
+  - ja: 遅れるならまだしも、連絡もしないのはよくない。
+    vi: Đến muộn thì còn chấp nhận, chứ không liên lạc gì thì không được.
+  - ja: 子どもならまだしも、大人がそんなことを言うなんて。
+    vi: Trẻ con thì còn được, chứ người lớn mà nói vậy thì thật là.
+week: 40
+source: curated
+reviewed: false

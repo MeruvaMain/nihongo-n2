@@ -1,0 +1,20 @@
+id: g-n1-075
+pattern: 〜とばかりに
+level: N1
+connection:
+  - 普通形／命令形 + とばかりに
+meaningVi: Như thể muốn nói rằng…
+nuance: Thái độ, hành động cho thấy rõ ý nghĩ dù không nói ra. Dùng cho người khác.
+confusedWith:
+  - g-n1-100
+  - g-n2-117
+examples:
+  - ja: 彼は「もう帰れ」とばかりに、ドアを開けた。
+    vi: Anh ta mở cửa như muốn nói "về đi".
+  - ja: 店員はうるさいとばかりに、私たちをにらんだ。
+    vi: Nhân viên lườm chúng tôi như thể nói "ồn quá".
+  - ja: チャンスとばかりに、彼は意見を述べ始めた。
+    vi: Như thể đây là cơ hội, anh ấy bắt đầu nêu ý kiến.
+week: 42
+source: curated
+reviewed: false

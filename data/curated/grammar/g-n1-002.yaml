@@ -1,0 +1,20 @@
+id: g-n1-002
+pattern: 〜が早いか
+level: N1
+connection:
+  - Vる／Vた + が早いか
+meaningVi: Vừa… là đã (ngay tức thì)
+nuance: Nhấn mạnh hành động sau diễn ra gần như cùng lúc, thường mang sắc thái bất ngờ. Không dùng cho ý chí của người nói ở vế sau.
+confusedWith:
+  - g-n1-001
+  - g-n1-003
+examples:
+  - ja: 子どもは帰ってくるが早いか、ゲームを始めた。
+    vi: Đứa trẻ vừa về đến nhà là đã bật game.
+  - ja: 信号が青に変わるが早いか、車が一斉に走り出した。
+    vi: Đèn vừa chuyển xanh là xe cộ đồng loạt lao đi.
+  - ja: 彼は料理が出されるが早いか、食べ始めた。
+    vi: Món ăn vừa dọn ra là anh ta đã ăn ngay.
+week: 38
+source: curated
+reviewed: false

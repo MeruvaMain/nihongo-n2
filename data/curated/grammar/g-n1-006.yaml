@@ -1,0 +1,20 @@
+id: g-n1-006
+pattern: 〜を皮切りに（して）
+level: N1
+connection:
+  - N + を皮切りに（して）／を皮切りとして
+meaningVi: Bắt đầu từ…, mở màn bằng…
+nuance: Lấy một sự việc làm điểm khởi đầu, rồi lan rộng/phát triển liên tiếp. Thường dùng cho tour, sự kiện, sự nghiệp.
+confusedWith:
+  - g-n2-032
+  - g-n1-007
+examples:
+  - ja: 東京公演を皮切りに、全国ツアーが始まる。
+    vi: Mở màn bằng buổi diễn ở Tokyo, chuyến lưu diễn toàn quốc sẽ bắt đầu.
+  - ja: 彼の発言を皮切りにして、次々と反対意見が出た。
+    vi: Mở đầu bằng phát biểu của anh ấy, ý kiến phản đối liên tiếp được đưa ra.
+  - ja: この店は駅前店を皮切りに、各地に店舗を広げた。
+    vi: Cửa hàng này bắt đầu từ chi nhánh trước ga rồi mở rộng ra khắp nơi.
+week: 38
+source: curated
+reviewed: false

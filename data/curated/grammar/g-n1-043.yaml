@@ -1,0 +1,19 @@
+id: g-n1-043
+pattern: 〜とあれば
+level: N1
+connection:
+  - N／普通形 + とあれば
+meaningVi: Nếu là (vì)… thì (sẵn sàng làm)
+nuance: Nếu điều kiện đặc biệt đó thì sẵn lòng làm điều bình thường không làm.
+confusedWith:
+  - g-n1-011
+examples:
+  - ja: 子どものためとあれば、どんな苦労もいとわない。
+    vi: Nếu là vì con thì vất vả mấy cũng không ngại.
+  - ja: 社長の命令とあれば、従うしかない。
+    vi: Nếu là lệnh của giám đốc thì chỉ còn cách tuân theo.
+  - ja: 必要とあれば、すぐに伺います。
+    vi: Nếu cần thiết, tôi sẽ đến ngay.
+week: 40
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-023
+pattern: 〜あっての
+level: N1
+connection:
+  - N1 + あっての + N2
+meaningVi: Có N1 thì mới có N2
+nuance: N1 là điều kiện không thể thiếu để N2 tồn tại; thể hiện lòng biết ơn, nhấn mạnh tầm quan trọng.
+confusedWith:
+  - g-n2-103
+  - g-n1-053
+examples:
+  - ja: お客様あっての商売です。
+    vi: Có khách hàng thì mới có việc buôn bán.
+  - ja: 健康あっての人生だから、無理をしないでください。
+    vi: Có sức khỏe mới có cuộc sống, nên đừng làm quá sức.
+  - ja: 今の私があるのは、皆さんの支[ささ]えあってのことです。
+    vi: Tôi có ngày hôm nay là nhờ sự ủng hộ của mọi người.
+week: 39
+source: curated
+reviewed: false

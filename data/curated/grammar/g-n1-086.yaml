@@ -1,0 +1,20 @@
+id: g-n1-086
+pattern: 〜を踏まえて
+level: N1
+connection:
+  - N + を踏まえて／を踏まえた + N
+meaningVi: Dựa trên, căn cứ vào (sau khi xem xét)…
+nuance: Tiếp thu một sự thật/kết quả làm tiền đề rồi hành động. Văn viết, kinh doanh.
+confusedWith:
+  - g-n2-010
+  - g-n1-087
+examples:
+  - ja: 調査結果を踏まえて、新しい計画を立てた。
+    vi: Dựa trên kết quả khảo sát, chúng tôi lập kế hoạch mới.
+  - ja: 前回の反省を踏まえ、準備を早めに始めた。
+    vi: Rút kinh nghiệm lần trước, chúng tôi bắt đầu chuẩn bị sớm.
+  - ja: 現状を踏まえた提案をお願いします。
+    vi: Xin hãy đưa ra đề xuất dựa trên tình hình hiện tại.
+week: 43
+source: curated
+reviewed: false

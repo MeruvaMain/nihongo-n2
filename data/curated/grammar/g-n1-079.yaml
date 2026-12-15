@@ -1,0 +1,20 @@
+id: g-n1-079
+pattern: 〜じみる
+level: N1
+connection:
+  - N + じみる／じみた
+meaningVi: Có vẻ…, giống như… (tiêu cực)
+nuance: 'Mang tính chất không mong muốn: 子どもじみた, 年寄りじみた, 所帯じみた, 汗じみる.'
+confusedWith:
+  - g-n1-078
+  - g-n3-035
+examples:
+  - ja: そんな子どもじみたことはやめなさい。
+    vi: Đừng làm những chuyện trẻ con như thế.
+  - ja: まだ若いのに、年寄りじみたことを言う。
+    vi: Còn trẻ mà nói giọng như ông già.
+  - ja: 彼の話は説教じみていて、聞きたくない。
+    vi: Câu chuyện của anh ta như đang giảng đạo, chẳng muốn nghe.
+week: 43
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-039
+pattern: 〜ときたら
+level: N1
+connection:
+  - N + ときたら
+meaningVi: Nói đến… thì (chê, bất mãn)
+nuance: Nêu đề tài để phàn nàn, chê bai; dùng trong hội thoại. Không dùng để khen.
+confusedWith:
+  - g-n3-065
+  - g-n1-038
+examples:
+  - ja: うちの息子ときたら、毎日ゲームばかりしている。
+    vi: Nói đến thằng con nhà tôi thì suốt ngày chỉ chơi game.
+  - ja: この店のサービスときたら、ひどいものだ。
+    vi: Nói đến phục vụ của quán này thì thật tệ hại.
+  - ja: 最近の天気ときたら、暑かったり寒かったりだ。
+    vi: Thời tiết dạo này thì lúc nóng lúc lạnh.
+week: 40
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-015
+pattern: 〜かたわら
+level: N1
+connection:
+  - Vる／Nの + かたわら
+meaningVi: Bên cạnh (công việc chính), còn làm…
+nuance: Song song với hoạt động chính kéo dài (nghề nghiệp), còn làm việc khác. Khác ながら (đồng thời trong khoảnh khắc).
+confusedWith:
+  - g-n1-013
+  - g-n1-014
+examples:
+  - ja: 彼は会社に勤めるかたわら、小説を書いている。
+    vi: Anh ấy vừa đi làm công ty vừa viết tiểu thuyết.
+  - ja: 母は家事のかたわら、ボランティア活動をしている。
+    vi: Mẹ tôi bên cạnh việc nhà còn tham gia hoạt động tình nguyện.
+  - ja: 彼女は大学で教えるかたわら、翻訳の仕事もしている。
+    vi: Cô ấy vừa dạy đại học vừa làm công việc dịch thuật.
+week: 38
+source: curated
+reviewed: false

@@ -1,0 +1,21 @@
+id: g-n1-090
+pattern: 〜てまで／〜までして
+level: N1
+connection:
+  - Vて + まで
+  - N + までして
+meaningVi: Đến mức phải… (cũng làm)
+nuance: Làm đến mức cực đoan để đạt mục đích; thường kèm phê phán hoặc ngạc nhiên.
+confusedWith:
+  - g-n1-044
+  - g-n2-037
+examples:
+  - ja: 借金してまで、高い車を買う必要はない。
+    vi: Không cần thiết phải vay nợ để mua xe đắt.
+  - ja: 彼は徹夜までして、レポートを書き上げた。
+    vi: Anh ấy thức trắng cả đêm để viết xong báo cáo.
+  - ja: 人を傷つけてまで勝ちたいとは思わない。
+    vi: Tôi không muốn thắng đến mức phải làm tổn thương người khác.
+week: 44
+source: curated
+reviewed: false

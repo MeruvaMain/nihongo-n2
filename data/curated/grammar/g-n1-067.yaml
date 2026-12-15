@@ -1,0 +1,19 @@
+id: g-n1-067
+pattern: 〜でなくてなんだろう
+level: N1
+connection:
+  - N + でなくてなんだろう（か）
+meaningVi: Nếu đó không phải là… thì là gì
+nuance: Văn viết, cảm thán mạnh để khẳng định.
+confusedWith:
+  - g-n2-083
+examples:
+  - ja: 二人の出会いは、運命でなくてなんだろう。
+    vi: Cuộc gặp gỡ của hai người, nếu không phải định mệnh thì là gì.
+  - ja: 子のために命をかける、これが愛でなくてなんだろうか。
+    vi: Liều mạng vì con, đó không phải tình yêu thì là gì.
+  - ja: これが奇跡でなくてなんだろう。
+    vi: Điều này không phải phép màu thì là gì.
+week: 42
+source: curated
+reviewed: false

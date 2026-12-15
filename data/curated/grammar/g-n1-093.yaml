@@ -1,0 +1,20 @@
+id: g-n1-093
+pattern: 〜をもってすれば／〜をもってしても
+level: N1
+connection:
+  - N + をもってすれば
+  - N + をもってしても
+meaningVi: Nếu dùng (năng lực)… thì; ngay cả dùng… cũng không
+nuance: 'をもってすれば: nếu có năng lực đó thì làm được. をもってしても: ngay cả với năng lực đó cũng không làm được.'
+confusedWith:
+  - g-n1-007
+examples:
+  - ja: 彼の技術をもってすれば、この問題は解決できるだろう。
+    vi: Với kỹ thuật của anh ấy thì vấn đề này có thể giải quyết.
+  - ja: 最新の科学をもってしても、地震は予知できない。
+    vi: Ngay cả với khoa học hiện đại nhất cũng không dự báo được động đất.
+  - ja: 彼女の語学力をもってすれば、通訳も十分務まる。
+    vi: Với năng lực ngoại ngữ của cô ấy thì làm phiên dịch cũng dư sức.
+week: 44
+source: curated
+reviewed: false

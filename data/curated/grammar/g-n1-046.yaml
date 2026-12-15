@@ -1,0 +1,20 @@
+id: g-n1-046
+pattern: 〜ゆえ（に）
+level: N1
+connection:
+  - N（の）／普通形 + ゆえ（に）
+  - N + ゆえの + N
+meaningVi: Vì, do… (văn viết)
+nuance: Văn viết, cổ điển của から/ので. 若さゆえの失敗 (thất bại do tuổi trẻ).
+confusedWith:
+  - g-n1-047
+examples:
+  - ja: 彼は若さゆえに、無理をしてしまった。
+    vi: Vì còn trẻ nên anh ấy đã làm quá sức.
+  - ja: 貧しさゆえ、学校に行けない子どもがいる。
+    vi: Có những đứa trẻ không thể đến trường vì nghèo.
+  - ja: これは経験不足ゆえの失敗だ。
+    vi: Đây là thất bại do thiếu kinh nghiệm.
+week: 41
+source: curated
+reviewed: false

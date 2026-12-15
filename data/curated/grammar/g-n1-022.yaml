@@ -1,0 +1,21 @@
+id: g-n1-022
+pattern: 〜たる（もの）
+level: N1
+connection:
+  - N + たる（もの）
+  - N + たる + N
+meaningVi: Đã là… thì (phải)…
+nuance: 'Văn trang trọng: nêu tư cách, vị trí và đòi hỏi tương xứng. Hay đi với べきだ・なければならない.'
+confusedWith:
+  - g-n1-040
+  - g-n1-041
+examples:
+  - ja: 教師たるもの、生徒の手本でなければならない。
+    vi: Đã là giáo viên thì phải là tấm gương cho học sinh.
+  - ja: 国のリーダーたる者は、国民の声に耳を傾けるべきだ。
+    vi: Người lãnh đạo đất nước phải lắng nghe tiếng nói của người dân.
+  - ja: 医者たるもの、患者の命を第一に考えるべきだ。
+    vi: Đã là bác sĩ thì phải đặt tính mạng bệnh nhân lên hàng đầu.
+week: 39
+source: curated
+reviewed: false

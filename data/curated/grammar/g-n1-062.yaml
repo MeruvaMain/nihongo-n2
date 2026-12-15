@@ -1,0 +1,20 @@
+id: g-n1-062
+pattern: 〜を余儀なくされる／〜を余儀なくさせる
+level: N1
+connection:
+  - N + を余儀なくされる
+  - N + を余儀なくさせる
+meaningVi: Buộc phải… (do hoàn cảnh)
+nuance: Văn viết; hoàn cảnh bất khả kháng buộc phải làm điều không mong muốn.
+confusedWith:
+  - g-n2-041
+examples:
+  - ja: 大雨のため、試合は中止を余儀なくされた。
+    vi: Do mưa lớn, trận đấu buộc phải hủy.
+  - ja: けがで彼は引退を余儀なくされた。
+    vi: Vì chấn thương, anh ấy buộc phải giải nghệ.
+  - ja: 不況が多くの会社に倒産を余儀なくさせた。
+    vi: Suy thoái đã buộc nhiều công ty phá sản.
+week: 42
+source: curated
+reviewed: false

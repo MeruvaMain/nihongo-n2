@@ -1,0 +1,19 @@
+id: g-n1-070
+pattern: 〜といったらない
+level: N1
+connection:
+  - N／イ形 + といったらない／といったらありはしない
+meaningVi: … không thể tả, vô cùng…
+nuance: Nhấn mạnh cảm xúc ở mức không lời nào tả được (tích cực hoặc tiêu cực).
+confusedWith:
+  - g-n2-062
+examples:
+  - ja: 一人で夜道を歩いた時の怖さといったらなかった。
+    vi: Nỗi sợ khi đi một mình trên đường đêm thật không tả nổi.
+  - ja: 合格を知った時のうれしさといったらない。
+    vi: Niềm vui khi biết mình đỗ thật không lời nào tả xiết.
+  - ja: 彼の部屋の汚さといったらありはしない。
+    vi: Căn phòng của anh ta bẩn không thể tả.
+week: 42
+source: curated
+reviewed: false

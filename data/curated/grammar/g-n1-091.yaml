@@ -1,0 +1,20 @@
+id: g-n1-091
+pattern: 〜ともすると／〜ともすれば
+level: N1
+connection:
+  - ともすると／ともすれば + 文
+meaningVi: Hễ một chút là dễ…, có khuynh hướng dễ…
+nuance: 'Phó từ: dễ rơi vào tình trạng không mong muốn. Văn viết. (Hình thức giống ともなく nhưng nghĩa khác.)'
+confusedWith:
+  - g-n1-068
+  - g-n1-012
+examples:
+  - ja: 忙しいと、ともすると食事を抜いてしまう。
+    vi: Hễ bận là dễ bỏ bữa.
+  - ja: 一人暮らしだと、ともすれば生活が不規則になりがちだ。
+    vi: Sống một mình thì dễ sinh hoạt thất thường.
+  - ja: ともすると、私たちは便利さばかりを求めてしまう。
+    vi: Chúng ta thường dễ chỉ chạy theo sự tiện lợi.
+week: 44
+source: curated
+reviewed: false

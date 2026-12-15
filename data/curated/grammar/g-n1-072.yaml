@@ -1,0 +1,19 @@
+id: g-n1-072
+pattern: 〜てしかるべきだ
+level: N1
+connection:
+  - Vて + しかるべきだ
+meaningVi: Lẽ ra nên…, đương nhiên phải…
+nuance: Văn viết; điều đó là hợp lý, thích đáng nhưng thực tế chưa được làm.
+confusedWith:
+  - g-n3-056
+examples:
+  - ja: これだけの成果なら、評価されてしかるべきだ。
+    vi: Thành quả cỡ này thì đáng lẽ phải được đánh giá cao.
+  - ja: 会社は事故について説明してしかるべきだ。
+    vi: Công ty đương nhiên phải giải thích về tai nạn.
+  - ja: 彼の意見はもっと尊重されてしかるべきだ。
+    vi: Ý kiến của anh ấy lẽ ra nên được tôn trọng hơn.
+week: 42
+source: curated
+reviewed: false

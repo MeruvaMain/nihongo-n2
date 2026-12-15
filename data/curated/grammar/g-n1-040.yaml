@@ -1,0 +1,19 @@
+id: g-n1-040
+pattern: 〜ともあろう
+level: N1
+connection:
+  - N + ともあろう + N
+meaningVi: Một người (có vị trí cao) như… mà lại…
+nuance: Chỉ người có địa vị, đáng lẽ không nên làm việc như vậy; sắc thái phê phán.
+confusedWith:
+  - g-n1-022
+examples:
+  - ja: 教師ともあろう人が、こんなことをするなんて。
+    vi: Một giáo viên mà lại làm chuyện như thế này.
+  - ja: 大臣ともあろう者が、責任を逃れるとは情けない。
+    vi: Là bộ trưởng mà trốn tránh trách nhiệm thì thật đáng hổ thẹn.
+  - ja: 一流企業ともあろう会社が、データを改ざんしていた。
+    vi: Một công ty hàng đầu mà lại làm giả dữ liệu.
+week: 40
+source: curated
+reviewed: false

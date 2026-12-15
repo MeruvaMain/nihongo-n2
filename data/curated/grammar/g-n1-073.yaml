@@ -1,0 +1,19 @@
+id: g-n1-073
+pattern: 〜ないものでもない
+level: N1
+connection:
+  - Vない + ものでもない
+meaningVi: Không phải là không thể… (có khả năng)
+nuance: Khẳng định yếu, dè dặt; có thể làm nếu điều kiện phù hợp.
+confusedWith:
+  - g-n3-029
+examples:
+  - ja: 条件次第では、引き受けないものでもない。
+    vi: Tùy điều kiện, không phải là không thể nhận lời.
+  - ja: 急げば間に合わないものでもない。
+    vi: Nếu gấp rút thì không phải là không kịp.
+  - ja: 彼の気持ちも分からないものでもない。
+    vi: Tôi cũng không phải là không hiểu cảm xúc của anh ấy.
+week: 42
+source: curated
+reviewed: false

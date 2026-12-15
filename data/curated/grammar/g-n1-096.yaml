@@ -1,0 +1,20 @@
+id: g-n1-096
+pattern: 〜にあって
+level: N1
+connection:
+  - N + にあって（は／も）
+meaningVi: Ở trong (hoàn cảnh đặc biệt)…
+nuance: 'Văn viết; nhấn mạnh hoàn cảnh/vị trí đặc biệt. にあっても: dù ở hoàn cảnh đó vẫn.'
+confusedWith:
+  - g-n2-078
+  - g-n1-097
+examples:
+  - ja: 厳しい経済状況にあって、売り上げを伸ばした会社もある。
+    vi: Giữa tình hình kinh tế khó khăn, vẫn có công ty tăng doanh thu.
+  - ja: 彼は社長という立場にあって、責任を果たしてきた。
+    vi: Ở cương vị giám đốc, ông ấy đã làm tròn trách nhiệm.
+  - ja: どんな困難にあっても、希望を捨ててはいけない。
+    vi: Dù ở trong khó khăn nào cũng không được từ bỏ hy vọng.
+week: 44
+source: curated
+reviewed: false

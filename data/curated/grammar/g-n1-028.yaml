@@ -1,0 +1,20 @@
+id: g-n1-028
+pattern: 〜をいいことに
+level: N1
+connection:
+  - N／普通形（Nだ→Nな/である） + のをいいことに
+meaningVi: Lợi dụng việc…
+nuance: Lợi dụng một hoàn cảnh để làm điều không tốt. Mang sắc thái phê phán.
+confusedWith:
+  - g-n2-079
+  - g-n1-027
+examples:
+  - ja: 先生がいないのをいいことに、生徒たちは騒いでいる。
+    vi: Lợi dụng lúc thầy vắng mặt, học sinh làm ồn.
+  - ja: 親が留守なのをいいことに、彼は友達を家に呼んだ。
+    vi: Lợi dụng bố mẹ đi vắng, cậu ta gọi bạn bè đến nhà.
+  - ja: 相手が何も言わないのをいいことに、彼は好き勝手している。
+    vi: Lợi dụng việc đối phương không nói gì, anh ta làm theo ý mình.
+week: 39
+source: curated
+reviewed: false

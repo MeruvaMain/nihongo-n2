@@ -1,0 +1,20 @@
+id: g-n1-055
+pattern: 〜であれ／〜であろうと
+level: N1
+connection:
+  - N + であれ／であろうと
+meaningVi: Dù là… (đi nữa)
+nuance: 'Văn viết; bất kể là gì thì vế sau vẫn đúng. Hay đi với từ để hỏi: 誰であれ, 何であろうと.'
+confusedWith:
+  - g-n1-056
+  - g-n1-082
+examples:
+  - ja: 理由が何であれ、暴力は許されない。
+    vi: Dù lý do là gì, bạo lực cũng không được dung thứ.
+  - ja: 相手が誰であろうと、言うべきことは言う。
+    vi: Dù đối phương là ai, điều cần nói thì tôi vẫn nói.
+  - ja: どんな小さな仕事であれ、手を抜いてはいけない。
+    vi: Dù là việc nhỏ cỡ nào cũng không được làm qua loa.
+week: 41
+source: curated
+reviewed: false

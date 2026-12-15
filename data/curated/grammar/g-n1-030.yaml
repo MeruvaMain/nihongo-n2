@@ -1,0 +1,20 @@
+id: g-n1-030
+pattern: 〜を禁じ得ない
+level: N1
+connection:
+  - N（感情） + を禁じ得ない
+meaningVi: Không kìm được (cảm xúc)
+nuance: 'Văn viết trang trọng; đi với danh từ cảm xúc: 怒り・涙・同情・驚き. Không dùng trong hội thoại thường.'
+confusedWith:
+  - g-n2-040
+  - g-n1-034
+examples:
+  - ja: 被害者の話を聞いて、涙を禁じ得なかった。
+    vi: Nghe nạn nhân kể, tôi không cầm được nước mắt.
+  - ja: そのような不正には怒りを禁じ得ない。
+    vi: Không thể kìm được cơn giận trước sự bất chính như vậy.
+  - ja: 突然の発表に驚きを禁じ得ない。
+    vi: Không khỏi kinh ngạc trước thông báo đột ngột.
+week: 39
+source: curated
+reviewed: false

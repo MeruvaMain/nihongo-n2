@@ -1,0 +1,20 @@
+id: g-n1-045
+pattern: 〜だに
+level: N1
+connection:
+  - Vる + だに
+  - N + だに〜ない
+meaningVi: Chỉ cần (nghĩ)… thôi đã; ngay cả… cũng không
+nuance: Văn cổ/trang trọng. 想像するだに恐ろしい; 夢にだに思わなかった. Số động từ đi kèm có hạn.
+confusedWith:
+  - g-n1-044
+examples:
+  - ja: 地震のことは、想像するだに恐ろしい。
+    vi: Chỉ nghĩ đến động đất thôi đã thấy sợ.
+  - ja: 優勝できるとは、夢にだに思わなかった。
+    vi: Ngay cả trong mơ tôi cũng không nghĩ sẽ vô địch.
+  - ja: あの事故のことは、思い出すだに胸が痛む。
+    vi: Chỉ nhớ lại vụ tai nạn ấy thôi đã thấy đau lòng.
+week: 40
+source: curated
+reviewed: false

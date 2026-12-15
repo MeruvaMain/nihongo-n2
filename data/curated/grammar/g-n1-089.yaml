@@ -1,0 +1,20 @@
+id: g-n1-089
+pattern: 〜にひきかえ
+level: N1
+connection:
+  - N／普通形（ナ/Nな・である）＋の + にひきかえ
+meaningVi: Trái ngược với…, so với… thì
+nuance: So sánh hai sự vật trái ngược, thường kèm đánh giá chủ quan.
+confusedWith:
+  - g-n2-108
+  - g-n2-109
+examples:
+  - ja: 兄にひきかえ、弟はとても活発だ。
+    vi: Trái ngược với anh trai, em trai rất hoạt bát.
+  - ja: 去年の猛暑にひきかえ、今年の夏は涼しい。
+    vi: Trái với cái nóng gay gắt năm ngoái, hè năm nay mát mẻ.
+  - ja: 彼女が努力家なのにひきかえ、私は怠けてばかりだ。
+    vi: Trái với cô ấy chăm chỉ, tôi thì toàn lười biếng.
+week: 44
+source: curated
+reviewed: false

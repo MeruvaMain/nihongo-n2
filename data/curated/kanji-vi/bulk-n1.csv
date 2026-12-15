@@ -1,973 +1,973 @@
 id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed,source
-k-n1-1001,氏,シ,うじ,THỊ,4,Family Name; Surname; Clan,30,false,kanjidic-en
-k-n1-1002,統,トウ,す(べる);ほび(る),THỐNG,12,Overall; Relationship; Ruling; Governing,30,false,kanjidic-en
-k-n1-1003,保,ホ;ホウ,たも(つ),BẢO,9,Protect; Guarantee; Keep; Preserve,30,false,kanjidic-en
-k-n1-1004,第,ダイ;テイ,,ĐỆ,11,No.; Residence,30,false,kanjidic-en
-k-n1-1005,結,ケツ;ケチ,むす(ぶ);ゆ(う);ゆ(わえる),KẾT,12,Tie; Bind; Contract; Join,30,false,kanjidic-en
-k-n1-1006,派,ハ,,PHÁI,9,Faction; Group; Party; Clique,30,false,kanjidic-en
-k-n1-1007,案,アン,つくえ,ÁN,10,Plan; Suggestion; Draft; Ponder,30,false,kanjidic-en
-k-n1-1008,策,サク,,SÁCH,12,Scheme; Plan; Policy; Step,30,false,kanjidic-en
-k-n1-1009,基,キ,もと;もとい,CƠ,11,Fundamentals; Radical (chem); Counter For Machines; Foundation,30,false,kanjidic-en
-k-n1-1010,提,テイ;チョウ;ダイ,さ(げる),ĐỀ,12,Propose; Take Along; Carry In Hand,30,false,kanjidic-en
-k-n1-1011,挙,キョ,あ(げる);あ(がる);こぞ(る),CỬ,10,Raise; Plan; Project; Behavior,30,false,kanjidic-en
-k-n1-1012,応,オウ;ヨウ;-ノウ,あた(る);まさに;こた(える),ỨNG,7,Apply; Answer; Yes; Ok,30,false,kanjidic-en
-k-n1-1013,企,キ,くわだ(てる);たくら(む),XÍ,6,Undertake; Scheme; Design; Attempt,30,false,kanjidic-en
-k-n1-1014,検,ケン,しら(べる),KIỂM,12,Examination; Investigate,30,false,kanjidic-en
-k-n1-1015,藤,トウ;ドウ,ふじ,ĐẰNG,18,Wisteria,30,false,kanjidic-en
-k-n1-1016,沢,タク,さわ;うるお(い);うるお(す);つや,TRẠCH,7,Swamp; Marsh; Brilliance; Grace,30,false,kanjidic-en
-k-n1-1017,裁,サイ,た(つ);さば(く),TÀI,12,Tailor; Judge; Decision; Cut Out (pattern),30,false,kanjidic-en
-k-n1-1018,援,エン,,VIỆN,12,Abet; Help; Save,30,false,kanjidic-en
-k-n1-1019,施,シ;セ,ほどこ(す),THI,9,Give; Bestow; Perform; Alms,30,false,kanjidic-en
-k-n1-1020,井,セイ;ショウ,い,TỈNH,4,Well; Well Crib; Town; Community,30,false,kanjidic-en
-k-n1-1021,護,ゴ,まも(る),HỘ,20,Safeguard; Protect,30,false,kanjidic-en
-k-n1-1022,展,テン,,TRIỂN,10,Unfold; Expand,30,false,kanjidic-en
-k-n1-1023,鮮,セン,あざ(やか),TIÊN,17,Fresh; Vivid; Clear; Brilliant,30,false,kanjidic-en
-k-n1-1024,視,シ,み(る),THỊ,11,Inspection; Regard As; See; Look At,30,false,kanjidic-en
-k-n1-1025,条,ジョウ;チョウ;デキ,えだ;すじ,ĐIỀU,7,Article; Clause; Item; Stripe,30,false,kanjidic-en
-k-n1-1026,幹,カン,みき,CÁN,13,Tree Trunk; Main Part; Talent; Capability,30,false,kanjidic-en
-k-n1-1027,独,ドク;トク,ひと(り),ĐỘC,9,Single; Alone; Spontaneously; Germany,30,false,kanjidic-en
-k-n1-1028,宮,キュウ;グウ;ク,みや,CUNG,10,Shinto Shrine; Constellations; Palace; Princess,30,false,kanjidic-en
-k-n1-1029,衛,エイ;エ,,VỆ,16,Defense; Protection,30,false,kanjidic-en
-k-n1-1030,張,チョウ,は(る);は(り);ば(り),TRƯƠNG,11,Lengthen; Counter For Bows & Stringed Instruments; Stretch; Spread,30,false,kanjidic-en
-k-n1-1031,監,カン,,GIÁM,15,Oversee; Official; Govt Office; Rule,30,false,kanjidic-en
-k-n1-1032,審,シン,つまび(らか);つぶさ(に),THẨM,15,Hearing; Judge; Trial,30,false,kanjidic-en
-k-n1-1033,義,ギ,,NGHĨA,13,Righteousness; Justice; Morality; Honor,30,false,kanjidic-en
-k-n1-1034,訴,ソ,うった(える),TỐ,12,Accusation; Sue; Complain Of Pain; Appeal To,30,false,kanjidic-en
-k-n1-1035,株,シュ,かぶ,CHU,10,Stocks; Stump; Shares; Stock,30,false,kanjidic-en
-k-n1-1036,姿,シ,すがた,TƯ,9,Figure; Form; Shape,30,false,kanjidic-en
-k-n1-1037,閣,カク,,CÁC,14,Tower; Tall Building; Palace,30,false,kanjidic-en
-k-n1-1038,衆,シュウ;シュ,おお(い),CHÚNG,12,Masses; Great Numbers; Multitude; Populace,30,false,kanjidic-en
-k-n1-1039,評,ヒョウ,,BÌNH,12,Evaluate; Criticism; Comment,30,false,kanjidic-en
-k-n1-1040,影,エイ,かげ,ẢNH,15,Shadow; Silhouette; Phantom,30,false,kanjidic-en
-k-n1-1041,松,ショウ,まつ,TÙNG,8,Pine Tree,30,false,kanjidic-en
-k-n1-1042,撃,ゲキ,う(つ),KÍCH,15,Beat; Attack; Defeat; Conquer,30,false,kanjidic-en
-k-n1-1043,佐,サ,,TÁ,7,Assistant; Help,30,false,kanjidic-en
-k-n1-1044,核,カク,,HẠCH,10,Nucleus; Core; Kernel,30,false,kanjidic-en
-k-n1-1045,整,セイ,ととの(える);ととの(う),CHỈNH,16,Organize; Arranging; Tune; Tone,30,false,kanjidic-en
-k-n1-1046,融,ユウ,と(ける);と(かす),DUNG,16,Dissolve; Melt,30,false,kanjidic-en
-k-n1-1047,製,セイ,,CHẾ,14,Made In...; Manufacture,30,false,kanjidic-en
-k-n1-1048,票,ヒョウ,,PHIẾU,11,Ballot; Label; Ticket; Sign,30,false,kanjidic-en
-k-n1-1049,渉,ショウ,わた(る),THIỆP,11,Ford; Go Cross; Transit; Ferry,30,false,kanjidic-en
-k-n1-1050,響,キョウ,ひび(く),HƯỞNG,20,Echo; Sound; Resound; Ring,30,false,kanjidic-en
-k-n1-1051,推,スイ,お(す),THÔI,11,Conjecture; Infer; Guess; Suppose,30,false,kanjidic-en
-k-n1-1052,請,セイ;シン;ショウ,こ(う);う(ける),THỈNH,15,Solicit; Invite; Ask,30,false,kanjidic-en
-k-n1-1053,器,キ,うつわ,KHÍ,15,Utensil; Vessel; Receptacle; Implement,30,false,kanjidic-en
-k-n1-1054,士,シ,さむらい,SĨ,3,Gentleman; Scholar; Samurai; Samurai Radical (no. 33),30,false,kanjidic-en
-k-n1-1055,討,トウ,う(つ),THẢO,10,Chastise; Attack; Defeat; Destroy,30,false,kanjidic-en
-k-n1-1056,攻,コウ,せ(める),CÔNG,7,Aggression; Attack; Criticize; Polish,30,false,kanjidic-en
-k-n1-1057,崎,キ,さき;さい;みさき,KHI,11,Promontory; Cape; Spit,30,false,kanjidic-en
-k-n1-1058,督,トク,,ĐỐC,13,Coach; Command; Urge; Lead,30,false,kanjidic-en
-k-n1-1059,授,ジュ,さず(ける);さず(かる),THỤ,11,Impart; Instruct; Grant; Confer,31,false,kanjidic-en
-k-n1-1060,催,サイ,もよう(す);もよお(す),THÔI,13,Sponsor; Hold (a Meeting); Give (a Dinner),31,false,kanjidic-en
-k-n1-1061,及,キュウ,およ(ぶ);およ(び);および;およ(ぼす),CẬP,3,Reach Out; Exert; Exercise; Cause,31,false,kanjidic-en
-k-n1-1062,憲,ケン,,HIẾN,16,Constitution; Law,31,false,kanjidic-en
-k-n1-1063,離,リ,はな(れる);はな(す),LY,19,Detach; Separation; Disjoin; Digress,31,false,kanjidic-en
-k-n1-1064,激,ゲキ,はげ(しい),KÍCH,16,Violent; Get Excited; Enraged; Chafe,31,false,kanjidic-en
-k-n1-1065,摘,テキ,つ(む),TRÍCH,14,Pinch; Pick; Pluck; Trim,31,false,kanjidic-en
-k-n1-1066,系,ケイ,,HỆ,7,Lineage; System,31,false,kanjidic-en
-k-n1-1067,批,ヒ,,PHÊ,7,Criticism; Strike,31,false,kanjidic-en
-k-n1-1068,郎,ロウ;リョウ,おとこ,LANG,9,Son; Counter For Sons,31,false,kanjidic-en
-k-n1-1069,盟,メイ,,MINH,13,Alliance; Oath,31,false,kanjidic-en
-k-n1-1070,従,ジュウ;ショウ;ジュ,したが(う);したが(える);より,TÙNG,10,Accompany; Obey; Submit To; Comply,31,false,kanjidic-en
-k-n1-1071,修,シュウ;シュ,おさ(める);おさ(まる),TU,10,Discipline; Conduct Oneself Well; Study; Master,31,false,kanjidic-en
-k-n1-1072,隊,タイ,,ĐỘI,12,Regiment; Party; Company; Squad,31,false,kanjidic-en
-k-n1-1073,織,ショク;シキ,お(る);お(り);おり,CHỨC,18,Weave; Fabric,31,false,kanjidic-en
-k-n1-1074,拡,カク;コウ,ひろ(がる);ひろ(げる);ひろ(める),KHUẾCH,8,Broaden; Extend; Expand; Enlarge,31,false,kanjidic-en
-k-n1-1075,故,コ,ゆえ;ふる(い);もと,CỐ,9,Happenstance; Especially; Intentionally; Reason,31,false,kanjidic-en
-k-n1-1076,振,シン,ふ(る);ぶ(る);ふ(り);ぶ(り),CHẤN,10,Shake; Wave; Wag; Swing,31,false,kanjidic-en
-k-n1-1077,弁,ベン;ヘン,かんむり;わきま(える);わ(ける);はなびら,BIỆN,5,Valve; Petal; Braid; Speech,31,false,kanjidic-en
-k-n1-1078,就,シュウ;ジュ,つ(く);つ(ける),TỰU,12,Concerning; Settle; Take Position; Depart,31,false,kanjidic-en
-k-n1-1079,異,イ,こと;こと(なる);け,DỊ,11,Uncommon; Different; Queerness; Strangeness,31,false,kanjidic-en
-k-n1-1080,献,ケン;コン,たてまつ(る),HIẾN,13,Offering; Counter For Drinks; Present; Offer,31,false,kanjidic-en
-k-n1-1081,厳,ゲン;ゴン,おごそ(か);きび(しい);いか(めしい);いつくし,NGHIÊM,17,Stern; Strictness; Severity; Rigidity,31,false,kanjidic-en
-k-n1-1082,維,イ,,DUY,14,Fiber; Tie; Rope,31,false,kanjidic-en
-k-n1-1083,浜,ヒン,はま,BANH,10,Seacoast; Beach; Seashore,31,false,kanjidic-en
-k-n1-1084,遺,イ;ユイ,のこ(す),DI,15,Bequeath; Leave Behind; Reserve,31,false,kanjidic-en
-k-n1-1085,塁,ルイ;ライ;スイ,とりで,LŨY,12,Bases; Fort; Rampart; Walls,31,false,kanjidic-en
-k-n1-1086,邦,ホウ,くに,BANG,7,Home Country; Country; Japan,31,false,kanjidic-en
-k-n1-1087,素,ソ;ス,もと,TỐ,10,Elementary; Principle; Naked; Uncovered,31,false,kanjidic-en
-k-n1-1088,遣,ケン,つか(う);つか(い);づか(い);つか(わす),KHIỂN,13,Dispatch; Despatch; Send; Give,31,false,kanjidic-en
-k-n1-1089,抗,コウ,あらが(う),KHÁNG,7,Confront; Resist; Defy; Oppose,31,false,kanjidic-en
-k-n1-1090,模,モ;ボ,,MÔ,14,Imitation; Copy; Mock,31,false,kanjidic-en
-k-n1-1091,雄,ユウ,お;おす;おん,HÙNG,12,Masculine; Male; Hero; Leader,31,false,kanjidic-en
-k-n1-1092,緊,キン,し(める);し(まる),KHẨN,15,Tense; Solid; Hard; Reliable,31,false,kanjidic-en
-k-n1-1093,標,ヒョウ,しるべ;しるし,TIÊU,15,Signpost; Seal; Mark; Stamp,31,false,kanjidic-en
-k-n1-1094,宣,セン,のたま(う),TUYÊN,9,Proclaim; Say; Announce,31,false,kanjidic-en
-k-n1-1095,昭,ショウ,,CHIÊU,9,Shining; Bright,31,false,kanjidic-en
-k-n1-1096,廃,ハイ,すた(れる);すた(る),PHẾ,12,Abolish; Obsolete; Cessation; Discarding,31,false,kanjidic-en
-k-n1-1097,江,コウ,え,GIANG,6,Creek; Inlet; Bay,31,false,kanjidic-en
-k-n1-1098,僚,リョウ,,LIÊU,14,Colleague; Official; Companion,31,false,kanjidic-en
-k-n1-1099,吉,キチ;キツ,よし,CÁT,6,Good Luck; Joy; Congratulations,31,false,kanjidic-en
-k-n1-1100,盛,セイ;ジョウ,も(る);さか(る);さか(ん),THỊNH,11,Boom; Prosper; Copulate,31,false,kanjidic-en
-k-n1-1101,皇,コウ;オウ,,HOÀNG,9,Emperor,31,false,kanjidic-en
-k-n1-1102,臨,リン,のぞ(む),LÂM,18,Look To; Face; Meet; Confront,31,false,kanjidic-en
-k-n1-1103,踏,トウ,ふ(む);ふ(まえる),ĐẠP,15,Step; Trample; Carry Through; Appraise,31,false,kanjidic-en
-k-n1-1104,壊,カイ;エ,こわ(す);こわ(れる);やぶ(る),HOẠI,16,Demolition; Break; Destroy,31,false,kanjidic-en
-k-n1-1105,興,コウ;キョウ,おこ(る);おこ(す),HƯNG,16,Entertain; Revive; Retrieve; Interest,31,false,kanjidic-en
-k-n1-1106,儀,ギ,,NGHI,15,Ceremony; Rule; Affair; Case,31,false,kanjidic-en
-k-n1-1107,創,ソウ;ショウ,つく(る);はじ(める);きず;けず(しける),SÁNG,12,Genesis; Wound; Injury; Hurt,31,false,kanjidic-en
-k-n1-1108,障,ショウ,さわ(る),CHƯỚNG,14,Hinder; Hurt; Harm,31,false,kanjidic-en
-k-n1-1109,継,ケイ,つ(ぐ);まま,KẾ,13,Inherit; Succeed; Continue; Patch,31,false,kanjidic-en
-k-n1-1110,筋,キン,すじ,CÂN,12,Muscle; Sinew; Tendon; Fiber,31,false,kanjidic-en
-k-n1-1111,闘,トウ,たたか(う);あらそ(う),ĐẤU,18,Fight; War,31,false,kanjidic-en
-k-n1-1112,葬,ソウ,ほうむ(る),TÁNG,12,Interment; Bury; Shelve,31,false,kanjidic-en
-k-n1-1113,避,ヒ,さ(ける);よ(ける),TỴ,16,Evade; Avoid; Avert; Ward Off,31,false,kanjidic-en
-k-n1-1114,司,シ,つかさど(る),TY,5,Director; Official; Govt Office; Rule,31,false,kanjidic-en
-k-n1-1115,善,ゼン,よ(い);い(い);よ(く);よし(とする),THIỆN,12,Virtuous; Good; Goodness,31,false,kanjidic-en
-k-n1-1116,逮,タイ,,ĐÃI,11,Apprehend; Chase,32,false,kanjidic-en
-k-n1-1117,迫,ハク,せま(る),BÁCH,8,Urge; Force; Imminent; Spur On,32,false,kanjidic-en
-k-n1-1118,惑,ワク,まど(う),HOẶC,12,Beguile; Delusion; Perplexity,32,false,kanjidic-en
-k-n1-1119,崩,ホウ,くず(れる);くず(れ);くず(す),BĂNG,11,Crumble; Die; Demolish; Level,32,false,kanjidic-en
-k-n1-1120,紀,キ,,KỶ,9,Chronicle; Account; Narrative; History,32,false,kanjidic-en
-k-n1-1121,聴,チョウ;テイ,き(く);ゆる(す),THÍNH,17,Listen; Headstrong; Naughty; Careful Inquiry,32,false,kanjidic-en
-k-n1-1122,脱,ダツ,ぬ(ぐ);ぬ(げる),THOÁT,11,Undress; Removing; Escape From; Get Rid Of,32,false,kanjidic-en
-k-n1-1123,級,キュウ,,CẤP,9,Class; Rank; Grade,32,false,kanjidic-en
-k-n1-1124,博,ハク;バク,,BÁC,12,Dr.; Command; Esteem; Win Acclaim,32,false,kanjidic-en
-k-n1-1125,締,テイ,し(まる);し(まり);し(める);し(め),ĐẾ,15,Tighten; Tie; Shut; Lock,32,false,kanjidic-en
-k-n1-1126,救,キュウ,すく(う),CỨU,11,Salvation; Save; Help; Rescue,32,false,kanjidic-en
-k-n1-1127,執,シツ;シュウ,と(る),CHẤP,11,Tenacious; Take Hold; Grasp; Take To Heart,32,false,kanjidic-en
-k-n1-1128,房,ボウ,ふさ,PHÒNG,8,Tassel; Tuft; Fringe; Bunch,32,false,kanjidic-en
-k-n1-1129,撤,テツ,,TRIỆT,15,Remove; Withdraw; Disarm; Dismantle,32,false,kanjidic-en
-k-n1-1130,削,サク,けず(る);はつ(る);そ(ぐ),TƯỚC,9,Plane; Sharpen; Whittle; Pare,32,false,kanjidic-en
-k-n1-1131,密,ミツ,ひそ(か),MẬT,11,Secrecy; Density (pop); Minuteness; Carefulness,32,false,kanjidic-en
-k-n1-1132,措,ソ,お(く),THỐ,11,Set Aside; Give Up; Suspend; Discontinue,32,false,kanjidic-en
-k-n1-1133,志,シ,シリング;こころざ(す);こころざし,CHÍ,7,Intention; Plan; Resolve; Aspire,32,false,kanjidic-en
-k-n1-1134,載,サイ,の(せる);の(る),TẢI,13,Ride; Board; Get On; Place,32,false,kanjidic-en
-k-n1-1135,陣,ジン,,TRẬN,10,Camp; Battle Array; Ranks; Position,32,false,kanjidic-en
-k-n1-1136,我,ガ,われ;わ;わ(が);わが,NGÃ,7,Ego; I; Selfish; Our,32,false,kanjidic-en
-k-n1-1137,為,イ,ため;な(る);な(す);す(る),VI,9,Do; Change; Make; Benefit,32,false,kanjidic-en
-k-n1-1138,抑,ヨク,おさ(える),ỨC,7,Repress; Well; Now; In The First Place,32,false,kanjidic-en
-k-n1-1139,幕,マク;バク,とばり,MẠC,13,Curtain; Bunting; Act Of Play,32,false,kanjidic-en
-k-n1-1140,奈,ナ;ナイ;ダイ,いかん;からなし,NẠI,8,Nara; What?,32,false,kanjidic-en
-k-n1-1141,傷,ショウ,きず;いた(む);いた(める),THƯƠNG,13,Wound; Hurt; Injure; Impair,32,false,kanjidic-en
-k-n1-1142,択,タク,えら(ぶ),TRẠCH,7,Choose; Select; Elect; Prefer,32,false,kanjidic-en
-k-n1-1143,秀,シュウ,ひい(でる),TÚ,7,Excel; Excellence; Beauty; Surpass,32,false,kanjidic-en
-k-n1-1144,徴,チョウ;チ,しるし,TRƯNG,14,Indications; Sign; Omen; Symptom,32,false,kanjidic-en
-k-n1-1145,弾,ダン;タン,ひ(く);ひ(き);はず(む);たま,ĐẠN,12,Bullet; Twang; Flip; Snap,32,false,kanjidic-en
-k-n1-1146,償,ショウ,つぐな(う),THƯỜNG,17,Reparation; Make Up For; Recompense; Redeem,32,false,kanjidic-en
-k-n1-1147,功,コウ;ク,いさお,CÔNG,5,Achievement; Merits; Success; Honor,32,false,kanjidic-en
-k-n1-1148,拠,キョ;コ,よ(る),CỨ,8,Foothold; Based On; Follow; Therefore,32,false,kanjidic-en
-k-n1-1149,秘,ヒ,ひ(める);ひそ(か);かく(す),BÍ,10,Secret; Conceal,32,false,kanjidic-en
-k-n1-1150,拒,キョ;ゴ,こば(む),CỰ,8,Repel; Refuse; Reject; Decline,32,false,kanjidic-en
-k-n1-1151,刑,ケイ,,HÌNH,6,Punish; Penalty; Sentence; Punishment,32,false,kanjidic-en
-k-n1-1152,塚,チョウ,つか;づか,TRŨNG,12,Hillock; Mound,32,false,kanjidic-en
-k-n1-1153,致,チ,いた(す),TRÍ,10,Doth; Do; Send; Forward,32,false,kanjidic-en
-k-n1-1154,繰,ソウ,く(る),SÀO,19,Winding; Reel; Spin; Turn (pages),32,false,kanjidic-en
-k-n1-1155,尾,ビ,お,VĨ,7,Tail; End; Counter For Fish; Lower Slope Of Mountain,32,false,kanjidic-en
-k-n1-1156,描,ビョウ,えが(く);か(く),MIÊU,11,Sketch; Compose; Write; Draw,32,false,kanjidic-en
-k-n1-1157,鈴,レイ;リン,すず,LINH,13,Small Bell; Buzzer,32,false,kanjidic-en
-k-n1-1158,盤,バン,,BÀN,15,Tray; Shallow Bowl; Platter; Tub,32,false,kanjidic-en
-k-n1-1159,項,コウ,うなじ,HẠNG,12,Paragraph; Nape Of Neck; Clause; Item,32,false,kanjidic-en
-k-n1-1160,喪,ソウ,も,TANG,12,Miss; Mourning,32,false,kanjidic-en
-k-n1-1161,伴,ハン;バン,ともな(う),BẠN,7,Consort; Accompany; Bring With; Companion,32,false,kanjidic-en
-k-n1-1162,懸,ケン;ケ,か(ける);か(かる),HUYỀN,20,State Of Suspension; Hang; Depend; Consult,32,false,kanjidic-en
-k-n1-1163,街,ガイ;カイ,まち,NHAI,12,Boulevard; Street; Town,32,false,kanjidic-en
-k-n1-1164,契,ケイ,ちぎ(る),KHẾ,9,Pledge; Promise; Vow,32,false,kanjidic-en
-k-n1-1165,掲,ケイ,かか(げる),YẾT,11,Put Up (a Notice); Put Up; Hoist; Display,32,false,kanjidic-en
-k-n1-1166,躍,ヤク,おど(る),DƯỢC,21,Leap; Dance; Skip,32,false,kanjidic-en
-k-n1-1167,棄,キ,す(てる),KHÍ,13,Abandon; Throw Away; Discard; Resign,32,false,kanjidic-en
-k-n1-1168,邸,テイ,やしき,ĐỂ,8,Residence; Mansion,32,false,kanjidic-en
-k-n1-1169,縮,シュク,ちぢ(む);ちぢ(まる);ちぢ(める);ちぢ(れる),SÚC,17,Shrink; Contract; Shrivel; Wrinkle,32,false,kanjidic-en
-k-n1-1170,還,カン,かえ(る),HOÀN,16,Send Back; Return,32,false,kanjidic-en
-k-n1-1171,属,ゾク;ショク,さかん;つく;やから,THUỘC,12,Belong; Genus; Subordinate Official; Affiliated,32,false,kanjidic-en
-k-n1-1172,慮,リョ,おもんぱく(る);おもんぱか(る),LỰ,15,Prudence; Thought; Concern; Consider,32,false,kanjidic-en
-k-n1-1173,枠,,わく,(quốc tự),8,Frame; Framework; Spindle; Spool,33,false,kanjidic-en
-k-n1-1174,恵,ケイ;エ,めぐ(む);めぐ(み),HUỆ,10,Favor; Blessing; Grace; Kindness,33,false,kanjidic-en
-k-n1-1175,露,ロ;ロウ,つゆ,LỘ,21,Dew; Tears; Expose; Russia,33,false,kanjidic-en
-k-n1-1176,沖,チュウ,おき;おきつ;ちゅう(する);わく,XUNG,7,Open Sea; Offing; Rise High Into Sky,33,false,kanjidic-en
-k-n1-1177,緩,カン,ゆる(い);ゆる(やか);ゆる(む);ゆる(める),HOÃN,15,Slacken; Loosen; Relax; Lessen,33,false,kanjidic-en
-k-n1-1178,節,セツ;セチ,ふし;ぶし;のっと,TIẾT,13,Node; Season; Period; Occasion,33,false,kanjidic-en
-k-n1-1179,需,ジュ,,NHU,14,Demand; Request; Need,33,false,kanjidic-en
-k-n1-1180,射,シャ,い(る);さ(す);う(つ),XẠ,10,Shoot; Shine Into; Onto; Archery,33,false,kanjidic-en
-k-n1-1181,購,コウ,,CẤU,17,Subscription; Buy,33,false,kanjidic-en
-k-n1-1182,揮,キ,ふる(う),HUY,12,Brandish; Wave; Wag; Swing,33,false,kanjidic-en
-k-n1-1183,充,ジュウ,あ(てる);み(たす),SUNG,6,Allot; Fill,33,false,kanjidic-en
-k-n1-1184,貢,コウ;ク,みつ(ぐ),CỐNG,10,Tribute; Support; Finance,33,false,kanjidic-en
-k-n1-1185,鹿,ロク,しか;か,LỘC,11,Deer,33,false,kanjidic-en
-k-n1-1186,却,キャク,かえ(って);しりぞ(く);しりぞ(ける),KHƯỚC,7,Instead; On The Contrary; Rather; Step Back,33,false,kanjidic-en
-k-n1-1187,端,タン,はし;は;はた;ばた,ĐOAN,14,Edge; Origin; End; Point,33,false,kanjidic-en
-k-n1-1188,賃,チン,,NHẪM,13,Fare; Fee; Hire; Rent,33,false,kanjidic-en
-k-n1-1189,獲,カク,え(る),HOẠCH,16,Seize; Get; Find; Earn,33,false,kanjidic-en
-k-n1-1190,郡,グン,こおり,QUẬN,10,County; District,33,false,kanjidic-en
-k-n1-1191,併,ヘイ,あわ(せる),TÍNH,8,Join; Get Together; Unite; Collective,33,false,kanjidic-en
-k-n1-1192,徹,テツ,,TRIỆT,15,Penetrate; Clear; Pierce; Strike Home,33,false,kanjidic-en
-k-n1-1193,貴,キ,たっと(い);とうと(い);たっと(ぶ);とうと(ぶ),QUÝ,12,Precious; Value; Prize; Esteem,33,false,kanjidic-en
-k-n1-1194,衝,ショウ,つ(く),XUNG,15,Collide; Brunt; Highway; Opposition (astronomy),33,false,kanjidic-en
-k-n1-1195,焦,ショウ,こ(げる);こ(がす);こ(がれる);あせ(る),TIÊU,12,Char; Hurry; Impatient; Irritate,33,false,kanjidic-en
-k-n1-1196,奪,ダツ,うば(う),ĐOẠT,14,Rob; Take By Force; Snatch Away; Dispossess,33,false,kanjidic-en
-k-n1-1197,災,サイ,わざわ(い),TAI,7,Disaster; Calamity; Woe; Curse,33,false,kanjidic-en
-k-n1-1198,浦,ホ,うら,PHỔ,10,Bay; Creek; Inlet; Gulf,33,false,kanjidic-en
-k-n1-1199,析,セキ,,TÍCH,8,Chop; Divide; Tear; Analyze,33,false,kanjidic-en
-k-n1-1200,譲,ジョウ,ゆず(る),NHƯỢNG,20,Defer; Turnover; Transfer; Convey,33,false,kanjidic-en
-k-n1-1201,称,ショウ,たた(える);とな(える);あ(げる);かな(う),XƯNG,10,Appellation; Praise; Admire; Name,33,false,kanjidic-en
-k-n1-1202,納,ノウ;ナッ;ナ,おさ(める);おさ(まる),NẠP,10,Settlement; Obtain; Reap; Pay,33,false,kanjidic-en
-k-n1-1203,樹,ジュ,き,THỤ,16,Timber; Trees; Wood; Establish,33,false,kanjidic-en
-k-n1-1204,挑,チョウ,いど(む),KHIÊU,9,Challenge; Contend For; Make Love To,33,false,kanjidic-en
-k-n1-1205,誘,ユウ,さそ(う);いざな(う),DỤ,14,Entice; Lead; Tempt; Invite,33,false,kanjidic-en
-k-n1-1206,紛,フン,まぎ(れる);まぎ(れ);まぎ(らす);まぎ(らわす),PHÂN,10,Distract; Be Mistaken For; Go Astray; Divert,33,false,kanjidic-en
-k-n1-1207,至,シ,いた(る),CHÍ,6,Climax; Arrive; Proceed; Reach,33,false,kanjidic-en
-k-n1-1208,宗,シュウ;ソウ,むね,TÔNG,8,Religion; Sect; Denomination; Main Point,33,false,kanjidic-en
-k-n1-1209,促,ソク,うなが(す),XÚC,9,Stimulate; Urge; Press; Demand,33,false,kanjidic-en
-k-n1-1210,慎,シン,つつし(む);つつ(ましい);つつし;つつし(み),THẬN,13,Humility; Be Careful; Discreet; Prudent,33,false,kanjidic-en
-k-n1-1211,控,コウ,ひか(える);ひか(え),KHỐNG,11,Withdraw; Draw In; Hold Back; Refrain From,33,false,kanjidic-en
-k-n1-1212,握,アク,にぎ(る),ÁC,12,Grip; Hold; Mould Sushi; Bribe,33,false,kanjidic-en
-k-n1-1213,宙,チュウ,,TRỤ,8,Mid-air; Air; Space; Sky,33,false,kanjidic-en
-k-n1-1214,俊,シュン,,TUẤN,9,Sagacious; Genius; Excellence,33,false,kanjidic-en
-k-n1-1215,銭,セン;ゼン,ぜに;すき,TIỀN,14,Coin; .01 Yen; Money,33,false,kanjidic-en
-k-n1-1216,渋,ジュウ;シュウ,しぶ;しぶ(い);しぶ(る),SÁP,11,Astringent; Hesitate; Reluctant; Have Diarrhea,33,false,kanjidic-en
-k-n1-1217,銃,ジュウ,つつ,SÚNG,14,Gun; Arms,33,false,kanjidic-en
-k-n1-1218,操,ソウ;サン,みさお;あやつ(る),THAO,16,Maneuver; Manipulate; Operate; Steer,33,false,kanjidic-en
-k-n1-1219,携,ケイ,たずさ(える);たずさ(わる),HUỀ,13,Portable; Carry (in Hand); Armed With; Bring Along,33,false,kanjidic-en
-k-n1-1220,診,シン,み(る),CHẨN,12,Checkup; Seeing; Diagnose; Examine,33,false,kanjidic-en
-k-n1-1221,託,タク,かこつ(ける);かこ(つ);かこ(つける),THÁC,10,Consign; Requesting; Entrusting With; Pretend,33,false,kanjidic-en
-k-n1-1222,撮,サツ,と(る);つま(む);ど(り),TOÁT,15,Snapshot; Take Pictures,33,false,kanjidic-en
-k-n1-1223,誕,タン,,ĐẢN,15,Nativity; Be Born; Declension; Lie,33,false,kanjidic-en
-k-n1-1224,侵,シン,おか(す),XÂM,9,Encroach; Invade; Raid; Trespass,33,false,kanjidic-en
-k-n1-1225,括,カツ,くく(る),QUÁT,9,Fasten; Tie Up; Arrest; Constrict,33,false,kanjidic-en
-k-n1-1226,謝,シャ,あやま(る),TẠ,17,Apologize; Thank; Refuse,33,false,kanjidic-en
-k-n1-1227,駆,ク,か(ける);か(る),KHU,14,Drive; Run; Gallop; Advance,33,false,kanjidic-en
-k-n1-1228,透,トウ,す(く);す(かす);す(ける);とう(る),THẤU,10,Transparent; Permeate; Filter; Penetrate,33,false,kanjidic-en
-k-n1-1229,津,シン,つ,TÂN,9,Haven; Port; Harbor; Ferry,33,false,kanjidic-en
-k-n1-1230,壁,ヘキ,かべ,BÍCH,16,Wall; Lining (stomach); Fence,34,false,kanjidic-en
-k-n1-1231,稲,トウ;テ,いね;いな,ĐẠO,14,Rice Plant,34,false,kanjidic-en
-k-n1-1232,仮,カ;ケ,かり,GIẢ,6,Sham; Temporary; Interim; Assumed (name),34,false,kanjidic-en
-k-n1-1233,裂,レツ,さ(く);さ(ける);ぎ(れ),LIỆT,12,Split; Rend; Tear,34,false,kanjidic-en
-k-n1-1234,敏,ビン,さとい,MẪN,10,Cleverness; Agile; Alert,34,false,kanjidic-en
-k-n1-1235,是,ゼ;シ,これ;この;ここ,THỊ,9,Just So; This; Right; Justice,34,false,kanjidic-en
-k-n1-1236,排,ハイ,,BÀI,11,Repudiate; Exclude; Expel; Reject,34,false,kanjidic-en
-k-n1-1237,裕,ユウ,,DỤ,12,Abundant; Rich; Fertile,34,false,kanjidic-en
-k-n1-1238,堅,ケン,かた(い);がた(い),KIÊN,12,Strict; Hard; Solid; Tough,34,false,kanjidic-en
-k-n1-1239,訳,ヤク,わけ,DỊCH,11,Translate; Reason; Circumstance; Case,34,false,kanjidic-en
-k-n1-1240,芝,シ,しば,CHI,6,Turf; Lawn,34,false,kanjidic-en
-k-n1-1241,綱,コウ,つな,CƯƠNG,14,Hawser; Class (genus); Rope; Cord,34,false,kanjidic-en
-k-n1-1242,典,テン;デン,,ĐIỂN,8,Code; Ceremony; Law; Rule,34,false,kanjidic-en
-k-n1-1243,賀,ガ,,HẠ,12,Congratulations; Joy,34,false,kanjidic-en
-k-n1-1244,扱,ソウ;キュウ,あつか(い);あつか(う);あつか(る);こ(く),TRÁP,6,Handle; Entertain; Thresh; Strip,34,false,kanjidic-en
-k-n1-1245,顧,コ,かえり(みる),CỐ,21,Look Back; Review; Examine Oneself; Turn Around,34,false,kanjidic-en
-k-n1-1246,看,カン,み(る),KHÁN,9,Watch Over; See,34,false,kanjidic-en
-k-n1-1247,訟,ショウ,,TỤNG,11,Sue; Accuse,34,false,kanjidic-en
-k-n1-1248,戒,カイ,いまし(める),GIỚI,7,Commandment,34,false,kanjidic-en
-k-n1-1249,祉,シ,,CHỈ,8,Welfare; Happiness,34,false,kanjidic-en
-k-n1-1250,誉,ヨ,ほま(れ);ほ(める),DỰ,13,Reputation; Praise; Honor; Glory,34,false,kanjidic-en
-k-n1-1251,歓,カン,よろこ(ぶ),HOAN,15,Delight; Joy,34,false,kanjidic-en
-k-n1-1252,奏,ソウ,かな(でる),TẤU,9,Play Music; Speak To A Ruler; Complete,34,false,kanjidic-en
-k-n1-1253,勧,カン;ケン,すす(める),KHUYẾN,13,Persuade; Recommend; Advise; Encourage,34,false,kanjidic-en
-k-n1-1254,騒,ソウ,さわ(ぐ);うれい;さわ(がしい),TAO,18,Boisterous; Make Noise; Clamor; Disturb,34,false,kanjidic-en
-k-n1-1255,閥,バツ,,PHIỆT,14,Clique; Lineage; Pedigree; Faction,34,false,kanjidic-en
-k-n1-1256,甲,コウ;カン,きのえ,GIÁP,5,Armor; High (voice); A Grade; First Class,34,false,kanjidic-en
-k-n1-1257,縄,ジョウ,なわ;ただ(す),THẰNG,15,Straw Rope; Cord,34,false,kanjidic-en
-k-n1-1258,郷,キョウ;ゴウ,さと,HƯƠNG,11,Home Town; Village; Native Place; District,34,false,kanjidic-en
-k-n1-1259,揺,ヨウ,ゆ(れる);ゆ(る);ゆ(らぐ);ゆ(るぐ),DAO,12,Swing; Shake; Sway; Rock,34,false,kanjidic-en
-k-n1-1260,免,メン,まぬか(れる);まぬが(れる),MIỄN,8,Excuse; Dismissal,34,false,kanjidic-en
-k-n1-1261,既,キ,すで(に),KÝ,10,Previously; Already; Long Ago,34,false,kanjidic-en
-k-n1-1262,薦,セン,すす(める),TIẾN,16,Recommend; Mat; Advise; Encourage,34,false,kanjidic-en
-k-n1-1263,隣,リン,とな(る);となり,LÂN,16,Neighboring,34,false,kanjidic-en
-k-n1-1264,華,カ;ケ,はな,HOA,10,Splendor; Flower; Petal; Shine,34,false,kanjidic-en
-k-n1-1265,範,ハン,,PHẠM,15,Pattern; Example; Model,34,false,kanjidic-en
-k-n1-1266,隠,イン;オン,かく(す);かく(し);かく(れる);かか(す),ẨN,14,Conceal; Hide; Cover,34,false,kanjidic-en
-k-n1-1267,徳,トク,,ĐỨC,14,Benevolence; Virtue; Goodness; Commanding Respect,34,false,kanjidic-en
-k-n1-1268,哲,テツ,さとい;あきらか,TRIẾT,10,Philosophy; Clear,34,false,kanjidic-en
-k-n1-1269,杉,サン,すぎ,SAM,7,Cedar; Cryptomeria,34,false,kanjidic-en
-k-n1-1270,釈,シャク;セキ,とく;す(てる);ゆる(す),THÍCH,11,Explanation,34,false,kanjidic-en
-k-n1-1271,己,コ;キ,おのれ;つちのと;な,KỶ,3,Self,34,false,kanjidic-en
-k-n1-1272,妥,ダ,,THỎA,7,Gentle; Peace; Depravity,34,false,kanjidic-en
-k-n1-1273,威,イ,おど(す);おど(し);おど(かす),UY,9,Intimidate; Dignity; Majesty; Menace,34,false,kanjidic-en
-k-n1-1274,豪,ゴウ,えら(い),HÀO,14,Overpowering; Great; Powerful; Excelling,34,false,kanjidic-en
-k-n1-1275,熊,ユウ,くま,HÙNG,14,Bear,34,false,kanjidic-en
-k-n1-1276,滞,タイ;テイ,とどこお(る),TRỆ,13,Stagnate; Be Delayed; Overdue; Arrears,34,false,kanjidic-en
-k-n1-1277,微,ビ,かす(か),VI,13,Delicate; Minuteness; Insignificance,34,false,kanjidic-en
-k-n1-1278,隆,リュウ,,LONG,11,Hump; High; Noble; Prosperity,34,false,kanjidic-en
-k-n1-1279,症,ショウ,,CHỨNG,10,Symptoms; Illness,34,false,kanjidic-en
-k-n1-1280,暫,ザン,しばら(く),TẠM,15,Temporarily; A While; Moment; Long Time,34,false,kanjidic-en
-k-n1-1281,忠,チュウ,,TRUNG,8,Loyalty; Fidelity; Faithfulness,34,false,kanjidic-en
-k-n1-1282,倉,ソウ,くら,THƯƠNG,10,Godown; Warehouse; Storehouse; Cellar,34,false,kanjidic-en
-k-n1-1283,肝,カン,きも,CAN,7,Liver; Pluck; Nerve; Chutzpah,34,false,kanjidic-en
-k-n1-1284,喚,カン,わめ(く),HOÁN,12,Yell; Cry; Call; Scream,34,false,kanjidic-en
-k-n1-1285,沿,エン,そ(う);ぞ(い),DUYÊN,8,Run Alongside; Follow Along; Run Along; Lie Along,34,false,kanjidic-en
-k-n1-1286,妙,ミョウ;ビョウ,たえ,DIỆU,7,Exquisite; Strange; Queer; Mystery,34,false,kanjidic-en
-k-n1-1287,唱,ショウ,とな(える),XƯỚNG,11,Chant; Recite; Call Upon; Yell,35,false,kanjidic-en
-k-n1-1288,索,サク,,SÁCH,10,Cord; Rope; Searching; Inquiring,35,false,kanjidic-en
-k-n1-1289,誠,セイ,まこと,THÀNH,13,Sincerity; Admonish; Warn; Prohibit,35,false,kanjidic-en
-k-n1-1290,襲,シュウ,おそ(う);かさ(ね),TẬP,22,Attack; Advance On; Succeed To; Pile,35,false,kanjidic-en
-k-n1-1291,懇,コン,ねんご(ろ),KHẨN,17,Sociable; Kind; Courteous; Hospitable,35,false,kanjidic-en
-k-n1-1292,俳,ハイ,,BÀI,10,Haiku; Actor,35,false,kanjidic-en
-k-n1-1293,柄,ヘイ,がら;え;つか,BÍNH,9,Design; Pattern; Build; Nature,35,false,kanjidic-en
-k-n1-1294,驚,キョウ,おどろ(く);おどろ(かす),KINH,22,Wonder; Be Surprised; Frightened; Amazed,35,false,kanjidic-en
-k-n1-1295,麻,マ;マア,あさ,MA,11,Hemp; Flax; Numb,35,false,kanjidic-en
-k-n1-1296,剤,ザイ;スイ;セイ,かる;けず(る),TỄ,10,Dose; Medicine; Drug,35,false,kanjidic-en
-k-n1-1297,瀬,ライ,せ,LẠI,19,Rapids; Current; Torrent; Shallows,35,false,kanjidic-en
-k-n1-1298,趣,シュ,おもむき;おもむ(く),THÚ,15,Purport; Gist; Elegance; Interest,35,false,kanjidic-en
-k-n1-1299,陥,カン,おちい(る);おとしい(れる),HÃM,10,Collapse; Fall Into; Cave In; Fall (castle),35,false,kanjidic-en
-k-n1-1300,斎,サイ,とき;つつし(む);ものいみ;い(む),TRAI,11,Purification; Buddhist Food; Room; Worship,35,false,kanjidic-en
-k-n1-1301,貫,カン,つらぬ(く);ぬ(く);ぬき,QUÁN,11,Pierce; 8 1/3lbs; Penetrate; Brace,35,false,kanjidic-en
-k-n1-1302,仙,セン;セント,,TIÊN,5,Hermit; Wizard; Cent,35,false,kanjidic-en
-k-n1-1303,慰,イ,なぐさ(める);なぐさ(む),ÚY,15,Consolation; Amusement; Seduce; Cheer,35,false,kanjidic-en
-k-n1-1304,序,ジョ,つい(で);ついで,TỰ,7,Preface; Beginning; Order; Precedence,35,false,kanjidic-en
-k-n1-1305,旬,ジュン;シュン,,TUẦN,6,Decameron; Ten-day Period; Season (for Specific Products),35,false,kanjidic-en
-k-n1-1306,兼,ケン,か(ねる),KIÊM,10,Concurrently; And; Beforehand; In Advance,35,false,kanjidic-en
-k-n1-1307,聖,セイ;ショウ,ひじり,THÁNH,13,Holy; Saint; Sage; Master,35,false,kanjidic-en
-k-n1-1308,旨,シ,むね;うま(い),CHỈ,6,Delicious; Relish; Show A Liking For; Purport,35,false,kanjidic-en
-k-n1-1309,即,ソク,つ(く);つ(ける);すなわ(ち),TỨC,7,Instant; Namely; As Is; Conform,35,false,kanjidic-en
-k-n1-1310,柳,リュウ,やなぎ,LIỄU,9,Willow,35,false,kanjidic-en
-k-n1-1311,舎,シャ;セキ,やど(る),XÁ,8,Cottage; Inn; Hut; House,35,false,kanjidic-en
-k-n1-1312,偽,ギ;カ,いつわ(る);にせ;いつわ(り),NGỤY,11,Falsehood; Lie; Deceive; Pretend,35,false,kanjidic-en
-k-n1-1313,覇,ハ;ハク,はたがしら,BÁ,19,Hegemony; Supremacy; Leadership; Champion,35,false,kanjidic-en
-k-n1-1314,詳,ショウ,くわ(しい);つまび(らか),TƯỜNG,13,Detailed; Full; Minute; Accurate,35,false,kanjidic-en
-k-n1-1315,抵,テイ,,ĐỂ,8,Resist; Reach; Touch,35,false,kanjidic-en
-k-n1-1316,脅,キョウ,おびや(かす);おど(す);おど(かす),HIẾP,10,Threaten; Coerce,35,false,kanjidic-en
-k-n1-1317,茂,モ,しげ(る),MẬU,8,Overgrown; Grow Thick; Be Luxuriant,35,false,kanjidic-en
-k-n1-1318,犠,ギ;キ,いけにえ,HY,17,Sacrifice,35,false,kanjidic-en
-k-n1-1319,旗,キ,はた,KỲ,14,National Flag; Banner; Standard,35,false,kanjidic-en
-k-n1-1320,距,キョ,へだ(たる);けづめ,CỰ,12,Long-distance; Spur; Fetlock,35,false,kanjidic-en
-k-n1-1321,雅,ガ,みや(び),NHÃ,13,Gracious; Elegant; Graceful; Refined,35,false,kanjidic-en
-k-n1-1322,飾,ショク,かざ(る);かざ(り),SỨC,13,Decorate; Ornament; Adorn; Embellish,35,false,kanjidic-en
-k-n1-1323,網,モウ,あみ,VÕNG,14,Netting; Network,35,false,kanjidic-en
-k-n1-1324,竜,リュウ;リョウ;ロウ,たつ;いせ,LONG,10,Dragon; Imperial,35,false,kanjidic-en
-k-n1-1325,詩,シ,うた,THI,13,Poem; Poetry,35,false,kanjidic-en
-k-n1-1326,繁,ハン,しげ(る);しげ(く),PHỒN,16,Luxuriant; Thick; Overgrown; Frequency,35,false,kanjidic-en
-k-n1-1327,翼,ヨク,つばさ,DỰC,17,Wing; Plane; Flank,35,false,kanjidic-en
-k-n1-1328,潟,セキ,かた;がた,TÍCH,15,Lagoon,35,false,kanjidic-en
-k-n1-1329,敵,テキ,かたき;あだ;かな(う),ĐỊCH,15,Enemy; Foe; Opponent,35,false,kanjidic-en
-k-n1-1330,魅,ミ,,MỊ,15,Fascination; Charm; Bewitch,35,false,kanjidic-en
-k-n1-1331,嫌,ケン;ゲン,きら(う);きら(い);いや,HIỀM,13,Dislike; Detest; Hate,35,false,kanjidic-en
-k-n1-1332,斉,セイ;サイ,そろ(う);ひと(しい);ひと(しく);あたる,TỀ,8,Adjusted; Alike; Equal; Similar Variety Of,35,false,kanjidic-en
-k-n1-1333,敷,フ,し(く);し(き),PHU,15,Spread; Pave; Sit; Promulgate,35,false,kanjidic-en
-k-n1-1334,擁,ヨウ,,ỦNG,16,Hug; Embrace; Possess; Protect,35,false,kanjidic-en
-k-n1-1335,圏,ケン,かこ(い),KHUYÊN,12,Sphere; Circle; Radius; Range,35,false,kanjidic-en
-k-n1-1336,酸,サン,す(い),TOAN,14,Acid; Bitterness; Sour; Tart,35,false,kanjidic-en
-k-n1-1337,罰,バツ;バチ;ハツ,ばっ(する),PHẠT,14,Penalty; Punishment,35,false,kanjidic-en
-k-n1-1338,滅,メツ,ほろ(びる);ほろ(ぶ);ほろ(ぼす),DIỆT,13,Destroy; Ruin; Overthrow; Perish,35,false,kanjidic-en
-k-n1-1339,礎,ソ,いしずえ,SỞ,18,Cornerstone; Foundation Stone,35,false,kanjidic-en
-k-n1-1340,腐,フ,くさ(る);くさ(れる);くさ(れ);くさ(らす),HỦ,14,Rot; Decay; Sour,35,false,kanjidic-en
-k-n1-1341,脚,キャク;キャ;カク,あし,CƯỚC,11,Skids; Leg; Undercarriage; Lower Part,35,false,kanjidic-en
-k-n1-1342,潮,チョウ,しお;うしお,TRIỀU,15,Tide; Salt Water; Opportunity,35,false,kanjidic-en
-k-n1-1343,梅,バイ,うめ,MAI,10,Plum,35,false,kanjidic-en
-k-n1-1344,尽,ジン;サン,つ(くす);づ(くし);つ(く);づ(く),TẬN,6,Exhaust; Use Up; Run Out Of; Deplete,35,false,kanjidic-en
-k-n1-1345,僕,ボク,しもべ,BỘC,14,Me; I (male); Servant; Manservant,36,false,kanjidic-en
-k-n1-1346,桜,オウ;ヨウ,さくら,ANH,10,Cherry,36,false,kanjidic-en
-k-n1-1347,滑,カツ;コツ,すべ(る);なめ(らか),HOẠT,13,Slippery; Slide; Slip; Flunk,36,false,kanjidic-en
-k-n1-1348,孤,コ,,CÔ,9,Orphan; Alone,36,false,kanjidic-en
-k-n1-1349,炎,エン,ほのお,VIÊM,8,Inflammation; Flame; Blaze,36,false,kanjidic-en
-k-n1-1350,賠,バイ,,BỒI,15,Compensation; Indemnify,36,false,kanjidic-en
-k-n1-1351,句,ク,,CÚ,5,Phrase; Clause; Sentence; Passage,36,false,kanjidic-en
-k-n1-1352,鋼,コウ,はがね,CƯƠNG,16,Steel,36,false,kanjidic-en
-k-n1-1353,頑,ガン,かたく,NGOAN,13,Stubborn; Foolish; Firmly,36,false,kanjidic-en
-k-n1-1354,鎖,サ,くさり;とざ(す),TỎA,18,Chain; Irons; Connection,36,false,kanjidic-en
-k-n1-1355,彩,サイ,いろど(る),THÁI,11,Coloring; Paint; Makeup,36,false,kanjidic-en
-k-n1-1356,摩,マ,ま(する);さす(る);す(る),MA,15,Chafe; Rub; Polish; Grind,36,false,kanjidic-en
-k-n1-1357,励,レイ,はげ(む);はげ(ます),LỆ,7,Encourage; Be Diligent; Inspire,36,false,kanjidic-en
-k-n1-1358,縦,ジュウ,たて,TUNG,16,Vertical; Length; Height; Self-indulgent,36,false,kanjidic-en
-k-n1-1359,輝,キ,かがや(く),HUY,15,Radiance; Shine; Sparkle; Gleam,36,false,kanjidic-en
-k-n1-1360,蓄,チク,たくわ(える),SÚC,13,Amass; Raise; Hoard; Store,36,false,kanjidic-en
-k-n1-1361,軸,ジク,,TRỤC,12,Axis; Pivot; Stem; Stalk,36,false,kanjidic-en
-k-n1-1362,巡,ジュン,めぐ(る);めぐ(り),TUẦN,6,Patrol; Go Around; Circumference,36,false,kanjidic-en
-k-n1-1363,稼,カ,かせ(ぐ),GIÁ,15,Earnings; Work; Earn Money,36,false,kanjidic-en
-k-n1-1364,瞬,シュン,またた(く);まじろ(ぐ),THUẤN,18,Wink; Blink; Twinkle,36,false,kanjidic-en
-k-n1-1365,砲,ホウ,,PHÁO,10,Cannon; Gun,36,false,kanjidic-en
-k-n1-1366,噴,フン,ふ(く),PHÚN,15,Erupt; Spout; Emit; Flush Out,36,false,kanjidic-en
-k-n1-1367,誇,コ,ほこ(る),KHOA,13,Boast; Be Proud; Pride; Triumphantly,36,false,kanjidic-en
-k-n1-1368,祥,ショウ,さいわ(い);きざ(し);よ(い);つまび(らか),TƯỜNG,10,Auspicious; Happiness; Blessedness; Good Omen,36,false,kanjidic-en
-k-n1-1369,牲,セイ,,SINH,9,Animal Sacrifice; Offering,36,false,kanjidic-en
-k-n1-1370,秩,チツ,,TRẬT,10,Regularity; Salary; Order,36,false,kanjidic-en
-k-n1-1371,帝,テイ,みかど,ĐẾ,9,Sovereign; The Emperor; God; Creator,36,false,kanjidic-en
-k-n1-1372,唆,サ,そそ(る);そそのか(す),TOA,10,Tempt; Seduce; Instigate; Promote,36,false,kanjidic-en
-k-n1-1373,阻,ソ,はば(む),TRỞ,8,Thwart; Separate From; Prevent; Obstruct,36,false,kanjidic-en
-k-n1-1374,泰,タイ,,THÁI,10,Peaceful; Calm; Peace; Easy,36,false,kanjidic-en
-k-n1-1375,賄,ワイ,まかな(う),HỐI,13,Bribe; Board; Supply; Finance,36,false,kanjidic-en
-k-n1-1376,撲,ボク,,PHÁC,15,Slap; Strike; Hit; Beat,36,false,kanjidic-en
-k-n1-1377,堀,クツ,ほり,QUẬT,11,Ditch; Moat; Canal,36,false,kanjidic-en
-k-n1-1378,菊,キク,,CÚC,11,Chrysanthemum,36,false,kanjidic-en
-k-n1-1379,絞,コウ,しぼ(る);し(める);し(まる),GIẢO,12,Strangle; Constrict; Wring,36,false,kanjidic-en
-k-n1-1380,縁,エン;-ネン,ふち;ふちど(る);ゆかり;よすが,DUYÊN,15,Affinity; Relation; Connection; Edge,36,false,kanjidic-en
-k-n1-1381,唯,ユイ;イ,ただ,DUY,11,Solely; Only; Merely; Simply,36,false,kanjidic-en
-k-n1-1382,膨,ボウ,ふく(らむ);ふく(れる),BÀNH,16,Swell; Get Fat; Thick,36,false,kanjidic-en
-k-n1-1383,矢,シ,や,THỈ,5,Dart; Arrow,36,false,kanjidic-en
-k-n1-1384,耐,タイ,た(える),NẠI,9,-proof; Enduring,36,false,kanjidic-en
-k-n1-1385,塾,ジュク,,THỤC,14,Cram School; Private School,36,false,kanjidic-en
-k-n1-1386,漏,ロウ,も(る);も(れる);も(らす),LẬU,14,Leak; Escape; Time,36,false,kanjidic-en
-k-n1-1387,慶,ケイ,よろこ(び),KHÁNH,15,Jubilation; Congratulate; Rejoice; Be Happy,36,false,kanjidic-en
-k-n1-1388,猛,モウ,,MÃNH,11,Fierce; Rave; Rush; Become Furious,36,false,kanjidic-en
-k-n1-1389,芳,ホウ,かんば(しい),PHƯƠNG,7,Perfume; Balmy; Favorable; Fragrant,36,false,kanjidic-en
-k-n1-1390,懲,チョウ,こ(りる);こ(らす);こ(らしめる),TRỪNG,18,Penal; Chastise; Punish; Discipline,36,false,kanjidic-en
-k-n1-1391,剣,ケン,つるぎ,KIẾM,10,Sabre; Sword; Blade; Clock Hand,36,false,kanjidic-en
-k-n1-1392,彰,ショウ,,CHƯƠNG,14,Patent; Clear,36,false,kanjidic-en
-k-n1-1393,棋,キ,ご,KỲ,12,Chess Piece; Japanese Chess; Shogi,36,false,kanjidic-en
-k-n1-1394,丁,チョウ;テイ;チン,ひのと,ĐINH,2,"Street; Ward; Town; Counter For Guns, Tools, Leaves Or Cakes Of Something",36,false,kanjidic-en
-k-n1-1395,恒,コウ,つね;つねに,HẰNG,9,Constancy; Always,36,false,kanjidic-en
-k-n1-1396,揚,ヨウ,あ(げる);あ(げ);あ(がる),DƯƠNG,12,Raise; Elevate; Hoist; Praise,36,false,kanjidic-en
-k-n1-1397,冒,ボウ,おか(す),MẠO,9,Risk; Face; Defy; Dare,36,false,kanjidic-en
-k-n1-1398,倫,リン,,LUÂN,10,Ethics; Companion,36,false,kanjidic-en
-k-n1-1399,陳,チン,ひ(ねる),TRẦN,11,Exhibit; State; Relate; Explain,36,false,kanjidic-en
-k-n1-1400,憶,オク,,ỨC,16,Recollection; Think; Remember,36,false,kanjidic-en
-k-n1-1401,潜,セン,ひそ(む);もぐ(る);かく(れる);くぐ(る),TIỀM,15,Submerge; Conceal; Hide; Lower (voice),36,false,kanjidic-en
-k-n1-1402,梨,リ,なし,LÊ,11,Pear Tree,37,false,kanjidic-en
-k-n1-1403,仁,ジン;ニ;ニン,,NHÂN,4,Humanity; Virtue; Benevolence; Charity,37,false,kanjidic-en
-k-n1-1404,克,コク,か(つ),KHẮC,7,Overcome; Kindly; Skillfully,37,false,kanjidic-en
-k-n1-1405,岳,ガク,たけ,NHẠC,8,Point; Peak; Mountain,37,false,kanjidic-en
-k-n1-1406,概,ガイ,おおむ(ね),KHÁI,14,Outline; Condition; Approximation; Generally,37,false,kanjidic-en
-k-n1-1407,拘,コウ,かか(わる),CÂU,8,Arrest; Seize; Concerned; Adhere To,37,false,kanjidic-en
-k-n1-1408,墓,ボ,はか,MỘ,13,Grave; Tomb,37,false,kanjidic-en
-k-n1-1409,黙,モク;ボク,だま(る);もだ(す),MẶC,15,Silence; Become Silent; Stop Speaking; Leave As Is,37,false,kanjidic-en
-k-n1-1410,須,ス;シュ,すべから(く);すべし;ひげ;まつ,TU,12,Ought; By All Means; Necessarily,37,false,kanjidic-en
-k-n1-1411,偏,ヘン,かたよ(る),THIÊN,11,Partial; Side; Left-side Radical; Inclining,37,false,kanjidic-en
-k-n1-1412,雰,フン,,PHÂN,12,Atmosphere; Fog,37,false,kanjidic-en
-k-n1-1413,遇,グウ,あ(う),NGỘ,12,Meet; Encounter; Interview; Treat,37,false,kanjidic-en
-k-n1-1414,諮,シ,はか(る),TƯ,16,Consult With,37,false,kanjidic-en
-k-n1-1415,狭,キョウ;コウ,せま(い);せば(める);せば(まる);さ,HIỆP,9,Cramped; Narrow; Contract; Tight,37,false,kanjidic-en
-k-n1-1416,卓,タク,,TRÁC,8,Eminent; Table; Desk; High,37,false,kanjidic-en
-k-n1-1417,亀,キ;キュウ;キン,かめ,QUY,11,Tortoise; Turtle,37,false,kanjidic-en
-k-n1-1418,糧,リョウ;ロウ,かて,LƯƠNG,18,Provisions; Food; Bread,37,false,kanjidic-en
-k-n1-1419,簿,ボ,,BỘ,19,Register; Record Book,37,false,kanjidic-en
-k-n1-1420,炉,ロ,いろり,LÔ,8,Hearth; Furnace; Kiln; Reactor,37,false,kanjidic-en
-k-n1-1421,牧,ボク,まき,MỤC,8,Breed; Care For; Shepherd; Feed,37,false,kanjidic-en
-k-n1-1422,殊,シュ,こと,THÙ,10,Particularly; Especially; Exceptionally,37,false,kanjidic-en
-k-n1-1423,殖,ショク,ふ(える);ふ(やす),THỰC,12,Augment; Increase; Multiply; Raise,37,false,kanjidic-en
-k-n1-1424,艦,カン,,HẠM,21,Warship,37,false,kanjidic-en
-k-n1-1425,輩,ハイ,ばら;やから;やかい;ともがら,BỐI,15,Comrade; Fellow; People; Companions,37,false,kanjidic-en
-k-n1-1426,穴,ケツ,あな,HUYỆT,5,Hole; Aperture; Slit; Cave,37,false,kanjidic-en
-k-n1-1427,奇,キ,く(しき);あや(しい);くし;めずら(しい),KỲ,8,Strange; Strangeness; Curiosity,37,false,kanjidic-en
-k-n1-1428,慢,マン,,MẠN,14,Ridicule; Laziness,37,false,kanjidic-en
-k-n1-1429,鶴,カク,つる,HẠC,21,Crane; Stork,37,false,kanjidic-en
-k-n1-1430,謀,ボウ;ム,はか(る);たばか(る);はかりごと,MƯU,16,Conspire; Cheat; Impose On; Plan,37,false,kanjidic-en
-k-n1-1431,暖,ダン;ノン,あたた(か);あたた(かい);あたた(まる);あたた(める),NOÃN,13,Warmth,37,false,kanjidic-en
-k-n1-1432,拍,ハク;ヒョウ,,PHÁCH,8,Clap; Beat (music),37,false,kanjidic-en
-k-n1-1433,朗,ロウ,ほが(らか);あき(らか),LÃNG,10,Melodious; Clear; Bright; Serene,37,false,kanjidic-en
-k-n1-1434,寛,カン,くつろ(ぐ);ひろ(い);ゆる(やか),KHOAN,13,Tolerant; Leniency; Generosity; Relax,37,false,kanjidic-en
-k-n1-1435,覆,フク,おお(う);くつがえ(す);くつがえ(る),PHÚC,18,Capsize; Cover; Shade; Mantle,37,false,kanjidic-en
-k-n1-1436,胞,ホウ,,BÀO,9,Placenta; Sac; Sheath,37,false,kanjidic-en
-k-n1-1437,泣,キュウ,な(く),KHẤP,8,Cry; Weep; Moan,37,false,kanjidic-en
-k-n1-1438,隔,カク,へだ(てる);へだ(たる),CÁCH,13,Isolate; Alternate; Distance; Separate,37,false,kanjidic-en
-k-n1-1439,浄,ジョウ;セイ,きよ(める);きよ(い),TỊNH,9,Clean; Purify; Cleanse; Exorcise,37,false,kanjidic-en
-k-n1-1440,没,ボツ;モツ,おぼ(れる);しず(む);ない,MỘT,7,Drown; Sink; Hide; Fall Into,37,false,kanjidic-en
-k-n1-1441,暇,カ,ひま;いとま,HẠ,13,Spare Time; Rest; Leisure; Time,37,false,kanjidic-en
-k-n1-1442,肺,ハイ,,PHẾ,9,Lungs,37,false,kanjidic-en
-k-n1-1443,貞,テイ,さだ,TRINH,9,Upright; Chastity; Constancy; Righteousness,37,false,kanjidic-en
-k-n1-1444,鑑,カン,かんが(みる);かがみ,GIÁM,23,Specimen; Take Warning From; Learn From,37,false,kanjidic-en
-k-n1-1445,飼,シ,か(う),TỰ,13,Domesticate; Raise; Keep; Feed,37,false,kanjidic-en
-k-n1-1446,陰,イン,かげ;かげ(る),ÂM,11,Shade; Yin; Negative; Sex Organs,37,false,kanjidic-en
-k-n1-1447,銘,メイ,,MINH,14,Inscription; Signature (of Artisan),37,false,kanjidic-en
-k-n1-1448,随,ズイ,まにま(に);したが(う),TÙY,12,Follow; Though; Notwithstanding; While,37,false,kanjidic-en
-k-n1-1449,烈,レツ,はげ(しい),LIỆT,10,Ardent; Violent; Vehement; Furious,37,false,kanjidic-en
-k-n1-1450,尋,ジン,たず(ねる);ひろ,TẦM,12,Inquire; Fathom; Look For,37,false,kanjidic-en
-k-n1-1451,稿,コウ,わら;したがき,CẢO,15,Draft; Copy; Manuscript; Straw,37,false,kanjidic-en
-k-n1-1452,丹,タン,に,ĐAN,4,Rust-colored; Red; Red Lead; Pills,37,false,kanjidic-en
-k-n1-1453,啓,ケイ,ひら(く);さと(す),KHẢI,11,Disclose; Open; Say,37,false,kanjidic-en
-k-n1-1454,丘,キュウ,おか,KHÂU,5,Hill; Knoll,37,false,kanjidic-en
-k-n1-1455,棟,トウ,むね;むな,ĐỐNG,12,Ridgepole; Ridge,37,false,kanjidic-en
-k-n1-1456,壌,ジョウ,つち,NHƯỠNG,16,Lot; Earth; Soil,37,false,kanjidic-en
-k-n1-1457,漫,マン,みだり(に);そぞ(ろ),MẠN,14,Cartoon; Involuntarily; Unrestrained; In Spite Of Oneself,37,false,kanjidic-en
-k-n1-1458,玄,ゲン,くろ;くろ(い),HUYỀN,5,Mysterious; Occultness; Black; Deep,37,false,kanjidic-en
-k-n1-1459,粘,ネン,ねば(る),NIÊM,11,Sticky; Glutinous; Greasy; Persevere,38,false,kanjidic-en
-k-n1-1460,悟,ゴ,さと(る),NGỘ,10,Enlightenment; Perceive; Discern; Realize,38,false,kanjidic-en
-k-n1-1461,舗,ホ,,PHỐ,15,Shop; Store; Pave,38,false,kanjidic-en
-k-n1-1462,妊,ニン;ジン,はら(む);みごも(る),NHÂM,7,Pregnancy,38,false,kanjidic-en
-k-n1-1463,熟,ジュク,う(れる),THỤC,15,Mellow; Ripen; Mature; Acquire Skill,38,false,kanjidic-en
-k-n1-1464,恩,オン,,ÂN,10,Grace; Kindness; Goodness; Favor,38,false,kanjidic-en
-k-n1-1465,騰,トウ,あが(る);のぼ(る),ĐẰNG,20,Leaping Up; Jumping Up; Rising; Advancing,38,false,kanjidic-en
-k-n1-1466,往,オウ,い(く);いにしえ;さき(に);ゆ(く),VÃNG,8,Journey; Travel; Chase Away; Let Go,38,false,kanjidic-en
-k-n1-1467,豆,トウ;ズ,まめ,ĐẬU,7,Beans; Pea; Midget,38,false,kanjidic-en
-k-n1-1468,遂,スイ,と(げる);つい(に),TOẠI,12,Consummate; Accomplish; Attain; Commit (suicide),38,false,kanjidic-en
-k-n1-1469,狂,キョウ,くる(う);くる(おしい);くるお(しい),CUỒNG,7,Lunatic; Insane; Crazy; Confuse,38,false,kanjidic-en
-k-n1-1470,岐,キ;ギ,,KỲ,7,Branch Off; Fork In Road; Scene; Arena,38,false,kanjidic-en
-k-n1-1471,陛,ヘイ,,BỆ,10,Highness; Steps (of Throne),38,false,kanjidic-en
-k-n1-1472,緯,イ,よこいと;ぬき,VĨ,16,Horizontal; Woof; Left & Right; (parallels Of) Latitude,38,false,kanjidic-en
-k-n1-1473,培,バイ,つちか(う),BỒI,11,Cultivate; Foster,38,false,kanjidic-en
-k-n1-1474,衰,スイ,おとろ(える),SUY,10,Decline; Wane; Weaken,38,false,kanjidic-en
-k-n1-1475,艇,テイ,,ĐĨNH,13,Rowboat; Small Boat,38,false,kanjidic-en
-k-n1-1476,屈,クツ,かが(む);かが(める),KHUẤT,8,Yield; Bend; Flinch; Submit,38,false,kanjidic-en
-k-n1-1477,径,ケイ,みち;こみち;さしわたし;ただちに,KÍNH,8,Diameter; Path; Method,38,false,kanjidic-en
-k-n1-1478,淡,タン,あわ(い),ĐẠM,11,Thin; Faint; Pale; Fleeting,38,false,kanjidic-en
-k-n1-1479,抽,チュウ,ひき,TRỪU,8,Pluck; Pull; Extract; Excel,38,false,kanjidic-en
-k-n1-1480,披,ヒ,,PHI,8,Expose; Open,38,false,kanjidic-en
-k-n1-1481,廷,テイ,,ĐÌNH,7,Courts; Imperial Court; Government Office,38,false,kanjidic-en
-k-n1-1482,錦,キン,にしき,CẨM,16,Brocade; Fine Dress; Honors,38,false,kanjidic-en
-k-n1-1483,准,ジュン,,CHUẨN,10,Quasi-; Semi-; Associate,38,false,kanjidic-en
-k-n1-1484,暑,ショ,あつ(い),THỬ,12,Sultry; Hot; Summer Heat,38,false,kanjidic-en
-k-n1-1485,奨,ショウ;ソウ,すす(める),TƯỞNG,13,Exhort; Urge; Encourage,38,false,kanjidic-en
-k-n1-1486,浸,シン,ひた(す);ひた(る);つ(かる),TẨM,10,Immersed; Soak; Dip; Steep,38,false,kanjidic-en
-k-n1-1487,剰,ジョウ,あまつさえ;あま(り);あま(る),THẶNG,11,Surplus; Besides,38,false,kanjidic-en
-k-n1-1488,胆,タン,きも,ĐẢM,9,Gall Bladder; Courage; Pluck; Nerve,38,false,kanjidic-en
-k-n1-1489,繊,セン,,TIÊM,17,Slender; Fine; Thin Kimono,38,false,kanjidic-en
-k-n1-1490,駒,ク,こま,CÂU,15,Pony; Horse; Colt,38,false,kanjidic-en
-k-n1-1491,虚,キョ;コ,むな(しい);うつ(ろ),HƯ,11,Void; Emptiness; Unpreparedness; Crack,38,false,kanjidic-en
-k-n1-1492,霊,レイ;リョウ,たま,LINH,15,Spirits; Soul,38,false,kanjidic-en
-k-n1-1493,帳,チョウ,とばり,TRƯỚNG,11,Notebook; Account Book; Album; Curtain,38,false,kanjidic-en
-k-n1-1494,悔,カイ,く(いる);く(やむ);くや(しい),HỐI,9,Repent; Regret,38,false,kanjidic-en
-k-n1-1495,諭,ユ,さと(す),DỤ,16,Rebuke; Admonish; Charge; Warn,38,false,kanjidic-en
-k-n1-1496,惨,サン;ザン,みじ(め);いた(む);むご(い),THẢM,11,Wretched; Disaster; Cruelty; Harsh,38,false,kanjidic-en
-k-n1-1497,虐,ギャク,しいた(げる),NGƯỢC,9,Tyrannize; Oppress,38,false,kanjidic-en
-k-n1-1498,翻,ホン;ハン,ひるがえ(る);ひるがえ(す),PHIÊN,18,Flip; Turn Over; Wave; Flutter,38,false,kanjidic-en
-k-n1-1499,墜,ツイ,お(ちる);お(つ),TRỤY,15,Crash; Fall (down),38,false,kanjidic-en
-k-n1-1500,沼,ショウ,ぬま,CHIỂU,8,Marsh; Lake; Bog; Swamp,38,false,kanjidic-en
-k-n1-1501,据,キョ,す(える);す(わる),CỨ,11,Set; Lay A Foundation; Install; Equip,38,false,kanjidic-en
-k-n1-1502,肥,ヒ,こ(える);こえ;こ(やす);こ(やし),PHÌ,8,Fertilizer; Get Fat; Fertile; Manure,38,false,kanjidic-en
-k-n1-1503,徐,ジョ,おもむ(ろに),TỪ,10,Gradually; Slowly; Deliberately; Gently,38,false,kanjidic-en
-k-n1-1504,糖,トウ,,ĐƯỜNG,16,Sugar,38,false,kanjidic-en
-k-n1-1505,搭,トウ,,ĐÁP,12,Board; Load (a Vehicle); Ride,38,false,kanjidic-en
-k-n1-1506,盾,ジュン,たて,THUẪN,9,Shield; Escutcheon; Pretext,38,false,kanjidic-en
-k-n1-1507,脈,ミャク,すじ,MẠCH,10,Vein; Pulse; Hope,38,false,kanjidic-en
-k-n1-1508,滝,ロウ;ソウ,たき,LANG,13,Waterfall; Rapids; Cascade,38,false,kanjidic-en
-k-n1-1509,軌,キ,,QUỸ,9,Rut; Wheel; Track; Model,38,false,kanjidic-en
-k-n1-1510,俵,ヒョウ,たわら,BIỂU,10,Bag; Bale; Sack; Counter For Bags,38,false,kanjidic-en
-k-n1-1511,妨,ボウ,さまた(げる),PHƯƠNG,7,Disturb; Prevent; Hamper; Obstruct,38,false,kanjidic-en
-k-n1-1512,擦,サツ,す(る);す(れる);ず(れ);こす(る),SÁT,17,Grate; Rub; Scratch; Scrape,38,false,kanjidic-en
-k-n1-1513,鯨,ゲイ,くじら,KÌNH,19,Whale,38,false,kanjidic-en
-k-n1-1514,荘,ソウ;ショウ;チャン,ほうき;おごそ(か),TRANG,9,Villa; Inn; Cottage; Feudal Manor,38,false,kanjidic-en
-k-n1-1515,諾,ダク,,NẶC,15,Consent; Assent; Agreement,38,false,kanjidic-en
-k-n1-1516,雷,ライ,かみなり;いかずち;いかづち,LÔI,13,Thunder; Lightning Bolt,39,false,kanjidic-en
-k-n1-1517,漂,ヒョウ,ただよ(う),PHIÊU,14,Drift; Float (on Liquid),39,false,kanjidic-en
-k-n1-1518,懐,カイ;エ,ふところ;なつ(かしい);なつ(かしむ);なつ(く),HOÀI,16,Pocket; Feelings; Heart; Yearn,39,false,kanjidic-en
-k-n1-1519,勘,カン,,KHÁM,11,Intuition; Perception; Check; Compare,39,false,kanjidic-en
-k-n1-1520,栽,サイ,,TÀI,10,Plantation; Planting,39,false,kanjidic-en
-k-n1-1521,拐,カイ,,QUẢI,8,Kidnap; Falsify,39,false,kanjidic-en
-k-n1-1522,駄,ダ;タ,,ĐÀ,14,Burdensome; Pack Horse; Horse Load; Send By Horse,39,false,kanjidic-en
-k-n1-1523,添,テン,そ(える);そ(う),THIÊM,11,Annexed; Accompany; Marry; Suit,39,false,kanjidic-en
-k-n1-1524,冠,カン,かんむり,QUAN,9,Crown; Best; Peerless,39,false,kanjidic-en
-k-n1-1525,斜,シャ,なな(め);はす,TÀ,11,Diagonal; Slanting; Oblique,39,false,kanjidic-en
-k-n1-1526,鏡,キョウ;ケイ,かがみ,KÍNH,19,Mirror; Speculum; Barrel-head; Round Rice-cake Offering,39,false,kanjidic-en
-k-n1-1527,浪,ロウ,,LÃNG,10,Wandering; Waves; Billows; Reckless,39,false,kanjidic-en
-k-n1-1528,亜,ア,つ(ぐ),Á,7,Asia; Rank Next; Come After; -ous,39,false,kanjidic-en
-k-n1-1529,覧,ラン,み(る),LÃM,17,Perusal; See,39,false,kanjidic-en
-k-n1-1530,詐,サ,いつわ(る),TRÁ,12,Lie; Falsehood; Deceive; Pretend,39,false,kanjidic-en
-k-n1-1531,壇,ダン;タン,,ĐÀN,16,Podium; Stage; Rostrum; Terrace,39,false,kanjidic-en
-k-n1-1532,勲,クン,いさお,HUÂN,15,Meritorious Deed; Merit,39,false,kanjidic-en
-k-n1-1533,魔,マ,,MA,21,Witch; Demon; Evil Spirit,39,false,kanjidic-en
-k-n1-1534,酬,シュウ;シュ;トウ,むく(いる),THÙ,13,Repay; Reward; Retribution,39,false,kanjidic-en
-k-n1-1535,紫,シ,むらさき,TỬ,12,Purple; Violet,39,false,kanjidic-en
-k-n1-1536,紋,モン,,VĂN,10,Family Crest; Figures,39,false,kanjidic-en
-k-n1-1537,卸,シャ,おろ(す);おろし;おろ(し),TÁ,9,Wholesale,39,false,kanjidic-en
-k-n1-1538,奮,フン,ふる(う),PHẤN,16,Stirred Up; Be Invigorated; Flourish,39,false,kanjidic-en
-k-n1-1539,欄,ラン,てすり,LAN,20,Column; Handrail; Blank; Space,39,false,kanjidic-en
-k-n1-1540,逸,イツ,そ(れる);そ(らす);はぐ(れる),DẬT,11,Deviate; Idleness; Leisure; Miss The Mark,39,false,kanjidic-en
-k-n1-1541,涯,ガイ,はて,NHAI,11,Horizon; Shore; Limit; Bound,39,false,kanjidic-en
-k-n1-1542,拓,タク,ひら(く),THÁC,8,Clear (the Land); Open; Break Up (land),39,false,kanjidic-en
-k-n1-1543,眼,ガン;ゲン,まなこ;め,NHÃN,11,Eyeball,39,false,kanjidic-en
-k-n1-1544,獄,ゴク,,NGỤC,14,Prison; Jail,39,false,kanjidic-en
-k-n1-1545,尚,ショウ,なお,THƯỢNG,8,Esteem; Furthermore; Still; Yet,39,false,kanjidic-en
-k-n1-1546,彫,チョウ,ほ(る);ぼ(り),ĐIÊU,11,Carve; Engrave; Chisel,39,false,kanjidic-en
-k-n1-1547,穏,オン,おだ(やか),ỔN,16,Calm; Quiet; Moderation,39,false,kanjidic-en
-k-n1-1548,顕,ケン,あきらか;あらわ(れる),HIỂN,18,Appear; Existing,39,false,kanjidic-en
-k-n1-1549,巧,コウ,たく(み);たく(む);うま(い),XẢO,5,Adroit; Skilled; Ingenuity,39,false,kanjidic-en
-k-n1-1550,矛,ム;ボウ,ほこ,MÂU,5,Halberd; Arms; Festival Float,39,false,kanjidic-en
-k-n1-1551,垣,エン,かき,VIÊN,9,Hedge; Fence; Wall,39,false,kanjidic-en
-k-n1-1552,欺,ギ,あざむ(く),KHI,12,Deceit; Cheat; Delude,39,false,kanjidic-en
-k-n1-1553,釣,チョウ,つ(る);つ(り),ĐIẾU,11,Angling; Fish; Catch; Allure,39,false,kanjidic-en
-k-n1-1554,粛,シュク;スク,つつし(む),TÚC,11,Solemn; Quietly; Softly,39,false,kanjidic-en
-k-n1-1555,愚,グ,おろ(か),NGU,13,Foolish; Folly; Absurdity; Stupid,39,false,kanjidic-en
-k-n1-1556,遭,ソウ,あ(う);あ(わせる),TAO,14,Encounter; Meet; Party; Association,39,false,kanjidic-en
-k-n1-1557,架,カ,か(ける);か(かる),GIÁ,9,Erect; Frame; Mount; Support,39,false,kanjidic-en
-k-n1-1558,鬼,キ,おに,QUỶ,10,Ghost; Devil,39,false,kanjidic-en
-k-n1-1559,庶,ショ,,THỨ,11,Commoner; All; Bastard,39,false,kanjidic-en
-k-n1-1560,稚,チ;ジ,いとけない;おさない;おくて;おでる,TRĨ,13,Immature; Young,39,false,kanjidic-en
-k-n1-1561,滋,ジ;シ,,TƯ,12,Nourishing; More & More; Be Luxuriant; Planting,39,false,kanjidic-en
-k-n1-1562,幻,ゲン,まぼろし,HUYỄN,4,Phantasm; Vision; Dream; Illusion,39,false,kanjidic-en
-k-n1-1563,煮,シャ,に(る);に;に(える);に(やす),CHỬ,12,Boil; Cook,39,false,kanjidic-en
-k-n1-1564,姫,キ,ひめ,CƠ,10,Princess,39,false,kanjidic-en
-k-n1-1565,誓,セイ,ちか(う),THỆ,14,Vow; Swear; Pledge,39,false,kanjidic-en
-k-n1-1566,把,ハ;ワ,,BẢ,7,Grasp; Faggot; Bunch; Counter For Bundles,39,false,kanjidic-en
-k-n1-1567,践,セン,ふ(む),TIỄN,13,Tread; Step On; Trample; Practice,39,false,kanjidic-en
-k-n1-1568,呈,テイ,,TRÌNH,7,Display; Offer; Present; Send,39,false,kanjidic-en
-k-n1-1569,疎,ソ;ショ,うと(い);うと(む);まば(ら),SƠ,12,Alienate; Rough; Neglect; Shun,39,false,kanjidic-en
-k-n1-1570,仰,ギョウ;コウ,あお(ぐ);おお(せ);お(っしゃる);おっしゃ(る),NGƯỠNG,6,Face-up; Look Up; Depend; Seek,39,false,kanjidic-en
-k-n1-1571,剛,ゴウ,,CƯƠNG,10,Sturdy; Strength,39,false,kanjidic-en
-k-n1-1572,疾,シツ,はや(い),TẬT,10,Rapidly,39,false,kanjidic-en
-k-n1-1573,征,セイ,,CHINH,8,Subjugate; Attack The Rebellious; Collect Taxes,40,false,kanjidic-en
-k-n1-1574,砕,サイ,くだ(く);くだ(ける),TOÁI,9,Smash; Break; Crush; Familiar,40,false,kanjidic-en
-k-n1-1575,謡,ヨウ,うた(い);うた(う),DAO,16,Song; Sing; Ballad; Noh Chanting,40,false,kanjidic-en
-k-n1-1576,嫁,カ,よめ;とつ(ぐ);い(く);ゆ(く),GIÁ,13,Marry Into; Bride,40,false,kanjidic-en
-k-n1-1577,謙,ケン,へりくだ(る),KHIÊM,17,Self-effacing; Humble Oneself; Condescend; Be Modest,40,false,kanjidic-en
-k-n1-1578,后,コウ;ゴ,きさき,HẬU,6,Empress; Queen; After; Behind,40,false,kanjidic-en
-k-n1-1579,嘆,タン,なげ(く);なげ(かわしい),THÁN,13,Sigh; Lament; Moan; Grieve,40,false,kanjidic-en
-k-n1-1580,菌,キン,,KHUẨN,11,Germ; Fungus; Bacteria,40,false,kanjidic-en
-k-n1-1581,鎌,レン;ケン,かま,LIÊM,18,Sickle; Scythe; Trick,40,false,kanjidic-en
-k-n1-1582,巣,ソウ,す;す(くう),SÀO,11,Nest; Rookery; Hive; Cobweb,40,false,kanjidic-en
-k-n1-1583,頻,ヒン,しき(りに),TẦN,17,Repeatedly; Recur,40,false,kanjidic-en
-k-n1-1584,琴,キン;ゴン,こと,CẦM,12,Harp; Koto,40,false,kanjidic-en
-k-n1-1585,班,ハン,,BAN,10,Squad; Corps; Unit; Group,40,false,kanjidic-en
-k-n1-1586,棚,ホウ,たな;だな,BẰNG,12,Shelf; Ledge; Rack; Mount,40,false,kanjidic-en
-k-n1-1587,潔,ケツ,いさぎよ(い),KHIẾT,15,Undefiled; Pure; Clean; Righteous,40,false,kanjidic-en
-k-n1-1588,酷,コク,ひど(い),KHỐC,14,Cruel; Severe; Atrocious; Unjust,40,false,kanjidic-en
-k-n1-1589,宰,サイ,,TỂ,10,Superintend; Manager; Rule,40,false,kanjidic-en
-k-n1-1590,廊,ロウ,,LANG,12,Corridor; Hall; Tower,40,false,kanjidic-en
-k-n1-1591,寂,ジャク;セキ,さび;さび(しい);さび(れる);さみ(しい),TỊCH,11,Loneliness; Quietly; Mellow; Mature,40,false,kanjidic-en
-k-n1-1592,伏,フク,ふ(せる);ふ(す),PHỤC,6,Prostrated; Bend Down; Bow; Cover,40,false,kanjidic-en
-k-n1-1593,碁,ゴ,,KỲ,13,Go,40,false,kanjidic-en
-k-n1-1594,俗,ゾク,,TỤC,9,Vulgar; Customs; Manners; Worldliness,40,false,kanjidic-en
-k-n1-1595,漠,バク,,MẠC,13,Vague; Obscure; Desert; Wide,40,false,kanjidic-en
-k-n1-1596,邪,ジャ,よこし(ま),TÀ,8,Wicked; Injustice; Wrong,40,false,kanjidic-en
-k-n1-1597,晶,ショウ,,TINH,12,Sparkle; Clear; Crystal,40,false,kanjidic-en
-k-n1-1598,墨,ボク,すみ,MẶC,14,Black Ink; India Ink; Ink Stick; Mexico,40,false,kanjidic-en
-k-n1-1599,鎮,チン,しず(める);しず(まる);おさえ,TRẤN,18,Tranquilize; Ancient Peace-preservation Centers,40,false,kanjidic-en
-k-n1-1600,洞,ドウ,ほら,ĐỘNG,9,Den; Cave; Excavation,40,false,kanjidic-en
-k-n1-1601,履,リ,は(く),LÝ,15,Perform; Complete; Footgear; Shoes,40,false,kanjidic-en
-k-n1-1602,劣,レツ,おと(る),LIỆT,6,Inferiority; Be Inferior To; Be Worse,40,false,kanjidic-en
-k-n1-1603,那,ナ;ダ,なに;なんぞ;いかん,NA,7,What?,40,false,kanjidic-en
-k-n1-1604,殴,オウ,なぐ(る),ẨU,8,Assault; Hit; Beat; Thrash,40,false,kanjidic-en
-k-n1-1605,娠,シン,,THẦN,10,With Child; Pregnancy,40,false,kanjidic-en
-k-n1-1606,奉,ホウ;ブ,たてまつ(る);まつ(る);ほう(ずる),PHỤNG,8,Observance; Offer; Present; Dedicate,40,false,kanjidic-en
-k-n1-1607,憂,ユウ,うれ(える);うれ(い);う(い);う(き),ƯU,15,Melancholy; Grieve; Lament; Be Anxious,40,false,kanjidic-en
-k-n1-1608,朴,ボク,ほう;ほお;えのき,PHÁC,6,Crude; Simple; Plain; Docile,40,false,kanjidic-en
-k-n1-1609,亭,テイ;チン,,ĐÌNH,9,Pavilion; Restaurant; Mansion; Arbor,40,false,kanjidic-en
-k-n1-1610,怪,カイ;ケ,あや(しい);あや(しむ),QUÁI,8,Suspicious; Mystery; Apparition,40,false,kanjidic-en
-k-n1-1611,酔,スイ,よ(う);よ(い);よ,TÚY,11,Drunk; Feel Sick; Poisoned; Elated,40,false,kanjidic-en
-k-n1-1612,惜,セキ,お(しい);お(しむ),TÍCH,11,Pity; Be Sparing Of; Frugal; Stingy,40,false,kanjidic-en
-k-n1-1613,穫,カク,,HOẠCH,18,Harvest; Reap,40,false,kanjidic-en
-k-n1-1614,佳,カ,,GIAI,8,Excellent; Beautiful; Good; Pleasing,40,false,kanjidic-en
-k-n1-1615,潤,ジュン,うるお(う);うるお(す);うる(む),NHUẬN,15,Wet; Be Watered; Profit By; Receive Benefits,40,false,kanjidic-en
-k-n1-1616,悼,トウ,いた(む),ĐIỆU,11,Lament; Grieve Over,40,false,kanjidic-en
-k-n1-1617,乏,ボウ,とぼ(しい);とも(しい),PHẠP,4,Destitution; Scarce; Limited,40,false,kanjidic-en
-k-n1-1618,該,ガイ,,CAI,13,Above-stated; The Said; That Specific,40,false,kanjidic-en
-k-n1-1619,赴,フ,おもむ(く),PHÓ,9,Proceed; Get; Become; Tend,40,false,kanjidic-en
-k-n1-1620,桑,ソウ,くわ,TANG,10,Mulberry,40,false,kanjidic-en
-k-n1-1621,髄,ズイ,,TỦY,19,Marrow; Pith; Essence,40,false,kanjidic-en
-k-n1-1622,虎,コ,とら,HỔ,8,Tiger; Drunkard,40,false,kanjidic-en
-k-n1-1623,盆,ボン,,BỒN,9,Basin; Lantern Festival; Tray,40,false,kanjidic-en
-k-n1-1624,穂,スイ,ほ,TUỆ,15,Ear; Ear (grain); Head; Crest (wave),40,false,kanjidic-en
-k-n1-1625,壮,ソウ,さかん,TRÁNG,6,Robust; Manhood; Prosperity,40,false,kanjidic-en
-k-n1-1626,堤,テイ,つつみ,ĐÊ,12,Dike; Bank; Embankment,40,false,kanjidic-en
-k-n1-1627,飢,キ,う(える),CƠ,10,Hungry; Starve,40,false,kanjidic-en
-k-n1-1628,傍,ボウ,かたわ(ら);わき;おか;はた,BÀNG,12,Bystander; Side; Besides; While,40,false,kanjidic-en
-k-n1-1629,疫,エキ;ヤク,,DỊCH,9,Epidemic,40,false,kanjidic-en
-k-n1-1630,累,ルイ,,LŨY,11,Accumulate; Involvement; Trouble; Tie Up,41,false,kanjidic-en
-k-n1-1631,痴,チ,し(れる);おろか,SI,13,Stupid; Foolish,41,false,kanjidic-en
-k-n1-1632,搬,ハン,,BÀN,13,Conveyor; Carry; Transport,41,false,kanjidic-en
-k-n1-1633,癒,ユ,い(える);いや(す);い(やす),DŨ,18,Healing; Cure; Quench (thirst); Wreak,41,false,kanjidic-en
-k-n1-1634,寸,スン,,THỐN,3,Measurement; Tenth Of A Shaku; A Little; Small,41,false,kanjidic-en
-k-n1-1635,郭,カク,くるわ,QUÁCH,11,Enclosure; Quarters; Fortification; Red-light District,41,false,kanjidic-en
-k-n1-1636,尿,ニョウ,ゆばり;いばり;しと,NIỆU,7,Urine,41,false,kanjidic-en
-k-n1-1637,凶,キョウ,,HUNG,4,Villain; Evil; Bad Luck; Disaster,41,false,kanjidic-en
-k-n1-1638,吐,ト,は(く);つ(く),THỔ,6,Spit; Vomit; Belch; Confess,41,false,kanjidic-en
-k-n1-1639,宴,エン,うたげ,YẾN,10,Banquet; Feast; Party,41,false,kanjidic-en
-k-n1-1640,賓,ヒン,,TÂN,15,V.i.p.; Guest,41,false,kanjidic-en
-k-n1-1641,虜,リョ;ロ,とりこ;とりく,LỖ,13,Captive; Barbarian; Low Epithet For The Enemy,41,false,kanjidic-en
-k-n1-1642,陶,トウ,すえ,ĐÀO,11,Pottery; Porcelain,41,false,kanjidic-en
-k-n1-1643,鐘,ショウ,かね,CHUNG,20,Bell; Gong; Chimes,41,false,kanjidic-en
-k-n1-1644,憾,カン,うら(む),HÁM,16,Remorse; Regret; Be Sorry,41,false,kanjidic-en
-k-n1-1645,磁,ジ,,TỪ,14,Magnet; Porcelain,41,false,kanjidic-en
-k-n1-1646,弥,ミ;ビ,や;いや;いよ(いよ);わた(る),DI,8,All The More; Increasingly,41,false,kanjidic-en
-k-n1-1647,昆,コン,,CÔN,8,Descendants; Elder Brother; Insect,41,false,kanjidic-en
-k-n1-1648,粗,ソ,あら(い);あら,THÔ,11,Coarse; Rough; Rugged,41,false,kanjidic-en
-k-n1-1649,訂,テイ,ただ(す),ĐÍNH,9,Revise; Correct; Decide,41,false,kanjidic-en
-k-n1-1650,芽,ガ,め,NHA,8,Bud; Sprout; Spear; Germ,41,false,kanjidic-en
-k-n1-1651,傘,サン,かさ,TẢN,12,Umbrella,41,false,kanjidic-en
-k-n1-1652,騎,キ,,KỴ,18,Equestrian; Riding On Horses; Counter For Equestrians,41,false,kanjidic-en
-k-n1-1653,寧,ネイ,むし(ろ),NINH,14,Rather; Preferably; Peaceful; Quiet,41,false,kanjidic-en
-k-n1-1654,循,ジュン,,TUẦN,12,Sequential; Follow,41,false,kanjidic-en
-k-n1-1655,忍,ニン,しの(ぶ);しの(ばせる),NHẪN,7,Endure; Bear; Put Up With; Conceal,41,false,kanjidic-en
-k-n1-1656,怠,タイ,おこた(る);なま(ける),ĐÃI,9,Neglect; Laziness,41,false,kanjidic-en
-k-n1-1657,如,ジョ;ニョ,ごと(し),NHƯ,6,Likeness; Like; Such As; As If,41,false,kanjidic-en
-k-n1-1658,寮,リョウ,,LIÊU,15,Dormitory; Hostel; Villa; Tea Pavillion,41,false,kanjidic-en
-k-n1-1659,鉛,エン,なまり,DUYÊN,13,Lead,41,false,kanjidic-en
-k-n1-1660,珠,シュ,たま,CHÂU,10,Pearl; Gem; Jewel,41,false,kanjidic-en
-k-n1-1661,凝,ギョウ,こ(る);こ(らす);こご(らす);こご(らせる),NGƯNG,16,Congeal; Freeze; Stiff; Be Absorbed In,41,false,kanjidic-en
-k-n1-1662,苗,ビョウ;ミョウ,なえ;なわ,MIÊU,8,Seedling; Sapling; Shoot,41,false,kanjidic-en
-k-n1-1663,獣,ジュウ,けもの;けだもの,THÚ,16,Animal; Beast,41,false,kanjidic-en
-k-n1-1664,哀,アイ,あわ(れ);あわ(れむ);かな(しい),AI,9,Pathetic; Grief; Sorrow; Pathos,41,false,kanjidic-en
-k-n1-1665,跳,チョウ,は(ねる);と(ぶ);と(び),KHIÊU,13,Hop; Leap Up; Spring; Jerk,41,false,kanjidic-en
-k-n1-1666,匠,ショウ,たくみ,TƯỢNG,6,Artisan; Workman; Carpenter,41,false,kanjidic-en
-k-n1-1667,垂,スイ,た(れる);た(らす);た(れ);なんなんと(す),THÙY,8,Droop; Suspend; Hang; Slouch,41,false,kanjidic-en
-k-n1-1668,蛇,ジャ;ダ;イ,へび,XÀ,11,Snake; Serpent; Hard Drinker,41,false,kanjidic-en
-k-n1-1669,澄,チョウ,す(む);す(ます),TRỪNG,15,Lucidity; Be Clear; Clear; Clarify,41,false,kanjidic-en
-k-n1-1670,縫,ホウ,ぬ(う),PHÙNG,16,Sew; Stitch; Embroider,41,false,kanjidic-en
-k-n1-1671,僧,ソウ,,TĂNG,13,Buddhist Priest; Monk,41,false,kanjidic-en
-k-n1-1672,眺,チョウ,なが(める),THIẾU,11,Stare; Watch; Look At; See,41,false,kanjidic-en
-k-n1-1673,呉,ゴ,く(れる);くれ,NGÔ,7,Give; Do Something For; Kingdom Of Wu,41,false,kanjidic-en
-k-n1-1674,凡,ボン;ハン,およ(そ);おうよ(そ);すべ(て),PHÀM,3,Commonplace; Ordinary; Mediocre,41,false,kanjidic-en
-k-n1-1675,憩,ケイ,いこ(い);いこ(う),KHẾ,16,Recess; Rest; Relax; Repose,41,false,kanjidic-en
-k-n1-1676,媛,エン,ひめ,VIỆN,12,Beautiful Woman; Princess,41,false,kanjidic-en
-k-n1-1677,溝,コウ,みぞ,CÂU,13,Gutter; Ditch; Sewer; Drain,41,false,kanjidic-en
-k-n1-1678,恭,キョウ,うやうや(しい),CUNG,10,Respect; Reverent,41,false,kanjidic-en
-k-n1-1679,刈,ガイ;カイ,か(る),NGẢI,4,Reap; Cut; Clip; Trim,41,false,kanjidic-en
-k-n1-1680,睡,スイ,ねむ(る);ねむ(い),THỤY,13,Drowsy; Sleep; Die,41,false,kanjidic-en
-k-n1-1681,錯,サク;シャク,,THÁC,16,Confused; Mix; Be In Disorder,41,false,kanjidic-en
-k-n1-1682,伯,ハク,,BÁ,7,Chief; Count; Earl; Uncle,41,false,kanjidic-en
-k-n1-1683,穀,コク,,CỐC,14,Cereals; Grain,41,false,kanjidic-en
-k-n1-1684,陵,リョウ,みささぎ,LĂNG,11,Mausoleum; Imperial Tomb; Mound; Hill,41,false,kanjidic-en
-k-n1-1685,霧,ム;ボウ;ブ,きり,VỤ,19,Fog; Mist,41,false,kanjidic-en
-k-n1-1686,魂,コン,たましい;たま,HỒN,14,Soul; Spirit,41,false,kanjidic-en
-k-n1-1687,弊,ヘイ,,TỆ,15,Abuse; Evil; Vice; Breakage,41,false,kanjidic-en
-k-n1-1688,妃,ヒ,きさき,PHI,6,Queen; Princess,42,false,kanjidic-en
-k-n1-1689,舶,ハク,,BẠC,11,Liner; Ship,42,false,kanjidic-en
-k-n1-1690,餓,ガ,う(える),NGẠ,15,Starve; Hungry; Thirst,42,false,kanjidic-en
-k-n1-1691,窮,キュウ;キョウ,きわ(める);きわ(まる);きわ(まり);きわ(み),CÙNG,15,Hard Up; Destitute; Suffer; Perplexed,42,false,kanjidic-en
-k-n1-1692,掌,ショウ,てのひら;たなごころ,CHƯỞNG,12,Manipulate; Rule; Administer; Conduct,42,false,kanjidic-en
-k-n1-1693,麗,レイ,うるわ(しい);うら(らか),LỆ,19,Lovely; Beautiful; Graceful; Resplendent,42,false,kanjidic-en
-k-n1-1694,臭,シュウ,くさ(い);にお(う);にお(い),XÚ,9,Stinking; Ill-smelling; Suspicious Looking; Odor,42,false,kanjidic-en
-k-n1-1695,悦,エツ,よろこ(ぶ);よろこ(ばす),DUYỆT,10,Ecstasy; Joy; Rapture,42,false,kanjidic-en
-k-n1-1696,刃,ジン;ニン,は;やいば;き(る),NHẬN,3,Blade; Sword; Edge,42,false,kanjidic-en
-k-n1-1697,縛,バク,しば(る),PHƯỢC,16,Truss; Arrest; Bind; Tie,42,false,kanjidic-en
-k-n1-1698,暦,レキ;リャク,こよみ,LỊCH,14,Calendar; Almanac,42,false,kanjidic-en
-k-n1-1699,宜,ギ,よろ(しい);よろ(しく),NGHI,8,Best Regards; Good,42,false,kanjidic-en
-k-n1-1700,盲,モウ,めくら,MANH,8,Blind; Blind Man; Ignoramus,42,false,kanjidic-en
-k-n1-1701,粋,スイ,いき,TÚY,10,Chic; Style; Purity; Essence,42,false,kanjidic-en
-k-n1-1702,辱,ジョク,はずかし(める),NHỤC,10,Embarrass; Humiliate; Shame,42,false,kanjidic-en
-k-n1-1703,轄,カツ,くさび,HẠT,17,Control; Wedge,42,false,kanjidic-en
-k-n1-1704,猿,エン,さる,VIÊN,13,Monkey,42,false,kanjidic-en
-k-n1-1705,弦,ゲン,つる,HUYỀN,8,Bowstring; Chord; Hypotenuse,42,false,kanjidic-en
-k-n1-1706,窒,チツ,,TRẤT,11,Plug Up; Obstruct,42,false,kanjidic-en
-k-n1-1707,炊,スイ,た(く);だ(き),XUY,8,Cook; Boil,42,false,kanjidic-en
-k-n1-1708,洪,コウ,,HỒNG,9,Deluge; Flood; Vast,42,false,kanjidic-en
-k-n1-1709,摂,セツ;ショウ,おさ(める);かね(る);と(る),NHIẾP,13,Vicarious; Surrogate; Act In Addition To; Take In,42,false,kanjidic-en
-k-n1-1710,飽,ホウ,あ(きる);あ(かす);あ(く),BÃO,13,Sated; Tired Of; Bored; Satiate,42,false,kanjidic-en
-k-n1-1711,冗,ジョウ,,NHŨNG,4,Superfluous; Uselessness,42,false,kanjidic-en
-k-n1-1712,桃,トウ,もも,ĐÀO,10,Peach,42,false,kanjidic-en
-k-n1-1713,狩,シュ,か(る);か(り);が(り),THÚ,9,Hunt; Raid; Gather,42,false,kanjidic-en
-k-n1-1714,朱,シュ,あけ,CHU,6,Vermilion; Cinnabar; Scarlet; Red,42,false,kanjidic-en
-k-n1-1715,渦,カ,うず,OA,12,Whirlpool; Eddy; Vortex,42,false,kanjidic-en
-k-n1-1716,紳,シン,,THÂN,11,Sire; Good Belt; Gentleman,42,false,kanjidic-en
-k-n1-1717,枢,スウ;シュ,とぼそ;からくり,KHU,8,Hinge; Pivot; Door,42,false,kanjidic-en
-k-n1-1718,碑,ヒ,いしぶみ,BI,14,Tombstone; Monument,42,false,kanjidic-en
-k-n1-1719,鍛,タン,きた(える),ĐOÀN,17,Forge; Discipline; Train,42,false,kanjidic-en
-k-n1-1720,刀,トウ,かたな;そり,ĐAO,2,Sword; Saber; Knife,42,false,kanjidic-en
-k-n1-1721,鼓,コ,つづみ,CỔ,13,Drum; Beat; Rouse; Muster,42,false,kanjidic-en
-k-n1-1722,裸,ラ,はだか,LÕA,13,Naked; Nude; Uncovered; Partially Clothed,42,false,kanjidic-en
-k-n1-1723,猶,ユウ;ユ,なお,DO,12,Furthermore; Still; Yet,42,false,kanjidic-en
-k-n1-1724,塊,カイ;ケ,かたまり;つちくれ,KHỐI,13,Clod; Lump; Chunk; Clot,42,false,kanjidic-en
-k-n1-1725,旋,セン,め(ぐる);いばり,TOÀN,11,Rotation; Go Around,42,false,kanjidic-en
-k-n1-1726,弓,キュウ,ゆみ,CUNG,3,"Bow; Bow (archery, Violin)",42,false,kanjidic-en
-k-n1-1727,幣,ヘイ,ぬさ,TỆ,15,Cash; Bad Habit; Humble Prefix; Gift,42,false,kanjidic-en
-k-n1-1728,膜,マク,,MÔ,14,Membrane,42,false,kanjidic-en
-k-n1-1729,扇,セン,おうぎ,PHIẾN,10,Fan; Folding Fan,42,false,kanjidic-en
-k-n1-1730,腸,チョウ,はらわた;わた,TRÀNG,13,Intestines; Guts; Bowels; Viscera,42,false,kanjidic-en
-k-n1-1731,槽,ソウ,ふね,TÀO,15,Vat; Tub; Tank,42,false,kanjidic-en
-k-n1-1732,慈,ジ,いつく(しむ),TỪ,13,Mercy,42,false,kanjidic-en
-k-n1-1733,伐,バツ;ハツ;カ,き(る);そむ(く);う(つ),PHẠT,6,Fell; Strike; Attack; Punish,42,false,kanjidic-en
-k-n1-1734,漬,シ,つ(ける);つ(かる);づ(け);づけ,TÝ,14,Pickling; Soak; Moisten; Steep,42,false,kanjidic-en
-k-n1-1735,糾,キュウ,ただ(す),CỦ,9,Twist; Ask; Investigate; Verify,42,false,kanjidic-en
-k-n1-1736,墳,フン,,PHẦN,15,Tomb; Mound,42,false,kanjidic-en
-k-n1-1737,坪,ヘイ,つぼ,BÌNH,8,Two-mat Area; Approx. Thirty-six Sq Ft,42,false,kanjidic-en
-k-n1-1738,紺,コン,,CÁM,11,Dark Blue; Navy,42,false,kanjidic-en
-k-n1-1739,娯,ゴ,,NGU,10,Recreation; Pleasure,42,false,kanjidic-en
-k-n1-1740,舌,ゼツ,した,THIỆT,6,Tongue; Reed; Clapper,42,false,kanjidic-en
-k-n1-1741,羅,ラ,うすもの,LA,19,Gauze; Thin Silk; Rome; Arrange,42,false,kanjidic-en
-k-n1-1742,峡,キョウ;コウ,はざま,HẠP,9,Gorge; Ravine,42,false,kanjidic-en
-k-n1-1743,俸,ホウ,,BỔNG,10,Stipend; Salary,42,false,kanjidic-en
-k-n1-1744,厘,リン,,LY,9,Rin; 1/10 Sen; 1/10 Bu,42,false,kanjidic-en
-k-n1-1745,峰,ホウ,みね;ね,PHONG,10,Summit; Peak,43,false,kanjidic-en
-k-n1-1746,醸,ジョウ,かも(す),NHƯỠNG,20,Brew; Cause,43,false,kanjidic-en
-k-n1-1747,弔,チョウ,とむら(う);とぶら(う),ĐIẾU,4,Condolences; Mourning; Funeral,43,false,kanjidic-en
-k-n1-1748,乙,オツ;イツ,おと;きのと,ẤT,1,The Latter; Duplicate; Strange; Witty,43,false,kanjidic-en
-k-n1-1749,汁,ジュウ,しる;つゆ,TRẤP,5,Soup; Juice; Broth; Sap,43,false,kanjidic-en
-k-n1-1750,尼,ニ,あま,NI,5,Nun,43,false,kanjidic-en
-k-n1-1751,遍,ヘン,あまね(く),BIẾN,12,Everywhere; Times; Widely; Generally,43,false,kanjidic-en
-k-n1-1752,衡,コウ,,HÀNH,16,Equilibrium; Measuring Rod; Scale,43,false,kanjidic-en
-k-n1-1753,薫,クン,かお(る),HUÂN,16,Send Forth Fragrance; Fragrant; Be Scented; Smoke (tobacco),43,false,kanjidic-en
-k-n1-1754,猟,リョウ,かり;か(る),LIỆP,11,Game-hunting; Shooting; Game; Bag,43,false,kanjidic-en
-k-n1-1755,羊,ヨウ,ひつじ,DƯƠNG,6,Sheep,43,false,kanjidic-en
-k-n1-1756,款,カン,,KHOẢN,12,Goodwill; Article; Section; Friendship,43,false,kanjidic-en
-k-n1-1757,閲,エツ,けみ(する),DUYỆT,15,Review; Inspection; Revision,43,false,kanjidic-en
-k-n1-1758,偵,テイ,,TRINH,11,Spy,43,false,kanjidic-en
-k-n1-1759,喝,カツ,,HÁT,11,Hoarse; Scold,43,false,kanjidic-en
-k-n1-1760,敢,カン,あ(えて);あ(えない);あ(えず),CẢM,12,Daring; Brave; Bold; Sad,43,false,kanjidic-en
-k-n1-1761,胎,タイ,,THAI,9,Womb; Uterus,43,false,kanjidic-en
-k-n1-1762,酵,コウ,,DIẾU,14,Fermentation,43,false,kanjidic-en
-k-n1-1763,憤,フン,いきどお(る),PHẪN,15,Aroused; Resent; Be Indignant; Anger,43,false,kanjidic-en
-k-n1-1764,豚,トン,ぶた,ĐỒN,11,Pork; Pig,43,false,kanjidic-en
-k-n1-1765,遮,シャ,さえぎ(る),GIÀ,14,Intercept; Interrupt; Obstruct,43,false,kanjidic-en
-k-n1-1766,扉,ヒ,とびら,PHI,12,Front Door; Title Page; Front Page,43,false,kanjidic-en
-k-n1-1767,硫,リュウ,,LƯU,12,Sulphur,43,false,kanjidic-en
-k-n1-1768,赦,シャ,,XÁ,11,Pardon; Forgiveness,43,false,kanjidic-en
-k-n1-1769,窃,セツ,ぬす(む);ひそ(か),THIẾT,9,Stealth; Steal; Secret; Private,43,false,kanjidic-en
-k-n1-1770,泡,ホウ,あわ,PHAO,8,Bubbles; Foam; Suds; Froth,43,false,kanjidic-en
-k-n1-1771,又,ユウ,また;また(の),HỰU,2,Or Again; Furthermore; On The Other Hand,43,false,kanjidic-en
-k-n1-1772,慨,ガイ,,KHÁI,13,Rue; Be Sad; Sigh; Lament,43,false,kanjidic-en
-k-n1-1773,紡,ボウ,つむ(ぐ),PHƯỞNG,10,Spinning,43,false,kanjidic-en
-k-n1-1774,恨,コン,うら(む);うら(めしい),HẬN,9,Regret; Bear A Grudge; Resentment; Malice,43,false,kanjidic-en
-k-n1-1775,肪,ボウ,,PHƯƠNG,8,Obese; Fat,43,false,kanjidic-en
-k-n1-1776,扶,フ,たす(ける),PHÙ,7,Aid; Help; Assist,43,false,kanjidic-en
-k-n1-1777,戯,ギ;ゲ,たわむ(れる);ざ(れる);じゃ(れる),HÝ,15,Frolic; Play; Sport,43,false,kanjidic-en
-k-n1-1778,忌,キ,い(む);い(み);い(まわしい),KỴ,7,Mourning; Abhor; Detestable; Death Anniversary,43,false,kanjidic-en
-k-n1-1779,濁,ダク;ジョク,にご(る);にご(す),TRỌC,16,Voiced; Uncleanness; Wrong; Nigori,43,false,kanjidic-en
-k-n1-1780,奔,ホン,はし(る),BÔN,8,Run; Bustle,43,false,kanjidic-en
-k-n1-1781,斗,ト;トウ,,ĐẨU,4,Big Dipper; Ten Sho (vol); Sake Dipper; Dots And Cross Radical (no. 68),43,false,kanjidic-en
-k-n1-1782,迅,ジン,,TẤN,6,Swift; Fast,43,false,kanjidic-en
-k-n1-1783,肖,ショウ,あやか(る),TIẾU,7,Resemblance,43,false,kanjidic-en
-k-n1-1784,鉢,ハチ;ハツ,,BÁT,13,Bowl; Rice Tub; Pot; Crown,43,false,kanjidic-en
-k-n1-1785,朽,キュウ,く(ちる),HỦ,6,Decay; Rot; Remain In Seclusion,43,false,kanjidic-en
-k-n1-1786,殻,カク;コク;バイ,から;がら,XÁC,11,Husk; Nut Shell,43,false,kanjidic-en
-k-n1-1787,享,キョウ;コウ,う(ける),HƯỞNG,8,Enjoy; Receive; Undergo; Answer (phone),43,false,kanjidic-en
-k-n1-1788,藩,ハン,,PHIÊN,18,Clan; Enclosure,43,false,kanjidic-en
-k-n1-1789,沙,サ;シャ,すな;よなげる,SA,7,Sand,43,false,kanjidic-en
-k-n1-1790,媒,バイ,なこうど,MÔI,12,Mediator; Go-between,43,false,kanjidic-en
-k-n1-1791,鶏,ケイ,にわとり;とり,KÊ,19,Chicken,43,false,kanjidic-en
-k-n1-1792,禅,ゼン;セン,しずか;ゆず(る),THIỀN,13,Zen; Silent Meditation,43,false,kanjidic-en
-k-n1-1793,嘱,ショク,しょく(する);たの(む),CHÚC,15,Entrust; Request; Send A Message,43,false,kanjidic-en
-k-n1-1794,胴,ドウ,,ĐỖNG,10,Trunk; Torso; Hull (ship); Hub Of Wheel,43,false,kanjidic-en
-k-n1-1795,迭,テツ,,ĐIỆT,8,Transfer; Alternation,43,false,kanjidic-en
-k-n1-1796,挿,ソウ,さ(す);はさ(む),SÁP,10,Insert; Put In; Graft; Wear (sword),43,false,kanjidic-en
-k-n1-1797,嵐,ラン,あらし,LAM,12,Storm; Tempest,43,false,kanjidic-en
-k-n1-1798,椎,ツイ;スイ,つち;う(つ),CHUY,12,Chinquapin; Mallet; Spine,43,false,kanjidic-en
-k-n1-1799,絹,ケン,きぬ,QUYÊN,13,Silk,43,false,kanjidic-en
-k-n1-1800,陪,バイ,,BỒI,11,Obeisance; Follow; Accompany; Attend On,43,false,kanjidic-en
-k-n1-1801,剖,ボウ,,PHẪU,10,Divide,43,false,kanjidic-en
-k-n1-1802,譜,フ,,PHỔ,19,Musical Score; Music; Note; Staff,44,false,kanjidic-en
-k-n1-1803,悠,ユウ,,DU,11,Permanence; Distant; Long Time; Leisure,44,false,kanjidic-en
-k-n1-1804,淑,シュク,しと(やか),THỤC,11,Graceful; Gentle; Pure,44,false,kanjidic-en
-k-n1-1805,帆,ハン,ほ,PHÀM,6,Sail,44,false,kanjidic-en
-k-n1-1806,暁,ギョウ;キョウ,あかつき;さと(る),HIỂU,12,Daybreak; Dawn; In The Event,44,false,kanjidic-en
-k-n1-1807,傑,ケツ,すぐ(れる),KIỆT,13,Greatness; Excellence,44,false,kanjidic-en
-k-n1-1808,笛,テキ,ふえ,ĐỊCH,11,Flute; Clarinet; Pipe; Whistle,44,false,kanjidic-en
-k-n1-1809,奴,ド,やつ;やっこ,NÔ,5,Guy; Slave; Manservant; Fellow,44,false,kanjidic-en
-k-n1-1810,錠,ジョウ,,ĐĨNH,16,Lock; Fetters; Shackles,44,false,kanjidic-en
-k-n1-1811,拳,ケン;ゲン,こぶし,QUYỀN,10,Fist,44,false,kanjidic-en
-k-n1-1812,遷,セン,うつ(る);うつ(す);みやこがえ,THIÊN,15,Transition; Move; Change,44,false,kanjidic-en
-k-n1-1813,拙,セツ,つたな(い),CHUYẾT,8,Bungling; Clumsy; Unskillful,44,false,kanjidic-en
-k-n1-1814,侍,ジ;シ,さむらい;はべ(る),THỊ,8,Waiter; Samurai; Wait Upon; Serve,44,false,kanjidic-en
-k-n1-1815,尺,シャク,,XÍCH,4,Shaku; Japanese Foot; Measure; Scale,44,false,kanjidic-en
-k-n1-1816,峠,,とうげ,(quốc tự),9,Mountain Peak; Mountain Pass; Climax; Crest,44,false,kanjidic-en
-k-n1-1817,篤,トク,あつ(い),ĐỐC,16,Fervent; Kind; Cordial; Serious,44,false,kanjidic-en
-k-n1-1818,渇,カツ,かわ(く),KHÁT,11,Thirst; Dry Up; Parch,44,false,kanjidic-en
-k-n1-1819,叔,シュク,,THÚC,8,Uncle; Youth,44,false,kanjidic-en
-k-n1-1820,雌,シ,め;めす;めん,THƯ,14,Feminine; Female,44,false,kanjidic-en
-k-n1-1821,堪,カン;タン,た(える);たま(る);こら(える);こた(える),KHAM,12,Withstand; Endure; Support; Resist,44,false,kanjidic-en
-k-n1-1822,叙,ジョ,つい(ず);ついで,TỰ,9,Confer; Relate; Narrate; Describe,44,false,kanjidic-en
-k-n1-1823,酢,サク,す,TẠC,12,Vinegar; Sour; Acid; Tart,44,false,kanjidic-en
-k-n1-1824,吟,ギン,,NGÂM,7,Versify; Singing; Recital,44,false,kanjidic-en
-k-n1-1825,逓,テイ,かわ(る);たがいに,ĐỆ,10,Relay; In Turn; Sending,44,false,kanjidic-en
-k-n1-1826,甚,ジン,はなは(だ);はなは(だしい),THẬM,9,Tremendously; Very; Great; Exceedingly,44,false,kanjidic-en
-k-n1-1827,崇,スウ,あが(める),SÙNG,11,Adore; Respect; Revere; Worship,44,false,kanjidic-en
-k-n1-1828,漆,シツ,うるし,TẤT,14,Lacquer; Varnish; Seven,44,false,kanjidic-en
-k-n1-1829,岬,コウ,みさき,GIÁP,8,Headland; Cape; Spit; Promontory,44,false,kanjidic-en
-k-n1-1830,癖,ヘキ,くせ;くせ(に),PHÍCH,18,Mannerism; Habit; Vice; Trait,44,false,kanjidic-en
-k-n1-1831,愉,ユ,たの(しい);たの(しむ),DU,12,Pleasure; Happy; Rejoice,44,false,kanjidic-en
-k-n1-1832,礁,ショウ,,TIỀU,17,Reef; Sunken Rock,44,false,kanjidic-en
-k-n1-1833,屯,トン,たむろ,ĐỒN,4,Barracks; Police Station; Camp; Ton,44,false,kanjidic-en
-k-n1-1834,姻,イン,,NHÂN,9,Matrimony; Marry,44,false,kanjidic-en
-k-n1-1835,擬,ギ,まが(い);もど(き),NGHĨ,17,Mimic; Aim (a Gun) At; Nominate; Imitate,44,false,kanjidic-en
-k-n1-1836,塀,ヘイ;ベイ,,BIÊN,12,Fence; Wall; (kokuji),44,false,kanjidic-en
-k-n1-1837,唇,シン,くちびる,THẦN,10,Lips,44,false,kanjidic-en
-k-n1-1838,睦,ボク;モク,むつ(まじい);むつ(む);むつ(ぶ),MỤC,13,Intimate; Friendly; Harmonious,44,false,kanjidic-en
-k-n1-1839,閑,カン,,NHÀN,12,Leisure,44,false,kanjidic-en
-k-n1-1840,幽,ユウ,ふか(い);かす(か);くら(い);しろ(い),U,9,Seclude; Confine To A Room; Deep; Profound,44,false,kanjidic-en
-k-n1-1841,曹,ソウ;ゾウ,,TÀO,11,Office; Official; Comrade; Fellow,44,false,kanjidic-en
-k-n1-1842,詠,エイ,よ(む);うた(う),VỊNH,12,Recitation; Poem; Song; Composing,44,false,kanjidic-en
-k-n1-1843,卑,ヒ,いや(しい);いや(しむ);いや(しめる),TI,9,Lowly; Base; Vile; Vulgar,44,false,kanjidic-en
-k-n1-1844,侮,ブ,あなど(る);あなず(る),VŨ,8,Scorn; Despise; Make Light Of; Contempt,44,false,kanjidic-en
-k-n1-1845,鋳,チュウ;イ;シュ,い(る),CHÚ,15,Casting; Mint,44,false,kanjidic-en
-k-n1-1846,抹,マツ,,MẠT,8,Rub; Paint; Erase,44,false,kanjidic-en
-k-n1-1847,尉,イ;ジョウ,,ÚY,11,Military Officer; Jailer; Old Man; Rank,44,false,kanjidic-en
-k-n1-1848,隷,レイ,したが(う);しもべ,LỆ,16,Slave; Servant; Prisoner; Criminal,44,false,kanjidic-en
-k-n1-1849,禍,カ,わざわい,HỌA,13,Calamity; Misfortune; Evil; Curse,44,false,kanjidic-en
-k-n1-1850,酪,ラク,,LẠC,13,Dairy Products; Whey; Broth; Fruit Juice,44,false,kanjidic-en
-k-n1-1851,茎,ケイ;キョウ,くき,HÀNH,8,Stalk; Stem,44,false,kanjidic-en
-k-n1-1852,帥,スイ,,SOÁI,9,Commander; Leading Troops; Governor,44,false,kanjidic-en
-k-n1-1853,逝,セイ,ゆ(く);い(く),THỆ,10,Departed; Die,44,false,kanjidic-en
-k-n1-1854,汽,キ,,KHÍ,7,Vapor; Steam,44,false,kanjidic-en
-k-n1-1855,匿,トク,かくま(う),NẶC,10,Hide; Shelter; Shield,44,false,kanjidic-en
-k-n1-1856,襟,キン,えり,KHÂM,18,Collar; Neck; Lapel; One's Inner Feelings,44,false,kanjidic-en
-k-n1-1857,蛍,ケイ,ほたる,HUỲNH,11,Lightning-bug; Firefly,44,false,kanjidic-en
-k-n1-1858,寡,カ,,QUẢ,14,Widow; Minority; Few,44,false,kanjidic-en
-k-n1-1859,痢,リ,,LỴ,12,Diarrhea,45,false,kanjidic-en
-k-n1-1860,庸,ヨウ,,DUNG,11,Commonplace; Ordinary; Employment,45,false,kanjidic-en
-k-n1-1861,坑,コウ,,KHANH,7,Pit; Hole,45,false,kanjidic-en
-k-n1-1862,藍,ラン,あい,LAM,18,Indigo,45,false,kanjidic-en
-k-n1-1863,賊,ゾク,,TẶC,13,Burglar; Rebel; Traitor; Robber,45,false,kanjidic-en
-k-n1-1864,搾,サク,しぼ(る),TRÁ,13,Squeeze,45,false,kanjidic-en
-k-n1-1865,畔,ハン,あぜ;くろ;ほとり,BẠN,10,Paddy Ridge; Levee,45,false,kanjidic-en
-k-n1-1866,唄,バイ,うた;うた(う),BÁI,10,Song; Ballad,45,false,kanjidic-en
-k-n1-1867,孔,コウ;ク,あな,KHỔNG,4,Cavity; Hole; Slit; Very,45,false,kanjidic-en
-k-n1-1868,呂,ロ;リョ,せぼね,LỮ,7,Spine; Backbone,45,false,kanjidic-en
-k-n1-1869,拷,ゴウ,,KHẢO,9,Torture; Beat,45,false,kanjidic-en
-k-n1-1870,嬢,ジョウ,むすめ,NƯƠNG,16,Lass; Girl; Miss; Daughter,45,false,kanjidic-en
-k-n1-1871,渓,ケイ,たに;たにがわ,KHÊ,11,Mountain Stream; Valley,45,false,kanjidic-en
-k-n1-1872,翁,オウ,おきな,ÔNG,10,Venerable Old Man,45,false,kanjidic-en
-k-n1-1873,廉,レン,,LIÊM,13,Bargain; Reason; Charge; Suspicion,45,false,kanjidic-en
-k-n1-1874,謹,キン,つつし(む),CẨN,17,Discreet; Reverently; Humbly,45,false,kanjidic-en
-k-n1-1875,瞳,ドウ;トウ,ひとみ,ĐỒNG,17,Pupil (of Eye),45,false,kanjidic-en
-k-n1-1876,湧,ユウ;ヨウ;ユ,わ(く),DŨNG,12,Boil; Ferment; Seethe; Uproar,45,false,kanjidic-en
-k-n1-1877,窯,ヨウ,かま,DIÊU,15,Kiln; Oven; Furnace,45,false,kanjidic-en
-k-n1-1878,褒,ホウ,ほ(める),BAO,15,Praise; Extol,45,false,kanjidic-en
-k-n1-1879,醜,シュウ,みにく(い);しこ,XÚ,17,Ugly; Unclean; Shame; Bad Looking,45,false,kanjidic-en
-k-n1-1880,升,ショウ,ます,THĂNG,4,Measuring Box; 1.8 Liter,45,false,kanjidic-en
-k-n1-1881,殉,ジュン,,TUẪN,10,Martyrdom; Follow By Resigning,45,false,kanjidic-en
-k-n1-1882,煩,ハン;ボン,わずら(う);わずら(わす);うるさ(がる);うるさ(い),PHIỀN,13,Anxiety; Trouble; Worry; Pain,45,false,kanjidic-en
-k-n1-1883,劾,ガイ,,HẶC,8,Censure; Criminal Investigation,45,false,kanjidic-en
-k-n1-1884,堕,ダ,お(ちる);くず(す);くず(れる),ĐỌA,12,Degenerate; Descend To; Lapse Into,45,false,kanjidic-en
-k-n1-1885,租,ソ,,TÔ,10,Tariff; Crop Tax; Borrowing,45,false,kanjidic-en
-k-n1-1886,桟,サン;セン,かけはし,SẠN,10,Scaffold; Cleat; Frame; Jetty,45,false,kanjidic-en
-k-n1-1887,婿,セイ,むこ,TẾ,12,Bridegroom; Son-in-law,45,false,kanjidic-en
-k-n1-1888,慕,ボ,した(う),MỘ,14,Pining; Yearn For; Love Dearly; Adore,45,false,kanjidic-en
-k-n1-1889,罷,ヒ,まか(り);や(める),BÃI,15,Quit; Stop; Leave; Withdraw,45,false,kanjidic-en
-k-n1-1890,矯,キョウ,た(める),KIỂU,17,Rectify; Straighten; Correct; Reform,45,false,kanjidic-en
-k-n1-1891,某,ボウ,それがし;なにがし,MỖ,9,So-and-so; One; A Certain; That Person,45,false,kanjidic-en
-k-n1-1892,囚,シュウ,とら(われる),TÙ,5,Captured; Criminal; Arrest; Catch,45,false,kanjidic-en
-k-n1-1893,虹,コウ,にじ,HỒNG,9,Rainbow,45,false,kanjidic-en
-k-n1-1894,泌,ヒツ;ヒ,,BÍ,8,Ooze; Flow; Soak In; Penetrate,45,false,kanjidic-en
-k-n1-1895,漸,ゼン,ようや(く);やや;ようよ(う);すす(む),TIỆM,14,Steadily; Gradually Advancing; Finally; Barely,45,false,kanjidic-en
-k-n1-1896,蚊,ブン,か,VĂN,10,Mosquito,45,false,kanjidic-en
-k-n1-1897,厄,ヤク,,ÁCH,4,Unlucky; Misfortune; Bad Luck; Disaster,45,false,kanjidic-en
-k-n1-1898,藻,ソウ,も,TẢO,19,Seaweed; Duckweed,45,false,kanjidic-en
-k-n1-1899,嫡,チャク;テキ,,ĐÍCH,14,Legitimate Wife; Direct Descent (non-bastard),45,false,kanjidic-en
-k-n1-1900,嚇,カク,おど(す),HÁCH,17,Menacing; Dignity; Majesty; Threaten,45,false,kanjidic-en
-k-n1-1901,凸,トツ,でこ,ĐỘT,5,Convex; Beetle Brow; Uneven,45,false,kanjidic-en
-k-n1-1902,韻,イン,,VẬN,19,Rhyme; Elegance; Tone,45,false,kanjidic-en
-k-n1-1903,霜,ソウ,しも,SƯƠNG,17,Frost,45,false,kanjidic-en
-k-n1-1904,硝,ショウ,,TIÊU,12,Nitrate; Saltpeter,45,false,kanjidic-en
-k-n1-1905,勅,チョク,いまし(める);みことのり,SẮC,9,Imperial Order,45,false,kanjidic-en
-k-n1-1906,棺,カン,,QUAN,12,Coffin; Casket,45,false,kanjidic-en
-k-n1-1907,儒,ジュ,,NHO,16,Confucian,45,false,kanjidic-en
-k-n1-1908,愁,シュウ,うれ(える);うれ(い),SẦU,13,Distress; Grieve; Lament; Be Anxious,45,false,kanjidic-en
-k-n1-1909,楼,ロウ,たかどの,LÂU,13,Watchtower; Lookout; High Building,45,false,kanjidic-en
-k-n1-1910,眉,ビ;ミ,まゆ,MI,9,Eyebrow,45,false,kanjidic-en
-k-n1-1911,薪,シン,たきぎ;まき,TÂN,16,Fuel; Firewood; Kindling,45,false,kanjidic-en
-k-n1-1912,褐,カツ,,HẠT,13,Brown; Woollen Kimono,45,false,kanjidic-en
-k-n1-1913,賜,シ,たまわ(る);たま(う);たも(う),TỨ,15,Grant; Gift; Boon; Results,45,false,kanjidic-en
-k-n1-1914,繕,ゼン,つくろ(う),THIỆN,18,Darning; Repair; Mend; Trim,45,false,kanjidic-en
-k-n1-1915,栓,セン,,XUYÊN,10,Plug; Bolt; Cork; Bung,45,false,kanjidic-en
-k-n1-1916,凹,オウ,くぼ(む);へこ(む);ぼこ,AO,5,Concave; Hollow; Sunken,46,false,kanjidic-en
-k-n1-1917,艶,エン,つや;なま(めかしい);あで(やか);つや(めく),DIỄM,19,Glossy; Luster; Glaze; Polish,46,false,kanjidic-en
-k-n1-1918,錬,レン,ね(る),LUYỆN,16,Tempering; Refine; Drill; Train,46,false,kanjidic-en
-k-n1-1919,衷,チュウ,,TRUNG,10,Inmost; Heart; Mind; Inside,46,false,kanjidic-en
-k-n1-1920,逐,チク,,TRỤC,10,Pursue; Drive Away; Chase; Accomplish,46,false,kanjidic-en
-k-n1-1921,斥,セキ,しりぞ(ける),XÍCH,5,Reject; Retreat; Recede; Withdraw,46,false,kanjidic-en
-k-n1-1922,詔,ショウ,みことのり,CHIẾU,12,Imperial Edict,46,false,kanjidic-en
-k-n1-1923,憧,ショウ;トウ;ドウ,あこが(れる),SUNG,15,Yearn After; Long For; Aspire To; Admire,46,false,kanjidic-en
-k-n1-1924,宵,ショウ,よい,TIÊU,10,Wee Hours; Evening; Early Night,46,false,kanjidic-en
-k-n1-1925,妄,モウ;ボウ,みだ(りに),VỌNG,6,Delusion; Unnecessarily; Without Authority; Reckless,46,false,kanjidic-en
-k-n1-1926,酌,シャク,く(む),CHƯỚC,10,Bar-tending; Serving Sake; The Host; Draw (water),46,false,kanjidic-en
-k-n1-1927,蚕,サン;テン,かいこ;こ,TẰM,10,Silkworm,46,false,kanjidic-en
-k-n1-1928,頒,ハン,わか(つ),BAN,13,Distribute; Disseminate; Partition; Understand,46,false,kanjidic-en
-k-n1-1929,肢,シ,,CHI,8,Limb; Arms & Legs,46,false,kanjidic-en
-k-n1-1930,謄,トウ,,ĐẰNG,17,Mimeograph; Copy,46,false,kanjidic-en
-k-n1-1931,嗣,シ,,TỰ,13,Heir; Succeed,46,false,kanjidic-en
-k-n1-1932,畝,ボウ;ホ;モ,せ;うね,MẪU,10,Furrow; Thirty Tsubo; Ridge; Rib,46,false,kanjidic-en
-k-n1-1933,抄,ショウ,,SAO,7,Extract; Selection; Summary; Copy,46,false,kanjidic-en
-k-n1-1934,爽,ソウ,あき(らか);さわ(やか);たがう,SẢNG,11,Refreshing; Bracing; Resonant; Sweet,46,false,kanjidic-en
-k-n1-1935,惰,ダ,,NỌA,12,Lazy; Laziness,46,false,kanjidic-en
-k-n1-1936,蛮,バン,えびす,MAN,12,Barbarian,46,false,kanjidic-en
-k-n1-1937,旺,オウ;キョウ;ゴウ,かがや(き);うつくし(い);さかん,VƯỢNG,8,Flourishing; Successful; Beautiful; Vigorous,46,false,kanjidic-en
-k-n1-1938,壱,イチ;イツ,ひとつ,NHẤT,7,One (in Documents),46,false,kanjidic-en
-k-n1-1939,瑠,ル;リュウ,,LƯU,14,Lapis Lazuli,46,false,kanjidic-en
-k-n1-1940,侯,コウ,,HẦU,9,Marquis; Lord; Daimyo,46,false,kanjidic-en
-k-n1-1941,弧,コ,,HỒ,9,Arc; Arch; Bow,46,false,kanjidic-en
-k-n1-1942,附,フ,つ(ける);つ(く),PHỤ,8,Affixed; Attach; Refer To; Append,46,false,kanjidic-en
-k-n1-1943,但,タン,ただ(し),ĐÃN,7,However; But,46,false,kanjidic-en
-k-n1-1944,芋,ウ,いも,DỤ,6,Potato,46,false,kanjidic-en
-k-n1-1945,婆,バ,ばば;ばあ,BÀ,11,Old Woman; Grandma; Wet Nurse,46,false,kanjidic-en
-k-n1-1946,倣,ホウ,なら(う),PHỎNG,10,Emulate; Imitate,46,false,kanjidic-en
-k-n1-1947,倹,ケン,つま(しい);つづまやか,KIỆM,10,Frugal; Economy; Thrifty,46,false,kanjidic-en
-k-n1-1948,繭,ケン,まゆ;きぬ,KIỂN,18,Cocoon,46,false,kanjidic-en
-k-n1-1949,伎,ギ;キ,わざ;わざおぎ,KỸ,6,Deed; Skill,46,false,kanjidic-en
-k-n1-1950,瞭,リョウ,あきらか,LIỄU,17,Clear,46,false,kanjidic-en
-k-n1-1951,且,ショ;ソ;ショウ,か(つ),THẢ,5,Moreover; Also; Furthermore,46,false,kanjidic-en
-k-n1-1952,旦,タン;ダン,あき(らか);あきら;ただし;あさ,ĐÁN,5,Daybreak; Dawn; Morning,46,false,kanjidic-en
-k-n1-1953,璃,リ,,LY,15,Glassy; Lapis Lazuli,46,false,kanjidic-en
-k-n1-1954,汰,タ;タイ,おご(る);にご(る);よな(げる),THÁI,7,Washing; Sieving; Filtering; Weeding Out,46,false,kanjidic-en
-k-n1-1955,謁,エツ,,YẾT,15,Audience; Audience (with King),46,false,kanjidic-en
-k-n1-1956,箇,カ;コ,,CÁ,14,Counter For Articles,46,false,kanjidic-en
-k-n1-1957,斤,キン,,CÂN,4,Axe; 1.32 Lb; Catty; Counter For Loaves Of Bread,46,false,kanjidic-en
-k-n1-1958,虞,グ,おそれ;おもんぱか(る);はか(る);うれ(える),NGU,13,Fear; Uneasiness; Anxiety; Concern,46,false,kanjidic-en
-k-n1-1959,墾,コン,は(る);ひら(く),KHẨN,16,Ground-breaking; Open Up Farmland,46,false,kanjidic-en
-k-n1-1960,采,サイ,と(る);いろどり,THÁI,8,Dice; Form; Appearance; Take,46,false,kanjidic-en
-k-n1-1961,爵,シャク,,TƯỚC,17,Baron; Peerage; Court Rank,46,false,kanjidic-en
-k-n1-1962,遵,ジュン,,TUÂN,15,Abide By; Follow; Obey; Learn,46,false,kanjidic-en
-k-n1-1963,塑,ソ,でく,TỐ,13,Model; Molding,46,false,kanjidic-en
-k-n1-1964,朕,チン,,TRẪM,10,Majestic Plural; Imperial We,46,false,kanjidic-en
-k-n1-1965,痘,トウ,,ĐẬU,12,Pox; Smallpox,46,false,kanjidic-en
-k-n1-1966,弐,ニ;ジ,ふた(つ);そえ,NHỊ,6,Ii; Two; Second,46,false,kanjidic-en
-k-n1-1967,賦,フ;ブ,,PHÚ,15,Levy; Ode; Prose; Poem,46,false,kanjidic-en
-k-n1-1968,丙,ヘイ,ひのえ,BÍNH,5,Third Class; 3rd; 3rd Calendar Sign,46,false,kanjidic-en
-k-n1-1969,耗,モウ;コウ,,HAO,10,Decrease,46,false,kanjidic-en
-k-n1-1970,冶,ヤ,い(る),DÃ,7,Melting; Smelting,46,false,kanjidic-en
-k-n1-1971,濫,ラン,みだ(りに);みだ(りがましい),LẠM,18,Excessive; Overflow; Spread Out,46,false,kanjidic-en
-k-n1-1972,吏,リ,,LẠI,6,Officer; An Official,46,false,kanjidic-en
+k-n1-1001,氏,シ,うじ,THỊ,4,"họ, dòng họ; ông (kính xưng)",30,false,kanjidic+vi
+k-n1-1002,統,トウ,す(べる);ほび(る),THỐNG,12,"thống nhất, tổng thể, cai quản",30,false,kanjidic+vi
+k-n1-1003,保,ホ;ホウ,たも(つ),BẢO,9,"bảo vệ, giữ gìn, bảo đảm",30,false,kanjidic+vi
+k-n1-1004,第,ダイ;テイ,,ĐỆ,11,"thứ (thứ tự), đệ",30,false,kanjidic+vi
+k-n1-1005,結,ケツ;ケチ,むす(ぶ);ゆ(う);ゆ(わえる),KẾT,12,"buộc, kết nối, kết thúc",30,false,kanjidic+vi
+k-n1-1006,派,ハ,,PHÁI,9,"phái, phe, nhóm",30,false,kanjidic+vi
+k-n1-1007,案,アン,つくえ,ÁN,10,"phương án, dự thảo, suy tính",30,false,kanjidic+vi
+k-n1-1008,策,サク,,SÁCH,12,"sách lược, kế hoạch, biện pháp",30,false,kanjidic+vi
+k-n1-1009,基,キ,もと;もとい,CƠ,11,"nền tảng, cơ sở, gốc",30,false,kanjidic+vi
+k-n1-1010,提,テイ;チョウ;ダイ,さ(げる),ĐỀ,12,"đưa ra, đề xuất, xách",30,false,kanjidic+vi
+k-n1-1011,挙,キョ,あ(げる);あ(がる);こぞ(る),CỬ,10,"nêu lên, cử hành, cử chỉ",30,false,kanjidic+vi
+k-n1-1012,応,オウ;ヨウ;-ノウ,あた(る);まさに;こた(える),ỨNG,7,"ứng đáp, đáp lại, ứng phó",30,false,kanjidic+vi
+k-n1-1013,企,キ,くわだ(てる);たくら(む),XÍ,6,"xí nghiệp, mưu tính, kế hoạch",30,false,kanjidic+vi
+k-n1-1014,検,ケン,しら(べる),KIỂM,12,"kiểm tra, điều tra",30,false,kanjidic+vi
+k-n1-1015,藤,トウ;ドウ,ふじ,ĐẰNG,18,cây tử đằng,30,false,kanjidic+vi
+k-n1-1016,沢,タク,さわ;うるお(い);うるお(す);つや,TRẠCH,7,đầm lầy; dồi dào,30,false,kanjidic+vi
+k-n1-1017,裁,サイ,た(つ);さば(く),TÀI,12,"cắt may; phán xử, tòa án",30,false,kanjidic+vi
+k-n1-1018,援,エン,,VIỆN,12,"cứu viện, giúp đỡ",30,false,kanjidic+vi
+k-n1-1019,施,シ;セ,ほどこ(す),THI,9,"thi hành, ban phát",30,false,kanjidic+vi
+k-n1-1020,井,セイ;ショウ,い,TỈNH,4,cái giếng,30,false,kanjidic+vi
+k-n1-1021,護,ゴ,まも(る),HỘ,20,"bảo hộ, che chở",30,false,kanjidic+vi
+k-n1-1022,展,テン,,TRIỂN,10,"mở rộng, triển khai, trưng bày",30,false,kanjidic+vi
+k-n1-1023,鮮,セン,あざ(やか),TIÊN,17,"tươi, rõ nét; Triều Tiên",30,false,kanjidic+vi
+k-n1-1024,視,シ,み(る),THỊ,11,"nhìn, xem xét, coi là",30,false,kanjidic+vi
+k-n1-1025,条,ジョウ;チョウ;デキ,えだ;すじ,ĐIỀU,7,"điều khoản, điều mục, vệt",30,false,kanjidic+vi
+k-n1-1026,幹,カン,みき,CÁN,13,"thân cây, cốt cán, chủ chốt",30,false,kanjidic+vi
+k-n1-1027,独,ドク;トク,ひと(り),ĐỘC,9,"một mình, độc lập; nước Đức",30,false,kanjidic+vi
+k-n1-1028,宮,キュウ;グウ;ク,みや,CUNG,10,"cung điện, đền thờ; hoàng tử, công chúa",30,false,kanjidic+vi
+k-n1-1029,衛,エイ;エ,,VỆ,16,"bảo vệ, phòng vệ",30,false,kanjidic+vi
+k-n1-1030,張,チョウ,は(る);は(り);ば(り),TRƯƠNG,11,"giương, căng ra, kéo dài",30,false,kanjidic+vi
+k-n1-1031,監,カン,,GIÁM,15,"giám sát, quản lý",30,false,kanjidic+vi
+k-n1-1032,審,シン,つまび(らか);つぶさ(に),THẨM,15,"thẩm tra, xét xử",30,false,kanjidic+vi
+k-n1-1033,義,ギ,,NGHĨA,13,"nghĩa, chính nghĩa, ý nghĩa",30,false,kanjidic+vi
+k-n1-1034,訴,ソ,うった(える),TỐ,12,"kiện tụng, tố cáo, kêu (đau)",30,false,kanjidic+vi
+k-n1-1035,株,シュ,かぶ,CHU,10,cổ phần; gốc cây,30,false,kanjidic+vi
+k-n1-1036,姿,シ,すがた,TƯ,9,"dáng vẻ, hình dáng",30,false,kanjidic+vi
+k-n1-1037,閣,カク,,CÁC,14,lầu gác; nội các,30,false,kanjidic+vi
+k-n1-1038,衆,シュウ;シュ,おお(い),CHÚNG,12,"đông người, quần chúng",30,false,kanjidic+vi
+k-n1-1039,評,ヒョウ,,BÌNH,12,"bình luận, đánh giá",30,false,kanjidic+vi
+k-n1-1040,影,エイ,かげ,ẢNH,15,"bóng, hình bóng; ảnh hưởng",30,false,kanjidic+vi
+k-n1-1041,松,ショウ,まつ,TÙNG,8,cây thông,30,false,kanjidic+vi
+k-n1-1042,撃,ゲキ,う(つ),KÍCH,15,"đánh, tấn công, bắn",30,false,kanjidic+vi
+k-n1-1043,佐,サ,,TÁ,7,"phụ tá, giúp đỡ",30,false,kanjidic+vi
+k-n1-1044,核,カク,,HẠCH,10,"hạt nhân, cốt lõi",30,false,kanjidic+vi
+k-n1-1045,整,セイ,ととの(える);ととの(う),CHỈNH,16,"chỉnh đốn, sắp xếp",30,false,kanjidic+vi
+k-n1-1046,融,ユウ,と(ける);と(かす),DUNG,16,"tan chảy, hòa hợp; xoay vốn",30,false,kanjidic+vi
+k-n1-1047,製,セイ,,CHẾ,14,"chế tạo, sản xuất (tại)",30,false,kanjidic+vi
+k-n1-1048,票,ヒョウ,,PHIẾU,11,"phiếu, lá phiếu",30,false,kanjidic+vi
+k-n1-1049,渉,ショウ,わた(る),THIỆP,11,lội qua; giao thiệp,30,false,kanjidic+vi
+k-n1-1050,響,キョウ,ひび(く),HƯỞNG,20,"âm vang, vang dội; ảnh hưởng",30,false,kanjidic+vi
+k-n1-1051,推,スイ,お(す),THÔI,11,"suy đoán, đẩy, tiến cử",30,false,kanjidic+vi
+k-n1-1052,請,セイ;シン;ショウ,こ(う);う(ける),THỈNH,15,"thỉnh cầu, yêu cầu",30,false,kanjidic+vi
+k-n1-1053,器,キ,うつわ,KHÍ,15,"đồ dùng, khí cụ; tài năng",30,false,kanjidic+vi
+k-n1-1054,士,シ,さむらい,SĨ,3,"kẻ sĩ, người có học; võ sĩ",30,false,kanjidic+vi
+k-n1-1055,討,トウ,う(つ),THẢO,10,đánh dẹp; thảo luận,30,false,kanjidic+vi
+k-n1-1056,攻,コウ,せ(める),CÔNG,7,tấn công; chuyên nghiên cứu,30,false,kanjidic+vi
+k-n1-1057,崎,キ,さき;さい;みさき,KHI,11,mũi đất,30,false,kanjidic+vi
+k-n1-1058,督,トク,,ĐỐC,13,"đốc thúc, chỉ huy, giám sát",30,false,kanjidic+vi
+k-n1-1059,授,ジュ,さず(ける);さず(かる),THỤ,11,"truyền thụ, trao cho",31,false,kanjidic+vi
+k-n1-1060,催,サイ,もよう(す);もよお(す),THÔI,13,tổ chức (sự kiện); thúc giục,31,false,kanjidic+vi
+k-n1-1061,及,キュウ,およ(ぶ);およ(び);および;およ(ぼす),CẬP,3,"đạt tới, cùng với, lan đến",31,false,kanjidic+vi
+k-n1-1062,憲,ケン,,HIẾN,16,"hiến pháp, luật lệ",31,false,kanjidic+vi
+k-n1-1063,離,リ,はな(れる);はな(す),LY,19,"rời xa, tách ra, li biệt",31,false,kanjidic+vi
+k-n1-1064,激,ゲキ,はげ(しい),KÍCH,16,"kịch liệt, dữ dội, kích động",31,false,kanjidic+vi
+k-n1-1065,摘,テキ,つ(む),TRÍCH,14,"hái, ngắt; trích ra, chỉ ra",31,false,kanjidic+vi
+k-n1-1066,系,ケイ,,HỆ,7,"hệ thống, dòng dõi",31,false,kanjidic+vi
+k-n1-1067,批,ヒ,,PHÊ,7,"phê bình, phê phán",31,false,kanjidic+vi
+k-n1-1068,郎,ロウ;リョウ,おとこ,LANG,9,"chàng trai, con trai (dùng trong tên)",31,false,kanjidic+vi
+k-n1-1069,盟,メイ,,MINH,13,"đồng minh, liên minh, thề ước",31,false,kanjidic+vi
+k-n1-1070,従,ジュウ;ショウ;ジュ,したが(う);したが(える);より,TÙNG,10,"theo, tuân theo, tòng",31,false,kanjidic+vi
+k-n1-1071,修,シュウ;シュ,おさ(める);おさ(まる),TU,10,"tu sửa, rèn luyện, học tập",31,false,kanjidic+vi
+k-n1-1072,隊,タイ,,ĐỘI,12,"đội, đoàn",31,false,kanjidic+vi
+k-n1-1073,織,ショク;シキ,お(る);お(り);おり,CHỨC,18,"dệt, tổ chức",31,false,kanjidic+vi
+k-n1-1074,拡,カク;コウ,ひろ(がる);ひろ(げる);ひろ(める),KHUẾCH,8,"mở rộng, khuếch trương",31,false,kanjidic+vi
+k-n1-1075,故,コ,ゆえ;ふる(い);もと,CỐ,9,"cố ý, nguyên do; cũ, đã mất",31,false,kanjidic+vi
+k-n1-1076,振,シン,ふ(る);ぶ(る);ふ(り);ぶ(り),CHẤN,10,"vung, lắc; chấn động",31,false,kanjidic+vi
+k-n1-1077,弁,ベン;ヘン,かんむり;わきま(える);わ(ける);はなびら,BIỆN,5,"lời nói, hùng biện; van; hộp cơm",31,false,kanjidic+vi
+k-n1-1078,就,シュウ;ジュ,つ(く);つ(ける),TỰU,12,"đảm nhận, nhậm chức; về việc",31,false,kanjidic+vi
+k-n1-1079,異,イ,こと;こと(なる);け,DỊ,11,"khác, lạ, dị thường",31,false,kanjidic+vi
+k-n1-1080,献,ケン;コン,たてまつ(る),HIẾN,13,"dâng hiến, cống hiến",31,false,kanjidic+vi
+k-n1-1081,厳,ゲン;ゴン,おごそ(か);きび(しい);いか(めしい);いつくし,NGHIÊM,17,"nghiêm khắc, nghiêm trọng",31,false,kanjidic+vi
+k-n1-1082,維,イ,,DUY,14,duy trì; sợi,31,false,kanjidic+vi
+k-n1-1083,浜,ヒン,はま,BANH,10,"bãi biển, bờ biển",31,false,kanjidic+vi
+k-n1-1084,遺,イ;ユイ,のこ(す),DI,15,"để lại, di sản, sót",31,false,kanjidic+vi
+k-n1-1085,塁,ルイ;ライ;スイ,とりで,LŨY,12,thành lũy; chốt (bóng chày),31,false,kanjidic+vi
+k-n1-1086,邦,ホウ,くに,BANG,7,"nước nhà, quốc gia; Nhật Bản",31,false,kanjidic+vi
+k-n1-1087,素,ソ;ス,もと,TỐ,10,"nguyên tố, mộc mạc, vốn có",31,false,kanjidic+vi
+k-n1-1088,遣,ケン,つか(う);つか(い);づか(い);つか(わす),KHIỂN,13,"phái cử, sai khiến; dùng",31,false,kanjidic+vi
+k-n1-1089,抗,コウ,あらが(う),KHÁNG,7,"chống lại, kháng cự",31,false,kanjidic+vi
+k-n1-1090,模,モ;ボ,,MÔ,14,"mô phỏng, khuôn mẫu, quy mô",31,false,kanjidic+vi
+k-n1-1091,雄,ユウ,お;おす;おん,HÙNG,12,"giống đực, anh hùng, hùng mạnh",31,false,kanjidic+vi
+k-n1-1092,緊,キン,し(める);し(まる),KHẨN,15,"khẩn cấp, căng thẳng, chặt",31,false,kanjidic+vi
+k-n1-1093,標,ヒョウ,しるべ;しるし,TIÊU,15,"tiêu chuẩn, mốc, dấu hiệu",31,false,kanjidic+vi
+k-n1-1094,宣,セン,のたま(う),TUYÊN,9,"tuyên bố, tuyên truyền",31,false,kanjidic+vi
+k-n1-1095,昭,ショウ,,CHIÊU,9,sáng sủa (niên hiệu Chiêu Hòa),31,false,kanjidic+vi
+k-n1-1096,廃,ハイ,すた(れる);すた(る),PHẾ,12,"bãi bỏ, phế bỏ, hoang phế",31,false,kanjidic+vi
+k-n1-1097,江,コウ,え,GIANG,6,"sông lớn, vịnh",31,false,kanjidic+vi
+k-n1-1098,僚,リョウ,,LIÊU,14,"đồng liêu, quan chức",31,false,kanjidic+vi
+k-n1-1099,吉,キチ;キツ,よし,CÁT,6,"tốt lành, may mắn",31,false,kanjidic+vi
+k-n1-1100,盛,セイ;ジョウ,も(る);さか(る);さか(ん),THỊNH,11,thịnh vượng; đơm đầy (bát),31,false,kanjidic+vi
+k-n1-1101,皇,コウ;オウ,,HOÀNG,9,"hoàng đế, thiên hoàng",31,false,kanjidic+vi
+k-n1-1102,臨,リン,のぞ(む),LÂM,18,"đối mặt, lâm thời",31,false,kanjidic+vi
+k-n1-1103,踏,トウ,ふ(む);ふ(まえる),ĐẠP,15,"giẫm, đạp; bước",31,false,kanjidic+vi
+k-n1-1104,壊,カイ;エ,こわ(す);こわ(れる);やぶ(る),HOẠI,16,"phá hoại, làm hỏng",31,false,kanjidic+vi
+k-n1-1105,興,コウ;キョウ,おこ(る);おこ(す),HƯNG,16,"hưng thịnh, hứng thú",31,false,kanjidic+vi
+k-n1-1106,儀,ギ,,NGHI,15,"nghi lễ, nghi thức",31,false,kanjidic+vi
+k-n1-1107,創,ソウ;ショウ,つく(る);はじ(める);きず;けず(しける),SÁNG,12,"sáng tạo, khởi đầu; vết thương",31,false,kanjidic+vi
+k-n1-1108,障,ショウ,さわ(る),CHƯỚNG,14,"chướng ngại, trở ngại",31,false,kanjidic+vi
+k-n1-1109,継,ケイ,つ(ぐ);まま,KẾ,13,"kế thừa, nối tiếp",31,false,kanjidic+vi
+k-n1-1110,筋,キン,すじ,CÂN,12,"cơ bắp, gân; mạch lạc, cốt truyện",31,false,kanjidic+vi
+k-n1-1111,闘,トウ,たたか(う);あらそ(う),ĐẤU,18,"chiến đấu, đấu tranh",31,false,kanjidic+vi
+k-n1-1112,葬,ソウ,ほうむ(る),TÁNG,12,"tang lễ, chôn cất",31,false,kanjidic+vi
+k-n1-1113,避,ヒ,さ(ける);よ(ける),TỴ,16,"tránh, lánh, né",31,false,kanjidic+vi
+k-n1-1114,司,シ,つかさど(る),TY,5,"cai quản, ty (cơ quan)",31,false,kanjidic+vi
+k-n1-1115,善,ゼン,よ(い);い(い);よ(く);よし(とする),THIỆN,12,"thiện, tốt lành",31,false,kanjidic+vi
+k-n1-1116,逮,タイ,,ĐÃI,11,bắt giữ,32,false,kanjidic+vi
+k-n1-1117,迫,ハク,せま(る),BÁCH,8,"áp sát, thúc ép, cấp bách",32,false,kanjidic+vi
+k-n1-1118,惑,ワク,まど(う),HOẶC,12,"mê hoặc, bối rối, làm phiền",32,false,kanjidic+vi
+k-n1-1119,崩,ホウ,くず(れる);くず(れ);くず(す),BĂNG,11,"sụp đổ, lở",32,false,kanjidic+vi
+k-n1-1120,紀,キ,,KỶ,9,"kỷ (thế kỷ), kỷ luật, ghi chép",32,false,kanjidic+vi
+k-n1-1121,聴,チョウ;テイ,き(く);ゆる(す),THÍNH,17,"nghe, lắng nghe",32,false,kanjidic+vi
+k-n1-1122,脱,ダツ,ぬ(ぐ);ぬ(げる),THOÁT,11,"cởi, thoát ra",32,false,kanjidic+vi
+k-n1-1123,級,キュウ,,CẤP,9,"cấp bậc, lớp",32,false,kanjidic+vi
+k-n1-1124,博,ハク;バク,,BÁC,12,uyên bác; tiến sĩ; hội chợ; cờ bạc,32,false,kanjidic+vi
+k-n1-1125,締,テイ,し(まる);し(まり);し(める);し(め),ĐẾ,15,"thắt chặt, ký kết, khóa",32,false,kanjidic+vi
+k-n1-1126,救,キュウ,すく(う),CỨU,11,"cứu giúp, cứu nạn",32,false,kanjidic+vi
+k-n1-1127,執,シツ;シュウ,と(る),CHẤP,11,"chấp hành, cố chấp, nắm giữ",32,false,kanjidic+vi
+k-n1-1128,房,ボウ,ふさ,PHÒNG,8,"phòng, buồng; chùm (nho)",32,false,kanjidic+vi
+k-n1-1129,撤,テツ,,TRIỆT,15,"rút lui, triệt thoái",32,false,kanjidic+vi
+k-n1-1130,削,サク,けず(る);はつ(る);そ(ぐ),TƯỚC,9,"gọt, cắt giảm",32,false,kanjidic+vi
+k-n1-1131,密,ミツ,ひそ(か),MẬT,11,"bí mật, mật độ, dày đặc",32,false,kanjidic+vi
+k-n1-1132,措,ソ,お(く),THỐ,11,"đặt để, xử trí (biện pháp)",32,false,kanjidic+vi
+k-n1-1133,志,シ,シリング;こころざ(す);こころざし,CHÍ,7,"chí hướng, ý chí",32,false,kanjidic+vi
+k-n1-1134,載,サイ,の(せる);の(る),TẢI,13,"chở, đăng tải, chất lên",32,false,kanjidic+vi
+k-n1-1135,陣,ジン,,TRẬN,10,"trận, doanh trại",32,false,kanjidic+vi
+k-n1-1136,我,ガ,われ;わ;わ(が);わが,NGÃ,7,"ta, tôi, bản ngã",32,false,kanjidic+vi
+k-n1-1137,為,イ,ため;な(る);な(す);す(る),VI,9,"vì, làm, hành vi",32,false,kanjidic+vi
+k-n1-1138,抑,ヨク,おさ(える),ỨC,7,"kiềm chế, đè nén",32,false,kanjidic+vi
+k-n1-1139,幕,マク;バク,とばり,MẠC,13,"màn, rèm; hồi (kịch); Mạc phủ",32,false,kanjidic+vi
+k-n1-1140,奈,ナ;ナイ;ダイ,いかん;からなし,NẠI,8,Nại (địa danh Nara),32,false,kanjidic+vi
+k-n1-1141,傷,ショウ,きず;いた(む);いた(める),THƯƠNG,13,"vết thương, làm tổn thương",32,false,kanjidic+vi
+k-n1-1142,択,タク,えら(ぶ),TRẠCH,7,lựa chọn,32,false,kanjidic+vi
+k-n1-1143,秀,シュウ,ひい(でる),TÚ,7,"ưu tú, xuất sắc",32,false,kanjidic+vi
+k-n1-1144,徴,チョウ;チ,しるし,TRƯNG,14,"dấu hiệu, đặc trưng; trưng thu",32,false,kanjidic+vi
+k-n1-1145,弾,ダン;タン,ひ(く);ひ(き);はず(む);たま,ĐẠN,12,viên đạn; nảy; gảy đàn,32,false,kanjidic+vi
+k-n1-1146,償,ショウ,つぐな(う),THƯỜNG,17,"đền bù, bồi thường",32,false,kanjidic+vi
+k-n1-1147,功,コウ;ク,いさお,CÔNG,5,"công lao, thành tích",32,false,kanjidic+vi
+k-n1-1148,拠,キョ;コ,よ(る),CỨ,8,"căn cứ, dựa vào",32,false,kanjidic+vi
+k-n1-1149,秘,ヒ,ひ(める);ひそ(か);かく(す),BÍ,10,bí mật,32,false,kanjidic+vi
+k-n1-1150,拒,キョ;ゴ,こば(む),CỰ,8,"cự tuyệt, từ chối",32,false,kanjidic+vi
+k-n1-1151,刑,ケイ,,HÌNH,6,hình phạt,32,false,kanjidic+vi
+k-n1-1152,塚,チョウ,つか;づか,TRŨNG,12,"gò đất, mộ",32,false,kanjidic+vi
+k-n1-1153,致,チ,いた(す),TRÍ,10,"gửi đến, gây ra; làm (khiêm)",32,false,kanjidic+vi
+k-n1-1154,繰,ソウ,く(る),SÀO,19,kéo sợi; lặp lại; lật (trang),32,false,kanjidic+vi
+k-n1-1155,尾,ビ,お,VĨ,7,"đuôi, phần cuối",32,false,kanjidic+vi
+k-n1-1156,描,ビョウ,えが(く);か(く),MIÊU,11,"vẽ, miêu tả",32,false,kanjidic+vi
+k-n1-1157,鈴,レイ;リン,すず,LINH,13,cái chuông nhỏ,32,false,kanjidic+vi
+k-n1-1158,盤,バン,,BÀN,15,cái mâm; nền; bàn (cờ),32,false,kanjidic+vi
+k-n1-1159,項,コウ,うなじ,HẠNG,12,"hạng mục, điều khoản",32,false,kanjidic+vi
+k-n1-1160,喪,ソウ,も,TANG,12,"tang, mất mát",32,false,kanjidic+vi
+k-n1-1161,伴,ハン;バン,ともな(う),BẠN,7,"đi cùng, kèm theo",32,false,kanjidic+vi
+k-n1-1162,懸,ケン;ケ,か(ける);か(かる),HUYỀN,20,treo; mong mỏi; cách biệt,32,false,kanjidic+vi
+k-n1-1163,街,ガイ;カイ,まち,NHAI,12,"phố, đường phố",32,false,kanjidic+vi
+k-n1-1164,契,ケイ,ちぎ(る),KHẾ,9,"khế ước, hợp đồng",32,false,kanjidic+vi
+k-n1-1165,掲,ケイ,かか(げる),YẾT,11,"treo lên, đăng, giương",32,false,kanjidic+vi
+k-n1-1166,躍,ヤク,おど(る),DƯỢC,21,"nhảy vọt, khiêu vũ",32,false,kanjidic+vi
+k-n1-1167,棄,キ,す(てる),KHÍ,13,"vứt bỏ, từ bỏ",32,false,kanjidic+vi
+k-n1-1168,邸,テイ,やしき,ĐỂ,8,dinh thự,32,false,kanjidic+vi
+k-n1-1169,縮,シュク,ちぢ(む);ちぢ(まる);ちぢ(める);ちぢ(れる),SÚC,17,"co lại, rút ngắn",32,false,kanjidic+vi
+k-n1-1170,還,カン,かえ(る),HOÀN,16,"trở về, hoàn trả",32,false,kanjidic+vi
+k-n1-1171,属,ゾク;ショク,さかん;つく;やから,THUỘC,12,"thuộc về, phụ thuộc",32,false,kanjidic+vi
+k-n1-1172,慮,リョ,おもんぱく(る);おもんぱか(る),LỰ,15,"lo nghĩ, cân nhắc",32,false,kanjidic+vi
+k-n1-1173,枠,,わく,(quốc tự),8,"khung, giới hạn",33,false,kanjidic+vi
+k-n1-1174,恵,ケイ;エ,めぐ(む);めぐ(み),HUỆ,10,"ân huệ, ban phát",33,false,kanjidic+vi
+k-n1-1175,露,ロ;ロウ,つゆ,LỘ,21,sương; lộ ra; nước Nga,33,false,kanjidic+vi
+k-n1-1176,沖,チュウ,おき;おきつ;ちゅう(する);わく,XUNG,7,ngoài khơi,33,false,kanjidic+vi
+k-n1-1177,緩,カン,ゆる(い);ゆる(やか);ゆる(む);ゆる(める),HOÃN,15,"chậm rãi, lỏng, nới lỏng",33,false,kanjidic+vi
+k-n1-1178,節,セツ;セチ,ふし;ぶし;のっと,TIẾT,13,"đốt, tiết (mùa), tiết kiệm",33,false,kanjidic+vi
+k-n1-1179,需,ジュ,,NHU,14,nhu cầu,33,false,kanjidic+vi
+k-n1-1180,射,シャ,い(る);さ(す);う(つ),XẠ,10,"bắn, chiếu (tia)",33,false,kanjidic+vi
+k-n1-1181,購,コウ,,CẤU,17,mua,33,false,kanjidic+vi
+k-n1-1182,揮,キ,ふる(う),HUY,12,"vung, chỉ huy, phát huy",33,false,kanjidic+vi
+k-n1-1183,充,ジュウ,あ(てる);み(たす),SUNG,6,"đầy đủ, sung túc; dùng vào",33,false,kanjidic+vi
+k-n1-1184,貢,コウ;ク,みつ(ぐ),CỐNG,10,"cống nạp, đóng góp",33,false,kanjidic+vi
+k-n1-1185,鹿,ロク,しか;か,LỘC,11,con hươu,33,false,kanjidic+vi
+k-n1-1186,却,キャク,かえ(って);しりぞ(く);しりぞ(ける),KHƯỚC,7,"trái lại; từ chối, lùi lại",33,false,kanjidic+vi
+k-n1-1187,端,タン,はし;は;はた;ばた,ĐOAN,14,"đầu mút, mép; ngay ngắn",33,false,kanjidic+vi
+k-n1-1188,賃,チン,,NHẪM,13,"tiền thuê, tiền công",33,false,kanjidic+vi
+k-n1-1189,獲,カク,え(る),HOẠCH,16,"giành được, săn bắt",33,false,kanjidic+vi
+k-n1-1190,郡,グン,こおり,QUẬN,10,"quận, huyện",33,false,kanjidic+vi
+k-n1-1191,併,ヘイ,あわ(せる),TÍNH,8,"gộp lại, hợp nhất, đồng thời",33,false,kanjidic+vi
+k-n1-1192,徹,テツ,,TRIỆT,15,"thấu suốt, triệt để",33,false,kanjidic+vi
+k-n1-1193,貴,キ,たっと(い);とうと(い);たっと(ぶ);とうと(ぶ),QUÝ,12,"quý, cao quý",33,false,kanjidic+vi
+k-n1-1194,衝,ショウ,つ(く),XUNG,15,"xung đột, va chạm",33,false,kanjidic+vi
+k-n1-1195,焦,ショウ,こ(げる);こ(がす);こ(がれる);あせ(る),TIÊU,12,"cháy sém; sốt ruột, nóng vội",33,false,kanjidic+vi
+k-n1-1196,奪,ダツ,うば(う),ĐOẠT,14,cướp đoạt,33,false,kanjidic+vi
+k-n1-1197,災,サイ,わざわ(い),TAI,7,tai họa,33,false,kanjidic+vi
+k-n1-1198,浦,ホ,うら,PHỔ,10,"bến, vịnh nhỏ",33,false,kanjidic+vi
+k-n1-1199,析,セキ,,TÍCH,8,"phân tích, tách ra",33,false,kanjidic+vi
+k-n1-1200,譲,ジョウ,ゆず(る),NHƯỢNG,20,"nhường, chuyển nhượng",33,false,kanjidic+vi
+k-n1-1201,称,ショウ,たた(える);とな(える);あ(げる);かな(う),XƯNG,10,"xưng, gọi là; khen",33,false,kanjidic+vi
+k-n1-1202,納,ノウ;ナッ;ナ,おさ(める);おさ(まる),NẠP,10,"nộp, thu vào, chấp nhận",33,false,kanjidic+vi
+k-n1-1203,樹,ジュ,き,THỤ,16,cây cối; thiết lập,33,false,kanjidic+vi
+k-n1-1204,挑,チョウ,いど(む),KHIÊU,9,"khiêu khích, thách thức",33,false,kanjidic+vi
+k-n1-1205,誘,ユウ,さそ(う);いざな(う),DỤ,14,"mời, rủ rê, dụ dỗ",33,false,kanjidic+vi
+k-n1-1206,紛,フン,まぎ(れる);まぎ(れ);まぎ(らす);まぎ(らわす),PHÂN,10,"rối ren, lẫn lộn",33,false,kanjidic+vi
+k-n1-1207,至,シ,いた(る),CHÍ,6,"đến, đạt tới, cực điểm",33,false,kanjidic+vi
+k-n1-1208,宗,シュウ;ソウ,むね,TÔNG,8,"tôn giáo, tông phái",33,false,kanjidic+vi
+k-n1-1209,促,ソク,うなが(す),XÚC,9,"thúc giục, xúc tiến",33,false,kanjidic+vi
+k-n1-1210,慎,シン,つつし(む);つつ(ましい);つつし;つつし(み),THẬN,13,"thận trọng, kiêng",33,false,kanjidic+vi
+k-n1-1211,控,コウ,ひか(える);ひか(え),KHỐNG,11,kiềm chế; chờ sẵn; ghi chép,33,false,kanjidic+vi
+k-n1-1212,握,アク,にぎ(る),ÁC,12,"nắm, cầm",33,false,kanjidic+vi
+k-n1-1213,宙,チュウ,,TRỤ,8,"không trung, vũ trụ",33,false,kanjidic+vi
+k-n1-1214,俊,シュン,,TUẤN,9,"tuấn tú, tài giỏi",33,false,kanjidic+vi
+k-n1-1215,銭,セン;ゼン,ぜに;すき,TIỀN,14,"tiền, đồng xu (1/100 yên)",33,false,kanjidic+vi
+k-n1-1216,渋,ジュウ;シュウ,しぶ;しぶ(い);しぶ(る),SÁP,11,chát; ngập ngừng; tắc nghẽn,33,false,kanjidic+vi
+k-n1-1217,銃,ジュウ,つつ,SÚNG,14,súng,33,false,kanjidic+vi
+k-n1-1218,操,ソウ;サン,みさお;あやつ(る),THAO,16,"thao tác, điều khiển; tiết tháo",33,false,kanjidic+vi
+k-n1-1219,携,ケイ,たずさ(える);たずさ(わる),HUỀ,13,"mang theo, cầm tay; dắt",33,false,kanjidic+vi
+k-n1-1220,診,シン,み(る),CHẨN,12,"khám bệnh, chẩn đoán",33,false,kanjidic+vi
+k-n1-1221,託,タク,かこつ(ける);かこ(つ);かこ(つける),THÁC,10,"ủy thác, gửi gắm",33,false,kanjidic+vi
+k-n1-1222,撮,サツ,と(る);つま(む);ど(り),TOÁT,15,chụp (ảnh),33,false,kanjidic+vi
+k-n1-1223,誕,タン,,ĐẢN,15,"ra đời, sinh nhật",33,false,kanjidic+vi
+k-n1-1224,侵,シン,おか(す),XÂM,9,"xâm lấn, xâm phạm",33,false,kanjidic+vi
+k-n1-1225,括,カツ,くく(る),QUÁT,9,"gói gọn, buộc, tổng hợp",33,false,kanjidic+vi
+k-n1-1226,謝,シャ,あやま(る),TẠ,17,"cảm tạ, xin lỗi, từ chối",33,false,kanjidic+vi
+k-n1-1227,駆,ク,か(ける);か(る),KHU,14,"chạy, lái; xua đuổi",33,false,kanjidic+vi
+k-n1-1228,透,トウ,す(く);す(かす);す(ける);とう(る),THẤU,10,"trong suốt, thấm qua",33,false,kanjidic+vi
+k-n1-1229,津,シン,つ,TÂN,9,bến cảng,33,false,kanjidic+vi
+k-n1-1230,壁,ヘキ,かべ,BÍCH,16,bức tường; vách,34,false,kanjidic+vi
+k-n1-1231,稲,トウ;テ,いね;いな,ĐẠO,14,cây lúa,34,false,kanjidic+vi
+k-n1-1232,仮,カ;ケ,かり,GIẢ,6,"giả, tạm thời",34,false,kanjidic+vi
+k-n1-1233,裂,レツ,さ(く);さ(ける);ぎ(れ),LIỆT,12,"xé, rách, nứt",34,false,kanjidic+vi
+k-n1-1234,敏,ビン,さとい,MẪN,10,"nhanh nhạy, mẫn cảm",34,false,kanjidic+vi
+k-n1-1235,是,ゼ;シ,これ;この;ここ,THỊ,9,"đúng, phải",34,false,kanjidic+vi
+k-n1-1236,排,ハイ,,BÀI,11,"bài trừ, loại bỏ; bày xếp",34,false,kanjidic+vi
+k-n1-1237,裕,ユウ,,DỤ,12,"dư dả, giàu có",34,false,kanjidic+vi
+k-n1-1238,堅,ケン,かた(い);がた(い),KIÊN,12,"kiên cố, vững chắc",34,false,kanjidic+vi
+k-n1-1239,訳,ヤク,わけ,DỊCH,11,dịch; lý do,34,false,kanjidic+vi
+k-n1-1240,芝,シ,しば,CHI,6,"bãi cỏ, cỏ",34,false,kanjidic+vi
+k-n1-1241,綱,コウ,つな,CƯƠNG,14,dây thừng lớn; cương lĩnh,34,false,kanjidic+vi
+k-n1-1242,典,テン;デン,,ĐIỂN,8,"điển lễ, kinh điển, sách",34,false,kanjidic+vi
+k-n1-1243,賀,ガ,,HẠ,12,chúc mừng,34,false,kanjidic+vi
+k-n1-1244,扱,ソウ;キュウ,あつか(い);あつか(う);あつか(る);こ(く),TRÁP,6,"xử lý, đối xử, đối đãi",34,false,kanjidic+vi
+k-n1-1245,顧,コ,かえり(みる),CỐ,21,"nhìn lại, chiếu cố",34,false,kanjidic+vi
+k-n1-1246,看,カン,み(る),KHÁN,9,"trông nom, xem",34,false,kanjidic+vi
+k-n1-1247,訟,ショウ,,TỤNG,11,kiện tụng,34,false,kanjidic+vi
+k-n1-1248,戒,カイ,いまし(める),GIỚI,7,"răn, giới luật; đề phòng",34,false,kanjidic+vi
+k-n1-1249,祉,シ,,CHỈ,8,"phúc lợi, hạnh phúc",34,false,kanjidic+vi
+k-n1-1250,誉,ヨ,ほま(れ);ほ(める),DỰ,13,"danh dự, khen ngợi",34,false,kanjidic+vi
+k-n1-1251,歓,カン,よろこ(ぶ),HOAN,15,"vui mừng, hoan nghênh",34,false,kanjidic+vi
+k-n1-1252,奏,ソウ,かな(でる),TẤU,9,"tấu (nhạc), diễn tấu",34,false,kanjidic+vi
+k-n1-1253,勧,カン;ケン,すす(める),KHUYẾN,13,"khuyên, khuyến khích",34,false,kanjidic+vi
+k-n1-1254,騒,ソウ,さわ(ぐ);うれい;さわ(がしい),TAO,18,"ồn ào, náo động",34,false,kanjidic+vi
+k-n1-1255,閥,バツ,,PHIỆT,14,"phe phái, bè phái (tài phiệt)",34,false,kanjidic+vi
+k-n1-1256,甲,コウ;カン,きのえ,GIÁP,5,"giáp, mai; hạng nhất",34,false,kanjidic+vi
+k-n1-1257,縄,ジョウ,なわ;ただ(す),THẰNG,15,dây thừng (rơm),34,false,kanjidic+vi
+k-n1-1258,郷,キョウ;ゴウ,さと,HƯƠNG,11,"quê hương, làng",34,false,kanjidic+vi
+k-n1-1259,揺,ヨウ,ゆ(れる);ゆ(る);ゆ(らぐ);ゆ(るぐ),DAO,12,"lắc, rung, lay động",34,false,kanjidic+vi
+k-n1-1260,免,メン,まぬか(れる);まぬが(れる),MIỄN,8,"miễn, tha",34,false,kanjidic+vi
+k-n1-1261,既,キ,すで(に),KÝ,10,"đã, rồi",34,false,kanjidic+vi
+k-n1-1262,薦,セン,すす(める),TIẾN,16,"tiến cử, giới thiệu",34,false,kanjidic+vi
+k-n1-1263,隣,リン,とな(る);となり,LÂN,16,"bên cạnh, láng giềng",34,false,kanjidic+vi
+k-n1-1264,華,カ;ケ,はな,HOA,10,"hoa lệ, lộng lẫy; Trung Hoa",34,false,kanjidic+vi
+k-n1-1265,範,ハン,,PHẠM,15,"khuôn mẫu, phạm vi",34,false,kanjidic+vi
+k-n1-1266,隠,イン;オン,かく(す);かく(し);かく(れる);かか(す),ẨN,14,"giấu, ẩn",34,false,kanjidic+vi
+k-n1-1267,徳,トク,,ĐỨC,14,"đức, đạo đức",34,false,kanjidic+vi
+k-n1-1268,哲,テツ,さとい;あきらか,TRIẾT,10,"triết học, sáng suốt",34,false,kanjidic+vi
+k-n1-1269,杉,サン,すぎ,SAM,7,cây tuyết tùng,34,false,kanjidic+vi
+k-n1-1270,釈,シャク;セキ,とく;す(てる);ゆる(す),THÍCH,11,"giải thích, thích nghĩa",34,false,kanjidic+vi
+k-n1-1271,己,コ;キ,おのれ;つちのと;な,KỶ,3,"bản thân, mình",34,false,kanjidic+vi
+k-n1-1272,妥,ダ,,THỎA,7,"thỏa đáng, thỏa hiệp",34,false,kanjidic+vi
+k-n1-1273,威,イ,おど(す);おど(し);おど(かす),UY,9,"uy quyền, uy hiếp",34,false,kanjidic+vi
+k-n1-1274,豪,ゴウ,えら(い),HÀO,14,"hào hoa, hào phóng; mạnh mẽ; nước Úc",34,false,kanjidic+vi
+k-n1-1275,熊,ユウ,くま,HÙNG,14,con gấu,34,false,kanjidic+vi
+k-n1-1276,滞,タイ;テイ,とどこお(る),TRỆ,13,"đình trệ, lưu lại",34,false,kanjidic+vi
+k-n1-1277,微,ビ,かす(か),VI,13,"nhỏ bé, tinh vi",34,false,kanjidic+vi
+k-n1-1278,隆,リュウ,,LONG,11,"hưng thịnh, nhô cao",34,false,kanjidic+vi
+k-n1-1279,症,ショウ,,CHỨNG,10,"chứng bệnh, triệu chứng",34,false,kanjidic+vi
+k-n1-1280,暫,ザン,しばら(く),TẠM,15,"tạm thời, một lúc",34,false,kanjidic+vi
+k-n1-1281,忠,チュウ,,TRUNG,8,trung thành,34,false,kanjidic+vi
+k-n1-1282,倉,ソウ,くら,THƯƠNG,10,nhà kho,34,false,kanjidic+vi
+k-n1-1283,肝,カン,きも,CAN,7,gan; điều cốt yếu,34,false,kanjidic+vi
+k-n1-1284,喚,カン,わめ(く),HOÁN,12,"kêu gọi, la hét",34,false,kanjidic+vi
+k-n1-1285,沿,エン,そ(う);ぞ(い),DUYÊN,8,"dọc theo, ven",34,false,kanjidic+vi
+k-n1-1286,妙,ミョウ;ビョウ,たえ,DIỆU,7,"kỳ diệu, khéo; kỳ lạ",34,false,kanjidic+vi
+k-n1-1287,唱,ショウ,とな(える),XƯỚNG,11,"hát, xướng, đề xướng",35,false,kanjidic+vi
+k-n1-1288,索,サク,,SÁCH,10,dây; tìm kiếm,35,false,kanjidic+vi
+k-n1-1289,誠,セイ,まこと,THÀNH,13,"thành thật, chân thành",35,false,kanjidic+vi
+k-n1-1290,襲,シュウ,おそ(う);かさ(ね),TẬP,22,tập kích; kế thừa,35,false,kanjidic+vi
+k-n1-1291,懇,コン,ねんご(ろ),KHẨN,17,"thân mật, ân cần",35,false,kanjidic+vi
+k-n1-1292,俳,ハイ,,BÀI,10,diễn viên; thơ haiku,35,false,kanjidic+vi
+k-n1-1293,柄,ヘイ,がら;え;つか,BÍNH,9,hoa văn; tính cách; tay cầm,35,false,kanjidic+vi
+k-n1-1294,驚,キョウ,おどろ(く);おどろ(かす),KINH,22,"ngạc nhiên, kinh hãi",35,false,kanjidic+vi
+k-n1-1295,麻,マ;マア,あさ,MA,11,cây gai; tê,35,false,kanjidic+vi
+k-n1-1296,剤,ザイ;スイ;セイ,かる;けず(る),TỄ,10,"thuốc, dược tễ",35,false,kanjidic+vi
+k-n1-1297,瀬,ライ,せ,LẠI,19,"chỗ nước nông, ghềnh",35,false,kanjidic+vi
+k-n1-1298,趣,シュ,おもむき;おもむ(く),THÚ,15,"thú vị, ý vị",35,false,kanjidic+vi
+k-n1-1299,陥,カン,おちい(る);おとしい(れる),HÃM,10,"sa vào, rơi vào; thất thủ",35,false,kanjidic+vi
+k-n1-1300,斎,サイ,とき;つつし(む);ものいみ;い(む),TRAI,11,trai giới; phòng (học),35,false,kanjidic+vi
+k-n1-1301,貫,カン,つらぬ(く);ぬ(く);ぬき,QUÁN,11,"xuyên qua, quán triệt",35,false,kanjidic+vi
+k-n1-1302,仙,セン;セント,,TIÊN,5,"tiên, thần tiên",35,false,kanjidic+vi
+k-n1-1303,慰,イ,なぐさ(める);なぐさ(む),ÚY,15,"an ủi, khuây khỏa",35,false,kanjidic+vi
+k-n1-1304,序,ジョ,つい(で);ついで,TỰ,7,thứ tự; mở đầu,35,false,kanjidic+vi
+k-n1-1305,旬,ジュン;シュン,,TUẦN,6,tuần (10 ngày); mùa (đúng vụ),35,false,kanjidic+vi
+k-n1-1306,兼,ケン,か(ねる),KIÊM,10,"kiêm, đồng thời",35,false,kanjidic+vi
+k-n1-1307,聖,セイ;ショウ,ひじり,THÁNH,13,"thánh, thiêng liêng",35,false,kanjidic+vi
+k-n1-1308,旨,シ,むね;うま(い),CHỈ,6,"ý chỉ, chủ ý; ngon",35,false,kanjidic+vi
+k-n1-1309,即,ソク,つ(く);つ(ける);すなわ(ち),TỨC,7,"tức thì, tức là",35,false,kanjidic+vi
+k-n1-1310,柳,リュウ,やなぎ,LIỄU,9,cây liễu,35,false,kanjidic+vi
+k-n1-1311,舎,シャ;セキ,やど(る),XÁ,8,"nhà, quán trọ, ký túc",35,false,kanjidic+vi
+k-n1-1312,偽,ギ;カ,いつわ(る);にせ;いつわ(り),NGỤY,11,"giả, ngụy tạo",35,false,kanjidic+vi
+k-n1-1313,覇,ハ;ハク,はたがしら,BÁ,19,"bá chủ, bá quyền",35,false,kanjidic+vi
+k-n1-1314,詳,ショウ,くわ(しい);つまび(らか),TƯỜNG,13,"tường tận, chi tiết",35,false,kanjidic+vi
+k-n1-1315,抵,テイ,,ĐỂ,8,"chống, kháng cự; chạm tới",35,false,kanjidic+vi
+k-n1-1316,脅,キョウ,おびや(かす);おど(す);おど(かす),HIẾP,10,"uy hiếp, đe dọa",35,false,kanjidic+vi
+k-n1-1317,茂,モ,しげ(る),MẬU,8,"rậm rạp, um tùm",35,false,kanjidic+vi
+k-n1-1318,犠,ギ;キ,いけにえ,HY,17,hy sinh,35,false,kanjidic+vi
+k-n1-1319,旗,キ,はた,KỲ,14,lá cờ,35,false,kanjidic+vi
+k-n1-1320,距,キョ,へだ(たる);けづめ,CỰ,12,"cự ly, khoảng cách",35,false,kanjidic+vi
+k-n1-1321,雅,ガ,みや(び),NHÃ,13,"thanh nhã, tao nhã",35,false,kanjidic+vi
+k-n1-1322,飾,ショク,かざ(る);かざ(り),SỨC,13,"trang trí, trang sức",35,false,kanjidic+vi
+k-n1-1323,網,モウ,あみ,VÕNG,14,"lưới, mạng lưới",35,false,kanjidic+vi
+k-n1-1324,竜,リュウ;リョウ;ロウ,たつ;いせ,LONG,10,con rồng,35,false,kanjidic+vi
+k-n1-1325,詩,シ,うた,THI,13,"thơ, thi ca",35,false,kanjidic+vi
+k-n1-1326,繁,ハン,しげ(る);しげ(く),PHỒN,16,"phồn thịnh, rậm rạp; thường xuyên",35,false,kanjidic+vi
+k-n1-1327,翼,ヨク,つばさ,DỰC,17,"cánh (chim, máy bay)",35,false,kanjidic+vi
+k-n1-1328,潟,セキ,かた;がた,TÍCH,15,đầm phá (địa danh Niigata),35,false,kanjidic+vi
+k-n1-1329,敵,テキ,かたき;あだ;かな(う),ĐỊCH,15,"kẻ thù, địch",35,false,kanjidic+vi
+k-n1-1330,魅,ミ,,MỊ,15,"quyến rũ, mê hoặc",35,false,kanjidic+vi
+k-n1-1331,嫌,ケン;ゲン,きら(う);きら(い);いや,HIỀM,13,"ghét, không thích",35,false,kanjidic+vi
+k-n1-1332,斉,セイ;サイ,そろ(う);ひと(しい);ひと(しく);あたる,TỀ,8,"đồng đều, cùng lúc",35,false,kanjidic+vi
+k-n1-1333,敷,フ,し(く);し(き),PHU,15,"trải, lát",35,false,kanjidic+vi
+k-n1-1334,擁,ヨウ,,ỦNG,16,"ôm, ủng hộ, bảo vệ",35,false,kanjidic+vi
+k-n1-1335,圏,ケン,かこ(い),KHUYÊN,12,"vùng, phạm vi, khu vực",35,false,kanjidic+vi
+k-n1-1336,酸,サン,す(い),TOAN,14,"axit, chua",35,false,kanjidic+vi
+k-n1-1337,罰,バツ;バチ;ハツ,ばっ(する),PHẠT,14,"phạt, hình phạt",35,false,kanjidic+vi
+k-n1-1338,滅,メツ,ほろ(びる);ほろ(ぶ);ほろ(ぼす),DIỆT,13,"diệt vong, tiêu diệt",35,false,kanjidic+vi
+k-n1-1339,礎,ソ,いしずえ,SỞ,18,"đá móng, nền móng",35,false,kanjidic+vi
+k-n1-1340,腐,フ,くさ(る);くさ(れる);くさ(れ);くさ(らす),HỦ,14,"thối rữa, mục nát",35,false,kanjidic+vi
+k-n1-1341,脚,キャク;キャ;カク,あし,CƯỚC,11,"chân, cẳng",35,false,kanjidic+vi
+k-n1-1342,潮,チョウ,しお;うしお,TRIỀU,15,thủy triều; trào lưu,35,false,kanjidic+vi
+k-n1-1343,梅,バイ,うめ,MAI,10,cây mơ (mai),35,false,kanjidic+vi
+k-n1-1344,尽,ジン;サン,つ(くす);づ(くし);つ(く);づ(く),TẬN,6,"hết, cạn; tận tụy",35,false,kanjidic+vi
+k-n1-1345,僕,ボク,しもべ,BỘC,14,"tôi (nam giới dùng); bộc, đầy tớ",36,false,kanjidic+vi
+k-n1-1346,桜,オウ;ヨウ,さくら,ANH,10,hoa anh đào,36,false,kanjidic+vi
+k-n1-1347,滑,カツ;コツ,すべ(る);なめ(らか),HOẠT,13,"trơn trượt, trượt",36,false,kanjidic+vi
+k-n1-1348,孤,コ,,CÔ,9,"cô đơn, mồ côi",36,false,kanjidic+vi
+k-n1-1349,炎,エン,ほのお,VIÊM,8,ngọn lửa; viêm,36,false,kanjidic+vi
+k-n1-1350,賠,バイ,,BỒI,15,bồi thường,36,false,kanjidic+vi
+k-n1-1351,句,ク,,CÚ,5,"câu, cụm từ",36,false,kanjidic+vi
+k-n1-1352,鋼,コウ,はがね,CƯƠNG,16,thép,36,false,kanjidic+vi
+k-n1-1353,頑,ガン,かたく,NGOAN,13,"ngoan cố, cứng đầu",36,false,kanjidic+vi
+k-n1-1354,鎖,サ,くさり;とざ(す),TỎA,18,"dây xích, xiềng; phong tỏa",36,false,kanjidic+vi
+k-n1-1355,彩,サイ,いろど(る),THÁI,11,"màu sắc, tô màu",36,false,kanjidic+vi
+k-n1-1356,摩,マ,ま(する);さす(る);す(る),MA,15,"cọ xát, xoa",36,false,kanjidic+vi
+k-n1-1357,励,レイ,はげ(む);はげ(ます),LỆ,7,"khích lệ, cố gắng",36,false,kanjidic+vi
+k-n1-1358,縦,ジュウ,たて,TUNG,16,chiều dọc; buông thả,36,false,kanjidic+vi
+k-n1-1359,輝,キ,かがや(く),HUY,15,"tỏa sáng, rực rỡ",36,false,kanjidic+vi
+k-n1-1360,蓄,チク,たくわ(える),SÚC,13,"tích trữ, tích lũy",36,false,kanjidic+vi
+k-n1-1361,軸,ジク,,TRỤC,12,trục,36,false,kanjidic+vi
+k-n1-1362,巡,ジュン,めぐ(る);めぐ(り),TUẦN,6,"đi tuần, đi vòng quanh",36,false,kanjidic+vi
+k-n1-1363,稼,カ,かせ(ぐ),GIÁ,15,"kiếm tiền, làm việc",36,false,kanjidic+vi
+k-n1-1364,瞬,シュン,またた(く);まじろ(ぐ),THUẤN,18,"nháy mắt, khoảnh khắc",36,false,kanjidic+vi
+k-n1-1365,砲,ホウ,,PHÁO,10,"pháo, súng lớn",36,false,kanjidic+vi
+k-n1-1366,噴,フン,ふ(く),PHÚN,15,"phun ra, phụt ra",36,false,kanjidic+vi
+k-n1-1367,誇,コ,ほこ(る),KHOA,13,"kiêu hãnh, tự hào",36,false,kanjidic+vi
+k-n1-1368,祥,ショウ,さいわ(い);きざ(し);よ(い);つまび(らか),TƯỜNG,10,"điềm lành, cát tường",36,false,kanjidic+vi
+k-n1-1369,牲,セイ,,SINH,9,"vật tế, hy sinh",36,false,kanjidic+vi
+k-n1-1370,秩,チツ,,TRẬT,10,trật tự,36,false,kanjidic+vi
+k-n1-1371,帝,テイ,みかど,ĐẾ,9,"hoàng đế, đế",36,false,kanjidic+vi
+k-n1-1372,唆,サ,そそ(る);そそのか(す),TOA,10,xúi giục,36,false,kanjidic+vi
+k-n1-1373,阻,ソ,はば(む),TRỞ,8,"ngăn cản, trở ngại",36,false,kanjidic+vi
+k-n1-1374,泰,タイ,,THÁI,10,"bình yên, thái bình; nước Thái",36,false,kanjidic+vi
+k-n1-1375,賄,ワイ,まかな(う),HỐI,13,"hối lộ; chu cấp, trang trải",36,false,kanjidic+vi
+k-n1-1376,撲,ボク,,PHÁC,15,"đánh, đập; (sumo)",36,false,kanjidic+vi
+k-n1-1377,堀,クツ,ほり,QUẬT,11,"hào, mương",36,false,kanjidic+vi
+k-n1-1378,菊,キク,,CÚC,11,hoa cúc,36,false,kanjidic+vi
+k-n1-1379,絞,コウ,しぼ(る);し(める);し(まる),GIẢO,12,"vắt, siết; thu hẹp",36,false,kanjidic+vi
+k-n1-1380,縁,エン;-ネン,ふち;ふちど(る);ゆかり;よすが,DUYÊN,15,"duyên, mối quan hệ; mép",36,false,kanjidic+vi
+k-n1-1381,唯,ユイ;イ,ただ,DUY,11,"duy nhất, chỉ",36,false,kanjidic+vi
+k-n1-1382,膨,ボウ,ふく(らむ);ふく(れる),BÀNH,16,"phồng lên, phình ra",36,false,kanjidic+vi
+k-n1-1383,矢,シ,や,THỈ,5,mũi tên,36,false,kanjidic+vi
+k-n1-1384,耐,タイ,た(える),NẠI,9,"chịu đựng, chịu (nhiệt…)",36,false,kanjidic+vi
+k-n1-1385,塾,ジュク,,THỤC,14,"lớp học thêm, trường tư",36,false,kanjidic+vi
+k-n1-1386,漏,ロウ,も(る);も(れる);も(らす),LẬU,14,"rò rỉ, lọt ra",36,false,kanjidic+vi
+k-n1-1387,慶,ケイ,よろこ(び),KHÁNH,15,"chúc mừng, mừng vui",36,false,kanjidic+vi
+k-n1-1388,猛,モウ,,MÃNH,11,"mãnh liệt, dữ dội",36,false,kanjidic+vi
+k-n1-1389,芳,ホウ,かんば(しい),PHƯƠNG,7,"thơm, hương thơm",36,false,kanjidic+vi
+k-n1-1390,懲,チョウ,こ(りる);こ(らす);こ(らしめる),TRỪNG,18,"trừng phạt, răn đe",36,false,kanjidic+vi
+k-n1-1391,剣,ケン,つるぎ,KIẾM,10,"kiếm, gươm",36,false,kanjidic+vi
+k-n1-1392,彰,ショウ,,CHƯƠNG,14,"biểu dương, làm rõ",36,false,kanjidic+vi
+k-n1-1393,棋,キ,ご,KỲ,12,cờ tướng (shogi),36,false,kanjidic+vi
+k-n1-1394,丁,チョウ;テイ;チン,ひのと,ĐINH,2,khu phố; con dao (đếm); đinh,36,false,kanjidic+vi
+k-n1-1395,恒,コウ,つね;つねに,HẰNG,9,"thường xuyên, bền vững",36,false,kanjidic+vi
+k-n1-1396,揚,ヨウ,あ(げる);あ(げ);あ(がる),DƯƠNG,12,giương lên; rán (đồ chiên),36,false,kanjidic+vi
+k-n1-1397,冒,ボウ,おか(す),MẠO,9,mạo hiểm; xâm phạm,36,false,kanjidic+vi
+k-n1-1398,倫,リン,,LUÂN,10,"luân lý, đạo đức",36,false,kanjidic+vi
+k-n1-1399,陳,チン,ひ(ねる),TRẦN,11,"trưng bày, trình bày",36,false,kanjidic+vi
+k-n1-1400,憶,オク,,ỨC,16,"nhớ, ký ức",36,false,kanjidic+vi
+k-n1-1401,潜,セン,ひそ(む);もぐ(る);かく(れる);くぐ(る),TIỀM,15,"lặn, ẩn nấp, tiềm ẩn",36,false,kanjidic+vi
+k-n1-1402,梨,リ,なし,LÊ,11,cây lê,37,false,kanjidic+vi
+k-n1-1403,仁,ジン;ニ;ニン,,NHÂN,4,"nhân từ, lòng nhân",37,false,kanjidic+vi
+k-n1-1404,克,コク,か(つ),KHẮC,7,"khắc phục, vượt qua",37,false,kanjidic+vi
+k-n1-1405,岳,ガク,たけ,NHẠC,8,"núi cao, đỉnh núi",37,false,kanjidic+vi
+k-n1-1406,概,ガイ,おおむ(ね),KHÁI,14,"đại khái, khái quát",37,false,kanjidic+vi
+k-n1-1407,拘,コウ,かか(わる),CÂU,8,câu nệ; bắt giữ,37,false,kanjidic+vi
+k-n1-1408,墓,ボ,はか,MỘ,13,"mộ, mồ mả",37,false,kanjidic+vi
+k-n1-1409,黙,モク;ボク,だま(る);もだ(す),MẶC,15,im lặng,37,false,kanjidic+vi
+k-n1-1410,須,ス;シュ,すべから(く);すべし;ひげ;まつ,TU,12,"nhất thiết, cần phải",37,false,kanjidic+vi
+k-n1-1411,偏,ヘン,かたよ(る),THIÊN,11,thiên lệch; bộ (bên trái chữ),37,false,kanjidic+vi
+k-n1-1412,雰,フン,,PHÂN,12,bầu không khí,37,false,kanjidic+vi
+k-n1-1413,遇,グウ,あ(う),NGỘ,12,"gặp gỡ, đối đãi",37,false,kanjidic+vi
+k-n1-1414,諮,シ,はか(る),TƯ,16,"hỏi ý kiến, tư vấn",37,false,kanjidic+vi
+k-n1-1415,狭,キョウ;コウ,せま(い);せば(める);せば(まる);さ,HIỆP,9,hẹp,37,false,kanjidic+vi
+k-n1-1416,卓,タク,,TRÁC,8,bàn; xuất sắc,37,false,kanjidic+vi
+k-n1-1417,亀,キ;キュウ;キン,かめ,QUY,11,con rùa,37,false,kanjidic+vi
+k-n1-1418,糧,リョウ;ロウ,かて,LƯƠNG,18,lương thực,37,false,kanjidic+vi
+k-n1-1419,簿,ボ,,BỘ,19,sổ sách,37,false,kanjidic+vi
+k-n1-1420,炉,ロ,いろり,LÔ,8,lò,37,false,kanjidic+vi
+k-n1-1421,牧,ボク,まき,MỤC,8,"chăn nuôi, mục đồng",37,false,kanjidic+vi
+k-n1-1422,殊,シュ,こと,THÙ,10,"đặc biệt, khác thường",37,false,kanjidic+vi
+k-n1-1423,殖,ショク,ふ(える);ふ(やす),THỰC,12,"sinh sôi, tăng thêm",37,false,kanjidic+vi
+k-n1-1424,艦,カン,,HẠM,21,chiến hạm,37,false,kanjidic+vi
+k-n1-1425,輩,ハイ,ばら;やから;やかい;ともがら,BỐI,15,"bối (lớp người), đồng bối",37,false,kanjidic+vi
+k-n1-1426,穴,ケツ,あな,HUYỆT,5,"cái lỗ, hang",37,false,kanjidic+vi
+k-n1-1427,奇,キ,く(しき);あや(しい);くし;めずら(しい),KỲ,8,"kỳ lạ, lẻ (số)",37,false,kanjidic+vi
+k-n1-1428,慢,マン,,MẠN,14,"kiêu ngạo; chậm chạp, lười",37,false,kanjidic+vi
+k-n1-1429,鶴,カク,つる,HẠC,21,con hạc,37,false,kanjidic+vi
+k-n1-1430,謀,ボウ;ム,はか(る);たばか(る);はかりごと,MƯU,16,"mưu kế, âm mưu",37,false,kanjidic+vi
+k-n1-1431,暖,ダン;ノン,あたた(か);あたた(かい);あたた(まる);あたた(める),NOÃN,13,ấm áp,37,false,kanjidic+vi
+k-n1-1432,拍,ハク;ヒョウ,,PHÁCH,8,"vỗ (tay), nhịp",37,false,kanjidic+vi
+k-n1-1433,朗,ロウ,ほが(らか);あき(らか),LÃNG,10,"trong sáng, vui vẻ",37,false,kanjidic+vi
+k-n1-1434,寛,カン,くつろ(ぐ);ひろ(い);ゆる(やか),KHOAN,13,"khoan dung, rộng lượng",37,false,kanjidic+vi
+k-n1-1435,覆,フク,おお(う);くつがえ(す);くつがえ(る),PHÚC,18,che phủ; lật đổ,37,false,kanjidic+vi
+k-n1-1436,胞,ホウ,,BÀO,9,"bào (tế bào), màng",37,false,kanjidic+vi
+k-n1-1437,泣,キュウ,な(く),KHẤP,8,khóc,37,false,kanjidic+vi
+k-n1-1438,隔,カク,へだ(てる);へだ(たる),CÁCH,13,"cách ly, ngăn cách",37,false,kanjidic+vi
+k-n1-1439,浄,ジョウ;セイ,きよ(める);きよ(い),TỊNH,9,"thanh tịnh, sạch",37,false,kanjidic+vi
+k-n1-1440,没,ボツ;モツ,おぼ(れる);しず(む);ない,MỘT,7,"chìm, mất; không có",37,false,kanjidic+vi
+k-n1-1441,暇,カ,ひま;いとま,HẠ,13,"thời gian rảnh, nghỉ",37,false,kanjidic+vi
+k-n1-1442,肺,ハイ,,PHẾ,9,phổi,37,false,kanjidic+vi
+k-n1-1443,貞,テイ,さだ,TRINH,9,"trinh tiết, ngay thẳng",37,false,kanjidic+vi
+k-n1-1444,鑑,カン,かんが(みる);かがみ,GIÁM,23,"gương, giám định, soi xét",37,false,kanjidic+vi
+k-n1-1445,飼,シ,か(う),TỰ,13,nuôi (động vật),37,false,kanjidic+vi
+k-n1-1446,陰,イン,かげ;かげ(る),ÂM,11,"bóng râm, âm; sau lưng",37,false,kanjidic+vi
+k-n1-1447,銘,メイ,,MINH,14,"khắc chữ, minh; danh tiếng",37,false,kanjidic+vi
+k-n1-1448,随,ズイ,まにま(に);したが(う),TÙY,12,"theo, tùy theo",37,false,kanjidic+vi
+k-n1-1449,烈,レツ,はげ(しい),LIỆT,10,"mãnh liệt, kịch liệt",37,false,kanjidic+vi
+k-n1-1450,尋,ジン,たず(ねる);ひろ,TẦM,12,"hỏi, tìm kiếm",37,false,kanjidic+vi
+k-n1-1451,稿,コウ,わら;したがき,CẢO,15,bản thảo,37,false,kanjidic+vi
+k-n1-1452,丹,タン,に,ĐAN,4,màu đỏ son; viên thuốc; tận tâm,37,false,kanjidic+vi
+k-n1-1453,啓,ケイ,ひら(く);さと(す),KHẢI,11,"khai sáng, kính thưa",37,false,kanjidic+vi
+k-n1-1454,丘,キュウ,おか,KHÂU,5,ngọn đồi,37,false,kanjidic+vi
+k-n1-1455,棟,トウ,むね;むな,ĐỐNG,12,nóc nhà; tòa (đếm tòa nhà),37,false,kanjidic+vi
+k-n1-1456,壌,ジョウ,つち,NHƯỠNG,16,"đất, thổ nhưỡng",37,false,kanjidic+vi
+k-n1-1457,漫,マン,みだり(に);そぞ(ろ),MẠN,14,"truyện tranh; tràn lan, tản mạn",37,false,kanjidic+vi
+k-n1-1458,玄,ゲン,くろ;くろ(い),HUYỀN,5,huyền bí; màu đen,37,false,kanjidic+vi
+k-n1-1459,粘,ネン,ねば(る),NIÊM,11,dính; bền bỉ,38,false,kanjidic+vi
+k-n1-1460,悟,ゴ,さと(る),NGỘ,10,"giác ngộ, nhận ra",38,false,kanjidic+vi
+k-n1-1461,舗,ホ,,PHỐ,15,cửa hàng; lát đường,38,false,kanjidic+vi
+k-n1-1462,妊,ニン;ジン,はら(む);みごも(る),NHÂM,7,có thai,38,false,kanjidic+vi
+k-n1-1463,熟,ジュク,う(れる),THỤC,15,chín; thành thạo; say (ngủ),38,false,kanjidic+vi
+k-n1-1464,恩,オン,,ÂN,10,"ơn, ân huệ",38,false,kanjidic+vi
+k-n1-1465,騰,トウ,あが(る);のぼ(る),ĐẰNG,20,"tăng vọt, sôi",38,false,kanjidic+vi
+k-n1-1466,往,オウ,い(く);いにしえ;さき(に);ゆ(く),VÃNG,8,"đi, qua lại",38,false,kanjidic+vi
+k-n1-1467,豆,トウ;ズ,まめ,ĐẬU,7,đậu,38,false,kanjidic+vi
+k-n1-1468,遂,スイ,と(げる);つい(に),TOẠI,12,"hoàn thành, đạt được",38,false,kanjidic+vi
+k-n1-1469,狂,キョウ,くる(う);くる(おしい);くるお(しい),CUỒNG,7,"điên cuồng, cuồng",38,false,kanjidic+vi
+k-n1-1470,岐,キ;ギ,,KỲ,7,"rẽ nhánh, ngã ba",38,false,kanjidic+vi
+k-n1-1471,陛,ヘイ,,BỆ,10,bệ hạ,38,false,kanjidic+vi
+k-n1-1472,緯,イ,よこいと;ぬき,VĨ,16,vĩ tuyến; sợi ngang,38,false,kanjidic+vi
+k-n1-1473,培,バイ,つちか(う),BỒI,11,"bồi dưỡng, vun trồng",38,false,kanjidic+vi
+k-n1-1474,衰,スイ,おとろ(える),SUY,10,suy yếu,38,false,kanjidic+vi
+k-n1-1475,艇,テイ,,ĐĨNH,13,thuyền nhỏ,38,false,kanjidic+vi
+k-n1-1476,屈,クツ,かが(む);かが(める),KHUẤT,8,"khuất phục, uốn cong",38,false,kanjidic+vi
+k-n1-1477,径,ケイ,みち;こみち;さしわたし;ただちに,KÍNH,8,đường kính; đường đi,38,false,kanjidic+vi
+k-n1-1478,淡,タン,あわ(い),ĐẠM,11,"nhạt, thanh đạm",38,false,kanjidic+vi
+k-n1-1479,抽,チュウ,ひき,TRỪU,8,"rút ra, trừu tượng",38,false,kanjidic+vi
+k-n1-1480,披,ヒ,,PHI,8,"mở ra, công bố",38,false,kanjidic+vi
+k-n1-1481,廷,テイ,,ĐÌNH,7,"triều đình, tòa án",38,false,kanjidic+vi
+k-n1-1482,錦,キン,にしき,CẨM,16,gấm,38,false,kanjidic+vi
+k-n1-1483,准,ジュン,,CHUẨN,10,"chuẩn (gần như), phó",38,false,kanjidic+vi
+k-n1-1484,暑,ショ,あつ(い),THỬ,12,nóng (mùa hè),38,false,kanjidic+vi
+k-n1-1485,奨,ショウ;ソウ,すす(める),TƯỞNG,13,"khuyến khích, ban thưởng",38,false,kanjidic+vi
+k-n1-1486,浸,シン,ひた(す);ひた(る);つ(かる),TẨM,10,"ngâm, thấm",38,false,kanjidic+vi
+k-n1-1487,剰,ジョウ,あまつさえ;あま(り);あま(る),THẶNG,11,thặng dư,38,false,kanjidic+vi
+k-n1-1488,胆,タン,きも,ĐẢM,9,mật (túi mật); can đảm,38,false,kanjidic+vi
+k-n1-1489,繊,セン,,TIÊM,17,"sợi, mảnh mai",38,false,kanjidic+vi
+k-n1-1490,駒,ク,こま,CÂU,15,ngựa con; quân cờ,38,false,kanjidic+vi
+k-n1-1491,虚,キョ;コ,むな(しい);うつ(ろ),HƯ,11,"hư không, trống rỗng",38,false,kanjidic+vi
+k-n1-1492,霊,レイ;リョウ,たま,LINH,15,"linh hồn, linh thiêng",38,false,kanjidic+vi
+k-n1-1493,帳,チョウ,とばり,TRƯỚNG,11,"sổ, sổ tay; màn",38,false,kanjidic+vi
+k-n1-1494,悔,カイ,く(いる);く(やむ);くや(しい),HỐI,9,hối hận,38,false,kanjidic+vi
+k-n1-1495,諭,ユ,さと(す),DỤ,16,"khuyên bảo, dạy dỗ",38,false,kanjidic+vi
+k-n1-1496,惨,サン;ザン,みじ(め);いた(む);むご(い),THẢM,11,"thảm khốc, bi thảm",38,false,kanjidic+vi
+k-n1-1497,虐,ギャク,しいた(げる),NGƯỢC,9,"ngược đãi, tàn bạo",38,false,kanjidic+vi
+k-n1-1498,翻,ホン;ハン,ひるがえ(る);ひるがえ(す),PHIÊN,18,"lật, phiên dịch, phấp phới",38,false,kanjidic+vi
+k-n1-1499,墜,ツイ,お(ちる);お(つ),TRỤY,15,"rơi, rớt",38,false,kanjidic+vi
+k-n1-1500,沼,ショウ,ぬま,CHIỂU,8,"đầm lầy, ao",38,false,kanjidic+vi
+k-n1-1501,据,キョ,す(える);す(わる),CỨ,11,"đặt, lắp đặt, để yên",38,false,kanjidic+vi
+k-n1-1502,肥,ヒ,こ(える);こえ;こ(やす);こ(やし),PHÌ,8,"béo, phì; phân bón; màu mỡ",38,false,kanjidic+vi
+k-n1-1503,徐,ジョ,おもむ(ろに),TỪ,10,"từ từ, thong thả",38,false,kanjidic+vi
+k-n1-1504,糖,トウ,,ĐƯỜNG,16,đường (ăn),38,false,kanjidic+vi
+k-n1-1505,搭,トウ,,ĐÁP,12,"đáp (xe, tàu), chất lên",38,false,kanjidic+vi
+k-n1-1506,盾,ジュン,たて,THUẪN,9,"cái khiên, tấm chắn",38,false,kanjidic+vi
+k-n1-1507,脈,ミャク,すじ,MẠCH,10,"mạch máu, mạch",38,false,kanjidic+vi
+k-n1-1508,滝,ロウ;ソウ,たき,LANG,13,thác nước,38,false,kanjidic+vi
+k-n1-1509,軌,キ,,QUỸ,9,"quỹ đạo, đường ray",38,false,kanjidic+vi
+k-n1-1510,俵,ヒョウ,たわら,BIỂU,10,"bao, kiện (gạo, rơm)",38,false,kanjidic+vi
+k-n1-1511,妨,ボウ,さまた(げる),PHƯƠNG,7,"cản trở, phương hại",38,false,kanjidic+vi
+k-n1-1512,擦,サツ,す(る);す(れる);ず(れ);こす(る),SÁT,17,"cọ, chà xát",38,false,kanjidic+vi
+k-n1-1513,鯨,ゲイ,くじら,KÌNH,19,cá voi,38,false,kanjidic+vi
+k-n1-1514,荘,ソウ;ショウ;チャン,ほうき;おごそ(か),TRANG,9,"trang trại, biệt thự; trang nghiêm",38,false,kanjidic+vi
+k-n1-1515,諾,ダク,,NẶC,15,"ưng thuận, đồng ý",38,false,kanjidic+vi
+k-n1-1516,雷,ライ,かみなり;いかずち;いかづち,LÔI,13,sấm sét,39,false,kanjidic+vi
+k-n1-1517,漂,ヒョウ,ただよ(う),PHIÊU,14,"trôi nổi, phiêu dạt",39,false,kanjidic+vi
+k-n1-1518,懐,カイ;エ,ふところ;なつ(かしい);なつ(かしむ);なつ(く),HOÀI,16,nhớ nhung; túi áo; ôm ấp,39,false,kanjidic+vi
+k-n1-1519,勘,カン,,KHÁM,11,trực giác; suy xét; tha thứ,39,false,kanjidic+vi
+k-n1-1520,栽,サイ,,TÀI,10,trồng trọt,39,false,kanjidic+vi
+k-n1-1521,拐,カイ,,QUẢI,8,bắt cóc,39,false,kanjidic+vi
+k-n1-1522,駄,ダ;タ,,ĐÀ,14,"vô dụng, tầm thường; ngựa thồ",39,false,kanjidic+vi
+k-n1-1523,添,テン,そ(える);そ(う),THIÊM,11,"thêm vào, kèm theo",39,false,kanjidic+vi
+k-n1-1524,冠,カン,かんむり,QUAN,9,"mũ miện, vương miện",39,false,kanjidic+vi
+k-n1-1525,斜,シャ,なな(め);はす,TÀ,11,"nghiêng, xiên",39,false,kanjidic+vi
+k-n1-1526,鏡,キョウ;ケイ,かがみ,KÍNH,19,gương soi,39,false,kanjidic+vi
+k-n1-1527,浪,ロウ,,LÃNG,10,"sóng; lang thang, lãng phí",39,false,kanjidic+vi
+k-n1-1528,亜,ア,つ(ぐ),Á,7,"Á (châu Á), thứ cấp",39,false,kanjidic+vi
+k-n1-1529,覧,ラン,み(る),LÃM,17,"xem, ngắm",39,false,kanjidic+vi
+k-n1-1530,詐,サ,いつわ(る),TRÁ,12,"lừa đảo, gian trá",39,false,kanjidic+vi
+k-n1-1531,壇,ダン;タン,,ĐÀN,16,"bục, đàn (diễn đàn)",39,false,kanjidic+vi
+k-n1-1532,勲,クン,いさお,HUÂN,15,"huân chương, công lao",39,false,kanjidic+vi
+k-n1-1533,魔,マ,,MA,21,ma quỷ,39,false,kanjidic+vi
+k-n1-1534,酬,シュウ;シュ;トウ,むく(いる),THÙ,13,"đáp lại, thù lao",39,false,kanjidic+vi
+k-n1-1535,紫,シ,むらさき,TỬ,12,màu tím,39,false,kanjidic+vi
+k-n1-1536,紋,モン,,VĂN,10,"hoa văn, gia huy",39,false,kanjidic+vi
+k-n1-1537,卸,シャ,おろ(す);おろし;おろ(し),TÁ,9,bán buôn; hạ xuống,39,false,kanjidic+vi
+k-n1-1538,奮,フン,ふる(う),PHẤN,16,"phấn khởi, hăng hái",39,false,kanjidic+vi
+k-n1-1539,欄,ラン,てすり,LAN,20,"cột, mục (báo); lan can",39,false,kanjidic+vi
+k-n1-1540,逸,イツ,そ(れる);そ(らす);はぐ(れる),DẬT,11,"thoát khỏi, lạc mất; xuất chúng",39,false,kanjidic+vi
+k-n1-1541,涯,ガイ,はて,NHAI,11,"bờ, giới hạn; cả đời",39,false,kanjidic+vi
+k-n1-1542,拓,タク,ひら(く),THÁC,8,"khai hoang, khai thác",39,false,kanjidic+vi
+k-n1-1543,眼,ガン;ゲン,まなこ;め,NHÃN,11,"con mắt, nhãn",39,false,kanjidic+vi
+k-n1-1544,獄,ゴク,,NGỤC,14,"nhà tù, ngục",39,false,kanjidic+vi
+k-n1-1545,尚,ショウ,なお,THƯỢNG,8,"còn, vẫn; tôn trọng",39,false,kanjidic+vi
+k-n1-1546,彫,チョウ,ほ(る);ぼ(り),ĐIÊU,11,"khắc, chạm trổ",39,false,kanjidic+vi
+k-n1-1547,穏,オン,おだ(やか),ỔN,16,"ôn hòa, yên ổn",39,false,kanjidic+vi
+k-n1-1548,顕,ケン,あきらか;あらわ(れる),HIỂN,18,"hiển hiện, rõ ràng",39,false,kanjidic+vi
+k-n1-1549,巧,コウ,たく(み);たく(む);うま(い),XẢO,5,"khéo léo, xảo",39,false,kanjidic+vi
+k-n1-1550,矛,ム;ボウ,ほこ,MÂU,5,cây giáo; mâu thuẫn,39,false,kanjidic+vi
+k-n1-1551,垣,エン,かき,VIÊN,9,hàng rào,39,false,kanjidic+vi
+k-n1-1552,欺,ギ,あざむ(く),KHI,12,lừa dối,39,false,kanjidic+vi
+k-n1-1553,釣,チョウ,つ(る);つ(り),ĐIẾU,11,câu cá; tiền thối lại,39,false,kanjidic+vi
+k-n1-1554,粛,シュク;スク,つつし(む),TÚC,11,"nghiêm túc, trang nghiêm",39,false,kanjidic+vi
+k-n1-1555,愚,グ,おろ(か),NGU,13,ngu ngốc,39,false,kanjidic+vi
+k-n1-1556,遭,ソウ,あ(う);あ(わせる),TAO,14,gặp phải (tai nạn),39,false,kanjidic+vi
+k-n1-1557,架,カ,か(ける);か(かる),GIÁ,9,"gác lên, bắc (cầu); giá đỡ",39,false,kanjidic+vi
+k-n1-1558,鬼,キ,おに,QUỶ,10,"quỷ, ma",39,false,kanjidic+vi
+k-n1-1559,庶,ショ,,THỨ,11,"thứ dân, dân thường",39,false,kanjidic+vi
+k-n1-1560,稚,チ;ジ,いとけない;おさない;おくて;おでる,TRĨ,13,"non nớt, ấu trĩ",39,false,kanjidic+vi
+k-n1-1561,滋,ジ;シ,,TƯ,12,bổ dưỡng,39,false,kanjidic+vi
+k-n1-1562,幻,ゲン,まぼろし,HUYỄN,4,"ảo ảnh, huyễn",39,false,kanjidic+vi
+k-n1-1563,煮,シャ,に(る);に;に(える);に(やす),CHỬ,12,"nấu, luộc, ninh",39,false,kanjidic+vi
+k-n1-1564,姫,キ,ひめ,CƠ,10,công chúa,39,false,kanjidic+vi
+k-n1-1565,誓,セイ,ちか(う),THỆ,14,thề nguyện,39,false,kanjidic+vi
+k-n1-1566,把,ハ;ワ,,BẢ,7,"nắm, cầm; bó (đếm)",39,false,kanjidic+vi
+k-n1-1567,践,セン,ふ(む),TIỄN,13,"thực hành, giẫm",39,false,kanjidic+vi
+k-n1-1568,呈,テイ,,TRÌNH,7,"trình, dâng",39,false,kanjidic+vi
+k-n1-1569,疎,ソ;ショ,うと(い);うと(む);まば(ら),SƠ,12,"thưa thớt, xa lánh; lơ là",39,false,kanjidic+vi
+k-n1-1570,仰,ギョウ;コウ,あお(ぐ);おお(せ);お(っしゃる);おっしゃ(る),NGƯỠNG,6,"ngước nhìn, kính ngưỡng",39,false,kanjidic+vi
+k-n1-1571,剛,ゴウ,,CƯƠNG,10,"cương cường, cứng rắn",39,false,kanjidic+vi
+k-n1-1572,疾,シツ,はや(い),TẬT,10,bệnh tật; nhanh,39,false,kanjidic+vi
+k-n1-1573,征,セイ,,CHINH,8,chinh phạt,40,false,kanjidic+vi
+k-n1-1574,砕,サイ,くだ(く);くだ(ける),TOÁI,9,"đập vỡ, vỡ vụn",40,false,kanjidic+vi
+k-n1-1575,謡,ヨウ,うた(い);うた(う),DAO,16,"bài hát (dân ca, kịch Noh)",40,false,kanjidic+vi
+k-n1-1576,嫁,カ,よめ;とつ(ぐ);い(く);ゆ(く),GIÁ,13,"cô dâu, gả chồng",40,false,kanjidic+vi
+k-n1-1577,謙,ケン,へりくだ(る),KHIÊM,17,khiêm tốn,40,false,kanjidic+vi
+k-n1-1578,后,コウ;ゴ,きさき,HẬU,6,hoàng hậu,40,false,kanjidic+vi
+k-n1-1579,嘆,タン,なげ(く);なげ(かわしい),THÁN,13,"thở dài, than thở",40,false,kanjidic+vi
+k-n1-1580,菌,キン,,KHUẨN,11,"vi khuẩn, nấm",40,false,kanjidic+vi
+k-n1-1581,鎌,レン;ケン,かま,LIÊM,18,cái liềm,40,false,kanjidic+vi
+k-n1-1582,巣,ソウ,す;す(くう),SÀO,11,"tổ (chim, ong)",40,false,kanjidic+vi
+k-n1-1583,頻,ヒン,しき(りに),TẦN,17,"thường xuyên, lặp lại",40,false,kanjidic+vi
+k-n1-1584,琴,キン;ゴン,こと,CẦM,12,đàn cầm (đàn koto),40,false,kanjidic+vi
+k-n1-1585,班,ハン,,BAN,10,"ban, nhóm",40,false,kanjidic+vi
+k-n1-1586,棚,ホウ,たな;だな,BẰNG,12,"cái kệ, giá",40,false,kanjidic+vi
+k-n1-1587,潔,ケツ,いさぎよ(い),KHIẾT,15,"trong sạch, thanh khiết",40,false,kanjidic+vi
+k-n1-1588,酷,コク,ひど(い),KHỐC,14,"tàn khốc, khắc nghiệt",40,false,kanjidic+vi
+k-n1-1589,宰,サイ,,TỂ,10,"chủ trì, cai quản (tể tướng)",40,false,kanjidic+vi
+k-n1-1590,廊,ロウ,,LANG,12,hành lang,40,false,kanjidic+vi
+k-n1-1591,寂,ジャク;セキ,さび;さび(しい);さび(れる);さみ(しい),TỊCH,11,"tịch mịch, cô đơn",40,false,kanjidic+vi
+k-n1-1592,伏,フク,ふ(せる);ふ(す),PHỤC,6,"nằm sấp, cúi; ẩn nấp",40,false,kanjidic+vi
+k-n1-1593,碁,ゴ,,KỲ,13,cờ vây,40,false,kanjidic+vi
+k-n1-1594,俗,ゾク,,TỤC,9,"thế tục, thông tục",40,false,kanjidic+vi
+k-n1-1595,漠,バク,,MẠC,13,mơ hồ; sa mạc,40,false,kanjidic+vi
+k-n1-1596,邪,ジャ,よこし(ま),TÀ,8,tà ác; cảm (cúm),40,false,kanjidic+vi
+k-n1-1597,晶,ショウ,,TINH,12,"tinh thể, sáng",40,false,kanjidic+vi
+k-n1-1598,墨,ボク,すみ,MẶC,14,mực tàu,40,false,kanjidic+vi
+k-n1-1599,鎮,チン,しず(める);しず(まる);おさえ,TRẤN,18,"trấn áp, làm dịu",40,false,kanjidic+vi
+k-n1-1600,洞,ドウ,ほら,ĐỘNG,9,hang động,40,false,kanjidic+vi
+k-n1-1601,履,リ,は(く),LÝ,15,đi (giày); thực hiện; lý lịch,40,false,kanjidic+vi
+k-n1-1602,劣,レツ,おと(る),LIỆT,6,"kém, thua kém",40,false,kanjidic+vi
+k-n1-1603,那,ナ;ダ,なに;なんぞ;いかん,NA,7,cái gì; Na (phiên âm),40,false,kanjidic+vi
+k-n1-1604,殴,オウ,なぐ(る),ẨU,8,đánh đập,40,false,kanjidic+vi
+k-n1-1605,娠,シン,,THẦN,10,có thai,40,false,kanjidic+vi
+k-n1-1606,奉,ホウ;ブ,たてまつ(る);まつ(る);ほう(ずる),PHỤNG,8,"phụng sự, dâng",40,false,kanjidic+vi
+k-n1-1607,憂,ユウ,うれ(える);うれ(い);う(い);う(き),ƯU,15,"lo âu, u sầu",40,false,kanjidic+vi
+k-n1-1608,朴,ボク,ほう;ほお;えのき,PHÁC,6,"chất phác, mộc mạc",40,false,kanjidic+vi
+k-n1-1609,亭,テイ;チン,,ĐÌNH,9,"đình, quán; nhà hàng",40,false,kanjidic+vi
+k-n1-1610,怪,カイ;ケ,あや(しい);あや(しむ),QUÁI,8,"quái lạ, kỳ quái; nghi ngờ",40,false,kanjidic+vi
+k-n1-1611,酔,スイ,よ(う);よ(い);よ,TÚY,11,say,40,false,kanjidic+vi
+k-n1-1612,惜,セキ,お(しい);お(しむ),TÍCH,11,"tiếc, quý trọng",40,false,kanjidic+vi
+k-n1-1613,穫,カク,,HOẠCH,18,thu hoạch,40,false,kanjidic+vi
+k-n1-1614,佳,カ,,GIAI,8,"đẹp, tốt",40,false,kanjidic+vi
+k-n1-1615,潤,ジュン,うるお(う);うるお(す);うる(む),NHUẬN,15,"ẩm ướt, nhuận; hưởng lợi",40,false,kanjidic+vi
+k-n1-1616,悼,トウ,いた(む),ĐIỆU,11,thương tiếc,40,false,kanjidic+vi
+k-n1-1617,乏,ボウ,とぼ(しい);とも(しい),PHẠP,4,thiếu thốn,40,false,kanjidic+vi
+k-n1-1618,該,ガイ,,CAI,13,"thuộc về (trường hợp) đó, tương ứng",40,false,kanjidic+vi
+k-n1-1619,赴,フ,おもむ(く),PHÓ,9,"đi đến, nhậm chức",40,false,kanjidic+vi
+k-n1-1620,桑,ソウ,くわ,TANG,10,cây dâu tằm,40,false,kanjidic+vi
+k-n1-1621,髄,ズイ,,TỦY,19,"tủy, cốt tủy",40,false,kanjidic+vi
+k-n1-1622,虎,コ,とら,HỔ,8,con hổ,40,false,kanjidic+vi
+k-n1-1623,盆,ボン,,BỒN,9,"cái khay, chậu; lễ Obon",40,false,kanjidic+vi
+k-n1-1624,穂,スイ,ほ,TUỆ,15,bông (lúa),40,false,kanjidic+vi
+k-n1-1625,壮,ソウ,さかん,TRÁNG,6,"tráng kiện, hùng tráng",40,false,kanjidic+vi
+k-n1-1626,堤,テイ,つつみ,ĐÊ,12,đê,40,false,kanjidic+vi
+k-n1-1627,飢,キ,う(える),CƠ,10,đói,40,false,kanjidic+vi
+k-n1-1628,傍,ボウ,かたわ(ら);わき;おか;はた,BÀNG,12,bên cạnh,40,false,kanjidic+vi
+k-n1-1629,疫,エキ;ヤク,,DỊCH,9,dịch bệnh,40,false,kanjidic+vi
+k-n1-1630,累,ルイ,,LŨY,11,"chồng chất, liên lụy",41,false,kanjidic+vi
+k-n1-1631,痴,チ,し(れる);おろか,SI,13,"ngu si, si mê",41,false,kanjidic+vi
+k-n1-1632,搬,ハン,,BÀN,13,"vận chuyển, khuân vác",41,false,kanjidic+vi
+k-n1-1633,癒,ユ,い(える);いや(す);い(やす),DŨ,18,chữa lành,41,false,kanjidic+vi
+k-n1-1634,寸,スン,,THỐN,3,"tấc (đơn vị), một chút",41,false,kanjidic+vi
+k-n1-1635,郭,カク,くるわ,QUÁCH,11,"thành quách, khu phố",41,false,kanjidic+vi
+k-n1-1636,尿,ニョウ,ゆばり;いばり;しと,NIỆU,7,nước tiểu,41,false,kanjidic+vi
+k-n1-1637,凶,キョウ,,HUNG,4,"hung, xấu, điềm dữ",41,false,kanjidic+vi
+k-n1-1638,吐,ト,は(く);つ(く),THỔ,6,"nôn, nhổ; thổ lộ",41,false,kanjidic+vi
+k-n1-1639,宴,エン,うたげ,YẾN,10,yến tiệc,41,false,kanjidic+vi
+k-n1-1640,賓,ヒン,,TÂN,15,khách quý,41,false,kanjidic+vi
+k-n1-1641,虜,リョ;ロ,とりこ;とりく,LỖ,13,tù binh,41,false,kanjidic+vi
+k-n1-1642,陶,トウ,すえ,ĐÀO,11,đồ gốm; hun đúc,41,false,kanjidic+vi
+k-n1-1643,鐘,ショウ,かね,CHUNG,20,chuông (lớn),41,false,kanjidic+vi
+k-n1-1644,憾,カン,うら(む),HÁM,16,"ân hận, đáng tiếc",41,false,kanjidic+vi
+k-n1-1645,磁,ジ,,TỪ,14,từ tính; sứ,41,false,kanjidic+vi
+k-n1-1646,弥,ミ;ビ,や;いや;いよ(いよ);わた(る),DI,8,càng thêm,41,false,kanjidic+vi
+k-n1-1647,昆,コン,,CÔN,8,"côn trùng; anh, con cháu",41,false,kanjidic+vi
+k-n1-1648,粗,ソ,あら(い);あら,THÔ,11,"thô, sơ sài",41,false,kanjidic+vi
+k-n1-1649,訂,テイ,ただ(す),ĐÍNH,9,"đính chính, sửa",41,false,kanjidic+vi
+k-n1-1650,芽,ガ,め,NHA,8,"mầm, chồi",41,false,kanjidic+vi
+k-n1-1651,傘,サン,かさ,TẢN,12,cái ô,41,false,kanjidic+vi
+k-n1-1652,騎,キ,,KỴ,18,"cưỡi ngựa, kỵ binh",41,false,kanjidic+vi
+k-n1-1653,寧,ネイ,むし(ろ),NINH,14,"an ninh, yên ổn; thà",41,false,kanjidic+vi
+k-n1-1654,循,ジュン,,TUẦN,12,"tuần hoàn, tuân theo",41,false,kanjidic+vi
+k-n1-1655,忍,ニン,しの(ぶ);しの(ばせる),NHẪN,7,"nhẫn nhịn, nhẫn giả (ninja)",41,false,kanjidic+vi
+k-n1-1656,怠,タイ,おこた(る);なま(ける),ĐÃI,9,"lười biếng, lơ là",41,false,kanjidic+vi
+k-n1-1657,如,ジョ;ニョ,ごと(し),NHƯ,6,"như, giống như",41,false,kanjidic+vi
+k-n1-1658,寮,リョウ,,LIÊU,15,ký túc xá,41,false,kanjidic+vi
+k-n1-1659,鉛,エン,なまり,DUYÊN,13,chì,41,false,kanjidic+vi
+k-n1-1660,珠,シュ,たま,CHÂU,10,"châu ngọc, hạt ngọc",41,false,kanjidic+vi
+k-n1-1661,凝,ギョウ,こ(る);こ(らす);こご(らす);こご(らせる),NGƯNG,16,"ngưng tụ, đông lại; mải mê",41,false,kanjidic+vi
+k-n1-1662,苗,ビョウ;ミョウ,なえ;なわ,MIÊU,8,"cây giống, mạ",41,false,kanjidic+vi
+k-n1-1663,獣,ジュウ,けもの;けだもの,THÚ,16,thú vật,41,false,kanjidic+vi
+k-n1-1664,哀,アイ,あわ(れ);あわ(れむ);かな(しい),AI,9,"bi ai, buồn thương",41,false,kanjidic+vi
+k-n1-1665,跳,チョウ,は(ねる);と(ぶ);と(び),KHIÊU,13,"nhảy, bật",41,false,kanjidic+vi
+k-n1-1666,匠,ショウ,たくみ,TƯỢNG,6,"thợ thủ công, nghệ nhân",41,false,kanjidic+vi
+k-n1-1667,垂,スイ,た(れる);た(らす);た(れ);なんなんと(す),THÙY,8,"rủ xuống, treo",41,false,kanjidic+vi
+k-n1-1668,蛇,ジャ;ダ;イ,へび,XÀ,11,con rắn,41,false,kanjidic+vi
+k-n1-1669,澄,チョウ,す(む);す(ます),TRỪNG,15,"trong vắt, thanh khiết",41,false,kanjidic+vi
+k-n1-1670,縫,ホウ,ぬ(う),PHÙNG,16,"may, khâu",41,false,kanjidic+vi
+k-n1-1671,僧,ソウ,,TĂNG,13,nhà sư,41,false,kanjidic+vi
+k-n1-1672,眺,チョウ,なが(める),THIẾU,11,ngắm nhìn,41,false,kanjidic+vi
+k-n1-1673,呉,ゴ,く(れる);くれ,NGÔ,7,cho (đồ); nước Ngô,41,false,kanjidic+vi
+k-n1-1674,凡,ボン;ハン,およ(そ);おうよ(そ);すべ(て),PHÀM,3,"bình thường, tầm thường",41,false,kanjidic+vi
+k-n1-1675,憩,ケイ,いこ(い);いこ(う),KHẾ,16,nghỉ ngơi,41,false,kanjidic+vi
+k-n1-1676,媛,エン,ひめ,VIỆN,12,người con gái đẹp (địa danh Ehime),41,false,kanjidic+vi
+k-n1-1677,溝,コウ,みぞ,CÂU,13,"rãnh, mương; khoảng cách",41,false,kanjidic+vi
+k-n1-1678,恭,キョウ,うやうや(しい),CUNG,10,cung kính,41,false,kanjidic+vi
+k-n1-1679,刈,ガイ;カイ,か(る),NGẢI,4,"cắt (cỏ, tóc), gặt",41,false,kanjidic+vi
+k-n1-1680,睡,スイ,ねむ(る);ねむ(い),THỤY,13,ngủ,41,false,kanjidic+vi
+k-n1-1681,錯,サク;シャク,,THÁC,16,"sai lầm, lẫn lộn",41,false,kanjidic+vi
+k-n1-1682,伯,ハク,,BÁ,7,bác (chú bác); bá tước,41,false,kanjidic+vi
+k-n1-1683,穀,コク,,CỐC,14,ngũ cốc,41,false,kanjidic+vi
+k-n1-1684,陵,リョウ,みささぎ,LĂNG,11,lăng mộ; gò đồi,41,false,kanjidic+vi
+k-n1-1685,霧,ム;ボウ;ブ,きり,VỤ,19,sương mù,41,false,kanjidic+vi
+k-n1-1686,魂,コン,たましい;たま,HỒN,14,linh hồn,41,false,kanjidic+vi
+k-n1-1687,弊,ヘイ,,TỆ,15,tệ hại; (tiền tố khiêm nhường),41,false,kanjidic+vi
+k-n1-1688,妃,ヒ,きさき,PHI,6,"phi (vợ vua), công chúa",42,false,kanjidic+vi
+k-n1-1689,舶,ハク,,BẠC,11,tàu lớn,42,false,kanjidic+vi
+k-n1-1690,餓,ガ,う(える),NGẠ,15,đói khát,42,false,kanjidic+vi
+k-n1-1691,窮,キュウ;キョウ,きわ(める);きわ(まる);きわ(まり);きわ(み),CÙNG,15,"cùng cực, khốn cùng",42,false,kanjidic+vi
+k-n1-1692,掌,ショウ,てのひら;たなごころ,CHƯỞNG,12,lòng bàn tay; nắm quyền,42,false,kanjidic+vi
+k-n1-1693,麗,レイ,うるわ(しい);うら(らか),LỆ,19,"đẹp, mỹ lệ",42,false,kanjidic+vi
+k-n1-1694,臭,シュウ,くさ(い);にお(う);にお(い),XÚ,9,"mùi, hôi thối",42,false,kanjidic+vi
+k-n1-1695,悦,エツ,よろこ(ぶ);よろこ(ばす),DUYỆT,10,vui sướng,42,false,kanjidic+vi
+k-n1-1696,刃,ジン;ニン,は;やいば;き(る),NHẬN,3,lưỡi dao,42,false,kanjidic+vi
+k-n1-1697,縛,バク,しば(る),PHƯỢC,16,trói buộc,42,false,kanjidic+vi
+k-n1-1698,暦,レキ;リャク,こよみ,LỊCH,14,lịch (năm tháng),42,false,kanjidic+vi
+k-n1-1699,宜,ギ,よろ(しい);よろ(しく),NGHI,8,"thích đáng, tốt",42,false,kanjidic+vi
+k-n1-1700,盲,モウ,めくら,MANH,8,mù,42,false,kanjidic+vi
+k-n1-1701,粋,スイ,いき,TÚY,10,"tinh túy, thuần; lịch lãm",42,false,kanjidic+vi
+k-n1-1702,辱,ジョク,はずかし(める),NHỤC,10,sỉ nhục,42,false,kanjidic+vi
+k-n1-1703,轄,カツ,くさび,HẠT,17,"quản hạt, quản lý",42,false,kanjidic+vi
+k-n1-1704,猿,エン,さる,VIÊN,13,con khỉ,42,false,kanjidic+vi
+k-n1-1705,弦,ゲン,つる,HUYỀN,8,"dây cung, dây đàn",42,false,kanjidic+vi
+k-n1-1706,窒,チツ,,TRẤT,11,"nghẹt, tắc; nitơ",42,false,kanjidic+vi
+k-n1-1707,炊,スイ,た(く);だ(き),XUY,8,nấu (cơm),42,false,kanjidic+vi
+k-n1-1708,洪,コウ,,HỒNG,9,"lũ lụt, mênh mông",42,false,kanjidic+vi
+k-n1-1709,摂,セツ;ショウ,おさ(める);かね(る);と(る),NHIẾP,13,hấp thụ; nhiếp chính,42,false,kanjidic+vi
+k-n1-1710,飽,ホウ,あ(きる);あ(かす);あ(く),BÃO,13,"no, chán ngấy",42,false,kanjidic+vi
+k-n1-1711,冗,ジョウ,,NHŨNG,4,"thừa, dư thừa",42,false,kanjidic+vi
+k-n1-1712,桃,トウ,もも,ĐÀO,10,quả đào,42,false,kanjidic+vi
+k-n1-1713,狩,シュ,か(る);か(り);が(り),THÚ,9,săn bắn,42,false,kanjidic+vi
+k-n1-1714,朱,シュ,あけ,CHU,6,màu đỏ son,42,false,kanjidic+vi
+k-n1-1715,渦,カ,うず,OA,12,xoáy nước,42,false,kanjidic+vi
+k-n1-1716,紳,シン,,THÂN,11,"thân sĩ, quý ông",42,false,kanjidic+vi
+k-n1-1717,枢,スウ;シュ,とぼそ;からくり,KHU,8,"then chốt, trục",42,false,kanjidic+vi
+k-n1-1718,碑,ヒ,いしぶみ,BI,14,bia đá,42,false,kanjidic+vi
+k-n1-1719,鍛,タン,きた(える),ĐOÀN,17,rèn luyện,42,false,kanjidic+vi
+k-n1-1720,刀,トウ,かたな;そり,ĐAO,2,"đao, dao",42,false,kanjidic+vi
+k-n1-1721,鼓,コ,つづみ,CỔ,13,cái trống; cổ vũ,42,false,kanjidic+vi
+k-n1-1722,裸,ラ,はだか,LÕA,13,"trần truồng, khỏa thân",42,false,kanjidic+vi
+k-n1-1723,猶,ユウ;ユ,なお,DO,12,"còn, vẫn; do dự",42,false,kanjidic+vi
+k-n1-1724,塊,カイ;ケ,かたまり;つちくれ,KHỐI,13,"cục, khối",42,false,kanjidic+vi
+k-n1-1725,旋,セン,め(ぐる);いばり,TOÀN,11,xoay vòng,42,false,kanjidic+vi
+k-n1-1726,弓,キュウ,ゆみ,CUNG,3,cây cung,42,false,kanjidic+vi
+k-n1-1727,幣,ヘイ,ぬさ,TỆ,15,tiền tệ,42,false,kanjidic+vi
+k-n1-1728,膜,マク,,MÔ,14,màng,42,false,kanjidic+vi
+k-n1-1729,扇,セン,おうぎ,PHIẾN,10,cái quạt,42,false,kanjidic+vi
+k-n1-1730,腸,チョウ,はらわた;わた,TRÀNG,13,ruột,42,false,kanjidic+vi
+k-n1-1731,槽,ソウ,ふね,TÀO,15,"thùng, bể",42,false,kanjidic+vi
+k-n1-1732,慈,ジ,いつく(しむ),TỪ,13,"từ bi, thương yêu",42,false,kanjidic+vi
+k-n1-1733,伐,バツ;ハツ;カ,き(る);そむ(く);う(つ),PHẠT,6,chặt (cây); chinh phạt,42,false,kanjidic+vi
+k-n1-1734,漬,シ,つ(ける);つ(かる);づ(け);づけ,TÝ,14,"ngâm, muối (dưa)",42,false,kanjidic+vi
+k-n1-1735,糾,キュウ,ただ(す),CỦ,9,"tra hỏi, làm rõ; xoắn",42,false,kanjidic+vi
+k-n1-1736,墳,フン,,PHẦN,15,"mộ, gò mả",42,false,kanjidic+vi
+k-n1-1737,坪,ヘイ,つぼ,BÌNH,8,"tsubo (đơn vị diện tích ~3,3 m²)",42,false,kanjidic+vi
+k-n1-1738,紺,コン,,CÁM,11,màu xanh đậm,42,false,kanjidic+vi
+k-n1-1739,娯,ゴ,,NGU,10,"vui chơi, giải trí",42,false,kanjidic+vi
+k-n1-1740,舌,ゼツ,した,THIỆT,6,cái lưỡi,42,false,kanjidic+vi
+k-n1-1741,羅,ラ,うすもの,LA,19,lụa mỏng; la liệt; La Mã,42,false,kanjidic+vi
+k-n1-1742,峡,キョウ;コウ,はざま,HẠP,9,"eo, hẻm núi",42,false,kanjidic+vi
+k-n1-1743,俸,ホウ,,BỔNG,10,"bổng lộc, lương",42,false,kanjidic+vi
+k-n1-1744,厘,リン,,LY,9,ly (đơn vị rất nhỏ),42,false,kanjidic+vi
+k-n1-1745,峰,ホウ,みね;ね,PHONG,10,đỉnh núi,43,false,kanjidic+vi
+k-n1-1746,醸,ジョウ,かも(す),NHƯỠNG,20,"ủ, cất (rượu); gây ra",43,false,kanjidic+vi
+k-n1-1747,弔,チョウ,とむら(う);とぶら(う),ĐIẾU,4,"viếng, phúng điếu",43,false,kanjidic+vi
+k-n1-1748,乙,オツ;イツ,おと;きのと,ẤT,1,ất; thứ hai,43,false,kanjidic+vi
+k-n1-1749,汁,ジュウ,しる;つゆ,TRẤP,5,"nước canh, súp",43,false,kanjidic+vi
+k-n1-1750,尼,ニ,あま,NI,5,ni cô,43,false,kanjidic+vi
+k-n1-1751,遍,ヘン,あまね(く),BIẾN,12,"khắp nơi, phổ biến; lần",43,false,kanjidic+vi
+k-n1-1752,衡,コウ,,HÀNH,16,"cân bằng, đo lường",43,false,kanjidic+vi
+k-n1-1753,薫,クン,かお(る),HUÂN,16,"tỏa hương, thơm ngát",43,false,kanjidic+vi
+k-n1-1754,猟,リョウ,かり;か(る),LIỆP,11,săn bắn,43,false,kanjidic+vi
+k-n1-1755,羊,ヨウ,ひつじ,DƯƠNG,6,con cừu,43,false,kanjidic+vi
+k-n1-1756,款,カン,,KHOẢN,12,"khoản, điều khoản; thành khẩn",43,false,kanjidic+vi
+k-n1-1757,閲,エツ,けみ(する),DUYỆT,15,"duyệt, xem xét",43,false,kanjidic+vi
+k-n1-1758,偵,テイ,,TRINH,11,"trinh thám, dò xét",43,false,kanjidic+vi
+k-n1-1759,喝,カツ,,HÁT,11,"quát mắng, hét",43,false,kanjidic+vi
+k-n1-1760,敢,カン,あ(えて);あ(えない);あ(えず),CẢM,12,"dám, mạnh dạn",43,false,kanjidic+vi
+k-n1-1761,胎,タイ,,THAI,9,"thai, bào thai",43,false,kanjidic+vi
+k-n1-1762,酵,コウ,,DIẾU,14,lên men,43,false,kanjidic+vi
+k-n1-1763,憤,フン,いきどお(る),PHẪN,15,"phẫn nộ, căm phẫn",43,false,kanjidic+vi
+k-n1-1764,豚,トン,ぶた,ĐỒN,11,con lợn,43,false,kanjidic+vi
+k-n1-1765,遮,シャ,さえぎ(る),GIÀ,14,"che chắn, ngăn chặn",43,false,kanjidic+vi
+k-n1-1766,扉,ヒ,とびら,PHI,12,cánh cửa; trang bìa,43,false,kanjidic+vi
+k-n1-1767,硫,リュウ,,LƯU,12,lưu huỳnh,43,false,kanjidic+vi
+k-n1-1768,赦,シャ,,XÁ,11,"ân xá, tha thứ",43,false,kanjidic+vi
+k-n1-1769,窃,セツ,ぬす(む);ひそ(か),THIẾT,9,ăn trộm; lén lút,43,false,kanjidic+vi
+k-n1-1770,泡,ホウ,あわ,PHAO,8,"bọt, bong bóng",43,false,kanjidic+vi
+k-n1-1771,又,ユウ,また;また(の),HỰU,2,"lại, nữa",43,false,kanjidic+vi
+k-n1-1772,慨,ガイ,,KHÁI,13,"cảm khái, than thở",43,false,kanjidic+vi
+k-n1-1773,紡,ボウ,つむ(ぐ),PHƯỞNG,10,kéo sợi,43,false,kanjidic+vi
+k-n1-1774,恨,コン,うら(む);うら(めしい),HẬN,9,oán hận,43,false,kanjidic+vi
+k-n1-1775,肪,ボウ,,PHƯƠNG,8,mỡ (chất béo),43,false,kanjidic+vi
+k-n1-1776,扶,フ,たす(ける),PHÙ,7,"giúp đỡ, nâng đỡ",43,false,kanjidic+vi
+k-n1-1777,戯,ギ;ゲ,たわむ(れる);ざ(れる);じゃ(れる),HÝ,15,"đùa giỡn, vui chơi; kịch",43,false,kanjidic+vi
+k-n1-1778,忌,キ,い(む);い(み);い(まわしい),KỴ,7,"kiêng kỵ, ghét; giỗ",43,false,kanjidic+vi
+k-n1-1779,濁,ダク;ジョク,にご(る);にご(す),TRỌC,16,đục; âm đục (tiếng Nhật),43,false,kanjidic+vi
+k-n1-1780,奔,ホン,はし(る),BÔN,8,"chạy vội, bôn ba",43,false,kanjidic+vi
+k-n1-1781,斗,ト;トウ,,ĐẨU,4,cái đấu (đơn vị đo); sao Bắc Đẩu,43,false,kanjidic+vi
+k-n1-1782,迅,ジン,,TẤN,6,nhanh chóng,43,false,kanjidic+vi
+k-n1-1783,肖,ショウ,あやか(る),TIẾU,7,"giống, tương tự (chân dung)",43,false,kanjidic+vi
+k-n1-1784,鉢,ハチ;ハツ,,BÁT,13,"cái bát, chậu",43,false,kanjidic+vi
+k-n1-1785,朽,キュウ,く(ちる),HỦ,6,mục nát,43,false,kanjidic+vi
+k-n1-1786,殻,カク;コク;バイ,から;がら,XÁC,11,vỏ (cứng),43,false,kanjidic+vi
+k-n1-1787,享,キョウ;コウ,う(ける),HƯỞNG,8,hưởng thụ,43,false,kanjidic+vi
+k-n1-1788,藩,ハン,,PHIÊN,18,phiên (lãnh địa thời Edo),43,false,kanjidic+vi
+k-n1-1789,沙,サ;シャ,すな;よなげる,SA,7,cát,43,false,kanjidic+vi
+k-n1-1790,媒,バイ,なこうど,MÔI,12,"môi giới, trung gian",43,false,kanjidic+vi
+k-n1-1791,鶏,ケイ,にわとり;とり,KÊ,19,con gà,43,false,kanjidic+vi
+k-n1-1792,禅,ゼン;セン,しずか;ゆず(る),THIỀN,13,thiền,43,false,kanjidic+vi
+k-n1-1793,嘱,ショク,しょく(する);たの(む),CHÚC,15,"ủy thác, nhờ",43,false,kanjidic+vi
+k-n1-1794,胴,ドウ,,ĐỖNG,10,thân mình,43,false,kanjidic+vi
+k-n1-1795,迭,テツ,,ĐIỆT,8,"thay phiên, luân phiên",43,false,kanjidic+vi
+k-n1-1796,挿,ソウ,さ(す);はさ(む),SÁP,10,"cắm vào, chèn vào",43,false,kanjidic+vi
+k-n1-1797,嵐,ラン,あらし,LAM,12,bão,43,false,kanjidic+vi
+k-n1-1798,椎,ツイ;スイ,つち;う(つ),CHUY,12,xương sống; cây dẻ,43,false,kanjidic+vi
+k-n1-1799,絹,ケン,きぬ,QUYÊN,13,lụa,43,false,kanjidic+vi
+k-n1-1800,陪,バイ,,BỒI,11,"bồi (đi cùng, hầu)",43,false,kanjidic+vi
+k-n1-1801,剖,ボウ,,PHẪU,10,"mổ xẻ, giải phẫu",43,false,kanjidic+vi
+k-n1-1802,譜,フ,,PHỔ,19,bản nhạc; phổ hệ,44,false,kanjidic+vi
+k-n1-1803,悠,ユウ,,DU,11,"xa xăm, thong dong",44,false,kanjidic+vi
+k-n1-1804,淑,シュク,しと(やか),THỤC,11,"hiền thục, thục nữ",44,false,kanjidic+vi
+k-n1-1805,帆,ハン,ほ,PHÀM,6,cánh buồm,44,false,kanjidic+vi
+k-n1-1806,暁,ギョウ;キョウ,あかつき;さと(る),HIỂU,12,bình minh; khi (điều gì xảy ra),44,false,kanjidic+vi
+k-n1-1807,傑,ケツ,すぐ(れる),KIỆT,13,"kiệt xuất, hào kiệt",44,false,kanjidic+vi
+k-n1-1808,笛,テキ,ふえ,ĐỊCH,11,"ống sáo, còi",44,false,kanjidic+vi
+k-n1-1809,奴,ド,やつ;やっこ,NÔ,5,"nô lệ; thằng, gã",44,false,kanjidic+vi
+k-n1-1810,錠,ジョウ,,ĐĨNH,16,ổ khóa; viên thuốc,44,false,kanjidic+vi
+k-n1-1811,拳,ケン;ゲン,こぶし,QUYỀN,10,"nắm tay, quyền (võ)",44,false,kanjidic+vi
+k-n1-1812,遷,セン,うつ(る);うつ(す);みやこがえ,THIÊN,15,"dời đổi, biến thiên",44,false,kanjidic+vi
+k-n1-1813,拙,セツ,つたな(い),CHUYẾT,8,"vụng về, kém",44,false,kanjidic+vi
+k-n1-1814,侍,ジ;シ,さむらい;はべ(る),THỊ,8,"thị vệ, samurai",44,false,kanjidic+vi
+k-n1-1815,尺,シャク,,XÍCH,4,"thước (đơn vị), quy mô",44,false,kanjidic+vi
+k-n1-1816,峠,,とうげ,(quốc tự),9,đèo núi; đỉnh điểm,44,false,kanjidic+vi
+k-n1-1817,篤,トク,あつ(い),ĐỐC,16,"đốc hậu, thành thật; (bệnh) nặng",44,false,kanjidic+vi
+k-n1-1818,渇,カツ,かわ(く),KHÁT,11,"khát, khô cạn",44,false,kanjidic+vi
+k-n1-1819,叔,シュク,,THÚC,8,"chú, cô (em của bố mẹ)",44,false,kanjidic+vi
+k-n1-1820,雌,シ,め;めす;めん,THƯ,14,giống cái,44,false,kanjidic+vi
+k-n1-1821,堪,カン;タン,た(える);たま(る);こら(える);こた(える),KHAM,12,"chịu đựng, kham",44,false,kanjidic+vi
+k-n1-1822,叙,ジョ,つい(ず);ついで,TỰ,9,tự thuật; ban (huân chương),44,false,kanjidic+vi
+k-n1-1823,酢,サク,す,TẠC,12,giấm,44,false,kanjidic+vi
+k-n1-1824,吟,ギン,,NGÂM,7,"ngâm (thơ), ngâm nga",44,false,kanjidic+vi
+k-n1-1825,逓,テイ,かわ(る);たがいに,ĐỆ,10,"lần lượt, chuyển (thư)",44,false,kanjidic+vi
+k-n1-1826,甚,ジン,はなは(だ);はなは(だしい),THẬM,9,"rất, quá; thậm tệ",44,false,kanjidic+vi
+k-n1-1827,崇,スウ,あが(める),SÙNG,11,"sùng bái, tôn kính",44,false,kanjidic+vi
+k-n1-1828,漆,シツ,うるし,TẤT,14,sơn mài,44,false,kanjidic+vi
+k-n1-1829,岬,コウ,みさき,GIÁP,8,mũi đất,44,false,kanjidic+vi
+k-n1-1830,癖,ヘキ,くせ;くせ(に),PHÍCH,18,"thói quen, tật",44,false,kanjidic+vi
+k-n1-1831,愉,ユ,たの(しい);たの(しむ),DU,12,vui sướng,44,false,kanjidic+vi
+k-n1-1832,礁,ショウ,,TIỀU,17,"đá ngầm, rạn san hô",44,false,kanjidic+vi
+k-n1-1833,屯,トン,たむろ,ĐỒN,4,"đồn trú, doanh trại",44,false,kanjidic+vi
+k-n1-1834,姻,イン,,NHÂN,9,hôn nhân,44,false,kanjidic+vi
+k-n1-1835,擬,ギ,まが(い);もど(き),NGHĨ,17,"mô phỏng, phỏng theo",44,false,kanjidic+vi
+k-n1-1836,塀,ヘイ;ベイ,,BIÊN,12,"tường rào, hàng rào",44,false,kanjidic+vi
+k-n1-1837,唇,シン,くちびる,THẦN,10,môi,44,false,kanjidic+vi
+k-n1-1838,睦,ボク;モク,むつ(まじい);むつ(む);むつ(ぶ),MỤC,13,"hòa thuận, thân mật",44,false,kanjidic+vi
+k-n1-1839,閑,カン,,NHÀN,12,"nhàn rỗi, yên tĩnh",44,false,kanjidic+vi
+k-n1-1840,幽,ユウ,ふか(い);かす(か);くら(い);しろ(い),U,9,"u tối, sâu kín; ma",44,false,kanjidic+vi
+k-n1-1841,曹,ソウ;ゾウ,,TÀO,11,quan chức; bạn đồng sự,44,false,kanjidic+vi
+k-n1-1842,詠,エイ,よ(む);うた(う),VỊNH,12,"ngâm vịnh, sáng tác thơ",44,false,kanjidic+vi
+k-n1-1843,卑,ヒ,いや(しい);いや(しむ);いや(しめる),TI,9,"thấp hèn, đê tiện",44,false,kanjidic+vi
+k-n1-1844,侮,ブ,あなど(る);あなず(る),VŨ,8,khinh miệt,44,false,kanjidic+vi
+k-n1-1845,鋳,チュウ;イ;シュ,い(る),CHÚ,15,đúc (kim loại),44,false,kanjidic+vi
+k-n1-1846,抹,マツ,,MẠT,8,xóa bỏ; bột (trà xanh),44,false,kanjidic+vi
+k-n1-1847,尉,イ;ジョウ,,ÚY,11,úy (cấp bậc quân đội),44,false,kanjidic+vi
+k-n1-1848,隷,レイ,したが(う);しもべ,LỆ,16,"nô lệ, lệ thuộc",44,false,kanjidic+vi
+k-n1-1849,禍,カ,わざわい,HỌA,13,tai họa,44,false,kanjidic+vi
+k-n1-1850,酪,ラク,,LẠC,13,"sữa, chế phẩm từ sữa",44,false,kanjidic+vi
+k-n1-1851,茎,ケイ;キョウ,くき,HÀNH,8,"thân cây (cỏ), cuống",44,false,kanjidic+vi
+k-n1-1852,帥,スイ,,SOÁI,9,"nguyên soái, thống lĩnh",44,false,kanjidic+vi
+k-n1-1853,逝,セイ,ゆ(く);い(く),THỆ,10,"qua đời, đi mất",44,false,kanjidic+vi
+k-n1-1854,汽,キ,,KHÍ,7,hơi nước,44,false,kanjidic+vi
+k-n1-1855,匿,トク,かくま(う),NẶC,10,"giấu giếm, nặc danh",44,false,kanjidic+vi
+k-n1-1856,襟,キン,えり,KHÂM,18,cổ áo; lòng dạ,44,false,kanjidic+vi
+k-n1-1857,蛍,ケイ,ほたる,HUỲNH,11,đom đóm,44,false,kanjidic+vi
+k-n1-1858,寡,カ,,QUẢ,14,góa; ít ỏi,44,false,kanjidic+vi
+k-n1-1859,痢,リ,,LỴ,12,"bệnh lỵ, tiêu chảy",45,false,kanjidic+vi
+k-n1-1860,庸,ヨウ,,DUNG,11,"tầm thường, trung dung",45,false,kanjidic+vi
+k-n1-1861,坑,コウ,,KHANH,7,"hố, hầm mỏ",45,false,kanjidic+vi
+k-n1-1862,藍,ラン,あい,LAM,18,màu chàm,45,false,kanjidic+vi
+k-n1-1863,賊,ゾク,,TẶC,13,"giặc, kẻ trộm",45,false,kanjidic+vi
+k-n1-1864,搾,サク,しぼ(る),TRÁ,13,"vắt, ép",45,false,kanjidic+vi
+k-n1-1865,畔,ハン,あぜ;くろ;ほとり,BẠN,10,"bờ (sông, hồ), bờ ruộng",45,false,kanjidic+vi
+k-n1-1866,唄,バイ,うた;うた(う),BÁI,10,bài hát dân gian,45,false,kanjidic+vi
+k-n1-1867,孔,コウ;ク,あな,KHỔNG,4,lỗ; Khổng (Khổng Tử),45,false,kanjidic+vi
+k-n1-1868,呂,ロ;リョ,せぼね,LỮ,7,xương sống; âm luật,45,false,kanjidic+vi
+k-n1-1869,拷,ゴウ,,KHẢO,9,"tra tấn, đánh đập",45,false,kanjidic+vi
+k-n1-1870,嬢,ジョウ,むすめ,NƯƠNG,16,"cô gái, tiểu thư",45,false,kanjidic+vi
+k-n1-1871,渓,ケイ,たに;たにがわ,KHÊ,11,"khe suối, thung lũng",45,false,kanjidic+vi
+k-n1-1872,翁,オウ,おきな,ÔNG,10,ông lão,45,false,kanjidic+vi
+k-n1-1873,廉,レン,,LIÊM,13,rẻ; liêm khiết,45,false,kanjidic+vi
+k-n1-1874,謹,キン,つつし(む),CẨN,17,kính cẩn,45,false,kanjidic+vi
+k-n1-1875,瞳,ドウ;トウ,ひとみ,ĐỒNG,17,con ngươi,45,false,kanjidic+vi
+k-n1-1876,湧,ユウ;ヨウ;ユ,わ(く),DŨNG,12,"tuôn ra, trào lên",45,false,kanjidic+vi
+k-n1-1877,窯,ヨウ,かま,DIÊU,15,lò nung,45,false,kanjidic+vi
+k-n1-1878,褒,ホウ,ほ(める),BAO,15,"khen ngợi, biểu dương",45,false,kanjidic+vi
+k-n1-1879,醜,シュウ,みにく(い);しこ,XÚ,17,"xấu xí, xấu xa",45,false,kanjidic+vi
+k-n1-1880,升,ショウ,ます,THĂNG,4,"thăng (đơn vị đo ~1,8 lít)",45,false,kanjidic+vi
+k-n1-1881,殉,ジュン,,TUẪN,10,"tuẫn tiết, hy sinh vì",45,false,kanjidic+vi
+k-n1-1882,煩,ハン;ボン,わずら(う);わずら(わす);うるさ(がる);うるさ(い),PHIỀN,13,"phiền muộn, phiền phức",45,false,kanjidic+vi
+k-n1-1883,劾,ガイ,,HẶC,8,"đàn hặc, buộc tội",45,false,kanjidic+vi
+k-n1-1884,堕,ダ,お(ちる);くず(す);くず(れる),ĐỌA,12,sa đọa,45,false,kanjidic+vi
+k-n1-1885,租,ソ,,TÔ,10,"thuế ruộng, tô; thuê",45,false,kanjidic+vi
+k-n1-1886,桟,サン;セン,かけはし,SẠN,10,"giá đỡ, cầu tàu, bậc thang",45,false,kanjidic+vi
+k-n1-1887,婿,セイ,むこ,TẾ,12,con rể,45,false,kanjidic+vi
+k-n1-1888,慕,ボ,した(う),MỘ,14,"ngưỡng mộ, nhớ thương",45,false,kanjidic+vi
+k-n1-1889,罷,ヒ,まか(り);や(める),BÃI,15,"bãi (bãi công), thôi",45,false,kanjidic+vi
+k-n1-1890,矯,キョウ,た(める),KIỂU,17,"uốn nắn, sửa chữa",45,false,kanjidic+vi
+k-n1-1891,某,ボウ,それがし;なにがし,MỖ,9,"người nọ, cái gì đó",45,false,kanjidic+vi
+k-n1-1892,囚,シュウ,とら(われる),TÙ,5,tù nhân,45,false,kanjidic+vi
+k-n1-1893,虹,コウ,にじ,HỒNG,9,cầu vồng,45,false,kanjidic+vi
+k-n1-1894,泌,ヒツ;ヒ,,BÍ,8,tiết ra,45,false,kanjidic+vi
+k-n1-1895,漸,ゼン,ようや(く);やや;ようよ(う);すす(む),TIỆM,14,dần dần,45,false,kanjidic+vi
+k-n1-1896,蚊,ブン,か,VĂN,10,con muỗi,45,false,kanjidic+vi
+k-n1-1897,厄,ヤク,,ÁCH,4,"tai ách, vận hạn",45,false,kanjidic+vi
+k-n1-1898,藻,ソウ,も,TẢO,19,"rong, tảo",45,false,kanjidic+vi
+k-n1-1899,嫡,チャク;テキ,,ĐÍCH,14,đích (con vợ cả),45,false,kanjidic+vi
+k-n1-1900,嚇,カク,おど(す),HÁCH,17,"đe dọa, dọa nạt",45,false,kanjidic+vi
+k-n1-1901,凸,トツ,でこ,ĐỘT,5,lồi,45,false,kanjidic+vi
+k-n1-1902,韻,イン,,VẬN,19,"vần (thơ), âm vận",45,false,kanjidic+vi
+k-n1-1903,霜,ソウ,しも,SƯƠNG,17,sương giá,45,false,kanjidic+vi
+k-n1-1904,硝,ショウ,,TIÊU,12,diêm tiêu; thủy tinh,45,false,kanjidic+vi
+k-n1-1905,勅,チョク,いまし(める);みことのり,SẮC,9,sắc lệnh (của vua),45,false,kanjidic+vi
+k-n1-1906,棺,カン,,QUAN,12,quan tài,45,false,kanjidic+vi
+k-n1-1907,儒,ジュ,,NHO,16,Nho giáo,45,false,kanjidic+vi
+k-n1-1908,愁,シュウ,うれ(える);うれ(い),SẦU,13,sầu muộn,45,false,kanjidic+vi
+k-n1-1909,楼,ロウ,たかどの,LÂU,13,"lầu, tháp",45,false,kanjidic+vi
+k-n1-1910,眉,ビ;ミ,まゆ,MI,9,lông mày,45,false,kanjidic+vi
+k-n1-1911,薪,シン,たきぎ;まき,TÂN,16,củi,45,false,kanjidic+vi
+k-n1-1912,褐,カツ,,HẠT,13,màu nâu,45,false,kanjidic+vi
+k-n1-1913,賜,シ,たまわ(る);たま(う);たも(う),TỨ,15,ban tặng (của bề trên),45,false,kanjidic+vi
+k-n1-1914,繕,ゼン,つくろ(う),THIỆN,18,"sửa sang, tu sửa",45,false,kanjidic+vi
+k-n1-1915,栓,セン,,XUYÊN,10,"nút chặn, chốt",45,false,kanjidic+vi
+k-n1-1916,凹,オウ,くぼ(む);へこ(む);ぼこ,AO,5,lõm,46,false,kanjidic+vi
+k-n1-1917,艶,エン,つや;なま(めかしい);あで(やか);つや(めく),DIỄM,19,bóng loáng; diễm lệ,46,false,kanjidic+vi
+k-n1-1918,錬,レン,ね(る),LUYỆN,16,"luyện (kim loại), rèn luyện",46,false,kanjidic+vi
+k-n1-1919,衷,チュウ,,TRUNG,10,"nội tâm, lòng thành",46,false,kanjidic+vi
+k-n1-1920,逐,チク,,TRỤC,10,đuổi theo; lần lượt,46,false,kanjidic+vi
+k-n1-1921,斥,セキ,しりぞ(ける),XÍCH,5,"bài xích, gạt bỏ",46,false,kanjidic+vi
+k-n1-1922,詔,ショウ,みことのり,CHIẾU,12,chiếu chỉ,46,false,kanjidic+vi
+k-n1-1923,憧,ショウ;トウ;ドウ,あこが(れる),SUNG,15,"khát khao, ngưỡng mộ",46,false,kanjidic+vi
+k-n1-1924,宵,ショウ,よい,TIÊU,10,"chập tối, đêm",46,false,kanjidic+vi
+k-n1-1925,妄,モウ;ボウ,みだ(りに),VỌNG,6,"vọng tưởng, càn bậy",46,false,kanjidic+vi
+k-n1-1926,酌,シャク,く(む),CHƯỚC,10,rót (rượu); cân nhắc,46,false,kanjidic+vi
+k-n1-1927,蚕,サン;テン,かいこ;こ,TẰM,10,con tằm,46,false,kanjidic+vi
+k-n1-1928,頒,ハン,わか(つ),BAN,13,phân phát,46,false,kanjidic+vi
+k-n1-1929,肢,シ,,CHI,8,"tứ chi, chân tay",46,false,kanjidic+vi
+k-n1-1930,謄,トウ,,ĐẰNG,17,sao chép (văn bản),46,false,kanjidic+vi
+k-n1-1931,嗣,シ,,TỰ,13,"nối dõi, kế tự",46,false,kanjidic+vi
+k-n1-1932,畝,ボウ;ホ;モ,せ;うね,MẪU,10,luống đất; đơn vị diện tích (~1 a),46,false,kanjidic+vi
+k-n1-1933,抄,ショウ,,SAO,7,"trích lục, sao chép",46,false,kanjidic+vi
+k-n1-1934,爽,ソウ,あき(らか);さわ(やか);たがう,SẢNG,11,sảng khoái,46,false,kanjidic+vi
+k-n1-1935,惰,ダ,,NỌA,12,lười nhác,46,false,kanjidic+vi
+k-n1-1936,蛮,バン,えびす,MAN,12,"man rợ, dã man",46,false,kanjidic+vi
+k-n1-1937,旺,オウ;キョウ;ゴウ,かがや(き);うつくし(い);さかん,VƯỢNG,8,thịnh vượng,46,false,kanjidic+vi
+k-n1-1938,壱,イチ;イツ,ひとつ,NHẤT,7,một (dùng trong giấy tờ),46,false,kanjidic+vi
+k-n1-1939,瑠,ル;リュウ,,LƯU,14,ngọc lưu ly,46,false,kanjidic+vi
+k-n1-1940,侯,コウ,,HẦU,9,"hầu tước, chư hầu",46,false,kanjidic+vi
+k-n1-1941,弧,コ,,HỒ,9,"đường cong, cung",46,false,kanjidic+vi
+k-n1-1942,附,フ,つ(ける);つ(く),PHỤ,8,"kèm theo, phụ thêm",46,false,kanjidic+vi
+k-n1-1943,但,タン,ただ(し),ĐÃN,7,"nhưng, tuy nhiên",46,false,kanjidic+vi
+k-n1-1944,芋,ウ,いも,DỤ,6,khoai,46,false,kanjidic+vi
+k-n1-1945,婆,バ,ばば;ばあ,BÀ,11,bà lão,46,false,kanjidic+vi
+k-n1-1946,倣,ホウ,なら(う),PHỎNG,10,"bắt chước, noi theo",46,false,kanjidic+vi
+k-n1-1947,倹,ケン,つま(しい);つづまやか,KIỆM,10,"tiết kiệm, cần kiệm",46,false,kanjidic+vi
+k-n1-1948,繭,ケン,まゆ;きぬ,KIỂN,18,kén tằm,46,false,kanjidic+vi
+k-n1-1949,伎,ギ;キ,わざ;わざおぎ,KỸ,6,"kỹ năng, kỹ nghệ (kịch Kabuki)",46,false,kanjidic+vi
+k-n1-1950,瞭,リョウ,あきらか,LIỄU,17,rõ ràng,46,false,kanjidic+vi
+k-n1-1951,且,ショ;ソ;ショウ,か(つ),THẢ,5,"và, hơn nữa",46,false,kanjidic+vi
+k-n1-1952,旦,タン;ダン,あき(らか);あきら;ただし;あさ,ĐÁN,5,"bình minh, buổi sáng",46,false,kanjidic+vi
+k-n1-1953,璃,リ,,LY,15,"ngọc lưu ly, thủy tinh",46,false,kanjidic+vi
+k-n1-1954,汰,タ;タイ,おご(る);にご(る);よな(げる),THÁI,7,"đào thải, chọn lọc",46,false,kanjidic+vi
+k-n1-1955,謁,エツ,,YẾT,15,yết kiến,46,false,kanjidic+vi
+k-n1-1956,箇,カ;コ,,CÁ,14,"cái, mục (đếm)",46,false,kanjidic+vi
+k-n1-1957,斤,キン,,CÂN,4,cân (đơn vị); cái rìu,46,false,kanjidic+vi
+k-n1-1958,虞,グ,おそれ;おもんぱか(る);はか(る);うれ(える),NGU,13,"e sợ, lo ngại",46,false,kanjidic+vi
+k-n1-1959,墾,コン,は(る);ひら(く),KHẨN,16,khai khẩn (đất),46,false,kanjidic+vi
+k-n1-1960,采,サイ,と(る);いろどり,THÁI,8,"lấy, chọn; xúc xắc",46,false,kanjidic+vi
+k-n1-1961,爵,シャク,,TƯỚC,17,tước vị,46,false,kanjidic+vi
+k-n1-1962,遵,ジュン,,TUÂN,15,tuân theo,46,false,kanjidic+vi
+k-n1-1963,塑,ソ,でく,TỐ,13,"tạc tượng, nặn",46,false,kanjidic+vi
+k-n1-1964,朕,チン,,TRẪM,10,trẫm (vua tự xưng),46,false,kanjidic+vi
+k-n1-1965,痘,トウ,,ĐẬU,12,bệnh đậu mùa,46,false,kanjidic+vi
+k-n1-1966,弐,ニ;ジ,ふた(つ);そえ,NHỊ,6,hai (dùng trong giấy tờ),46,false,kanjidic+vi
+k-n1-1967,賦,フ;ブ,,PHÚ,15,ban phát; phú (thể thơ); thuế,46,false,kanjidic+vi
+k-n1-1968,丙,ヘイ,ひのえ,BÍNH,5,bính; thứ ba,46,false,kanjidic+vi
+k-n1-1969,耗,モウ;コウ,,HAO,10,"hao mòn, tiêu hao",46,false,kanjidic+vi
+k-n1-1970,冶,ヤ,い(る),DÃ,7,luyện kim,46,false,kanjidic+vi
+k-n1-1971,濫,ラン,みだ(りに);みだ(りがましい),LẠM,18,"lạm dụng, tràn",46,false,kanjidic+vi
+k-n1-1972,吏,リ,,LẠI,6,quan lại,46,false,kanjidic+vi

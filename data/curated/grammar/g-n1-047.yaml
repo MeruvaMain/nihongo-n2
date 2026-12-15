@@ -1,0 +1,19 @@
+id: g-n1-047
+pattern: 〜こととて
+level: N1
+connection:
+  - 普通形（Nの） + こととて
+meaningVi: Vì là… nên (xin thông cảm)
+nuance: 'Văn trang trọng, dùng khi xin lỗi hoặc giải thích lý do: 慣れぬこととて, 子どものしたこととて.'
+confusedWith:
+  - g-n1-046
+examples:
+  - ja: 慣れないこととて、ご迷惑をおかけしました。
+    vi: Vì chưa quen việc nên đã làm phiền quý vị.
+  - ja: 子どものしたこととて、どうかお許しください。
+    vi: Vì là việc trẻ con làm, xin hãy tha thứ cho.
+  - ja: 休日のこととて、店はどこも閉まっていた。
+    vi: Vì là ngày nghỉ nên cửa hàng nào cũng đóng cửa.
+week: 41
+source: curated
+reviewed: false

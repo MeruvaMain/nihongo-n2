@@ -1,0 +1,20 @@
+id: g-n1-052
+pattern: 〜が最後／〜たら最後
+level: N1
+connection:
+  - Vた + が最後
+  - Vた + ら最後
+meaningVi: Một khi đã… thì (hết đường)
+nuance: Một khi điều gì xảy ra thì chắc chắn dẫn đến kết quả xấu, không thể quay lại.
+confusedWith:
+  - g-n1-051
+examples:
+  - ja: 彼は一度寝たが最後、何があっても起きない。
+    vi: Một khi anh ta đã ngủ thì có chuyện gì cũng không dậy.
+  - ja: この話をしたら最後、彼女とは二度と会えないだろう。
+    vi: Một khi nói chuyện này ra thì chắc không gặp lại cô ấy nữa.
+  - ja: あの店に入ったが最後、何か買わずには出られない。
+    vi: Một khi đã bước vào cửa hàng đó thì không mua gì không ra được.
+week: 41
+source: curated
+reviewed: false

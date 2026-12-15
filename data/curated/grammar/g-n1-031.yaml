@@ -1,0 +1,20 @@
+id: g-n1-031
+pattern: 〜にたえない／〜にたえる
+level: N1
+connection:
+  - Vる／N + にたえない
+  - Vる + にたえる
+meaningVi: Không đáng (nghe/xem); vô cùng (cảm xúc); đáng để…
+nuance: '(1) 見る・聞く + にたえない: tệ đến mức không chịu nổi. (2) 感謝・喜び + にたえない: vô cùng (trang trọng). (3) にたえる: đáng để.'
+confusedWith:
+  - g-n1-032
+examples:
+  - ja: 彼らの悪口は聞くにたえない。
+    vi: Những lời nói xấu của họ nghe không nổi.
+  - ja: 皆様のご支援に感謝にたえません。
+    vi: Vô cùng biết ơn sự ủng hộ của quý vị.
+  - ja: この作品は大人の鑑賞にたえる。
+    vi: Tác phẩm này đủ sức để người lớn thưởng thức.
+week: 40
+source: curated
+reviewed: false

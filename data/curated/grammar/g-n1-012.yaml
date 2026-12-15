@@ -1,0 +1,20 @@
+id: g-n1-012
+pattern: 〜ともなく／〜ともなしに
+level: N1
+connection:
+  - Vる + ともなく／ともなしに
+  - 疑問詞（+助詞） + ともなく
+meaningVi: Vô tình, không chủ ý mà…; không rõ (ai/đâu)
+nuance: 'Làm một cách vô thức, không có mục đích rõ ràng. Với từ để hỏi: いつからともなく (từ lúc nào không rõ).'
+confusedWith:
+  - g-n1-091
+examples:
+  - ja: テレビを見るともなく見ていたら、友達が映っていた。
+    vi: Đang xem TV vu vơ thì thấy bạn mình xuất hiện.
+  - ja: 電車の中で、隣の人の話を聞くともなしに聞いてしまった。
+    vi: Trên tàu tôi vô tình nghe thấy câu chuyện của người bên cạnh.
+  - ja: どこからともなく、いい匂いがしてきた。
+    vi: Không biết từ đâu, một mùi thơm bay tới.
+week: 38
+source: curated
+reviewed: false

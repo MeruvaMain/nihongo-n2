@@ -1,0 +1,20 @@
+id: g-n1-063
+pattern: 〜ずにはおかない／〜ないではおかない
+level: N1
+connection:
+  - Vない（する→せ） + ずにはおかない
+meaningVi: Nhất định sẽ… (tự nhiên gây ra); nhất định phải…
+nuance: '(1) Chắc chắn gây ra cảm xúc/tác động: 感動させずにはおかない. (2) Ý chí mạnh: 謝らせずにはおかない.'
+confusedWith:
+  - g-n1-064
+  - g-n2-040
+examples:
+  - ja: 彼の演説は聞く人を感動させずにはおかない。
+    vi: Bài diễn thuyết của anh ấy chắc chắn làm người nghe xúc động.
+  - ja: この映画は見る人に考えさせずにはおかない。
+    vi: Bộ phim này nhất định khiến người xem phải suy nghĩ.
+  - ja: 今度こそ真実を明らかにせずにはおかない。
+    vi: Lần này nhất định phải làm rõ sự thật.
+week: 42
+source: curated
+reviewed: false

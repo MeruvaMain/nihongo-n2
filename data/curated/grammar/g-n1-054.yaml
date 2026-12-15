@@ -1,0 +1,19 @@
+id: g-n1-054
+pattern: 〜ないまでも
+level: N1
+connection:
+  - Vない + までも
+meaningVi: Dù không đến mức… thì ít nhất cũng…
+nuance: 'Không đòi hỏi mức cao, nhưng mong ít nhất mức thấp hơn. Vế sau: せめて, くらいは, べきだ.'
+confusedWith:
+  - g-n2-084
+examples:
+  - ja: 毎日とは言わないまでも、週に一度は運動したほうがいい。
+    vi: Không nói là mỗi ngày, nhưng ít nhất mỗi tuần nên vận động một lần.
+  - ja: 優勝できないまでも、上位には入りたい。
+    vi: Dù không vô địch thì ít nhất cũng muốn lọt vào top đầu.
+  - ja: 手伝わないまでも、邪魔はしないでほしい。
+    vi: Không giúp thì thôi, ít nhất đừng cản trở.
+week: 41
+source: curated
+reviewed: false

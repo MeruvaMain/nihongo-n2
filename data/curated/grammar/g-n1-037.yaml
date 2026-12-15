@@ -1,0 +1,20 @@
+id: g-n1-037
+pattern: 〜の極み
+level: N1
+connection:
+  - N + の極み
+meaningVi: Tột cùng, đỉnh điểm của…
+nuance: 'Trang trọng, chỉ mức độ cao nhất: ぜいたくの極み, 疲労の極み, 痛恨の極み.'
+confusedWith:
+  - g-n1-036
+  - g-n1-035
+examples:
+  - ja: 一流ホテルで休日を過ごすなんて、ぜいたくの極みだ。
+    vi: Nghỉ lễ ở khách sạn hạng sang đúng là xa xỉ tột cùng.
+  - ja: 決勝で負けたことは痛恨の極みだ。
+    vi: Thua trận chung kết là nỗi đau tột cùng.
+  - ja: 徹夜が続き、疲労の極みに達した。
+    vi: Thức trắng liên tục, tôi mệt mỏi đến tột độ.
+week: 40
+source: curated
+reviewed: false

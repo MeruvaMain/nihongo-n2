@@ -1,0 +1,20 @@
+id: g-n1-088
+pattern: 〜に照らして
+level: N1
+connection:
+  - N + に照らして（みると）
+meaningVi: Đối chiếu với, theo (chuẩn mực)…
+nuance: So sánh với tiêu chuẩn, luật, kinh nghiệm để đánh giá.
+confusedWith:
+  - g-n1-087
+  - g-n2-010
+examples:
+  - ja: 法律に照らして判断すると、彼の行為は違法だ。
+    vi: Đối chiếu với pháp luật thì hành vi của anh ta là phạm pháp.
+  - ja: 過去の例に照らしてみると、この計画は危ない。
+    vi: Đối chiếu với các ví dụ trước thì kế hoạch này nguy hiểm.
+  - ja: 社会の常識に照らして考えてほしい。
+    vi: Mong anh hãy suy nghĩ theo lẽ thường của xã hội.
+week: 44
+source: curated
+reviewed: false

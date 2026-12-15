@@ -1,0 +1,19 @@
+id: g-n1-048
+pattern: 〜手前
+level: N1
+connection:
+  - Vる／Vた／Nの + 手前
+meaningVi: Vì đã… (giữ thể diện) nên…
+nuance: Vì lời đã nói/hành động hoặc trước mặt ai đó nên phải giữ thể diện mà làm/không làm.
+confusedWith:
+  - g-n2-022
+examples:
+  - ja: 行くと約束した手前、今さら断れない。
+    vi: Vì đã hứa sẽ đi nên giờ không thể từ chối.
+  - ja: 子どもの手前、親が嘘をつくわけにはいかない。
+    vi: Trước mặt con cái, bố mẹ không thể nói dối được.
+  - ja: 大丈夫だと言った手前、助けを求めにくい。
+    vi: Vì đã nói là ổn nên khó mà nhờ giúp.
+week: 41
+source: curated
+reviewed: false

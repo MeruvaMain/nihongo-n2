@@ -1,0 +1,19 @@
+id: g-n1-068
+pattern: 〜きらいがある
+level: N1
+connection:
+  - Vる／Nの + きらいがある
+meaningVi: Có khuynh hướng (xấu)…
+nuance: Văn viết; chỉ khuynh hướng không tốt về tính cách, hành vi.
+confusedWith:
+  - g-n3-033
+examples:
+  - ja: 彼は物事を悪く考えるきらいがある。
+    vi: Anh ấy có khuynh hướng nghĩ tiêu cực.
+  - ja: 最近の若者は、すぐに結論を出したがるきらいがある。
+    vi: Giới trẻ gần đây có khuynh hướng muốn kết luận ngay.
+  - ja: あの政治家は、発言が大げさになるきらいがある。
+    vi: Chính trị gia ấy có khuynh hướng phát ngôn phóng đại.
+week: 42
+source: curated
+reviewed: false

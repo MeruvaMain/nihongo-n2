@@ -1,0 +1,21 @@
+id: g-n1-058
+pattern: 〜にしたところで／〜としたところで
+level: N1
+connection:
+  - N + にしたところで
+  - 普通形 + としたところで
+meaningVi: Ngay cả… đi nữa thì cũng (không khác)
+nuance: Dù xét từ lập trường/giả định đó thì kết quả cũng không thay đổi; thường kèm phủ định/bi quan.
+confusedWith:
+  - g-n2-026
+  - g-n2-111
+examples:
+  - ja: 部長にしたところで、この問題の答えは分からないだろう。
+    vi: Ngay cả trưởng phòng thì cũng không biết đáp án vấn đề này đâu.
+  - ja: 今から急いだとしたところで、間に合わない。
+    vi: Giờ có vội đi nữa cũng không kịp.
+  - ja: 私にしたところで、彼の気持ちは理解できない。
+    vi: Ngay cả tôi cũng không hiểu được cảm xúc của anh ấy.
+week: 41
+source: curated
+reviewed: false

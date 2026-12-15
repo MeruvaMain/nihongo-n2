@@ -1,0 +1,19 @@
+id: g-n1-027
+pattern: 〜を顧みず／〜も顧みず
+level: N1
+connection:
+  - N + を（も）顧みず
+meaningVi: Không màng đến, bất chấp (nguy hiểm, bản thân)
+nuance: Không để ý đến điều lẽ ra phải quan tâm (an nguy, gia đình). Có thể khen (hy sinh) hoặc chê (liều lĩnh).
+confusedWith:
+  - g-n1-026
+examples:
+  - ja: 彼は自分の危険を顧みず、子どもを助けた。
+    vi: Anh ấy bất chấp nguy hiểm của bản thân để cứu đứa trẻ.
+  - ja: 父は家族も顧みず、仕事ばかりしていた。
+    vi: Bố tôi chẳng màng gia đình, chỉ biết làm việc.
+  - ja: 周りの迷惑を顧みずに騒ぐのはやめてほしい。
+    vi: Mong đừng làm ồn bất chấp sự phiền hà cho người xung quanh.
+week: 39
+source: curated
+reviewed: false

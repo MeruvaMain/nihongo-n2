@@ -1,0 +1,21 @@
+id: g-n1-026
+pattern: 〜をものともせず（に）
+level: N1
+connection:
+  - N + をものともせず（に）
+meaningVi: Bất chấp, không nao núng trước (khó khăn)
+nuance: Dũng cảm vượt qua trở ngại; thường khen ngợi người khác, không dùng cho bản thân.
+confusedWith:
+  - g-n1-027
+  - g-n2-015
+  - g-n2-079
+examples:
+  - ja: 彼は足のけがをものともせず、最後まで走り抜いた。
+    vi: Bất chấp chấn thương ở chân, anh ấy đã chạy đến cùng.
+  - ja: 選手たちは悪天候をものともせずに、試合を続けた。
+    vi: Các cầu thủ không nao núng trước thời tiết xấu, vẫn tiếp tục thi đấu.
+  - ja: 彼女は周囲の反対をものともせず、起業した。
+    vi: Cô ấy bất chấp sự phản đối của mọi người để khởi nghiệp.
+week: 39
+source: curated
+reviewed: false

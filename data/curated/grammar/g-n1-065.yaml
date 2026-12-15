@@ -1,0 +1,20 @@
+id: g-n1-065
+pattern: 〜べくもない
+level: N1
+connection:
+  - Vる（する→すべく） + もない
+meaningVi: Không thể nào…
+nuance: Văn viết; khả năng hoàn toàn không có. Hay đi với 知る・望む・比べる.
+confusedWith:
+  - g-n2-049
+  - g-n1-050
+examples:
+  - ja: 昔の生活は、今とは比べるべくもない。
+    vi: Cuộc sống ngày xưa không thể nào so với bây giờ.
+  - ja: そんな高い家は、私には望むべくもない。
+    vi: Căn nhà đắt như vậy thì tôi không thể nào mơ tới.
+  - ja: 彼が何を考えていたのか、今となっては知るべくもない。
+    vi: Giờ thì không thể nào biết anh ấy đã nghĩ gì.
+week: 42
+source: curated
+reviewed: false

@@ -1,0 +1,19 @@
+id: g-n1-008
+pattern: 〜を限りに
+level: N1
+connection:
+  - N（時） + を限りに
+meaningVi: Lấy… làm mốc cuối cùng, kể từ… thôi không…
+nuance: Hành động/trạng thái kéo dài sẽ chấm dứt từ mốc đó. Hay đi với 今日・今回・今年.
+confusedWith:
+  - g-n1-007
+examples:
+  - ja: 今日を限りに、たばこをやめることにした。
+    vi: Tôi quyết định bỏ thuốc kể từ hôm nay.
+  - ja: 彼は今シーズンを限りに引退する。
+    vi: Anh ấy sẽ giải nghệ sau mùa giải này.
+  - ja: この番組は今回を限りに終了します。
+    vi: Chương trình này kết thúc kể từ số này.
+week: 38
+source: curated
+reviewed: false

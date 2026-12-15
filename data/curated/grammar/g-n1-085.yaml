@@ -1,0 +1,19 @@
+id: g-n1-085
+pattern: 〜つ〜つ
+level: N1
+connection:
+  - Vます + つ + Vます（反対語） + つ
+meaningVi: Lúc thì… lúc thì… (qua lại)
+nuance: 'Hai động từ đối nghĩa hoặc chủ động/bị động lặp lại: 行きつ戻りつ, 持ちつ持たれつ, 抜きつ抜かれつ.'
+confusedWith:
+  - g-n2-095
+examples:
+  - ja: 彼は駅の前を行きつ戻りつしていた。
+    vi: Anh ấy cứ đi tới đi lui trước nhà ga.
+  - ja: 人は持ちつ持たれつで生きている。
+    vi: Con người sống bằng cách giúp đỡ lẫn nhau.
+  - ja: 二台の車は抜きつ抜かれつのレースを続けた。
+    vi: Hai chiếc xe liên tục vượt qua nhau trong cuộc đua.
+week: 43
+source: curated
+reviewed: false

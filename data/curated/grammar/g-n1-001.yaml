@@ -1,0 +1,21 @@
+id: g-n1-001
+pattern: 〜や否や／〜やいなや
+level: N1
+connection:
+  - Vる + や否や（やいなや）
+meaningVi: Vừa… thì ngay lập tức…
+nuance: Văn viết, nhấn mạnh hai việc gần như đồng thời; vế sau là sự việc đã xảy ra, không dùng ý chí/mệnh lệnh. Gần nghĩa 〜が早いか, 〜なり.
+confusedWith:
+  - g-n1-002
+  - g-n1-003
+  - g-n2-052
+examples:
+  - ja: ベルが鳴るや否や、生徒たちは教室を飛び出した。
+    vi: Chuông vừa reo, học sinh đã lao ra khỏi lớp.
+  - ja: 新商品は発売されるやいなや、売り切れてしまった。
+    vi: Sản phẩm mới vừa bán ra là đã hết hàng.
+  - ja: 彼は家に着くや否や、ソファに倒れ込んだ。
+    vi: Anh ấy vừa về đến nhà là đổ ập xuống sofa.
+week: 38
+source: curated
+reviewed: false

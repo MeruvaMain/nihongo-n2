@@ -1,0 +1,20 @@
+id: g-n1-078
+pattern: 〜めく
+level: N1
+connection:
+  - N + めく／めいた
+meaningVi: Có vẻ như, mang dáng dấp…
+nuance: 'Có dấu hiệu, tính chất của N: 春めく, 皮肉めいた, 冗談めかす.'
+confusedWith:
+  - g-n2-060
+  - g-n1-079
+examples:
+  - ja: 三月に入り、だいぶ春めいてきた。
+    vi: Sang tháng Ba, trời đã mang hơi hướng mùa xuân.
+  - ja: 彼は皮肉めいた言い方をする。
+    vi: Anh ta có cách nói mang giọng mỉa mai.
+  - ja: 謎めいた手紙が届いた。
+    vi: Một lá thư bí ẩn được gửi đến.
+week: 43
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-095
+pattern: 〜ごとき／〜ごとく
+level: N1
+connection:
+  - N（の）／Vる（が） + ごとき／ごとく
+meaningVi: Như là, giống như… (văn viết)
+nuance: 'Văn viết của ようだ. Nごとき còn có nghĩa coi thường: 私ごときに (người như tôi).'
+confusedWith:
+  - g-n3-042
+  - g-n2-117
+examples:
+  - ja: 時間は矢のごとく過ぎていく。
+    vi: Thời gian trôi nhanh như tên bắn.
+  - ja: 彼は何事もなかったかのごとく振る舞った。
+    vi: Anh ta cư xử như thể chưa có chuyện gì xảy ra.
+  - ja: 私ごときにそんな大役は務まりません。
+    vi: Người như tôi không đảm đương nổi trọng trách đó.
+week: 44
+source: curated
+reviewed: false

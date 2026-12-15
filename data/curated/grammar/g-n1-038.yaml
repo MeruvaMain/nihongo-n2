@@ -1,0 +1,19 @@
+id: g-n1-038
+pattern: 〜とは
+level: N1
+connection:
+  - 普通形／N + とは
+meaningVi: (Ngạc nhiên) Không ngờ là…
+nuance: 'Thể hiện sự bất ngờ, cảm thán. Có thể lược vế sau: まさか彼が犯人だとは.'
+confusedWith:
+  - g-n2-062
+examples:
+  - ja: あの真面目な彼が嘘をつくとは思わなかった。
+    vi: Không ngờ người nghiêm túc như anh ấy lại nói dối.
+  - ja: 一人でこの山に登ったとは、驚いた。
+    vi: Thật bất ngờ khi anh ấy leo ngọn núi này một mình.
+  - ja: まさか彼女が会社を辞めるとは。
+    vi: Không ngờ cô ấy lại nghỉ việc.
+week: 40
+source: curated
+reviewed: false

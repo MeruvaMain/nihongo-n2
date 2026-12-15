@@ -1,0 +1,20 @@
+id: g-n1-064
+pattern: 〜ずにはすまない／〜ないではすまない
+level: N1
+connection:
+  - Vない（する→せ） + ずにはすまない
+meaningVi: Không thể không… (xét theo lẽ thường, nghĩa vụ)
+nuance: Xét hoàn cảnh/quy tắc xã hội thì bắt buộc phải làm.
+confusedWith:
+  - g-n1-063
+  - g-n2-041
+examples:
+  - ja: 人の物を壊したのだから、弁償せずにはすまない。
+    vi: Làm hỏng đồ của người khác thì không thể không bồi thường.
+  - ja: こんなミスをしたら、謝らずにはすまないだろう。
+    vi: Mắc lỗi như thế này thì không thể không xin lỗi.
+  - ja: 会社に損害を与えた以上、責任を取らずにはすまない。
+    vi: Đã gây thiệt hại cho công ty thì không thể không chịu trách nhiệm.
+week: 42
+source: curated
+reviewed: false

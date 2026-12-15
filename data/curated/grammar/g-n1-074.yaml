@@ -1,0 +1,20 @@
+id: g-n1-074
+pattern: 〜ではあるまいし
+level: N1
+connection:
+  - N + ではあるまいし
+  - Vる + わけではあるまいし
+meaningVi: Có phải là… đâu mà…
+nuance: 'Lý do phủ định để phê phán/khuyên; hội thoại. Vế sau: phán đoán, khuyên, mệnh lệnh.'
+confusedWith:
+  - g-n2-048
+examples:
+  - ja: 子どもではあるまいし、自分のことは自分でしなさい。
+    vi: Có phải trẻ con đâu, việc của mình thì tự làm đi.
+  - ja: 一生会えないわけではあるまいし、そんなに泣かないで。
+    vi: Có phải cả đời không gặp lại đâu, đừng khóc như vậy.
+  - ja: 魔法使いではあるまいし、そんなことはできないよ。
+    vi: Có phải phù thủy đâu mà làm được chuyện đó.
+week: 42
+source: curated
+reviewed: false

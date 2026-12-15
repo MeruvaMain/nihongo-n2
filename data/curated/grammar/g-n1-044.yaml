@@ -1,0 +1,20 @@
+id: g-n1-044
+pattern: 〜すら／〜ですら
+level: N1
+connection:
+  - N（+助詞） + すら／ですら
+meaningVi: Ngay cả… (cũng)
+nuance: Văn viết của さえ; nêu ví dụ cực đoan, thường đi với phủ định.
+confusedWith:
+  - g-n3-040
+  - g-n1-045
+examples:
+  - ja: 疲れすぎて、話すことすらできなかった。
+    vi: Mệt đến mức ngay cả nói cũng không được.
+  - ja: 専門家ですら、この問題は解けない。
+    vi: Ngay cả chuyên gia cũng không giải được vấn đề này.
+  - ja: 彼は自分の名前すら書けなかった。
+    vi: Anh ta ngay cả tên mình cũng không viết được.
+week: 40
+source: curated
+reviewed: false

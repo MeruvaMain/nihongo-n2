@@ -1,0 +1,21 @@
+id: g-n1-020
+pattern: 〜ならいざしらず／〜はいざしらず
+level: N1
+connection:
+  - N + なら（ば）いざしらず
+  - N + はいざしらず
+meaningVi: Nếu là… thì không nói làm gì, chứ…
+nuance: Trường hợp A thì có thể chấp nhận/ngoại lệ, nhưng trường hợp B thì không. Thường kèm phê phán.
+confusedWith:
+  - g-n1-042
+  - g-n2-016
+examples:
+  - ja: 子どもならいざしらず、大人がそんなことをするなんて。
+    vi: Trẻ con thì không nói, chứ người lớn mà làm vậy thì thật là.
+  - ja: 昔はいざしらず、今はだれでも海外に行ける。
+    vi: Ngày xưa thì không biết, chứ giờ ai cũng có thể ra nước ngoài.
+  - ja: 素人ならいざしらず、プロがこんなミスをしてはいけない。
+    vi: Nghiệp dư thì còn được, chứ dân chuyên mà mắc lỗi này là không được.
+week: 39
+source: curated
+reviewed: false

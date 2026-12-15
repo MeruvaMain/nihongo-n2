@@ -1,0 +1,21 @@
+id: g-n1-100
+pattern: 〜んばかりに／〜んばかりの
+level: N1
+connection:
+  - Vない（する→せ） + んばかりに／んばかりの + N
+  - Vない + んばかりだ
+meaningVi: Như thể sắp…, như muốn…
+nuance: Trạng thái gần như đến mức đó (thực tế chưa). Văn viết. 泣かんばかり, あふれんばかり.
+confusedWith:
+  - g-n1-075
+  - g-n2-117
+examples:
+  - ja: 彼女は泣かんばかりに頼んできた。
+    vi: Cô ấy van nài như sắp khóc đến nơi.
+  - ja: 会場はあふれんばかりの観客で埋まった。
+    vi: Hội trường chật kín khán giả như muốn tràn ra ngoài.
+  - ja: 彼は「出て行け」と言わんばかりの顔をした。
+    vi: Anh ta làm vẻ mặt như muốn nói "cút ra ngoài".
+week: 44
+source: curated
+reviewed: false

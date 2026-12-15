@@ -1,0 +1,20 @@
+id: g-n1-060
+pattern: 〜とはいうものの
+level: N1
+connection:
+  - 普通形 + とはいうものの
+meaningVi: Tuy nói là… nhưng thực tế…
+nuance: Thừa nhận điều đã nói nhưng thực tế khác/không như kỳ vọng. Gần とはいえ (N2).
+confusedWith:
+  - g-n2-025
+  - g-n2-024
+examples:
+  - ja: 春とはいうものの、まだ寒い日が続いている。
+    vi: Tuy nói là mùa xuân nhưng vẫn còn những ngày lạnh.
+  - ja: ダイエット中とはいうものの、甘い物はやめられない。
+    vi: Tuy nói là đang ăn kiêng nhưng vẫn không bỏ được đồ ngọt.
+  - ja: 大学を卒業したとはいうものの、まだ仕事が決まっていない。
+    vi: Tuy đã tốt nghiệp đại học nhưng vẫn chưa có việc.
+week: 41
+source: curated
+reviewed: false

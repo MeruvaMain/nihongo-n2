@@ -1,0 +1,19 @@
+id: g-n1-010
+pattern: 〜に先駆けて
+level: N1
+connection:
+  - N + に先駆けて
+meaningVi: Đi trước, đi đầu so với…
+nuance: Làm việc gì sớm hơn người khác/nơi khác, mang tính tiên phong. Khác に先立って (làm trước như bước chuẩn bị).
+confusedWith:
+  - g-n2-004
+examples:
+  - ja: この会社は他社に先駆けて新技術を導入した。
+    vi: Công ty này đi trước các công ty khác trong việc áp dụng công nghệ mới.
+  - ja: 日本に先駆けて、アメリカで映画が公開された。
+    vi: Bộ phim được công chiếu ở Mỹ trước Nhật Bản.
+  - ja: 全国に先駆けて、この町では制服をなくした。
+    vi: Thị trấn này tiên phong cả nước trong việc bỏ đồng phục.
+week: 38
+source: curated
+reviewed: false

@@ -1,0 +1,21 @@
+id: g-n1-098
+pattern: 〜にもまして
+level: N1
+connection:
+  - N + にもまして
+  - 疑問詞 + にもまして
+meaningVi: Hơn cả…
+nuance: So với N thì hơn. 何にもまして = hơn hết thảy; いつにもまして = hơn mọi khi.
+confusedWith:
+  - g-n3-051
+  - g-n1-097
+examples:
+  - ja: 今年の夏は、去年にもまして暑い。
+    vi: Mùa hè năm nay còn nóng hơn cả năm ngoái.
+  - ja: 何にもまして健康が大切だ。
+    vi: Sức khỏe quan trọng hơn hết thảy.
+  - ja: 今日の彼女は、いつにもまして美しい。
+    vi: Hôm nay cô ấy đẹp hơn mọi khi.
+week: 44
+source: curated
+reviewed: false

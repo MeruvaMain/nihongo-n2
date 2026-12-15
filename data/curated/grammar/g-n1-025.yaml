@@ -1,0 +1,21 @@
+id: g-n1-025
+pattern: 〜いかんにかかわらず／〜いかんによらず
+level: N1
+connection:
+  - N（の） + いかんにかかわらず／いかんによらず／いかんを問わず
+meaningVi: Bất kể… thế nào
+nuance: Văn trang trọng (thông báo, quy định), không bị ảnh hưởng bởi điều đó.
+confusedWith:
+  - g-n1-024
+  - g-n2-013
+  - g-n2-012
+examples:
+  - ja: 理由のいかんにかかわらず、一度払ったお金は返金できません。
+    vi: Bất kể lý do gì, tiền đã thanh toán sẽ không được hoàn lại.
+  - ja: 結果のいかんによらず、挑戦したことに意味がある。
+    vi: Bất kể kết quả thế nào, việc đã thử thách là có ý nghĩa.
+  - ja: 国籍のいかんを問わず、だれでも応募できる。
+    vi: Bất kể quốc tịch, ai cũng có thể ứng tuyển.
+week: 39
+source: curated
+reviewed: false

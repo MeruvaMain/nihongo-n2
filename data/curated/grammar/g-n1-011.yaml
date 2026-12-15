@@ -1,0 +1,20 @@
+id: g-n1-011
+pattern: 〜とあって
+level: N1
+connection:
+  - 普通形（Nだ・ナだ → N・ナ） + とあって
+meaningVi: Vì là (tình huống đặc biệt) nên…
+nuance: Nguyên nhân là hoàn cảnh đặc biệt, vế sau là hệ quả dễ hiểu (đông người, phấn khích…). Văn báo chí.
+confusedWith:
+  - g-n2-098
+  - g-n1-043
+examples:
+  - ja: 連休とあって、観光地はどこも人でいっぱいだ。
+    vi: Vì là kỳ nghỉ dài nên khu du lịch nào cũng đông nghẹt.
+  - ja: 人気歌手が来るとあって、会場には朝から大勢のファンが集まった。
+    vi: Vì ca sĩ nổi tiếng sẽ đến nên từ sáng đã có đông người hâm mộ tụ tập.
+  - ja: 初めての海外旅行とあって、娘はとても興奮している。
+    vi: Vì là chuyến du lịch nước ngoài đầu tiên nên con gái tôi rất háo hức.
+week: 38
+source: curated
+reviewed: false

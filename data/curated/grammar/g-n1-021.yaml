@@ -1,0 +1,20 @@
+id: g-n1-021
+pattern: 〜ならでは（の）
+level: N1
+connection:
+  - N + ならでは（の）／N + ならではだ
+meaningVi: Chỉ… mới có, đặc trưng riêng của…
+nuance: Đánh giá tích cực, điều mà chỉ người/nơi đó mới có được.
+confusedWith:
+  - g-n1-016
+  - g-n2-097
+examples:
+  - ja: これは京都ならではの景色だ。
+    vi: Đây là phong cảnh chỉ Kyoto mới có.
+  - ja: 手作りならではの温かさが感じられる。
+    vi: Cảm nhận được sự ấm áp mà chỉ đồ thủ công mới có.
+  - ja: この味は老舗ならではだ。
+    vi: Hương vị này đúng là chỉ cửa hàng lâu đời mới làm được.
+week: 39
+source: curated
+reviewed: false

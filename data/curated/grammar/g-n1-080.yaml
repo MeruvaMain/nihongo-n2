@@ -1,0 +1,21 @@
+id: g-n1-080
+pattern: 〜なりに／〜なりの
+level: N1
+connection:
+  - N／普通形 + なりに
+  - N + なりの + N
+meaningVi: Theo cách của…, tương xứng với…
+nuance: Thừa nhận có giới hạn nhưng trong phạm vi đó vẫn cố gắng/có giá trị riêng.
+confusedWith:
+  - g-n2-098
+  - g-n1-081
+examples:
+  - ja: 子どもは子どもなりに、親のことを心配している。
+    vi: Trẻ con cũng lo cho bố mẹ theo cách của trẻ con.
+  - ja: 私なりに精一杯頑張ったつもりです。
+    vi: Tôi nghĩ mình đã cố gắng hết sức theo cách của mình.
+  - ja: 安い店には安いなりの理由がある。
+    vi: Cửa hàng rẻ thì có lý do tương xứng với cái rẻ của nó.
+week: 43
+source: curated
+reviewed: false

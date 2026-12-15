@@ -1,0 +1,20 @@
+id: g-n1-069
+pattern: 〜しまつだ
+level: N1
+connection:
+  - Vる + しまつだ
+  - この／あの + しまつだ
+meaningVi: Rốt cuộc đến mức… (kết quả tồi tệ)
+nuance: Sau một loạt diễn biến xấu, cuối cùng ra kết quả tệ hơn nữa. Sắc thái chê trách.
+confusedWith:
+  - g-n2-057
+examples:
+  - ja: 彼は遅刻ばかりして、ついには無断欠勤するしまつだ。
+    vi: Anh ta toàn đi muộn, cuối cùng còn tự ý nghỉ làm.
+  - ja: 弟はゲームに夢中で、宿題も忘れるしまつだ。
+    vi: Em trai mê game đến nỗi quên cả bài tập.
+  - ja: 何度注意しても聞かず、とうとうこのしまつだ。
+    vi: Nhắc bao lần không nghe, rốt cuộc thành ra thế này.
+week: 42
+source: curated
+reviewed: false

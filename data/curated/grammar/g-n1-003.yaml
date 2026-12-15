@@ -1,0 +1,20 @@
+id: g-n1-003
+pattern: 〜なり
+level: N1
+connection:
+  - Vる + なり
+meaningVi: Vừa… liền (hành động bất ngờ)
+nuance: Chủ ngữ hai vế giống nhau; vế sau thường là hành động bất ngờ, khác thường. Không dùng cho bản thân người nói hay ý chí/mệnh lệnh.
+confusedWith:
+  - g-n1-001
+  - g-n1-002
+examples:
+  - ja: 彼女は私の顔を見るなり、泣き出した。
+    vi: Cô ấy vừa nhìn thấy mặt tôi là bật khóc.
+  - ja: 父は部屋に入るなり、窓を開けた。
+    vi: Bố vừa bước vào phòng là mở cửa sổ ngay.
+  - ja: 彼は電話を切るなり、家を飛び出していった。
+    vi: Anh ấy vừa cúp máy là lao ra khỏi nhà.
+week: 38
+source: curated
+reviewed: false

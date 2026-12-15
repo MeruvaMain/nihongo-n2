@@ -1,0 +1,20 @@
+id: g-n1-050
+pattern: 〜べく
+level: N1
+connection:
+  - Vる（する→するべく／すべく） + べく
+meaningVi: Để (làm gì) (văn viết)
+nuance: Mục đích có ý chí, văn trang trọng; vế sau không phải mệnh lệnh/nhờ vả.
+confusedWith:
+  - g-n1-049
+  - g-n3-010
+examples:
+  - ja: 彼は留学資金を貯めるべく、アルバイトを始めた。
+    vi: Để dành tiền đi du học, anh ấy bắt đầu làm thêm.
+  - ja: 問題を解決すべく、会議が開かれた。
+    vi: Cuộc họp được tổ chức nhằm giải quyết vấn đề.
+  - ja: 彼女は医者になるべく、医学部に進んだ。
+    vi: Để trở thành bác sĩ, cô ấy vào khoa y.
+week: 41
+source: curated
+reviewed: false

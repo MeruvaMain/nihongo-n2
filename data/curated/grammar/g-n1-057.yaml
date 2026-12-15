@@ -1,0 +1,21 @@
+id: g-n1-057
+pattern: 〜（よ）うが〜まいが
+level: N1
+connection:
+  - V意向形 + が + Vる + まいが
+  - V意向形 + と + Vる + まいと
+meaningVi: Dù có… hay không thì cũng…
+nuance: Liệt kê hai khả năng đối lập; vế sau không thay đổi.
+confusedWith:
+  - g-n1-056
+  - g-n2-048
+examples:
+  - ja: 雨が降ろうが降るまいが、試合は行われる。
+    vi: Dù mưa hay không, trận đấu vẫn diễn ra.
+  - ja: 君が来ようが来まいが、私は行く。
+    vi: Cậu đến hay không thì tôi vẫn đi.
+  - ja: 食べようが食べまいが、料金は同じだ。
+    vi: Ăn hay không ăn thì giá vẫn như nhau.
+week: 41
+source: curated
+reviewed: false

@@ -1,0 +1,20 @@
+id: g-n1-013
+pattern: 〜かたがた
+level: N1
+connection:
+  - N（する動詞の名詞） + かたがた
+meaningVi: Nhân tiện…, kết hợp… (trang trọng)
+nuance: 'Một hành động mang hai mục đích; hay dùng trong thư từ, giao tiếp công việc: お礼かたがた, ご挨拶かたがた.'
+confusedWith:
+  - g-n1-014
+  - g-n1-015
+examples:
+  - ja: 先日のお礼かたがた、ご挨拶に伺いました。
+    vi: Tôi đến chào hỏi, nhân tiện cảm ơn về hôm trước.
+  - ja: 散歩かたがた、駅前の本屋に寄った。
+    vi: Tôi đi dạo, nhân tiện ghé hiệu sách trước ga.
+  - ja: ご報告かたがた、お見舞いに参りました。
+    vi: Tôi đến thăm bệnh, đồng thời báo cáo tình hình.
+week: 38
+source: curated
+reviewed: false

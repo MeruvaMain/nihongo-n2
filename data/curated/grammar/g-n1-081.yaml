@@ -1,0 +1,20 @@
+id: g-n1-081
+pattern: 〜なり〜なり
+level: N1
+connection:
+  - N／Vる + なり + N／Vる + なり
+meaningVi: … hay… (gợi ý lựa chọn)
+nuance: Đưa ra ví dụ lựa chọn, ngụ ý "cái nào cũng được". Thường dùng khi khuyên/đề nghị người ngang hàng, cấp dưới.
+confusedWith:
+  - g-n2-095
+  - g-n1-082
+examples:
+  - ja: 分からないことは、先生に聞くなり辞書で調べるなりしなさい。
+    vi: Chỗ nào không hiểu thì hỏi thầy hoặc tra từ điển đi.
+  - ja: 電話なりメールなりで連絡してください。
+    vi: Hãy liên lạc bằng điện thoại hay email gì cũng được.
+  - ja: 休みの日は、映画を見るなり散歩するなりして気分転換したら？
+    vi: Ngày nghỉ thì đi xem phim hay đi dạo để đổi gió xem sao?
+week: 43
+source: curated
+reviewed: false

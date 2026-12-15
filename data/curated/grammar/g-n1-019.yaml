@@ -1,0 +1,20 @@
+id: g-n1-019
+pattern: 〜もさることながら
+level: N1
+connection:
+  - N + もさることながら
+meaningVi: … thì đã đành, nhưng… còn hơn thế
+nuance: Thừa nhận A quan trọng, nhưng nhấn mạnh B còn quan trọng hơn hoặc cũng đáng kể. Sắc thái tích cực, trang trọng.
+confusedWith:
+  - g-n2-017
+  - g-n1-018
+examples:
+  - ja: この店は味もさることながら、サービスがすばらしい。
+    vi: Quán này hương vị đã đành, phục vụ còn tuyệt hơn.
+  - ja: 彼女は歌唱力もさることながら、演技力も高い。
+    vi: Cô ấy giọng hát đã hay, diễn xuất còn giỏi nữa.
+  - ja: 成績もさることながら、人柄が大切だ。
+    vi: Thành tích thì đã đành, nhưng nhân cách mới quan trọng.
+week: 39
+source: curated
+reviewed: false

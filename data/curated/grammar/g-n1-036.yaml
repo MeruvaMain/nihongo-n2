@@ -1,0 +1,20 @@
+id: g-n1-036
+pattern: 〜の至り
+level: N1
+connection:
+  - N + の至り（です）
+meaningVi: Vô cùng, hết sức (cảm xúc, trang trọng)
+nuance: 'Thành ngữ cố định: 光栄の至り, 恐縮の至り, 若気の至り (do bồng bột tuổi trẻ).'
+confusedWith:
+  - g-n1-037
+  - g-n1-035
+examples:
+  - ja: このような賞をいただき、光栄の至りです。
+    vi: Được nhận giải thưởng này, tôi vô cùng vinh dự.
+  - ja: お忙しいところをお越しいただき、恐縮の至りです。
+    vi: Quý vị bận rộn mà vẫn đến, tôi thật áy náy vô cùng.
+  - ja: あんなことをしたのは、若気の至りだった。
+    vi: Làm chuyện đó là do bồng bột tuổi trẻ.
+week: 40
+source: curated
+reviewed: false

@@ -1,0 +1,22 @@
+id: g-n1-056
+pattern: 〜（よ）うが／〜（よ）うと
+level: N1
+connection:
+  - V意向形 + が／と
+  - イ形 + かろうが
+  - N/ナ + だろうが
+meaningVi: Dù có… đi nữa (cũng không ảnh hưởng)
+nuance: Nhấn mạnh vế sau không thay đổi bất kể điều kiện. Hay đi với 何・どんなに・いくら.
+confusedWith:
+  - g-n1-057
+  - g-n1-055
+examples:
+  - ja: 何と言われようが、私の考えは変わらない。
+    vi: Dù bị nói gì đi nữa, suy nghĩ của tôi cũng không đổi.
+  - ja: どんなに寒かろうと、彼は毎朝走る。
+    vi: Dù lạnh thế nào, anh ấy vẫn chạy mỗi sáng.
+  - ja: 誰が反対しようと、計画は実行する。
+    vi: Dù ai phản đối, kế hoạch vẫn được thực hiện.
+week: 41
+source: curated
+reviewed: false

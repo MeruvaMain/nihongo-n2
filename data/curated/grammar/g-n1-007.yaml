@@ -1,0 +1,20 @@
+id: g-n1-007
+pattern: 〜をもって
+level: N1
+connection:
+  - N + をもって／をもちまして
+meaningVi: Bằng (phương tiện); vào thời điểm (kết thúc)
+nuance: 'Văn trang trọng. (1) phương tiện, căn cứ: 書面をもって. (2) mốc kết thúc/bắt đầu: 本日をもって. をもちまして càng lịch sự.'
+confusedWith:
+  - g-n1-008
+  - g-n1-093
+examples:
+  - ja: 本日をもちまして、当店は閉店いたします。
+    vi: Kể từ hôm nay, cửa hàng chúng tôi xin đóng cửa.
+  - ja: 結果は後日、書面をもってお知らせします。
+    vi: Kết quả sẽ được thông báo bằng văn bản sau.
+  - ja: これをもって、会議を終了いたします。
+    vi: Đến đây, cuộc họp xin kết thúc.
+week: 38
+source: curated
+reviewed: false

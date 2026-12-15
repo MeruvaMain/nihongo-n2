@@ -1,0 +1,20 @@
+id: g-n1-082
+pattern: 〜であれ〜であれ
+level: N1
+connection:
+  - N + であれ + N + であれ
+meaningVi: Dù là… hay… (đều)
+nuance: Văn viết; bất kể thuộc loại nào thì vế sau vẫn đúng.
+confusedWith:
+  - g-n1-055
+  - g-n1-081
+examples:
+  - ja: 大人であれ子どもであれ、ルールは守らなければならない。
+    vi: Dù người lớn hay trẻ em, đều phải tuân thủ quy tắc.
+  - ja: 晴れであれ雨であれ、イベントは予定通り行う。
+    vi: Dù nắng hay mưa, sự kiện vẫn diễn ra theo kế hoạch.
+  - ja: 日本人であれ外国人であれ、この試験は受けられる。
+    vi: Dù là người Nhật hay người nước ngoài đều thi được kỳ thi này.
+week: 43
+source: curated
+reviewed: false

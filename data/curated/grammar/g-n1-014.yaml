@@ -1,0 +1,20 @@
+id: g-n1-014
+pattern: 〜がてら
+level: N1
+connection:
+  - N／Vます + がてら
+meaningVi: Nhân tiện khi… thì làm luôn…
+nuance: 'Làm việc A, tiện thể làm B. Hay dùng với di chuyển: 散歩がてら, 買い物がてら. Ít trang trọng hơn かたがた.'
+confusedWith:
+  - g-n1-013
+  - g-n3-021
+examples:
+  - ja: 散歩がてら、手紙を出してきます。
+    vi: Tôi đi dạo, nhân tiện đi gửi thư.
+  - ja: 駅まで友達を送りがてら、買い物をした。
+    vi: Tiễn bạn ra ga, tiện thể mua sắm luôn.
+  - ja: 花見がてら、近くの公園でお弁当を食べた。
+    vi: Nhân dịp ngắm hoa, chúng tôi ăn cơm hộp ở công viên gần nhà.
+week: 38
+source: curated
+reviewed: false
