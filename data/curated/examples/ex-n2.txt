@@ -841,7 +841,7 @@ v-n2-5839|英語では単数と複数を区別する。|Tiếng Anh phân biệt
 v-n2-5840|郊外の団地に住んでいる。|Tôi sống ở khu chung cư ngoại ô.
 v-n2-5841|まだ犯人だと断定できない。|Chưa thể khẳng định đó là thủ phạm.
 v-n2-5842|彼は短編の小説を書いている。|Anh ấy viết truyện ngắn.
-v-n2-5843|田ぼでカエルが鳴いている。|Ếch kêu ngoài ruộng lúa.
+v-n2-5843|田んぼでカエルが鳴いている。|Ếch kêu ngoài ruộng lúa.
 v-n2-5844|二度と遅刻しないと誓った。|Tôi thề sẽ không bao giờ đi muộn nữa.
 v-n2-5845|この町では地下水を飲み水にしている。|Thị trấn này dùng nước ngầm làm nước uống.
 v-n2-5846|近々お伺いします。|Sắp tới tôi sẽ đến thăm.

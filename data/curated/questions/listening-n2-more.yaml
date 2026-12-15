@@ -21,7 +21,7 @@
   explanationVi: Phải xác nhận số mũ bảo hộ với nhà máy trước (nếu thiếu cần đặt trong hôm nay).
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-022
   skill: listening
   format: listen-task
@@ -43,7 +43,7 @@
   explanationVi: Mang laptop công ty và giày dễ đi; tài liệu sẽ được phát tại chỗ.
   week: 22
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-023
   skill: listening
   format: listen-task
@@ -64,7 +64,7 @@
   explanationVi: Bảng số liệu khó đọc → chuyển thành biểu đồ; kết luận, tài liệu tham khảo giữ nguyên.
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-024
   skill: listening
   format: listen-point
@@ -86,7 +86,7 @@
   explanationVi: Quyết định vì năm đầu đã được phụ trách đối tác nước ngoài.
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-025
   skill: listening
   format: listen-point
@@ -108,7 +108,7 @@
   explanationVi: Trùng ngày cưới em trai; sức khỏe vẫn ổn, đã đăng ký rồi.
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-026
   skill: listening
   format: listen-point
@@ -129,7 +129,7 @@
   explanationVi: それより大事なのは、わからないことをそのままにしないこと.
   week: 25
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-027
   skill: listening
   format: listen-gist
@@ -144,7 +144,7 @@
   explanationVi: 'Nói về digital detox: chủ động tạo thời gian không nhìn màn hình tốt cho sức khỏe tinh thần.'
   week: 22
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-028
   skill: listening
   format: listen-gist
@@ -165,7 +165,7 @@
   explanationVi: Khen tiện lợi nhưng chê sách chuyên môn ít → muốn nội dung phong phú hơn hình thức.
   week: 24
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-029
   skill: listening
   format: listen-gist
@@ -180,7 +180,7 @@
   explanationVi: Biết giới hạn của mình và từ chối rõ ràng khi quá sức cũng là cách làm việc có trách nhiệm.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-030
   skill: listening
   format: listen-reply
@@ -195,7 +195,7 @@
   explanationVi: 'Cấp dưới xin được giao việc → cấp trên: じゃあ、お願いするよ.'
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-031
   skill: listening
   format: listen-reply
@@ -210,7 +210,7 @@
   explanationVi: Đồng nghiệp về trước → お疲れさまでした.
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-032
   skill: listening
   format: listen-reply
@@ -225,7 +225,7 @@
   explanationVi: Được đề nghị cho xem tài liệu → 助かります、ぜひお願いします.
   week: 24
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-033
   skill: listening
   format: listen-reply
@@ -240,7 +240,7 @@
   explanationVi: Hỏi xác nhận cuộc họp không quyết được gì → đúng vậy, tuần sau bàn tiếp.
   week: 25
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-034
   skill: listening
   format: listen-integrated
@@ -262,7 +262,7 @@
   explanationVi: Cần đóng thùng hộ + chuyển vào Chủ nhật → loại D (tự đóng) và B (không làm Chủ nhật); giữa A (6 vạn) và C (7 vạn) chọn rẻ hơn → A.
   week: 25
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-035
   skill: listening
   format: listen-integrated
@@ -283,4 +283,4 @@
   explanationVi: Không gọi điện, dùng khoảng 7GB/tháng → gói 10GB (số 2) là vừa và rẻ nhất.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true

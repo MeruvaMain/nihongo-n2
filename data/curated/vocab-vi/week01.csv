@@ -1,71 +1,71 @@
 id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed
-v-n3-0001,関係,かんけい,n,"quan hệ; liên quan","relation; connection",QUAN HỆ,仕事[しごと]とは関係[かんけい]ない話[はなし]です。,"Đây là chuyện không liên quan đến công việc.",chung,1,false
-v-n3-0002,関心,かんしん,n,"sự quan tâm","concern; interest",QUAN TÂM,若者[わかもの]は政治[せいじ]に関心[かんしん]がないと言[い]われる。,"Người ta nói giới trẻ không quan tâm đến chính trị.",xã hội,1,false
-v-n3-0003,係,かかり,n,"người phụ trách","person in charge",HỆ,受付[うけつけ]の係[かかり]に聞[き]いてください。,"Hãy hỏi người phụ trách quầy lễ tân.",công việc,1,false
-v-n3-0004,経験,けいけん,n;vs,"kinh nghiệm; trải nghiệm","experience",KINH NGHIỆM,海外[かいがい]で働[はたら]いた経験[けいけん]があります。,"Tôi có kinh nghiệm làm việc ở nước ngoài.",công việc,1,false
-v-n3-0005,経済,けいざい,n,"kinh tế","economy",KINH TẾ,経済[けいざい]のニュースを毎朝[まいあさ]読[よ]む。,"Sáng nào tôi cũng đọc tin kinh tế.",xã hội,1,false
-v-n3-0006,試験,しけん,n,"kỳ thi; bài thi","examination; test",THÍ NGHIỆM,来月[らいげつ]、大事[だいじ]な試験[しけん]がある。,"Tháng sau có một kỳ thi quan trọng.",học tập,1,false
-v-n3-0007,実験,じっけん,n;vs,"thí nghiệm","experiment",THỰC NGHIỆM,授業[じゅぎょう]で簡単[かんたん]な実験[じっけん]をした。,"Trong giờ học đã làm một thí nghiệm đơn giản.",học tập,1,false
-v-n3-0008,予定,よてい,n;vs,"dự định; kế hoạch","plan; schedule",DỰ ĐỊNH,週末[しゅうまつ]の予定[よてい]はもう決[き]まった？,"Kế hoạch cuối tuần đã quyết chưa?",đời sống,1,false
-v-n3-0009,予約,よやく,n;vs,"đặt trước; hẹn trước","reservation; booking",DỰ ƯỚC,レストランを七時[しちじ]に予約[よやく]した。,"Tôi đã đặt nhà hàng lúc 7 giờ.",đời sống,1,false
-v-n3-0010,予報,よほう,n,"dự báo","forecast",DỰ BÁO,天気予報[てんきよほう]によると、明日[あした]は雨[あめ]だ。,"Theo dự báo thời tiết, ngày mai trời mưa.",đời sống,1,false
-v-n3-0011,決定,けってい,n;vs,"quyết định (chính thức)","decision",QUYẾT ĐỊNH,会議[かいぎ]で新[あたら]しい方針[ほうしん]が決定[けってい]した。,"Phương châm mới đã được quyết định trong cuộc họp.",công việc,1,false
-v-n3-0012,安定,あんてい,n;vs;adj-na,"ổn định","stability",AN ĐỊNH,収入[しゅうにゅう]が安定[あんてい]している仕事[しごと]がいい。,"Công việc có thu nhập ổn định thì tốt.",công việc,1,false
-v-n3-0013,約束,やくそく,n;vs,"lời hứa; cuộc hẹn","promise; appointment",ƯỚC THÚC,友達[ともだち]との約束[やくそく]を忘[わす]れてしまった。,"Tôi lỡ quên mất cuộc hẹn với bạn.",đời sống,1,false
-v-n3-0014,約,やく,adv,"khoảng; chừng","approximately",ƯỚC,駅[えき]から約[やく]十分[じっぷん]かかります。,"Từ ga mất khoảng 10 phút.",chung,1,false
-v-n3-0015,花束,はなたば,n,"bó hoa","bouquet",HOA THÚC,母[はは]の誕生日[たんじょうび]に花束[はなたば]を贈[おく]った。,"Tôi tặng mẹ một bó hoa vào ngày sinh nhật.",đời sống,1,false
-v-n3-0016,準備,じゅんび,n;vs,"chuẩn bị","preparation",CHUẨN BỊ,旅行[りょこう]の準備[じゅんび]はできましたか。,"Bạn đã chuẩn bị xong cho chuyến đi chưa?",đời sống,1,false
-v-n3-0017,基準,きじゅん,n,"tiêu chuẩn; tiêu chí","standard; criterion",CƠ CHUẨN,合格[ごうかく]の基準[きじゅん]は年[とし]によって違[ちが]う。,"Tiêu chuẩn đỗ khác nhau tùy năm.",học tập,1,false
-v-n3-0018,備える,そなえる,v1,"chuẩn bị sẵn; phòng bị","to prepare for; to equip",BỊ,地震[じしん]に備[そな]えて水[みず]を買[か]っておく。,"Mua sẵn nước để phòng động đất.",đời sống,1,false
-v-n3-0019,必要,ひつよう,n;adj-na,"cần thiết","necessary; need",TẤT YẾU,この仕事[しごと]には英語[えいご]が必要[ひつよう]だ。,"Công việc này cần tiếng Anh.",công việc,1,false
-v-n3-0020,必ず,かならず,adv,"nhất định; chắc chắn","certainly; without fail",TẤT,明日[あした]は必[かなら]ず連絡[れんらく]します。,"Ngày mai tôi nhất định sẽ liên lạc.",chung,1,false
-v-n3-0021,重要,じゅうよう,adj-na,"quan trọng","important",TRỌNG YẾU,これは重要[じゅうよう]な書類[しょるい]です。,"Đây là tài liệu quan trọng.",công việc,1,false
-v-n3-0022,要る,いる,v5r,"cần","to need",YẾU,予約[よやく]は要[い]りますか。,"Có cần đặt trước không?",chung,1,false
-v-n3-0023,連絡,れんらく,n;vs,"liên lạc","contact; communication",LIÊN LẠC,遅[おく]れるときは連絡[れんらく]してください。,"Khi đến muộn hãy liên lạc nhé.",công việc,1,false
-v-n3-0024,連休,れんきゅう,n,"kỳ nghỉ dài (nhiều ngày liền)","consecutive holidays",LIÊN HƯU,連休[れんきゅう]に実家[じっか]へ帰[かえ]る。,"Kỳ nghỉ dài tôi về quê.",đời sống,1,false
-v-n3-0025,連れる,つれる,v1,"dẫn theo; dắt theo","to take (someone) along",LIÊN,子[こ]どもを公園[こうえん]に連[つ]れて行[い]った。,"Tôi dẫn con đi công viên.",đời sống,1,false
-v-n3-0026,確認,かくにん,n;vs,"xác nhận; kiểm tra lại","confirmation; check",XÁC NHẬN,出[で]かける前[まえ]に、もう一度[いちど]確認[かくにん]しよう。,"Trước khi ra ngoài hãy kiểm tra lại một lần nữa.",công việc,1,false
-v-n3-0027,確か,たしか,adj-na;adv,"chắc chắn; hình như (nếu tôi nhớ không nhầm)","certain; if I remember correctly",XÁC,確[たし]か会議[かいぎ]は三時[さんじ]からだったと思[おも]う。,"Hình như cuộc họp bắt đầu từ 3 giờ.",chung,1,false
-v-n3-0028,確かめる,たしかめる,v1,"xác minh; kiểm tra cho chắc","to make sure; to verify",XÁC,答[こた]えが正[ただ]しいか確[たし]かめてください。,"Hãy kiểm tra xem câu trả lời có đúng không.",học tập,1,false
-v-n3-0029,認める,みとめる,v1,"công nhận; thừa nhận","to recognize; to admit",NHẬN,彼[かれ]は自分[じぶん]のミスを認[みと]めた。,"Anh ấy đã thừa nhận lỗi của mình.",chung,1,false
-v-n3-0030,説明,せつめい,n;vs,"giải thích","explanation",THUYẾT MINH,先生[せんせい]の説明[せつめい]はわかりやすい。,"Lời giải thích của thầy rất dễ hiểu.",học tập,1,false
-v-n3-0031,小説,しょうせつ,n,"tiểu thuyết","novel",TIỂU THUYẾT,寝[ね]る前[まえ]に小説[しょうせつ]を読[よ]む。,"Tôi đọc tiểu thuyết trước khi ngủ.",giải trí,1,false
-v-n3-0032,明るい,あかるい,adj-i,"sáng sủa; vui vẻ","bright; cheerful",MINH,彼女[かのじょ]は明[あか]るい性格[せいかく]だ。,"Cô ấy có tính cách vui vẻ.",con người,1,false
-v-n3-0033,説明書,せつめいしょ,n,"sách hướng dẫn","instruction manual",THUYẾT MINH THƯ,使[つか]う前[まえ]に説明書[せつめいしょ]を読[よ]んでください。,"Hãy đọc hướng dẫn trước khi dùng.",đời sống,1,false
-v-n3-0034,相談,そうだん,n;vs,"trao đổi; xin ý kiến","consultation",TƯƠNG ĐÀM,困[こま]ったことがあったら、いつでも相談[そうだん]してね。,"Có gì khó khăn thì cứ trao đổi với mình bất cứ lúc nào nhé.",con người,1,false
-v-n3-0035,相手,あいて,n,"đối phương; người kia","partner; the other party",TƯƠNG THỦ,相手[あいて]の気持[きも]ちを考[かんが]えて話[はな]す。,"Nói chuyện có nghĩ đến cảm xúc của người kia.",con người,1,false
-v-n3-0036,冗談,じょうだん,n,"câu đùa","joke",NHŨNG ĐÀM,今[いま]のは冗談[じょうだん]だよ。,"Câu vừa rồi là đùa thôi.",con người,1,false
-v-n3-0037,決める,きめる,v1,"quyết định","to decide",QUYẾT,来年[らいねん]の目標[もくひょう]を決[き]めた。,"Tôi đã quyết định mục tiêu cho năm sau.",chung,1,false
-v-n3-0038,決まる,きまる,v5r,"được quyết định","to be decided",QUYẾT,旅行[りょこう]の日[ひ]にちが決[き]まった。,"Ngày đi du lịch đã được chốt.",chung,1,false
-v-n3-0039,解決,かいけつ,n;vs,"giải quyết","solution; resolution",GIẢI QUYẾT,話[はな]し合[あ]いで問題[もんだい]を解決[かいけつ]した。,"Đã giải quyết vấn đề bằng cách thảo luận.",công việc,1,false
-v-n3-0040,変化,へんか,n;vs,"sự thay đổi; biến đổi","change",BIẾN HÓA,最近[さいきん]、気温[きおん]の変化[へんか]が大[おお]きい。,"Gần đây nhiệt độ thay đổi thất thường.",xã hội,1,false
-v-n3-0041,変える,かえる,v1,"thay đổi (tha động từ)","to change (something)",BIẾN,髪型[かみがた]を変[か]えてみた。,"Tôi thử đổi kiểu tóc.",đời sống,1,false
-v-n3-0042,変わる,かわる,v5r,"thay đổi (tự động từ)","to change; to be different",BIẾN,町[まち]の様子[ようす]がずいぶん変[か]わった。,"Diện mạo thị trấn đã thay đổi nhiều.",đời sống,1,false
-v-n3-0043,大変,たいへん,adj-na;adv,"vất vả; rất","hard; very",ĐẠI BIẾN,毎日[まいにち]残業[ざんぎょう]で大変[たいへん]だ。,"Ngày nào cũng tăng ca, thật vất vả.",công việc,1,false
-v-n3-0044,文化,ぶんか,n,"văn hóa","culture",VĂN HÓA,日本[にほん]の文化[ぶんか]に興味[きょうみ]がある。,"Tôi có hứng thú với văn hóa Nhật.",xã hội,1,false
-v-n3-0045,化粧,けしょう,n;vs,"trang điểm","make-up",HÓA TRANG,朝[あさ]は化粧[けしょう]をする時間[じかん]がない。,"Buổi sáng không có thời gian trang điểm.",đời sống,1,false
-v-n3-0046,増える,ふえる,v1,"tăng lên (tự động từ)","to increase",TĂNG,外国人[がいこくじん]の観光客[かんこうきゃく]が増[ふ]えている。,"Khách du lịch nước ngoài đang tăng lên.",xã hội,1,false
-v-n3-0047,増加,ぞうか,n;vs,"sự gia tăng","increase",TĂNG GIA,人口[じんこう]の増加[ぞうか]が続[つづ]いている。,"Dân số tiếp tục gia tăng.",xã hội,1,false
-v-n3-0048,減る,へる,v5r,"giảm (tự động từ)","to decrease",GIẢM,運動[うんどう]を始[はじ]めて、体重[たいじゅう]が減[へ]った。,"Từ khi bắt đầu tập thể dục, cân nặng đã giảm.",sức khỏe,1,false
-v-n3-0049,減らす,へらす,v5s,"làm giảm; cắt giảm","to reduce",GIẢM,スマホを使[つか]う時間[じかん]を減[へ]らしたい。,"Tôi muốn giảm thời gian dùng điện thoại.",đời sống,1,false
-v-n3-0050,続く,つづく,v5k,"tiếp diễn; kéo dài","to continue (intransitive)",TỤC,雨[あめ]の日[ひ]が一週間[いっしゅうかん]続[つづ]いた。,"Trời mưa kéo dài suốt một tuần.",đời sống,1,false
-v-n3-0051,続ける,つづける,v1,"tiếp tục (làm gì)","to continue (something)",TỤC,毎日[まいにち]少[すこ]しずつ勉強[べんきょう]を続[つづ]ける。,"Mỗi ngày tiếp tục học từng chút một.",học tập,1,false
-v-n3-0052,手続き,てつづき,n,"thủ tục","procedure; formalities",THỦ TỤC,ビザの手続[てつづ]きに時間[じかん]がかかった。,"Thủ tục visa mất nhiều thời gian.",đời sống,1,false
-v-n3-0053,調べる,しらべる,v1,"tra cứu; điều tra","to look up; to investigate",ĐIỀU,わからない言葉[ことば]を辞書[じしょ]で調[しら]べる。,"Tra từ không biết bằng từ điển.",học tập,1,false
-v-n3-0054,調子,ちょうし,n,"tình trạng; phong độ","condition; state",ĐIỀU TỬ,今日[きょう]は体[からだ]の調子[ちょうし]がいい。,"Hôm nay người thấy khỏe.",sức khỏe,1,false
-v-n3-0055,調査,ちょうさ,n;vs,"khảo sát; điều tra","investigation; survey",ĐIỀU TRA,学生[がくせい]の生活[せいかつ]について調査[ちょうさ]した。,"Đã khảo sát về cuộc sống của sinh viên.",xã hội,1,false
-v-n3-0056,検査,けんさ,n;vs,"kiểm tra; xét nghiệm","inspection; examination",KIỂM TRA,病院[びょういん]で目[め]の検査[けんさ]を受[う]けた。,"Tôi đã khám mắt ở bệnh viện.",sức khỏe,1,false
-v-n3-0057,届く,とどく,v5k,"được gửi tới; với tới","to be delivered; to reach",GIỚI,注文[ちゅうもん]した本[ほん]が届[とど]いた。,"Cuốn sách tôi đặt đã được giao tới.",đời sống,1,false
-v-n3-0058,届ける,とどける,v1,"gửi đến; mang đến; trình báo","to deliver; to report",GIỚI,落[お]とし物[もの]を交番[こうばん]に届[とど]けた。,"Tôi mang đồ đánh rơi đến đồn cảnh sát.",đời sống,1,false
-v-n3-0059,受ける,うける,v1,"nhận; dự (thi)","to receive; to take (an exam)",THỤ,七月[しちがつ]にN2を受[う]けるつもりだ。,"Tôi định thi N2 vào tháng 7.",học tập,1,false
-v-n3-0060,受付,うけつけ,n,"quầy lễ tân; tiếp nhận","reception desk; acceptance",THỤ PHÓ,受付[うけつけ]で名前[なまえ]を書[か]いてください。,"Hãy ghi tên ở quầy lễ tân.",công việc,1,false
-v-n3-0061,受け取る,うけとる,v5r,"nhận lấy","to receive",THỤ THỦ,荷物[にもつ]を受[う]け取[と]りました。,"Tôi đã nhận được hàng.",đời sống,1,false
-v-n3-0062,習慣,しゅうかん,n,"thói quen; tập quán","habit; custom",TẬP QUÁN,早起[はやお]きを習慣[しゅうかん]にしたい。,"Tôi muốn biến việc dậy sớm thành thói quen.",đời sống,1,false
-v-n3-0063,目標,もくひょう,n,"mục tiêu","goal; target",MỤC TIÊU,今年[ことし]の目標[もくひょう]はN2合格[ごうかく]だ。,"Mục tiêu năm nay là đỗ N2.",học tập,1,false
-v-n3-0064,努力,どりょく,n;vs,"nỗ lực","effort",NỖ LỰC,努力[どりょく]すれば、きっとできる。,"Nếu nỗ lực thì chắc chắn sẽ làm được.",học tập,1,false
-v-n3-0065,結果,けっか,n,"kết quả","result",KẾT QUẢ,試験[しけん]の結果[けっか]は来月[らいげつ]わかる。,"Tháng sau sẽ biết kết quả thi.",học tập,1,false
-v-n3-0066,原因,げんいん,n,"nguyên nhân","cause",NGUYÊN NHÂN,事故[じこ]の原因[げんいん]を調[しら]べている。,"Đang điều tra nguyên nhân vụ tai nạn.",xã hội,1,false
-v-n3-0067,理由,りゆう,n,"lý do","reason",LÝ DO,遅刻[ちこく]した理由[りゆう]を説明[せつめい]した。,"Tôi đã giải thích lý do đến muộn.",chung,1,false
-v-n3-0068,将来,しょうらい,n,"tương lai","future",TƯƠNG LAI,将来[しょうらい]、日本[にほん]で働[はたら]きたい。,"Tương lai tôi muốn làm việc ở Nhật.",công việc,1,false
-v-n3-0069,集中,しゅうちゅう,n;vs,"tập trung","concentration",TẬP TRUNG,スマホを置[お]いて、勉強[べんきょう]に集中[しゅうちゅう]する。,"Bỏ điện thoại xuống và tập trung học.",học tập,1,false
-v-n3-0070,我慢,がまん,n;vs,"chịu đựng; nhịn","patience; endurance",NGÃ MẠN,動画[どうが]を見[み]たいけど、今[いま]は我慢[がまん]する。,"Muốn xem video nhưng giờ thì nhịn.",đời sống,1,false
+v-n3-0001,関係,かんけい,n,"quan hệ; liên quan","relation; connection",QUAN HỆ,仕事[しごと]とは関係[かんけい]ない話[はなし]です。,"Đây là chuyện không liên quan đến công việc.",chung,1,true
+v-n3-0002,関心,かんしん,n,"sự quan tâm","concern; interest",QUAN TÂM,若者[わかもの]は政治[せいじ]に関心[かんしん]がないと言[い]われる。,"Người ta nói giới trẻ không quan tâm đến chính trị.",xã hội,1,true
+v-n3-0003,係,かかり,n,"người phụ trách","person in charge",HỆ,受付[うけつけ]の係[かかり]に聞[き]いてください。,"Hãy hỏi người phụ trách quầy lễ tân.",công việc,1,true
+v-n3-0004,経験,けいけん,n;vs,"kinh nghiệm; trải nghiệm","experience",KINH NGHIỆM,海外[かいがい]で働[はたら]いた経験[けいけん]があります。,"Tôi có kinh nghiệm làm việc ở nước ngoài.",công việc,1,true
+v-n3-0005,経済,けいざい,n,"kinh tế","economy",KINH TẾ,経済[けいざい]のニュースを毎朝[まいあさ]読[よ]む。,"Sáng nào tôi cũng đọc tin kinh tế.",xã hội,1,true
+v-n3-0006,試験,しけん,n,"kỳ thi; bài thi","examination; test",THÍ NGHIỆM,来月[らいげつ]、大事[だいじ]な試験[しけん]がある。,"Tháng sau có một kỳ thi quan trọng.",học tập,1,true
+v-n3-0007,実験,じっけん,n;vs,"thí nghiệm","experiment",THỰC NGHIỆM,授業[じゅぎょう]で簡単[かんたん]な実験[じっけん]をした。,"Trong giờ học đã làm một thí nghiệm đơn giản.",học tập,1,true
+v-n3-0008,予定,よてい,n;vs,"dự định; kế hoạch","plan; schedule",DỰ ĐỊNH,週末[しゅうまつ]の予定[よてい]はもう決[き]まった？,"Kế hoạch cuối tuần đã quyết chưa?",đời sống,1,true
+v-n3-0009,予約,よやく,n;vs,"đặt trước; hẹn trước","reservation; booking",DỰ ƯỚC,レストランを七時[しちじ]に予約[よやく]した。,"Tôi đã đặt nhà hàng lúc 7 giờ.",đời sống,1,true
+v-n3-0010,予報,よほう,n,"dự báo","forecast",DỰ BÁO,天気予報[てんきよほう]によると、明日[あした]は雨[あめ]だ。,"Theo dự báo thời tiết, ngày mai trời mưa.",đời sống,1,true
+v-n3-0011,決定,けってい,n;vs,"quyết định (chính thức)","decision",QUYẾT ĐỊNH,会議[かいぎ]で新[あたら]しい方針[ほうしん]が決定[けってい]した。,"Phương châm mới đã được quyết định trong cuộc họp.",công việc,1,true
+v-n3-0012,安定,あんてい,n;vs;adj-na,"ổn định","stability",AN ĐỊNH,収入[しゅうにゅう]が安定[あんてい]している仕事[しごと]がいい。,"Công việc có thu nhập ổn định thì tốt.",công việc,1,true
+v-n3-0013,約束,やくそく,n;vs,"lời hứa; cuộc hẹn","promise; appointment",ƯỚC THÚC,友達[ともだち]との約束[やくそく]を忘[わす]れてしまった。,"Tôi lỡ quên mất cuộc hẹn với bạn.",đời sống,1,true
+v-n3-0014,約,やく,adv,"khoảng; chừng","approximately",ƯỚC,駅[えき]から約[やく]十分[じっぷん]かかります。,"Từ ga mất khoảng 10 phút.",chung,1,true
+v-n3-0015,花束,はなたば,n,"bó hoa","bouquet",HOA THÚC,母[はは]の誕生日[たんじょうび]に花束[はなたば]を贈[おく]った。,"Tôi tặng mẹ một bó hoa vào ngày sinh nhật.",đời sống,1,true
+v-n3-0016,準備,じゅんび,n;vs,"chuẩn bị","preparation",CHUẨN BỊ,旅行[りょこう]の準備[じゅんび]はできましたか。,"Bạn đã chuẩn bị xong cho chuyến đi chưa?",đời sống,1,true
+v-n3-0017,基準,きじゅん,n,"tiêu chuẩn; tiêu chí","standard; criterion",CƠ CHUẨN,合格[ごうかく]の基準[きじゅん]は年[とし]によって違[ちが]う。,"Tiêu chuẩn đỗ khác nhau tùy năm.",học tập,1,true
+v-n3-0018,備える,そなえる,v1,"chuẩn bị sẵn; phòng bị","to prepare for; to equip",BỊ,地震[じしん]に備[そな]えて水[みず]を買[か]っておく。,"Mua sẵn nước để phòng động đất.",đời sống,1,true
+v-n3-0019,必要,ひつよう,n;adj-na,"cần thiết","necessary; need",TẤT YẾU,この仕事[しごと]には英語[えいご]が必要[ひつよう]だ。,"Công việc này cần tiếng Anh.",công việc,1,true
+v-n3-0020,必ず,かならず,adv,"nhất định; chắc chắn","certainly; without fail",TẤT,明日[あした]は必[かなら]ず連絡[れんらく]します。,"Ngày mai tôi nhất định sẽ liên lạc.",chung,1,true
+v-n3-0021,重要,じゅうよう,adj-na,"quan trọng","important",TRỌNG YẾU,これは重要[じゅうよう]な書類[しょるい]です。,"Đây là tài liệu quan trọng.",công việc,1,true
+v-n3-0022,要る,いる,v5r,"cần","to need",YẾU,予約[よやく]は要[い]りますか。,"Có cần đặt trước không?",chung,1,true
+v-n3-0023,連絡,れんらく,n;vs,"liên lạc","contact; communication",LIÊN LẠC,遅[おく]れるときは連絡[れんらく]してください。,"Khi đến muộn hãy liên lạc nhé.",công việc,1,true
+v-n3-0024,連休,れんきゅう,n,"kỳ nghỉ dài (nhiều ngày liền)","consecutive holidays",LIÊN HƯU,連休[れんきゅう]に実家[じっか]へ帰[かえ]る。,"Kỳ nghỉ dài tôi về quê.",đời sống,1,true
+v-n3-0025,連れる,つれる,v1,"dẫn theo; dắt theo","to take (someone) along",LIÊN,子[こ]どもを公園[こうえん]に連[つ]れて行[い]った。,"Tôi dẫn con đi công viên.",đời sống,1,true
+v-n3-0026,確認,かくにん,n;vs,"xác nhận; kiểm tra lại","confirmation; check",XÁC NHẬN,出[で]かける前[まえ]に、もう一度[いちど]確認[かくにん]しよう。,"Trước khi ra ngoài hãy kiểm tra lại một lần nữa.",công việc,1,true
+v-n3-0027,確か,たしか,adj-na;adv,"chắc chắn; hình như (nếu tôi nhớ không nhầm)","certain; if I remember correctly",XÁC,確[たし]か会議[かいぎ]は三時[さんじ]からだったと思[おも]う。,"Hình như cuộc họp bắt đầu từ 3 giờ.",chung,1,true
+v-n3-0028,確かめる,たしかめる,v1,"xác minh; kiểm tra cho chắc","to make sure; to verify",XÁC,答[こた]えが正[ただ]しいか確[たし]かめてください。,"Hãy kiểm tra xem câu trả lời có đúng không.",học tập,1,true
+v-n3-0029,認める,みとめる,v1,"công nhận; thừa nhận","to recognize; to admit",NHẬN,彼[かれ]は自分[じぶん]のミスを認[みと]めた。,"Anh ấy đã thừa nhận lỗi của mình.",chung,1,true
+v-n3-0030,説明,せつめい,n;vs,"giải thích","explanation",THUYẾT MINH,先生[せんせい]の説明[せつめい]はわかりやすい。,"Lời giải thích của thầy rất dễ hiểu.",học tập,1,true
+v-n3-0031,小説,しょうせつ,n,"tiểu thuyết","novel",TIỂU THUYẾT,寝[ね]る前[まえ]に小説[しょうせつ]を読[よ]む。,"Tôi đọc tiểu thuyết trước khi ngủ.",giải trí,1,true
+v-n3-0032,明るい,あかるい,adj-i,"sáng sủa; vui vẻ","bright; cheerful",MINH,彼女[かのじょ]は明[あか]るい性格[せいかく]だ。,"Cô ấy có tính cách vui vẻ.",con người,1,true
+v-n3-0033,説明書,せつめいしょ,n,"sách hướng dẫn","instruction manual",THUYẾT MINH THƯ,使[つか]う前[まえ]に説明書[せつめいしょ]を読[よ]んでください。,"Hãy đọc hướng dẫn trước khi dùng.",đời sống,1,true
+v-n3-0034,相談,そうだん,n;vs,"trao đổi; xin ý kiến","consultation",TƯƠNG ĐÀM,困[こま]ったことがあったら、いつでも相談[そうだん]してね。,"Có gì khó khăn thì cứ trao đổi với mình bất cứ lúc nào nhé.",con người,1,true
+v-n3-0035,相手,あいて,n,"đối phương; người kia","partner; the other party",TƯƠNG THỦ,相手[あいて]の気持[きも]ちを考[かんが]えて話[はな]す。,"Nói chuyện có nghĩ đến cảm xúc của người kia.",con người,1,true
+v-n3-0036,冗談,じょうだん,n,"câu đùa","joke",NHŨNG ĐÀM,今[いま]のは冗談[じょうだん]だよ。,"Câu vừa rồi là đùa thôi.",con người,1,true
+v-n3-0037,決める,きめる,v1,"quyết định","to decide",QUYẾT,来年[らいねん]の目標[もくひょう]を決[き]めた。,"Tôi đã quyết định mục tiêu cho năm sau.",chung,1,true
+v-n3-0038,決まる,きまる,v5r,"được quyết định","to be decided",QUYẾT,旅行[りょこう]の日[ひ]にちが決[き]まった。,"Ngày đi du lịch đã được chốt.",chung,1,true
+v-n3-0039,解決,かいけつ,n;vs,"giải quyết","solution; resolution",GIẢI QUYẾT,話[はな]し合[あ]いで問題[もんだい]を解決[かいけつ]した。,"Đã giải quyết vấn đề bằng cách thảo luận.",công việc,1,true
+v-n3-0040,変化,へんか,n;vs,"sự thay đổi; biến đổi","change",BIẾN HÓA,最近[さいきん]、気温[きおん]の変化[へんか]が大[おお]きい。,"Gần đây nhiệt độ thay đổi thất thường.",xã hội,1,true
+v-n3-0041,変える,かえる,v1,"thay đổi (tha động từ)","to change (something)",BIẾN,髪型[かみがた]を変[か]えてみた。,"Tôi thử đổi kiểu tóc.",đời sống,1,true
+v-n3-0042,変わる,かわる,v5r,"thay đổi (tự động từ)","to change; to be different",BIẾN,町[まち]の様子[ようす]がずいぶん変[か]わった。,"Diện mạo thị trấn đã thay đổi nhiều.",đời sống,1,true
+v-n3-0043,大変,たいへん,adj-na;adv,"vất vả; rất","hard; very",ĐẠI BIẾN,毎日[まいにち]残業[ざんぎょう]で大変[たいへん]だ。,"Ngày nào cũng tăng ca, thật vất vả.",công việc,1,true
+v-n3-0044,文化,ぶんか,n,"văn hóa","culture",VĂN HÓA,日本[にほん]の文化[ぶんか]に興味[きょうみ]がある。,"Tôi có hứng thú với văn hóa Nhật.",xã hội,1,true
+v-n3-0045,化粧,けしょう,n;vs,"trang điểm","make-up",HÓA TRANG,朝[あさ]は化粧[けしょう]をする時間[じかん]がない。,"Buổi sáng không có thời gian trang điểm.",đời sống,1,true
+v-n3-0046,増える,ふえる,v1,"tăng lên (tự động từ)","to increase",TĂNG,外国人[がいこくじん]の観光客[かんこうきゃく]が増[ふ]えている。,"Khách du lịch nước ngoài đang tăng lên.",xã hội,1,true
+v-n3-0047,増加,ぞうか,n;vs,"sự gia tăng","increase",TĂNG GIA,人口[じんこう]の増加[ぞうか]が続[つづ]いている。,"Dân số tiếp tục gia tăng.",xã hội,1,true
+v-n3-0048,減る,へる,v5r,"giảm (tự động từ)","to decrease",GIẢM,運動[うんどう]を始[はじ]めて、体重[たいじゅう]が減[へ]った。,"Từ khi bắt đầu tập thể dục, cân nặng đã giảm.",sức khỏe,1,true
+v-n3-0049,減らす,へらす,v5s,"làm giảm; cắt giảm","to reduce",GIẢM,スマホを使[つか]う時間[じかん]を減[へ]らしたい。,"Tôi muốn giảm thời gian dùng điện thoại.",đời sống,1,true
+v-n3-0050,続く,つづく,v5k,"tiếp diễn; kéo dài","to continue (intransitive)",TỤC,雨[あめ]の日[ひ]が一週間[いっしゅうかん]続[つづ]いた。,"Trời mưa kéo dài suốt một tuần.",đời sống,1,true
+v-n3-0051,続ける,つづける,v1,"tiếp tục (làm gì)","to continue (something)",TỤC,毎日[まいにち]少[すこ]しずつ勉強[べんきょう]を続[つづ]ける。,"Mỗi ngày tiếp tục học từng chút một.",học tập,1,true
+v-n3-0052,手続き,てつづき,n,"thủ tục","procedure; formalities",THỦ TỤC,ビザの手続[てつづ]きに時間[じかん]がかかった。,"Thủ tục visa mất nhiều thời gian.",đời sống,1,true
+v-n3-0053,調べる,しらべる,v1,"tra cứu; điều tra","to look up; to investigate",ĐIỀU,わからない言葉[ことば]を辞書[じしょ]で調[しら]べる。,"Tra từ không biết bằng từ điển.",học tập,1,true
+v-n3-0054,調子,ちょうし,n,"tình trạng; phong độ","condition; state",ĐIỀU TỬ,今日[きょう]は体[からだ]の調子[ちょうし]がいい。,"Hôm nay người thấy khỏe.",sức khỏe,1,true
+v-n3-0055,調査,ちょうさ,n;vs,"khảo sát; điều tra","investigation; survey",ĐIỀU TRA,学生[がくせい]の生活[せいかつ]について調査[ちょうさ]した。,"Đã khảo sát về cuộc sống của sinh viên.",xã hội,1,true
+v-n3-0056,検査,けんさ,n;vs,"kiểm tra; xét nghiệm","inspection; examination",KIỂM TRA,病院[びょういん]で目[め]の検査[けんさ]を受[う]けた。,"Tôi đã khám mắt ở bệnh viện.",sức khỏe,1,true
+v-n3-0057,届く,とどく,v5k,"được gửi tới; với tới","to be delivered; to reach",GIỚI,注文[ちゅうもん]した本[ほん]が届[とど]いた。,"Cuốn sách tôi đặt đã được giao tới.",đời sống,1,true
+v-n3-0058,届ける,とどける,v1,"gửi đến; mang đến; trình báo","to deliver; to report",GIỚI,落[お]とし物[もの]を交番[こうばん]に届[とど]けた。,"Tôi mang đồ đánh rơi đến đồn cảnh sát.",đời sống,1,true
+v-n3-0059,受ける,うける,v1,"nhận; dự (thi)","to receive; to take (an exam)",THỤ,七月[しちがつ]にN2を受[う]けるつもりだ。,"Tôi định thi N2 vào tháng 7.",học tập,1,true
+v-n3-0060,受付,うけつけ,n,"quầy lễ tân; tiếp nhận","reception desk; acceptance",THỤ PHÓ,受付[うけつけ]で名前[なまえ]を書[か]いてください。,"Hãy ghi tên ở quầy lễ tân.",công việc,1,true
+v-n3-0061,受け取る,うけとる,v5r,"nhận lấy","to receive",THỤ THỦ,荷物[にもつ]を受[う]け取[と]りました。,"Tôi đã nhận được hàng.",đời sống,1,true
+v-n3-0062,習慣,しゅうかん,n,"thói quen; tập quán","habit; custom",TẬP QUÁN,早起[はやお]きを習慣[しゅうかん]にしたい。,"Tôi muốn biến việc dậy sớm thành thói quen.",đời sống,1,true
+v-n3-0063,目標,もくひょう,n,"mục tiêu","goal; target",MỤC TIÊU,今年[ことし]の目標[もくひょう]はN2合格[ごうかく]だ。,"Mục tiêu năm nay là đỗ N2.",học tập,1,true
+v-n3-0064,努力,どりょく,n;vs,"nỗ lực","effort",NỖ LỰC,努力[どりょく]すれば、きっとできる。,"Nếu nỗ lực thì chắc chắn sẽ làm được.",học tập,1,true
+v-n3-0065,結果,けっか,n,"kết quả","result",KẾT QUẢ,試験[しけん]の結果[けっか]は来月[らいげつ]わかる。,"Tháng sau sẽ biết kết quả thi.",học tập,1,true
+v-n3-0066,原因,げんいん,n,"nguyên nhân","cause",NGUYÊN NHÂN,事故[じこ]の原因[げんいん]を調[しら]べている。,"Đang điều tra nguyên nhân vụ tai nạn.",xã hội,1,true
+v-n3-0067,理由,りゆう,n,"lý do","reason",LÝ DO,遅刻[ちこく]した理由[りゆう]を説明[せつめい]した。,"Tôi đã giải thích lý do đến muộn.",chung,1,true
+v-n3-0068,将来,しょうらい,n,"tương lai","future",TƯƠNG LAI,将来[しょうらい]、日本[にほん]で働[はたら]きたい。,"Tương lai tôi muốn làm việc ở Nhật.",công việc,1,true
+v-n3-0069,集中,しゅうちゅう,n;vs,"tập trung","concentration",TẬP TRUNG,スマホを置[お]いて、勉強[べんきょう]に集中[しゅうちゅう]する。,"Bỏ điện thoại xuống và tập trung học.",học tập,1,true
+v-n3-0070,我慢,がまん,n;vs,"chịu đựng; nhịn","patience; endurance",NGÃ MẠN,動画[どうが]を見[み]たいけど、今[いま]は我慢[がまん]する。,"Muốn xem video nhưng giờ thì nhịn.",đời sống,1,true

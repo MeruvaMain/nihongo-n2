@@ -21,7 +21,7 @@
   explanationVi: Trước khi photo phải đưa trưởng phòng xem (コピーの前に部長に見てもらって). Phòng họp người nữ đã đặt.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-002
   skill: listening
   format: listen-task
@@ -44,7 +44,7 @@
   explanationVi: Cơm hộp không cần (ăn ở căng tin nhà máy), mũ được cho mượn; phải mang thẻ sinh viên.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-003
   skill: listening
   format: listen-task
@@ -66,7 +66,7 @@
   explanationVi: 'Hộp sách nặng: không để ở cửa mà mang vào phòng trong; hộp quần áo lên phòng ngủ tầng 2.'
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-004
   skill: listening
   format: listen-point
@@ -89,7 +89,7 @@
   explanationVi: Tàu vẫn chạy; ra khỏi nhà mới nhận ra quên ví nên quay về lấy.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-005
   skill: listening
   format: listen-point
@@ -111,7 +111,7 @@
   explanationVi: 一番は、お客さんと英語で話せること — để luyện cho công việc du lịch sau này.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-006
   skill: listening
   format: listen-point
@@ -133,7 +133,7 @@
   explanationVi: Người nữ buổi sáng đi bệnh viện nên 12 giờ không được; hẹn 1 giờ ở trước ga.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-007
   skill: listening
   format: listen-gist
@@ -148,7 +148,7 @@
   explanationVi: 'Ý chính ở cuối: ルールを守って安全に乗ってほしい.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-008
   skill: listening
   format: listen-gist
@@ -171,7 +171,7 @@
   explanationVi: Ngon, nhân viên tử tế nhưng đắt và ít → chỉ đi vào dịp đặc biệt.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-009
   skill: listening
   format: listen-gist
@@ -186,7 +186,7 @@
   explanationVi: Từ tuần sau phải gõ máy và nộp qua website trường; hạn nộp vẫn là thứ Sáu.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-010
   skill: listening
   format: listen-say
@@ -198,7 +198,7 @@
   explanationVi: "Xin phép ra về → そろそろ失礼します. おじゃまします dùng khi bước vào nhà."
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-011
   skill: listening
   format: listen-say
@@ -210,7 +210,7 @@
   explanationVi: "Nhờ người trên làm giúp → 〜ていただけませんか."
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-012
   skill: listening
   format: listen-say
@@ -222,7 +222,7 @@
   explanationVi: "Hỏi có cỡ lớn hơn không → 〜のサイズはありますか."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-013
   skill: listening
   format: listen-reply
@@ -234,7 +234,7 @@
   explanationVi: "Ghế này còn trống không? → はい、どうぞ (Vâng, mời anh)."
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-014
   skill: listening
   format: listen-reply
@@ -249,7 +249,7 @@
   explanationVi: Được cảm ơn vì đã giúp → いえいえ、お役に立ててよかったです.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-015
   skill: listening
   format: listen-reply
@@ -261,4 +261,4 @@
   explanationVi: "Xin nghỉ buổi chiều → đồng ý và hỏi lý do: ええ、いいですよ。どうしたんですか."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true

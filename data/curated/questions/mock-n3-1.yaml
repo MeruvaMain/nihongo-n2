@@ -1,36 +1,36 @@
 # Đề thi thử N3 số 1 (rút gọn). Chỉ dùng trong mục Thi thử – không xuất hiện ở phần luyện tập.
 # 言語知識（文字・語彙）
-- { id: q-m3a-01, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "この町[まち]の人口[じんこう]は年々[ねんねん]｛減少｝している。", options: [げんしょう, げんしょ, けんしょう, へんしょう], answer: 0, explanationVi: "減少 = げんしょう (giảm).", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-02, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "書類[しょるい]は来週[らいしゅう]までに｛提出｝してください。", options: [ていしゅつ, てしゅつ, ていしゅっつ, だいしゅつ], answer: 0, explanationVi: "提出 = ていしゅつ (nộp).", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-03, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "雨[あめ]で試合[しあい]が｛延期｝になった。", options: [えんき, えんぎ, いんき, えいき], answer: 0, explanationVi: "延期 = えんき (hoãn). 演技 mới là えんぎ.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-04, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "彼[かれ]は｛冷静｝に状況[じょうきょう]を説明[せつめい]した。", options: [れいせい, れいじょう, れいぜい, りょうせい], answer: 0, explanationVi: "冷静 = れいせい (bình tĩnh).", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-05, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "毎朝[まいあさ]、駅[えき]まで｛はしって｝行[い]く。", options: [走って, 歩って, 足って, 起って], answer: 0, explanationVi: "はしる = 走る.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-06, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "この問題[もんだい]は｛ふくざつ｝で、よくわからない。", options: [複雑, 復雑, 腹雑, 複札], answer: 0, explanationVi: "ふくざつ = 複雑 (phức tạp).", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-07, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "大事[だいじ]な書類[しょるい]を｛あずけた｝。", options: [預けた, 頂けた, 願けた, 項けた], answer: 0, explanationVi: "あずける = 預ける (gửi).", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-08, skill: vocab, format: context, set: mock-n3-1, stem: "新[あたら]しい店[みせ]は、駅[えき]から遠[とお]いので、客[きゃく]が少[すく]ないのではないかと（　）している。", options: [心配, 期待, 安心, 感心], answer: 0, explanationVi: "Lo rằng ít khách → 心配.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-09, skill: vocab, format: context, set: mock-n3-1, stem: "電車[でんしゃ]が遅[おく]れたので、会議[かいぎ]に（　）間[ま]に合[あ]わなかった。", options: [とうとう, なかなか, さっそく, ちっとも], answer: 0, explanationVi: "Rốt cuộc đã không kịp → とうとう.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-10, skill: vocab, format: context, set: mock-n3-1, stem: "この服[ふく]は洗[あら]ったら（　）しまって、もう着[き]られない。", options: [縮んで, 減って, 下がって, 狭くなって], answer: 0, explanationVi: "Quần áo giặt bị co lại → 縮む.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-11, skill: vocab, format: context, set: mock-n3-1, stem: "パスポートの（　）が切[き]れていたので、更新[こうしん]した。", options: [期限, 期間, 時期, 限界], answer: 0, explanationVi: "Hết hạn hộ chiếu → 期限が切れる.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-12, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「この仕事[しごと]は、<u>きつい</u>です。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [この仕事は、大変です, この仕事は、簡単です, この仕事は、つまらないです, この仕事は、楽しいです], answer: 0, explanationVi: "きつい = vất vả ≈ 大変.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-13, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「彼[かれ]は<u>たちまち</u>眠[ねむ]ってしまった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [彼はすぐに眠ってしまった, 彼はゆっくり眠ってしまった, 彼は少しだけ眠ってしまった, 彼はやっと眠ってしまった], answer: 0, explanationVi: "たちまち = ngay lập tức ≈ すぐに.", week: 6, source: curated, reviewed: false }
-- { id: q-m3a-14, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「会議[かいぎ]の日[ひ]にちを<u>変更[へんこう]した</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [会議の日にちを変えた, 会議の日にちを決めた, 会議の日にちを確かめた, 会議の日にちを忘れた], answer: 0, explanationVi: "変更する = 変える.", week: 6, source: curated, reviewed: false }
+- { id: q-m3a-01, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "この町[まち]の人口[じんこう]は年々[ねんねん]｛減少｝している。", options: [げんしょう, げんしょ, けんしょう, へんしょう], answer: 0, explanationVi: "減少 = げんしょう (giảm).", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-02, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "書類[しょるい]は来週[らいしゅう]までに｛提出｝してください。", options: [ていしゅつ, てしゅつ, ていしゅっつ, だいしゅつ], answer: 0, explanationVi: "提出 = ていしゅつ (nộp).", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-03, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "雨[あめ]で試合[しあい]が｛延期｝になった。", options: [えんき, えんぎ, いんき, えいき], answer: 0, explanationVi: "延期 = えんき (hoãn). 演技 mới là えんぎ.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-04, skill: vocab, format: kanji-reading, set: mock-n3-1, stem: "彼[かれ]は｛冷静｝に状況[じょうきょう]を説明[せつめい]した。", options: [れいせい, れいじょう, れいぜい, りょうせい], answer: 0, explanationVi: "冷静 = れいせい (bình tĩnh).", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-05, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "毎朝[まいあさ]、駅[えき]まで｛はしって｝行[い]く。", options: [走って, 歩って, 足って, 起って], answer: 0, explanationVi: "はしる = 走る.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-06, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "この問題[もんだい]は｛ふくざつ｝で、よくわからない。", options: [複雑, 復雑, 腹雑, 複札], answer: 0, explanationVi: "ふくざつ = 複雑 (phức tạp).", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-07, skill: vocab, format: kanji-write, set: mock-n3-1, stem: "大事[だいじ]な書類[しょるい]を｛あずけた｝。", options: [預けた, 頂けた, 願けた, 項けた], answer: 0, explanationVi: "あずける = 預ける (gửi).", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-08, skill: vocab, format: context, set: mock-n3-1, stem: "新[あたら]しい店[みせ]は、駅[えき]から遠[とお]いので、客[きゃく]が少[すく]ないのではないかと（　）している。", options: [心配, 期待, 安心, 感心], answer: 0, explanationVi: "Lo rằng ít khách → 心配.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-09, skill: vocab, format: context, set: mock-n3-1, stem: "電車[でんしゃ]が遅[おく]れたので、会議[かいぎ]に（　）間[ま]に合[あ]わなかった。", options: [とうとう, なかなか, さっそく, ちっとも], answer: 0, explanationVi: "Rốt cuộc đã không kịp → とうとう.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-10, skill: vocab, format: context, set: mock-n3-1, stem: "この服[ふく]は洗[あら]ったら（　）しまって、もう着[き]られない。", options: [縮んで, 減って, 下がって, 狭くなって], answer: 0, explanationVi: "Quần áo giặt bị co lại → 縮む.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-11, skill: vocab, format: context, set: mock-n3-1, stem: "パスポートの（　）が切[き]れていたので、更新[こうしん]した。", options: [期限, 期間, 時期, 限界], answer: 0, explanationVi: "Hết hạn hộ chiếu → 期限が切れる.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-12, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「この仕事[しごと]は、<u>きつい</u>です。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [この仕事は、大変です, この仕事は、簡単です, この仕事は、つまらないです, この仕事は、楽しいです], answer: 0, explanationVi: "きつい = vất vả ≈ 大変.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-13, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「彼[かれ]は<u>たちまち</u>眠[ねむ]ってしまった。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [彼はすぐに眠ってしまった, 彼はゆっくり眠ってしまった, 彼は少しだけ眠ってしまった, 彼はやっと眠ってしまった], answer: 0, explanationVi: "たちまち = ngay lập tức ≈ すぐに.", week: 6, source: curated, reviewed: true }
+- { id: q-m3a-14, skill: vocab, format: paraphrase, set: mock-n3-1, stem: "「会議[かいぎ]の日[ひ]にちを<u>変更[へんこう]した</u>。」に意味[いみ]が最[もっと]も近[ちか]いものはどれか。", options: [会議の日にちを変えた, 会議の日にちを決めた, 会議の日にちを確かめた, 会議の日にちを忘れた], answer: 0, explanationVi: "変更する = 変える.", week: 6, source: curated, reviewed: true }
 # 言語知識（文法）
-- { id: q-m3b-01, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "このレストランは、値段[ねだん]が安[やす]い（　）、量[りょう]も多[おお]い。", options: [うえに, わりに, くせに, かわりに], answer: 0, explanationVi: "Cộng dồn hai điểm tốt → うえに.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-02, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "明日[あした]は大切[たいせつ]な試験[しけん]があるから、今夜[こんや]は遊[あそ]びに行[い]く（　）。", options: [わけにはいかない, わけがない, はずだ, ことになる], answer: 0, explanationVi: "Vì hoàn cảnh nên không thể → わけにはいかない.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-03, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "部屋[へや]の電気[でんき]が消[き]えている。山田[やまだ]さんはもう寝[ね]た（　）。", options: [に違いない, ことはない, わけではない, ばかりだ], answer: 0, explanationVi: "Suy đoán chắc chắn dựa trên căn cứ → に違いない.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-04, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "彼女[かのじょ]は、悲[かな]しい映画[えいが]を見[み]る（　）泣[な]いてしまう。", options: [たびに, うちに, 最中に, ついでに], answer: 0, explanationVi: "Lần nào xem cũng khóc → たびに.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-05, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "日本[にほん]に来[き]て（　）、一度[いちど]も国[くに]へ帰[かえ]っていない。", options: [以来, 結果, とたん, うえに], answer: 0, explanationVi: "Kể từ khi đến Nhật đến nay → Vて + 以来.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-06, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "子[こ]どもの（　）、よく近所[きんじょ]の川[かわ]で遊[あそ]んだものだ。", options: [ころ, うちに, 最中, たび], answer: 0, explanationVi: "Hồi nhỏ (thời kỳ) → 子どものころ.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-07, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "「すみません、このパソコン、ちょっと使[つか]わ（　）。」「ええ、どうぞ。」", options: [せてもらえませんか, れてもいいですか, せてあげましょうか, させられませんか], answer: 0, explanationVi: "Xin phép dùng → 使わせてもらえませんか.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-08, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "雨[あめ]が ＿＿ ＿＿ ★ ＿＿ 帰[かえ]ろう。", options: [ひどく, ならない, うちに, 早く], answer: 2, explanationVi: "Thứ tự đúng: ひどく ならない うちに 早く → ô ★ là うちに.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-09, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "この本[ほん]は ＿＿ ＿＿ ★ ＿＿ 面白[おもしろ]くなる。", options: [読めば, 読む, ほど, もっと], answer: 2, explanationVi: "Thứ tự đúng: 読めば 読む ほど もっと → ô ★ là ほど.", week: 6, source: curated, reviewed: false }
-- { id: q-m3b-10, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "医者[いしゃ]に ＿＿ ＿＿ ★ ＿＿ 言[い]われた。", options: [お酒を, 飲みすぎない, ように, と], answer: 2, explanationVi: "Thứ tự đúng: お酒を 飲みすぎない ように と → ô ★ là ように. (〜ないようにと言われた)", week: 6, source: curated, reviewed: false }
+- { id: q-m3b-01, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "このレストランは、値段[ねだん]が安[やす]い（　）、量[りょう]も多[おお]い。", options: [うえに, わりに, くせに, かわりに], answer: 0, explanationVi: "Cộng dồn hai điểm tốt → うえに.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-02, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "明日[あした]は大切[たいせつ]な試験[しけん]があるから、今夜[こんや]は遊[あそ]びに行[い]く（　）。", options: [わけにはいかない, わけがない, はずだ, ことになる], answer: 0, explanationVi: "Vì hoàn cảnh nên không thể → わけにはいかない.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-03, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "部屋[へや]の電気[でんき]が消[き]えている。山田[やまだ]さんはもう寝[ね]た（　）。", options: [に違いない, ことはない, わけではない, ばかりだ], answer: 0, explanationVi: "Suy đoán chắc chắn dựa trên căn cứ → に違いない.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-04, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "彼女[かのじょ]は、悲[かな]しい映画[えいが]を見[み]る（　）泣[な]いてしまう。", options: [たびに, うちに, 最中に, ついでに], answer: 0, explanationVi: "Lần nào xem cũng khóc → たびに.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-05, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "日本[にほん]に来[き]て（　）、一度[いちど]も国[くに]へ帰[かえ]っていない。", options: [以来, 結果, とたん, うえに], answer: 0, explanationVi: "Kể từ khi đến Nhật đến nay → Vて + 以来.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-06, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "子[こ]どもの（　）、よく近所[きんじょ]の川[かわ]で遊[あそ]んだものだ。", options: [ころ, うちに, 最中, たび], answer: 0, explanationVi: "Hồi nhỏ (thời kỳ) → 子どものころ.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-07, skill: grammar, format: grammar-select, set: mock-n3-1, stem: "「すみません、このパソコン、ちょっと使[つか]わ（　）。」「ええ、どうぞ。」", options: [せてもらえませんか, れてもいいですか, せてあげましょうか, させられませんか], answer: 0, explanationVi: "Xin phép dùng → 使わせてもらえませんか.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-08, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "雨[あめ]が ＿＿ ＿＿ ★ ＿＿ 帰[かえ]ろう。", options: [ひどく, ならない, うちに, 早く], answer: 2, explanationVi: "Thứ tự đúng: ひどく ならない うちに 早く → ô ★ là うちに.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-09, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "この本[ほん]は ＿＿ ＿＿ ★ ＿＿ 面白[おもしろ]くなる。", options: [読めば, 読む, ほど, もっと], answer: 2, explanationVi: "Thứ tự đúng: 読めば 読む ほど もっと → ô ★ là ほど.", week: 6, source: curated, reviewed: true }
+- { id: q-m3b-10, skill: grammar, format: grammar-order, set: mock-n3-1, stem: "医者[いしゃ]に ＿＿ ＿＿ ★ ＿＿ 言[い]われた。", options: [お酒を, 飲みすぎない, ように, と], answer: 2, explanationVi: "Thứ tự đúng: お酒を 飲みすぎない ように と → ô ★ là ように. (〜ないようにと言われた)", week: 6, source: curated, reviewed: true }
 # 読解
-- { id: q-m3c-01, skill: reading, format: reading-short, set: mock-n3-1, refId: r-n3-017, stem: "このお知[し]らせを読[よ]んだ住民[じゅうみん]がしなければならないことは何[なに]か。", options: [3月4日の夜までに水をためておく, 3月5日は部屋にいる, 点検の前に管理人に電話する, 雨の場合は予定を確認する], answer: 0, explanationVi: "前の日の夜までに必要な水をためておいてください. Không cần ở nhà; trời mưa vẫn làm như dự kiến.", week: 6, source: curated, reviewed: false }
-- { id: q-m3c-02, skill: reading, format: reading-short, set: mock-n3-1, refId: r-n3-017, stem: "点検[てんけん]について正[ただ]しいものはどれか。", options: [作業員は各部屋に入らない, 雨の日は中止になる, 一部の部屋だけ断水になる, 午前中に終わる], answer: 0, explanationVi: "各部屋の中に入る作業はありません; mất nước toàn tòa nhà, 10:00–15:00.", week: 6, source: curated, reviewed: false }
-- { id: q-m3c-03, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "以前[いぜん]、筆者[ひっしゃ]が行列[ぎょうれつ]に並[なら]ぶ人[ひと]の気持[きも]ちがわからなかったのはなぜか。", options: [待つ時間は無駄だと思っていたから, ラーメンが好きではなかったから, 行列に並んだことがあったから, 友人に反対されたから], answer: 0, explanationVi: "待つ時間は無駄だと思っていたからだ.", week: 6, source: curated, reviewed: false }
-- { id: q-m3c-04, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "「意外[いがい]なこと」とは何[なに]か。", options: [待っている間に友人と話すのが楽しかったこと, ラーメンがあまりおいしくなかったこと, 行列が思ったより短かったこと, 店に入れなかったこと], answer: 0, explanationVi: "Trong lúc chờ, nói chuyện với bạn về món ăn lại rất vui.", week: 6, source: curated, reviewed: false }
-- { id: q-m3c-05, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "筆者[ひっしゃ]の考[かんが]えに最[もっと]も近[ちか]いものはどれか。", options: [待つ時間があるから、手に入れたときの喜びが大きくなる, 便利な時代には待つ必要はない, 行列に並ぶのは時間の無駄だ, スマートフォンを使うのはやめるべきだ], answer: 0, explanationVi: "Câu cuối: 待つ時間があるからこそ、手に入れたときの喜びも大きくなる.", week: 6, source: curated, reviewed: false }
+- { id: q-m3c-01, skill: reading, format: reading-short, set: mock-n3-1, refId: r-n3-017, stem: "このお知[し]らせを読[よ]んだ住民[じゅうみん]がしなければならないことは何[なに]か。", options: [3月4日の夜までに水をためておく, 3月5日は部屋にいる, 点検の前に管理人に電話する, 雨の場合は予定を確認する], answer: 0, explanationVi: "前の日の夜までに必要な水をためておいてください. Không cần ở nhà; trời mưa vẫn làm như dự kiến.", week: 6, source: curated, reviewed: true }
+- { id: q-m3c-02, skill: reading, format: reading-short, set: mock-n3-1, refId: r-n3-017, stem: "点検[てんけん]について正[ただ]しいものはどれか。", options: [作業員は各部屋に入らない, 雨の日は中止になる, 一部の部屋だけ断水になる, 午前中に終わる], answer: 0, explanationVi: "各部屋の中に入る作業はありません; mất nước toàn tòa nhà, 10:00–15:00.", week: 6, source: curated, reviewed: true }
+- { id: q-m3c-03, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "以前[いぜん]、筆者[ひっしゃ]が行列[ぎょうれつ]に並[なら]ぶ人[ひと]の気持[きも]ちがわからなかったのはなぜか。", options: [待つ時間は無駄だと思っていたから, ラーメンが好きではなかったから, 行列に並んだことがあったから, 友人に反対されたから], answer: 0, explanationVi: "待つ時間は無駄だと思っていたからだ.", week: 6, source: curated, reviewed: true }
+- { id: q-m3c-04, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "「意外[いがい]なこと」とは何[なに]か。", options: [待っている間に友人と話すのが楽しかったこと, ラーメンがあまりおいしくなかったこと, 行列が思ったより短かったこと, 店に入れなかったこと], answer: 0, explanationVi: "Trong lúc chờ, nói chuyện với bạn về món ăn lại rất vui.", week: 6, source: curated, reviewed: true }
+- { id: q-m3c-05, skill: reading, format: reading-medium, set: mock-n3-1, refId: r-n3-018, stem: "筆者[ひっしゃ]の考[かんが]えに最[もっと]も近[ちか]いものはどれか。", options: [待つ時間があるから、手に入れたときの喜びが大きくなる, 便利な時代には待つ必要はない, 行列に並ぶのは時間の無駄だ, スマートフォンを使うのはやめるべきだ], answer: 0, explanationVi: "Câu cuối: 待つ時間があるからこそ、手に入れたときの喜びも大きくなる.", week: 6, source: curated, reviewed: true }
 # 聴解
 - id: q-m3d-01
   skill: listening
@@ -55,7 +55,7 @@
   explanationVi: まず先方に人数を確認して; nhà hàng người nam lo.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-02
   skill: listening
   format: listen-task
@@ -79,7 +79,7 @@
   explanationVi: Trà còn nhiều; chỉ cần nước ép và cốc giấy; đĩa do Tanaka mang.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-03
   skill: listening
   format: listen-point
@@ -102,7 +102,7 @@
   explanationVi: Hài lòng với phòng, nhưng công ty chuyển về Yokohama, đi mất gần 2 tiếng.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-04
   skill: listening
   format: listen-point
@@ -126,7 +126,7 @@
   explanationVi: Muốn món Nhật nhưng lớp đó tối thứ Ba (bận); thứ Bảy có bánh mì và bánh ngọt → chọn bánh mì vì không thích đồ ngọt.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-05
   skill: listening
   format: listen-gist
@@ -142,7 +142,7 @@
   explanationVi: Không ăn sáng thì đầu óc kém minh mẫn; hãy ăn gì đó dù chỉ một quả chuối.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-06
   skill: listening
   format: listen-gist
@@ -164,7 +164,7 @@
   explanationVi: Vất vả, làm thêm nhiều nhưng ý tưởng của mình thành sản phẩm → chuyển việc là đúng.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-07
   skill: listening
   format: listen-say
@@ -177,7 +177,7 @@
   explanationVi: "Nhờ nói lại lịch sự → もう一度お願いできますか."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-08
   skill: listening
   format: listen-say
@@ -190,7 +190,7 @@
   explanationVi: "Đề nghị giúp → 持とうか (để mình cầm giúp nhé)."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-09
   skill: listening
   format: listen-reply
@@ -203,7 +203,7 @@
   explanationVi: "Đồng nghiệp về trước → お疲れさまでした."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d-10
   skill: listening
   format: listen-reply
@@ -216,4 +216,4 @@
   explanationVi: "Đề nghị photo giúp → あ、お願いします."
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true

@@ -21,7 +21,7 @@
   explanationVi: In lại thì chờ vì giá chính thức mai mới chốt; việc làm trước là gửi thông báo đính chính cho người tham gia.
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-002
   skill: listening
   format: listen-task
@@ -45,7 +45,7 @@
   explanationVi: Thiếu ý kiến bản thân → bổ sung ở phần cuối. Biểu đồ đủ, tài liệu tham khảo giữ nguyên.
   week: 14
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-003
   skill: listening
   format: listen-task
@@ -68,7 +68,7 @@
   explanationVi: Lần đầu tham gia phải đăng ký người dùng trên trang của thành phố trước, sau đó mới vào trang đăng ký lớp.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-004
   skill: listening
   format: listen-task
@@ -92,7 +92,7 @@
   explanationVi: Trứng còn, bánh mì đã có trong ngăn đá → chỉ mua sữa.
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-005
   skill: listening
   format: listen-point
@@ -114,7 +114,7 @@
   explanationVi: Không bất mãn về điều kiện hay quan hệ; muốn tự mở tiệm bánh mì, phải thử ngay bây giờ.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-006
   skill: listening
   format: listen-point
@@ -135,7 +135,7 @@
   explanationVi: Hình ảnh đẹp, diễn viên nổi tiếng, nhưng điều cảm động nhất là âm nhạc.
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-007
   skill: listening
   format: listen-point
@@ -157,7 +157,7 @@
   explanationVi: 何と言っても一番のポイントは音の静かさ.
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-008
   skill: listening
   format: listen-point
@@ -179,7 +179,7 @@
   explanationVi: Nghỉ phép thì xin được; mẹ bị thương phải mổ đúng ngày đi du lịch.
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-009
   skill: listening
   format: listen-gist
@@ -194,7 +194,7 @@
   explanationVi: Nói về lãng phí thực phẩm, nguyên nhân cả ở gia đình và cách mỗi người giảm bằng những việc nhỏ.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-010
   skill: listening
   format: listen-gist
@@ -215,7 +215,7 @@
   explanationVi: Thừa nhận khó khăn khi họp nhưng có thể giải quyết bằng quy tắc; nhìn chung là chế độ tốt.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-011
   skill: listening
   format: listen-gist
@@ -230,7 +230,7 @@
   explanationVi: Đừng đợi hoàn hảo; dùng, sai và được sửa thì ngôn ngữ mới vào người.
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-012
   skill: listening
   format: listen-gist
@@ -245,7 +245,7 @@
   explanationVi: 'Đọc sách 30 phút mỗi sáng: đầu óc minh mẫn, tâm trạng tốt khi bắt đầu làm việc.'
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-013
   skill: listening
   format: listen-reply
@@ -257,7 +257,7 @@
   explanationVi: "目を通す = đọc lướt qua → はい、読んでおきます."
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-014
   skill: listening
   format: listen-reply
@@ -269,7 +269,7 @@
   explanationVi: "Đáp lời cảm ơn lịch sự → いえいえ、こちらこそ (chính tôi mới phải cảm ơn)."
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-015
   skill: listening
   format: listen-reply
@@ -281,7 +281,7 @@
   explanationVi: "'Hôm nay lẽ ra nghỉ cơ mà?' → giải thích lý do vẫn đi làm."
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-016
   skill: listening
   format: listen-reply
@@ -293,7 +293,7 @@
   explanationVi: "Chủ nhà khiêm tốn 'không tiếp đãi được gì' → khách đáp 'không đâu, rất vui'."
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-017
   skill: listening
   format: listen-integrated
@@ -316,7 +316,7 @@
   explanationVi: Muốn tắm onsen → A hoặc B; không ăn được nhiều, để dành tiền mua quà → chọn A.
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-018
   skill: listening
   format: listen-integrated
@@ -336,7 +336,7 @@
   explanationVi: Mang theo hằng ngày, dùng cả ngày bên ngoài → nhẹ và pin lâu nhất (15 tiếng) → số 2.
   week: 22
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-019
   skill: listening
   format: listen-integrated
@@ -358,7 +358,7 @@
   explanationVi: Khách sạn vượt ngân sách; nhân viên mới ít uống rượu nên quán nhậu không hợp → nhà hàng Ý (4.000 yên, vừa ngân sách).
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-020
   skill: listening
   format: listen-integrated
@@ -377,4 +377,4 @@
   explanationVi: Ngày thường về sau 8 giờ → chỉ còn lớp cuối tuần (tiếng Anh, thứ Bảy). Muốn yoga nhưng đành chịu.
   week: 24
   source: curated
-  reviewed: false
+  reviewed: true

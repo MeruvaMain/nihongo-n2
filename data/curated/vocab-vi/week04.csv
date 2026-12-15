@@ -1,61 +1,61 @@
 id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed
-v-n3-0191,健康,けんこう,n;adj-na,"sức khỏe; khỏe mạnh","health",KIỆN KHANG,健康[けんこう]のために毎朝[まいあさ]走[はし]っている。,"Sáng nào tôi cũng chạy bộ vì sức khỏe.",sức khỏe,4,false
-v-n3-0192,健康診断,けんこうしんだん,n,"khám sức khỏe","health checkup",KIỆN KHANG CHẨN ĐOÁN,会社[かいしゃ]で年[ねん]に一回[いっかい]健康診断[けんこうしんだん]がある。,"Công ty khám sức khỏe mỗi năm một lần.",sức khỏe,4,false
-v-n3-0193,疲れる,つかれる,v1,"mệt","to get tired",BÌ,一日中[いちにちじゅう]歩[ある]いて疲[つか]れた。,"Đi bộ cả ngày nên mệt.",sức khỏe,4,false
-v-n3-0194,疲労,ひろう,n,"sự mệt mỏi","fatigue",BÌ LAO,疲労[ひろう]がたまると、病気[びょうき]になりやすい。,"Mệt mỏi tích tụ thì dễ ốm.",sức khỏe,4,false
-v-n3-0195,痛い,いたい,adj-i,"đau","painful",THỐNG,朝[あさ]から頭[あたま]が痛[いた]い。,"Tôi đau đầu từ sáng.",sức khỏe,4,false
-v-n3-0196,頭痛,ずつう,n,"đau đầu","headache",ĐẦU THỐNG,寝不足[ねぶそく]で頭痛[ずつう]がする。,"Thiếu ngủ nên tôi bị đau đầu.",sức khỏe,4,false
-v-n3-0197,苦痛,くつう,n,"đau khổ; khổ sở","pain; agony",KHỔ THỐNG,満員電車[まんいんでんしゃ]は苦痛[くつう]だ。,"Đi tàu chật cứng thật là khổ sở.",đời sống,4,false
-v-n3-0198,治る,なおる,v5r,"khỏi (bệnh)","to recover",TRỊ,風邪[かぜ]がやっと治[なお]った。,"Cuối cùng tôi cũng khỏi cảm.",sức khỏe,4,false
-v-n3-0199,治療,ちりょう,n;vs,"điều trị","medical treatment",TRỊ LIỆU,歯[は]の治療[ちりょう]に三回[さんかい]通[かよ]った。,"Tôi đã đi điều trị răng ba lần.",sức khỏe,4,false
-v-n3-0200,政治,せいじ,n,"chính trị","politics",CHÍNH TRỊ,政治[せいじ]のニュースはあまり見[み]ない。,"Tôi ít xem tin chính trị.",xã hội,4,false
-v-n3-0201,医療,いりょう,n,"y tế","medical care",Y LIỆU,この町[まち]は医療[いりょう]が充実[じゅうじつ]している。,"Thị trấn này có dịch vụ y tế đầy đủ.",sức khỏe,4,false
-v-n3-0202,症状,しょうじょう,n,"triệu chứng","symptom",CHỨNG TRẠNG,どんな症状[しょうじょう]がありますか。,"Bạn có triệu chứng gì?",sức khỏe,4,false
-v-n3-0203,状況,じょうきょう,n,"tình hình","situation",TRẠNG HUỐNG,今[いま]の状況[じょうきょう]を説明[せつめい]してください。,"Hãy giải thích tình hình hiện tại.",chung,4,false
-v-n3-0204,状態,じょうたい,n,"trạng thái; tình trạng","condition; state",TRẠNG THÁI,この車[くるま]はまだいい状態[じょうたい]だ。,"Chiếc xe này vẫn còn trong tình trạng tốt.",chung,4,false
-v-n3-0205,態度,たいど,n,"thái độ","attitude",THÁI ĐỘ,店員[てんいん]の態度[たいど]が悪[わる]かった。,"Thái độ của nhân viên cửa hàng rất tệ.",con người,4,false
-v-n3-0206,栄養,えいよう,n,"dinh dưỡng","nutrition",VINH DƯỠNG,栄養[えいよう]のバランスを考[かんが]えて食[た]べる。,"Ăn uống có cân nhắc cân bằng dinh dưỡng.",sức khỏe,4,false
-v-n3-0207,養う,やしなう,v5u,"nuôi dưỡng; nuôi","to support; to bring up",DƯỠNG,彼[かれ]は一人[ひとり]で家族[かぞく]を養[やしな]っている。,"Anh ấy một mình nuôi cả gia đình.",con người,4,false
-v-n3-0208,休養,きゅうよう,n;vs,"nghỉ ngơi dưỡng sức","rest; recuperation",HƯU DƯỠNG,医者[いしゃ]に一週間[いっしゅうかん]休養[きゅうよう]するように言[い]われた。,"Bác sĩ bảo tôi nghỉ dưỡng một tuần.",sức khỏe,4,false
-v-n3-0209,環境,かんきょう,n,"môi trường","environment",HOÀN CẢNH,環境[かんきょう]を守[まも]るためにごみを減[へ]らそう。,"Hãy giảm rác thải để bảo vệ môi trường.",tự nhiên,4,false
-v-n3-0210,国境,こっきょう,n,"biên giới","national border",QUỐC CẢNH,車[くるま]で国境[こっきょう]を越[こ]えた。,"Tôi đã vượt biên giới bằng ô tô.",xã hội,4,false
-v-n3-0211,汚い,きたない,adj-i,"bẩn","dirty",Ô,部屋[へや]が汚[きたな]いので掃除[そうじ]した。,"Phòng bẩn nên tôi đã dọn dẹp.",đời sống,4,false
-v-n3-0212,汚れる,よごれる,v1,"bị bẩn","to get dirty",Ô,雨[あめ]で靴[くつ]が汚[よご]れた。,"Giày bị bẩn vì mưa.",đời sống,4,false
-v-n3-0213,汚染,おせん,n;vs,"ô nhiễm","pollution",Ô NHIỄM,川[かわ]の汚染[おせん]が問題[もんだい]になっている。,"Ô nhiễm sông đang trở thành vấn đề.",tự nhiên,4,false
-v-n3-0214,染める,そめる,v1,"nhuộm","to dye",NHIỄM,髪[かみ]を茶色[ちゃいろ]に染[そ]めた。,"Tôi nhuộm tóc màu nâu.",đời sống,4,false
-v-n3-0215,感染,かんせん,n;vs,"lây nhiễm","infection",CẢM NHIỄM,手[て]を洗[あら]って感染[かんせん]を防[ふせ]ぐ。,"Rửa tay để phòng lây nhiễm.",sức khỏe,4,false
-v-n3-0216,資源,しげん,n,"tài nguyên","resources",TƯ NGUYÊN,日本[にほん]は資源[しげん]が少[すく]ない国[くに]だ。,"Nhật Bản là nước ít tài nguyên.",tự nhiên,4,false
-v-n3-0217,資料,しりょう,n,"tài liệu; tư liệu","materials; data",TƯ LIỆU,会議[かいぎ]の資料[しりょう]をコピーしておいた。,"Tôi đã photo sẵn tài liệu họp.",công việc,4,false
-v-n3-0218,原料,げんりょう,n,"nguyên liệu (thô)","raw materials",NGUYÊN LIỆU,このお酒[さけ]の原料[げんりょう]は米[こめ]だ。,"Nguyên liệu của loại rượu này là gạo.",kinh tế,4,false
-v-n3-0219,電源,でんげん,n,"nguồn điện","power supply",ĐIỆN NGUYÊN,使[つか]わないときは電源[でんげん]を切[き]ってください。,"Khi không dùng hãy tắt nguồn.",đời sống,4,false
-v-n3-0220,自然,しぜん,n;adj-na,"thiên nhiên; tự nhiên","nature; natural",TỰ NHIÊN,田舎[いなか]は自然[しぜん]が豊[ゆた]かだ。,"Nông thôn có thiên nhiên phong phú.",tự nhiên,4,false
-v-n3-0221,温暖化,おんだんか,n,"sự ấm lên (toàn cầu)","global warming",ÔN NOÃN HÓA,地球[ちきゅう]の温暖化[おんだんか]が進[すす]んでいる。,"Trái đất đang ấm dần lên.",tự nhiên,4,false
-v-n3-0222,気温,きおん,n,"nhiệt độ không khí","air temperature",KHÍ ÔN,今日[きょう]の最高気温[さいこうきおん]は三十五度[さんじゅうごど]だ。,"Nhiệt độ cao nhất hôm nay là 35 độ.",tự nhiên,4,false
-v-n3-0223,湿度,しつど,n,"độ ẩm","humidity",THẤP ĐỘ,日本[にほん]の夏[なつ]は湿度[しつど]が高[たか]い。,"Mùa hè ở Nhật độ ẩm cao.",tự nhiên,4,false
-v-n3-0224,季節,きせつ,n,"mùa","season",QUÝ TIẾT,一番[いちばん]好[す]きな季節[きせつ]は秋[あき]だ。,"Mùa tôi thích nhất là mùa thu.",tự nhiên,4,false
-v-n3-0225,地震,じしん,n,"động đất","earthquake",ĐỊA CHẤN,夜中[よなか]に大[おお]きな地震[じしん]があった。,"Nửa đêm có một trận động đất lớn.",tự nhiên,4,false
-v-n3-0226,台風,たいふう,n,"bão","typhoon",ĐÀI PHONG,台風[たいふう]で学校[がっこう]が休[やす]みになった。,"Vì bão mà trường được nghỉ.",tự nhiên,4,false
-v-n3-0227,被害,ひがい,n,"thiệt hại","damage",BỊ HẠI,大雨[おおあめ]で大[おお]きな被害[ひがい]が出[で]た。,"Mưa lớn đã gây thiệt hại nặng.",tự nhiên,4,false
-v-n3-0228,防ぐ,ふせぐ,v5g,"phòng tránh; ngăn chặn","to prevent",PHÒNG,事故[じこ]を防[ふせ]ぐためにルールを守[まも]る。,"Tuân thủ quy tắc để phòng tránh tai nạn.",chung,4,false
-v-n3-0229,予防,よぼう,n;vs,"phòng ngừa","prevention",DỰ PHÒNG,風邪[かぜ]の予防[よぼう]にはうがいが大切[たいせつ]だ。,"Súc miệng rất quan trọng để phòng cảm.",sức khỏe,4,false
-v-n3-0230,運動,うんどう,n;vs,"vận động; tập thể dục","exercise",VẬN ĐỘNG,毎日[まいにち]少[すこ]しでも運動[うんどう]したほうがいい。,"Mỗi ngày nên vận động dù chỉ một chút.",sức khỏe,4,false
-v-n3-0231,睡眠,すいみん,n,"giấc ngủ","sleep",THỤY MIÊN,睡眠不足[すいみんぶそく]は体[からだ]に悪[わる]い。,"Thiếu ngủ có hại cho cơ thể.",sức khỏe,4,false
-v-n3-0232,食欲,しょくよく,n,"sự thèm ăn","appetite",THỰC DỤC,暑[あつ]くて食欲[しょくよく]がない。,"Trời nóng nên chẳng muốn ăn.",sức khỏe,4,false
-v-n3-0233,体重,たいじゅう,n,"cân nặng","body weight",THỂ TRỌNG,毎朝[まいあさ]体重[たいじゅう]を量[はか]っている。,"Sáng nào tôi cũng cân.",sức khỏe,4,false
-v-n3-0234,太る,ふとる,v5r,"béo lên; tăng cân","to gain weight",THÁI,甘[あま]いものを食[た]べすぎて太[ふと]った。,"Ăn đồ ngọt nhiều quá nên tôi béo lên.",sức khỏe,4,false
-v-n3-0235,痩せる,やせる,v1,"gầy đi; giảm cân","to lose weight",SẤU,病気[びょうき]で五[ご]キロ痩[や]せた。,"Vì ốm mà tôi gầy đi 5 kg.",sức khỏe,4,false
-v-n3-0236,禁煙,きんえん,n;vs,"cấm hút thuốc; bỏ thuốc","no smoking; quitting smoking",CẤM YÊN,父[ちち]は去年[きょねん]から禁煙[きんえん]している。,"Bố tôi bỏ thuốc từ năm ngoái.",sức khỏe,4,false
-v-n3-0237,怪我,けが,n;vs,"vết thương; bị thương","injury",QUÁI NGÃ,転[ころ]んで足[あし]に怪我[けが]をした。,"Tôi ngã và bị thương ở chân.",sức khỏe,4,false
-v-n3-0238,具合,ぐあい,n,"tình trạng (sức khỏe; máy móc)","condition; health",CỤ HỢP,具合[ぐあい]が悪[わる]いので、早[はや]く帰[かえ]ります。,"Tôi thấy không khỏe nên xin về sớm.",sức khỏe,4,false
-v-n3-0239,薬局,やっきょく,n,"hiệu thuốc","pharmacy",DƯỢC CỤC,薬局[やっきょく]で風邪薬[かぜぐすり]を買[か]った。,"Tôi mua thuốc cảm ở hiệu thuốc.",sức khỏe,4,false
-v-n3-0240,診察,しんさつ,n;vs,"khám bệnh","medical examination",CHẨN SÁT,診察[しんさつ]は九時[くじ]から始[はじ]まる。,"Giờ khám bắt đầu từ 9 giờ.",sức khỏe,4,false
-v-n3-0241,手術,しゅじゅつ,n;vs,"phẫu thuật","surgery",THỦ THUẬT,父[ちち]は来月[らいげつ]手術[しゅじゅつ]を受[う]ける。,"Tháng sau bố tôi sẽ phẫu thuật.",sức khỏe,4,false
-v-n3-0242,入院,にゅういん,n;vs,"nhập viện","hospitalization",NHẬP VIỆN,祖母[そぼ]が入院[にゅういん]したので、お見舞[みま]いに行[い]った。,"Bà nhập viện nên tôi đi thăm.",sức khỏe,4,false
-v-n3-0243,ごみ,ごみ,n,"rác","garbage",,ごみは決[き]められた日[ひ]に出[だ]してください。,"Hãy đổ rác đúng ngày quy định.",đời sống,4,false
-v-n3-0244,分別,ぶんべつ,n;vs,"phân loại (rác)","sorting (garbage)",PHÂN BIỆT,ごみの分別[ぶんべつ]は思[おも]ったより難[むずか]しい。,"Phân loại rác khó hơn tôi nghĩ.",đời sống,4,false
-v-n3-0245,再利用,さいりよう,n;vs,"tái sử dụng","reuse; recycling",TÁI LỢI DỤNG,ペットボトルを再利用[さいりよう]する。,"Tái sử dụng chai nhựa.",tự nhiên,4,false
-v-n3-0246,無駄,むだ,n;adj-na,"lãng phí; vô ích","waste; futile",VÔ ĐÀ,時間[じかん]を無駄[むだ]にしたくない。,"Tôi không muốn lãng phí thời gian.",chung,4,false
-v-n3-0247,大切,たいせつ,adj-na,"quan trọng; quý giá","important; precious",ĐẠI THIẾT,家族[かぞく]との時間[じかん]を大切[たいせつ]にしたい。,"Tôi muốn trân trọng thời gian bên gia đình.",chung,4,false
-v-n3-0248,便利,べんり,adj-na,"tiện lợi","convenient",TIỆN LỢI,コンビニは二十四時間[にじゅうよじかん]開[あ]いていて便利[べんり]だ。,"Cửa hàng tiện lợi mở 24 giờ nên rất tiện.",đời sống,4,false
-v-n3-0249,不便,ふべん,adj-na,"bất tiện","inconvenient",BẤT TIỆN,駅[えき]から遠[とお]くて不便[ふべん]だ。,"Xa ga nên bất tiện.",đời sống,4,false
-v-n3-0250,快適,かいてき,adj-na,"dễ chịu; thoải mái","comfortable",KHOÁI THÍCH,新[あたら]しい部屋[へや]はとても快適[かいてき]だ。,"Căn phòng mới rất thoải mái.",đời sống,4,false
+v-n3-0191,健康,けんこう,n;adj-na,"sức khỏe; khỏe mạnh","health",KIỆN KHANG,健康[けんこう]のために毎朝[まいあさ]走[はし]っている。,"Sáng nào tôi cũng chạy bộ vì sức khỏe.",sức khỏe,4,true
+v-n3-0192,健康診断,けんこうしんだん,n,"khám sức khỏe","health checkup",KIỆN KHANG CHẨN ĐOÁN,会社[かいしゃ]で年[ねん]に一回[いっかい]健康診断[けんこうしんだん]がある。,"Công ty khám sức khỏe mỗi năm một lần.",sức khỏe,4,true
+v-n3-0193,疲れる,つかれる,v1,"mệt","to get tired",BÌ,一日中[いちにちじゅう]歩[ある]いて疲[つか]れた。,"Đi bộ cả ngày nên mệt.",sức khỏe,4,true
+v-n3-0194,疲労,ひろう,n,"sự mệt mỏi","fatigue",BÌ LAO,疲労[ひろう]がたまると、病気[びょうき]になりやすい。,"Mệt mỏi tích tụ thì dễ ốm.",sức khỏe,4,true
+v-n3-0195,痛い,いたい,adj-i,"đau","painful",THỐNG,朝[あさ]から頭[あたま]が痛[いた]い。,"Tôi đau đầu từ sáng.",sức khỏe,4,true
+v-n3-0196,頭痛,ずつう,n,"đau đầu","headache",ĐẦU THỐNG,寝不足[ねぶそく]で頭痛[ずつう]がする。,"Thiếu ngủ nên tôi bị đau đầu.",sức khỏe,4,true
+v-n3-0197,苦痛,くつう,n,"đau khổ; khổ sở","pain; agony",KHỔ THỐNG,満員電車[まんいんでんしゃ]は苦痛[くつう]だ。,"Đi tàu chật cứng thật là khổ sở.",đời sống,4,true
+v-n3-0198,治る,なおる,v5r,"khỏi (bệnh)","to recover",TRỊ,風邪[かぜ]がやっと治[なお]った。,"Cuối cùng tôi cũng khỏi cảm.",sức khỏe,4,true
+v-n3-0199,治療,ちりょう,n;vs,"điều trị","medical treatment",TRỊ LIỆU,歯[は]の治療[ちりょう]に三回[さんかい]通[かよ]った。,"Tôi đã đi điều trị răng ba lần.",sức khỏe,4,true
+v-n3-0200,政治,せいじ,n,"chính trị","politics",CHÍNH TRỊ,政治[せいじ]のニュースはあまり見[み]ない。,"Tôi ít xem tin chính trị.",xã hội,4,true
+v-n3-0201,医療,いりょう,n,"y tế","medical care",Y LIỆU,この町[まち]は医療[いりょう]が充実[じゅうじつ]している。,"Thị trấn này có dịch vụ y tế đầy đủ.",sức khỏe,4,true
+v-n3-0202,症状,しょうじょう,n,"triệu chứng","symptom",CHỨNG TRẠNG,どんな症状[しょうじょう]がありますか。,"Bạn có triệu chứng gì?",sức khỏe,4,true
+v-n3-0203,状況,じょうきょう,n,"tình hình","situation",TRẠNG HUỐNG,今[いま]の状況[じょうきょう]を説明[せつめい]してください。,"Hãy giải thích tình hình hiện tại.",chung,4,true
+v-n3-0204,状態,じょうたい,n,"trạng thái; tình trạng","condition; state",TRẠNG THÁI,この車[くるま]はまだいい状態[じょうたい]だ。,"Chiếc xe này vẫn còn trong tình trạng tốt.",chung,4,true
+v-n3-0205,態度,たいど,n,"thái độ","attitude",THÁI ĐỘ,店員[てんいん]の態度[たいど]が悪[わる]かった。,"Thái độ của nhân viên cửa hàng rất tệ.",con người,4,true
+v-n3-0206,栄養,えいよう,n,"dinh dưỡng","nutrition",VINH DƯỠNG,栄養[えいよう]のバランスを考[かんが]えて食[た]べる。,"Ăn uống có cân nhắc cân bằng dinh dưỡng.",sức khỏe,4,true
+v-n3-0207,養う,やしなう,v5u,"nuôi dưỡng; nuôi","to support; to bring up",DƯỠNG,彼[かれ]は一人[ひとり]で家族[かぞく]を養[やしな]っている。,"Anh ấy một mình nuôi cả gia đình.",con người,4,true
+v-n3-0208,休養,きゅうよう,n;vs,"nghỉ ngơi dưỡng sức","rest; recuperation",HƯU DƯỠNG,医者[いしゃ]に一週間[いっしゅうかん]休養[きゅうよう]するように言[い]われた。,"Bác sĩ bảo tôi nghỉ dưỡng một tuần.",sức khỏe,4,true
+v-n3-0209,環境,かんきょう,n,"môi trường","environment",HOÀN CẢNH,環境[かんきょう]を守[まも]るためにごみを減[へ]らそう。,"Hãy giảm rác thải để bảo vệ môi trường.",tự nhiên,4,true
+v-n3-0210,国境,こっきょう,n,"biên giới","national border",QUỐC CẢNH,車[くるま]で国境[こっきょう]を越[こ]えた。,"Tôi đã vượt biên giới bằng ô tô.",xã hội,4,true
+v-n3-0211,汚い,きたない,adj-i,"bẩn","dirty",Ô,部屋[へや]が汚[きたな]いので掃除[そうじ]した。,"Phòng bẩn nên tôi đã dọn dẹp.",đời sống,4,true
+v-n3-0212,汚れる,よごれる,v1,"bị bẩn","to get dirty",Ô,雨[あめ]で靴[くつ]が汚[よご]れた。,"Giày bị bẩn vì mưa.",đời sống,4,true
+v-n3-0213,汚染,おせん,n;vs,"ô nhiễm","pollution",Ô NHIỄM,川[かわ]の汚染[おせん]が問題[もんだい]になっている。,"Ô nhiễm sông đang trở thành vấn đề.",tự nhiên,4,true
+v-n3-0214,染める,そめる,v1,"nhuộm","to dye",NHIỄM,髪[かみ]を茶色[ちゃいろ]に染[そ]めた。,"Tôi nhuộm tóc màu nâu.",đời sống,4,true
+v-n3-0215,感染,かんせん,n;vs,"lây nhiễm","infection",CẢM NHIỄM,手[て]を洗[あら]って感染[かんせん]を防[ふせ]ぐ。,"Rửa tay để phòng lây nhiễm.",sức khỏe,4,true
+v-n3-0216,資源,しげん,n,"tài nguyên","resources",TƯ NGUYÊN,日本[にほん]は資源[しげん]が少[すく]ない国[くに]だ。,"Nhật Bản là nước ít tài nguyên.",tự nhiên,4,true
+v-n3-0217,資料,しりょう,n,"tài liệu; tư liệu","materials; data",TƯ LIỆU,会議[かいぎ]の資料[しりょう]をコピーしておいた。,"Tôi đã photo sẵn tài liệu họp.",công việc,4,true
+v-n3-0218,原料,げんりょう,n,"nguyên liệu (thô)","raw materials",NGUYÊN LIỆU,このお酒[さけ]の原料[げんりょう]は米[こめ]だ。,"Nguyên liệu của loại rượu này là gạo.",kinh tế,4,true
+v-n3-0219,電源,でんげん,n,"nguồn điện","power supply",ĐIỆN NGUYÊN,使[つか]わないときは電源[でんげん]を切[き]ってください。,"Khi không dùng hãy tắt nguồn.",đời sống,4,true
+v-n3-0220,自然,しぜん,n;adj-na,"thiên nhiên; tự nhiên","nature; natural",TỰ NHIÊN,田舎[いなか]は自然[しぜん]が豊[ゆた]かだ。,"Nông thôn có thiên nhiên phong phú.",tự nhiên,4,true
+v-n3-0221,温暖化,おんだんか,n,"sự ấm lên (toàn cầu)","global warming",ÔN NOÃN HÓA,地球[ちきゅう]の温暖化[おんだんか]が進[すす]んでいる。,"Trái đất đang ấm dần lên.",tự nhiên,4,true
+v-n3-0222,気温,きおん,n,"nhiệt độ không khí","air temperature",KHÍ ÔN,今日[きょう]の最高気温[さいこうきおん]は三十五度[さんじゅうごど]だ。,"Nhiệt độ cao nhất hôm nay là 35 độ.",tự nhiên,4,true
+v-n3-0223,湿度,しつど,n,"độ ẩm","humidity",THẤP ĐỘ,日本[にほん]の夏[なつ]は湿度[しつど]が高[たか]い。,"Mùa hè ở Nhật độ ẩm cao.",tự nhiên,4,true
+v-n3-0224,季節,きせつ,n,"mùa","season",QUÝ TIẾT,一番[いちばん]好[す]きな季節[きせつ]は秋[あき]だ。,"Mùa tôi thích nhất là mùa thu.",tự nhiên,4,true
+v-n3-0225,地震,じしん,n,"động đất","earthquake",ĐỊA CHẤN,夜中[よなか]に大[おお]きな地震[じしん]があった。,"Nửa đêm có một trận động đất lớn.",tự nhiên,4,true
+v-n3-0226,台風,たいふう,n,"bão","typhoon",ĐÀI PHONG,台風[たいふう]で学校[がっこう]が休[やす]みになった。,"Vì bão mà trường được nghỉ.",tự nhiên,4,true
+v-n3-0227,被害,ひがい,n,"thiệt hại","damage",BỊ HẠI,大雨[おおあめ]で大[おお]きな被害[ひがい]が出[で]た。,"Mưa lớn đã gây thiệt hại nặng.",tự nhiên,4,true
+v-n3-0228,防ぐ,ふせぐ,v5g,"phòng tránh; ngăn chặn","to prevent",PHÒNG,事故[じこ]を防[ふせ]ぐためにルールを守[まも]る。,"Tuân thủ quy tắc để phòng tránh tai nạn.",chung,4,true
+v-n3-0229,予防,よぼう,n;vs,"phòng ngừa","prevention",DỰ PHÒNG,風邪[かぜ]の予防[よぼう]にはうがいが大切[たいせつ]だ。,"Súc miệng rất quan trọng để phòng cảm.",sức khỏe,4,true
+v-n3-0230,運動,うんどう,n;vs,"vận động; tập thể dục","exercise",VẬN ĐỘNG,毎日[まいにち]少[すこ]しでも運動[うんどう]したほうがいい。,"Mỗi ngày nên vận động dù chỉ một chút.",sức khỏe,4,true
+v-n3-0231,睡眠,すいみん,n,"giấc ngủ","sleep",THỤY MIÊN,睡眠不足[すいみんぶそく]は体[からだ]に悪[わる]い。,"Thiếu ngủ có hại cho cơ thể.",sức khỏe,4,true
+v-n3-0232,食欲,しょくよく,n,"sự thèm ăn","appetite",THỰC DỤC,暑[あつ]くて食欲[しょくよく]がない。,"Trời nóng nên chẳng muốn ăn.",sức khỏe,4,true
+v-n3-0233,体重,たいじゅう,n,"cân nặng","body weight",THỂ TRỌNG,毎朝[まいあさ]体重[たいじゅう]を量[はか]っている。,"Sáng nào tôi cũng cân.",sức khỏe,4,true
+v-n3-0234,太る,ふとる,v5r,"béo lên; tăng cân","to gain weight",THÁI,甘[あま]いものを食[た]べすぎて太[ふと]った。,"Ăn đồ ngọt nhiều quá nên tôi béo lên.",sức khỏe,4,true
+v-n3-0235,痩せる,やせる,v1,"gầy đi; giảm cân","to lose weight",SẤU,病気[びょうき]で五[ご]キロ痩[や]せた。,"Vì ốm mà tôi gầy đi 5 kg.",sức khỏe,4,true
+v-n3-0236,禁煙,きんえん,n;vs,"cấm hút thuốc; bỏ thuốc","no smoking; quitting smoking",CẤM YÊN,父[ちち]は去年[きょねん]から禁煙[きんえん]している。,"Bố tôi bỏ thuốc từ năm ngoái.",sức khỏe,4,true
+v-n3-0237,怪我,けが,n;vs,"vết thương; bị thương","injury",QUÁI NGÃ,転[ころ]んで足[あし]に怪我[けが]をした。,"Tôi ngã và bị thương ở chân.",sức khỏe,4,true
+v-n3-0238,具合,ぐあい,n,"tình trạng (sức khỏe; máy móc)","condition; health",CỤ HỢP,具合[ぐあい]が悪[わる]いので、早[はや]く帰[かえ]ります。,"Tôi thấy không khỏe nên xin về sớm.",sức khỏe,4,true
+v-n3-0239,薬局,やっきょく,n,"hiệu thuốc","pharmacy",DƯỢC CỤC,薬局[やっきょく]で風邪薬[かぜぐすり]を買[か]った。,"Tôi mua thuốc cảm ở hiệu thuốc.",sức khỏe,4,true
+v-n3-0240,診察,しんさつ,n;vs,"khám bệnh","medical examination",CHẨN SÁT,診察[しんさつ]は九時[くじ]から始[はじ]まる。,"Giờ khám bắt đầu từ 9 giờ.",sức khỏe,4,true
+v-n3-0241,手術,しゅじゅつ,n;vs,"phẫu thuật","surgery",THỦ THUẬT,父[ちち]は来月[らいげつ]手術[しゅじゅつ]を受[う]ける。,"Tháng sau bố tôi sẽ phẫu thuật.",sức khỏe,4,true
+v-n3-0242,入院,にゅういん,n;vs,"nhập viện","hospitalization",NHẬP VIỆN,祖母[そぼ]が入院[にゅういん]したので、お見舞[みま]いに行[い]った。,"Bà nhập viện nên tôi đi thăm.",sức khỏe,4,true
+v-n3-0243,ごみ,ごみ,n,"rác","garbage",,ごみは決[き]められた日[ひ]に出[だ]してください。,"Hãy đổ rác đúng ngày quy định.",đời sống,4,true
+v-n3-0244,分別,ぶんべつ,n;vs,"phân loại (rác)","sorting (garbage)",PHÂN BIỆT,ごみの分別[ぶんべつ]は思[おも]ったより難[むずか]しい。,"Phân loại rác khó hơn tôi nghĩ.",đời sống,4,true
+v-n3-0245,再利用,さいりよう,n;vs,"tái sử dụng","reuse; recycling",TÁI LỢI DỤNG,ペットボトルを再利用[さいりよう]する。,"Tái sử dụng chai nhựa.",tự nhiên,4,true
+v-n3-0246,無駄,むだ,n;adj-na,"lãng phí; vô ích","waste; futile",VÔ ĐÀ,時間[じかん]を無駄[むだ]にしたくない。,"Tôi không muốn lãng phí thời gian.",chung,4,true
+v-n3-0247,大切,たいせつ,adj-na,"quan trọng; quý giá","important; precious",ĐẠI THIẾT,家族[かぞく]との時間[じかん]を大切[たいせつ]にしたい。,"Tôi muốn trân trọng thời gian bên gia đình.",chung,4,true
+v-n3-0248,便利,べんり,adj-na,"tiện lợi","convenient",TIỆN LỢI,コンビニは二十四時間[にじゅうよじかん]開[あ]いていて便利[べんり]だ。,"Cửa hàng tiện lợi mở 24 giờ nên rất tiện.",đời sống,4,true
+v-n3-0249,不便,ふべん,adj-na,"bất tiện","inconvenient",BẤT TIỆN,駅[えき]から遠[とお]くて不便[ふべん]だ。,"Xa ga nên bất tiện.",đời sống,4,true
+v-n3-0250,快適,かいてき,adj-na,"dễ chịu; thoải mái","comfortable",KHOÁI THÍCH,新[あたら]しい部屋[へや]はとても快適[かいてき]だ。,"Căn phòng mới rất thoải mái.",đời sống,4,true

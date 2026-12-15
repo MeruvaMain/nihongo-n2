@@ -19,7 +19,7 @@
   explanationVi: Nhà hàng đã đặt; trước khi xác nhận số người phải hỏi 2 người mới thích/không ăn được gì (その前に).
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-042
   skill: listening
   format: listen-task
@@ -41,7 +41,7 @@
   explanationVi: Không được dùng từ điển; điện thoại không thay đồng hồ → mang bút chì, tẩy, đồng hồ, thẻ sinh viên.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-043
   skill: listening
   format: listen-task
@@ -63,7 +63,7 @@
   explanationVi: Số 5 nhanh nhưng chỉ chạy buổi sáng; giờ đã 2 giờ chiều → đi số 3.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-044
   skill: listening
   format: listen-task
@@ -84,7 +84,7 @@
   explanationVi: Trước tiên xuống máy photo tầng 2 để photo, sau đó để bản sao lên bàn, rồi mới lên tầng 3.
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-045
   skill: listening
   format: listen-task
@@ -105,7 +105,7 @@
   explanationVi: Trước khi đi mua sắm phải ghi tên và số điện thoại; tiền trả khi lấy xe.
   week: 11
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-046
   skill: listening
   format: listen-task
@@ -127,7 +127,7 @@
   explanationVi: Hạn chung đổi sang thứ Năm, nhưng bạn này thứ Năm đi thực tập → được nộp thứ Hai tuần sau.
   week: 12
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-047
   skill: listening
   format: listen-point
@@ -149,7 +149,7 @@
   explanationVi: Khám sức khỏe bị nói thừa cân → muốn tự nấu món tốt cho sức khỏe.
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-048
   skill: listening
   format: listen-point
@@ -170,7 +170,7 @@
   explanationVi: Gặp bà cụ ngã trên đường, gọi cấp cứu và đi theo đến bệnh viện.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-049
   skill: listening
   format: listen-point
@@ -192,7 +192,7 @@
   explanationVi: 一番よかったのはホテルの人がとても親切だったこと.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-050
   skill: listening
   format: listen-point
@@ -215,7 +215,7 @@
   explanationVi: 一番心配なのは朝 — trước giờ mẹ đánh thức, không biết tự dậy được không.
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-051
   skill: listening
   format: listen-point
@@ -236,7 +236,7 @@
   explanationVi: Gần công viên lớn để chạy bộ mỗi sáng — lý do chính.
   week: 11
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-052
   skill: listening
   format: listen-point
@@ -257,7 +257,7 @@
   explanationVi: Tháng sau có kỳ thi quan trọng, cần thời gian học.
   week: 12
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-053
   skill: listening
   format: listen-gist
@@ -272,7 +272,7 @@
   explanationVi: Đi bộ là vận động tốt; mẹo nhỏ để tăng lượng đi bộ hằng ngày.
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-054
   skill: listening
   format: listen-gist
@@ -291,7 +291,7 @@
   explanationVi: Màn hình to, ảnh đẹp nhưng nặng, khó dùng → điện thoại cũ hợp hơn.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-055
   skill: listening
   format: listen-gist
@@ -306,7 +306,7 @@
   explanationVi: 'Thông báo đổi giờ mở cửa: ngày thường đến 8 giờ tối; cuối tuần và ngày nghỉ không đổi.'
   week: 11
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-056
   skill: listening
   format: listen-gist
@@ -325,7 +325,7 @@
   explanationVi: Lương giảm nhưng gần nhà, được ăn tối cùng gia đình → quan trọng hơn lương.
   week: 12
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-057
   skill: listening
   format: listen-say
@@ -340,7 +340,7 @@
   explanationVi: Xin phép mượn nhà vệ sinh → お借りしてもいいですか.
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-058
   skill: listening
   format: listen-say
@@ -355,7 +355,7 @@
   explanationVi: Đề nghị giúp mang đồ (khiêm nhường) → お持ちしましょうか.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-059
   skill: listening
   format: listen-say
@@ -370,7 +370,7 @@
   explanationVi: Hỏi màu khác ở cửa hàng → ほかの色はありますか.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-060
   skill: listening
   format: listen-say
@@ -385,7 +385,7 @@
   explanationVi: Về trước đồng nghiệp → お先に失礼します.
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-061
   skill: listening
   format: listen-say
@@ -400,7 +400,7 @@
   explanationVi: Trả sách + cảm ơn → ありがとう。おもしろかったよ.
   week: 11
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-062
   skill: listening
   format: listen-say
@@ -415,7 +415,7 @@
   explanationVi: Nhường ghế → どうぞ、座ってください.
   week: 12
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-063
   skill: listening
   format: listen-reply
@@ -430,7 +430,7 @@
   explanationVi: Nhờ cầm giúp → うん、いいよ.
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-064
   skill: listening
   format: listen-reply
@@ -445,7 +445,7 @@
   explanationVi: Hỏi có ô không → có, che chung nhé.
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-065
   skill: listening
   format: listen-reply
@@ -460,7 +460,7 @@
   explanationVi: Hỏi đã xem trận đấu chưa → có, hấp dẫn đến phút cuối.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-066
   skill: listening
   format: listen-reply
@@ -475,7 +475,7 @@
   explanationVi: Hỏi ghế trống → ええ、どうぞ.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-067
   skill: listening
   format: listen-reply
@@ -490,7 +490,7 @@
   explanationVi: Rủ đi xem phim → nhận lời, hỏi xem phim gì.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-068
   skill: listening
   format: listen-reply
@@ -505,7 +505,7 @@
   explanationVi: Hỏi sắc mặt kém → hình như hơi sốt.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-069
   skill: listening
   format: listen-reply
@@ -520,7 +520,7 @@
   explanationVi: Mời ăn bánh tự làm → いただきます.
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-070
   skill: listening
   format: listen-reply
@@ -535,7 +535,7 @@
   explanationVi: Hỏi đường → chỉ đường.
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-071
   skill: listening
   format: listen-reply
@@ -550,7 +550,7 @@
   explanationVi: Hỏi có biết giờ họp đổi chưa → không biết, đổi thành mấy giờ?
   week: 11
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-072
   skill: listening
   format: listen-reply
@@ -565,4 +565,4 @@
   explanationVi: Được cảm ơn → không có gì, cần thì cứ nói.
   week: 12
   source: curated
-  reviewed: false
+  reviewed: true

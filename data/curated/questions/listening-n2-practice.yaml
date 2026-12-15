@@ -20,7 +20,7 @@
   explanationVi: Trước khi nhờ báo giá phải xin ý kiến trưởng bộ phận; bảng đã làm xong.
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-049
   skill: listening
   format: listen-task
@@ -42,7 +42,7 @@
   explanationVi: 'Việc trước tiên: thu hẹp, chọn một khu phố mua sắm và báo trong tuần; tài liệu, phỏng vấn để sau.'
   week: 14
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-050
   skill: listening
   format: listen-task
@@ -64,7 +64,7 @@
   explanationVi: Cần giấy chứng nhận chuyển đi + giấy tờ tùy thân; ảnh, con dấu không cần; không có con.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-051
   skill: listening
   format: listen-task
@@ -87,7 +87,7 @@
   explanationVi: Phòng họp đã đặt, tài liệu phòng kinh doanh làm; trước khi đặt nhà hàng phải hỏi khách có món không ăn được.
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-052
   skill: listening
   format: listen-task
@@ -109,7 +109,7 @@
   explanationVi: Dây nguồn đã kiểm tra; việc làm trước là tháo pin, 10 phút sau lắp lại; không được mới mang bảo hành đến.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-053
   skill: listening
   format: listen-task
@@ -130,7 +130,7 @@
   explanationVi: Báo giá trước (khách cần trước 3 giờ) → biên bản → email thông báo (cần nội dung biên bản).
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-054
   skill: listening
   format: listen-point
@@ -150,7 +150,7 @@
   explanationVi: Không phải ghét ngân hàng hay vì lương; muốn tham gia phát triển sản phẩm.
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-055
   skill: listening
   format: listen-point
@@ -172,7 +172,7 @@
   explanationVi: Hay nhất là văn đẹp, tả chi tiết như đang ở đó.
   week: 14
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-056
   skill: listening
   format: listen-point
@@ -192,7 +192,7 @@
   explanationVi: Bố nằm viện 3 năm trước → nghĩ đến sức khỏe bản thân.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-057
   skill: listening
   format: listen-point
@@ -214,7 +214,7 @@
   explanationVi: Khó nhất là khác biệt trong cách tiến hành công việc.
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-058
   skill: listening
   format: listen-point
@@ -234,7 +234,7 @@
   explanationVi: Hiệu quả nhất là cho đặt chỗ qua mạng → khách trẻ tăng.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-059
   skill: listening
   format: listen-point
@@ -255,7 +255,7 @@
   explanationVi: Mẹ ốm, cuối tuần phải về quê chăm sóc.
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-060
   skill: listening
   format: listen-gist
@@ -270,7 +270,7 @@
   explanationVi: 'Chat trong công ty: nhanh nhưng có áp lực, dễ bị lẫn → cần cách dùng hợp lý.'
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-061
   skill: listening
   format: listen-gist
@@ -291,7 +291,7 @@
   explanationVi: Ban đầu phản đối nhưng tiện liên lạc → cho dùng sau khi lập quy tắc gia đình.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-062
   skill: listening
   format: listen-gist
@@ -306,7 +306,7 @@
   explanationVi: Quan trọng là học được gì từ thất bại.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-063
   skill: listening
   format: listen-gist
@@ -325,7 +325,7 @@
   explanationVi: Đồng ý là tiện, nhưng không nên quyết chỉ vì tiện; cần lắng nghe thêm.
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-064
   skill: listening
   format: listen-gist
@@ -340,7 +340,7 @@
   explanationVi: 'Chuẩn bị trước bão: đưa đồ ngoài vào nhà, chuẩn bị đèn pin, nước.'
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-065
   skill: listening
   format: listen-integrated
@@ -363,7 +363,7 @@
   explanationVi: Golf đã bỏ (đau lưng); đồng hồ mẹ tặng năm ngoái; áo len bình thường quá → vé du lịch suối nóng.
   week: 14
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-066
   skill: listening
   format: listen-integrated
@@ -384,7 +384,7 @@
   explanationVi: Cần tiếng Anh thương mại nhưng tối hay tăng ca; sáng thì được, nội dung có thể điều chỉnh, muốn gặp giáo viên trực tiếp → A.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-067
   skill: listening
   format: listen-integrated
@@ -404,7 +404,7 @@
   explanationVi: Khách sạn vượt ngân sách; không muốn ở phòng họp; nhà hàng Ý chỉ 30 người (cần 40) → nhà hàng Nhật.
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-068
   skill: listening
   format: listen-integrated
@@ -425,7 +425,7 @@
   explanationVi: Cần đến trong 3 tuần, càng rẻ càng tốt; đường biển 1 tháng không kịp → hàng không tiết kiệm (1 tuần, 8.000 yên).
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-069
   skill: listening
   format: listen-integrated
@@ -446,7 +446,7 @@
   explanationVi: Tiền nhà ≤ 7 vạn → phòng 2 hoặc 4; không muốn đi xe buýt, cần nắng → phòng 2 (15 phút đi bộ, hướng nam).
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-070
   skill: listening
   format: listen-integrated
@@ -468,7 +468,7 @@
   explanationVi: A đã đi năm ngoái, C có cá (không thích), D đi bộ 4 tiếng (đau chân) → B.
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-071
   skill: listening
   format: listen-reply
@@ -483,7 +483,7 @@
   explanationVi: Không gấp, khi rảnh làm → vâng, chiều sẽ làm.
   week: 13
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-072
   skill: listening
   format: listen-reply
@@ -498,7 +498,7 @@
   explanationVi: うんと言わない = mãi không đồng ý → hỏi vướng chỗ nào.
   week: 14
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-073
   skill: listening
   format: listen-reply
@@ -513,7 +513,7 @@
   explanationVi: わりに = so với… thì; khen người mới đáng tin.
   week: 15
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-074
   skill: listening
   format: listen-reply
@@ -528,7 +528,7 @@
   explanationVi: 持ち帰って検討 = mang về xem xét → chờ câu trả lời.
   week: 16
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-075
   skill: listening
   format: listen-reply
@@ -543,7 +543,7 @@
   explanationVi: Bảo đừng cố quá → cảm ơn, sắp xong rồi.
   week: 17
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-076
   skill: listening
   format: listen-reply
@@ -558,7 +558,7 @@
   explanationVi: Hỏi có lòe loẹt quá không → không đâu, hợp lắm.
   week: 18
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-077
   skill: listening
   format: listen-reply
@@ -573,7 +573,7 @@
   explanationVi: Càng nghe càng không hiểu → đồng tình, muốn giải thích đơn giản hơn.
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-078
   skill: listening
   format: listen-reply
@@ -588,7 +588,7 @@
   explanationVi: Đến ga gọi thì sẽ ra đón → cảm ơn, đến nơi sẽ liên lạc.
   week: 19
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-079
   skill: listening
   format: listen-reply
@@ -603,7 +603,7 @@
   explanationVi: 思ったほど～ない = không hay như mong đợi → có lẽ kỳ vọng quá.
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-080
   skill: listening
   format: listen-reply
@@ -618,4 +618,4 @@
   explanationVi: Tài liệu không kịp → đề xuất dời họp.
   week: 20
   source: curated
-  reviewed: false
+  reviewed: true

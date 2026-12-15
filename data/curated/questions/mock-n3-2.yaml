@@ -13,7 +13,7 @@
   explanationVi: 農業 = のうぎょう (nông nghiệp).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-02
   skill: vocab
   format: kanji-reading
@@ -28,7 +28,7 @@
   explanationVi: 貸す = かす (cho mượn).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-03
   skill: vocab
   format: kanji-reading
@@ -43,7 +43,7 @@
   explanationVi: 予想 = よそう (dự đoán).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-04
   skill: vocab
   format: kanji-reading
@@ -58,7 +58,7 @@
   explanationVi: 軽い = かるい (nhẹ).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-05
   skill: vocab
   format: kanji-write
@@ -73,7 +73,7 @@
   explanationVi: ふかい = 深い (sâu).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-06
   skill: vocab
   format: kanji-write
@@ -88,7 +88,7 @@
   explanationVi: しごと = 仕事.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-07
   skill: vocab
   format: kanji-write
@@ -103,7 +103,7 @@
   explanationVi: れんしゅう = 練習.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-08
   skill: vocab
   format: context
@@ -118,7 +118,7 @@
   explanationVi: Máy chạy chậm → 動きが遅い.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-09
   skill: vocab
   format: context
@@ -133,7 +133,7 @@
   explanationVi: Quên sạch → すっかり忘れる.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-10
   skill: vocab
   format: context
@@ -148,7 +148,7 @@
   explanationVi: Tài liệu họp → 会議の資料.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-11
   skill: vocab
   format: context
@@ -163,7 +163,7 @@
   explanationVi: Đường trơn trượt → すべりやすい.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-12
   skill: vocab
   format: context
@@ -178,7 +178,7 @@
   explanationVi: Hợp sở thích → 私の好み.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-13
   skill: vocab
   format: paraphrase
@@ -193,7 +193,7 @@
   explanationVi: かんたんには〜ない ≈ không dễ/không thể ngay.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-14
   skill: vocab
   format: paraphrase
@@ -208,7 +208,7 @@
   explanationVi: くたびれる = mệt mỏi.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-15
   skill: vocab
   format: usage
@@ -223,7 +223,7 @@
   explanationVi: なつかしい = nhớ (điều đã trải qua trong quá khứ).
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3a2-16
   skill: vocab
   format: usage
@@ -238,7 +238,7 @@
   explanationVi: 混ぜる = trộn.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-01
   skill: grammar
   format: grammar-select
@@ -253,7 +253,7 @@
   explanationVi: Rẻ mà lại bền (trái kỳ vọng) → わりに.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-02
   skill: grammar
   format: grammar-select
@@ -268,7 +268,7 @@
   explanationVi: Nguyên nhân dẫn đến kết quả xấu → せいで.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-03
   skill: grammar
   format: grammar-select
@@ -283,7 +283,7 @@
   explanationVi: Viết dành cho trẻ em → 子ども向けに.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-04
   skill: grammar
   format: grammar-select
@@ -298,7 +298,7 @@
   explanationVi: Suy luận chắc chắn → ちがいない.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-05
   skill: grammar
   format: grammar-select
@@ -313,7 +313,7 @@
   explanationVi: Hứa làm sẵn trước hạn → やっておきます.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-06
   skill: grammar
   format: grammar-select
@@ -328,7 +328,7 @@
   explanationVi: Bị thầy nói (bị động) → 言われて.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-07
   skill: grammar
   format: grammar-order
@@ -343,7 +343,7 @@
   explanationVi: 'Thứ tự đúng: 終わる までには まだ 時間が → ô ★ là まだ.'
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-08
   skill: grammar
   format: grammar-order
@@ -358,7 +358,7 @@
   explanationVi: 'Thứ tự đúng: 健康の ために 雨の日 でも → ô ★ là 雨の日.'
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-p1
   skill: grammar
   format: grammar-passage
@@ -374,7 +374,7 @@
   explanationVi: Quê chỉ có 2 mùa → vì vậy mùa thu ở Nhật rất mới mẻ → だから.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-p2
   skill: grammar
   format: grammar-passage
@@ -390,7 +390,7 @@
   explanationVi: まるで〜のようだ → まるで絵のようだった.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-p3
   skill: grammar
   format: grammar-passage
@@ -406,7 +406,7 @@
   explanationVi: Mình gửi ảnh cho gia đình → 送った.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-p4
   skill: grammar
   format: grammar-passage
@@ -422,7 +422,7 @@
   explanationVi: Ở quê chưa từng ăn → 食べたことがない.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3b2-p5
   skill: grammar
   format: grammar-passage
@@ -438,7 +438,7 @@
   explanationVi: Mong chờ không chịu nổi → 楽しみでしかたがない.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3c2-01
   skill: reading
   format: reading-short
@@ -454,7 +454,7 @@
   explanationVi: Không dự học bù → báo phòng giáo vụ trước 19/11, sẽ nhận bài báo cáo thay thế.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3c2-02
   skill: reading
   format: reading-short
@@ -470,7 +470,7 @@
   explanationVi: 12日が締め切りだったレポートは、補講の日に提出.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3c2-03
   skill: reading
   format: reading-medium
@@ -486,7 +486,7 @@
   explanationVi: Quen ăn cùng gia đình vừa ăn vừa nói chuyện.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3c2-04
   skill: reading
   format: reading-medium
@@ -502,7 +502,7 @@
   explanationVi: 一人なら、好きな時間に好きなものを食べられる.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3c2-05
   skill: reading
   format: reading-medium
@@ -518,7 +518,7 @@
   explanationVi: 'Câu cuối: vì đã tận hưởng được thời gian một mình nên càng trân trọng bữa ăn cùng người khác.'
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-01
   skill: listening
   format: listen-task
@@ -540,7 +540,7 @@
   explanationVi: Trà để sau; kiểm tra máy chiếu trước.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-02
   skill: listening
   format: listen-task
@@ -563,7 +563,7 @@
   explanationVi: Cơm hộp không cần, thay bằng tiền; mang nước + áo mưa.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-03
   skill: listening
   format: listen-point
@@ -586,7 +586,7 @@
   explanationVi: Giờ làm thay đổi nên không kịp giờ lớp.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-04
   skill: listening
   format: listen-point
@@ -608,7 +608,7 @@
   explanationVi: 一番は、牧場で牛の世話を体験できたこと.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-05
   skill: listening
   format: listen-gist
@@ -624,7 +624,7 @@
   explanationVi: Ưu điểm đạp xe đi làm và lưu ý an toàn.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-06
   skill: listening
   format: listen-gist
@@ -646,7 +646,7 @@
   explanationVi: Vất vả nhưng thú vị → muốn tiếp tục.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-07
   skill: listening
   format: listen-say
@@ -662,7 +662,7 @@
   explanationVi: Mượn của bạn → 貸してくれない？
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-08
   skill: listening
   format: listen-say
@@ -678,7 +678,7 @@
   explanationVi: Lịch sự nhờ khách chờ → 少々お待ちください.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-09
   skill: listening
   format: listen-reply
@@ -694,7 +694,7 @@
   explanationVi: Được rủ → nhận lời + hỏi giờ.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-10
   skill: listening
   format: listen-reply
@@ -710,7 +710,7 @@
   explanationVi: Được nhắc sơn mới → cảm ơn, sẽ cẩn thận.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m3d2-11
   skill: listening
   format: listen-reply
@@ -726,4 +726,4 @@
   explanationVi: Khách cảm ơn bữa ăn → いいえ、また来てくださいね.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true

@@ -13,7 +13,7 @@
   explanationVi: Người ở là thầy (người trên) → tôn kính いらっしゃる. 参る/おる là khiêm nhường, ございます dùng cho đồ vật.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-002
   skill: grammar
   format: grammar-select
@@ -28,7 +28,7 @@
   explanationVi: Giám đốc nói → おっしゃる. 申す/申し上げる là khiêm nhường; không dùng お言いになる vì đã có từ đặc biệt.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-003
   skill: grammar
   format: grammar-select
@@ -43,7 +43,7 @@
   explanationVi: Khách ăn → tôn kính 召し上がる. いただく là khiêm nhường (mình ăn) — lỗi rất hay gặp.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-004
   skill: grammar
   format: grammar-select
@@ -58,7 +58,7 @@
   explanationVi: Trưởng phòng xem → ご覧になる. Không có dạng お見になる; 拝見する là khiêm nhường.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-005
   skill: grammar
   format: grammar-select
@@ -73,7 +73,7 @@
   explanationVi: Hỏi người trên làm gì → なさる, thể ます là なさいます (không phải なさります). いたす là khiêm nhường.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-006
   skill: grammar
   format: grammar-select
@@ -88,7 +88,7 @@
   explanationVi: Hỏi đối phương có biết không → ご存じですか (tôn kính). 存じております là khiêm nhường (mình biết).
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-007
   skill: grammar
   format: grammar-select
@@ -103,7 +103,7 @@
   explanationVi: お + Vます(bỏ ます) + になる → お帰りになる.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-008
   skill: grammar
   format: grammar-select
@@ -118,7 +118,7 @@
   explanationVi: お〜になる dùng thể ます bỏ ます → お読みになる.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-009
   skill: grammar
   format: grammar-select
@@ -133,7 +133,7 @@
   explanationVi: Danh động từ gốc Hán 出席 → ご出席になる.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-010
   skill: grammar
   format: grammar-select
@@ -148,7 +148,7 @@
   explanationVi: '利用 là từ Hán → ご利用になる (khả năng: ご利用になれます).'
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-011
   skill: grammar
   format: grammar-select
@@ -163,7 +163,7 @@
   explanationVi: 'Tôn kính bằng 〜られる: 来る → 来られる. 参る là khiêm nhường.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-012
   skill: grammar
   format: grammar-select
@@ -178,7 +178,7 @@
   explanationVi: 行く → 行かれる (tôn kính). không có dạng お行きになる (đã có いらっしゃる); 参る/伺う là khiêm nhường.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-013
   skill: grammar
   format: grammar-select
@@ -193,7 +193,7 @@
   explanationVi: Đề nghị khách chờ → お待ちください.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-014
   skill: grammar
   format: grammar-select
@@ -208,7 +208,7 @@
   explanationVi: 注意 là từ Hán → ご注意ください.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-015
   skill: grammar
   format: grammar-select
@@ -223,7 +223,7 @@
   explanationVi: Mời xem → ご覧ください (không có お見ください). 拝見 là khiêm nhường.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-016
   skill: grammar
   format: grammar-select
@@ -238,7 +238,7 @@
   explanationVi: Hỏi danh tính người khác → でいらっしゃいますか. でございます không dùng cho người được tôn kính.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-017
   skill: grammar
   format: grammar-select
@@ -253,7 +253,7 @@
   explanationVi: 〜ている của người trên → 〜ていらっしゃる. 〜ております dùng cho mình/phe mình.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-018
   skill: grammar
   format: grammar-select
@@ -268,7 +268,7 @@
   explanationVi: Chủ ngữ là thầy (先生が) làm cho mình → 〜てくださる. 〜ていただく cần chủ ngữ là mình (先生に).
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-019
   skill: grammar
   format: grammar-select
@@ -283,7 +283,7 @@
   explanationVi: '私は部長に〜ていただく: mình được trưởng phòng đưa đi.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-020
   skill: grammar
   format: grammar-select
@@ -298,7 +298,7 @@
   explanationVi: '〜ていただく: người làm hành động đi với に.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-021
   skill: grammar
   format: grammar-select
@@ -313,7 +313,7 @@
   explanationVi: Mình đi → khiêm nhường 参る. Ba lựa chọn còn lại là tôn kính.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-022
   skill: grammar
   format: grammar-select
@@ -328,7 +328,7 @@
   explanationVi: Giới thiệu tên mình → 〜と申します. 申されます là sai (trộn khiêm nhường với tôn kính).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-023
   skill: grammar
   format: grammar-select
@@ -343,7 +343,7 @@
   explanationVi: Mình xem thư của thầy → 拝見する (khiêm nhường).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-024
   skill: grammar
   format: grammar-select
@@ -358,7 +358,7 @@
   explanationVi: Mình đến thăm nhà người trên → 伺う. 参られる là sai (trộn hai loại kính ngữ).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-025
   skill: grammar
   format: grammar-select
@@ -373,7 +373,7 @@
   explanationVi: Mình nhận từ giám đốc → いただく. くださる cần chủ ngữ là giám đốc (社長が).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-026
   skill: grammar
   format: grammar-select
@@ -388,7 +388,7 @@
   explanationVi: Nói với người ngoài về bố mình → khiêm nhường 〜ております.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-027
   skill: grammar
   format: grammar-select
@@ -403,7 +403,7 @@
   explanationVi: Mình tặng cho thầy → 差し上げる.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-028
   skill: grammar
   format: grammar-select
@@ -418,7 +418,7 @@
   explanationVi: 'Đề nghị làm giúp → お + Vます + する: お持ちしましょうか.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-029
   skill: grammar
   format: grammar-select
@@ -433,7 +433,7 @@
   explanationVi: お + Vます(bỏ ます) + いたす → お送りいたします.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-030
   skill: grammar
   format: grammar-select
@@ -448,7 +448,7 @@
   explanationVi: Mình chờ (vì người trên) → お待ちしております.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-031
   skill: grammar
   format: grammar-select
@@ -463,7 +463,7 @@
   explanationVi: 案内 là từ Hán → ご案内いたします.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-032
   skill: grammar
   format: grammar-select
@@ -478,7 +478,7 @@
   explanationVi: 'Ngoại lệ: 電話 dùng お (お電話します). 連絡・説明・紹介 đi với ご.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-033
   skill: grammar
   format: grammar-select
@@ -493,7 +493,7 @@
   explanationVi: Nói với khách về đồng nghiệp công ty mình → khiêm nhường 〜ております, gọi tên không có さん.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-034
   skill: grammar
   format: grammar-select
@@ -508,7 +508,7 @@
   explanationVi: Mình đi rồi về → 行ってまいります.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-035
   skill: grammar
   format: grammar-select
@@ -523,7 +523,7 @@
   explanationVi: Đồ vật/địa điểm tồn tại → ございます.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-036
   skill: grammar
   format: grammar-select
@@ -538,7 +538,7 @@
   explanationVi: Đồ vật → でございます. でいらっしゃる chỉ dùng cho người.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-037
   skill: grammar
   format: grammar-select
@@ -553,7 +553,7 @@
   explanationVi: 住所 là từ Hán → ご住所.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-038
   skill: grammar
   format: grammar-select
@@ -568,7 +568,7 @@
   explanationVi: Không thêm お vào từ ngoại lai (× おコーヒー). お茶・お名前・お金 đều tự nhiên.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-039
   skill: grammar
   format: grammar-select
@@ -583,7 +583,7 @@
   explanationVi: Khách ăn tại chỗ → 召し上がる. いただく là khiêm nhường, dùng cho khách là sai.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-040
   skill: grammar
   format: grammar-select
@@ -598,7 +598,7 @@
   explanationVi: Khách hỏi → tôn kính お尋ねください. 伺う là khiêm nhường, dùng cho hành động của khách là sai.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-041
   skill: grammar
   format: grammar-select
@@ -613,7 +613,7 @@
   explanationVi: Nói với khách về sếp công ty mình → dùng khiêm nhường 参ります, không dùng tôn kính.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-042
   skill: grammar
   format: grammar-select
@@ -628,7 +628,7 @@
   explanationVi: Nhờ vả lịch sự → 〜ていただけませんか (thể khả năng いただける).
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-043
   skill: grammar
   format: grammar-select
@@ -643,7 +643,7 @@
   explanationVi: 'Mức lịch sự cao: 〜ていただけないでしょうか.'
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-044
   skill: grammar
   format: grammar-select
@@ -658,7 +658,7 @@
   explanationVi: 'Câu đúng: thầy nói → おっしゃった. Các câu còn lại dùng tôn kính cho mình hoặc khiêm nhường cho khách.'
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-045
   skill: grammar
   format: grammar-select
@@ -673,7 +673,7 @@
   explanationVi: 拝見する = khiêm nhường của 見る.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-046
   skill: grammar
   format: grammar-order
@@ -688,7 +688,7 @@
   explanationVi: 'Thứ tự đúng: 先ほど お 帰りに なりました → ô ★ là 帰りに.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-047
   skill: grammar
   format: grammar-order
@@ -703,7 +703,7 @@
   explanationVi: 'Thứ tự đúng: 用紙に お名前を お 書き(ください) → ô ★ là お名前を.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-048
   skill: grammar
   format: grammar-order
@@ -718,7 +718,7 @@
   explanationVi: 'Thứ tự đúng: その 荷物を お持ち しましょう(か) → ô ★ là お持ち.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-049
   skill: grammar
   format: grammar-order
@@ -733,7 +733,7 @@
   explanationVi: 'Thứ tự đúng: 午後 三時に そちらへ 参ります → ô ★ là 三時に.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-050
   skill: grammar
   format: grammar-order
@@ -748,7 +748,7 @@
   explanationVi: 'Thứ tự đúng: 日本語の 作文を 直して いただきました → ô ★ là 直して.'
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-051
   skill: grammar
   format: grammar-order
@@ -763,7 +763,7 @@
   explanationVi: 'Thứ tự đúng: もう少し ゆっくり 話して いただけません(か) → ô ★ là 話して.'
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-052
   skill: grammar
   format: grammar-order
@@ -778,7 +778,7 @@
   explanationVi: 'Thứ tự đúng: お手洗いは 二階の 奥に ございます → ô ★ là 二階の.'
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n4-053
   skill: grammar
   format: grammar-order
@@ -793,7 +793,7 @@
   explanationVi: 'Thứ tự đúng: 駐車場を ご 利用に なる(方は) → ô ★ là 利用に.'
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n3-229
   skill: grammar
   format: grammar-select
@@ -808,7 +808,7 @@
   explanationVi: Xin phép làm → 使役て形 + いただく. 帰る (nhóm 1) → 帰らせて; × 帰らさせて (thừa さ).
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n3-230
   skill: grammar
   format: grammar-select
@@ -823,7 +823,7 @@
   explanationVi: Xin phép bắt đầu → 始めさせていただきます.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n3-231
   skill: grammar
   format: grammar-select
@@ -838,7 +838,7 @@
   explanationVi: Cửa hàng cảm ơn khách đã đến → ご来店いただき (chủ ngữ là phía cửa hàng). (ご来店くださり cũng đúng nhưng không có trong lựa chọn.)
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n3-232
   skill: grammar
   format: grammar-select
@@ -853,7 +853,7 @@
   explanationVi: Nhờ đối phương kiểm tra → ご確認いただけますでしょうか.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n2-145
   skill: grammar
   format: grammar-select
@@ -868,7 +868,7 @@
   explanationVi: Kính mong quý vị thông cảm → ご理解願います (lời yêu cầu trong thông báo).
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n2-146
   skill: grammar
   format: grammar-select
@@ -883,7 +883,7 @@
   explanationVi: Xin lỗi trang trọng → お詫び申し上げます.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n2-147
   skill: grammar
   format: grammar-select
@@ -898,7 +898,7 @@
   explanationVi: おっしゃる đã là tôn kính → không thêm られる (kính ngữ kép). 申す là khiêm nhường nên không dùng cho giám đốc.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-g-n2-148
   skill: grammar
   format: grammar-select
@@ -913,4 +913,4 @@
   explanationVi: 拝見する đã là khiêm nhường; 拝見させていただく là kính ngữ kép, đề thi coi là chưa tự nhiên.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true

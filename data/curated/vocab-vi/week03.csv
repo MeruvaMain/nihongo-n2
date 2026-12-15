@@ -1,61 +1,61 @@
 id,word,reading,pos,meaningVi,meaningEn,hanViet,exampleJa,exampleVi,topics,week,reviewed
-v-n3-0131,国際,こくさい,n,"quốc tế","international",QUỐC TẾ,国際会議[こくさいかいぎ]が東京[とうきょう]で開[ひら]かれた。,"Một hội nghị quốc tế đã được tổ chức ở Tokyo.",xã hội,3,false
-v-n3-0132,実際,じっさい,n;adv,"thực tế; trên thực tế","actually; reality",THỰC TẾ,実際[じっさい]に行[い]ってみると、写真[しゃしん]より狭[せま]かった。,"Đến tận nơi thì thấy hẹp hơn trong ảnh.",chung,3,false
-v-n3-0133,交通,こうつう,n,"giao thông","traffic; transportation",GIAO THÔNG,この町[まち]は交通[こうつう]が便利[べんり]だ。,"Thị trấn này giao thông thuận tiện.",đời sống,3,false
-v-n3-0134,交換,こうかん,n;vs,"trao đổi; đổi","exchange",GIAO HOÁN,サイズが合[あ]わないので、交換[こうかん]してもらった。,"Không vừa cỡ nên tôi được đổi hàng.",đời sống,3,false
-v-n3-0135,交流,こうりゅう,n;vs,"giao lưu","exchange; interaction",GIAO LƯU,地域[ちいき]の人[ひと]との交流[こうりゅう]を大切[たいせつ]にしている。,"Tôi coi trọng việc giao lưu với người trong vùng.",xã hội,3,false
-v-n3-0136,流れる,ながれる,v1,"chảy; trôi","to flow",LƯU,町[まち]の真[ま]ん中[なか]を川[かわ]が流[なが]れている。,"Một con sông chảy qua giữa thị trấn.",tự nhiên,3,false
-v-n3-0137,流行,りゅうこう,n;vs,"thịnh hành; mốt","fashion; trend",LƯU HÀNH,今年[ことし]はこの色[いろ]が流行[りゅうこう]している。,"Năm nay màu này đang thịnh hành.",xã hội,3,false
-v-n3-0138,留学,りゅうがく,n;vs,"du học","studying abroad",LƯU HỌC,姉[あね]はアメリカに留学[りゅうがく]している。,"Chị tôi đang du học ở Mỹ.",học tập,3,false
-v-n3-0139,留守,るす,n,"vắng nhà","absence from home",LƯU THỦ,昨日[きのう]訪[たず]ねたが、彼[かれ]は留守[るす]だった。,"Hôm qua tôi đến thăm nhưng anh ấy vắng nhà.",đời sống,3,false
-v-n3-0140,空港,くうこう,n,"sân bay","airport",KHÔNG CẢNG,空港[くうこう]まで電車[でんしゃ]で一時間[いちじかん]かかる。,"Đi tàu đến sân bay mất một tiếng.",du lịch,3,false
-v-n3-0141,危険,きけん,n;adj-na,"nguy hiểm","danger",NGUY HIỂM,ここで泳[およ]ぐのは危険[きけん]です。,"Bơi ở đây rất nguy hiểm.",chung,3,false
-v-n3-0142,保険,ほけん,n,"bảo hiểm","insurance",BẢO HIỂM,旅行[りょこう]の前[まえ]に保険[ほけん]に入[はい]った。,"Trước chuyến đi tôi đã mua bảo hiểm.",du lịch,3,false
-v-n3-0143,危ない,あぶない,adj-i,"nguy hiểm","dangerous",NGUY,夜[よる]の一人歩[ひとりある]きは危[あぶ]ない。,"Đi bộ một mình ban đêm thì nguy hiểm.",chung,3,false
-v-n3-0144,冒険,ぼうけん,n;vs,"phiêu lưu; mạo hiểm","adventure",MẠO HIỂM,子[こ]どものころ、冒険[ぼうけん]の本[ほん]が好[す]きだった。,"Hồi nhỏ tôi thích sách phiêu lưu.",giải trí,3,false
-v-n3-0145,退院,たいいん,n;vs,"xuất viện","leaving hospital",THOÁI VIỆN,祖父[そふ]は来週[らいしゅう]退院[たいいん]できるそうだ。,"Nghe nói tuần sau ông tôi được xuất viện.",sức khỏe,3,false
-v-n3-0146,引退,いんたい,n;vs,"giải nghệ; nghỉ hưu","retirement",DẪN THOÁI,あの選手[せんしゅ]は今年[ことし]で引退[いんたい]する。,"Vận động viên đó sẽ giải nghệ trong năm nay.",xã hội,3,false
-v-n3-0147,遅れる,おくれる,v1,"muộn; trễ","to be late",TRÌ,事故[じこ]で電車[でんしゃ]が三十分[さんじゅっぷん]遅[おく]れた。,"Vì tai nạn mà tàu trễ 30 phút.",đời sống,3,false
-v-n3-0148,遅刻,ちこく,n;vs,"đến muộn","lateness",TRÌ KHẮC,寝坊[ねぼう]して、会社[かいしゃ]に遅刻[ちこく]した。,"Ngủ quên nên tôi đến công ty muộn.",công việc,3,false
-v-n3-0149,違う,ちがう,v5u,"khác; sai","to differ; to be wrong",VI,写真[しゃしん]と実物[じつぶつ]がずいぶん違[ちが]う。,"Ảnh và đồ thật khác nhau nhiều.",chung,3,false
-v-n3-0150,間違える,まちがえる,v1,"nhầm; làm sai","to make a mistake",GIAN VI,名前[なまえ]の漢字[かんじ]を間違[まちが]えた。,"Tôi viết nhầm chữ Hán trong tên.",chung,3,false
-v-n3-0151,違反,いはん,n;vs,"vi phạm","violation",VI PHẢN,交通違反[こうつういはん]で罰金[ばっきん]を払[はら]った。,"Tôi bị phạt tiền vì vi phạm giao thông.",xã hội,3,false
-v-n3-0152,判断,はんだん,n;vs,"phán đoán; đánh giá","judgment",PHÁN ĐOÁN,正[ただ]しい判断[はんだん]をするのは難[むずか]しい。,"Đưa ra phán đoán đúng thật khó.",chung,3,false
-v-n3-0153,断る,ことわる,v5r,"từ chối","to refuse",ĐOẠN,忙[いそが]しかったので、誘[さそ]いを断[ことわ]った。,"Vì bận nên tôi đã từ chối lời mời.",con người,3,false
-v-n3-0154,油断,ゆだん,n;vs,"lơ là; chủ quan","carelessness",DU ĐOẠN,簡単[かんたん]な問題[もんだい]でも油断[ゆだん]してはいけない。,"Dù là câu dễ cũng không được chủ quan.",chung,3,false
-v-n3-0155,絶対,ぜったい,adv;adj-na,"tuyệt đối; nhất định","absolutely",TUYỆT ĐỐI,約束[やくそく]は絶対[ぜったい]に守[まも]る。,"Tôi nhất định giữ lời hứa.",chung,3,false
-v-n3-0156,絶える,たえる,v1,"dứt; ngớt","to cease; to die out",TUYỆT,店[みせ]の前[まえ]は客[きゃく]が絶[た]えない。,"Trước cửa tiệm khách không lúc nào ngớt.",chung,3,false
-v-n3-0157,反対,はんたい,n;vs;adj-na,"phản đối; ngược lại","opposition; opposite",PHẢN ĐỐI,両親[りょうしん]は私[わたし]の留学[りゅうがく]に反対[はんたい]した。,"Bố mẹ phản đối việc tôi đi du học.",con người,3,false
-v-n3-0158,対象,たいしょう,n,"đối tượng","target; object",ĐỐI TƯỢNG,この調査[ちょうさ]は二十代[にじゅうだい]を対象[たいしょう]にしている。,"Cuộc khảo sát này nhắm đến người ở độ tuổi 20.",xã hội,3,false
-v-n3-0159,反省,はんせい,n;vs,"tự kiểm điểm; rút kinh nghiệm","reflection",PHẢN TỈNH,失敗[しっぱい]を反省[はんせい]して、次[つぎ]に生[い]かす。,"Kiểm điểm thất bại để rút kinh nghiệm cho lần sau.",chung,3,false
-v-n3-0160,賛成,さんせい,n;vs,"tán thành","agreement; approval",TÁN THÀNH,私[わたし]はその意見[いけん]に賛成[さんせい]です。,"Tôi tán thành ý kiến đó.",chung,3,false
-v-n3-0161,成功,せいこう,n;vs,"thành công","success",THÀNH CÔNG,何度[なんど]も失敗[しっぱい]して、やっと成功[せいこう]した。,"Thất bại nhiều lần, cuối cùng đã thành công.",chung,3,false
-v-n3-0162,成長,せいちょう,n;vs,"trưởng thành; tăng trưởng","growth",THÀNH TRƯỞNG,子[こ]どもの成長[せいちょう]は早[はや]い。,"Trẻ con lớn nhanh.",con người,3,false
-v-n3-0163,完成,かんせい,n;vs,"hoàn thành","completion",HOÀN THÀNH,新[あたら]しい駅[えき]が来年[らいねん]完成[かんせい]する。,"Nhà ga mới sẽ hoàn thành vào năm sau.",xã hội,3,false
-v-n3-0164,失敗,しっぱい,n;vs,"thất bại","failure",THẤT BẠI,失敗[しっぱい]を恐[おそ]れないでください。,"Đừng sợ thất bại.",chung,3,false
-v-n3-0165,失う,うしなう,v5u,"đánh mất","to lose",THẤT,事故[じこ]のあと、自信[じしん]を失[うしな]った。,"Sau vụ tai nạn, tôi mất tự tin.",chung,3,false
-v-n3-0166,失礼,しつれい,n;adj-na;vs,"thất lễ; xin lỗi","rudeness; excuse me",THẤT LỄ,遅[おく]れて失礼[しつれい]しました。,"Xin lỗi vì tôi đến muộn.",con người,3,false
-v-n3-0167,失業,しつぎょう,n;vs,"thất nghiệp","unemployment",THẤT NGHIỆP,会社[かいしゃ]が倒産[とうさん]して失業[しつぎょう]した。,"Công ty phá sản nên tôi thất nghiệp.",công việc,3,false
-v-n3-0168,敗れる,やぶれる,v1,"thua; bại","to be defeated",BẠI,決勝[けっしょう]で強[つよ]いチームに敗[やぶ]れた。,"Đã thua một đội mạnh ở trận chung kết.",giải trí,3,false
-v-n3-0169,意見,いけん,n,"ý kiến","opinion",Ý KIẾN,会議[かいぎ]で自分[じぶん]の意見[いけん]を言[い]った。,"Tôi đã nói ý kiến của mình trong cuộc họp.",công việc,3,false
-v-n3-0170,意味,いみ,n,"ý nghĩa; nghĩa","meaning",Ý VỊ,この言葉[ことば]の意味[いみ]がわからない。,"Tôi không hiểu nghĩa của từ này.",học tập,3,false
-v-n3-0171,意識,いしき,n;vs,"ý thức; để ý","consciousness; awareness",Ý THỨC,健康[けんこう]を意識[いしき]して食事[しょくじ]を選[えら]ぶ。,"Tôi chọn món ăn có để ý đến sức khỏe.",chung,3,false
-v-n3-0172,印象,いんしょう,n,"ấn tượng","impression",ẤN TƯỢNG,日本[にほん]の第一印象[だいいちいんしょう]はどうでしたか。,"Ấn tượng đầu tiên của bạn về Nhật thế nào?",chung,3,false
-v-n3-0173,感想,かんそう,n,"cảm tưởng; cảm nhận","impressions; thoughts",CẢM TƯỞNG,映画[えいが]の感想[かんそう]を聞[き]かせてください。,"Hãy cho tôi nghe cảm nhận về bộ phim.",giải trí,3,false
-v-n3-0174,想像,そうぞう,n;vs,"tưởng tượng","imagination",TƯỞNG TƯỢNG,十年後[じゅうねんご]の自分[じぶん]を想像[そうぞう]してみる。,"Thử tưởng tượng bản thân 10 năm sau.",chung,3,false
-v-n3-0175,期待,きたい,n;vs,"kỳ vọng; mong đợi","expectation",KỲ ĐÃI,新[あたら]しい監督[かんとく]に期待[きたい]している。,"Tôi kỳ vọng vào huấn luyện viên mới.",chung,3,false
-v-n3-0176,心配,しんぱい,n;vs;adj-na,"lo lắng","worry",TÂM PHỐI,試験[しけん]の結果[けっか]が心配[しんぱい]だ。,"Tôi lo về kết quả thi.",con người,3,false
-v-n3-0177,安心,あんしん,n;vs;adj-na,"yên tâm","relief",AN TÂM,無事[ぶじ]に着[つ]いたと聞[き]いて安心[あんしん]した。,"Nghe tin đã đến nơi an toàn, tôi yên tâm.",con người,3,false
-v-n3-0178,不安,ふあん,n;adj-na,"bất an; lo lắng","anxiety",BẤT AN,一人暮[ひとりぐ]らしに不安[ふあん]を感[かん]じる。,"Tôi cảm thấy bất an khi sống một mình.",con người,3,false
-v-n3-0179,緊張,きんちょう,n;vs,"căng thẳng; hồi hộp","nervousness; tension",KHẨN TRƯƠNG,面接[めんせつ]でとても緊張[きんちょう]した。,"Tôi rất hồi hộp khi phỏng vấn.",con người,3,false
-v-n3-0180,自信,じしん,n,"sự tự tin","confidence",TỰ TÍN,聞[き]き取[と]りには自信[じしん]がない。,"Tôi không tự tin về phần nghe.",học tập,3,false
-v-n3-0181,経由,けいゆ,n;vs,"quá cảnh; đi qua","via; by way of",KINH DO,ソウル経由[けいゆ]で東京[とうきょう]に行[い]く。,"Đi Tokyo qua Seoul.",du lịch,3,false
-v-n3-0182,出発,しゅっぱつ,n;vs,"xuất phát","departure",XUẤT PHÁT,明日[あした]の朝[あさ]六時[ろくじ]に出発[しゅっぱつ]します。,"Sáng mai chúng ta xuất phát lúc 6 giờ.",du lịch,3,false
-v-n3-0183,到着,とうちゃく,n;vs,"đến nơi","arrival",ĐÁO TRƯỚC,飛行機[ひこうき]は予定[よてい]どおりに到着[とうちゃく]した。,"Máy bay đã đến đúng giờ.",du lịch,3,false
-v-n3-0184,観光,かんこう,n;vs,"tham quan; du lịch","sightseeing",QUAN QUANG,京都[きょうと]は観光地[かんこうち]として人気[にんき]がある。,"Kyoto được ưa chuộng như một điểm du lịch.",du lịch,3,false
-v-n3-0185,案内,あんない,n;vs,"hướng dẫn; dẫn đường","guidance",ÁN NỘI,駅[えき]まで案内[あんない]しましょうか。,"Để tôi dẫn bạn đến ga nhé?",du lịch,3,false
-v-n3-0186,地図,ちず,n,"bản đồ","map",ĐỊA ĐỒ,地図[ちず]を見[み]ながら歩[ある]いた。,"Tôi vừa đi vừa xem bản đồ.",du lịch,3,false
-v-n3-0187,荷物,にもつ,n,"hành lý; đồ đạc","luggage",HÀ VẬT,荷物[にもつ]が多[おお]いので、タクシーで行[い]く。,"Hành lý nhiều nên tôi đi taxi.",du lịch,3,false
-v-n3-0188,宿泊,しゅくはく,n;vs,"lưu trú; nghỉ trọ","lodging",TÚC BẠC,ホテルの宿泊料金[しゅくはくりょうきん]を払[はら]った。,"Tôi đã trả tiền phòng khách sạn.",du lịch,3,false
-v-n3-0189,両替,りょうがえ,n;vs,"đổi tiền","money exchange",LƯỠNG THẾ,空港[くうこう]で円[えん]に両替[りょうがえ]した。,"Tôi đổi sang yên ở sân bay.",du lịch,3,false
-v-n3-0190,滞在,たいざい,n;vs,"lưu lại; ở lại","stay",TRỆ TẠI,日本[にほん]には二週間[にしゅうかん]滞在[たいざい]する予定[よてい]だ。,"Tôi dự định ở lại Nhật hai tuần.",du lịch,3,false
+v-n3-0131,国際,こくさい,n,"quốc tế","international",QUỐC TẾ,国際会議[こくさいかいぎ]が東京[とうきょう]で開[ひら]かれた。,"Một hội nghị quốc tế đã được tổ chức ở Tokyo.",xã hội,3,true
+v-n3-0132,実際,じっさい,n;adv,"thực tế; trên thực tế","actually; reality",THỰC TẾ,実際[じっさい]に行[い]ってみると、写真[しゃしん]より狭[せま]かった。,"Đến tận nơi thì thấy hẹp hơn trong ảnh.",chung,3,true
+v-n3-0133,交通,こうつう,n,"giao thông","traffic; transportation",GIAO THÔNG,この町[まち]は交通[こうつう]が便利[べんり]だ。,"Thị trấn này giao thông thuận tiện.",đời sống,3,true
+v-n3-0134,交換,こうかん,n;vs,"trao đổi; đổi","exchange",GIAO HOÁN,サイズが合[あ]わないので、交換[こうかん]してもらった。,"Không vừa cỡ nên tôi được đổi hàng.",đời sống,3,true
+v-n3-0135,交流,こうりゅう,n;vs,"giao lưu","exchange; interaction",GIAO LƯU,地域[ちいき]の人[ひと]との交流[こうりゅう]を大切[たいせつ]にしている。,"Tôi coi trọng việc giao lưu với người trong vùng.",xã hội,3,true
+v-n3-0136,流れる,ながれる,v1,"chảy; trôi","to flow",LƯU,町[まち]の真[ま]ん中[なか]を川[かわ]が流[なが]れている。,"Một con sông chảy qua giữa thị trấn.",tự nhiên,3,true
+v-n3-0137,流行,りゅうこう,n;vs,"thịnh hành; mốt","fashion; trend",LƯU HÀNH,今年[ことし]はこの色[いろ]が流行[りゅうこう]している。,"Năm nay màu này đang thịnh hành.",xã hội,3,true
+v-n3-0138,留学,りゅうがく,n;vs,"du học","studying abroad",LƯU HỌC,姉[あね]はアメリカに留学[りゅうがく]している。,"Chị tôi đang du học ở Mỹ.",học tập,3,true
+v-n3-0139,留守,るす,n,"vắng nhà","absence from home",LƯU THỦ,昨日[きのう]訪[たず]ねたが、彼[かれ]は留守[るす]だった。,"Hôm qua tôi đến thăm nhưng anh ấy vắng nhà.",đời sống,3,true
+v-n3-0140,空港,くうこう,n,"sân bay","airport",KHÔNG CẢNG,空港[くうこう]まで電車[でんしゃ]で一時間[いちじかん]かかる。,"Đi tàu đến sân bay mất một tiếng.",du lịch,3,true
+v-n3-0141,危険,きけん,n;adj-na,"nguy hiểm","danger",NGUY HIỂM,ここで泳[およ]ぐのは危険[きけん]です。,"Bơi ở đây rất nguy hiểm.",chung,3,true
+v-n3-0142,保険,ほけん,n,"bảo hiểm","insurance",BẢO HIỂM,旅行[りょこう]の前[まえ]に保険[ほけん]に入[はい]った。,"Trước chuyến đi tôi đã mua bảo hiểm.",du lịch,3,true
+v-n3-0143,危ない,あぶない,adj-i,"nguy hiểm","dangerous",NGUY,夜[よる]の一人歩[ひとりある]きは危[あぶ]ない。,"Đi bộ một mình ban đêm thì nguy hiểm.",chung,3,true
+v-n3-0144,冒険,ぼうけん,n;vs,"phiêu lưu; mạo hiểm","adventure",MẠO HIỂM,子[こ]どものころ、冒険[ぼうけん]の本[ほん]が好[す]きだった。,"Hồi nhỏ tôi thích sách phiêu lưu.",giải trí,3,true
+v-n3-0145,退院,たいいん,n;vs,"xuất viện","leaving hospital",THOÁI VIỆN,祖父[そふ]は来週[らいしゅう]退院[たいいん]できるそうだ。,"Nghe nói tuần sau ông tôi được xuất viện.",sức khỏe,3,true
+v-n3-0146,引退,いんたい,n;vs,"giải nghệ; nghỉ hưu","retirement",DẪN THOÁI,あの選手[せんしゅ]は今年[ことし]で引退[いんたい]する。,"Vận động viên đó sẽ giải nghệ trong năm nay.",xã hội,3,true
+v-n3-0147,遅れる,おくれる,v1,"muộn; trễ","to be late",TRÌ,事故[じこ]で電車[でんしゃ]が三十分[さんじゅっぷん]遅[おく]れた。,"Vì tai nạn mà tàu trễ 30 phút.",đời sống,3,true
+v-n3-0148,遅刻,ちこく,n;vs,"đến muộn","lateness",TRÌ KHẮC,寝坊[ねぼう]して、会社[かいしゃ]に遅刻[ちこく]した。,"Ngủ quên nên tôi đến công ty muộn.",công việc,3,true
+v-n3-0149,違う,ちがう,v5u,"khác; sai","to differ; to be wrong",VI,写真[しゃしん]と実物[じつぶつ]がずいぶん違[ちが]う。,"Ảnh và đồ thật khác nhau nhiều.",chung,3,true
+v-n3-0150,間違える,まちがえる,v1,"nhầm; làm sai","to make a mistake",GIAN VI,名前[なまえ]の漢字[かんじ]を間違[まちが]えた。,"Tôi viết nhầm chữ Hán trong tên.",chung,3,true
+v-n3-0151,違反,いはん,n;vs,"vi phạm","violation",VI PHẢN,交通違反[こうつういはん]で罰金[ばっきん]を払[はら]った。,"Tôi bị phạt tiền vì vi phạm giao thông.",xã hội,3,true
+v-n3-0152,判断,はんだん,n;vs,"phán đoán; đánh giá","judgment",PHÁN ĐOÁN,正[ただ]しい判断[はんだん]をするのは難[むずか]しい。,"Đưa ra phán đoán đúng thật khó.",chung,3,true
+v-n3-0153,断る,ことわる,v5r,"từ chối","to refuse",ĐOẠN,忙[いそが]しかったので、誘[さそ]いを断[ことわ]った。,"Vì bận nên tôi đã từ chối lời mời.",con người,3,true
+v-n3-0154,油断,ゆだん,n;vs,"lơ là; chủ quan","carelessness",DU ĐOẠN,簡単[かんたん]な問題[もんだい]でも油断[ゆだん]してはいけない。,"Dù là câu dễ cũng không được chủ quan.",chung,3,true
+v-n3-0155,絶対,ぜったい,adv;adj-na,"tuyệt đối; nhất định","absolutely",TUYỆT ĐỐI,約束[やくそく]は絶対[ぜったい]に守[まも]る。,"Tôi nhất định giữ lời hứa.",chung,3,true
+v-n3-0156,絶える,たえる,v1,"dứt; ngớt","to cease; to die out",TUYỆT,店[みせ]の前[まえ]は客[きゃく]が絶[た]えない。,"Trước cửa tiệm khách không lúc nào ngớt.",chung,3,true
+v-n3-0157,反対,はんたい,n;vs;adj-na,"phản đối; ngược lại","opposition; opposite",PHẢN ĐỐI,両親[りょうしん]は私[わたし]の留学[りゅうがく]に反対[はんたい]した。,"Bố mẹ phản đối việc tôi đi du học.",con người,3,true
+v-n3-0158,対象,たいしょう,n,"đối tượng","target; object",ĐỐI TƯỢNG,この調査[ちょうさ]は二十代[にじゅうだい]を対象[たいしょう]にしている。,"Cuộc khảo sát này nhắm đến người ở độ tuổi 20.",xã hội,3,true
+v-n3-0159,反省,はんせい,n;vs,"tự kiểm điểm; rút kinh nghiệm","reflection",PHẢN TỈNH,失敗[しっぱい]を反省[はんせい]して、次[つぎ]に生[い]かす。,"Kiểm điểm thất bại để rút kinh nghiệm cho lần sau.",chung,3,true
+v-n3-0160,賛成,さんせい,n;vs,"tán thành","agreement; approval",TÁN THÀNH,私[わたし]はその意見[いけん]に賛成[さんせい]です。,"Tôi tán thành ý kiến đó.",chung,3,true
+v-n3-0161,成功,せいこう,n;vs,"thành công","success",THÀNH CÔNG,何度[なんど]も失敗[しっぱい]して、やっと成功[せいこう]した。,"Thất bại nhiều lần, cuối cùng đã thành công.",chung,3,true
+v-n3-0162,成長,せいちょう,n;vs,"trưởng thành; tăng trưởng","growth",THÀNH TRƯỞNG,子[こ]どもの成長[せいちょう]は早[はや]い。,"Trẻ con lớn nhanh.",con người,3,true
+v-n3-0163,完成,かんせい,n;vs,"hoàn thành","completion",HOÀN THÀNH,新[あたら]しい駅[えき]が来年[らいねん]完成[かんせい]する。,"Nhà ga mới sẽ hoàn thành vào năm sau.",xã hội,3,true
+v-n3-0164,失敗,しっぱい,n;vs,"thất bại","failure",THẤT BẠI,失敗[しっぱい]を恐[おそ]れないでください。,"Đừng sợ thất bại.",chung,3,true
+v-n3-0165,失う,うしなう,v5u,"đánh mất","to lose",THẤT,事故[じこ]のあと、自信[じしん]を失[うしな]った。,"Sau vụ tai nạn, tôi mất tự tin.",chung,3,true
+v-n3-0166,失礼,しつれい,n;adj-na;vs,"thất lễ; xin lỗi","rudeness; excuse me",THẤT LỄ,遅[おく]れて失礼[しつれい]しました。,"Xin lỗi vì tôi đến muộn.",con người,3,true
+v-n3-0167,失業,しつぎょう,n;vs,"thất nghiệp","unemployment",THẤT NGHIỆP,会社[かいしゃ]が倒産[とうさん]して失業[しつぎょう]した。,"Công ty phá sản nên tôi thất nghiệp.",công việc,3,true
+v-n3-0168,敗れる,やぶれる,v1,"thua; bại","to be defeated",BẠI,決勝[けっしょう]で強[つよ]いチームに敗[やぶ]れた。,"Đã thua một đội mạnh ở trận chung kết.",giải trí,3,true
+v-n3-0169,意見,いけん,n,"ý kiến","opinion",Ý KIẾN,会議[かいぎ]で自分[じぶん]の意見[いけん]を言[い]った。,"Tôi đã nói ý kiến của mình trong cuộc họp.",công việc,3,true
+v-n3-0170,意味,いみ,n,"ý nghĩa; nghĩa","meaning",Ý VỊ,この言葉[ことば]の意味[いみ]がわからない。,"Tôi không hiểu nghĩa của từ này.",học tập,3,true
+v-n3-0171,意識,いしき,n;vs,"ý thức; để ý","consciousness; awareness",Ý THỨC,健康[けんこう]を意識[いしき]して食事[しょくじ]を選[えら]ぶ。,"Tôi chọn món ăn có để ý đến sức khỏe.",chung,3,true
+v-n3-0172,印象,いんしょう,n,"ấn tượng","impression",ẤN TƯỢNG,日本[にほん]の第一印象[だいいちいんしょう]はどうでしたか。,"Ấn tượng đầu tiên của bạn về Nhật thế nào?",chung,3,true
+v-n3-0173,感想,かんそう,n,"cảm tưởng; cảm nhận","impressions; thoughts",CẢM TƯỞNG,映画[えいが]の感想[かんそう]を聞[き]かせてください。,"Hãy cho tôi nghe cảm nhận về bộ phim.",giải trí,3,true
+v-n3-0174,想像,そうぞう,n;vs,"tưởng tượng","imagination",TƯỞNG TƯỢNG,十年後[じゅうねんご]の自分[じぶん]を想像[そうぞう]してみる。,"Thử tưởng tượng bản thân 10 năm sau.",chung,3,true
+v-n3-0175,期待,きたい,n;vs,"kỳ vọng; mong đợi","expectation",KỲ ĐÃI,新[あたら]しい監督[かんとく]に期待[きたい]している。,"Tôi kỳ vọng vào huấn luyện viên mới.",chung,3,true
+v-n3-0176,心配,しんぱい,n;vs;adj-na,"lo lắng","worry",TÂM PHỐI,試験[しけん]の結果[けっか]が心配[しんぱい]だ。,"Tôi lo về kết quả thi.",con người,3,true
+v-n3-0177,安心,あんしん,n;vs;adj-na,"yên tâm","relief",AN TÂM,無事[ぶじ]に着[つ]いたと聞[き]いて安心[あんしん]した。,"Nghe tin đã đến nơi an toàn, tôi yên tâm.",con người,3,true
+v-n3-0178,不安,ふあん,n;adj-na,"bất an; lo lắng","anxiety",BẤT AN,一人暮[ひとりぐ]らしに不安[ふあん]を感[かん]じる。,"Tôi cảm thấy bất an khi sống một mình.",con người,3,true
+v-n3-0179,緊張,きんちょう,n;vs,"căng thẳng; hồi hộp","nervousness; tension",KHẨN TRƯƠNG,面接[めんせつ]でとても緊張[きんちょう]した。,"Tôi rất hồi hộp khi phỏng vấn.",con người,3,true
+v-n3-0180,自信,じしん,n,"sự tự tin","confidence",TỰ TÍN,聞[き]き取[と]りには自信[じしん]がない。,"Tôi không tự tin về phần nghe.",học tập,3,true
+v-n3-0181,経由,けいゆ,n;vs,"quá cảnh; đi qua","via; by way of",KINH DO,ソウル経由[けいゆ]で東京[とうきょう]に行[い]く。,"Đi Tokyo qua Seoul.",du lịch,3,true
+v-n3-0182,出発,しゅっぱつ,n;vs,"xuất phát","departure",XUẤT PHÁT,明日[あした]の朝[あさ]六時[ろくじ]に出発[しゅっぱつ]します。,"Sáng mai chúng ta xuất phát lúc 6 giờ.",du lịch,3,true
+v-n3-0183,到着,とうちゃく,n;vs,"đến nơi","arrival",ĐÁO TRƯỚC,飛行機[ひこうき]は予定[よてい]どおりに到着[とうちゃく]した。,"Máy bay đã đến đúng giờ.",du lịch,3,true
+v-n3-0184,観光,かんこう,n;vs,"tham quan; du lịch","sightseeing",QUAN QUANG,京都[きょうと]は観光地[かんこうち]として人気[にんき]がある。,"Kyoto được ưa chuộng như một điểm du lịch.",du lịch,3,true
+v-n3-0185,案内,あんない,n;vs,"hướng dẫn; dẫn đường","guidance",ÁN NỘI,駅[えき]まで案内[あんない]しましょうか。,"Để tôi dẫn bạn đến ga nhé?",du lịch,3,true
+v-n3-0186,地図,ちず,n,"bản đồ","map",ĐỊA ĐỒ,地図[ちず]を見[み]ながら歩[ある]いた。,"Tôi vừa đi vừa xem bản đồ.",du lịch,3,true
+v-n3-0187,荷物,にもつ,n,"hành lý; đồ đạc","luggage",HÀ VẬT,荷物[にもつ]が多[おお]いので、タクシーで行[い]く。,"Hành lý nhiều nên tôi đi taxi.",du lịch,3,true
+v-n3-0188,宿泊,しゅくはく,n;vs,"lưu trú; nghỉ trọ","lodging",TÚC BẠC,ホテルの宿泊料金[しゅくはくりょうきん]を払[はら]った。,"Tôi đã trả tiền phòng khách sạn.",du lịch,3,true
+v-n3-0189,両替,りょうがえ,n;vs,"đổi tiền","money exchange",LƯỠNG THẾ,空港[くうこう]で円[えん]に両替[りょうがえ]した。,"Tôi đổi sang yên ở sân bay.",du lịch,3,true
+v-n3-0190,滞在,たいざい,n;vs,"lưu lại; ở lại","stay",TRỆ TẠI,日本[にほん]には二週間[にしゅうかん]滞在[たいざい]する予定[よてい]だ。,"Tôi dự định ở lại Nhật hai tuần.",du lịch,3,true

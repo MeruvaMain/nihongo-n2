@@ -30,7 +30,7 @@
   "week": 1,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0002",
@@ -61,7 +61,7 @@
   "week": 1,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0003",
@@ -97,7 +97,7 @@
   "week": 1,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1346370"
  },
  {
@@ -133,7 +133,7 @@
   "week": 1,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "2217040"
  },
  {
@@ -165,7 +165,7 @@
   "week": 1,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0006",
@@ -199,7 +199,7 @@
   "week": 2,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1184280"
  },
  {
@@ -234,7 +234,7 @@
   "week": 1,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1593570"
  },
  {
@@ -270,7 +270,7 @@
   "week": 2,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0009",
@@ -304,7 +304,7 @@
   "week": 2,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0010",
@@ -339,7 +339,7 @@
   "week": 2,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0011",
@@ -373,7 +373,7 @@
   "week": 2,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0012",
@@ -408,7 +408,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1302070"
  },
  {
@@ -444,7 +444,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1363090"
  },
  {
@@ -481,7 +481,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1362950"
  },
  {
@@ -516,7 +516,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1421900"
  },
  {
@@ -553,7 +553,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1587290"
  },
  {
@@ -591,7 +591,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1472270"
  },
  {
@@ -628,7 +628,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1305700"
  },
  {
@@ -660,7 +660,7 @@
   "week": 3,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0020",
@@ -695,7 +695,7 @@
   "week": 3,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1291270"
  },
  {
@@ -730,7 +730,7 @@
   "week": 3,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0022",
@@ -764,7 +764,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0023",
@@ -799,7 +799,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0024",
@@ -835,7 +835,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0025",
@@ -867,7 +867,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0026",
@@ -898,7 +898,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "variants": [],
   "formerIds": [
    "v-n2-6552"
@@ -939,7 +939,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1349480"
  },
  {
@@ -975,7 +975,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1001770"
  },
  {
@@ -1010,7 +1010,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1508280"
  },
  {
@@ -1046,7 +1046,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1270380"
  },
  {
@@ -1081,7 +1081,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1523110"
  },
  {
@@ -1115,7 +1115,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0033",
@@ -1146,7 +1146,7 @@
   "week": 1,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0034",
@@ -1179,7 +1179,7 @@
   "week": 1,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1516925"
  },
  {
@@ -1214,7 +1214,7 @@
   "week": 2,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1545790"
  },
  {
@@ -1249,7 +1249,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1584660"
  },
  {
@@ -1284,7 +1284,7 @@
   "week": 4,
   "source": "jmdict+curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false,
+  "reviewed": true,
   "jmdictId": "1579260"
  },
  {
@@ -1319,7 +1319,7 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0039",
@@ -1353,7 +1353,7 @@
   "week": 3,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "v-n4-0040",
@@ -1387,6 +1387,6 @@
   "week": 4,
   "source": "curated",
   "license": "CC BY-SA 4.0",
-  "reviewed": false
+  "reviewed": true
  }
 ]

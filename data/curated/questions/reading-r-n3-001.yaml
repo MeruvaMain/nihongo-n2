@@ -8,7 +8,7 @@
   explanationVi: Đoạn 1 nói người viết xem video trước khi ngủ, thường hơn 1 tiếng, "そのため" nên buổi sáng dậy khó.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-r-n3-001-2
   skill: reading
   format: reading-medium
@@ -19,7 +19,7 @@
   explanationVi: Đoạn 2 liệt kê 3 việc; không có việc "cuối tuần không xem video".
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-r-n3-001-3
   skill: reading
   format: reading-medium
@@ -30,4 +30,4 @@
   explanationVi: Câu cuối "記録を見ると、自分の変化がよくわかる。それが続ける力になっている" – nhìn ghi chép thấy được sự thay đổi của mình.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true

@@ -1,288 +1,288 @@
 id,char,on,kun,hanViet,strokes,meaningVi,week,reviewed,source
-k-n3-1001,首,シュ,くび,THỦ,9,cổ; đầu; thủ (đứng đầu),1,false,kanjidic+vi
-k-n3-1002,法,ホウ;ハッ;ホッ,のり,PHÁP,8,"phép, luật, phương pháp",1,false,kanjidic+vi
-k-n3-1003,性,セイ;ショウ,さが,TÍNH,8,tính chất; giới tính,1,false,kanjidic+vi
-k-n3-1004,制,セイ,,CHẾ,8,"chế độ, quy định",1,false,kanjidic+vi
-k-n3-1005,務,ム,つと(める),VỤ,11,"nhiệm vụ, công việc",1,false,kanjidic+vi
-k-n3-1006,期,キ;ゴ,,KỲ,12,"kỳ, thời hạn",1,false,kanjidic+vi
-k-n3-1007,取,シュ,と(る);と(り);とり;ど(り),THỦ,8,"lấy, nhận",1,false,kanjidic+vi
-k-n3-1008,都,ト;ツ,みやこ,ĐÔ,11,thủ đô; đô thị,1,false,kanjidic+vi
-k-n3-1009,和,ワ;オ;カ,やわ(らぐ);やわ(らげる);なご(む);なご(やか),HÒA,8,hòa bình; kiểu Nhật,1,false,kanjidic+vi
-k-n3-1010,機,キ,はた,CƠ,16,máy móc; cơ hội,1,false,kanjidic+vi
-k-n3-1011,平,ヘイ;ビョウ;ヒョウ,たい(ら);だいら;ひら,BÌNH,5,bằng phẳng; bình thường,1,false,kanjidic+vi
-k-n3-1012,加,カ,くわ(える);くわ(わる),GIA,5,"thêm, gia tăng",1,false,kanjidic+vi
-k-n3-1013,進,シン,すす(む);すす(める),TIẾN,11,tiến lên,1,false,kanjidic+vi
-k-n3-1014,数,スウ;ス;サク,かず;かぞ(える);しばしば;せ(める),SỐ,13,số,1,false,kanjidic+vi
-k-n3-1015,記,キ,しる(す),KÝ,10,ghi chép,1,false,kanjidic+vi
-k-n3-1016,初,ショ,はじ(め);はじ(めて);はつ;うい,SƠ,7,"lần đầu, ban đầu",1,false,kanjidic+vi
-k-n3-1017,指,シ,ゆび;さ(す);さ(し),CHỈ,9,ngón tay; chỉ,1,false,kanjidic+vi
-k-n3-1018,権,ケン;ゴン,おもり;かり;はか(る),QUYỀN,15,quyền,1,false,kanjidic+vi
-k-n3-1019,点,テン,つ(ける);つ(く);た(てる);さ(す),ĐIỂM,9,điểm,1,false,kanjidic+vi
-k-n3-1020,報,ホウ,むく(いる),BÁO,12,"báo, thông báo",1,false,kanjidic+vi
-k-n3-1021,原,ゲン,はら,NGUYÊN,10,"nguyên, gốc; cánh đồng",1,false,kanjidic+vi
-k-n3-1022,共,キョウ,とも;とも(に);ども,CỘNG,6,"cùng, chung",1,false,kanjidic+vi
-k-n3-1023,得,トク,え(る);う(る),ĐẮC,11,"được, lợi",1,false,kanjidic+vi
-k-n3-1024,解,カイ;ゲ,と(く);と(かす);と(ける);ほど(く),GIẢI,13,"giải, hiểu",1,false,kanjidic+vi
-k-n3-1025,向,コウ,む(く);む(い);む(き);む(ける),HƯỚNG,6,hướng,1,false,kanjidic+vi
-k-n3-1026,勝,ショウ,か(つ);が(ち);まさ(る);すぐ(れる),THẮNG,12,thắng,1,false,kanjidic+vi
-k-n3-1027,面,メン;ベン,おも;おもて;つら,DIỆN,9,mặt; mặt nạ,1,false,kanjidic+vi
-k-n3-1028,告,コク,つ(げる),CÁO,7,"báo cáo, thông báo",1,false,kanjidic+vi
-k-n3-1029,判,ハン;バン,わか(る),PHÁN,7,phán đoán; con dấu,1,false,kanjidic+vi
-k-n3-1030,参,サン;シン,まい(る);まい;まじわる;みつ,THAM,8,tham gia; đến (khiêm),1,false,kanjidic+vi
-k-n3-1031,利,リ,き(く),LỢI,7,lợi ích,1,false,kanjidic+vi
-k-n3-1032,組,ソ,く(む);くみ;ぐみ,TỔ,11,"tổ, nhóm; lắp ráp",1,false,kanjidic+vi
-k-n3-1033,信,シン,,TÍN,9,tin,1,false,kanjidic+vi
-k-n3-1034,在,ザイ,あ(る),TẠI,6,"tồn tại, ở",1,false,kanjidic+vi
-k-n3-1035,件,ケン,くだん,KIỆN,6,vụ việc,1,false,kanjidic+vi
-k-n3-1036,側,ソク,かわ;がわ;そば,TRẮC,11,"bên, phía",1,false,kanjidic+vi
-k-n3-1037,引,イン,ひ(く);ひ(き);び(き);ひ(ける),DẪN,4,kéo,2,false,kanjidic+vi
-k-n3-1038,所,ショ,ところ;どころ;とこ,SỞ,8,"nơi, chỗ",2,false,kanjidic+vi
-k-n3-1039,次,ジ;シ,つ(ぐ);つぎ,THỨ,6,tiếp theo,2,false,kanjidic+vi
-k-n3-1040,昨,サク,,TẠC,9,hôm qua; trước,2,false,kanjidic+vi
-k-n3-1041,論,ロン,,LUẬN,15,"luận, bàn luận",2,false,kanjidic+vi
-k-n3-1042,官,カン,,QUAN,8,quan chức,2,false,kanjidic+vi
-k-n3-1043,感,カン,,CẢM,13,"cảm, cảm giác",2,false,kanjidic+vi
-k-n3-1044,情,ジョウ;セイ,なさ(け),TÌNH,11,tình cảm,2,false,kanjidic+vi
-k-n3-1045,投,トウ,な(げる);な(げ),ĐẦU,7,ném,2,false,kanjidic+vi
-k-n3-1046,示,ジ;シ,しめ(す),THỊ,5,"chỉ ra, biểu thị",2,false,kanjidic+vi
-k-n3-1047,打,ダ;ダアス,う(つ);う(ち);ぶ(つ),ĐẢ,5,đánh,2,false,kanjidic+vi
-k-n3-1048,直,チョク;ジキ;ジカ,ただ(ちに);なお(す);なお(る);なお(き),TRỰC,8,thẳng; sửa,2,false,kanjidic+vi
-k-n3-1049,両,リョウ,てる;ふたつ,LƯỠNG,6,cả hai,2,false,kanjidic+vi
-k-n3-1050,式,シキ,,THỨC,6,nghi thức; kiểu; công thức,2,false,kanjidic+vi
-k-n3-1051,果,カ,は(たす);はた(す);は(てる);は(て),QUẢ,8,quả; kết quả,2,false,kanjidic+vi
-k-n3-1052,容,ヨウ,い(れる),DUNG,10,dung chứa; dung mạo,2,false,kanjidic+vi
-k-n3-1053,演,エン,,DIỄN,14,diễn,2,false,kanjidic+vi
-k-n3-1054,歳,サイ;セイ,とし;とせ;よわい,TUẾ,13,tuổi,2,false,kanjidic+vi
-k-n3-1055,争,ソウ,あらそ(う);いか(でか),TRANH,6,tranh giành,2,false,kanjidic+vi
-k-n3-1056,能,ノウ,よ(く),NĂNG,10,năng lực,2,false,kanjidic+vi
-k-n3-1057,位,イ,くらい;ぐらい,VỊ,7,vị trí; ngôi,2,false,kanjidic+vi
-k-n3-1058,置,チ,お(く);お(き),TRÍ,13,đặt,2,false,kanjidic+vi
-k-n3-1059,疑,ギ,うたが(う),NGHI,14,nghi ngờ,2,false,kanjidic+vi
-k-n3-1060,過,カ,す(ぎる);す(ぎ);す(ごす);あやま(つ),QUÁ,12,"quá, vượt qua",2,false,kanjidic+vi
-k-n3-1061,局,キョク,つぼね,CỤC,7,cục,2,false,kanjidic+vi
-k-n3-1062,放,ホウ,はな(す);っぱな(し);はな(つ);はな(れる),PHÓNG,8,"thả, phóng",2,false,kanjidic+vi
-k-n3-1063,常,ジョウ,つね;とこ,THƯỜNG,11,thường,2,false,kanjidic+vi
-k-n3-1064,球,キュウ,たま,CẦU,11,"cầu, bóng",2,false,kanjidic+vi
-k-n3-1065,与,ヨ,あた(える);あずか(る);くみ(する);ともに,DỮ,3,"cho, trao",2,false,kanjidic+vi
-k-n3-1066,供,キョウ;ク;クウ,そな(える);とも;ども,CUNG,8,cung cấp; đi theo,2,false,kanjidic+vi
-k-n3-1067,役,ヤク;エキ,,DỊCH,7,"vai trò, chức vụ",2,false,kanjidic+vi
-k-n3-1068,構,コウ,かま(える);かま(う),CẤU,14,cấu trúc; để tâm,2,false,kanjidic+vi
-k-n3-1069,割,カツ,わ(る);わり;わ(り);わ(れる),CÁT,12,"chia, cắt; tỉ lệ",2,false,kanjidic+vi
-k-n3-1070,付,フ,つ(ける);づ(ける);つ(け);づ(け),PHÓ,5,"gắn, phó thác",2,false,kanjidic+vi
-k-n3-1071,由,ユ;ユウ;ユイ,よし;よ(る),DO,5,lý do,2,false,kanjidic+vi
-k-n3-1072,難,ナン,かた(い);がた(い);むずか(しい);むづか(しい),NAN,18,khó,2,false,kanjidic+vi
-k-n3-1073,優,ユウ;ウ,やさ(しい);すぐ(れる);まさ(る),ƯU,17,ưu tú; dịu dàng,3,false,kanjidic+vi
-k-n3-1074,夫,フ;フウ;ブ,おっと;それ,PHU,4,chồng,3,false,kanjidic+vi
-k-n3-1075,石,セキ;シャク;コク,いし,THẠCH,5,đá,3,false,kanjidic+vi
-k-n3-1076,消,ショウ,き(える);け(す),TIÊU,10,"tiêu, tắt",3,false,kanjidic+vi
-k-n3-1077,神,シン;ジン,かみ;かん;こう,THẦN,9,thần,3,false,kanjidic+vi
-k-n3-1078,番,バン,つが(い),PHIÊN,12,"lượt, số thứ tự",3,false,kanjidic+vi
-k-n3-1079,規,キ,,QUY,11,quy tắc,3,false,kanjidic+vi
-k-n3-1080,術,ジュツ,すべ,THUẬT,11,"thuật, kỹ thuật",3,false,kanjidic+vi
-k-n3-1081,宅,タク,,TRẠCH,6,nhà,3,false,kanjidic+vi
-k-n3-1082,害,ガイ,,HẠI,10,hại,3,false,kanjidic+vi
-k-n3-1083,配,ハイ,くば(る),PHỐI,10,phân phối,3,false,kanjidic+vi
-k-n3-1084,警,ケイ,いまし(める),CẢNH,19,"cảnh báo, cảnh sát",3,false,kanjidic+vi
-k-n3-1085,育,イク,そだ(つ);そだ(ち);そだ(てる);はぐく(む),DỤC,8,nuôi dưỡng,3,false,kanjidic+vi
-k-n3-1086,席,セキ,むしろ,TỊCH,10,chỗ ngồi,3,false,kanjidic+vi
-k-n3-1087,訪,ホウ,おとず(れる);たず(ねる);と(う),PHỎNG,11,thăm,3,false,kanjidic+vi
-k-n3-1088,乗,ジョウ;ショウ,の(る);の(り);の(せる),THỪA,9,lên (xe),3,false,kanjidic+vi
-k-n3-1089,残,ザン;サン,のこ(る);のこ(す);そこな(う);のこ(り),TÀN,10,còn lại,3,false,kanjidic+vi
-k-n3-1090,想,ソウ;ソ,おも(う),TƯỞNG,13,"tưởng, nghĩ",3,false,kanjidic+vi
-k-n3-1091,声,セイ;ショウ,こえ;こわ,THANH,7,giọng,3,false,kanjidic+vi
-k-n3-1092,念,ネン,,NIỆM,8,"niệm, ý nghĩ",3,false,kanjidic+vi
-k-n3-1093,助,ジョ,たす(ける);たす(かる);す(ける);すけ,TRỢ,7,giúp,3,false,kanjidic+vi
-k-n3-1094,労,ロウ,ろう(する);いたわ(る);いた(ずき);ねぎら,LAO,7,lao động,3,false,kanjidic+vi
-k-n3-1095,然,ゼン;ネン,しか;しか(り);しか(し);さ,NHIÊN,12,như thế,3,false,kanjidic+vi
-k-n3-1096,限,ゲン,かぎ(る);かぎ(り),HẠN,9,giới hạn,3,false,kanjidic+vi
-k-n3-1097,追,ツイ,お(う),TRUY,9,đuổi,3,false,kanjidic+vi
-k-n3-1098,商,ショウ,あきな(う),THƯƠNG,11,buôn bán,3,false,kanjidic+vi
-k-n3-1099,葉,ヨウ,は,DIỆP,12,lá,3,false,kanjidic+vi
-k-n3-1100,伝,デン;テン,つた(わる);つた(える);つた(う);つだ(う),TRUYỀN,6,truyền,3,false,kanjidic+vi
-k-n3-1101,形,ケイ;ギョウ,かた;がた;かたち;なり,HÌNH,7,hình dạng,3,false,kanjidic+vi
-k-n3-1102,景,ケイ,,CẢNH,12,cảnh,3,false,kanjidic+vi
-k-n3-1103,落,ラク,お(ちる);お(ち);お(とす),LẠC,12,rơi,3,false,kanjidic+vi
-k-n3-1104,好,コウ,この(む);す(く);よ(い);い(い),HẢO,6,thích,3,false,kanjidic+vi
-k-n3-1105,頭,トウ;ズ;ト,あたま;かしら;がしら;かぶり,ĐẦU,16,đầu,3,false,kanjidic+vi
-k-n3-1106,負,フ,ま(ける);ま(かす);お(う),PHỤ,9,thua; gánh,3,false,kanjidic+vi
-k-n3-1107,渡,ト,わた(る);わた(す),ĐỘ,12,băng qua; trao,3,false,kanjidic+vi
-k-n3-1108,差,サ,さ(す);さ(し),SAI,10,chênh lệch,3,false,kanjidic+vi
-k-n3-1109,末,マツ;バツ,すえ,MẠT,5,cuối,4,false,kanjidic+vi
-k-n3-1110,守,シュ;ス,まも(る);まも(り);もり;かみ,THỦ,6,"giữ, bảo vệ",4,false,kanjidic+vi
-k-n3-1111,若,ジャク;ニャク;ニャ,わか(い);わか;も(しくわ);も(し),NHƯỢC,8,trẻ,4,false,kanjidic+vi
-k-n3-1112,種,シュ,たね;ぐさ,CHỦNG,14,"loài, giống",4,false,kanjidic+vi
-k-n3-1113,美,ビ;ミ,うつく(しい),MỸ,9,đẹp,4,false,kanjidic+vi
-k-n3-1114,命,メイ;ミョウ,いのち,MỆNH,8,"mệnh, sinh mạng",4,false,kanjidic+vi
-k-n3-1115,福,フク,,PHÚC,13,phúc,4,false,kanjidic+vi
-k-n3-1116,望,ボウ;モウ,のぞ(む);もち,VỌNG,11,mong,4,false,kanjidic+vi
-k-n3-1117,非,ヒ,あら(ず),PHI,8,"phi, không",4,false,kanjidic+vi
-k-n3-1118,観,カン,み(る);しめ(す),QUAN,18,quan sát,4,false,kanjidic+vi
-k-n3-1119,察,サツ,,SÁT,14,"xét, đoán",4,false,kanjidic+vi
-k-n3-1120,横,オウ,よこ,HOÀNH,15,ngang,4,false,kanjidic+vi
-k-n3-1121,深,シン,ふか(い);ぶか(い);ふか(まる);ふか(める),THÂM,11,sâu,4,false,kanjidic+vi
-k-n3-1122,申,シン,もう(す);もう(し);さる,THÂN,5,nói (khiêm),4,false,kanjidic+vi
-k-n3-1123,様,ヨウ;ショウ,さま;さん,DẠNG,14,dạng; ngài,4,false,kanjidic+vi
-k-n3-1124,財,ザイ;サイ;ゾク,たから,TÀI,10,tài sản,4,false,kanjidic+vi
-k-n3-1125,港,コウ,みなと,CẢNG,12,cảng,4,false,kanjidic+vi
-k-n3-1126,識,シキ,し(る);しる(す),THỨC,19,biết,4,false,kanjidic+vi
-k-n3-1127,呼,コ,よ(ぶ),HÔ,8,gọi,4,false,kanjidic+vi
-k-n3-1128,達,タツ;ダ,たち,ĐẠT,12,đạt,4,false,kanjidic+vi
-k-n3-1129,良,リョウ,よ(い);い(い),LƯƠNG,7,tốt,4,false,kanjidic+vi
-k-n3-1130,候,コウ,そうろう,HẬU,10,khí hậu,4,false,kanjidic+vi
-k-n3-1131,程,テイ,ほど,TRÌNH,12,mức độ,4,false,kanjidic+vi
-k-n3-1132,満,マン;バン,み(ちる);み(つ);み(たす),MÃN,12,đầy,4,false,kanjidic+vi
-k-n3-1133,突,トツ;カ,つ(く),ĐỘT,8,đột ngột; đâm,4,false,kanjidic+vi
-k-n3-1134,光,コウ,ひか(る);ひかり,QUANG,6,ánh sáng,4,false,kanjidic+vi
-k-n3-1135,路,ロ;ル,じ;みち,LỘ,13,đường,4,false,kanjidic+vi
-k-n3-1136,科,カ,,KHOA,9,khoa,4,false,kanjidic+vi
-k-n3-1137,積,セキ,つ(む);づ(み);つ(もる);つ(もり),TÍCH,16,chất đống; tích,4,false,kanjidic+vi
-k-n3-1138,他,タ,ほか,THA,5,khác,4,false,kanjidic+vi
-k-n3-1139,処,ショ,ところ;こ;お(る),XỨ,5,xử lý,4,false,kanjidic+vi
-k-n3-1140,太,タイ;タ,ふと(い);ふと(る),THÁI,4,"béo, to",4,false,kanjidic+vi
-k-n3-1141,客,キャク;カク,,KHÁCH,9,khách,4,false,kanjidic+vi
-k-n3-1142,否,ヒ,いな;いや,PHỦ,7,phủ định,4,false,kanjidic+vi
-k-n3-1143,師,シ,いくさ,SƯ,10,thầy,4,false,kanjidic+vi
-k-n3-1144,登,トウ;ト;ドウ,のぼ(る);あ(がる),ĐĂNG,12,leo,4,false,kanjidic+vi
-k-n3-1145,速,ソク,はや(い);はや;はや(める);すみ(やか),TỐC,10,nhanh,5,false,kanjidic+vi
-k-n3-1146,存,ソン;ゾン,ながら(える);あ(る);たも(つ);と(う),TỒN,6,tồn tại; biết,5,false,kanjidic+vi
-k-n3-1147,飛,ヒ,と(ぶ);と(ばす),PHI,9,bay,5,false,kanjidic+vi
-k-n3-1148,殺,サツ;サイ;セツ,ころ(す);ごろ(し);そ(ぐ),SÁT,10,giết,5,false,kanjidic+vi
-k-n3-1149,号,ゴウ,さけ(ぶ);よびな,HIỆU,5,số hiệu,5,false,kanjidic+vi
-k-n3-1150,単,タン,ひとえ,ĐƠN,9,đơn,5,false,kanjidic+vi
-k-n3-1151,座,ザ,すわ(る),TỌA,10,ngồi,5,false,kanjidic+vi
-k-n3-1152,破,ハ,やぶ(る);やぶ(れる);わ(れる),PHÁ,10,phá,5,false,kanjidic+vi
-k-n3-1153,除,ジョ;ジ,のぞ(く);よ(け),TRỪ,10,loại trừ,5,false,kanjidic+vi
-k-n3-1154,完,カン,,HOÀN,7,hoàn thành,5,false,kanjidic+vi
-k-n3-1155,降,コウ;ゴ,お(りる);お(ろす);ふ(る);ふ(り),GIÁNG,10,xuống,5,false,kanjidic+vi
-k-n3-1156,捕,ホ,と(らえる);と(らわれる);と(る);とら(える),BỘ,10,bắt,5,false,kanjidic+vi
-k-n3-1157,苦,ク,くる(しい);ぐる(しい);くる(しむ);くる(しめる),KHỔ,8,khổ; đắng,5,false,kanjidic+vi
-k-n3-1158,迎,ゲイ,むか(える),NGHÊNH,7,đón,5,false,kanjidic+vi
-k-n3-1159,園,エン,その,VIÊN,13,vườn,5,false,kanjidic+vi
-k-n3-1160,具,グ,そな(える);つぶさ(に),CỤ,8,dụng cụ,5,false,kanjidic+vi
-k-n3-1161,辞,ジ,や(める);いな(む),TỪ,13,từ; từ chức,5,false,kanjidic+vi
-k-n3-1162,因,イン,よ(る);ちな(む),NHÂN,6,nguyên nhân,5,false,kanjidic+vi
-k-n3-1163,馬,バ,うま;ま,MÃ,10,ngựa,5,false,kanjidic+vi
-k-n3-1164,愛,アイ,いと(しい);かな(しい);め(でる);お(しむ),ÁI,13,yêu,5,false,kanjidic+vi
-k-n3-1165,富,フ;フウ,と(む);とみ,PHÚ,12,giàu,5,false,kanjidic+vi
-k-n3-1166,彼,ヒ,かれ;かの;か(の),BỈ,8,anh ấy,5,false,kanjidic+vi
-k-n3-1167,未,ミ;ビ,いま(だ);ま(だ);ひつじ,VỊ,5,chưa,5,false,kanjidic+vi
-k-n3-1168,舞,ブ,ま(う);まい,VŨ,15,múa,5,false,kanjidic+vi
-k-n3-1169,亡,ボウ;モウ,な(い);な(き);ほろ(びる);ほろ(ぶ),VONG,3,"chết, mất",5,false,kanjidic+vi
-k-n3-1170,冷,レイ,つめ(たい);ひ(える);ひ(や);ひ(ややか),LÃNH,7,lạnh,5,false,kanjidic+vi
-k-n3-1171,適,テキ,かな(う),THÍCH,14,thích hợp,5,false,kanjidic+vi
-k-n3-1172,婦,フ,よめ,PHỤ,11,phụ nữ,5,false,kanjidic+vi
-k-n3-1173,寄,キ,よ(る);よ(り);よ(せる),KÝ,11,ghé,5,false,kanjidic+vi
-k-n3-1174,込,,こ(む);こ(み);こ(める),(quốc tự),5,đông đúc; bao gồm,5,false,kanjidic+vi
-k-n3-1175,顔,ガン,かお,NHAN,18,mặt,5,false,kanjidic+vi
-k-n3-1176,類,ルイ,たぐ(い),LOẠI,18,loại,5,false,kanjidic+vi
-k-n3-1177,余,ヨ,あま(る);あま(り);あま(す);あんま(り),DƯ,7,dư,5,false,kanjidic+vi
-k-n3-1178,王,オウ;-ノウ,,VƯƠNG,4,vua,5,false,kanjidic+vi
-k-n3-1179,返,ヘン,かえ(す);かえ(る),PHẢN,7,trả lại,5,false,kanjidic+vi
-k-n3-1180,妻,サイ,つま,THÊ,8,vợ,5,false,kanjidic+vi
-k-n3-1181,背,ハイ,せ;せい;そむ(く);そむ(ける),BỐI,9,lưng; chiều cao,6,false,kanjidic+vi
-k-n3-1182,熱,ネツ,あつ(い),NHIỆT,15,nóng,6,false,kanjidic+vi
-k-n3-1183,宿,シュク,やど;やど(る);やど(す),TÚC,11,trọ,6,false,kanjidic+vi
-k-n3-1184,薬,ヤク,くすり,DƯỢC,16,thuốc,6,false,kanjidic+vi
-k-n3-1185,頼,ライ,たの(む);たの(もしい);たよ(る),LẠI,16,nhờ,6,false,kanjidic+vi
-k-n3-1186,覚,カク,おぼ(える);さ(ます);さ(める);さと(る),GIÁC,12,nhớ; tỉnh,6,false,kanjidic+vi
-k-n3-1187,船,セン,ふね;ふな,THUYỀN,11,thuyền,6,false,kanjidic+vi
-k-n3-1188,途,ト,みち,ĐỒ,10,đường,6,false,kanjidic+vi
-k-n3-1189,許,キョ,ゆる(す);もと,HỨA,11,cho phép,6,false,kanjidic+vi
-k-n3-1190,抜,バツ;ハツ;ハイ,ぬ(く);ぬ(き);ぬ(ける);ぬ(かす),BẠT,7,rút ra,6,false,kanjidic+vi
-k-n3-1191,便,ベン;ビン,たよ(り),TIỆN,9,tiện,6,false,kanjidic+vi
-k-n3-1192,罪,ザイ,つみ,TỘI,13,tội,6,false,kanjidic+vi
-k-n3-1193,努,ド,つと(める),NỖ,7,nỗ lực,6,false,kanjidic+vi
-k-n3-1194,精,セイ;ショウ,しら(げる);くわ(しい),TINH,14,tinh thần; tinh,6,false,kanjidic+vi
-k-n3-1195,散,サン,ち(る);ち(らす);ち(らかす);ち(らかる),TÁN,12,tản ra,6,false,kanjidic+vi
-k-n3-1196,静,セイ;ジョウ,しず;しず(か);しず(まる);しず(める),TĨNH,14,yên tĩnh,6,false,kanjidic+vi
-k-n3-1197,婚,コン,,HÔN,11,hôn nhân,6,false,kanjidic+vi
-k-n3-1198,喜,キ,よろこ(ぶ);よろこ(ばす),HỶ,12,vui mừng,6,false,kanjidic+vi
-k-n3-1199,浮,フ,う(く);う(かれる);う(かぶ);む,PHÙ,10,nổi,6,false,kanjidic+vi
-k-n3-1200,幸,コウ,さいわ(い);さち;しあわ(せ),HẠNH,8,hạnh phúc,6,false,kanjidic+vi
-k-n3-1201,押,オウ,お(す);お(し);お(っ);お(さえる),ÁP,8,đẩy,6,false,kanjidic+vi
-k-n3-1202,倒,トウ,たお(れる);だお(れ);たお(す);さかさま,ĐẢO,10,"đổ, ngã",6,false,kanjidic+vi
-k-n3-1203,等,トウ,ひと(しい);など;ら,ĐẲNG,12,vân vân; bằng nhau,6,false,kanjidic+vi
-k-n3-1204,老,ロウ,お(いる);ふ(ける),LÃO,6,già,6,false,kanjidic+vi
-k-n3-1205,曲,キョク,ま(がる);ま(げる);くま,KHÚC,6,cong; bản nhạc,6,false,kanjidic+vi
-k-n3-1206,庭,テイ,にわ,ĐÌNH,10,vườn,6,false,kanjidic+vi
-k-n3-1207,徒,ト,いたずら;あだ,ĐỒ,10,đồ đệ; đi bộ,6,false,kanjidic+vi
-k-n3-1208,勤,キン;ゴン,つと(める);づと(め);つと(まる);いそ(しむ),CẦN,12,làm việc,6,false,kanjidic+vi
-k-n3-1209,居,キョ;コ,い(る);い;お(る),CƯ,8,ở,6,false,kanjidic+vi
-k-n3-1210,雑,ザツ;ゾウ,まじ(える);まじ(る),TẠP,14,tạp,6,false,kanjidic+vi
-k-n3-1211,招,ショウ,まね(く),CHIÊU,8,mời,6,false,kanjidic+vi
-k-n3-1212,困,コン,こま(る),KHỐN,7,khó khăn,6,false,kanjidic+vi
-k-n3-1213,欠,ケツ;ケン,か(ける);か(く),KHIẾM,4,thiếu,6,false,kanjidic+vi
-k-n3-1214,更,コウ,さら;さら(に);ふ(ける);ふ(かす),CANH,7,thêm nữa; thay đổi,6,false,kanjidic+vi
-k-n3-1215,刻,コク,きざ(む);きざ(み),KHẮC,8,khắc,6,false,kanjidic+vi
-k-n3-1216,抱,ホウ,だ(く);いだ(く);かか(える),BÃO,8,ôm,6,false,kanjidic+vi
-k-n3-1217,犯,ハン;ボン,おか(す),PHẠM,5,phạm,7,false,kanjidic+vi
-k-n3-1218,恐,キョウ,おそ(れる);おそ(る);おそ(ろしい);こわ(い),KHỦNG,10,sợ,7,false,kanjidic+vi
-k-n3-1219,息,ソク,いき,TỨC,10,hơi thở,7,false,kanjidic+vi
-k-n3-1220,遠,エン;オン,とお(い),VIỄN,13,xa,7,false,kanjidic+vi
-k-n3-1221,戻,レイ,もど(す);もど(る),LỆ,7,quay lại,7,false,kanjidic+vi
-k-n3-1222,願,ガン,ねが(う);ねがい,NGUYỆN,19,nguyện,7,false,kanjidic+vi
-k-n3-1223,絵,カイ;エ,,HỘI,12,tranh,7,false,kanjidic+vi
-k-n3-1224,越,エツ;オツ,こ(す);ご(し);こ(える);ご(え),VIỆT,12,vượt qua,7,false,kanjidic+vi
-k-n3-1225,欲,ヨク,ほっ(する);ほ(しい),DỤC,11,muốn,7,false,kanjidic+vi
-k-n3-1226,笑,ショウ,わら(う);え(む),TIẾU,10,cười,7,false,kanjidic+vi
-k-n3-1227,互,ゴ,たが(い);かたみ(に),HỖ,4,lẫn nhau,7,false,kanjidic+vi
-k-n3-1228,似,ジ,に(る);ひ(る),TỰ,7,giống,7,false,kanjidic+vi
-k-n3-1229,列,レツ;レ,,LIỆT,6,hàng,7,false,kanjidic+vi
-k-n3-1230,探,タン,さぐ(る);さが(す),THAM,11,tìm,7,false,kanjidic+vi
-k-n3-1231,逃,トウ,に(げる);に(がす);のが(す);のが(れる),ĐÀO,9,trốn,7,false,kanjidic+vi
-k-n3-1232,遊,ユウ;ユ,あそ(ぶ);あそ(ばす),DU,12,chơi,7,false,kanjidic+vi
-k-n3-1233,迷,メイ,まよ(う),MÊ,9,lạc,7,false,kanjidic+vi
-k-n3-1234,夢,ム;ボウ,ゆめ;ゆめ(みる);くら(い),MỘNG,13,giấc mơ,7,false,kanjidic+vi
-k-n3-1235,君,クン,きみ;ぎみ,QUÂN,7,bạn (ngôi 2),7,false,kanjidic+vi
-k-n3-1236,閉,ヘイ,と(じる);と(ざす);し(める);し(まる),BẾ,11,đóng,7,false,kanjidic+vi
-k-n3-1237,緒,ショ;チョ,お;いとぐち,TỰ,14,đầu mối; cùng,7,false,kanjidic+vi
-k-n3-1238,折,セツ;シャク,お(る);おり;お(り);お(れる),CHIẾT,7,"gập, gãy",7,false,kanjidic+vi
-k-n3-1239,草,ソウ,くさ;ぐさ,THẢO,9,cỏ,7,false,kanjidic+vi
-k-n3-1240,暮,ボ,く(れる);く(らす),MỘ,14,chiều tối; sống,7,false,kanjidic+vi
-k-n3-1241,酒,シュ,さけ;さか,TỬU,10,rượu,7,false,kanjidic+vi
-k-n3-1242,悲,ヒ,かな(しい);かな(しむ),BI,12,buồn,7,false,kanjidic+vi
-k-n3-1243,晴,セイ,は(れる);は(れ);ば(れ);は(らす),TÌNH,12,nắng,7,false,kanjidic+vi
-k-n3-1244,掛,カイ;ケイ,か(ける);か(け);が(け);か(かる),QUẢI,11,treo,7,false,kanjidic+vi
-k-n3-1245,到,トウ,いた(る),ĐÁO,8,đến,7,false,kanjidic+vi
-k-n3-1246,寝,シン,ね(る);ね(かす);い(ぬ);みたまや,TẨM,13,ngủ,7,false,kanjidic+vi
-k-n3-1247,暗,アン,くら(い);くら(む);くれ(る),ÁM,13,tối,7,false,kanjidic+vi
-k-n3-1248,盗,トウ,ぬす(む);ぬす(み),ĐẠO,11,trộm,7,false,kanjidic+vi
-k-n3-1249,吸,キュウ,す(う),HẤP,6,hút,7,false,kanjidic+vi
-k-n3-1250,陽,ヨウ,ひ,DƯƠNG,12,mặt trời,7,false,kanjidic+vi
-k-n3-1251,御,ギョ;ゴ,おん;お;み,NGỰ,12,"ngự, kính ngữ",7,false,kanjidic+vi
-k-n3-1252,歯,シ,よわい;は;よわ(い);よわい(する),XỈ,12,răng,7,false,kanjidic+vi
-k-n3-1253,忘,ボウ,わす(れる),VONG,7,quên,8,false,kanjidic+vi
-k-n3-1254,雪,セツ,ゆき,TUYẾT,11,tuyết,8,false,kanjidic+vi
-k-n3-1255,吹,スイ,ふ(く),XUY,7,thổi,8,false,kanjidic+vi
-k-n3-1256,娘,ジョウ,むすめ;こ,NƯƠNG,10,con gái,8,false,kanjidic+vi
-k-n3-1257,誤,ゴ,あやま(る),NGỘ,14,sai,8,false,kanjidic+vi
-k-n3-1258,洗,セン,あら(う),TẨY,9,rửa,8,false,kanjidic+vi
-k-n3-1259,慣,カン,な(れる);な(らす),QUÁN,14,quen,8,false,kanjidic+vi
-k-n3-1260,礼,レイ;ライ,,LỄ,5,lễ,8,false,kanjidic+vi
-k-n3-1261,窓,ソウ;ス,まど;てんまど;けむだし,SONG,11,cửa sổ,8,false,kanjidic+vi
-k-n3-1262,昔,セキ;シャク,むかし,TÍCH,8,ngày xưa,8,false,kanjidic+vi
-k-n3-1263,貧,ヒン;ビン,まず(しい),BẦN,11,nghèo,8,false,kanjidic+vi
-k-n3-1264,怒,ド;ヌ,いか(る);おこ(る),NỘ,9,giận,8,false,kanjidic+vi
-k-n3-1265,泳,エイ,およ(ぐ),VỊNH,8,bơi,8,false,kanjidic+vi
-k-n3-1266,祖,ソ,,TỔ,9,tổ tiên,8,false,kanjidic+vi
-k-n3-1267,杯,ハイ,さかずき,BÔI,8,"chén, cốc",8,false,kanjidic+vi
-k-n3-1268,皆,カイ,みな;みんな,GIAI,9,mọi người,8,false,kanjidic+vi
-k-n3-1269,鳴,メイ,な(く);な(る);な(らす),MINH,14,kêu,8,false,kanjidic+vi
-k-n3-1270,腹,フク,はら,PHÚC,13,bụng,8,false,kanjidic+vi
-k-n3-1271,煙,エン,けむ(る);けむり;けむ(い),YÊN,13,khói,8,false,kanjidic+vi
-k-n3-1272,眠,ミン,ねむ(る);ねむ(い),MIÊN,10,ngủ,8,false,kanjidic+vi
-k-n3-1273,怖,フ;ホ,こわ(い);こわ(がる);お(じる);おそ(れる),BỐ,8,sợ hãi,8,false,kanjidic+vi
-k-n3-1274,耳,ジ,みみ,NHĨ,6,tai,8,false,kanjidic+vi
-k-n3-1275,頂,チョウ,いただ(く);いただき,ĐỈNH,11,đỉnh; nhận (khiêm),8,false,kanjidic+vi
-k-n3-1276,箱,ソウ,はこ,TƯƠNG,15,hộp,8,false,kanjidic+vi
-k-n3-1277,晩,バン,,VÃN,12,tối,8,false,kanjidic+vi
-k-n3-1278,寒,カン,さむ(い),HÀN,12,lạnh,8,false,kanjidic+vi
-k-n3-1279,髪,ハツ,かみ,PHÁT,14,tóc,8,false,kanjidic+vi
-k-n3-1280,忙,ボウ;モウ,いそが(しい);せわ(しい);おそ(れる);うれえるさま,MANG,6,bận,8,false,kanjidic+vi
-k-n3-1281,才,サイ,,TÀI,3,tài năng; tuổi,8,false,kanjidic+vi
-k-n3-1282,靴,カ,くつ,NGOA,13,giày,8,false,kanjidic+vi
-k-n3-1283,恥,チ,は(じる);はじ;は(じらう);は(ずかしい),SỈ,10,xấu hổ,8,false,kanjidic+vi
-k-n3-1284,偶,グウ,たま,NGẪU,11,ngẫu nhiên,8,false,kanjidic+vi
-k-n3-1285,偉,イ,えら(い),VĨ,12,vĩ đại,8,false,kanjidic+vi
-k-n3-1286,猫,ビョウ,ねこ,MIÊU,11,mèo,8,false,kanjidic+vi
-k-n3-1287,幾,キ,いく;いく(つ);いく(ら),KỶ,12,bao nhiêu,8,false,kanjidic+vi
+k-n3-1001,首,シュ,くび,THỦ,9,cổ; đầu; thủ (đứng đầu),1,true,kanjidic+vi
+k-n3-1002,法,ホウ;ハッ;ホッ,のり,PHÁP,8,"phép, luật, phương pháp",1,true,kanjidic+vi
+k-n3-1003,性,セイ;ショウ,さが,TÍNH,8,tính chất; giới tính,1,true,kanjidic+vi
+k-n3-1004,制,セイ,,CHẾ,8,"chế độ, quy định",1,true,kanjidic+vi
+k-n3-1005,務,ム,つと(める),VỤ,11,"nhiệm vụ, công việc",1,true,kanjidic+vi
+k-n3-1006,期,キ;ゴ,,KỲ,12,"kỳ, thời hạn",1,true,kanjidic+vi
+k-n3-1007,取,シュ,と(る);と(り);とり;ど(り),THỦ,8,"lấy, nhận",1,true,kanjidic+vi
+k-n3-1008,都,ト;ツ,みやこ,ĐÔ,11,thủ đô; đô thị,1,true,kanjidic+vi
+k-n3-1009,和,ワ;オ;カ,やわ(らぐ);やわ(らげる);なご(む);なご(やか),HÒA,8,hòa bình; kiểu Nhật,1,true,kanjidic+vi
+k-n3-1010,機,キ,はた,CƠ,16,máy móc; cơ hội,1,true,kanjidic+vi
+k-n3-1011,平,ヘイ;ビョウ;ヒョウ,たい(ら);だいら;ひら,BÌNH,5,bằng phẳng; bình thường,1,true,kanjidic+vi
+k-n3-1012,加,カ,くわ(える);くわ(わる),GIA,5,"thêm, gia tăng",1,true,kanjidic+vi
+k-n3-1013,進,シン,すす(む);すす(める),TIẾN,11,tiến lên,1,true,kanjidic+vi
+k-n3-1014,数,スウ;ス;サク,かず;かぞ(える);しばしば;せ(める),SỐ,13,số,1,true,kanjidic+vi
+k-n3-1015,記,キ,しる(す),KÝ,10,ghi chép,1,true,kanjidic+vi
+k-n3-1016,初,ショ,はじ(め);はじ(めて);はつ;うい,SƠ,7,"lần đầu, ban đầu",1,true,kanjidic+vi
+k-n3-1017,指,シ,ゆび;さ(す);さ(し),CHỈ,9,ngón tay; chỉ,1,true,kanjidic+vi
+k-n3-1018,権,ケン;ゴン,おもり;かり;はか(る),QUYỀN,15,quyền,1,true,kanjidic+vi
+k-n3-1019,点,テン,つ(ける);つ(く);た(てる);さ(す),ĐIỂM,9,điểm,1,true,kanjidic+vi
+k-n3-1020,報,ホウ,むく(いる),BÁO,12,"báo, thông báo",1,true,kanjidic+vi
+k-n3-1021,原,ゲン,はら,NGUYÊN,10,"nguyên, gốc; cánh đồng",1,true,kanjidic+vi
+k-n3-1022,共,キョウ,とも;とも(に);ども,CỘNG,6,"cùng, chung",1,true,kanjidic+vi
+k-n3-1023,得,トク,え(る);う(る),ĐẮC,11,"được, lợi",1,true,kanjidic+vi
+k-n3-1024,解,カイ;ゲ,と(く);と(かす);と(ける);ほど(く),GIẢI,13,"giải, hiểu",1,true,kanjidic+vi
+k-n3-1025,向,コウ,む(く);む(い);む(き);む(ける),HƯỚNG,6,hướng,1,true,kanjidic+vi
+k-n3-1026,勝,ショウ,か(つ);が(ち);まさ(る);すぐ(れる),THẮNG,12,thắng,1,true,kanjidic+vi
+k-n3-1027,面,メン;ベン,おも;おもて;つら,DIỆN,9,mặt; mặt nạ,1,true,kanjidic+vi
+k-n3-1028,告,コク,つ(げる),CÁO,7,"báo cáo, thông báo",1,true,kanjidic+vi
+k-n3-1029,判,ハン;バン,わか(る),PHÁN,7,phán đoán; con dấu,1,true,kanjidic+vi
+k-n3-1030,参,サン;シン,まい(る);まい;まじわる;みつ,THAM,8,tham gia; đến (khiêm),1,true,kanjidic+vi
+k-n3-1031,利,リ,き(く),LỢI,7,lợi ích,1,true,kanjidic+vi
+k-n3-1032,組,ソ,く(む);くみ;ぐみ,TỔ,11,"tổ, nhóm; lắp ráp",1,true,kanjidic+vi
+k-n3-1033,信,シン,,TÍN,9,tin,1,true,kanjidic+vi
+k-n3-1034,在,ザイ,あ(る),TẠI,6,"tồn tại, ở",1,true,kanjidic+vi
+k-n3-1035,件,ケン,くだん,KIỆN,6,vụ việc,1,true,kanjidic+vi
+k-n3-1036,側,ソク,かわ;がわ;そば,TRẮC,11,"bên, phía",1,true,kanjidic+vi
+k-n3-1037,引,イン,ひ(く);ひ(き);び(き);ひ(ける),DẪN,4,kéo,2,true,kanjidic+vi
+k-n3-1038,所,ショ,ところ;どころ;とこ,SỞ,8,"nơi, chỗ",2,true,kanjidic+vi
+k-n3-1039,次,ジ;シ,つ(ぐ);つぎ,THỨ,6,tiếp theo,2,true,kanjidic+vi
+k-n3-1040,昨,サク,,TẠC,9,hôm qua; trước,2,true,kanjidic+vi
+k-n3-1041,論,ロン,,LUẬN,15,"luận, bàn luận",2,true,kanjidic+vi
+k-n3-1042,官,カン,,QUAN,8,quan chức,2,true,kanjidic+vi
+k-n3-1043,感,カン,,CẢM,13,"cảm, cảm giác",2,true,kanjidic+vi
+k-n3-1044,情,ジョウ;セイ,なさ(け),TÌNH,11,tình cảm,2,true,kanjidic+vi
+k-n3-1045,投,トウ,な(げる);な(げ),ĐẦU,7,ném,2,true,kanjidic+vi
+k-n3-1046,示,ジ;シ,しめ(す),THỊ,5,"chỉ ra, biểu thị",2,true,kanjidic+vi
+k-n3-1047,打,ダ;ダアス,う(つ);う(ち);ぶ(つ),ĐẢ,5,đánh,2,true,kanjidic+vi
+k-n3-1048,直,チョク;ジキ;ジカ,ただ(ちに);なお(す);なお(る);なお(き),TRỰC,8,thẳng; sửa,2,true,kanjidic+vi
+k-n3-1049,両,リョウ,てる;ふたつ,LƯỠNG,6,cả hai,2,true,kanjidic+vi
+k-n3-1050,式,シキ,,THỨC,6,nghi thức; kiểu; công thức,2,true,kanjidic+vi
+k-n3-1051,果,カ,は(たす);はた(す);は(てる);は(て),QUẢ,8,quả; kết quả,2,true,kanjidic+vi
+k-n3-1052,容,ヨウ,い(れる),DUNG,10,dung chứa; dung mạo,2,true,kanjidic+vi
+k-n3-1053,演,エン,,DIỄN,14,diễn,2,true,kanjidic+vi
+k-n3-1054,歳,サイ;セイ,とし;とせ;よわい,TUẾ,13,tuổi,2,true,kanjidic+vi
+k-n3-1055,争,ソウ,あらそ(う);いか(でか),TRANH,6,tranh giành,2,true,kanjidic+vi
+k-n3-1056,能,ノウ,よ(く),NĂNG,10,năng lực,2,true,kanjidic+vi
+k-n3-1057,位,イ,くらい;ぐらい,VỊ,7,vị trí; ngôi,2,true,kanjidic+vi
+k-n3-1058,置,チ,お(く);お(き),TRÍ,13,đặt,2,true,kanjidic+vi
+k-n3-1059,疑,ギ,うたが(う),NGHI,14,nghi ngờ,2,true,kanjidic+vi
+k-n3-1060,過,カ,す(ぎる);す(ぎ);す(ごす);あやま(つ),QUÁ,12,"quá, vượt qua",2,true,kanjidic+vi
+k-n3-1061,局,キョク,つぼね,CỤC,7,cục,2,true,kanjidic+vi
+k-n3-1062,放,ホウ,はな(す);っぱな(し);はな(つ);はな(れる),PHÓNG,8,"thả, phóng",2,true,kanjidic+vi
+k-n3-1063,常,ジョウ,つね;とこ,THƯỜNG,11,thường,2,true,kanjidic+vi
+k-n3-1064,球,キュウ,たま,CẦU,11,"cầu, bóng",2,true,kanjidic+vi
+k-n3-1065,与,ヨ,あた(える);あずか(る);くみ(する);ともに,DỮ,3,"cho, trao",2,true,kanjidic+vi
+k-n3-1066,供,キョウ;ク;クウ,そな(える);とも;ども,CUNG,8,cung cấp; đi theo,2,true,kanjidic+vi
+k-n3-1067,役,ヤク;エキ,,DỊCH,7,"vai trò, chức vụ",2,true,kanjidic+vi
+k-n3-1068,構,コウ,かま(える);かま(う),CẤU,14,cấu trúc; để tâm,2,true,kanjidic+vi
+k-n3-1069,割,カツ,わ(る);わり;わ(り);わ(れる),CÁT,12,"chia, cắt; tỉ lệ",2,true,kanjidic+vi
+k-n3-1070,付,フ,つ(ける);づ(ける);つ(け);づ(け),PHÓ,5,"gắn, phó thác",2,true,kanjidic+vi
+k-n3-1071,由,ユ;ユウ;ユイ,よし;よ(る),DO,5,lý do,2,true,kanjidic+vi
+k-n3-1072,難,ナン,かた(い);がた(い);むずか(しい);むづか(しい),NAN,18,khó,2,true,kanjidic+vi
+k-n3-1073,優,ユウ;ウ,やさ(しい);すぐ(れる);まさ(る),ƯU,17,ưu tú; dịu dàng,3,true,kanjidic+vi
+k-n3-1074,夫,フ;フウ;ブ,おっと;それ,PHU,4,chồng,3,true,kanjidic+vi
+k-n3-1075,石,セキ;シャク;コク,いし,THẠCH,5,đá,3,true,kanjidic+vi
+k-n3-1076,消,ショウ,き(える);け(す),TIÊU,10,"tiêu, tắt",3,true,kanjidic+vi
+k-n3-1077,神,シン;ジン,かみ;かん;こう,THẦN,9,thần,3,true,kanjidic+vi
+k-n3-1078,番,バン,つが(い),PHIÊN,12,"lượt, số thứ tự",3,true,kanjidic+vi
+k-n3-1079,規,キ,,QUY,11,quy tắc,3,true,kanjidic+vi
+k-n3-1080,術,ジュツ,すべ,THUẬT,11,"thuật, kỹ thuật",3,true,kanjidic+vi
+k-n3-1081,宅,タク,,TRẠCH,6,nhà,3,true,kanjidic+vi
+k-n3-1082,害,ガイ,,HẠI,10,hại,3,true,kanjidic+vi
+k-n3-1083,配,ハイ,くば(る),PHỐI,10,phân phối,3,true,kanjidic+vi
+k-n3-1084,警,ケイ,いまし(める),CẢNH,19,"cảnh báo, cảnh sát",3,true,kanjidic+vi
+k-n3-1085,育,イク,そだ(つ);そだ(ち);そだ(てる);はぐく(む),DỤC,8,nuôi dưỡng,3,true,kanjidic+vi
+k-n3-1086,席,セキ,むしろ,TỊCH,10,chỗ ngồi,3,true,kanjidic+vi
+k-n3-1087,訪,ホウ,おとず(れる);たず(ねる);と(う),PHỎNG,11,thăm,3,true,kanjidic+vi
+k-n3-1088,乗,ジョウ;ショウ,の(る);の(り);の(せる),THỪA,9,lên (xe),3,true,kanjidic+vi
+k-n3-1089,残,ザン;サン,のこ(る);のこ(す);そこな(う);のこ(り),TÀN,10,còn lại,3,true,kanjidic+vi
+k-n3-1090,想,ソウ;ソ,おも(う),TƯỞNG,13,"tưởng, nghĩ",3,true,kanjidic+vi
+k-n3-1091,声,セイ;ショウ,こえ;こわ,THANH,7,giọng,3,true,kanjidic+vi
+k-n3-1092,念,ネン,,NIỆM,8,"niệm, ý nghĩ",3,true,kanjidic+vi
+k-n3-1093,助,ジョ,たす(ける);たす(かる);す(ける);すけ,TRỢ,7,giúp,3,true,kanjidic+vi
+k-n3-1094,労,ロウ,ろう(する);いたわ(る);いた(ずき);ねぎら,LAO,7,lao động,3,true,kanjidic+vi
+k-n3-1095,然,ゼン;ネン,しか;しか(り);しか(し);さ,NHIÊN,12,như thế,3,true,kanjidic+vi
+k-n3-1096,限,ゲン,かぎ(る);かぎ(り),HẠN,9,giới hạn,3,true,kanjidic+vi
+k-n3-1097,追,ツイ,お(う),TRUY,9,đuổi,3,true,kanjidic+vi
+k-n3-1098,商,ショウ,あきな(う),THƯƠNG,11,buôn bán,3,true,kanjidic+vi
+k-n3-1099,葉,ヨウ,は,DIỆP,12,lá,3,true,kanjidic+vi
+k-n3-1100,伝,デン;テン,つた(わる);つた(える);つた(う);つだ(う),TRUYỀN,6,truyền,3,true,kanjidic+vi
+k-n3-1101,形,ケイ;ギョウ,かた;がた;かたち;なり,HÌNH,7,hình dạng,3,true,kanjidic+vi
+k-n3-1102,景,ケイ,,CẢNH,12,cảnh,3,true,kanjidic+vi
+k-n3-1103,落,ラク,お(ちる);お(ち);お(とす),LẠC,12,rơi,3,true,kanjidic+vi
+k-n3-1104,好,コウ,この(む);す(く);よ(い);い(い),HẢO,6,thích,3,true,kanjidic+vi
+k-n3-1105,頭,トウ;ズ;ト,あたま;かしら;がしら;かぶり,ĐẦU,16,đầu,3,true,kanjidic+vi
+k-n3-1106,負,フ,ま(ける);ま(かす);お(う),PHỤ,9,thua; gánh,3,true,kanjidic+vi
+k-n3-1107,渡,ト,わた(る);わた(す),ĐỘ,12,băng qua; trao,3,true,kanjidic+vi
+k-n3-1108,差,サ,さ(す);さ(し),SAI,10,chênh lệch,3,true,kanjidic+vi
+k-n3-1109,末,マツ;バツ,すえ,MẠT,5,cuối,4,true,kanjidic+vi
+k-n3-1110,守,シュ;ス,まも(る);まも(り);もり;かみ,THỦ,6,"giữ, bảo vệ",4,true,kanjidic+vi
+k-n3-1111,若,ジャク;ニャク;ニャ,わか(い);わか;も(しくわ);も(し),NHƯỢC,8,trẻ,4,true,kanjidic+vi
+k-n3-1112,種,シュ,たね;ぐさ,CHỦNG,14,"loài, giống",4,true,kanjidic+vi
+k-n3-1113,美,ビ;ミ,うつく(しい),MỸ,9,đẹp,4,true,kanjidic+vi
+k-n3-1114,命,メイ;ミョウ,いのち,MỆNH,8,"mệnh, sinh mạng",4,true,kanjidic+vi
+k-n3-1115,福,フク,,PHÚC,13,phúc,4,true,kanjidic+vi
+k-n3-1116,望,ボウ;モウ,のぞ(む);もち,VỌNG,11,mong,4,true,kanjidic+vi
+k-n3-1117,非,ヒ,あら(ず),PHI,8,"phi, không",4,true,kanjidic+vi
+k-n3-1118,観,カン,み(る);しめ(す),QUAN,18,quan sát,4,true,kanjidic+vi
+k-n3-1119,察,サツ,,SÁT,14,"xét, đoán",4,true,kanjidic+vi
+k-n3-1120,横,オウ,よこ,HOÀNH,15,ngang,4,true,kanjidic+vi
+k-n3-1121,深,シン,ふか(い);ぶか(い);ふか(まる);ふか(める),THÂM,11,sâu,4,true,kanjidic+vi
+k-n3-1122,申,シン,もう(す);もう(し);さる,THÂN,5,nói (khiêm),4,true,kanjidic+vi
+k-n3-1123,様,ヨウ;ショウ,さま;さん,DẠNG,14,dạng; ngài,4,true,kanjidic+vi
+k-n3-1124,財,ザイ;サイ;ゾク,たから,TÀI,10,tài sản,4,true,kanjidic+vi
+k-n3-1125,港,コウ,みなと,CẢNG,12,cảng,4,true,kanjidic+vi
+k-n3-1126,識,シキ,し(る);しる(す),THỨC,19,biết,4,true,kanjidic+vi
+k-n3-1127,呼,コ,よ(ぶ),HÔ,8,gọi,4,true,kanjidic+vi
+k-n3-1128,達,タツ;ダ,たち,ĐẠT,12,đạt,4,true,kanjidic+vi
+k-n3-1129,良,リョウ,よ(い);い(い),LƯƠNG,7,tốt,4,true,kanjidic+vi
+k-n3-1130,候,コウ,そうろう,HẬU,10,khí hậu,4,true,kanjidic+vi
+k-n3-1131,程,テイ,ほど,TRÌNH,12,mức độ,4,true,kanjidic+vi
+k-n3-1132,満,マン;バン,み(ちる);み(つ);み(たす),MÃN,12,đầy,4,true,kanjidic+vi
+k-n3-1133,突,トツ;カ,つ(く),ĐỘT,8,đột ngột; đâm,4,true,kanjidic+vi
+k-n3-1134,光,コウ,ひか(る);ひかり,QUANG,6,ánh sáng,4,true,kanjidic+vi
+k-n3-1135,路,ロ;ル,じ;みち,LỘ,13,đường,4,true,kanjidic+vi
+k-n3-1136,科,カ,,KHOA,9,khoa,4,true,kanjidic+vi
+k-n3-1137,積,セキ,つ(む);づ(み);つ(もる);つ(もり),TÍCH,16,chất đống; tích,4,true,kanjidic+vi
+k-n3-1138,他,タ,ほか,THA,5,khác,4,true,kanjidic+vi
+k-n3-1139,処,ショ,ところ;こ;お(る),XỨ,5,xử lý,4,true,kanjidic+vi
+k-n3-1140,太,タイ;タ,ふと(い);ふと(る),THÁI,4,"béo, to",4,true,kanjidic+vi
+k-n3-1141,客,キャク;カク,,KHÁCH,9,khách,4,true,kanjidic+vi
+k-n3-1142,否,ヒ,いな;いや,PHỦ,7,phủ định,4,true,kanjidic+vi
+k-n3-1143,師,シ,いくさ,SƯ,10,thầy,4,true,kanjidic+vi
+k-n3-1144,登,トウ;ト;ドウ,のぼ(る);あ(がる),ĐĂNG,12,leo,4,true,kanjidic+vi
+k-n3-1145,速,ソク,はや(い);はや;はや(める);すみ(やか),TỐC,10,nhanh,5,true,kanjidic+vi
+k-n3-1146,存,ソン;ゾン,ながら(える);あ(る);たも(つ);と(う),TỒN,6,tồn tại; biết,5,true,kanjidic+vi
+k-n3-1147,飛,ヒ,と(ぶ);と(ばす),PHI,9,bay,5,true,kanjidic+vi
+k-n3-1148,殺,サツ;サイ;セツ,ころ(す);ごろ(し);そ(ぐ),SÁT,10,giết,5,true,kanjidic+vi
+k-n3-1149,号,ゴウ,さけ(ぶ);よびな,HIỆU,5,số hiệu,5,true,kanjidic+vi
+k-n3-1150,単,タン,ひとえ,ĐƠN,9,đơn,5,true,kanjidic+vi
+k-n3-1151,座,ザ,すわ(る),TỌA,10,ngồi,5,true,kanjidic+vi
+k-n3-1152,破,ハ,やぶ(る);やぶ(れる);わ(れる),PHÁ,10,phá,5,true,kanjidic+vi
+k-n3-1153,除,ジョ;ジ,のぞ(く);よ(け),TRỪ,10,loại trừ,5,true,kanjidic+vi
+k-n3-1154,完,カン,,HOÀN,7,hoàn thành,5,true,kanjidic+vi
+k-n3-1155,降,コウ;ゴ,お(りる);お(ろす);ふ(る);ふ(り),GIÁNG,10,xuống,5,true,kanjidic+vi
+k-n3-1156,捕,ホ,と(らえる);と(らわれる);と(る);とら(える),BỘ,10,bắt,5,true,kanjidic+vi
+k-n3-1157,苦,ク,くる(しい);ぐる(しい);くる(しむ);くる(しめる),KHỔ,8,khổ; đắng,5,true,kanjidic+vi
+k-n3-1158,迎,ゲイ,むか(える),NGHÊNH,7,đón,5,true,kanjidic+vi
+k-n3-1159,園,エン,その,VIÊN,13,vườn,5,true,kanjidic+vi
+k-n3-1160,具,グ,そな(える);つぶさ(に),CỤ,8,dụng cụ,5,true,kanjidic+vi
+k-n3-1161,辞,ジ,や(める);いな(む),TỪ,13,từ; từ chức,5,true,kanjidic+vi
+k-n3-1162,因,イン,よ(る);ちな(む),NHÂN,6,nguyên nhân,5,true,kanjidic+vi
+k-n3-1163,馬,バ,うま;ま,MÃ,10,ngựa,5,true,kanjidic+vi
+k-n3-1164,愛,アイ,いと(しい);かな(しい);め(でる);お(しむ),ÁI,13,yêu,5,true,kanjidic+vi
+k-n3-1165,富,フ;フウ,と(む);とみ,PHÚ,12,giàu,5,true,kanjidic+vi
+k-n3-1166,彼,ヒ,かれ;かの;か(の),BỈ,8,anh ấy,5,true,kanjidic+vi
+k-n3-1167,未,ミ;ビ,いま(だ);ま(だ);ひつじ,VỊ,5,chưa,5,true,kanjidic+vi
+k-n3-1168,舞,ブ,ま(う);まい,VŨ,15,múa,5,true,kanjidic+vi
+k-n3-1169,亡,ボウ;モウ,な(い);な(き);ほろ(びる);ほろ(ぶ),VONG,3,"chết, mất",5,true,kanjidic+vi
+k-n3-1170,冷,レイ,つめ(たい);ひ(える);ひ(や);ひ(ややか),LÃNH,7,lạnh,5,true,kanjidic+vi
+k-n3-1171,適,テキ,かな(う),THÍCH,14,thích hợp,5,true,kanjidic+vi
+k-n3-1172,婦,フ,よめ,PHỤ,11,phụ nữ,5,true,kanjidic+vi
+k-n3-1173,寄,キ,よ(る);よ(り);よ(せる),KÝ,11,ghé,5,true,kanjidic+vi
+k-n3-1174,込,,こ(む);こ(み);こ(める),(quốc tự),5,đông đúc; bao gồm,5,true,kanjidic+vi
+k-n3-1175,顔,ガン,かお,NHAN,18,mặt,5,true,kanjidic+vi
+k-n3-1176,類,ルイ,たぐ(い),LOẠI,18,loại,5,true,kanjidic+vi
+k-n3-1177,余,ヨ,あま(る);あま(り);あま(す);あんま(り),DƯ,7,dư,5,true,kanjidic+vi
+k-n3-1178,王,オウ;-ノウ,,VƯƠNG,4,vua,5,true,kanjidic+vi
+k-n3-1179,返,ヘン,かえ(す);かえ(る),PHẢN,7,trả lại,5,true,kanjidic+vi
+k-n3-1180,妻,サイ,つま,THÊ,8,vợ,5,true,kanjidic+vi
+k-n3-1181,背,ハイ,せ;せい;そむ(く);そむ(ける),BỐI,9,lưng; chiều cao,6,true,kanjidic+vi
+k-n3-1182,熱,ネツ,あつ(い),NHIỆT,15,nóng,6,true,kanjidic+vi
+k-n3-1183,宿,シュク,やど;やど(る);やど(す),TÚC,11,trọ,6,true,kanjidic+vi
+k-n3-1184,薬,ヤク,くすり,DƯỢC,16,thuốc,6,true,kanjidic+vi
+k-n3-1185,頼,ライ,たの(む);たの(もしい);たよ(る),LẠI,16,nhờ,6,true,kanjidic+vi
+k-n3-1186,覚,カク,おぼ(える);さ(ます);さ(める);さと(る),GIÁC,12,nhớ; tỉnh,6,true,kanjidic+vi
+k-n3-1187,船,セン,ふね;ふな,THUYỀN,11,thuyền,6,true,kanjidic+vi
+k-n3-1188,途,ト,みち,ĐỒ,10,đường,6,true,kanjidic+vi
+k-n3-1189,許,キョ,ゆる(す);もと,HỨA,11,cho phép,6,true,kanjidic+vi
+k-n3-1190,抜,バツ;ハツ;ハイ,ぬ(く);ぬ(き);ぬ(ける);ぬ(かす),BẠT,7,rút ra,6,true,kanjidic+vi
+k-n3-1191,便,ベン;ビン,たよ(り),TIỆN,9,tiện,6,true,kanjidic+vi
+k-n3-1192,罪,ザイ,つみ,TỘI,13,tội,6,true,kanjidic+vi
+k-n3-1193,努,ド,つと(める),NỖ,7,nỗ lực,6,true,kanjidic+vi
+k-n3-1194,精,セイ;ショウ,しら(げる);くわ(しい),TINH,14,tinh thần; tinh,6,true,kanjidic+vi
+k-n3-1195,散,サン,ち(る);ち(らす);ち(らかす);ち(らかる),TÁN,12,tản ra,6,true,kanjidic+vi
+k-n3-1196,静,セイ;ジョウ,しず;しず(か);しず(まる);しず(める),TĨNH,14,yên tĩnh,6,true,kanjidic+vi
+k-n3-1197,婚,コン,,HÔN,11,hôn nhân,6,true,kanjidic+vi
+k-n3-1198,喜,キ,よろこ(ぶ);よろこ(ばす),HỶ,12,vui mừng,6,true,kanjidic+vi
+k-n3-1199,浮,フ,う(く);う(かれる);う(かぶ);む,PHÙ,10,nổi,6,true,kanjidic+vi
+k-n3-1200,幸,コウ,さいわ(い);さち;しあわ(せ),HẠNH,8,hạnh phúc,6,true,kanjidic+vi
+k-n3-1201,押,オウ,お(す);お(し);お(っ);お(さえる),ÁP,8,đẩy,6,true,kanjidic+vi
+k-n3-1202,倒,トウ,たお(れる);だお(れ);たお(す);さかさま,ĐẢO,10,"đổ, ngã",6,true,kanjidic+vi
+k-n3-1203,等,トウ,ひと(しい);など;ら,ĐẲNG,12,vân vân; bằng nhau,6,true,kanjidic+vi
+k-n3-1204,老,ロウ,お(いる);ふ(ける),LÃO,6,già,6,true,kanjidic+vi
+k-n3-1205,曲,キョク,ま(がる);ま(げる);くま,KHÚC,6,cong; bản nhạc,6,true,kanjidic+vi
+k-n3-1206,庭,テイ,にわ,ĐÌNH,10,vườn,6,true,kanjidic+vi
+k-n3-1207,徒,ト,いたずら;あだ,ĐỒ,10,đồ đệ; đi bộ,6,true,kanjidic+vi
+k-n3-1208,勤,キン;ゴン,つと(める);づと(め);つと(まる);いそ(しむ),CẦN,12,làm việc,6,true,kanjidic+vi
+k-n3-1209,居,キョ;コ,い(る);い;お(る),CƯ,8,ở,6,true,kanjidic+vi
+k-n3-1210,雑,ザツ;ゾウ,まじ(える);まじ(る),TẠP,14,tạp,6,true,kanjidic+vi
+k-n3-1211,招,ショウ,まね(く),CHIÊU,8,mời,6,true,kanjidic+vi
+k-n3-1212,困,コン,こま(る),KHỐN,7,khó khăn,6,true,kanjidic+vi
+k-n3-1213,欠,ケツ;ケン,か(ける);か(く),KHIẾM,4,thiếu,6,true,kanjidic+vi
+k-n3-1214,更,コウ,さら;さら(に);ふ(ける);ふ(かす),CANH,7,thêm nữa; thay đổi,6,true,kanjidic+vi
+k-n3-1215,刻,コク,きざ(む);きざ(み),KHẮC,8,khắc,6,true,kanjidic+vi
+k-n3-1216,抱,ホウ,だ(く);いだ(く);かか(える),BÃO,8,ôm,6,true,kanjidic+vi
+k-n3-1217,犯,ハン;ボン,おか(す),PHẠM,5,phạm,7,true,kanjidic+vi
+k-n3-1218,恐,キョウ,おそ(れる);おそ(る);おそ(ろしい);こわ(い),KHỦNG,10,sợ,7,true,kanjidic+vi
+k-n3-1219,息,ソク,いき,TỨC,10,hơi thở,7,true,kanjidic+vi
+k-n3-1220,遠,エン;オン,とお(い),VIỄN,13,xa,7,true,kanjidic+vi
+k-n3-1221,戻,レイ,もど(す);もど(る),LỆ,7,quay lại,7,true,kanjidic+vi
+k-n3-1222,願,ガン,ねが(う);ねがい,NGUYỆN,19,nguyện,7,true,kanjidic+vi
+k-n3-1223,絵,カイ;エ,,HỘI,12,tranh,7,true,kanjidic+vi
+k-n3-1224,越,エツ;オツ,こ(す);ご(し);こ(える);ご(え),VIỆT,12,vượt qua,7,true,kanjidic+vi
+k-n3-1225,欲,ヨク,ほっ(する);ほ(しい),DỤC,11,muốn,7,true,kanjidic+vi
+k-n3-1226,笑,ショウ,わら(う);え(む),TIẾU,10,cười,7,true,kanjidic+vi
+k-n3-1227,互,ゴ,たが(い);かたみ(に),HỖ,4,lẫn nhau,7,true,kanjidic+vi
+k-n3-1228,似,ジ,に(る);ひ(る),TỰ,7,giống,7,true,kanjidic+vi
+k-n3-1229,列,レツ;レ,,LIỆT,6,hàng,7,true,kanjidic+vi
+k-n3-1230,探,タン,さぐ(る);さが(す),THAM,11,tìm,7,true,kanjidic+vi
+k-n3-1231,逃,トウ,に(げる);に(がす);のが(す);のが(れる),ĐÀO,9,trốn,7,true,kanjidic+vi
+k-n3-1232,遊,ユウ;ユ,あそ(ぶ);あそ(ばす),DU,12,chơi,7,true,kanjidic+vi
+k-n3-1233,迷,メイ,まよ(う),MÊ,9,lạc,7,true,kanjidic+vi
+k-n3-1234,夢,ム;ボウ,ゆめ;ゆめ(みる);くら(い),MỘNG,13,giấc mơ,7,true,kanjidic+vi
+k-n3-1235,君,クン,きみ;ぎみ,QUÂN,7,bạn (ngôi 2),7,true,kanjidic+vi
+k-n3-1236,閉,ヘイ,と(じる);と(ざす);し(める);し(まる),BẾ,11,đóng,7,true,kanjidic+vi
+k-n3-1237,緒,ショ;チョ,お;いとぐち,TỰ,14,đầu mối; cùng,7,true,kanjidic+vi
+k-n3-1238,折,セツ;シャク,お(る);おり;お(り);お(れる),CHIẾT,7,"gập, gãy",7,true,kanjidic+vi
+k-n3-1239,草,ソウ,くさ;ぐさ,THẢO,9,cỏ,7,true,kanjidic+vi
+k-n3-1240,暮,ボ,く(れる);く(らす),MỘ,14,chiều tối; sống,7,true,kanjidic+vi
+k-n3-1241,酒,シュ,さけ;さか,TỬU,10,rượu,7,true,kanjidic+vi
+k-n3-1242,悲,ヒ,かな(しい);かな(しむ),BI,12,buồn,7,true,kanjidic+vi
+k-n3-1243,晴,セイ,は(れる);は(れ);ば(れ);は(らす),TÌNH,12,nắng,7,true,kanjidic+vi
+k-n3-1244,掛,カイ;ケイ,か(ける);か(け);が(け);か(かる),QUẢI,11,treo,7,true,kanjidic+vi
+k-n3-1245,到,トウ,いた(る),ĐÁO,8,đến,7,true,kanjidic+vi
+k-n3-1246,寝,シン,ね(る);ね(かす);い(ぬ);みたまや,TẨM,13,ngủ,7,true,kanjidic+vi
+k-n3-1247,暗,アン,くら(い);くら(む);くれ(る),ÁM,13,tối,7,true,kanjidic+vi
+k-n3-1248,盗,トウ,ぬす(む);ぬす(み),ĐẠO,11,trộm,7,true,kanjidic+vi
+k-n3-1249,吸,キュウ,す(う),HẤP,6,hút,7,true,kanjidic+vi
+k-n3-1250,陽,ヨウ,ひ,DƯƠNG,12,mặt trời,7,true,kanjidic+vi
+k-n3-1251,御,ギョ;ゴ,おん;お;み,NGỰ,12,"ngự, kính ngữ",7,true,kanjidic+vi
+k-n3-1252,歯,シ,よわい;は;よわ(い);よわい(する),XỈ,12,răng,7,true,kanjidic+vi
+k-n3-1253,忘,ボウ,わす(れる),VONG,7,quên,8,true,kanjidic+vi
+k-n3-1254,雪,セツ,ゆき,TUYẾT,11,tuyết,8,true,kanjidic+vi
+k-n3-1255,吹,スイ,ふ(く),XUY,7,thổi,8,true,kanjidic+vi
+k-n3-1256,娘,ジョウ,むすめ;こ,NƯƠNG,10,con gái,8,true,kanjidic+vi
+k-n3-1257,誤,ゴ,あやま(る),NGỘ,14,sai,8,true,kanjidic+vi
+k-n3-1258,洗,セン,あら(う),TẨY,9,rửa,8,true,kanjidic+vi
+k-n3-1259,慣,カン,な(れる);な(らす),QUÁN,14,quen,8,true,kanjidic+vi
+k-n3-1260,礼,レイ;ライ,,LỄ,5,lễ,8,true,kanjidic+vi
+k-n3-1261,窓,ソウ;ス,まど;てんまど;けむだし,SONG,11,cửa sổ,8,true,kanjidic+vi
+k-n3-1262,昔,セキ;シャク,むかし,TÍCH,8,ngày xưa,8,true,kanjidic+vi
+k-n3-1263,貧,ヒン;ビン,まず(しい),BẦN,11,nghèo,8,true,kanjidic+vi
+k-n3-1264,怒,ド;ヌ,いか(る);おこ(る),NỘ,9,giận,8,true,kanjidic+vi
+k-n3-1265,泳,エイ,およ(ぐ),VỊNH,8,bơi,8,true,kanjidic+vi
+k-n3-1266,祖,ソ,,TỔ,9,tổ tiên,8,true,kanjidic+vi
+k-n3-1267,杯,ハイ,さかずき,BÔI,8,"chén, cốc",8,true,kanjidic+vi
+k-n3-1268,皆,カイ,みな;みんな,GIAI,9,mọi người,8,true,kanjidic+vi
+k-n3-1269,鳴,メイ,な(く);な(る);な(らす),MINH,14,kêu,8,true,kanjidic+vi
+k-n3-1270,腹,フク,はら,PHÚC,13,bụng,8,true,kanjidic+vi
+k-n3-1271,煙,エン,けむ(る);けむり;けむ(い),YÊN,13,khói,8,true,kanjidic+vi
+k-n3-1272,眠,ミン,ねむ(る);ねむ(い),MIÊN,10,ngủ,8,true,kanjidic+vi
+k-n3-1273,怖,フ;ホ,こわ(い);こわ(がる);お(じる);おそ(れる),BỐ,8,sợ hãi,8,true,kanjidic+vi
+k-n3-1274,耳,ジ,みみ,NHĨ,6,tai,8,true,kanjidic+vi
+k-n3-1275,頂,チョウ,いただ(く);いただき,ĐỈNH,11,đỉnh; nhận (khiêm),8,true,kanjidic+vi
+k-n3-1276,箱,ソウ,はこ,TƯƠNG,15,hộp,8,true,kanjidic+vi
+k-n3-1277,晩,バン,,VÃN,12,tối,8,true,kanjidic+vi
+k-n3-1278,寒,カン,さむ(い),HÀN,12,lạnh,8,true,kanjidic+vi
+k-n3-1279,髪,ハツ,かみ,PHÁT,14,tóc,8,true,kanjidic+vi
+k-n3-1280,忙,ボウ;モウ,いそが(しい);せわ(しい);おそ(れる);うれえるさま,MANG,6,bận,8,true,kanjidic+vi
+k-n3-1281,才,サイ,,TÀI,3,tài năng; tuổi,8,true,kanjidic+vi
+k-n3-1282,靴,カ,くつ,NGOA,13,giày,8,true,kanjidic+vi
+k-n3-1283,恥,チ,は(じる);はじ;は(じらう);は(ずかしい),SỈ,10,xấu hổ,8,true,kanjidic+vi
+k-n3-1284,偶,グウ,たま,NGẪU,11,ngẫu nhiên,8,true,kanjidic+vi
+k-n3-1285,偉,イ,えら(い),VĨ,12,vĩ đại,8,true,kanjidic+vi
+k-n3-1286,猫,ビョウ,ねこ,MIÊU,11,mèo,8,true,kanjidic+vi
+k-n3-1287,幾,キ,いく;いく(つ);いく(ら),KỶ,12,bao nhiêu,8,true,kanjidic+vi

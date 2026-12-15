@@ -13,7 +13,7 @@
   explanationVi: 操作 = そうさ (thao tác).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-02
   skill: vocab
   format: kanji-reading
@@ -28,7 +28,7 @@
   explanationVi: 主張 = しゅちょう (chủ trương, khẳng định).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-03
   skill: vocab
   format: kanji-reading
@@ -43,7 +43,7 @@
   explanationVi: 載せる = のせる (đặt lên).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-04
   skill: vocab
   format: kanji-reading
@@ -58,7 +58,7 @@
   explanationVi: 極めて = きわめて (cực kỳ).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-05
   skill: vocab
   format: kanji-reading
@@ -73,7 +73,7 @@
   explanationVi: 貿易 = ぼうえき (mậu dịch).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-06
   skill: vocab
   format: kanji-write
@@ -88,7 +88,7 @@
   explanationVi: ちゅうだん = 中断 (gián đoạn).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-07
   skill: vocab
   format: kanji-write
@@ -103,7 +103,7 @@
   explanationVi: あたえる = 与える.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-08
   skill: vocab
   format: kanji-write
@@ -118,7 +118,7 @@
   explanationVi: かんきょう = 環境.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-09
   skill: vocab
   format: word-formation
@@ -133,7 +133,7 @@
   explanationVi: 未提出 = chưa nộp.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-10
   skill: vocab
   format: word-formation
@@ -148,7 +148,7 @@
   explanationVi: 使い勝手がいい = dễ sử dụng.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-11
   skill: vocab
   format: context
@@ -163,7 +163,7 @@
   explanationVi: Nhận được sự chấp thuận → 了承を得る.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-12
   skill: vocab
   format: context
@@ -178,7 +178,7 @@
   explanationVi: Bất đắc dĩ phải hủy → やむを得ず.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-13
   skill: vocab
   format: context
@@ -193,7 +193,7 @@
   explanationVi: Kiểm tra kỹ lưỡng → 念入りに.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-14
   skill: vocab
   format: paraphrase
@@ -208,7 +208,7 @@
   explanationVi: つじつまが合わない = không logic, mâu thuẫn.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-15
   skill: vocab
   format: paraphrase
@@ -223,7 +223,7 @@
   explanationVi: あいにく ≈ 残念ながら.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2a2-16
   skill: vocab
   format: usage
@@ -238,7 +238,7 @@
   explanationVi: 見合わせる = tạm ngừng (vận hành). (So sánh ảnh = 見比べる.)
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-01
   skill: grammar
   format: grammar-select
@@ -253,7 +253,7 @@
   explanationVi: Phớt lờ lời nhắc → をよそに.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-02
   skill: grammar
   format: grammar-select
@@ -268,7 +268,7 @@
   explanationVi: Ngay cả chuyên gia cũng khó → でさえ.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-03
   skill: grammar
   format: grammar-select
@@ -283,7 +283,7 @@
   explanationVi: Đã hứa thì phải giữ → 以上.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-04
   skill: grammar
   format: grammar-select
@@ -298,7 +298,7 @@
   explanationVi: Chắc là buồn lắm vậy mà... → だろうに.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-05
   skill: grammar
   format: grammar-select
@@ -313,7 +313,7 @@
   explanationVi: Tùy vào kết quả → 次第で.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-06
   skill: grammar
   format: grammar-select
@@ -328,7 +328,7 @@
   explanationVi: Khiêm nhường của 見る → 拝見する.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-07
   skill: grammar
   format: grammar-order
@@ -343,7 +343,7 @@
   explanationVi: 'Thứ tự đúng: そんな ことで あきらめる ような → ô ★ là あきらめる.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-08
   skill: grammar
   format: grammar-order
@@ -358,7 +358,7 @@
   explanationVi: 'Thứ tự đúng: 味 もさることながら 店員の サービスでも → ô ★ là 店員の.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-p1
   skill: grammar
   format: grammar-passage
@@ -374,7 +374,7 @@
   explanationVi: Thói quen tự quyết → ことにしている.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-p2
   skill: grammar
   format: grammar-passage
@@ -390,7 +390,7 @@
   explanationVi: Khi (nhân dịp) đi du lịch Tohoku → 旅した際.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-p3
   skill: grammar
   format: grammar-passage
@@ -406,7 +406,7 @@
   explanationVi: Chuyện trò là cơ duyên dẫn đến hôm sau được dẫn đi → それがきっかけで.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-p4
   skill: grammar
   format: grammar-passage
@@ -422,7 +422,7 @@
   explanationVi: Chính vì là sự cố ngoài dự kiến nên mới có cuộc gặp → だからこそ.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2b2-p5
   skill: grammar
   format: grammar-passage
@@ -438,7 +438,7 @@
   explanationVi: Kết luận nhẹ nhàng của người viết → のではないだろうか.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2c2-01
   skill: reading
   format: reading-short
@@ -454,7 +454,7 @@
   explanationVi: Không dự được → điền giấy ủy quyền, bỏ vào hộp thư văn phòng quản lý trước 7/3.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2c2-02
   skill: reading
   format: reading-medium
@@ -470,7 +470,7 @@
   explanationVi: 'Đoạn 3: nhìn dao mòn thế nào để xem lại mình dùng lực sai ở đâu.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2c2-03
   skill: reading
   format: reading-medium
@@ -486,7 +486,7 @@
   explanationVi: 'Đoạn cuối: thái độ trân trọng dụng cụ làm công việc cẩn thận, dần dần đào tạo nên người thợ.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2c2-04
   skill: reading
   format: reading-integrated
@@ -502,7 +502,7 @@
   explanationVi: 'A: giờ giảng nên đưa lên mạng. B: giảng truyền đạt kiến thức thì online cũng đủ.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2c2-05
   skill: reading
   format: reading-integrated
@@ -518,7 +518,7 @@
   explanationVi: 'B: năng lực suy nghĩ nảy nở qua thảo luận, hỏi đáp trực tiếp → chỉ nên online một phần.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-01
   skill: listening
   format: listen-task
@@ -542,7 +542,7 @@
   explanationVi: Trước khi gửi in phải nhờ phòng kinh doanh xác nhận (giá có thể đổi).
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-02
   skill: listening
   format: listen-task
@@ -565,7 +565,7 @@
   explanationVi: Bảng tên đã có, giáo trình bên đào tạo mang, nước tổng vụ lo → chuẩn bị máy chiếu + micro.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-03
   skill: listening
   format: listen-point
@@ -588,7 +588,7 @@
   explanationVi: 一番は... 今度は自分が返す番.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-04
   skill: listening
   format: listen-point
@@ -612,7 +612,7 @@
   explanationVi: Pin nhanh hết, phải mang pin dự phòng.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-05
   skill: listening
   format: listen-gist
@@ -628,7 +628,7 @@
   explanationVi: 'Đánh giá trên mạng: hữu ích nhưng có đánh giá giả/cực đoan → so sánh nhiều ý kiến.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-06
   skill: listening
   format: listen-gist
@@ -650,7 +650,7 @@
   explanationVi: Tiện nhưng khó tách việc/nghỉ → muốn đến công ty khoảng 2 ngày/tuần.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-07
   skill: listening
   format: listen-reply
@@ -666,7 +666,7 @@
   explanationVi: Đối tác chưa trả lời → bảo liên lạc lại.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-08
   skill: listening
   format: listen-reply
@@ -682,7 +682,7 @@
   explanationVi: Nhận quà khiêm tốn → cảm ơn.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-09
   skill: listening
   format: listen-reply
@@ -698,7 +698,7 @@
   explanationVi: Hiếm khi trễ → lo có chuyện gì.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-m2d2-10
   skill: listening
   format: listen-integrated
@@ -722,4 +722,4 @@
   explanationVi: 27 Yamada đã chuyển đi; 21 thứ Bảy khó tập trung; 20 có người đi công tác → còn 24.
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true

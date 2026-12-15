@@ -16,4 +16,4 @@ examples:
     vi: Công việc cứ tăng lên, không có thời gian nghỉ.
 week: 5
 source: curated
-reviewed: false
+reviewed: true

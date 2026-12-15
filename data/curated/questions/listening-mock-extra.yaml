@@ -13,7 +13,7 @@
   explanationVi: '目を通す = đọc lướt qua. Trả lời: sẽ đọc trong hôm nay.'
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-037
   skill: listening
   format: listen-reply
@@ -28,7 +28,7 @@
   explanationVi: '手際がいい = khéo léo, làm việc nhanh gọn.'
   week: 21
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-038
   skill: listening
   format: listen-reply
@@ -43,7 +43,7 @@
   explanationVi: '〜だけあって = đúng là vì… nên. Rẻ nên đông khách.'
   week: 22
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-039
   skill: listening
   format: listen-reply
@@ -58,7 +58,7 @@
   explanationVi: 'Xin giải thích lại → đồng ý giải thích lại từ đầu.'
   week: 22
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-040
   skill: listening
   format: listen-reply
@@ -73,7 +73,7 @@
   explanationVi: '〜かと思いきや = tưởng là… ai ngờ. Kế hoạch được duyệt dễ dàng.'
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-041
   skill: listening
   format: listen-reply
@@ -88,7 +88,7 @@
   explanationVi: 'Hỏi tiến triển việc đã nói → trả lời tình hình (bên kia chưa trả lời).'
   week: 23
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-042
   skill: listening
   format: listen-reply
@@ -103,7 +103,7 @@
   explanationVi: '〜ないこともない = không phải là không thể; vẫn nhờ giúp → đồng ý khiêng cùng.'
   week: 24
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-043
   skill: listening
   format: listen-reply
@@ -118,7 +118,7 @@
   explanationVi: '〜わけにはいかないでしょうか = có thể … được không (xin phép lịch sự).'
   week: 24
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-044
   skill: listening
   format: listen-reply
@@ -133,7 +133,7 @@
   explanationVi: 'Vẫn còn ở lại công ty à? → giải thích lý do ở lại.'
   week: 25
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-045
   skill: listening
   format: listen-reply
@@ -148,7 +148,7 @@
   explanationVi: 'お役に立つ = có ích. Trả lời: rất có ích, tham khảo được nhiều.'
   week: 25
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-046
   skill: listening
   format: listen-reply
@@ -163,7 +163,7 @@
   explanationVi: '〜ったらない = cực kỳ, hết sức (khó dùng).'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n2-047
   skill: listening
   format: listen-reply
@@ -178,7 +178,7 @@
   explanationVi: '念のため = để phòng. Chuẩn bị thêm một bản dự phòng.'
   week: 26
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-030
   skill: listening
   format: listen-task
@@ -201,7 +201,7 @@
   explanationVi: Phòng họp đã đặt; trước hết hỏi số người qua email, copy sau.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-031
   skill: listening
   format: listen-task
@@ -225,7 +225,7 @@
   explanationVi: Trứng đã mua hôm qua → chỉ mua sữa và bánh mì.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-032
   skill: listening
   format: listen-point
@@ -248,7 +248,7 @@
   explanationVi: Quên ví ở nhà nên quay về lấy.
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-033
   skill: listening
   format: listen-point
@@ -271,7 +271,7 @@
   explanationVi: Thích nhất là nhìn thấy biển từ cửa sổ.
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-034
   skill: listening
   format: listen-point
@@ -294,7 +294,7 @@
   explanationVi: Vất vả nhất là phải nhớ toàn bộ thực đơn (hơn 100 món).
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-035
   skill: listening
   format: listen-reply
@@ -309,7 +309,7 @@
   explanationVi: 'Mượn ô được không → được, cứ dùng.'
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-036
   skill: listening
   format: listen-reply
@@ -324,7 +324,7 @@
   explanationVi: 'Được nhường đi trước → すみません、じゃあ、お先に.'
   week: 7
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-037
   skill: listening
   format: listen-reply
@@ -339,7 +339,7 @@
   explanationVi: 'Sắc mặt kém → giải thích: hình như bị sốt.'
   week: 8
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-038
   skill: listening
   format: listen-reply
@@ -354,7 +354,7 @@
   explanationVi: 'Hỏi nộp ở đâu → chỉ nơi nộp.'
   week: 9
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-039
   skill: listening
   format: listen-reply
@@ -369,7 +369,7 @@
   explanationVi: 'Rủ đi xem phim → nhận lời: xem phim gì nhỉ.'
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-040
   skill: listening
   format: listen-reply
@@ -384,4 +384,4 @@
   explanationVi: 'Chỗ này trống không? → Vâng, mời ngồi.'
   week: 10
   source: curated
-  reviewed: false
+  reviewed: true

@@ -21,7 +21,7 @@
   explanationVi: Trước khi tập thuyết trình phải trả sách cho thư viện (hạn hôm nay) → việc làm ngay là trả sách.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-017
   skill: listening
   format: listen-task
@@ -44,7 +44,7 @@
   explanationVi: Trà có nhiều rồi; đĩa Tanaka mang → mua nước trái cây và cốc giấy.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-018
   skill: listening
   format: listen-task
@@ -65,7 +65,7 @@
   explanationVi: Trước hết phải xuất trình giấy tờ có địa chỉ, sau đó mới điền đơn.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-019
   skill: listening
   format: listen-point
@@ -87,7 +87,7 @@
   explanationVi: Mẹ gọi điện, nói chuyện 2 tiếng, nhận ra thì đã muộn.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-020
   skill: listening
   format: listen-point
@@ -109,7 +109,7 @@
   explanationVi: 一番いいのは窓からの景色.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-021
   skill: listening
   format: listen-gist
@@ -124,7 +124,7 @@
   explanationVi: 'Nói về cách uống nước: uống từng chút trước khi khát, nhất là trước khi ngủ và sau khi dậy.'
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-022
   skill: listening
   format: listen-gist
@@ -145,7 +145,7 @@
   explanationVi: Bất tiện chuyện mua sắm nhưng người tốt bụng nên thích.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-023
   skill: listening
   format: listen-say
@@ -160,7 +160,7 @@
   explanationVi: Đề nghị giúp → Vようか (一つ持とうか).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-024
   skill: listening
   format: listen-say
@@ -175,7 +175,7 @@
   explanationVi: Xin lỗi vì đến muộn → 遅くなって申し訳ありません.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-025
   skill: listening
   format: listen-say
@@ -190,7 +190,7 @@
   explanationVi: Vào phòng giáo viên → 失礼します.
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-026
   skill: listening
   format: listen-reply
@@ -205,7 +205,7 @@
   explanationVi: Được hỏi mượn ô → ええ、どうぞ使ってください.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-027
   skill: listening
   format: listen-reply
@@ -220,7 +220,7 @@
   explanationVi: Được nhận xét về sớm → giải thích lý do.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-028
   skill: listening
   format: listen-reply
@@ -235,7 +235,7 @@
   explanationVi: Đáp lời khen → cảm ơn + chuyện nhỏ.
   week: 5
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n3-029
   skill: listening
   format: listen-reply
@@ -250,4 +250,4 @@
   explanationVi: Được nhờ giúp → いいですよ、何をすれば？
   week: 6
   source: curated
-  reviewed: false
+  reviewed: true

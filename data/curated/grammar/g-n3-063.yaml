@@ -16,4 +16,4 @@ examples:
     vi: Dự báo thời tiết không phải lúc nào cũng đúng.
 week: 3
 source: curated
-reviewed: false
+reviewed: true

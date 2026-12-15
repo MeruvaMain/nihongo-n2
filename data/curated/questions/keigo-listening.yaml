@@ -13,7 +13,7 @@
   explanationVi: Hỏi hành động của thầy → tôn kính お読みになる.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-002
   skill: listening
   format: listen-say
@@ -28,7 +28,7 @@
   explanationVi: Tự giới thiệu → 〜と申します.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-003
   skill: listening
   format: listen-say
@@ -43,7 +43,7 @@
   explanationVi: Mời khách ăn → 召し上がってください. いただく là khiêm nhường.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-004
   skill: listening
   format: listen-say
@@ -58,7 +58,7 @@
   explanationVi: Đề nghị khách chờ → お待ちください.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-005
   skill: listening
   format: listen-say
@@ -73,7 +73,7 @@
   explanationVi: Đề nghị làm giúp → お持ちしましょうか (khiêm nhường).
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-006
   skill: listening
   format: listen-say
@@ -88,7 +88,7 @@
   explanationVi: Hỏi trưởng phòng → ご出席になりますか (tôn kính).
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-007
   skill: listening
   format: listen-say
@@ -103,7 +103,7 @@
   explanationVi: Mình đến thăm → 伺う (khiêm nhường).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-008
   skill: listening
   format: listen-say
@@ -118,7 +118,7 @@
   explanationVi: Mình đi ra ngoài rồi về → 行ってまいります.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-009
   skill: listening
   format: listen-say
@@ -133,7 +133,7 @@
   explanationVi: 'Nói với khách về sếp công ty mình → khiêm nhường, gọi tên không kèm chức danh: 山田は〜ております.'
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-010
   skill: listening
   format: listen-say
@@ -148,7 +148,7 @@
   explanationVi: Mình gửi cho khách → お送りいたします.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-011
   skill: listening
   format: listen-say
@@ -163,7 +163,7 @@
   explanationVi: Địa điểm tồn tại → ございます.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-012
   skill: listening
   format: listen-say
@@ -178,7 +178,7 @@
   explanationVi: Nhờ thầy giải thích lại → 〜ていただけませんか.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-013
   skill: listening
   format: listen-reply
@@ -193,7 +193,7 @@
   explanationVi: Xác nhận tên mình → はい、田中でございます (không tự gọi mình là 様).
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-014
   skill: listening
   format: listen-reply
@@ -208,7 +208,7 @@
   explanationVi: Được mời ăn → いただきます (khiêm nhường của mình).
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-015
   skill: listening
   format: listen-reply
@@ -223,7 +223,7 @@
   explanationVi: Khách công ty khác hỏi về sếp mình → gọi tên không kèm chức danh + khiêm nhường 伺う (đến thăm công ty khách).
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-016
   skill: listening
   format: listen-reply
@@ -238,7 +238,7 @@
   explanationVi: Mình đã xem → 拝見しました.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-017
   skill: listening
   format: listen-reply
@@ -253,7 +253,7 @@
   explanationVi: Được đề nghị giúp → cảm ơn.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-018
   skill: listening
   format: listen-reply
@@ -268,7 +268,7 @@
   explanationVi: Khách xin đến → はい、お待ちしております.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-019
   skill: listening
   format: listen-reply
@@ -283,7 +283,7 @@
   explanationVi: Sếp trả lời cấp dưới → thể thường 見たよ. Sếp không dùng khiêm nhường với cấp dưới.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-020
   skill: listening
   format: listen-reply
@@ -298,7 +298,7 @@
   explanationVi: Nói về bố mẹ mình → khiêm nhường 〜ております.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-021
   skill: listening
   format: listen-reply
@@ -313,7 +313,7 @@
   explanationVi: Được hỏi tên → 〜と申します.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-022
   skill: listening
   format: listen-reply
@@ -328,7 +328,7 @@
   explanationVi: Được hỏi chọn món → コーヒーをお願いします.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-023
   skill: listening
   format: listen-reply
@@ -343,7 +343,7 @@
   explanationVi: Đáp lời cảm ơn → こちらこそ.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-024
   skill: listening
   format: listen-reply
@@ -358,7 +358,7 @@
   explanationVi: Đáp lời cảm ơn vì đã giúp đỡ → こちらこそお世話になりました.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-025
   skill: listening
   format: listen-task
@@ -379,7 +379,7 @@
   explanationVi: Phòng họp đã đặt, trà người nữ lo → anh Tanaka ra ga đón khách.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-026
   skill: listening
   format: listen-task
@@ -399,7 +399,7 @@
   explanationVi: Nhân viên giữ túi, khách mặc áo khoác; nhân viên đưa cho khách thẻ số.
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-027
   skill: listening
   format: listen-point
@@ -418,7 +418,7 @@
   explanationVi: Trưởng phòng ở công ty khách, tàu dừng nên chưa về được.
   week: 1
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-028
   skill: listening
   format: listen-point
@@ -438,7 +438,7 @@
   explanationVi: Lỗi kanji thầy đã sửa; cần viết lại phần ý kiến cuối cho chi tiết.
   week: 2
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-029
   skill: listening
   format: listen-point
@@ -459,7 +459,7 @@
   explanationVi: Gọi để báo giờ đến muộn (9 giờ tối thay vì 5 giờ).
   week: 3
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n4-030
   skill: listening
   format: listen-point
@@ -479,4 +479,4 @@
   explanationVi: Bay lúc 9 giờ, đến Haneda 10 giờ 30; về công ty khoảng 12 giờ; họp 1 giờ.
   week: 4
   source: curated
-  reviewed: false
+  reviewed: true

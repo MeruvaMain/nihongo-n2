@@ -15,7 +15,7 @@
   "explanationVi": "Người ở là thầy (người trên) → tôn kính いらっしゃる. 参る/おる là khiêm nhường, ございます dùng cho đồ vật.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-002",
@@ -33,7 +33,7 @@
   "explanationVi": "Giám đốc nói → おっしゃる. 申す/申し上げる là khiêm nhường; không dùng お言いになる vì đã có từ đặc biệt.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-003",
@@ -51,7 +51,7 @@
   "explanationVi": "Khách ăn → tôn kính 召し上がる. いただく là khiêm nhường (mình ăn) — lỗi rất hay gặp.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-004",
@@ -69,7 +69,7 @@
   "explanationVi": "Trưởng phòng xem → ご覧になる. Không có dạng お見になる; 拝見する là khiêm nhường.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-005",
@@ -87,7 +87,7 @@
   "explanationVi": "Hỏi người trên làm gì → なさる, thể ます là なさいます (không phải なさります). いたす là khiêm nhường.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-006",
@@ -105,7 +105,7 @@
   "explanationVi": "Hỏi đối phương có biết không → ご存じですか (tôn kính). 存じております là khiêm nhường (mình biết).",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-007",
@@ -123,7 +123,7 @@
   "explanationVi": "お + Vます(bỏ ます) + になる → お帰りになる.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-008",
@@ -141,7 +141,7 @@
   "explanationVi": "お〜になる dùng thể ます bỏ ます → お読みになる.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-009",
@@ -159,7 +159,7 @@
   "explanationVi": "Danh động từ gốc Hán 出席 → ご出席になる.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-010",
@@ -177,7 +177,7 @@
   "explanationVi": "利用 là từ Hán → ご利用になる (khả năng: ご利用になれます).",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-011",
@@ -195,7 +195,7 @@
   "explanationVi": "Tôn kính bằng 〜られる: 来る → 来られる. 参る là khiêm nhường.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-012",
@@ -213,7 +213,7 @@
   "explanationVi": "行く → 行かれる (tôn kính). không có dạng お行きになる (đã có いらっしゃる); 参る/伺う là khiêm nhường.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-013",
@@ -231,7 +231,7 @@
   "explanationVi": "Đề nghị khách chờ → お待ちください.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-014",
@@ -249,7 +249,7 @@
   "explanationVi": "注意 là từ Hán → ご注意ください.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-015",
@@ -267,7 +267,7 @@
   "explanationVi": "Mời xem → ご覧ください (không có お見ください). 拝見 là khiêm nhường.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-016",
@@ -285,7 +285,7 @@
   "explanationVi": "Hỏi danh tính người khác → でいらっしゃいますか. でございます không dùng cho người được tôn kính.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-017",
@@ -303,7 +303,7 @@
   "explanationVi": "〜ている của người trên → 〜ていらっしゃる. 〜ております dùng cho mình/phe mình.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-018",
@@ -321,7 +321,7 @@
   "explanationVi": "Chủ ngữ là thầy (先生が) làm cho mình → 〜てくださる. 〜ていただく cần chủ ngữ là mình (先生に).",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-019",
@@ -339,7 +339,7 @@
   "explanationVi": "私は部長に〜ていただく: mình được trưởng phòng đưa đi.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-020",
@@ -357,7 +357,7 @@
   "explanationVi": "〜ていただく: người làm hành động đi với に.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-021",
@@ -375,7 +375,7 @@
   "explanationVi": "Mình đi → khiêm nhường 参る. Ba lựa chọn còn lại là tôn kính.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-022",
@@ -393,7 +393,7 @@
   "explanationVi": "Giới thiệu tên mình → 〜と申します. 申されます là sai (trộn khiêm nhường với tôn kính).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-023",
@@ -411,7 +411,7 @@
   "explanationVi": "Mình xem thư của thầy → 拝見する (khiêm nhường).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-024",
@@ -429,7 +429,7 @@
   "explanationVi": "Mình đến thăm nhà người trên → 伺う. 参られる là sai (trộn hai loại kính ngữ).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-025",
@@ -447,7 +447,7 @@
   "explanationVi": "Mình nhận từ giám đốc → いただく. くださる cần chủ ngữ là giám đốc (社長が).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-026",
@@ -465,7 +465,7 @@
   "explanationVi": "Nói với người ngoài về bố mình → khiêm nhường 〜ております.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-027",
@@ -483,7 +483,7 @@
   "explanationVi": "Mình tặng cho thầy → 差し上げる.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-028",
@@ -501,7 +501,7 @@
   "explanationVi": "Đề nghị làm giúp → お + Vます + する: お持ちしましょうか.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-029",
@@ -519,7 +519,7 @@
   "explanationVi": "お + Vます(bỏ ます) + いたす → お送りいたします.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-030",
@@ -537,7 +537,7 @@
   "explanationVi": "Mình chờ (vì người trên) → お待ちしております.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-031",
@@ -555,7 +555,7 @@
   "explanationVi": "案内 là từ Hán → ご案内いたします.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-032",
@@ -573,7 +573,7 @@
   "explanationVi": "Ngoại lệ: 電話 dùng お (お電話します). 連絡・説明・紹介 đi với ご.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-033",
@@ -591,7 +591,7 @@
   "explanationVi": "Nói với khách về đồng nghiệp công ty mình → khiêm nhường 〜ております, gọi tên không có さん.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-034",
@@ -609,7 +609,7 @@
   "explanationVi": "Mình đi rồi về → 行ってまいります.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-035",
@@ -627,7 +627,7 @@
   "explanationVi": "Đồ vật/địa điểm tồn tại → ございます.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-036",
@@ -645,7 +645,7 @@
   "explanationVi": "Đồ vật → でございます. でいらっしゃる chỉ dùng cho người.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-037",
@@ -663,7 +663,7 @@
   "explanationVi": "住所 là từ Hán → ご住所.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-038",
@@ -681,7 +681,7 @@
   "explanationVi": "Không thêm お vào từ ngoại lai (× おコーヒー). お茶・お名前・お金 đều tự nhiên.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-039",
@@ -699,7 +699,7 @@
   "explanationVi": "Khách ăn tại chỗ → 召し上がる. いただく là khiêm nhường, dùng cho khách là sai.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-040",
@@ -717,7 +717,7 @@
   "explanationVi": "Khách hỏi → tôn kính お尋ねください. 伺う là khiêm nhường, dùng cho hành động của khách là sai.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-041",
@@ -735,7 +735,7 @@
   "explanationVi": "Nói với khách về sếp công ty mình → dùng khiêm nhường 参ります, không dùng tôn kính.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-042",
@@ -753,7 +753,7 @@
   "explanationVi": "Nhờ vả lịch sự → 〜ていただけませんか (thể khả năng いただける).",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-043",
@@ -771,7 +771,7 @@
   "explanationVi": "Mức lịch sự cao: 〜ていただけないでしょうか.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-044",
@@ -789,7 +789,7 @@
   "explanationVi": "Câu đúng: thầy nói → おっしゃった. Các câu còn lại dùng tôn kính cho mình hoặc khiêm nhường cho khách.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-045",
@@ -807,7 +807,7 @@
   "explanationVi": "拝見する = khiêm nhường của 見る.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-046",
@@ -825,7 +825,7 @@
   "explanationVi": "Thứ tự đúng: 先ほど お 帰りに なりました → ô ★ là 帰りに.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-047",
@@ -843,7 +843,7 @@
   "explanationVi": "Thứ tự đúng: 用紙に お名前を お 書き(ください) → ô ★ là お名前を.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-048",
@@ -861,7 +861,7 @@
   "explanationVi": "Thứ tự đúng: その 荷物を お持ち しましょう(か) → ô ★ là お持ち.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-049",
@@ -879,7 +879,7 @@
   "explanationVi": "Thứ tự đúng: 午後 三時に そちらへ 参ります → ô ★ là 三時に.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-050",
@@ -897,7 +897,7 @@
   "explanationVi": "Thứ tự đúng: 日本語の 作文を 直して いただきました → ô ★ là 直して.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-051",
@@ -915,7 +915,7 @@
   "explanationVi": "Thứ tự đúng: もう少し ゆっくり 話して いただけません(か) → ô ★ là 話して.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-052",
@@ -933,7 +933,7 @@
   "explanationVi": "Thứ tự đúng: お手洗いは 二階の 奥に ございます → ô ★ là 二階の.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n4-053",
@@ -951,7 +951,7 @@
   "explanationVi": "Thứ tự đúng: 駐車場を ご 利用に なる(方は) → ô ★ là 利用に.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-001",
@@ -969,7 +969,7 @@
   "explanationVi": "Hỏi hành động của thầy → tôn kính お読みになる.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-002",
@@ -987,7 +987,7 @@
   "explanationVi": "Tự giới thiệu → 〜と申します.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-003",
@@ -1005,7 +1005,7 @@
   "explanationVi": "Mời khách ăn → 召し上がってください. いただく là khiêm nhường.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-004",
@@ -1023,7 +1023,7 @@
   "explanationVi": "Đề nghị khách chờ → お待ちください.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-005",
@@ -1041,7 +1041,7 @@
   "explanationVi": "Đề nghị làm giúp → お持ちしましょうか (khiêm nhường).",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-006",
@@ -1059,7 +1059,7 @@
   "explanationVi": "Hỏi trưởng phòng → ご出席になりますか (tôn kính).",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-007",
@@ -1077,7 +1077,7 @@
   "explanationVi": "Mình đến thăm → 伺う (khiêm nhường).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-008",
@@ -1095,7 +1095,7 @@
   "explanationVi": "Mình đi ra ngoài rồi về → 行ってまいります.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-009",
@@ -1113,7 +1113,7 @@
   "explanationVi": "Nói với khách về sếp công ty mình → khiêm nhường, gọi tên không kèm chức danh: 山田は〜ております.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-010",
@@ -1131,7 +1131,7 @@
   "explanationVi": "Mình gửi cho khách → お送りいたします.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-011",
@@ -1149,7 +1149,7 @@
   "explanationVi": "Địa điểm tồn tại → ございます.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-012",
@@ -1167,7 +1167,7 @@
   "explanationVi": "Nhờ thầy giải thích lại → 〜ていただけませんか.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-013",
@@ -1185,7 +1185,7 @@
   "explanationVi": "Xác nhận tên mình → はい、田中でございます (không tự gọi mình là 様).",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-014",
@@ -1203,7 +1203,7 @@
   "explanationVi": "Được mời ăn → いただきます (khiêm nhường của mình).",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-015",
@@ -1221,7 +1221,7 @@
   "explanationVi": "Khách công ty khác hỏi về sếp mình → gọi tên không kèm chức danh + khiêm nhường 伺う (đến thăm công ty khách).",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-016",
@@ -1239,7 +1239,7 @@
   "explanationVi": "Mình đã xem → 拝見しました.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-017",
@@ -1257,7 +1257,7 @@
   "explanationVi": "Được đề nghị giúp → cảm ơn.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-018",
@@ -1275,7 +1275,7 @@
   "explanationVi": "Khách xin đến → はい、お待ちしております.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-019",
@@ -1293,7 +1293,7 @@
   "explanationVi": "Sếp trả lời cấp dưới → thể thường 見たよ. Sếp không dùng khiêm nhường với cấp dưới.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-020",
@@ -1311,7 +1311,7 @@
   "explanationVi": "Nói về bố mẹ mình → khiêm nhường 〜ております.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-021",
@@ -1329,7 +1329,7 @@
   "explanationVi": "Được hỏi tên → 〜と申します.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-022",
@@ -1347,7 +1347,7 @@
   "explanationVi": "Được hỏi chọn món → コーヒーをお願いします.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-023",
@@ -1365,7 +1365,7 @@
   "explanationVi": "Đáp lời cảm ơn → こちらこそ.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-024",
@@ -1383,7 +1383,7 @@
   "explanationVi": "Đáp lời cảm ơn vì đã giúp đỡ → こちらこそお世話になりました.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-025",
@@ -1401,7 +1401,7 @@
   "explanationVi": "Phòng họp đã đặt, trà người nữ lo → anh Tanaka ra ga đón khách.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-026",
@@ -1419,7 +1419,7 @@
   "explanationVi": "Nhân viên giữ túi, khách mặc áo khoác; nhân viên đưa cho khách thẻ số.",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-027",
@@ -1437,7 +1437,7 @@
   "explanationVi": "Trưởng phòng ở công ty khách, tàu dừng nên chưa về được.",
   "week": 1,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-028",
@@ -1455,7 +1455,7 @@
   "explanationVi": "Lỗi kanji thầy đã sửa; cần viết lại phần ý kiến cuối cho chi tiết.",
   "week": 2,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-029",
@@ -1473,7 +1473,7 @@
   "explanationVi": "Gọi để báo giờ đến muộn (9 giờ tối thay vì 5 giờ).",
   "week": 3,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n4-030",
@@ -1491,6 +1491,6 @@
   "explanationVi": "Bay lúc 9 giờ, đến Haneda 10 giờ 30; về công ty khoảng 12 giờ; họp 1 giờ.",
   "week": 4,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  }
 ]

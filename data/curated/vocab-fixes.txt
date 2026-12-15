@@ -114,3 +114,16 @@ set|v-n2-6137|hanViet=DẪN + 込 (quốc tự)
 set|v-n2-6472|hanViet=SAI
 # Kính ngữ N4: gộp từ trùng ở kho N2 vào mục N4
 merge|v-n2-6552|v-n4-0026
+# Soát nghĩa dịch thẳng âm Hán Việt dễ hiểu sai (2026-12-15)
+set|v-n3-5473|meaningVi=sự chuẩn bị tinh thần; quyết tâm chấp nhận
+set|v-n3-5618|meaningVi=chung, cùng nhau; hợp tác
+set|v-n3-5962|meaningVi=hiểu, lĩnh hội; thông cảm
+set|v-n3-5452|meaningVi=diễn giải, cách hiểu
+set|v-n3-5527|meaningVi=bài hát, ca khúc (dân ca, nhạc đại chúng)
+set|v-n3-5759|meaningVi=tiếng Nhật (quốc ngữ); môn Ngữ văn
+set|v-n3-5046|meaningVi=thực hiện, thi hành
+set|v-n3-5089|meaningVi=khẳng định, đưa ra ý kiến; quan điểm
+set|v-n2-5358|meaningVi=tìm cách, nghĩ cách cải tiến; sáng kiến
+set|v-n2-6432|meaningVi=lợi ích và thiệt hại; quyền lợi
+set|v-n3-6746|meaningVi=người cùng chí hướng; đồng chí
+set|v-n3-6775|meaningVi=bảo vệ, bảo hộ
