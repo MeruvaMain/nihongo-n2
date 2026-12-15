@@ -44,7 +44,8 @@ export function furiganaErrors(t: string | undefined): string[] {
 /** Cảnh báo chất lượng (không chặn build): đáp án đúng dài hơn hẳn, bài đọc ngắn hơn đề thật. */
 export const READING_LEN: Record<string, Record<string, [number, number]>> = {
   N3: { short: [150, 260], medium: [300, 480], long: [500, 750], info: [400, 750] },
-  N2: { short: [180, 320], medium: [400, 650], long: [800, 1150], integrated: [500, 750], thematic: [800, 1150], info: [600, 950] }
+  N2: { short: [180, 320], medium: [400, 650], long: [800, 1150], integrated: [500, 750], thematic: [800, 1150], info: [600, 950] },
+  N1: { short: [180, 320], medium: [450, 700], long: [900, 1300], integrated: [500, 800], thematic: [900, 1300], info: [500, 950] }
 };
 export function qualityWarnings(ds: DataSet): string[] {
   const w: string[] = [];

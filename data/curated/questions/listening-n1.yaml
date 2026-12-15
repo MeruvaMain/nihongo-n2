@@ -1,0 +1,554 @@
+# Bài nghe N1 theo 5 dạng: 課題理解 (task), ポイント理解 (point), 概要理解 (gist), 即時応答 (reply), 統合理解 (integrated). Tự soạn, CC BY-SA 4.0; đọc bằng TTS.
+- id: q-l-n1-001
+  skill: listening
+  format: listen-task
+  stem: 男の人はこのあとまず何をしなければなりませんか。
+  script: |-
+    女：小林さん、来月の取引先向けの説明会、準備はどう？
+    男：はい、会場は本社の大会議室を押さえました。資料も、今日中に完成させる予定です。
+    女：そう。ところで、さっき先方の担当者から連絡があってね、参加者が当初の予定より倍くらいに増えそうなんですって。
+    男：えっ、倍ですか。大会議室は五十人までなので、入りきらないかもしれませんね。
+    女：そうなの。資料の部数はあとで増やせば済むけど、会場はそうはいかないでしょう。外部のホールを借りるにしても、先に正確な人数を確かめないと決められないし。
+    男：わかりました。では、先方に正確な参加人数を問い合わせてから、ホールを探すことにします。
+    女：うん、それがいいわね。人数によっては、二回に分けて開くっていう手もあるから。
+  options:
+    - 取引先に参加人数を確認する
+    - 外部のホールを予約する
+    - 資料の部数を増やす
+    - 説明会を二回に分ける
+  answer: 0
+  explanationVi: Hội trường phụ thuộc số người, mà phải xác nhận số chính xác trước → việc đầu tiên là hỏi đối tác số người tham gia.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-002
+  skill: listening
+  format: listen-task
+  stem: 女の学生はこのあと何をしますか。
+  script: |-
+    女：先生、卒業論文のテーマのことでご相談したいんですが。
+    男：ああ、地域の祭りの変化について調べたいって言ってたね。
+    女：はい。三つの町の祭りを比べようと思って、もう資料を集め始めています。
+    男：三つか。一年でやるには少し欲張りすぎかもしれないな。資料の量もかなりになるだろうし。
+    女：やっぱりそうですか。じゃあ、二つに絞ったほうがいいでしょうか。
+    男：いや、数よりもまず、何を明らかにしたいのかをはっきりさせることだよ。問いが決まれば、どの町を選ぶべきかも自然に決まってくる。資料集めはいったん止めて、研究の問いを一文で書いてきてごらん。
+    女：わかりました。来週までに考えてきます。
+  options:
+    - 研究で明らかにしたい問いを文にまとめる
+    - 調べる町を二つに減らす
+    - 三つの町の資料を集め続ける
+    - 祭りの写真を撮りに行く
+  answer: 0
+  explanationVi: Thầy bảo tạm dừng thu thập tài liệu, trước hết viết câu hỏi nghiên cứu thành một câu.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-003
+  skill: listening
+  format: listen-point
+  stem: 女の人が引っ越しを決めた一番の理由は何ですか。
+  script: |-
+    男：来月引っ越すんだって？今のマンション、駅から近くて便利だって言ってたのに。
+    女：うん、便利なのは確かなんだけどね。家賃もそれほど高くないし。
+    男：じゃあ、どうして？隣の人がうるさいとか？
+    女：ううん、近所の人はみんな静かよ。実はね、在宅勤務が週四日になったの。今の部屋だとリビングで仕事するしかなくて、仕事と生活の区別がつかなくなっちゃって。
+    男：ああ、なるほど。
+    女：それで、駅からは少し遠くなるけど、一部屋多いところを見つけたの。通勤の回数も減ったし、駅から遠くてもそれほど困らないかなって。
+  options:
+    - 仕事をするための部屋がほしいから
+    - 駅から近い部屋に住みたいから
+    - 隣の部屋の人がうるさいから
+    - 家賃が安い部屋を見つけたから
+  answer: 0
+  explanationVi: Làm việc tại nhà 4 ngày/tuần, cần thêm một phòng để tách công việc và sinh hoạt.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-004
+  skill: listening
+  format: listen-point
+  stem: 男の人は新しい商品の何が問題だと言っていますか。
+  script: |-
+    女：試作品の評価、どうだった？デザインはかなり好評だって聞いたけど。
+    男：ええ、デザインも使いやすさも、モニターの方々からの評価は高かったです。
+    女：それなら順調じゃない。価格は？
+    男：価格も、想定していた範囲で納得していただけました。ただ、気になったのは重さなんです。持ち運ぶことを前提にした商品なのに、長時間持っていると疲れるという声が、予想以上に多くて。
+    女：それは致命的ね。
+    男：はい。部品の素材を見直して、少しでも軽くできないか、技術部と相談するつもりです。
+  options:
+    - 重くて長く持っていると疲れること
+    - デザインが若い人に好まれないこと
+    - 使い方が分かりにくいこと
+    - 価格が想定より高いこと
+  answer: 0
+  explanationVi: Thiết kế, dễ dùng, giá đều tốt; vấn đề là nặng, cầm lâu bị mỏi.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-005
+  skill: listening
+  format: listen-gist
+  stem: 話している人は何について話していますか。
+  script: 男：皆さんは、仕事の効率を上げるために何をしていますか。多くの人は、やるべきことのリストを作り、それを一つずつ片付けていくでしょう。もちろん、それは大切なことです。しかし最近の研究では、効率を上げるには、何をするかと同じくらい、何をしないかを決めることが重要だと言われています。私たちは一日の中で、メールの確認や、急ぎでない頼まれごとなど、本当は自分がしなくてもよい作業に多くの時間を使っています。そうした作業をあらかじめ「しないことのリスト」として書き出しておくと、本当に大切な仕事に集中できるようになるのです。
+  options:
+    - 仕事の効率を上げるために、しないことを決める大切さ
+    - やるべきことのリストの正しい作り方
+    - メールを早く確認するための方法
+    - 頼まれた仕事を断るときの言い方
+  answer: 0
+  explanationVi: 'Ý chính: muốn hiệu quả, việc quyết định "không làm gì" cũng quan trọng như việc làm gì → lập danh sách những việc không làm.'
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-006
+  skill: listening
+  format: listen-gist
+  stem: 話している人は、何について話していますか。
+  script: 女：最近、都市の中心部で、使われなくなった古いビルを壊さずに、ホテルや保育園などに作り変える例が増えています。建物を壊して新しく建てるよりも費用を抑えられるうえ、工事で出るごみも少なく済みます。また、昔ながらの外観を残すことで、町の歴史や雰囲気を守ることにもつながります。もちろん、古い建物には地震への備えが十分でないものもあり、補強には専門的な技術が必要です。それでも、こうした取り組みは、これからの町づくりの一つの方法として注目されています。
+  options:
+    - 古い建物を別の用途に作り変える取り組みとその利点
+    - 古いビルを壊して新しく建てる理由
+    - 地震に強いビルを建てる新しい技術
+    - 都市の中心部で保育園が足りない問題
+  answer: 0
+  explanationVi: Nói về việc cải tạo tòa nhà cũ thành khách sạn, nhà trẻ… cùng các lợi ích (tiết kiệm chi phí, ít rác, giữ diện mạo phố).
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-007
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：この件については、部長の判断を仰いだほうがいいんじゃないかな。
+  options:
+    - そうですね。部長に相談してみます
+    - 部長はもう帰ったそうです
+    - 判断するのは得意なんです
+    - はい、上を見ておきます
+  answer: 0
+  explanationVi: 判断を仰ぐ = xin quyết định của cấp trên → đồng ý đi hỏi trưởng phòng.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-008
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：せっかく誘っていただいたのに、あいにく先約がありまして。
+  options:
+    - そうですか。では、またの機会に
+    - 先にお約束していただけますか
+    - それなら、ぜひいらしてください
+    - あいにくの天気ですね
+  answer: 0
+  explanationVi: Từ chối lời mời vì có hẹn trước → đáp "vậy hẹn dịp khác".
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-009
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：今度の企画、あの山田さんが反対するなんて、思いもよらなかったよ。
+  options:
+    - 本当に意外でしたね
+    - 山田さんなら、きっと賛成しますよ
+    - 思ったとおりでしたね
+    - もっとよく思ってください
+  answer: 0
+  explanationVi: 思いもよらない = không ngờ tới → đồng tình là bất ngờ.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-010
+  skill: listening
+  format: listen-integrated
+  stem: 二人はどのパソコン教室に申し込みますか。
+  script: |-
+    女：お父さん、パソコン習いたいって言ってたよね。駅前に教室が四つあるんだけど、比べてみる？
+    男：うん、頼むよ。
+    女：一つ目は「さくら教室」。グループで習うクラスで、月六千円。二つ目の「みどりスクール」は、先生と一対一で、月一万五千円。三つ目は「ひかりパソコン塾」。グループだけど、平日の夜しかクラスがないの。月五千円。四つ目の「あおばスクール」は一対一で月一万円だけど、教室まで電車で三十分かかる。
+    男：そうだなあ。一人で習うより、ほかの人と一緒のほうが続けられそうだし、質問もしやすいかな。
+    女：じゃあ、グループのクラスね。夜でも大丈夫？
+    男：いや、夜は目が疲れるから、昼間がいい。値段は少し高くなってもかまわないよ。
+    女：わかった。じゃあ、ここに申し込んでおくね。
+  options:
+    - さくら教室
+    - みどりスクール
+    - ひかりパソコン塾
+    - あおばスクール
+  answer: 0
+  explanationVi: Muốn học nhóm → さくら hoặc ひかり; ひかり chỉ có lớp tối, mà ông muốn học ban ngày → さくら教室.
+  week: 45
+  source: curated
+  reviewed: false
+- id: q-l-n1-011
+  skill: listening
+  format: listen-task
+  stem: 男の人はこのあとまず何をしますか。
+  script: |-
+    女：田中くん、来週の出張、ホテルの予約は済んだ？
+    男：はい、昨日予約しました。新幹線のチケットはこれから取ります。
+    女：それなんだけど、先方との打ち合わせが一日早まったのよ。火曜日の午後からになったって、今朝連絡があって。
+    男：えっ、そうなんですか。じゃあ、月曜日のうちに向こうに入らないといけませんね。
+    女：そうね。ホテルのほうは一泊増やせば済むでしょうけど、増やせるかどうか、まず確認してちょうだい。空いてなければ、ほかを探さないといけないから。新幹線はそのあとでいいわ。
+    男：わかりました。すぐに問い合わせます。
+  options:
+    - ホテルにもう一泊できるか確認する
+    - 新幹線のチケットを買う
+    - 先方に打ち合わせの時間を確認する
+    - 別のホテルを探す
+  answer: 0
+  explanationVi: Trưởng nhóm bảo trước hết hỏi khách sạn có thêm được một đêm không; vé tàu để sau.
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-012
+  skill: listening
+  format: listen-task
+  stem: 女の人はこのあと何をしなければなりませんか。
+  script: |-
+    男：すみません、この図書館のカードを作りたいんですが、娘の分も一緒に作れますか。
+    女：はい、お作りできます。お二人とも、市内にお住まいでしょうか。
+    男：ええ。私の運転免許証は持ってきています。
+    女：ありがとうございます。お嬢様のほうは、住所が確認できる保険証などをお持ちですか。
+    男：いえ、今日は持ってきていないんです。
+    女：そうしましたら、お父様のカードは本日お作りします。お嬢様の分は、本日は申込書だけ書いていただいて、次回、保険証をお持ちいただければすぐにお渡しできます。
+    男：ああ、それは助かります。
+    女：では、こちらの申込書に、お二人分ご記入をお願いします。
+  options:
+    - 二人分の申込書に記入する
+    - 娘の保険証を取りに家に帰る
+    - 運転免許証を見せる
+    - 娘のカードを今日受け取る
+  answer: 0
+  explanationVi: 'Việc phải làm ngay: điền đơn cho cả hai người. Thẻ của con gái nhận lần sau khi mang thẻ bảo hiểm.'
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-013
+  skill: listening
+  format: listen-point
+  stem: 女の人は、今回の調査で何が一番意外だったと言っていますか。
+  script: |-
+    男：先日の若者の消費についての調査、結果が出たんだって？
+    女：ええ。予想どおりだったこともあって、たとえば、車を持ちたいという人は、十年前よりかなり減っていたわ。
+    男：やっぱりね。服にかけるお金も減ってるんじゃない？
+    女：それも予想どおり。でも意外だったのは、旅行なの。お金をかけなくなっているかと思ったら、むしろ増えていて。特に、一人で旅行する人の割合が大きく伸びていたのよ。
+    男：へえ、それは面白いね。
+  options:
+    - 一人で旅行する若者が増えていたこと
+    - 車を持ちたい若者が減っていたこと
+    - 服にかけるお金が減っていたこと
+    - 旅行に行く若者が減っていたこと
+  answer: 0
+  explanationVi: Xe, quần áo giảm như dự đoán; bất ngờ là du lịch tăng, nhất là đi một mình.
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-014
+  skill: listening
+  format: listen-point
+  stem: 男の人はなぜ会議の資料を作り直すことになりましたか。
+  script: |-
+    女：あれ、まだ残ってるの？明日の会議の資料、もうできたって言ってなかった？
+    男：できてたんだけどね。さっき課長に見せたら、作り直しになっちゃって。
+    女：え、数字が間違ってたとか？
+    男：いや、数字は合ってたし、グラフも見やすいって言ってもらえたんだ。ただ、明日の会議には営業部長も出ることになったらしくて。部長は細かいデータより、結論を先に知りたい人だから、最初のページに要点をまとめるようにって。
+    女：ああ、なるほどね。じゃあ、構成から変えないといけないね。
+  options:
+    - 結論を先に知りたい人が会議に出るから
+    - 資料の数字がいくつか間違っていたから
+    - グラフが細かすぎて見にくかったから
+    - 会議の日程が急に一日早くなったから
+  answer: 0
+  explanationVi: Số liệu và biểu đồ đều ổn; vì trưởng phòng kinh doanh tham dự, muốn biết kết luận trước → phải tóm tắt ý chính ở trang đầu.
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-015
+  skill: listening
+  format: listen-gist
+  stem: 話している人は何について話していますか。
+  script: 女：私たちは、ほかの人の意見を聞くとき、つい自分の考えと同じかどうかを基準に判断してしまいがちです。自分と同じ意見には素直にうなずき、違う意見には反論する材料を探しながら聞いてしまう。しかし、それでは新しい考えに出会う機会を自ら失うことになります。違う意見を聞くときこそ、すぐに良い悪いを決めず、なぜ相手がそう考えるのか、その背景にある経験や価値観に目を向けてみることが大切です。そうすることで、自分の考えをより深めることもできるのです。
+  options:
+    - 自分と違う意見を聞くときの姿勢
+    - 相手に反論するための効果的な方法
+    - 自分の意見をはっきり伝える大切さ
+    - 同じ意見を持つ人と話す楽しさ
+  answer: 0
+  explanationVi: 'Nói về thái độ khi nghe ý kiến khác mình: đừng vội phán xét, hãy nhìn vào lý do, bối cảnh của đối phương.'
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-016
+  skill: listening
+  format: listen-gist
+  stem: 話している人は、主に何について話していますか。
+  script: 男：今日は、睡眠についてお話しします。睡眠時間が短いと健康に悪いということは、よく知られていますね。しかし、時間さえ長ければよいというわけではありません。大切なのは、眠りの質です。たとえば、寝る直前までスマートフォンの画面を見ていると、脳が興奮して深い眠りに入りにくくなります。また、休日に昼近くまで寝ていると、体のリズムが乱れ、かえって週明けに疲れを感じやすくなります。毎日同じ時間に起きること、寝る前の一時間は画面を見ないこと、こうした習慣が質のよい眠りにつながるのです。
+  options:
+    - よく眠るための習慣と眠りの質の大切さ
+    - 睡眠時間を長くする方法
+    - スマートフォンの正しい使い方
+    - 休日の過ごし方
+  answer: 0
+  explanationVi: 'Ý chính: chất lượng giấc ngủ quan trọng hơn chỉ thời lượng, và các thói quen để ngủ ngon.'
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-017
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：田中さん、さっきの会議での発言、ちょっと言い過ぎだったんじゃない？
+  options:
+    - そうですね。後で謝っておきます
+    - ええ、もっと言うべきでした
+    - 過ぎたことは知りません
+    - 会議は長すぎましたね
+  answer: 0
+  explanationVi: 言い過ぎ = nói quá lời → nhận lỗi, sẽ xin lỗi sau.
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-018
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：例の報告書、締め切りに間に合いそう？
+  options:
+    - ぎりぎり何とかなりそうです
+    - はい、もう締め切りました
+    - 間に合わせのもので結構です
+    - ええ、締め切りは延びません
+  answer: 0
+  explanationVi: Hỏi báo cáo kịp hạn không → "sát nút nhưng chắc kịp".
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-019
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：お忙しいところ恐縮ですが、少しお時間をいただけないでしょうか。
+  options:
+    - ええ、かまいませんよ。どうぞ
+    - いえ、時間はあげられません
+    - 恐縮しないでください。お忙しいので
+    - はい、時間をお返しします
+  answer: 0
+  explanationVi: Lời xin chút thời gian lịch sự → đồng ý "được, xin mời".
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-020
+  skill: listening
+  format: listen-integrated
+  stem: 女の人はどのコースを選びますか。
+  script: |-
+    男：こちらのスポーツクラブでは、四つのコースをご用意しております。まず、「フリーコース」は、いつでも何回でもご利用いただけて、月一万二千円です。次に「平日昼間コース」は、平日の十時から十七時までご利用いただけて、月七千円。「夜間コース」は、毎日十九時以降のご利用で、月八千円です。最後に「週末コース」は、土日のみで月六千円となっております。
+    女：そうですか。仕事が終わるのが毎日六時半ごろなので、平日に来るなら夜になりますね。
+    男：はい。
+    女：週末はたいてい子どもと出かけるので、来られないと思います。
+    男：さようでございますか。
+    女：使わない時間の分まで払うのはもったいないですし、それなら、これにします。
+  options:
+    - 夜間コース
+    - フリーコース
+    - 平日昼間コース
+    - 週末コース
+  answer: 0
+  explanationVi: Làm xong 6 rưỡi nên đến buổi tối ngày thường; cuối tuần bận với con → chọn khóa buổi tối (rẻ hơn khóa tự do).
+  week: 46
+  source: curated
+  reviewed: false
+- id: q-l-n1-021
+  skill: listening
+  format: listen-task
+  stem: 女の人はこのあと何をしますか。
+  script: |-
+    男：佐々木さん、来月の新人研修のプログラム、見せてもらったよ。よくできてるね。
+    女：ありがとうございます。何か直したほうがいいところはありますか。
+    男：うん、一日目の午後のグループ討論なんだけど、テーマが少し難しすぎるかな。入社したばかりの人には、業界の将来について議論しろと言われても、材料がないだろう。
+    女：そうですね。では、もっと身近なテーマに変えます。
+    男：それから、二日目の工場見学は、先方の都合を確認してある？
+    女：はい、先週確認して、了承をいただいています。
+    男：それならいい。講師の先生への連絡はまだだよね？
+    女：はい、プログラムが決まってからお願いしようと思っていました。
+    男：じゃあ、討論のテーマを直して、もう一度僕に見せてから連絡してくれる？
+    女：わかりました。
+  options:
+    - グループ討論のテーマを変える
+    - 工場見学の日程を確認する
+    - 講師の先生に連絡する
+    - プログラムを新人に配る
+  answer: 0
+  explanationVi: 'Trình tự: sửa đề tài thảo luận nhóm → cho cấp trên xem lại → rồi mới liên hệ giảng viên. Lịch tham quan nhà máy đã xác nhận.'
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-022
+  skill: listening
+  format: listen-task
+  stem: 男の人はこのあとどうしますか。
+  script: |-
+    女：はい、市役所、子育て支援課です。
+    男：あの、保育園の入園の申し込みについてお聞きしたいんですが。四月から入れたいと思っていまして。
+    女：はい。四月入園の申し込みは、十一月三十日までとなっております。
+    男：あ、まだ間に合いますね。申込書は、市役所に取りに行かないといけませんか。
+    女：いえ、市のホームページからダウンロードしていただけます。ただ、申込書と一緒に、ご両親の勤務先の証明書が必要になります。こちらは勤務先で書いていただくものなので、お時間がかかる場合があります。
+    男：そうですか。じゃあ、それを先に頼んでおかないといけませんね。
+    女：はい、お早めにご準備ください。提出は窓口でも郵送でもかまいません。
+  options:
+    - 勤務先に証明書を書いてもらうよう頼む
+    - 市役所に申込書を取りに行く
+    - 申込書を郵送で提出する
+    - 保育園を見学に行く
+  answer: 0
+  explanationVi: Giấy xác nhận nơi làm việc mất thời gian nên phải nhờ công ty viết trước; đơn tải trên mạng.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-023
+  skill: listening
+  format: listen-point
+  stem: 女の人は、この映画の何が一番よかったと言っていますか。
+  script: |-
+    男：昨日、あの話題の映画見たんでしょ？どうだった？
+    女：うん、よかったよ。主演の俳優の演技も、評判どおりすばらしかった。
+    男：そうなんだ。音楽も有名な人が担当してるって聞いたけど。
+    女：音楽もきれいだったね。でも、私が一番心を動かされたのは、話の終わり方かな。普通なら主人公が成功して終わりそうなところを、あえて結末をはっきりさせずに、見る人に考えさせるようになっているの。帰り道もずっとその意味を考えちゃった。
+    男：へえ、それは見てみたいな。
+  options:
+    - 結末がはっきりせず、見る人に考えさせるところ
+    - 主演の俳優の演技がすばらしいところ
+    - 音楽がきれいなところ
+    - 主人公が最後に成功するところ
+  answer: 0
+  explanationVi: Diễn xuất và âm nhạc đều hay, nhưng điều làm cô xúc động nhất là cái kết bỏ ngỏ khiến người xem suy nghĩ.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-024
+  skill: listening
+  format: listen-point
+  stem: 男の人は、なぜアルバイトを辞めようと思っていますか。
+  script: |-
+    女：あれ、コンビニのアルバイト、辞めるの？店長さん、いい人だって言ってたのに。
+    男：うん、店長にはすごくお世話になったから、言い出しにくいんだけどね。
+    女：時給が安いとか？
+    男：いや、時給はむしろ高いほうなんだ。実は、来年から研究室に入ることになって、実験で夜遅くまで大学に残る日が増えそうなんだよ。夜のシフトに入れなくなると、店に迷惑をかけるからさ。
+    女：そっか。勉強が理由なら、店長さんもきっと分かってくれるよ。
+  options:
+    - 研究室の実験で夜のシフトに入れなくなるから
+    - 店長との関係がよくないから
+    - 時給が安いから
+    - ほかのアルバイトを見つけたから
+  answer: 0
+  explanationVi: Từ năm sau vào phòng thí nghiệm, ở lại trường muộn, không làm ca tối được.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-025
+  skill: listening
+  format: listen-gist
+  stem: 話している人は、何について話していますか。
+  script: 男：皆さんは「方言」と聞くと、どんなイメージを持つでしょうか。かつて学校では、標準語を話すことが正しいとされ、方言を使うことが恥ずかしいと感じる人も少なくありませんでした。しかし、テレビやインターネットの普及で全国どこでも標準語が通じるようになった今、方言はむしろ地域の個性として見直されています。ある調査では、若い世代ほど自分の地域の方言に親しみを感じているという結果も出ています。方言には、その土地の暮らしや歴史が言葉となって残っているのです。
+  options:
+    - 方言に対する見方の変化
+    - 標準語を正しく話す方法
+    - テレビやインターネットの普及の歴史
+    - 若い世代の言葉の乱れ
+  answer: 0
+  explanationVi: 'Nói về sự thay đổi cách nhìn với phương ngữ: từ bị xem là đáng xấu hổ đến được đánh giá lại như cá tính địa phương.'
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-026
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：その件はもう決まったことだから、今さら言っても始まらないよ。
+  options:
+    - そうですね。気持ちを切り替えます
+    - では、今から始めましょう
+    - 決まるまで待ちましょう
+    - もっと早く言ってくれたら始めたのに
+  answer: 0
+  explanationVi: 言っても始まらない = nói cũng vô ích → chấp nhận, chuyển sang tâm thế khác.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-027
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 女：この資料、急ぎじゃないから、手が空いたときでいいよ。
+  options:
+    - はい、今の仕事の後でやります
+    - すみません、手が痛いもので
+    - はい、今すぐ急いでやります
+    - では、手を空けておきますね
+  answer: 0
+  explanationVi: 手が空いたとき = lúc rảnh tay → đáp làm sau khi xong việc hiện tại.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-028
+  skill: listening
+  format: listen-reply
+  stem: 最もよい返事を選んでください。
+  script: 男：新しいプロジェクトのリーダー、君に任せてもいいかな。
+  options:
+    - はい、精一杯務めさせていただきます
+    - いえ、君には任せられません
+    - はい、リーダーにお任せします
+    - それなら、私も手伝ってもらいます
+  answer: 0
+  explanationVi: Được giao làm trưởng dự án → nhận lời "xin cố gắng hết sức".
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-029
+  skill: listening
+  format: listen-integrated
+  stem: 二人はどの方法で新しい社員を募集することにしましたか。
+  script: |-
+    女：来年の新しい社員の募集方法なんだけど、今候補が四つあるの。
+    男：うん。
+    女：一つ目は、大手の求人サイトに載せる方法。応募は多く集まるけど、費用が一番高い。二つ目は、大学の就職課に求人票を送る方法。費用はかからないけど、応募が来るまで時間がかかる。三つ目は、合同説明会に参加する方法。学生と直接話せるけど、準備に人手がいる。四つ目は、社員からの紹介。費用はかからないし、会社に合う人が来やすいけど、人数は期待できないわね。
+    男：今年は三人採用したいんだよね。紹介だけだと難しいか。
+    女：そうね。それに、今年は予算が厳しいから、お金のかかる方法は避けたいわ。
+    男：説明会は、うちの部署はこの時期みんな忙しいから、人を出せないなあ。
+    女：じゃあ、時間はかかるけど、これでいきましょう。早めに動けば間に合うわ。
+  options:
+    - 大学の就職課に求人票を送る
+    - 大手の求人サイトに載せる
+    - 合同説明会に参加する
+    - 社員から紹介してもらう
+  answer: 0
+  explanationVi: Giới thiệu thì ít người; ngân sách eo hẹp → không dùng trang tuyển dụng; không có người đi hội chợ → gửi phiếu tuyển dụng tới phòng việc làm của trường ĐH.
+  week: 47
+  source: curated
+  reviewed: false
+- id: q-l-n1-030
+  skill: listening
+  format: listen-integrated
+  stem: 男の人はどの講座を受けますか。
+  script: |-
+    女：市民大学の秋の講座、一緒に受けない？パンフレットによると、四つあるみたい。
+    男：どれどれ。
+    女：「日本の歴史」は、毎週土曜日の午前。「やさしい経済学」は、水曜日の夜。「写真入門」は日曜日の午後で、カメラは自分で用意。「英語で話そう」は火曜日の夜ね。
+    男：平日の夜は残業が多いから、無理だなあ。
+    女：私は土曜日の午前は仕事なのよ。だから写真入門にしようかな。
+    男：カメラを持ってないし、わざわざ買うのもなあ。僕は、前から興味があったし、こっちにするよ。別々になっちゃうけど。
+  options:
+    - 日本の歴史
+    - やさしい経済学
+    - 写真入門
+    - 英語で話そう
+  answer: 0
+  explanationVi: Tối ngày thường không được (loại kinh tế học, tiếng Anh); không có máy ảnh, không muốn mua → chọn "Lịch sử Nhật Bản" (khác với người nữ).
+  week: 47
+  source: curated
+  reviewed: false

@@ -1,6 +1,6 @@
 {
- "dataVersion": "2026.12.15-c2021a4f",
- "builtAt": "2026-12-15T02:40:14.518Z",
+ "dataVersion": "2026.12.15-647a3225",
+ "builtAt": "2026-12-15T02:47:56.091Z",
  "curriculum": "curriculum.json",
  "packs": {
   "n4": {
@@ -67,8 +67,8 @@
     "vocab": 2612,
     "kanji": 972,
     "grammar": 100,
-    "reading": 0,
-    "questions": 100
+    "reading": 15,
+    "questions": 160
    }
   }
  }
