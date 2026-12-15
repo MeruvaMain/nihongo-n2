@@ -1,0 +1,901 @@
+# Nghĩa tiếng Việt cho kho từ vựng N1. Dạng: từ|nghĩa
+現像|rửa ảnh, tráng phim
+原則|nguyên tắc
+見地|quan điểm, góc nhìn
+現地|tại chỗ, địa phương (nơi xảy ra)
+限定|giới hạn, hạn định
+原点|điểm xuất phát, khởi điểm
+原爆|bom nguyên tử
+原文|nguyên văn, bản gốc
+厳密|nghiêm ngặt, chặt chẽ, chính xác
+賢明|sáng suốt, khôn ngoan
+倹約|tiết kiệm, chi tiêu dè sẻn
+原油|dầu thô
+権力|quyền lực
+言論|ngôn luận
+語彙|từ vựng, vốn từ
+恋する|yêu, phải lòng
+甲|thứ nhất (bên A); mai, vỏ cứng
+好意|thiện cảm, thiện ý
+行為|hành vi
+合意|thỏa thuận, đồng thuận
+工学|ngành kỹ thuật, kỹ thuật học
+抗議|kháng nghị, phản đối
+合議|bàn bạc, hội ý (để quyết định)
+皇居|Hoàng cung
+好況|kinh tế thịnh vượng, tình hình khả quan
+鉱業|ngành khai khoáng
+興業|mở mang công nghiệp, khởi nghiệp
+高原|cao nguyên
+交互|luân phiên, thay phiên nhau
+考古学|khảo cổ học
+工作|thủ công; vận động ngầm (chính trị)
+耕作|canh tác, cày cấy
+鉱山|mỏ (khoáng sản)
+講習|khóa học ngắn hạn, lớp tập huấn
+口述|trình bày bằng lời, đọc cho chép
+控除|khấu trừ (thuế)
+高尚|cao thượng, tao nhã
+向上|nâng cao, tiến bộ
+行進|diễu hành
+香辛料|gia vị (cay, thơm)
+降水|lượng mưa, giáng thủy
+洪水|lũ lụt
+合成|tổng hợp, ghép
+公然|công khai, ai cũng biết
+抗争|tranh chấp, đấu đá
+構想|ý tưởng, kế hoạch phác thảo
+後退|thụt lùi, rút lui
+光沢|độ bóng, nước bóng
+公団|công đoàn nhà nước, tổng công ty công
+好調|thuận lợi, phong độ tốt
+口頭|bằng lời nói, miệng
+購読|đặt mua dài hạn (báo, tạp chí)
+購入|mua, mua sắm
+公認|chính thức công nhận
+光熱費|tiền điện, ga, nước
+購買|mua sắm, thu mua
+好評|được đánh giá tốt, được ưa chuộng
+交付|cấp phát (giấy tờ)
+公募|tuyển chọn công khai
+巧妙|khéo léo, tinh vi
+公用|việc công
+小売|bán lẻ
+公立|công lập
+護衛|hộ tống, bảo vệ
+コーナー|góc, khu (trong cửa hàng, chương trình)
+小柄|nhỏ người, vóc dáng nhỏ
+小切手|séc (ngân phiếu)
+国産|sản xuất trong nước, hàng nội
+告白|thổ lộ, tỏ tình, thú nhận
+国防|quốc phòng
+国有|quốc hữu, thuộc sở hữu nhà nước
+極楽|cực lạc, thiên đường
+国連|Liên Hợp Quốc
+語源|nguồn gốc của từ
+心地|cảm giác (dễ chịu…)
+心得|hiểu biết, điều cần lưu ý
+心掛け|ý thức, sự chú tâm
+心掛ける|lưu tâm, cố gắng luôn
+志|chí hướng, hoài bão; tấm lòng
+志す|lập chí, quyết theo đuổi
+心強い|vững dạ, yên tâm (vì có chỗ dựa)
+心細い|lo lắng, bơ vơ, chơi vơi
+試み|sự thử nghiệm, nỗ lực thử
+試みる|thử, thử làm
+快い|dễ chịu, sảng khoái; vui lòng
+誤差|sai số
+孤児|trẻ mồ côi
+個性|cá tính
+戸籍|hộ tịch
+古代|cổ đại
+誇張|phóng đại, nói quá
+滑稽|buồn cười, khôi hài
+国交|quan hệ ngoại giao
+固定|cố định
+事柄|sự việc, vấn đề
+孤独|cô độc, cô đơn
+殊に|đặc biệt là
+好ましい|đáng mong muốn, dễ mến
+碁盤|bàn cờ vây
+個別|riêng lẻ, từng cái một
+コマーシャル|quảng cáo (trên TV, radio)
+込める|gửi gắm, dồn (tâm huyết); nạp (đạn)
+コメント|bình luận, nhận xét
+籠もる|ru rú, giam mình; đầy, ngột (khói, mùi)
+固有|vốn có, đặc hữu
+暦|lịch (âm lịch, lịch truyền thống)
+孤立|bị cô lập
+懲りる|chừa, rút kinh nghiệm (sau lần đau)
+凝る|mê, chăm chút kỹ; (vai) cứng mỏi
+根気|lòng kiên trì, nhẫn nại
+根拠|căn cứ, cơ sở
+混血|con lai, lai (dòng máu)
+コンタクト|liên lạc, tiếp xúc; kính áp tròng
+昆虫|côn trùng
+根底|tận gốc, nền tảng
+混同|nhầm lẫn (cái này với cái kia)
+コントラスト|sự tương phản
+コントロール|kiểm soát, điều khiển
+コンパス|com-pa; la bàn
+根本|căn bản, gốc rễ
+財|của cải, tài sản
+再会|gặp lại, hội ngộ
+災害|thảm họa, thiên tai
+細菌|vi khuẩn
+細工|đồ thủ công tinh xảo; mánh khóe
+採掘|khai thác (mỏ)
+サイクル|chu kỳ
+採決|biểu quyết
+再建|tái thiết, xây dựng lại
+再現|tái hiện, tái tạo
+財源|nguồn tài chính, nguồn thu
+在庫|hàng tồn kho
+採算|lỗ lãi, tính toán thu chi
+サイズ|cỡ, kích thước
+再生|phát lại (video); tái sinh, tái chế
+財政|tài chính (nhà nước)
+最善|tốt nhất có thể
+採択|thông qua, chọn dùng
+栽培|trồng trọt
+再発|tái phát
+細胞|tế bào
+遮る|ngắt lời; che chắn
+冴える|tỉnh táo, minh mẫn; sáng trong
+竿|sào, cần
+栄える|phồn vinh, thịnh vượng
+差額|khoản chênh lệch
+逆立ち|trồng cây chuối, chống tay lộn ngược
+詐欺|lừa đảo
+削減|cắt giảm
+錯誤|sai lầm, nhầm lẫn
+作戦|tác chiến, chiến thuật
+叫び|tiếng la hét, tiếng kêu gào
+捧げる|dâng, hiến dâng
+差し掛かる|đi đến gần, sắp tới (giai đoạn)
+指図|chỉ thị, sai khiến
+差し出す|đưa ra, nộp, chìa ra
+差し支える|gây trở ngại, ảnh hưởng
+授ける|ban cho, trao tặng; truyền dạy
+定まる|được quyết định, ổn định
+定める|quy định, ấn định
+座談会|buổi tọa đàm
+雑|cẩu thả, qua loa
+雑貨|tạp hóa, đồ lặt vặt
+殺人|giết người
+察する|đoán biết, thấu hiểu
+雑談|tán gẫu
+悟る|nhận ra, giác ngộ
+サボる|trốn (học, việc), lười
+寒気|cảm giác ớn lạnh
+侍|võ sĩ samurai
+作用|tác dụng
+障る|có hại, ảnh hưởng xấu
+酸|axit
+山岳|vùng núi non
+参議院|Thượng viện (Nhật)
+サンキュー|cảm ơn (khẩu ngữ)
+残酷|tàn nhẫn, tàn khốc
+参照|tham chiếu, xem (tài liệu)
+残高|số dư (tài khoản)
+サンタクロース|ông già Noel
+桟橋|cầu tàu
+賛美|ca ngợi, tán dương
+産婦人科|khoa sản phụ
+産物|sản vật; kết quả, thành quả
+山脈|dãy núi
+仕上がり|thành phẩm, độ hoàn thiện
+仕上|khâu hoàn thiện, công đoạn cuối
+仕上げる|hoàn thành, làm xong
+飼育|chăn nuôi, nuôi dưỡng
+強いて|nếu buộc phải (nói), cố mà
+シート|ghế ngồi; tấm (phủ, dán)
+仕入れる|nhập hàng
+強いる|ép buộc
+潮|thủy triều
+歯科|nha khoa
+自我|cái tôi, bản ngã
+自覚|tự ý thức, tự nhận thức
+仕掛|cơ chế, thiết bị; mánh lới
+仕掛ける|đặt (bẫy), gài; khơi mào
+色彩|màu sắc
+式場|hội trường làm lễ (cưới…)
+事業|sự nghiệp, dự án kinh doanh
+軽蔑|khinh miệt, coi thường
+経歴|lý lịch, quá trình công tác
+経路|lộ trình, đường đi; kênh
+劇団|đoàn kịch
+激励|khích lệ, cổ vũ
+ゲスト|khách mời
+獣|thú vật; kẻ đội lốt người
+決|sự biểu quyết, quyết định
+決意|quyết tâm
+結核|bệnh lao
+決議|nghị quyết
+結合|kết hợp, liên kết
+決算|quyết toán
+月謝|học phí hàng tháng
+決勝|trận chung kết
+結晶|kết tinh; thành quả
+結成|thành lập (nhóm, tổ chức)
+結束|đoàn kết
+決断|quyết đoán, quyết định dứt khoát
+月賦|trả góp hàng tháng
+欠乏|thiếu hụt
+煙たい|ngạt khói; ngại ngùng (khi gặp ai)
+煙る|bốc khói; mờ đi (sương, mưa)
+家来|gia thần, kẻ hầu
+下痢|tiêu chảy
+権威|uy tín, quyền uy; chuyên gia đầu ngành
+兼業|làm hai nghề cùng lúc
+原形|nguyên dạng, hình dạng ban đầu
+原型|nguyên mẫu, khuôn mẫu
+権限|quyền hạn
+現行|hiện hành
+健在|vẫn khỏe mạnh, vẫn còn
+原作|nguyên tác
+検事|công tố viên
+原子|nguyên tử
+元首|nguyên thủ (quốc gia)
+原書|sách nguyên bản (tiếng nước ngoài)
+懸賞|giải thưởng (cuộc thi có thưởng)
+健全|lành mạnh
+元素|nguyên tố
+同調|đồng tình, a dua theo
+到底|(không thể) nào
+動的|mang tính động
+尊い|quý giá, cao quý
+貴い|quý báu, cao quý
+同等|ngang hàng, tương đương
+堂々|đường hoàng, hiên ngang
+尊ぶ|tôn trọng, quý trọng
+どうにか|bằng cách nào đó, xoay xở được
+投入|bỏ vào, đổ (vốn, nhân lực)
+当人|đương sự, chính người đó
+同封|gửi kèm (trong phong bì)
+逃亡|bỏ trốn, đào tẩu
+冬眠|ngủ đông
+同盟|đồng minh, liên minh
+どうやら|hình như, có vẻ; bằng cách nào đó
+動力|động lực (cơ khí), năng lượng chạy máy
+登録|đăng ký
+討論|thảo luận, tranh luận
+遠ざかる|xa dần, rời xa
+トーン|tông (màu, giọng)
+時折|thỉnh thoảng
+研ぐ|mài; vo (gạo)
+特技|tài năng đặc biệt, sở trường
+独裁|độc tài
+特産|đặc sản
+独自|riêng, độc đáo
+特集|số đặc biệt, chuyên đề
+独占|độc chiếm, độc quyền
+独創|tính sáng tạo độc đáo
+得点|ghi điểm, điểm số
+特有|đặc trưng riêng
+遂げる|đạt được, thực hiện được
+年頃|tuổi (đến tuổi), tuổi cập kê
+戸締り|khóa cửa nẻo
+途上|đang trên đường, đang trong quá trình
+土台|nền móng; vốn dĩ
+途絶える|bị gián đoạn, đứt quãng
+特許|bằng sáng chế
+特権|đặc quyền
+突如|đột nhiên
+突破|vượt qua, đột phá
+土手|bờ đê
+届|đơn trình báo, giấy khai báo
+整える|sắp xếp, chỉnh đốn; chuẩn bị
+唱える|niệm, tụng; đề xướng
+殿様|lãnh chúa, ông chủ (gọi đùa)
+土俵|võ đài sumo
+扉|cánh cửa
+溝|mương, rãnh nước bẩn
+徒歩|đi bộ
+土木|công trình xây dựng dân dụng
+乏しい|nghèo nàn, thiếu thốn
+富|sự giàu có, của cải
+富む|giàu (cái gì), phong phú
+共稼ぎ|vợ chồng cùng đi làm
+伴う|đi kèm, kéo theo
+ドライ|khô; lạnh lùng, thực dụng
+ドライバー|tài xế; tua vít
+トラブル|rắc rối, sự cố
+トランジスター|bóng bán dẫn, tranzito
+取扱|cách sử dụng, xử lý
+取り扱う|xử lý, đối xử; kinh doanh (mặt hàng)
+鳥居|cổng đền Thần đạo (torii)
+取り組む|nỗ lực giải quyết, bắt tay vào
+取締り|sự kiểm soát, trấn áp
+取り締まる|kiểm soát, trấn áp
+取り次ぐ|chuyển (lời, điện thoại), làm trung gian
+取り除く|loại bỏ
+取り巻く|vây quanh
+取り戻す|lấy lại
+取り寄せる|đặt mua, gọi hàng về
+ドリル|bài tập luyện; mũi khoan
+鈍感|chậm hiểu, vô tâm, kém nhạy cảm
+問屋|cửa hàng bán sỉ
+内閣|nội các
+乃至|từ…đến…; hoặc
+内緒|bí mật, giấu kín
+内心|trong thâm tâm
+内蔵|lắp sẵn bên trong
+ナイター|trận đấu buổi tối (bóng chày)
+内部|bên trong, nội bộ
+内乱|nội chiến, nội loạn
+内陸|nội địa, sâu trong đất liền
+苗|mạ, cây giống
+流し|bồn rửa (nhà bếp)
+渚|bờ nước, bãi biển
+嘆く|than thở, thương tiếc
+投げ出す|bỏ dở, buông xuôi; duỗi (chân)
+仲人|người mai mối
+和やか|hòa thuận, êm ấm
+名残|dư âm, vết tích; luyến tiếc
+情け|lòng thương, tình cảm
+情無い|đáng xấu hổ, thảm hại
+情深い|giàu lòng nhân ái
+名高い|nổi tiếng
+雪崩|tuyết lở
+名付ける|đặt tên
+何気ない|vô tình, bâng quơ
+ナプキン|khăn ăn
+名札|bảng tên
+生臭い|tanh (mùi cá, máu)
+生温い|âm ấm, nguội; nửa vời
+鉛|chì (kim loại)
+滑らか|trơn tru, mịn màng; lưu loát
+嘗める|liếm; coi thường; nếm trải
+悩ます|làm phiền não, quấy rầy
+悩み|nỗi phiền muộn, lo lắng
+並びに|và (văn viết, trang trọng)
+成り立つ|được cấu thành; thành lập, khả thi
+慣れ|sự quen tay
+馴々しい|suồng sã, thân mật quá mức
+なんか|như là, mấy thứ như (coi nhẹ)
+ナンセンス|vô nghĩa, vớ vẩn
+何だか|không hiểu sao, có gì đó
+荷|hành lý, gánh nặng
+似通う|giống nhau, na ná
+賑わう|đông vui, nhộn nhịp
+憎しみ|lòng căm ghét
+肉親|người ruột thịt
+肉体|thể xác, cơ thể
+逃げ出す|chạy trốn, bỏ chạy
+滲む|thấm, nhòe; rịn (mồ hôi, nước mắt)
+にせ物|đồ giả
+日夜|ngày đêm
+荷造り|đóng gói hành lý
+担う|gánh vác, đảm nhận
+鈍る|cùn đi, yếu đi, chậm đi
+にも関わらず|mặc dù, bất chấp
+ニュアンス|sắc thái
+ニュー|mới
+入手|có được, lấy được
+入賞|đoạt giải
+入浴|tắm (bồn)
+尿|nước tiểu
+認識|nhận thức
+妊娠|mang thai
+任務|nhiệm vụ
+任命|bổ nhiệm
+抜かす|bỏ sót; vượt qua
+抜け出す|lẻn ra ngoài; thoát khỏi
+主|chủ nhân; (thần) chủ
+沼|đầm lầy, ao
+音色|âm sắc
+値打ち|giá trị
+ネガ|phim âm bản
+寝かせる|cho đi ngủ; đặt nằm; ủ
+妬む|ghen tị, đố kỵ
+熱意|lòng nhiệt tình
+熱湯|nước sôi
+粘り|độ dính; sự bền bỉ
+粘る|dính; bám trụ, kiên trì
+値引き|giảm giá
+根回し|vận động hậu trường, dàn xếp trước
+眠たい|buồn ngủ
+練る|nhào (bột); trau chuốt (kế hoạch)
+念|cảm giác, tâm niệm; sự cẩn thận
+年賀|chúc Tết
+念願|ước nguyện, mong ước bấy lâu
+年号|niên hiệu
+燃焼|sự đốt cháy
+年長|lớn tuổi hơn, đàn anh
+燃料|nhiên liệu
+年輪|vòng gỗ hàng năm; năm tháng tích lũy
+ノイローゼ|chứng loạn thần kinh, suy nhược thần kinh
+農耕|canh tác, nông canh
+農場|nông trại
+農地|đất nông nghiệp
+納入|nộp (tiền), giao hàng
+逃す|bỏ lỡ, để vuột mất
+逃れる|trốn thoát, thoát khỏi
+軒並|dãy nhà; đồng loạt
+望ましい|đáng mong muốn
+乗っ取る|chiếm đoạt, cướp quyền kiểm soát
+罵る|chửi rủa, mắng nhiếc
+延べ|tổng cộng (tính cả lượt)
+飲み込む|nuốt; hiểu, nắm bắt
+乗り込む|lên (xe, tàu); kéo đến
+刃|lưỡi (dao)
+派|phái, phe
+バー|quán bar; thanh ngang
+把握|nắm bắt
+廃棄|vứt bỏ, tiêu hủy
+配給|phân phối, cấp phát
+ばい菌|vi khuẩn, vi trùng
+配偶者|vợ hoặc chồng, người phối ngẫu
+拝啓|kính gửi (mở đầu thư trang trọng)
+背景|bối cảnh, phông nền
+背後|phía sau, sau lưng
+廃止|bãi bỏ
+拝借|xin mượn (khiêm nhường)
+排除|loại trừ, gạt bỏ
+賠償|bồi thường
+排水|thoát nước
+敗戦|thua trận
+配置|bố trí, sắp xếp
+配布|phân phát
+配分|phân phối, phân bổ
+敗北|thất bại, thua
+倍率|tỷ lệ chọi; độ phóng đại
+配慮|quan tâm, chu đáo
+配列|sắp xếp, mảng (lập trình)
+破壊|phá hủy
+一概に|(không thể) nói chung chung, vơ đũa cả nắm
+著しい|đáng kể, rõ rệt
+一同|tất cả mọi người
+一部分|một phần
+一面|một mặt; khắp cả mặt; trang nhất
+一様|đồng đều, giống nhau
+一律|đồng loạt, đồng đều (một mức)
+一連|một loạt, chuỗi
+一括|gộp một lần, trọn gói
+一気|một hơi, một mạch
+一挙に|một lượt, chỉ trong một lần
+一見|thoạt nhìn
+一切|hoàn toàn (không), tất cả
+一心|một lòng, toàn tâm
+いっそ|thà rằng, chi bằng
+一変|thay đổi hoàn toàn
+意図|ý đồ, chủ ý
+営む|kinh doanh, điều hành; sinh sống
+挑む|thách thức, thử sức
+祈り|lời cầu nguyện
+今更|đến nước này, giờ mới (thì đã muộn)
+未だ|vẫn chưa
+移民|người di cư, di dân
+卑しい|hèn hạ, thấp kém; tham lam
+意欲|ý muốn, động lực
+威力|uy lực, sức mạnh
+衣類|quần áo, đồ mặc
+異論|ý kiến phản đối, dị nghị
+印鑑|con dấu (đăng ký)
+陰気|u ám, ảm đạm
+隠居|nghỉ hưu ẩn dật
+インターナショナル|quốc tế
+インテリ|giới trí thức
+インフォメーション|thông tin, quầy hướng dẫn
+インフレ|lạm phát
+受かる|đỗ (kỳ thi)
+受け入れ|sự tiếp nhận
+受け入れる|chấp nhận, tiếp nhận
+受け継ぐ|kế thừa
+受け付ける|tiếp nhận (hồ sơ, đơn)
+受け止める|đón nhận; đỡ lấy
+受身|thể bị động; thế bị động
+受持ち|phụ trách, phần việc được giao
+動き|chuyển động, động thái, xu hướng
+嘘つき|kẻ nói dối
+打ち明ける|thổ lộ, bộc bạch
+打ち切る|chấm dứt, cắt ngang
+打ち消し|sự phủ định
+打ち込む|dồn tâm sức vào; đóng (đinh)
+団扇|quạt giấy tròn
+内訳|chi tiết các khoản, bảng kê
+写し|bản sao
+訴え|đơn kiện; lời than phiền, kêu gọi
+腕前|tay nghề
+雨天|trời mưa
+促す|thúc giục, khuyến khích
+生まれつき|bẩm sinh
+梅干し|mơ muối
+裏返し|lộn trái, mặt trái
+売り出し|đợt bán hạ giá
+売り出す|tung ra bán
+潤う|ẩm, nhuận; được lợi, khấm khá
+浮気|ngoại tình, lăng nhăng
+上回る|vượt quá
+うんざり|chán ngấy
+運送|vận chuyển (hàng)
+運賃|cước phí, giá vé
+云々|vân vân, này nọ
+運搬|khuân vác, vận chuyển
+運命|vận mệnh, số phận
+運輸|vận tải
+運用|vận dụng, sử dụng (vốn, quy định)
+エアメール|thư máy bay
+英字|chữ cái tiếng Anh
+映像|hình ảnh, video
+英雄|anh hùng
+液|chất lỏng, dung dịch
+閲覧|xem, đọc (tài liệu)
+獲物|con mồi, chiến lợi phẩm
+襟|cổ áo
+エレガント|thanh lịch
+円滑|trôi chảy, suôn sẻ
+縁側|hiên nhà (kiểu Nhật)
+沿岸|vùng ven biển
+婉曲|vòng vo, uyển chuyển
+演出|dàn dựng, đạo diễn
+エンジニア|kỹ sư
+演じる|diễn, đóng vai
+演ずる|diễn, đóng vai (văn viết)
+沿線|dọc tuyến đường sắt
+縁談|chuyện dạm hỏi, mai mối hôn nhân
+遠方|nơi xa
+円満|êm ấm, viên mãn
+追い込む|dồn vào (thế bí); nước rút
+追い出す|đuổi ra
+老いる|già đi
+応急|cấp cứu, khẩn cấp (tạm thời)
+黄金|vàng ròng, hoàng kim
+往診|bác sĩ đến khám tại nhà
+応募|ứng tuyển, đăng ký dự
+おおい|này! (gọi)
+大方|đại bộ phận; đại khái
+大筋|đại cương, nét chính
+大空|bầu trời bao la
+オートマチック|tự động
+大幅|quy mô lớn, đáng kể
+大水|nước lũ
+公|công khai; nhà nước, công
+犯す|phạm (tội, lỗi)
+侵す|xâm phạm, xâm lấn
+臆病|nhút nhát, hèn nhát
+遅らす|làm chậm lại, hoãn
+厳か|trang nghiêm
+行い|hành vi, việc làm
+収まる|vừa vặn, thu gọn; được giải quyết
+納まる|nằm gọn; được nộp
+治まる|lắng xuống, yên ổn; khỏi (đau)
+お産|việc sinh nở
+押し切る|cố làm cho bằng được, bất chấp phản đối
+押し込む|nhét vào, chen vào
+惜しむ|tiếc; quý trọng
+雄|con đực
+御世辞|lời nịnh, lời khen xã giao
+襲う|tấn công, ập đến
+恐れ|nỗi sợ; nguy cơ
+落ち込む|chán nản, suy sụp; lún xuống
+落ち着き|sự điềm tĩnh, bình tĩnh
+落葉|lá rụng
+乙|thứ hai (bên B); tinh tế, thú vị
+お使い|việc vặt (đi mua đồ…)
+お手上げ|bó tay, chịu thua
+おどおど|rụt rè, run sợ
+脅す|đe dọa
+訪れる|đến thăm; (mùa) đến
+衰える|suy yếu, sa sút
+自ずから|tự khắc, tự nhiên
+怯える|sợ hãi, khiếp sợ
+帯びる|mang (sắc thái, nhiệm vụ)
+お袋|mẹ (cách gọi của con trai, thân mật)
+覚え|trí nhớ; kinh nghiệm; sự tin tưởng
+思い付き|ý nghĩ chợt nảy ra
+趣|phong vị, nét đặc sắc; ý chính
+赴く|đi đến, đến (nơi); hướng tới
+重んじる|coi trọng
+重んずる|coi trọng (văn viết)
+親父|bố (cách gọi thân mật); ông già, ông chủ
+及び|và, cũng như (văn viết)
+及ぶ|lan đến, kéo dài đến; bì kịp
+折|dịp, lúc
+檻|chuồng, cũi
+オリエンテーション|buổi định hướng
+折り返す|gập lại; quay đầu lại; gọi lại
+織物|hàng dệt, vải
+俺|tao, tớ (nam, suồng sã)
+愚か|ngu dại
+オンライン|trực tuyến
+温和|ôn hòa, hiền hậu
+カーペット|thảm trải sàn
+海運|vận tải biển
+外貨|ngoại tệ
+改革|cải cách
+貝殻|vỏ sò, vỏ ốc
+外観|bề ngoài, vẻ ngoài
+階級|giai cấp, cấp bậc
+海峡|eo biển
+会見|cuộc họp báo, gặp gỡ chính thức
+介護|chăm sóc (người già, người bệnh)
+開催|tổ chức (sự kiện)
+回収|thu hồi, thu gom
+改修|tu sửa, cải tạo
+怪獣|quái vật
+解除|hủy bỏ, giải trừ
+外相|ngoại trưởng
+害する|làm hại, làm tổn thương
+回送|chạy rỗng (về bến); chuyển tiếp
+階層|tầng lớp
+開拓|khai hoang, khai phá
+会談|hội đàm
+改定|sửa đổi (quy định, giá)
+改訂|sửa đổi, hiệu đính (sách)
+ガイド|hướng dẫn viên
+街道|con đường lớn (thời xưa)
+該当|thuộc diện, tương ứng
+街頭|đầu phố, ngoài phố
+ガイドブック|sách hướng dẫn du lịch
+介入|can thiệp
+概念|khái niệm
+開発|phát triển, khai thác
+海抜|độ cao so với mực nước biển
+解剖|giải phẫu, mổ khám nghiệm
+外来|du nhập từ nước ngoài; khám ngoại trú
+回覧|chuyền tay nhau xem
+概略|tóm lược, đại cương
+海流|hải lưu
+改良|cải tiến, cải tạo
+回路|mạch điện
+海路|đường biển
+省みる|tự xét lại, tự kiểm điểm
+顧みる|nhìn lại; đoái hoài
+顔付き|vẻ mặt
+掲げる|treo cao, giương; nêu ra (mục tiêu)
+書き取る|ghi chép, chép chính tả
+学芸|văn học nghệ thuật, học thuật
+拡散|khuếch tán, lan truyền
+学士|cử nhân
+各種|các loại
+隔週|cách tuần
+確信|tin chắc
+革新|đổi mới, cách tân
+学説|học thuyết
+確定|xác định, chốt
+カクテル|cốc-tai
+獲得|giành được
+楽譜|bản nhạc
+確保|đảm bảo, giữ chỗ
+革命|cách mạng
+確立|xác lập, thiết lập
+賭|vụ cá cược, canh bạc
+掛|mua chịu, ghi nợ
+掛け|giá treo, móc
+崖|vách đá
+駆け足|chạy nhanh; vội vã
+家計|kinh tế gia đình
+駆けっこ|chạy đua
+加工|gia công, chế biến
+化合|hóa hợp
+微か|mờ nhạt, yếu ớt
+霞む|mờ ảo, nhòa
+火星|sao Hỏa
+化石|hóa thạch
+河川|sông ngòi
+化繊|sợi tổng hợp
+過疎|giảm dân số, thưa dân
+傾ける|nghiêng; dồn (tâm sức); lắng (tai)
+固める|làm cứng; củng cố, quyết
+傍ら|bên cạnh; đồng thời (vừa làm…)
+花壇|bồn hoa
+家畜|gia súc
+且つ|và, hơn nữa
+がっくり|thất vọng rã rời; gục xuống
+合唱|hợp xướng
+がっしり|vạm vỡ, chắc chắn
+合致|khớp, phù hợp
+がっちり|chắc chắn, chặt; (kiếm tiền) đậm
+勝手|tùy tiện, ích kỷ; bếp
+カット|cắt; cắt tóc; hình minh họa
+活発|sôi nổi, năng động
+合併|sáp nhập
+カテゴリー|thể loại, phạm trù
+叶う|trở thành hiện thực; sánh kịp
+叶える|thực hiện (ước nguyện)
+金槌|búa; người không biết bơi
+加入|gia nhập, tham gia
+予て|từ trước, đã lâu
+庇う|bao che, che chở
+花粉|phấn hoa
+貨幣|tiền tệ
+構える|dựng (nhà, cửa hàng); thủ thế
+過密|quá đông, dày đặc
+カムバック|trở lại (sự nghiệp)
+カメラマン|nhiếp ảnh gia, người quay phim
+粥|cháo
+体付き|vóc dáng
+絡む|quấn vào; dính líu; gây sự
+カルテ|bệnh án
+ガレージ|ga-ra
+過労|làm việc quá sức
+交す|trao đổi (lời, ánh mắt)
+代る代る|lần lượt thay phiên
+簡易|đơn giản, giản tiện
+灌漑|tưới tiêu
+眼科|khoa mắt
+簡潔|ngắn gọn, súc tích
+還元|hoàn trả, trả lại (lợi ích)
+看護|điều dưỡng, chăm sóc bệnh nhân
+漢語|từ Hán (gốc Hán)
+頑固|ngoan cố, cứng đầu
+勧告|khuyến cáo
+換算|quy đổi
+監視|giám sát
+慣習|tập quán
+観衆|khán giả (đông)
+願書|đơn xin (nhập học…)
+干渉|can thiệp, xen vào
+頑丈|chắc chắn, bền chắc
+感触|cảm giác (khi chạm); linh cảm
+肝心|mấu chốt, quan trọng nhất
+肝腎|cốt yếu, mấu chốt
+関税|thuế quan
+岩石|đá (nham thạch)
+幹線|tuyến đường chính
+簡素|giản dị, đơn sơ
+観点|quan điểm, góc nhìn
+感度|độ nhạy
+カンニング|quay cóp, gian lận thi cử
+元年|năm đầu tiên (của niên hiệu)
+幹部|cán bộ, lãnh đạo
+完ぺき|hoàn hảo
+勘弁|tha thứ, bỏ qua
+勧誘|mời chào, lôi kéo
+関与|can dự, dính líu
+寛容|khoan dung, độ lượng
+元来|vốn dĩ, nguyên lai
+観覧|tham quan, xem (sự kiện)
+慣例|lệ thường, tiền lệ
+還暦|tuổi 60 (tròn một hoa giáp)
+緩和|nới lỏng, làm dịu
+議案|dự luật, đề án nghị sự
+危害|sự nguy hại, gây hại
+企画|lên kế hoạch, dự án
+規格|quy cách, tiêu chuẩn
+着飾る|ăn diện, diện đẹp
+気兼ね|ngại ngùng, e dè
+気軽|thoải mái, dễ dàng, không câu nệ
+危機|khủng hoảng, nguy cơ
+聞き取り|nghe hiểu; lấy lời khai
+効き目|hiệu quả, tác dụng
+帰京|trở về Tokyo
+戯曲|kịch bản sân khấu
+基金|quỹ
+喜劇|hài kịch
+議決|nghị quyết, biểu quyết
+棄権|bỏ phiếu trắng, bỏ quyền; bỏ cuộc
+既婚|đã kết hôn
+気障|làm điệu, kiểu cách
+記載|ghi chép, ghi trong (văn bản)
+気質|tính khí, khí chất
+期日|ngày quy định, hạn
+議事堂|tòa nhà Quốc hội
+記述|mô tả, trình bày (bằng văn)
+気象|khí tượng
+傷付く|bị tổn thương
+傷付ける|làm tổn thương
+犠牲|hy sinh; nạn nhân
+汽船|tàu hơi nước
+寄贈|tặng, hiến tặng
+偽造|làm giả
+貴族|quý tộc
+議題|chủ đề thảo luận, nghị sự
+鍛える|rèn luyện; rèn (kim loại)
+きちっと|ngay ngắn, chỉnh tề, đúng mực
+几帳面|cẩn thận, ngăn nắp, chỉn chu
+きっちり|vừa khít; đúng chính xác
+きっぱり|dứt khoát
+規定|quy định
+起点|điểm xuất phát
+軌道|quỹ đạo; đường ray
+技能|kỹ năng
+規範|chuẩn mực, khuôn mẫu
+起伏|nhấp nhô; thăng trầm
+規模|quy mô
+気まぐれ|thất thường, hứng lên
+期末|cuối kỳ
+規約|điều khoản, quy ước
+脚色|chuyển thể, thêm thắt
+逆転|lật ngược tình thế
+脚本|kịch bản
+客観|khách quan
+キャッチ|bắt (bóng); nắm bắt (thông tin)
+キャリア|sự nghiệp, kinh nghiệm nghề
+救援|cứu viện
+休学|tạm nghỉ học, bảo lưu
+究極|tối thượng, cuối cùng
+窮屈|chật chội; gò bó
+救済|cứu tế, cứu trợ
+給食|bữa ăn ở trường
+休戦|đình chiến
+宮殿|cung điện
+窮乏|nghèo túng, khốn quẫn
+寄与|đóng góp
+驚異|điều kỳ diệu, kinh ngạc
+教科|môn học
+協会|hiệp hội
+共学|học chung nam nữ
+共感|đồng cảm
+境遇|hoàn cảnh (sống)
+教訓|bài học, lời răn
+強行|cưỡng chế thực hiện, cố làm
+強硬|cứng rắn
+教材|tài liệu giảng dạy
+凶作|mất mùa
+業者|doanh nghiệp, nhà thầu
+教習|đào tạo (lái xe…)
+郷愁|nỗi nhớ quê, hoài niệm
+強制|cưỡng ép, bắt buộc
+行政|hành chính
+業績|thành tích, kết quả kinh doanh
+共存|cùng tồn tại
+協定|hiệp định
+郷土|quê hương, địa phương
+脅迫|đe dọa, uy hiếp
+業務|nghiệp vụ, công việc
+共鳴|cộng hưởng; đồng cảm
+郷里|quê nhà
+強烈|mãnh liệt, dữ dội
+共和|cộng hòa
+極端|cực đoan, thái quá
+居住|cư trú
+拒絶|cự tuyệt, khước từ
+漁船|thuyền đánh cá
+漁村|làng chài
+拒否|từ chối, bác bỏ
+許容|cho phép, chấp nhận (trong giới hạn)
+清らか|trong sạch, trong trẻo
+義理|nghĩa vụ xã giao, ân nghĩa
+切替|chuyển đổi
+切れ目|chỗ đứt, khoảng ngắt
+疑惑|nghi vấn, ngờ vực
+極めて|cực kỳ
+近眼|cận thị
+緊急|khẩn cấp
+近郊|vùng ngoại ô
+均衡|cân bằng
+禁じる|cấm
+勤勉|cần cù
+吟味|xem xét kỹ, chọn lọc
+禁物|điều cấm kỵ
+勤労|lao động cần mẫn
+クイズ|câu đố
+食い違う|khác nhau, mâu thuẫn
+空間|không gian
+空腹|đói bụng
+区画|khu vực, lô (đất)
+区間|đoạn, quãng (đường)
+茎|thân cây (thảo)
+区切り|điểm ngắt, kết thúc một giai đoạn
+愚痴|lời than vãn, càm ràm
+嘴|mỏ chim
+覆す|lật đổ, đảo ngược
+くっきり|rõ nét
+屈折|khúc xạ; uẩn khúc (tâm lý)
+首飾り|vòng cổ
+組み込む|đưa vào, lồng ghép
+組み合わせる|kết hợp, phối hợp
+蔵|nhà kho (kiểu Nhật)
+グレー|màu xám
+クレーン|cần cẩu
+玄人|dân chuyên nghiệp, người sành
+黒字|có lãi, thặng dư
+軍艦|tàu chiến
+軍事|quân sự
+君主|quân chủ
+群集|đám đông (tụ tập)
+群衆|quần chúng, đám đông
+軍備|vũ trang, quân bị
+軍服|quân phục
+芸|nghệ thuật biểu diễn, tài nghệ
+経過|diễn biến, thời gian trôi qua
+軽快|nhẹ nhàng, nhanh nhẹn
+警戒|cảnh giác, đề phòng
+敬具|kính thư (cuối thư trang trọng)
+軽減|giảm nhẹ
+掲載|đăng (báo, tạp chí)
+傾斜|độ nghiêng, dốc
+形成|hình thành
