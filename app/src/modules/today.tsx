@@ -36,7 +36,8 @@ export function TodayPage() {
   const phase = store.curriculum.phases.find((p) => p.phase === curWeek?.phase);
   const reminder = registrationReminder(today);
   const streak = studied ? computeStreak(studied, today) : null;
-  const draftCount = [...store.vocab.values(), ...store.grammar.values(), ...store.kanji.values()].filter((x) => !x.reviewed).length;
+  // Chỉ đếm mục nháp đã tới tuần học (N1 còn nháp nhưng từ tuần 30 mới dùng tới).
+  const draftCount = [...store.vocab.values(), ...store.grammar.values(), ...store.kanji.values()].filter((x) => !x.reviewed && x.week <= plan.week).length;
   const needBackup = hasProgress && (!settings.lastBackup || daysBetween(settings.lastBackup, today) >= 7);
   const limit = tiktokLimit(settings.tiktokStart, today);
   const doneCount = plan.blocks.filter((b, i) => session.blocks[`${i}-${b.type}`]).length;
