@@ -171,7 +171,6 @@ function Stats() {
           );
         })}
       </div>
-      <div className="small muted">Điểm thi thử: chưa có – phần thi thử (105 + 50 phút, chấm 3 phần) có ở v0.4.</div>
     </section>
   );
 }

@@ -235,7 +235,7 @@ export function ReadingList() {
           <li key={r.id} onClick={() => go(`/reading/${r.id}`)} className={usable(r) ? '' : 'dim'}>
             <span className="ja grow">{r.title}</span>
             <span className="tag">{READING_TYPE[r.type]}</span>
-            <span className="tag">T{r.week}</span>
+            <span className="tag">{r.level}</span>
             <DraftTag reviewed={r.reviewed} />
           </li>
         ))}

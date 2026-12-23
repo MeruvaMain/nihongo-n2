@@ -30,7 +30,7 @@ const N = 10;
 export function DrillPage() {
   const ctx = useApp();
   const [level, setLevel] = useState('3');
-  const [run, setRun] = useState<{ format: string; key: number } | null>(null);
+  const [run, setRun] = useState<{ format: string; key: number; done?: boolean } | null>(null);
   const wrongIds = useLiveQuery(async () => new Set((await db.mistakes.toArray()).flatMap((m) => (m.questionId ? [m.questionId] : []))), []);
 
   const pool = useMemo(() => [...ctx.store.questions.values()].filter((q) => !isMockQ(q) && ctx.usable(q)), [ctx]);
@@ -43,7 +43,7 @@ export function DrillPage() {
     const wrong = all.filter((m) => wrongIds?.has(m.questionId ?? m.id));
     const rest = all.filter((m) => !wrong.includes(m));
     return [...shuffle(wrong), ...shuffle(rest)].slice(0, N);
-  }, [run]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [run?.format, run?.key]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (run)
     return (
@@ -52,11 +52,16 @@ export function DrillPage() {
           key={run.key}
           questions={questions}
           title="Luyện đề"
-          onFinish={(r) => void recordAttempt({ kind: 'drill', refId: `n${level}:${run.format}`, ...r, seconds: 0 })}
+          onFinish={(r) => {
+            setRun({ ...run, done: true });
+            void recordAttempt({ kind: 'drill', refId: `n${level}:${run.format}`, ...r, seconds: 0 });
+          }}
         />
-        <button className="btn block" onClick={() => setRun({ ...run, key: run.key + 1 })}>
-          Làm thêm {N} câu dạng này
-        </button>
+        {run.done && (
+          <button className="btn primary block" onClick={() => setRun({ format: run.format, key: run.key + 1 })}>
+            Làm thêm {N} câu dạng này
+          </button>
+        )}
       </Page>
     );
 
@@ -66,7 +71,7 @@ export function DrillPage() {
         Luyện riêng từng dạng câu của đề JLPT, mỗi lượt {N} câu (câu từng làm sai được đưa lên trước). Không lấy câu trong đề thi thử, nên đề thi thử vẫn giữ được giá trị đánh giá.
       </p>
       <div className="tabs">
-        {['4', '3', '2'].map((lv) => (
+        {['4', '3', '2', '1'].filter((lv) => pool.some((q) => levelOf(q) === lv)).map((lv) => (
           <button key={lv} className={level === lv ? 'on' : ''} onClick={() => setLevel(lv)}>
             N{lv}
           </button>

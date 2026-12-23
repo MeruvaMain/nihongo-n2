@@ -131,7 +131,7 @@ export function App() {
   );
 
   if (error) return <div className="page"><div className="banner warn">Không tải được dữ liệu học: {error}. Lần đầu mở app cần có mạng.</div></div>;
-  if (!ctx) return <div className="splash ja">日本語 N2</div>;
+  if (!ctx) return <div className="splash ja">日本語</div>;
   const top = '/' + (path.split('/')[1] ?? '');
   const inBlock = path.startsWith('/block/');
   return (
@@ -143,7 +143,7 @@ export function App() {
       {!inBlock && (
         <nav className="tabbar">
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? top === '/' : top === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review'].includes(top));
+            const on = to === '/' ? top === '/' : top === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock'].includes(top));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

@@ -106,13 +106,14 @@ export function MockPage({ id }: { id?: string }) {
       {!sets.size && <Empty>Chưa có đề thi thử.</Empty>}
       <ul className="list">
         {[...sets.entries()].map(([set, qs]) => {
+          const doing = loadSaved(set, qs.length);
           const last = attempts?.filter((a) => a.refId === set).sort((a, b) => b.ts - a.ts)[0];
           return (
             <li key={set} onClick={() => go(`/mock/${set}`)}>
               <b>{setTitle(set)}</b>
               <span className="small muted">
                 {' '}
-                · {qs.length} câu · khoảng {minutesFor(qs)} phút{last ? ` · lần gần nhất ${last.correct}/${last.total} (${last.date})` : ''}
+                · {qs.length} câu · khoảng {minutesFor(qs)} phút{doing ? ` · đang làm dở, câu ${doing.i + 1}` : ''}{last ? ` · lần gần nhất ${last.correct}/${last.total} (${last.date})` : ''}
               </span>
             </li>
           );
@@ -120,6 +121,18 @@ export function MockPage({ id }: { id?: string }) {
       </ul>
     </Page>
   );
+}
+
+/** Bài thi đang làm dở, để lỡ thoát ra vẫn làm tiếp được. */
+type Saved = { i: number; score: Record<SectionKey, { ok: number; n: number }>; sec: number };
+const savedKey = (set: string) => `mock-progress:${set}`;
+function loadSaved(set: string, total: number): Saved | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(savedKey(set)) ?? 'null') as Saved | null;
+    return s && s.i > 0 && s.i < total ? s : null;
+  } catch {
+    return null;
+  }
 }
 
 function MockRun({ set, questions }: { set: string; questions: Question[] }) {
@@ -141,10 +154,12 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
         return { q, m };
       });
   }, [questions, store]);
-  const [i, setI] = useState(0);
-  const [score, setScore] = useState<Record<SectionKey, { ok: number; n: number }>>({ lang: { ok: 0, n: 0 }, read: { ok: 0, n: 0 }, listen: { ok: 0, n: 0 } });
+  const [saved] = useState(() => loadSaved(set, questions.length));
+  const [i, setI] = useState(saved?.i ?? 0);
+  const [score, setScore] = useState<Record<SectionKey, { ok: number; n: number }>>(saved?.score ?? { lang: { ok: 0, n: 0 }, read: { ok: 0, n: 0 }, listen: { ok: 0, n: 0 } });
   const [done, setDone] = useState(false);
   const clock = useStopwatch(!done);
+  const base = saved?.sec ?? 0;
   const limit = minutesFor(questions) * 60;
 
   if (done) {
@@ -157,7 +172,7 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
         <div className="card center">
           <div className="score">{total}/180</div>
           <p className={passed ? 'ok' : 'warn'}>
-            {passed ? 'Đạt' : 'Chưa đạt'} – cần tổng ≥ {pass.total} và mỗi phần ≥ {pass.min}. Thời gian: {mmss(clock.get())} / gợi ý {mmss(limit)}.
+            {passed ? 'Đạt' : 'Chưa đạt'} – cần tổng ≥ {pass.total} và mỗi phần ≥ {pass.min}. Thời gian: {mmss(base + clock.get())} / gợi ý {mmss(limit)}.
           </p>
           <table className="mock-result">
             <tbody>
@@ -190,8 +205,8 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
         </span>
         <span className="small muted">({sec.vi})</span>
         <div className="grow" />
-        <span className={`badge ${clock.sec > limit ? 'warn' : ''}`}>
-          ⏱ {mmss(clock.sec)} / {mmss(limit)}
+        <span className={`badge ${base + clock.sec > limit ? 'warn' : ''}`}>
+          ⏱ {mmss(base + clock.sec)} / {mmss(limit)}
         </span>
       </div>
       <div className="progress-line">
@@ -209,9 +224,13 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
           setScore(next);
           if (i + 1 >= items.length) {
             setDone(true);
+            localStorage.removeItem(savedKey(set));
             const correct = Object.values(next).reduce((a, s) => a + s.ok, 0);
-            void recordAttempt({ kind: 'mock', refId: set, correct, total: items.length, seconds: clock.get() });
-          } else setI(i + 1);
+            void recordAttempt({ kind: 'mock', refId: set, correct, total: items.length, seconds: base + clock.get() });
+          } else {
+            setI(i + 1);
+            localStorage.setItem(savedKey(set), JSON.stringify({ i: i + 1, score: next, sec: base + clock.get() } satisfies Saved));
+          }
         }}
       />
     </Page>

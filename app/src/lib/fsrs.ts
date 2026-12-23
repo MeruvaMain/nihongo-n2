@@ -96,7 +96,7 @@ export function previewIntervals(c: StoredCard, now: Date): Record<Grade, string
 
 export function humanInterval(ms: number) {
   const min = Math.max(1, Math.round(ms / 60000));
-  if (min < 60) return `${min} ph`;
+  if (min < 60) return `${min} phút`;
   const h = Math.round(min / 60);
   if (h < 24) return `${h} giờ`;
   const d = Math.round(h / 24);

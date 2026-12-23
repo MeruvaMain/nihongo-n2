@@ -62,6 +62,7 @@ export function SettingsPage() {
         {num('newKanjiPerDay', 'Kanji mới mỗi ngày', 0, 20)}
         {num('newGrammarPerDay', 'Mẫu ngữ pháp mới mỗi ngày', 0, 10)}
         {num('maxReviewsPerDay', 'Trần thẻ ôn mỗi ngày', 20, 500)}
+        {check('simpleGrades', 'Chấm thẻ bằng 2 nút', 'tắt để dùng 4 nút Quên/Khó/Được/Dễ')}
         {check('cardRecall', 'Thẻ nhớ lại (nghĩa → chữ)')}
         {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
         {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
@@ -158,7 +159,7 @@ export function SettingsPage() {
         </button>
       </section>
       <p className="small muted center">
-        Nihongo N2 v0.1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không thu thập dữ liệu, không dùng công cụ phân tích.
+        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không thu thập dữ liệu, không dùng công cụ phân tích.
       </p>
     </Page>
   );

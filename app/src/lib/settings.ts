@@ -42,6 +42,8 @@ export interface Settings {
   tiktokStart: string | null;
   lastBackup: string | null;
   draftPromptDismissed: boolean;
+  /** Chấm thẻ bằng 2 nút Chưa nhớ / Nhớ rồi thay vì 4 nút. */
+  simpleGrades: boolean;
   /** Đã từ chối gợi ý tăng nhịp học. */
   rampDismissed: boolean;
 }
@@ -57,6 +59,7 @@ export const DEFAULT_SETTINGS: Settings = {
   tiktokStart: null,
   lastBackup: null,
   draftPromptDismissed: false,
+  simpleGrades: true,
   rampDismissed: false
 };
 

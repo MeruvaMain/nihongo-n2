@@ -1,7 +1,8 @@
 // M2: ôn từ vựng, Kanji, ngữ pháp bằng FSRS (F-10 … F-13, F-22).
-import { useEffect, useState, type ReactNode } from 'react';
-import { DraftTag, Empty, Page, SpeakButton } from '../components';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { DraftTag, Empty, Page, Ring, SpeakButton } from '../components';
 import { useApp } from '../lib/app-context';
+import { addDays, todayKey } from '../lib/dates';
 import { db } from '../lib/db';
 import { previewIntervals, Rating, type CardKind, type Grade, type StoredCard } from '../lib/fsrs';
 import { countIntroducedToday, getSession, introduce, markKnown, rate } from '../lib/progress';
@@ -11,6 +12,9 @@ import { speak } from '../lib/tts';
 import type { Grammar, Kanji, Vocab } from '../lib/types';
 
 type Entry = { card: StoredCard; isNew: boolean };
+
+/** Đã xếp vào học nhưng phiên trước đóng app trước khi xem tới: vẫn phải dạy như mục mới, không hỏi ngay. */
+const neverSeen = (c: StoredCard) => c.reps === 0 && ['rec', 'kanji', 'grammar'].includes(c.type);
 
 /** Đưa mục mới vào học, tối đa chỉ tiêu còn lại hôm nay của loại đó. */
 async function introduceNew(ctx: ReturnType<typeof useApp>, kind: CardKind, max = Infinity): Promise<Entry[]> {
@@ -44,7 +48,7 @@ export async function buildQueue(
   const cap = limit ?? settings.maxReviewsPerDay - session.reviewed;
   const exists = (c: StoredCard) => (c.kind === 'vocab' ? store.vocab : c.kind === 'kanji' ? store.kanji : store.grammar).has(c.itemId);
   const known = all.filter(exists);
-  const due = selectDue(known, kinds, now, cap).map((card) => ({ card, isNew: false }));
+  const due = selectDue(known, kinds, now, cap).map((card) => ({ card, isNew: neverSeen(card) }));
   const backlog = selectDue(known, ['vocab', 'kanji', 'grammar'], now, Infinity).length;
 
   const fresh: Entry[] = [];
@@ -62,96 +66,205 @@ export async function buildQueue(
   return out;
 }
 
+interface Tally { total: number; done: number; again: number; combo: number; best: number; learned: { label: string; detail: string }[] }
+
 export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKind[]; newKinds: CardKind[]; limit?: number; onEmpty?: () => void }) {
   const ctx = useApp();
+  const simple = ctx.settings.simpleGrades;
   const [queue, setQueue] = useState<Entry[] | null>(null);
   const [flipped, setFlipped] = useState(false);
-  const [done, setDone] = useState(0);
+  const [tally, setTally] = useState<Tally>({ total: 0, done: 0, again: 0, combo: 0, best: 0, learned: [] });
+  const busy = useRef(false); // chặn chấm hai lần khi bấm nhanh
+  const [dx, setDx] = useState(0);
+  const touch = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
-    void buildQueue(ctx, kinds, newKinds, limit).then(setQueue);
+    void buildQueue(ctx, kinds, newKinds, limit).then((q) => {
+      setTally((t) => ({ ...t, total: q.length }));
+      setQueue(q);
+    });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (queue && !queue.length) onEmpty?.();
   }, [queue]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const cur = queue?.[0];
+  // Mục mới: cho xem luôn cả nghĩa để học, cuối phiên mới hỏi lại.
+  const open = flipped || !!cur?.isNew;
 
-  const answer = async (g: Grade) => {
-    if (!cur || !queue) return;
-    const { label, detail } = describe(ctx, cur.card);
-    const next = await rate(cur.card, g, label, detail);
-    const rest = queue.slice(1);
-    // thẻ còn trong bước học (đến hạn trong 20 phút) quay lại cuối hàng đợi
-    if (next.dueTs - Date.now() < 20 * 60000) rest.push({ card: next, isNew: false });
-    setQueue(rest);
-    setFlipped(false);
-    setDone((d) => d + 1);
+  const once = async (fn: () => Promise<void>) => {
+    if (busy.current) return;
+    busy.current = true;
+    try {
+      await fn();
+    } finally {
+      busy.current = false;
+      setDx(0);
+    }
   };
 
-  const known = async () => {
-    if (!cur || !queue) return;
-    const { itemId, kind } = cur.card;
-    await markKnown(itemId);
-    // bỏ mọi thẻ của mục này khỏi hàng đợi, bù 1 mục mới cùng loại
-    const more = await introduceNew(ctx, kind, 1);
-    setQueue([...queue.filter((e) => e.card.itemId !== itemId), ...more]);
-    setFlipped(false);
-  };
+  const answer = (g: Grade) =>
+    once(async () => {
+      if (!cur || !queue) return;
+      const { label, detail } = describe(ctx, cur.card);
+      const next = await rate(cur.card, g, label, detail);
+      const rest = queue.slice(1);
+      // thẻ còn trong bước học (đến hạn trong 20 phút) quay lại cuối hàng đợi
+      if (next.dueTs - Date.now() < 20 * 60000) rest.push({ card: next, isNew: false });
+      const ok = g !== Rating.Again;
+      navigator.vibrate?.(ok ? 8 : [8, 40, 8]);
+      setTally((t) => {
+        const combo = cur.isNew ? t.combo : ok ? t.combo + 1 : 0;
+        return {
+          ...t,
+          done: t.done + (cur.isNew ? 0 : 1),
+          again: t.again + (ok ? 0 : 1),
+          combo,
+          best: Math.max(t.best, combo),
+          learned: cur.isNew ? [...t.learned, { label, detail }] : t.learned
+        };
+      });
+      setFlipped(false);
+      setQueue(rest);
+    });
+
+  const known = () =>
+    once(async () => {
+      if (!cur || !queue) return;
+      const { itemId, kind } = cur.card;
+      await markKnown(itemId);
+      // bỏ mọi thẻ của mục này khỏi hàng đợi, bù 1 mục mới cùng loại
+      const more = await introduceNew(ctx, kind, 1);
+      const rest = queue.filter((e) => e.card.itemId !== itemId);
+      setFlipped(false);
+      setQueue([...more, ...rest]);
+    });
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!cur) return;
+      if (!cur || (e.target as HTMLElement).closest?.('input, textarea')) return;
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
-        setFlipped(true);
-      } else if (flipped && ['1', '2', '3', '4'].includes(e.key)) void answer(Number(e.key) as Grade);
+        if (open) void answer(Rating.Good);
+        else setFlipped(true);
+      } else if (open && !cur.isNew && ['1', '2', '3', '4'].includes(e.key)) void answer(simple ? (e.key === '1' ? Rating.Again : Rating.Good) : (Number(e.key) as Grade));
     };
     addEventListener('keydown', onKey);
     return () => removeEventListener('keydown', onKey);
   });
 
   if (!queue) return <div className="muted">Đang chuẩn bị thẻ…</div>;
-  if (!cur)
-    return (
-      <Empty>
-        {done ? `Xong! Đã ôn ${done} lượt thẻ.` : 'Không còn thẻ nào cần ôn lúc này.'}
-      </Empty>
-    );
+  if (!cur) return <SessionEnd tally={tally} />;
 
   const iv = previewIntervals(cur.card, new Date());
+  const canSwipe = open && !cur.isNew;
+  const swipe = Math.abs(dx) > 90 ? (dx > 0 ? 'yes' : 'no') : '';
   return (
-    <div>
-      <div className="muted small row">
-        <span>Còn {queue.length} thẻ</span>
-        <span className="grow" />
-        <span>Đã ôn {done}</span>
+    <div className="srs">
+      <div className="srs-top">
+        <div className="progress-line grow">
+          <div style={{ width: `${(100 * (tally.total - queue.length)) / Math.max(1, tally.total)}%` }} />
+        </div>
+        <span className="small muted">còn {queue.length}</span>
       </div>
-      <CardView entry={cur} flipped={flipped} onFlip={() => setFlipped(true)} />
-      {cur.isNew && (
-        <button className="btn ghost small block known-btn" onClick={() => void known()} title="Bỏ qua mục đã quen: hẹn ôn lại sau 4 tháng">
-          ✓ Đã biết – bỏ qua
-        </button>
-      )}
-      {!flipped ? (
-        <button className="btn primary block" onClick={() => setFlipped(true)}>
-          Hiện đáp án
-        </button>
-      ) : (
-        <div className="grades">
-          {([
-            [Rating.Again, 'Quên', 'again'],
-            [Rating.Hard, 'Khó', 'hard'],
-            [Rating.Good, 'Được', 'good'],
-            [Rating.Easy, 'Dễ', 'easy']
-          ] as [Grade, string, string][]).map(([g, label, cls]) => (
-            <button key={g} className={`btn grade ${cls}`} onClick={() => void answer(g)}>
-              <span>{label}</span>
-              <small>{iv[g]}</small>
+      <div className="combo small" aria-live="polite">
+        {tally.combo >= 3 && <span key={tally.combo}>{tally.combo} thẻ nhớ liên tiếp</span>}
+      </div>
+      <div
+        key={cur.card.id + tally.done + tally.learned.length}
+        className={`swipe ${swipe}`}
+        style={dx ? { transform: `translateX(${dx}px) rotate(${dx / 30}deg)`, transition: 'none' } : undefined}
+        onTouchStart={(e) => (touch.current = canSwipe ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null)}
+        onTouchMove={(e) => {
+          if (!touch.current) return;
+          const x = e.touches[0].clientX - touch.current.x;
+          const y = e.touches[0].clientY - touch.current.y;
+          if (!dx && Math.abs(y) > Math.abs(x)) touch.current = null; // đang cuộn dọc
+          else if (Math.abs(x) > 12) setDx(x);
+        }}
+        onTouchEnd={() => {
+          touch.current = null;
+          if (swipe) void answer(swipe === 'yes' ? Rating.Good : Rating.Again);
+          else setDx(0);
+        }}
+      >
+        <CardView entry={cur} flipped={open} onFlip={() => setFlipped(true)} />
+      </div>
+      <div className="card-actions">
+        {cur.isNew ? (
+          <div className="grades two">
+            <button className="btn grade" onClick={() => void known()}>
+              <span>Đã biết</span>
+              <small>bỏ qua từ này</small>
             </button>
+            <button className="btn grade primary" onClick={() => void answer(Rating.Good)}>
+              <span>Học từ này</span>
+              <small>lát nữa hỏi lại</small>
+            </button>
+          </div>
+        ) : !open ? (
+          <button className="btn primary block" onClick={() => setFlipped(true)}>
+            Xem đáp án
+          </button>
+        ) : (
+          <div className={`grades ${simple ? 'two' : ''}`}>
+            {(
+              (simple
+                ? [
+                    [Rating.Again, 'Chưa nhớ', 'again'],
+                    [Rating.Good, 'Nhớ rồi', 'good']
+                  ]
+                : [
+                    [Rating.Again, 'Quên', 'again'],
+                    [Rating.Hard, 'Khó', 'hard'],
+                    [Rating.Good, 'Được', 'good'],
+                    [Rating.Easy, 'Dễ', 'easy']
+                  ]) as [Grade, string, string][]
+            ).map(([g, label, cls]) => (
+              <button key={g} className={`btn grade ${cls}`} onClick={() => void answer(g)}>
+                <span>{label}</span>
+                <small>{simple ? `gặp lại sau ${iv[g]}` : iv[g]}</small>
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** Màn hình cuối lượt ôn: kết quả, từ vừa học, và lượng thẻ ngày mai. */
+function SessionEnd({ tally }: { tally: Tally }) {
+  const [tomorrow, setTomorrow] = useState<number | null>(null);
+  useEffect(() => {
+    const [y, m, d] = addDays(todayKey(), 2).split('-').map(Number);
+    void db.cards.where('dueTs').below(new Date(y, m - 1, d).getTime()).count().then(setTomorrow);
+  }, []);
+  if (!tally.done && !tally.learned.length) return <Empty>Không còn thẻ nào cần ôn lúc này.</Empty>;
+  const pct = tally.done ? Math.round((100 * (tally.done - tally.again)) / tally.done) : 100;
+  return (
+    <div className="session-end center">
+      <Ring value={1} size={140}>
+        <b>{tally.done ? `${pct}%` : '✓'}</b>
+        <span className="small muted">{tally.done ? 'nhớ đúng' : 'xong'}</span>
+      </Ring>
+      <h2>Xong phần thẻ!</h2>
+      <p className="muted">
+        Đã ôn {tally.done} lượt thẻ
+        {tally.best >= 3 && `, dài nhất ${tally.best} thẻ nhớ liên tiếp`}.
+      </p>
+      {tally.learned.length > 0 && (
+        <div className="learned">
+          <div className="small muted">Mới học hôm nay</div>
+          {tally.learned.map((l) => (
+            <div key={l.label} className="learned-row">
+              <span className="ja" lang="ja">{l.label}</span>
+              <span className="small muted">{l.detail}</span>
+            </div>
           ))}
         </div>
       )}
+      {!!tomorrow && <p className="small muted">Ngày mai có khoảng {tomorrow} thẻ chờ bạn.</p>}
     </div>
   );
 }
@@ -210,7 +323,7 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
           <div className="muted small">Nghe và đoán từ</div>
         </div>
       );
-    back = <VocabBack v={v} />;
+    back = <VocabBack v={v} wordShown={c.type === 'rec'} />;
   } else if (c.kind === 'kanji') {
     const k = store.kanji.get(c.itemId)!;
     reviewed = k.reviewed;
@@ -268,13 +381,14 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
   );
 }
 
-export function VocabBack({ v }: { v: Vocab }) {
+/** `wordShown`: mặt trước đã hiện từ rồi, mặt sau chỉ cần cách đọc. */
+export function VocabBack({ v, wordShown = false }: { v: Vocab; wordShown?: boolean }) {
   const { settings } = useApp();
   return (
     <div className="stack">
       <div className="row center-v">
-        <span className="ja big">{settings.furigana ? <Ja text={`${v.word}[${v.reading}]`} /> : v.word}</span>
-        <span className="ja muted">{v.reading}</span>
+        {!wordShown && <span className="ja big">{v.word}</span>}
+        {(wordShown || v.reading !== v.word) && <span className="ja reading-line">{v.reading}</span>}
         <SpeakButton text={v.reading} />
       </div>
       <div className="meaning">{v.meaningVi.join('; ')}</div>

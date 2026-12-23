@@ -52,15 +52,32 @@ function useCardMap() {
 
 const STATUS_VI = { learning: 'đang học', mature: 'đã thuộc', new: 'mới' };
 
+/** Chọn cấp cho danh sách; nhớ lựa chọn khi quay lại từ trang chi tiết. */
+function useLevel(key: string, levels: string[]) {
+  const [level, setLevel] = useState(() => sessionStorage.getItem(key) ?? 'N3');
+  const tabs = (
+    <div className="tabs">
+      {levels.map((l) => (
+        <button key={l} className={level === l ? 'on' : ''} onClick={() => (setLevel(l), sessionStorage.setItem(key, l))}>
+          {l === 'N4' ? 'N4 kính ngữ' : l}
+        </button>
+      ))}
+    </div>
+  );
+  return { level, tabs };
+}
+
 export function VocabList() {
   const { store, usable } = useApp();
   const cards = useCardMap();
-  const byWeek = useMemo(() => Object.groupBy([...store.vocab.values()], (v) => v.week), [store]);
+  const { level, tabs } = useLevel('vocab-level', ['N4', 'N3', 'N2', 'N1']);
+  const byWeek = useMemo(() => Object.groupBy([...store.vocab.values()].filter((v) => v.jlpt === level), (v) => v.week), [store, level]);
   return (
     <Page title="Từ vựng" back="/library">
-      {Object.entries(byWeek).map(([w, list]) => (
-        <section key={w}>
-          <h3>Tuần {w}</h3>
+      {tabs}
+      {Object.entries(byWeek).map(([w, list], i) => (
+        <section key={w} className="lazy">
+          <h3>Bài {i + 1}</h3>
           <ul className="list">
             {list!.map((v) => (
               <li key={v.id} onClick={() => go(`/vocab/${v.id}`)} className={usable(v) ? '' : 'dim'}>
@@ -102,7 +119,6 @@ export function VocabDetail({ id }: { id: string }) {
       <div className="card">
         <div className="row">
           <span className="tag">{v.jlpt}</span>
-          <span className="tag">T{v.week}</span>
           {v.pos.map((p) => (
             <span key={p} className="tag">
               {p}
@@ -140,10 +156,12 @@ export function VocabDetail({ id }: { id: string }) {
 export function KanjiList() {
   const { store, usable } = useApp();
   const cards = useCardMap();
+  const { level, tabs } = useLevel('kanji-level', ['N3', 'N2', 'N1']);
   return (
     <Page title="Kanji" back="/library">
+      {tabs}
       <div className="kanji-grid">
-        {[...store.kanji.values()].map((k) => (
+        {[...store.kanji.values()].filter((k) => k.jlpt === level).map((k) => (
           <button key={k.id} className={`kanji-cell ${cards?.get(k.id) ?? ''} ${usable(k) ? '' : 'dim'}`} onClick={() => go(`/kanji/${k.id}`)}>
             <span className="ja">{k.char}</span>
             <small>{k.hanViet}</small>
@@ -175,7 +193,7 @@ export function KanjiDetail({ id }: { id: string }) {
             <b>Kun:</b> <span className="ja">{k.kun.join('、') || '—'}</span>
           </div>
           <div>
-            {k.strokes} nét · {k.jlpt} · Tuần {k.week} <DraftTag reviewed={k.reviewed} />
+            {k.strokes} nét · {k.jlpt} <DraftTag reviewed={k.reviewed} />
           </div>
           <AddToSrs kind="kanji" id={k.id} />
         </div>
@@ -184,10 +202,10 @@ export function KanjiDetail({ id }: { id: string }) {
       {svgOk ? (
         <img className="strokes" src={`./${k.strokeSvg}`} alt={`Thứ tự nét chữ ${k.char}`} onError={() => setSvgOk(false)} />
       ) : (
-        <p className="small muted">Chưa có hình nét. Chạy <code>npm run fetch -- --kanjivg</code> để tải từ KanjiVG (CC BY-SA 3.0).</p>
+        <p className="small muted">Chưa tải được hình nét. Lần đầu xem mỗi chữ cần có mạng.</p>
       )}
-      <h3>Từ ghép đang học</h3>
-      <ul className="list">
+      {k.words.length > 0 && <h3>Từ ghép</h3>}
+      <ul className={k.words.length ? 'list' : 'hidden'}>
         {k.words.map((wid) => {
           const v = store.vocab.get(wid);
           return v ? (

@@ -36,6 +36,22 @@ export function Page({ title, back, children, right }: { title: string; back?: s
   );
 }
 
+/** Vòng tròn tiến độ (0..1), nội dung nằm giữa. */
+export function Ring({ value, size = 176, children }: { value: number; size?: number; children?: ReactNode }) {
+  const r = 44;
+  const len = 2 * Math.PI * r;
+  const v = Math.min(1, Math.max(0, value));
+  return (
+    <div className={`ring ${v >= 1 ? 'full' : ''}`} style={{ width: size, height: size }} role="img" aria-label={`Đã xong ${Math.round(v * 100)}%`}>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r={r} className="ring-track" />
+        {v > 0 && <circle cx="50" cy="50" r={r} className="ring-bar" strokeDasharray={`${len * v} ${len}`} />}
+      </svg>
+      <div className="ring-in">{children}</div>
+    </div>
+  );
+}
+
 export function Empty({ children }: { children: ReactNode }) {
   return <div className="empty">{children}</div>;
 }
@@ -146,6 +162,7 @@ export function QuizRunner({ questions, onFinish, title }: { questions: Mcq[]; o
         Câu {i + 1}/{questions.length}
       </div>
       <McqView
+        key={i}
         q={questions[i]}
         onDone={(ok) => {
           const c = correct + (ok ? 1 : 0);

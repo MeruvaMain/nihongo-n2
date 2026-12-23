@@ -17,6 +17,7 @@ const FORMAT_LABEL: Record<string, string> = {
 export function GrammarBlock({ onFinished }: { onFinished: () => void }) {
   const ctx = useApp();
   const [stage, setStage] = useState<'cards' | 'quiz'>('cards');
+  const [cardsDone, setCardsDone] = useState(false);
   const questions = useMemo(() => {
     const qs = fileQuestions(ctx, (q) => q.skill === 'grammar' && q.week <= ctx.week && !q.set);
     return shuffle(qs).slice(0, ctx.settings.pace === 'light' ? 3 : 6);
@@ -33,10 +34,12 @@ export function GrammarBlock({ onFinished }: { onFinished: () => void }) {
       </div>
       {stage === 'cards' ? (
         <>
-          <SrsSession kinds={['grammar']} newKinds={['grammar']} onEmpty={ctx.settings.pace === 'light' ? onFinished : undefined} />
-          <button className="btn block" onClick={() => setStage('quiz')}>
-            Sang bài tập →
-          </button>
+          <SrsSession kinds={['grammar']} newKinds={['grammar']} onEmpty={() => (questions.length ? setCardsDone(true) : onFinished())} />
+          {cardsDone && (
+            <button className="btn primary block" onClick={() => setStage('quiz')}>
+              Làm {questions.length} câu bài tập →
+            </button>
+          )}
         </>
       ) : (
         <QuizRunner questions={questions} title="Bài tập ngữ pháp" onFinish={(r) => void recordAttempt({ kind: 'grammarQuiz', ...r, seconds: 0 }).then(onFinished)} />
@@ -56,7 +59,7 @@ export function GrammarList() {
           <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={usable(g) ? '' : 'dim'}>
             <span className="ja">{g.pattern}</span>
             <span className="muted grow">{g.meaningVi}</span>
-            <span className="tag">T{g.week}</span>
+            <span className="tag">{g.id.match(/n\d/)?.[0].toUpperCase()}</span>
             <DraftTag reviewed={g.reviewed} />
           </li>
         ))}
