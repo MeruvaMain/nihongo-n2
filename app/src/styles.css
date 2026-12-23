@@ -493,12 +493,14 @@ main:not(.focus) .srs { min-height: calc(100dvh - 160px - env(safe-area-inset-to
 .gscene svg { display: block; width: 100%; max-width: 380px; margin: 0 auto; overflow: hidden; }
 .gscene-cap { display: block; margin-top: 6px; font-size: 0.85rem; color: var(--muted); text-align: center; }
 .gscene { --gs-a: var(--accent); --gs-b: #2f6fb3; --gs-dim: #c9c2b6; }
-[data-theme='dark'] .gscene { --gs-b: #7db4ee; --gs-dim: #4b505c; }
+[data-theme='dark'] .gscene { --gs-b: #7db4ee; --gs-dim: #444a57; }
 .gs-box.a, .gs-fill.a { fill: var(--gs-a); } .gs-box.b, .gs-fill.b { fill: var(--gs-b); } .gs-box.ok, .gs-fill.ok { fill: var(--ok); } .gs-box.ng, .gs-fill.ng { fill: var(--ng); } .gs-box.dim, .gs-fill.dim { fill: var(--gs-dim); }
 .gs-line { fill: none; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .gs-line.wide { stroke-width: 4.4; } .gs-line.dash { stroke-dasharray: 5 6; }
 .gs-line.a { stroke: var(--gs-a); } .gs-line.b { stroke: var(--gs-b); } .gs-line.ok { stroke: var(--ok); } .gs-line.ng { stroke: var(--ng); } .gs-line.dim { stroke: var(--gs-dim); }
 [data-theme='light'] .gs-line.dim { stroke: #aaa295; }
+[data-theme='dark'] .gs-line.dim { stroke: #737b90; }
+.gscene .dim { opacity: 1; } /* không dính kiểu .dim chung (mờ 55%) */
 .gs-t { font-size: 15px; font-weight: 700; text-anchor: middle; fill: #fff; font-family: inherit; }
 [data-theme='dark'] .gs-t { fill: #15171c; }
 /* chữ nằm ngoài ô: màu chữ thường */

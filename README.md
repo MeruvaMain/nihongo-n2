@@ -32,6 +32,13 @@ Nội dung soạn sẵn: N3 – 110 mẫu ngữ pháp, 98 câu từ vựng dạn
 
 Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp hai đề).
 
+## Hình minh họa và hoạt ảnh
+
+- `app/src/lib/pictures.ts`: hình cho từ vựng (emoji của máy) và kiểu chuyển động. Từ không có hình hợp nghĩa thì để trống.
+- `app/src/lib/grammar-scenes.ts` + `app/src/grammar-scene.tsx`: sơ đồ SVG tự vẽ cho mẫu ngữ pháp.
+- `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
+- Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
+
 ## Dữ liệu
 
 ```
