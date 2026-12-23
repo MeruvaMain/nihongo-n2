@@ -127,3 +127,7 @@ set|v-n2-5358|meaningVi=tìm cách, nghĩ cách cải tiến; sáng kiến
 set|v-n2-6432|meaningVi=lợi ích và thiệt hại; quyền lợi
 set|v-n3-6746|meaningVi=người cùng chí hướng; đồng chí
 set|v-n3-6775|meaningVi=bảo vệ, bảo hộ
+set|v-n1-5049|meaningVi=tổng công ty công, doanh nghiệp công ích của nhà nước
+set|v-n1-6121|meaningVi=nhân lực, nhân sự; người có năng lực
+set|v-n1-6700|meaningVi=người giàu có, đại gia
+set|v-n1-7125|meaningVi=lý thuyết, lý luận

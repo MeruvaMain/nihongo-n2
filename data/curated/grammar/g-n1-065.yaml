@@ -2,7 +2,7 @@ id: g-n1-065
 pattern: 〜べくもない
 level: N1
 connection:
-  - Vる（する→すべく） + もない
+  - Vる + べくもない（する→すべくもない）
 meaningVi: Không thể nào…
 nuance: Văn viết; khả năng hoàn toàn không có. Hay đi với 知る・望む・比べる.
 confusedWith:
@@ -17,4 +17,4 @@ examples:
     vi: Giờ thì không thể nào biết anh ấy đã nghĩ gì.
 week: 42
 source: curated
-reviewed: false
+reviewed: true

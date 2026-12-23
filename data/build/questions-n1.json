@@ -1,5 +1,455 @@
 [
  {
+  "id": "q-g-n1-121",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-001",
+  "stem": "ベルが ＿＿ ＿＿ ★ ＿＿ 飛び出した。",
+  "options": [
+   "鳴る",
+   "や否や",
+   "生徒たちは",
+   "教室を"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 鳴る や否や 生徒たちは 教室を → ô ★ là 生徒たちは.",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-122",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-006",
+  "stem": "彼らは ＿＿ ＿＿ ★ ＿＿ コンサートを行う。",
+  "options": [
+   "東京公演",
+   "を皮切りに",
+   "全国十都市",
+   "で"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 東京公演 を皮切りに 全国十都市 で → ô ★ là 全国十都市.",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-123",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-016",
+  "stem": "この仕事を ＿＿ ＿＿ ★ ＿＿ いない。",
+  "options": [
+   "任せられる",
+   "人は",
+   "彼をおいて",
+   "ほかに"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 任せられる 人は 彼をおいて ほかに → ô ★ là 彼をおいて.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-124",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-018",
+  "stem": "足をけがして、＿＿ ＿＿ ★ ＿＿ さえできない。",
+  "options": [
+   "走ること",
+   "はおろか",
+   "歩く",
+   "こと"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 走ること はおろか 歩く こと → ô ★ là 歩く.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-125",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-026",
+  "stem": "彼女は ＿＿ ＿＿ ★ ＿＿ 続けた。",
+  "options": [
+   "周囲の",
+   "反対を",
+   "ものともせず",
+   "研究に打ち込み"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 周囲の 反対を ものともせず 研究に打ち込み → ô ★ là ものともせず.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-126",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-048",
+  "stem": "必ず ＿＿ ＿＿ ★ ＿＿ やめるわけにはいかない。",
+  "options": [
+   "できると",
+   "言った",
+   "手前",
+   "今さら"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: できると 言った 手前 今さら → ô ★ là 手前.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-127",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-053",
+  "stem": "＿＿ ＿＿ ★ ＿＿ ありえなかった。",
+  "options": [
+   "皆様の",
+   "ご協力",
+   "なくしては",
+   "この成功は"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 皆様の ご協力 なくしては この成功は → ô ★ là なくしては.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-128",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-059",
+  "stem": "仕事が ＿＿ ＿＿ ★ ＿＿ 仕事を頼まれた。",
+  "options": [
+   "やっと",
+   "終わった",
+   "と思いきや",
+   "さらに"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: やっと 終わった と思いきや さらに → ô ★ là と思いきや.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-129",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-062",
+  "stem": "大会は ＿＿ ＿＿ ★ ＿＿ された。",
+  "options": [
+   "台風",
+   "による",
+   "中止を",
+   "余儀なく"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 台風 による 中止を 余儀なく → ô ★ là 中止を.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-130",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-068",
+  "stem": "彼は何でも ＿＿ ＿＿ ★ ＿＿ ある。",
+  "options": [
+   "悪い",
+   "方に",
+   "考える",
+   "きらいが"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 悪い 方に 考える きらいが → ô ★ là 考える.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-131",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-074",
+  "stem": "＿＿ ＿＿ ★ ＿＿ ことは自分でしなさい。",
+  "options": [
+   "子ども",
+   "では",
+   "あるまいし",
+   "自分の"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 子ども では あるまいし 自分の → ô ★ là あるまいし.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-132",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-080",
+  "stem": "幼い子どもも ＿＿ ＿＿ ★ ＿＿ いる。",
+  "options": [
+   "子ども",
+   "なりに",
+   "悩みを",
+   "抱えて"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 子ども なりに 悩みを 抱えて → ô ★ là 悩みを.",
+  "week": 43,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-133",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-092",
+  "stem": "うそをつくなど、＿＿ ＿＿ ★ ＿＿ だ。",
+  "options": [
+   "教師に",
+   "ある",
+   "まじき",
+   "行為"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 教師に ある まじき 行為 → ô ★ là まじき.",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-134",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-093",
+  "stem": "＿＿ ＿＿ ★ ＿＿ わからなかった。",
+  "options": [
+   "最新の",
+   "技術を",
+   "もってしても",
+   "原因は"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 最新の 技術を もってしても 原因は → ô ★ là もってしても.",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-g-n1-135",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "refId": "g-n1-100",
+  "stem": "彼は ＿＿ ＿＿ ★ ＿＿ していた。",
+  "options": [
+   "今にも",
+   "泣き出さ",
+   "んばかりの",
+   "顔を"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 今にも 泣き出さ んばかりの 顔を → ô ★ là んばかりの.",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-001",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-016",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "だが",
+   "つまり",
+   "それゆえ",
+   "おまけに"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước: đáng mừng; sau: chưa chắc đã thảnh thơi → tương phản だが.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-002",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-016",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "なぜこれほどの",
+   "たとえどれほどの",
+   "せめてこれほどの",
+   "さほどの"
+  ],
+  "answer": 0,
+  "explanationVi": "…のかと不思議: tự hỏi vì sao lại bỏ nhiều thời gian đến thế → なぜこれほどの.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-003",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-016",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "ならではの",
+   "にあるまじき",
+   "ごときの",
+   "ばかりの"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu nói chỉ người làm việc đó hằng năm mới có → ならではの.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-004",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-016",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "というものだ",
+   "なものか",
+   "どころではない",
+   "とは限らない"
+  ],
+  "answer": 0,
+  "explanationVi": "無理というものだ = thật là vô lý, đòi hỏi quá.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-005",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-016",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "なのかもしれない",
+   "であるはずがない",
+   "とは言いがたい",
+   "でしかない"
+  ],
+  "answer": 0,
+  "explanationVi": "無駄どころか → khẳng định nhẹ nhàng: có lẽ là thời gian để tận hưởng cuộc sống.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-006",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-017",
+  "stem": "（１）に入るのに最もよいものはどれか。",
+  "options": [
+   "とたん",
+   "あげく",
+   "ばかりか",
+   "一方で"
+  ],
+  "answer": 0,
+  "explanationVi": "Vừa bắt đầu nói là lập tức chuyển sang tiếng địa phương → たとたん.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-007",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-017",
+  "stem": "（２）に入るのに最もよいものはどれか。",
+  "options": [
+   "それからというもの",
+   "それにひきかえ",
+   "それはさておき",
+   "それにしても"
+  ],
+  "answer": 0,
+  "explanationVi": "Kể từ sau chuyện đó → それからというもの.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-008",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-017",
+  "stem": "（３）に入るのに最もよいものはどれか。",
+  "options": [
+   "まい",
+   "べき",
+   "べく",
+   "らしい"
+  ],
+  "answer": 0,
+  "explanationVi": "決して〜まい = quyết không.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-009",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-017",
+  "stem": "（４）に入るのに最もよいものはどれか。",
+  "options": [
+   "ようのない",
+   "るまでもない",
+   "がちな",
+   "かねない"
+  ],
+  "answer": 0,
+  "explanationVi": "Vようのない = không có cách nào (thay thế được).",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-gp-n1-010",
+  "skill": "grammar",
+  "format": "grammar-passage",
+  "refId": "r-n1-017",
+  "stem": "（５）に入るのに最もよいものはどれか。",
+  "options": [
+   "しまうほかない",
+   "しまうまでもない",
+   "しまってはならない",
+   "しまうはずがない"
+  ],
+  "answer": 0,
+  "explanationVi": "Không còn ai dùng thì chỉ còn cách biến mất → 〜ほかない.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
   "id": "q-g-n1-001",
   "skill": "grammar",
   "format": "grammar-select",
@@ -15,7 +465,7 @@
   "explanationVi": "Vừa đến sân bay là gọi ngay (việc đã xảy ra, văn viết) → や否や. 次第 dùng cho dự định/nhờ vả.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-002",
@@ -33,7 +483,7 @@
   "explanationVi": "Vừa nhận lương là tiêu sạch ngay → が早いか.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-003",
@@ -51,7 +501,7 @@
   "explanationVi": "Chủ ngữ giống nhau, hành động bất ngờ → なり.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-004",
@@ -69,7 +519,7 @@
   "explanationVi": "Lặp đi lặp lại, vừa mua về là bị ăn hết → そばから.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-005",
@@ -87,7 +537,7 @@
   "explanationVi": "Kể từ khi bỏ thuốc, sức khỏe tốt hẳn và kéo dài → てからというもの.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-006",
@@ -105,7 +555,7 @@
   "explanationVi": "Lấy triển lãm Osaka làm điểm khởi đầu → を皮切りに.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-007",
@@ -123,7 +573,7 @@
   "explanationVi": "Mốc kết thúc trang trọng → をもって.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-008",
@@ -141,7 +591,7 @@
   "explanationVi": "Mốc chấm dứt → を限りに.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-009",
@@ -159,7 +609,7 @@
   "explanationVi": "Đến khi có người bị thương mới xem xét lại → に至って.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-010",
@@ -177,7 +627,7 @@
   "explanationVi": "Tiên phong so với cả ngành → に先駆けて.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-011",
@@ -195,7 +645,7 @@
   "explanationVi": "Hoàn cảnh đặc biệt → hệ quả tự nhiên → とあって.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-012",
@@ -213,7 +663,7 @@
   "explanationVi": "Nhìn vu vơ không chủ ý → ともなく.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-013",
@@ -231,7 +681,7 @@
   "explanationVi": "Một chuyến đi hai mục đích, trang trọng → かたがた.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-014",
@@ -249,7 +699,7 @@
   "explanationVi": "Đạp xe đi làm, tiện thể vận động → がてら.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-015",
@@ -267,7 +717,7 @@
   "explanationVi": "Nghề chính song song với hoạt động khác → かたわら.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-016",
@@ -285,7 +735,7 @@
   "explanationVi": "Đánh giá: ngoài anh ấy ra không ai khác → をおいて.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-017",
@@ -303,7 +753,7 @@
   "explanationVi": "Không dừng ở giới trẻ mà lan rộng → にとどまらず.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-018",
@@ -321,7 +771,7 @@
   "explanationVi": "Đừng nói bệnh viện, cửa hàng tiện lợi cũng không có → はおろか.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-019",
@@ -333,13 +783,13 @@
    "もさることながら",
    "はおろか",
    "をおいて",
-   "にとどまらず"
+   "ならでは"
   ],
   "answer": 0,
   "explanationVi": "A đã tốt, B còn được đánh giá cao → もさることながら.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-020",
@@ -357,7 +807,7 @@
   "explanationVi": "Người mới thì còn được, chứ người làm 10 năm thì không → ならいざしらず.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-021",
@@ -375,7 +825,7 @@
   "explanationVi": "Thông tin chỉ người địa phương mới biết → ならではの.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-022",
@@ -393,7 +843,7 @@
   "explanationVi": "Đã là chính trị gia thì phải… → たるもの.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-023",
@@ -411,7 +861,7 @@
   "explanationVi": "Có người hâm mộ mới có thể thao chuyên nghiệp → あっての.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-024",
@@ -429,7 +879,7 @@
   "explanationVi": "Tùy doanh thu mà có thể phải đóng cửa → いかんでは.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-025",
@@ -447,7 +897,7 @@
   "explanationVi": "Bất kể lý do → いかんにかかわらず.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-026",
@@ -465,7 +915,7 @@
   "explanationVi": "Không nao núng trước mưa lớn (khen ngợi) → をものともせず.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-027",
@@ -483,7 +933,7 @@
   "explanationVi": "Không màng an nguy bản thân → も顧みず.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-028",
@@ -501,7 +951,7 @@
   "explanationVi": "Lợi dụng hoàn cảnh để làm điều không đúng → をいいことに.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-029",
@@ -519,7 +969,7 @@
   "explanationVi": "Ảnh hưởng nghiêm trọng đến tính mạng → にかかわる.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-030",
@@ -537,7 +987,7 @@
   "explanationVi": "Không kìm được cảm xúc (văn viết) → を禁じ得ない.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-031",
@@ -555,7 +1005,7 @@
   "explanationVi": "Tệ đến mức không xem nổi → 見るにたえない.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-032",
@@ -573,7 +1023,7 @@
   "explanationVi": "Đáng để công bố → に足る.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-033",
@@ -591,7 +1041,7 @@
   "explanationVi": "Không khó hình dung → 想像にかたくない.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-034",
@@ -609,7 +1059,7 @@
   "explanationVi": "Mong đợi lâu dài, trang trọng → てやみません.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-035",
@@ -627,7 +1077,7 @@
   "explanationVi": "Phiền phức hết mức → 迷惑極まりない.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-036",
@@ -645,7 +1095,7 @@
   "explanationVi": "Thành ngữ: 光栄の至り.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-037",
@@ -663,7 +1113,7 @@
   "explanationVi": "Thành ngữ: 痛恨の極み (đau đớn tột cùng).",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-038",
@@ -681,7 +1131,7 @@
   "explanationVi": "Cảm thán bất ngờ → とは.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-039",
@@ -699,7 +1149,7 @@
   "explanationVi": "Phàn nàn về đề tài → ときたら.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-040",
@@ -717,7 +1167,7 @@
   "explanationVi": "Người có vị trí mà làm sai → ともあろう.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-041",
@@ -735,7 +1185,7 @@
   "explanationVi": "Nhấn mạnh mức độ đáng kinh ngạc → たるや.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-042",
@@ -753,7 +1203,7 @@
   "explanationVi": "Trường hợp nhẹ còn chấp nhận được → ならまだしも.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-043",
@@ -771,7 +1221,7 @@
   "explanationVi": "Nếu là mong muốn của khách thì sẵn sàng → とあれば.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-044",
@@ -789,7 +1239,7 @@
   "explanationVi": "Ngay cả gia đình cũng chưa nói → すら.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-045",
@@ -807,7 +1257,7 @@
   "explanationVi": "Văn trang trọng: chỉ nghĩ thôi đã → 考えるだに.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-046",
@@ -825,7 +1275,7 @@
   "explanationVi": "Văn viết, chỉ nguyên nhân → ゆえに.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-047",
@@ -843,7 +1293,7 @@
   "explanationVi": "Lý do xin thông cảm, trang trọng → こととて.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-048",
@@ -861,7 +1311,7 @@
   "explanationVi": "Giữ thể diện vì đã tuyên bố → 手前.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-049",
@@ -879,7 +1329,7 @@
   "explanationVi": "Vない của する → せ + んがため.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-050",
@@ -897,7 +1347,7 @@
   "explanationVi": "Mục đích, văn viết → すべく.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-051",
@@ -915,7 +1365,7 @@
   "explanationVi": "Nếu lỡ làm xước thì hậu quả xấu → ようものなら.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-052",
@@ -933,7 +1383,7 @@
   "explanationVi": "Một khi đã cho mượn thì không bao giờ trả → たが最後.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-053",
@@ -951,7 +1401,7 @@
   "explanationVi": "Không có A thì không thể → なくしては.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-054",
@@ -969,7 +1419,7 @@
   "explanationVi": "Không đòi hết, ít nhất một nửa → ないまでも.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-055",
@@ -987,7 +1437,7 @@
   "explanationVi": "Dù là giám đốc đi nữa → であれ.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-056",
@@ -1005,7 +1455,7 @@
   "explanationVi": "Dù ai phản đối đi nữa → ようが.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-057",
@@ -1023,7 +1473,7 @@
   "explanationVi": "Dù đồng ý hay không → ようがしまいが.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-058",
@@ -1041,7 +1491,7 @@
   "explanationVi": "Ngay cả chuyên gia cũng không → にしたところで.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-059",
@@ -1059,7 +1509,7 @@
   "explanationVi": "Tưởng vậy nhưng trái lại → と思いきや.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-060",
@@ -1077,7 +1527,7 @@
   "explanationVi": "Tuy nói vậy nhưng thực tế khác → とはいうものの.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-061",
@@ -1095,7 +1545,7 @@
   "explanationVi": "Không cần thiết phải nhờ → には及ばない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-062",
@@ -1113,7 +1563,7 @@
   "explanationVi": "Hoàn cảnh buộc phải quay lại → を余儀なくされた.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-063",
@@ -1131,7 +1581,7 @@
   "explanationVi": "Chắc chắn gây tác động → ずにはおかない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-064",
@@ -1149,7 +1599,7 @@
   "explanationVi": "Theo lẽ thường bắt buộc phải → ずにはすまない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-065",
@@ -1167,7 +1617,7 @@
   "explanationVi": "Không thể nào so sánh → べくもない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-066",
@@ -1185,7 +1635,7 @@
   "explanationVi": "Nếu xóa mất thì mọi công sức vô nghĩa → ばそれまでだ.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-067",
@@ -1203,7 +1653,7 @@
   "explanationVi": "Văn viết cảm thán khẳng định → でなくてなんだろう.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-068",
@@ -1221,7 +1671,7 @@
   "explanationVi": "Khuynh hướng xấu → きらいがある.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-069",
@@ -1239,7 +1689,7 @@
   "explanationVi": "Kết cục tồi tệ sau chuỗi việc xấu → しまつだ.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-070",
@@ -1257,7 +1707,7 @@
   "explanationVi": "Nhấn mạnh cảm xúc tột độ → といったらない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-071",
@@ -1275,7 +1725,7 @@
   "explanationVi": "Không đáng ngạc nhiên → にはあたらない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-072",
@@ -1293,7 +1743,7 @@
   "explanationVi": "Lẽ ra nên, hợp lý → てしかるべきだ.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-073",
@@ -1311,7 +1761,7 @@
   "explanationVi": "Khả năng có, dè dặt → ないものでもない.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-074",
@@ -1329,7 +1779,7 @@
   "explanationVi": "Có phải người mới đâu mà… → ではあるまいし.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-075",
@@ -1347,7 +1797,7 @@
   "explanationVi": "Hành động thể hiện ý nghĩ → とばかりに.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-076",
@@ -1365,7 +1815,7 @@
   "explanationVi": "Thành ngữ: 生まれながらに (bẩm sinh).",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-077",
@@ -1383,7 +1833,7 @@
   "explanationVi": "Toàn chuyện vui (tích cực) → ずくめ.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-078",
@@ -1401,7 +1851,7 @@
   "explanationVi": "Mang dấu hiệu mùa xuân → 春めく.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-079",
@@ -1419,7 +1869,7 @@
   "explanationVi": "Tính chất trẻ con (tiêu cực) → 子どもじみた.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-080",
@@ -1437,7 +1887,7 @@
   "explanationVi": "Trong giới hạn đó vẫn cố gắng → なりに.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-081",
@@ -1455,7 +1905,7 @@
   "explanationVi": "Gợi ý lựa chọn → なり〜なり.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-082",
@@ -1473,7 +1923,7 @@
   "explanationVi": "Bất kể nam hay nữ, văn viết → であれ〜であれ.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-083",
@@ -1491,7 +1941,7 @@
   "explanationVi": "Nêu hai điểm để đánh giá chung → といい〜といい.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-084",
@@ -1509,7 +1959,7 @@
   "explanationVi": "Không phân biệt, khắp cả → といわず〜といわず.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-085",
@@ -1527,7 +1977,7 @@
   "explanationVi": "Thành ngữ: 行きつ戻りつ (đi tới đi lui, phân vân).",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-086",
@@ -1545,7 +1995,7 @@
   "explanationVi": "Tiếp thu ý kiến làm tiền đề → を踏まえて.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-087",
@@ -1563,7 +2013,7 @@
   "explanationVi": "Phù hợp với tình hình thực tế → に即して.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-088",
@@ -1581,7 +2031,7 @@
   "explanationVi": "Đối chiếu với quy định để quyết định → に照らして.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-089",
@@ -1599,7 +2049,7 @@
   "explanationVi": "So sánh trái ngược → にひきかえ.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-090",
@@ -1617,7 +2067,7 @@
   "explanationVi": "Làm đến mức nói dối → てまで.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-091",
@@ -1635,7 +2085,7 @@
   "explanationVi": "Phó từ chỉ khuynh hướng dễ xảy ra → ともすると.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-092",
@@ -1653,7 +2103,7 @@
   "explanationVi": "Hành vi không xứng với tư cách → あるまじき.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-093",
@@ -1671,7 +2121,7 @@
   "explanationVi": "Ngay cả dùng năng lực cao nhất cũng không → をもってしても.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-094",
@@ -1689,7 +2139,7 @@
   "explanationVi": "Biển cấm (văn cổ) → べからず.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-095",
@@ -1707,7 +2157,7 @@
   "explanationVi": "Văn viết \"như đã nêu\" → 述べたごとく.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-096",
@@ -1725,7 +2175,7 @@
   "explanationVi": "Trong bối cảnh đặc biệt (văn viết) → にあって.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-097",
@@ -1743,7 +2193,7 @@
   "explanationVi": "Hai yếu tố cùng tác động → と相まって.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-098",
@@ -1761,7 +2211,7 @@
   "explanationVi": "Hơn hết thảy → 何にもまして.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-099",
@@ -1779,7 +2229,7 @@
   "explanationVi": "Chỉ biết ơn chứ không bất mãn → こそすれ.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-g-n1-100",
@@ -1797,7 +2247,7 @@
   "explanationVi": "Như thể sắp nhảy lên → 飛び上がらんばかりに.",
   "week": 44,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-001",
@@ -1815,7 +2265,7 @@
   "explanationVi": "Hội trường phụ thuộc số người, mà phải xác nhận số chính xác trước → việc đầu tiên là hỏi đối tác số người tham gia.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-002",
@@ -1833,7 +2283,7 @@
   "explanationVi": "Thầy bảo tạm dừng thu thập tài liệu, trước hết viết câu hỏi nghiên cứu thành một câu.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-003",
@@ -1851,7 +2301,7 @@
   "explanationVi": "Làm việc tại nhà 4 ngày/tuần, cần thêm một phòng để tách công việc và sinh hoạt.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-004",
@@ -1869,7 +2319,7 @@
   "explanationVi": "Thiết kế, dễ dùng, giá đều tốt; vấn đề là nặng, cầm lâu bị mỏi.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-005",
@@ -1887,7 +2337,7 @@
   "explanationVi": "Ý chính: muốn hiệu quả, việc quyết định \"không làm gì\" cũng quan trọng như việc làm gì → lập danh sách những việc không làm.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-006",
@@ -1905,7 +2355,7 @@
   "explanationVi": "Nói về việc cải tạo tòa nhà cũ thành khách sạn, nhà trẻ… cùng các lợi ích (tiết kiệm chi phí, ít rác, giữ diện mạo phố).",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-007",
@@ -1923,7 +2373,7 @@
   "explanationVi": "判断を仰ぐ = xin quyết định của cấp trên → đồng ý đi hỏi trưởng phòng.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-008",
@@ -1941,7 +2391,7 @@
   "explanationVi": "Từ chối lời mời vì có hẹn trước → đáp \"vậy hẹn dịp khác\".",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-009",
@@ -1959,7 +2409,7 @@
   "explanationVi": "思いもよらない = không ngờ tới → đồng tình là bất ngờ.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-010",
@@ -1977,7 +2427,7 @@
   "explanationVi": "Muốn học nhóm → さくら hoặc ひかり; ひかり chỉ có lớp tối, mà ông muốn học ban ngày → さくら教室.",
   "week": 45,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-011",
@@ -1995,13 +2445,13 @@
   "explanationVi": "Trưởng nhóm bảo trước hết hỏi khách sạn có thêm được một đêm không; vé tàu để sau.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-012",
   "skill": "listening",
   "format": "listen-task",
-  "stem": "女の人はこのあと何をしなければなりませんか。",
+  "stem": "男の人はこのあとまず何をしますか。",
   "script": "男：すみません、この図書館のカードを作りたいんですが、娘の分も一緒に作れますか。\n女：はい、お作りできます。お二人とも、市内にお住まいでしょうか。\n男：ええ。私の運転免許証は持ってきています。\n女：ありがとうございます。お嬢様のほうは、住所が確認できる保険証などをお持ちですか。\n男：いえ、今日は持ってきていないんです。\n女：そうしましたら、お父様のカードは本日お作りします。お嬢様の分は、本日は申込書だけ書いていただいて、次回、保険証をお持ちいただければすぐにお渡しできます。\n男：ああ、それは助かります。\n女：では、こちらの申込書に、お二人分ご記入をお願いします。",
   "options": [
    "二人分の申込書に記入する",
@@ -2013,7 +2463,7 @@
   "explanationVi": "Việc phải làm ngay: điền đơn cho cả hai người. Thẻ của con gái nhận lần sau khi mang thẻ bảo hiểm.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-013",
@@ -2031,7 +2481,7 @@
   "explanationVi": "Xe, quần áo giảm như dự đoán; bất ngờ là du lịch tăng, nhất là đi một mình.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-014",
@@ -2049,7 +2499,7 @@
   "explanationVi": "Số liệu và biểu đồ đều ổn; vì trưởng phòng kinh doanh tham dự, muốn biết kết luận trước → phải tóm tắt ý chính ở trang đầu.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-015",
@@ -2067,7 +2517,7 @@
   "explanationVi": "Nói về thái độ khi nghe ý kiến khác mình: đừng vội phán xét, hãy nhìn vào lý do, bối cảnh của đối phương.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-016",
@@ -2085,7 +2535,7 @@
   "explanationVi": "Ý chính: chất lượng giấc ngủ quan trọng hơn chỉ thời lượng, và các thói quen để ngủ ngon.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-017",
@@ -2103,7 +2553,7 @@
   "explanationVi": "言い過ぎ = nói quá lời → nhận lỗi, sẽ xin lỗi sau.",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-018",
@@ -2121,7 +2571,7 @@
   "explanationVi": "Hỏi báo cáo kịp hạn không → \"sát nút nhưng chắc kịp\".",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-019",
@@ -2139,7 +2589,7 @@
   "explanationVi": "Lời xin chút thời gian lịch sự → đồng ý \"được, xin mời\".",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-020",
@@ -2157,7 +2607,7 @@
   "explanationVi": "Làm xong 6 rưỡi nên đến buổi tối ngày thường; cuối tuần bận với con → chọn khóa buổi tối (rẻ hơn khóa tự do).",
   "week": 46,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-021",
@@ -2175,7 +2625,7 @@
   "explanationVi": "Trình tự: sửa đề tài thảo luận nhóm → cho cấp trên xem lại → rồi mới liên hệ giảng viên. Lịch tham quan nhà máy đã xác nhận.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-022",
@@ -2193,7 +2643,7 @@
   "explanationVi": "Giấy xác nhận nơi làm việc mất thời gian nên phải nhờ công ty viết trước; đơn tải trên mạng.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-023",
@@ -2211,7 +2661,7 @@
   "explanationVi": "Diễn xuất và âm nhạc đều hay, nhưng điều làm cô xúc động nhất là cái kết bỏ ngỏ khiến người xem suy nghĩ.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-024",
@@ -2229,7 +2679,7 @@
   "explanationVi": "Từ năm sau vào phòng thí nghiệm, ở lại trường muộn, không làm ca tối được.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-025",
@@ -2247,7 +2697,7 @@
   "explanationVi": "Nói về sự thay đổi cách nhìn với phương ngữ: từ bị xem là đáng xấu hổ đến được đánh giá lại như cá tính địa phương.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-026",
@@ -2265,7 +2715,7 @@
   "explanationVi": "言っても始まらない = nói cũng vô ích → chấp nhận, chuyển sang tâm thế khác.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-027",
@@ -2283,7 +2733,7 @@
   "explanationVi": "手が空いたとき = lúc rảnh tay → đáp làm sau khi xong việc hiện tại.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-028",
@@ -2301,7 +2751,7 @@
   "explanationVi": "Được giao làm trưởng dự án → nhận lời \"xin cố gắng hết sức\".",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-029",
@@ -2319,7 +2769,7 @@
   "explanationVi": "Giới thiệu thì ít người; ngân sách eo hẹp → không dùng trang tuyển dụng; không có người đi hội chợ → gửi phiếu tuyển dụng tới phòng việc làm của trường ĐH.",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-l-n1-030",
@@ -2337,7 +2787,7 @@
   "explanationVi": "Tối ngày thường không được (loại kinh tế học, tiếng Anh); không có máy ảnh, không muốn mua → chọn \"Lịch sử Nhật Bản\" (khác với người nữ).",
   "week": 47,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-001-1",
@@ -2355,7 +2805,7 @@
   "explanationVi": "Mục đích chính: xin ý kiến có chấp nhận linh kiện thay thế không, trả lời trước 15/11. Nếu dùng linh kiện thay thế mới giao trước 4/12.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-002-1",
@@ -2373,7 +2823,7 @@
   "explanationVi": "Tác giả cho rằng quá trình tìm ra đáp án (kể cả đi vòng, thất bại) giúp ghi nhớ và tạo trí tuệ; tiện lợi làm mất cơ hội suy nghĩ.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-003-1",
@@ -2391,7 +2841,7 @@
   "explanationVi": "Phải dời đồ cá nhân ở ban công vào nhà trước ngày thi công của căn hộ mình; cục nóng điều hòa không cần dời; cửa sổ phải khóa.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-004-1",
@@ -2409,7 +2859,7 @@
   "explanationVi": "Tác giả không bác bỏ cũng không chấp nhận vô điều kiện; cần cân bằng giữa chuẩn mực và biến đổi, lưu ý biểu hiện dễ gây hiểu lầm.",
   "week": 38,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-005-1",
@@ -2427,7 +2877,7 @@
   "explanationVi": "Đoạn 2: trong lúc chờ thư hồi âm, người ta nghĩ về đối phương, xem lại lời mình viết → làm sâu sắc mối quan hệ.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-005-2",
@@ -2445,7 +2895,7 @@
   "explanationVi": "Đoạn cuối: không phủ nhận tiện lợi, nhưng nên tự giữ lại \"khoảng trống\" chờ đợi trong cuộc sống.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-006-1",
@@ -2463,7 +2913,7 @@
   "explanationVi": "Đoạn 2: nghiêm trọng hơn cả là thiên lệch — hiệu quả của phương pháp/chất trông lớn hơn thực tế.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-006-2",
@@ -2481,7 +2931,7 @@
   "explanationVi": "Đoạn cuối: giữ thất bại như tri thức chia sẻ → tăng độ tin cậy của khoa học.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-007-1",
@@ -2499,7 +2949,7 @@
   "explanationVi": "Đoạn 2: ở hiệu sách có thể tình cờ gặp sách ngoài mối quan tâm; cơ chế gợi ý trên mạng khó tạo ra điều đó.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-007-2",
@@ -2517,7 +2967,7 @@
   "explanationVi": "Đoạn cuối: không ngăn được thay đổi, nhưng cần nghĩ cách giữ lại vai trò của hiệu sách.",
   "week": 39,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-008-1",
@@ -2535,7 +2985,7 @@
   "explanationVi": "A ủng hộ rõ ràng; B nói \"không phản đối bản thân việc dạy tiếng Anh ở tiểu học\". Hai bên đều thừa nhận ý nghĩa của việc này.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-008-2",
@@ -2553,7 +3003,7 @@
   "explanationVi": "A nhấn mạnh lợi ích bắt đầu sớm; B nghi ngờ hiệu quả, nêu vấn đề tiếng mẹ đẻ, áp lực môn khác, giáo viên chưa đủ.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-009-1",
@@ -2571,7 +3021,7 @@
   "explanationVi": "A: hạn chế số lượng (phí vào, giới hạn số người). B: thận trọng với hạn chế đồng loạt, nên phân tán thời gian/địa điểm.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-009-2",
@@ -2589,7 +3039,7 @@
   "explanationVi": "B: nhiều cư dân sống nhờ du lịch, khách giảm thì kinh tế địa phương bị ảnh hưởng nặng.",
   "week": 40,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-010-1",
@@ -2607,7 +3057,7 @@
   "explanationVi": "Đoạn 3: đơn giản hóa là cắt bỏ; phần bị cắt (ngoại lệ, ý kiến trái chiều, điều chưa biết) trở nên vô hình.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-010-2",
@@ -2625,7 +3075,7 @@
   "explanationVi": "Đoạn 4: quá trình đó tốn công, có khi khổ sở, nhưng chính nhờ nó mà con người có năng lực tự phán đoán.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-010-3",
@@ -2643,7 +3093,7 @@
   "explanationVi": "Đoạn cuối: không phải bỏ việc tìm sự dễ hiểu, mà nên dừng lại tự hỏi \"điều gì đã bị lược bỏ\".",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-011-1",
@@ -2661,7 +3111,7 @@
   "explanationVi": "Đoạn 2: nhiều công nghệ bắt nguồn từ nghiên cứu cơ bản xuất phát từ tò mò; lúc nghiên cứu hầu như không đoán được nó sẽ có ích thế nào.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-011-2",
@@ -2679,7 +3129,7 @@
   "explanationVi": "Đoạn 4: nhà nghiên cứu cần tự giải thích nghiên cứu muốn làm rõ điều gì, vì sao thú vị.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-011-3",
@@ -2697,7 +3147,7 @@
   "explanationVi": "Đoạn cuối: hiểu lại \"có ích\" rộng hơn (làm giàu tri thức nhân loại) và đối thoại giữa nhà nghiên cứu với xã hội.",
   "week": 41,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-012-1",
@@ -2715,7 +3165,7 @@
   "explanationVi": "Đối tượng: KHXH-NV, dưới 40, thuộc ĐH/viện trong nước, gồm NCS tiến sĩ (thạc sĩ không được), chưa từng nhận tài trợ. Kỹ sư công ty → sai lĩnh vực.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-012-2",
@@ -2733,7 +3183,7 @@
   "explanationVi": "Mục 4: chỉ NCS tiến sĩ cần thư giới thiệu của trưởng cơ quan hoặc giáo viên hướng dẫn.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-013-1",
@@ -2751,7 +3201,7 @@
   "explanationVi": "Phòng đào tạo: nhận đăng ký từ ngày 1 của 3 tháng trước → 1/3. Người ngoài thành phố 2.000 yên × 2 khung (chiều + tối) = 4.000 yên.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-013-2",
@@ -2769,7 +3219,7 @@
   "explanationVi": "Không được dùng vì mục đích lợi nhuận (bán hàng). Nhóm ở trong thành phố được dùng không gian triển lãm miễn phí sau khi xét duyệt.",
   "week": 42,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-014-1",
@@ -2787,7 +3237,7 @@
   "explanationVi": "Đoạn 2: phim đắt, số tấm ít nên người ta chọn kỹ cái để chụp, giữ cẩn thận, xem lại nhiều lần.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-014-2",
@@ -2805,7 +3255,7 @@
   "explanationVi": "Đoạn 4: giao phó cho máy ảnh rồi yên tâm, không còn nhìn kỹ cảnh trước mắt.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-014-3",
@@ -2823,7 +3273,7 @@
   "explanationVi": "Đoạn 6–7: ảnh chỉ thành minh chứng của ký ức qua việc chọn lọc, ngắm lại, cùng nhau kể chuyện.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-015-1",
@@ -2841,7 +3291,7 @@
   "explanationVi": "Đoạn 3: khi cố giải thích, ông nhận ra nhiều phán đoán vô thức của mình đều có lý do rõ ràng (độ dày lớp sơn theo nhiệt độ, độ ẩm…).",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-015-2",
@@ -2859,7 +3309,7 @@
   "explanationVi": "Đoạn 4: video/sổ tay rút ngắn thời gian học nhưng không thay được năng lực có từ vô số lần thất bại.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
  },
  {
   "id": "q-r-n1-015-3",
@@ -2877,6 +3327,1298 @@
   "explanationVi": "Đoạn cuối: không bỏ hết cũng không giữ nguyên cách cũ; nhận ra bản chất rồi kết hợp với phương pháp mới.",
   "week": 43,
   "source": "curated",
-  "reviewed": false
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-001",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "契約書の内容を十分に｛把握｝してから署名した。",
+  "options": [
+   "はあく",
+   "はおく",
+   "ばあく",
+   "はやく"
+  ],
+  "answer": 0,
+  "explanationVi": "把握 = はあく (nắm bắt, nắm rõ).",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-002",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "地震で被害を受けた町の｛復興｝が進んでいる。",
+  "options": [
+   "ふっこう",
+   "ふくきょう",
+   "ふっきょう",
+   "ふくごう"
+  ],
+  "answer": 0,
+  "explanationVi": "復興 = ふっこう (phục hưng, tái thiết).",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-003",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "この先は｛緩やか｝な坂道が続いている。",
+  "options": [
+   "ゆるやか",
+   "なだらか",
+   "おだやか",
+   "すこやか"
+  ],
+  "answer": 0,
+  "explanationVi": "緩やか = ゆるやか (thoai thoải, từ từ).",
+  "week": 32,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-004",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "新人が入ったおかげで、仕事が｛円滑｝に進むようになった。",
+  "options": [
+   "えんかつ",
+   "えんこつ",
+   "えんがつ",
+   "えんこう"
+  ],
+  "answer": 0,
+  "explanationVi": "円滑 = えんかつ (trôi chảy, suôn sẻ).",
+  "week": 33,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-005",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "彼は言い訳をせず、｛潔く｝自分の責任を認めた。",
+  "options": [
+   "いさぎよく",
+   "こころよく",
+   "いちじるしく",
+   "すばやく"
+  ],
+  "answer": 0,
+  "explanationVi": "潔い = いさぎよい (dứt khoát, đàng hoàng). 快い = こころよい.",
+  "week": 34,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-006",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "双方が少しずつ｛妥協｝し、交渉がまとまった。",
+  "options": [
+   "だきょう",
+   "だっきょう",
+   "たきょう",
+   "だこう"
+  ],
+  "answer": 0,
+  "explanationVi": "妥協 = だきょう (thỏa hiệp).",
+  "week": 35,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-007",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "ここは千年の歴史を持つ｛由緒｝ある寺だ。",
+  "options": [
+   "ゆいしょ",
+   "ゆしょ",
+   "ゆうしょ",
+   "ゆいちょ"
+  ],
+  "answer": 0,
+  "explanationVi": "由緒 = ゆいしょ (lai lịch lâu đời).",
+  "week": 36,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-008",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "白い壁が青い海によく｛映えて｝いる。",
+  "options": [
+   "はえて",
+   "さえて",
+   "そびえて",
+   "もえて"
+  ],
+  "answer": 0,
+  "explanationVi": "映える = はえる (nổi bật, đẹp lên nhờ nền).",
+  "week": 37,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-009",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "｛巧妙｝な手口でお金をだまし取る事件が増えている。",
+  "options": [
+   "こうみょう",
+   "こうしょう",
+   "きょうみょう",
+   "こうめい"
+  ],
+  "answer": 0,
+  "explanationVi": "巧妙 = こうみょう (khéo léo, tinh vi).",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-010",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "会社は来年度から経費を大幅に｛削減｝する方針だ。",
+  "options": [
+   "さくげん",
+   "しょうげん",
+   "さくかん",
+   "しゃくげん"
+  ],
+  "answer": 0,
+  "explanationVi": "削減 = さくげん (cắt giảm).",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-011",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "最終的な判断は専門家に｛委ねる｝ことにした。",
+  "options": [
+   "ゆだねる",
+   "かさねる",
+   "たばねる",
+   "つらねる"
+  ],
+  "answer": 0,
+  "explanationVi": "委ねる = ゆだねる (giao phó).",
+  "week": 40,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-012",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "窓から｛心地｝よい風が入ってくる。",
+  "options": [
+   "ここち",
+   "こころじ",
+   "しんち",
+   "ここじ"
+  ],
+  "answer": 0,
+  "explanationVi": "心地よい = ここちよい (dễ chịu).",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-013",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "後継者がいないため、伝統的な祭りが｛廃れて｝しまった。",
+  "options": [
+   "すたれて",
+   "やぶれて",
+   "つぶれて",
+   "かれて"
+  ],
+  "answer": 0,
+  "explanationVi": "廃れる = すたれる (mai một, lỗi thời).",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-014",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "薬の効果が｛顕著｝に表れた。",
+  "options": [
+   "けんちょ",
+   "けんしょ",
+   "げんちょ",
+   "げんしょ"
+  ],
+  "answer": 0,
+  "explanationVi": "顕著 = けんちょ (rõ rệt).",
+  "week": 43,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-015",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "駅前の店はいつも客でいっぱいで、｛繁盛｝している。",
+  "options": [
+   "はんじょう",
+   "はんせい",
+   "ばんじょう",
+   "はんしょう"
+  ],
+  "answer": 0,
+  "explanationVi": "繁盛 = はんじょう (làm ăn phát đạt).",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-016",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "新聞記者が政治家の不正を｛暴いた｝。",
+  "options": [
+   "あばいた",
+   "さばいた",
+   "くだいた",
+   "のぞいた"
+  ],
+  "answer": 0,
+  "explanationVi": "暴く = あばく (phơi bày). 裁く = さばく.",
+  "week": 45,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-017",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "日記には当時の生活が｛克明｝に記されている。",
+  "options": [
+   "こくめい",
+   "かつめい",
+   "こくみょう",
+   "きょくめい"
+  ],
+  "answer": 0,
+  "explanationVi": "克明 = こくめい (tỉ mỉ, cặn kẽ).",
+  "week": 46,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-018",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "結婚の手続きのため、市役所で｛戸籍｝の書類を取った。",
+  "options": [
+   "こせき",
+   "とせき",
+   "こしゃく",
+   "こぜき"
+  ],
+  "answer": 0,
+  "explanationVi": "戸籍 = こせき (hộ tịch).",
+  "week": 47,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-019",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "代表チームは万全の状態で決勝戦に｛臨んだ｝。",
+  "options": [
+   "のぞんだ",
+   "いどんだ",
+   "はげんだ",
+   "からんだ"
+  ],
+  "answer": 0,
+  "explanationVi": "臨む = のぞむ (tham dự, đối mặt). 挑む = いどむ.",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-020",
+  "skill": "vocab",
+  "format": "kanji-reading",
+  "stem": "輸出と輸入の｛均衡｝を保つことが大切だ。",
+  "options": [
+   "きんこう",
+   "きんしょう",
+   "きんよく",
+   "きんとう"
+  ],
+  "answer": 0,
+  "explanationVi": "均衡 = きんこう (cân bằng).",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-031",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "両者の主張が大きく食い違い、交渉の（　）が予想される。",
+  "options": [
+   "難航",
+   "遭難",
+   "難解",
+   "避難"
+  ],
+  "answer": 0,
+  "explanationVi": "Đàm phán gặp trắc trở → 難航. 遭難 = gặp nạn; 難解 = khó hiểu.",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-032",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "そのような言い方は、相手の誤解を（　）恐れがある。",
+  "options": [
+   "招く",
+   "迎える",
+   "誘う",
+   "導く"
+  ],
+  "answer": 0,
+  "explanationVi": "誤解を招く = gây hiểu lầm (cụm cố định).",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-033",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "新しい環境にもすぐに（　）できるのが、彼女の強みだ。",
+  "options": [
+   "順応",
+   "応答",
+   "応募",
+   "順番"
+  ],
+  "answer": 0,
+  "explanationVi": "Thích nghi với môi trường → 環境に順応する.",
+  "week": 32,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-034",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "資金が（　）ため、工事は途中で中止された。",
+  "options": [
+   "尽きた",
+   "滅びた",
+   "朽ちた",
+   "しぼんだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Cạn vốn → 資金が尽きる.",
+  "week": 33,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-035",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "会議では若手社員からも活発な意見が（　）。",
+  "options": [
+   "飛び交った",
+   "飛び込んだ",
+   "飛び散った",
+   "飛び越えた"
+  ],
+  "answer": 0,
+  "explanationVi": "Ý kiến đưa ra tới tấp → 意見が飛び交う.",
+  "week": 34,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-036",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼は（　）がきくので、急な変更にもうまく対応してくれる。",
+  "options": [
+   "融通",
+   "機嫌",
+   "都合",
+   "見当"
+  ],
+  "answer": 0,
+  "explanationVi": "融通がきく = linh hoạt. 見当がつく, 機嫌がいい, 都合がつく.",
+  "week": 35,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-037",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "警察は、事故が起きるまでの（　）を詳しく調べている。",
+  "options": [
+   "経緯",
+   "経歴",
+   "経営",
+   "経費"
+  ],
+  "answer": 0,
+  "explanationVi": "経緯 = đầu đuôi sự việc. 経歴 = lý lịch.",
+  "week": 36,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-038",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "長年の努力がようやく（　）、彼女は弁護士になった。",
+  "options": [
+   "実り",
+   "茂り",
+   "熟し",
+   "咲き"
+  ],
+  "answer": 0,
+  "explanationVi": "努力が実る = nỗ lực đơm hoa kết trái.",
+  "week": 37,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-039",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "朝から細かい雨が（　）と降り続いている。",
+  "options": [
+   "しとしと",
+   "こそこそ",
+   "ずるずる",
+   "ぺこぺこ"
+  ],
+  "answer": 0,
+  "explanationVi": "しとしと = mưa rả rích.",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-040",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "記者の質問に対して、大臣は言葉を（　）、はっきり答えなかった。",
+  "options": [
+   "濁し",
+   "汚し",
+   "曇らせ",
+   "濡らし"
+  ],
+  "answer": 0,
+  "explanationVi": "言葉を濁す = nói lập lờ.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-041",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "レポートの締め切りが（　）いるので、今夜は眠れそうにない。",
+  "options": [
+   "迫って",
+   "追って",
+   "攻めて",
+   "縮んで"
+  ],
+  "answer": 0,
+  "explanationVi": "Hạn chót cận kề → 締め切りが迫る.",
+  "week": 40,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-042",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "弟はゲームを始めると、呼んでも気づかないほど（　）してしまう。",
+  "options": [
+   "没頭",
+   "没収",
+   "沈没",
+   "出没"
+  ],
+  "answer": 0,
+  "explanationVi": "没頭 = mải mê, vùi đầu.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-043",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この町は豊かな自然に（　）いる。",
+  "options": [
+   "恵まれて",
+   "授かって",
+   "備わって",
+   "含まれて"
+  ],
+  "answer": 0,
+  "explanationVi": "自然に恵まれる = được thiên nhiên ưu đãi.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-044",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "慣れた作業でも、わずかな（　）が大きな事故につながる。",
+  "options": [
+   "油断",
+   "判断",
+   "決断",
+   "断念"
+  ],
+  "answer": 0,
+  "explanationVi": "油断 = lơ là, chủ quan.",
+  "week": 43,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-045",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "テレビで紹介された商品に、全国から注文が（　）した。",
+  "options": [
+   "殺到",
+   "到達",
+   "突入",
+   "襲来"
+  ],
+  "answer": 0,
+  "explanationVi": "注文が殺到する = đơn hàng đổ về dồn dập.",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-046",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "契約を進める前に、必ず上司の（　）を得てください。",
+  "options": [
+   "承諾",
+   "伝承",
+   "継承",
+   "受講"
+  ],
+  "answer": 0,
+  "explanationVi": "承諾を得る = được chấp thuận.",
+  "week": 45,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-047",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼は何でも大げさに（　）して話す癖がある。",
+  "options": [
+   "誇張",
+   "拡張",
+   "膨張",
+   "緊張"
+  ],
+  "answer": 0,
+  "explanationVi": "誇張 = nói phóng đại.",
+  "week": 46,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-048",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "赤字が三年続き、会社は経営方針の（　）を迫られた。",
+  "options": [
+   "見直し",
+   "見落とし",
+   "見晴らし",
+   "見せかけ"
+  ],
+  "answer": 0,
+  "explanationVi": "見直し = xem xét lại.",
+  "week": 47,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-049",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "父は留学に反対していたが、最後には（　）認めてくれた。",
+  "options": [
+   "しぶしぶ",
+   "ひそひそ",
+   "すくすく",
+   "のびのび"
+  ],
+  "answer": 0,
+  "explanationVi": "しぶしぶ = miễn cưỡng.",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-050",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "優勝が決まった夜、選手たちは静かに喜びを（　）いた。",
+  "options": [
+   "かみしめて",
+   "踏みしめて",
+   "締めくくって",
+   "抱え込んで"
+  ],
+  "answer": 0,
+  "explanationVi": "喜びをかみしめる = tận hưởng, thấm thía niềm vui.",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-051",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "環境問題は（　）に解決できるものではない。",
+  "options": [
+   "一朝一夕",
+   "一石二鳥",
+   "一喜一憂",
+   "一心不乱"
+  ],
+  "answer": 0,
+  "explanationVi": "一朝一夕 = một sớm một chiều.",
+  "week": 32,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-052",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "顧客情報の（　）を防ぐため、管理体制を強化した。",
+  "options": [
+   "流出",
+   "流通",
+   "流行",
+   "流動"
+  ],
+  "answer": 0,
+  "explanationVi": "情報の流出 = rò rỉ thông tin.",
+  "week": 33,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-053",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "彼の反論は論点が（　）いて、話し合いにならない。",
+  "options": [
+   "ずれて",
+   "ばれて",
+   "つれて",
+   "ぬれて"
+  ],
+  "answer": 0,
+  "explanationVi": "論点がずれる = lệch trọng tâm.",
+  "week": 34,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-054",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "約束の期日を過ぎると、違約金が（　）。",
+  "options": [
+   "課される",
+   "促される",
+   "施される",
+   "催される"
+  ],
+  "answer": 0,
+  "explanationVi": "違約金を課す = áp tiền phạt.",
+  "week": 35,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-071",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼の提案は<u>ことごとく</u>退けられた。」に意味が最も近いものはどれか。",
+  "options": [
+   "彼の提案はすべて退けられた",
+   "彼の提案はほとんど退けられた",
+   "彼の提案はいきなり退けられた",
+   "彼の提案はなぜか退けられた"
+  ],
+  "answer": 0,
+  "explanationVi": "ことごとく ≈ すべて (toàn bộ).",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-072",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「同じ話ばかりで<u>うんざりした</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "同じ話ばかりですっかり嫌になった",
+   "同じ話ばかりでとても感心した",
+   "同じ話ばかりで少し安心した",
+   "同じ話ばかりでひどく驚いた"
+  ],
+  "answer": 0,
+  "explanationVi": "うんざりする = chán ngấy.",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-073",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>手分けして</u>資料を探した。」に意味が最も近いものはどれか。",
+  "options": [
+   "分担して資料を探した",
+   "急いで資料を探した",
+   "苦労して資料を探した",
+   "順番に資料を探した"
+  ],
+  "answer": 0,
+  "explanationVi": "手分けする ≈ 分担する (chia nhau làm).",
+  "week": 32,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-074",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>かろうじて</u>終電に間に合った。」に意味が最も近いものはどれか。",
+  "options": [
+   "なんとか終電に間に合った",
+   "余裕で終電に間に合った",
+   "いつもどおり終電に間に合った",
+   "思ったより早く終電に間に合った"
+  ],
+  "answer": 0,
+  "explanationVi": "かろうじて ≈ なんとか (vừa kịp, suýt không được).",
+  "week": 33,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-075",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼の話は<u>つじつまが合わない</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "彼の話は矛盾している",
+   "彼の話はつまらない",
+   "彼の話は長すぎる",
+   "彼の話は難しすぎる"
+  ],
+  "answer": 0,
+  "explanationVi": "つじつまが合わない = trước sau không khớp.",
+  "week": 34,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-076",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「これは<u>ありふれた</u>デザインだ。」に意味が最も近いものはどれか。",
+  "options": [
+   "これは平凡なデザインだ",
+   "これは珍しいデザインだ",
+   "これは派手なデザインだ",
+   "これは古いデザインだ"
+  ],
+  "answer": 0,
+  "explanationVi": "ありふれた ≈ 平凡な (thường thấy).",
+  "week": 35,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-077",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「調査の結果を<u>踏まえて</u>計画を立てた。」に意味が最も近いものはどれか。",
+  "options": [
+   "調査の結果を考慮して計画を立てた",
+   "調査の結果を無視して計画を立てた",
+   "調査の結果を待たずに計画を立てた",
+   "調査の結果を隠して計画を立てた"
+  ],
+  "answer": 0,
+  "explanationVi": "踏まえる = dựa trên, có tính đến.",
+  "week": 36,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-078",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「工事は<u>おおむね</u>順調だ。」に意味が最も近いものはどれか。",
+  "options": [
+   "工事はだいたい順調だ",
+   "工事はまったく順調だ",
+   "工事は意外に順調だ",
+   "工事はますます順調だ"
+  ],
+  "answer": 0,
+  "explanationVi": "おおむね ≈ だいたい (nhìn chung).",
+  "week": 37,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-079",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「兄は研究に<u>打ち込んでいる</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "兄は研究に熱中している",
+   "兄は研究に悩んでいる",
+   "兄は研究に飽きている",
+   "兄は研究に協力している"
+  ],
+  "answer": 0,
+  "explanationVi": "打ち込む ≈ 熱中する (dốc sức).",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-080",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>煩わしい</u>手続きが必要だ。」に意味が最も近いものはどれか。",
+  "options": [
+   "面倒な手続きが必要だ",
+   "簡単な手続きが必要だ",
+   "正式な手続きが必要だ",
+   "新しい手続きが必要だ"
+  ],
+  "answer": 0,
+  "explanationVi": "煩わしい ≈ 面倒な (phiền phức).",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-081",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「<u>不意に</u>名前を呼ばれた。」に意味が最も近いものはどれか。",
+  "options": [
+   "突然名前を呼ばれた",
+   "小声で名前を呼ばれた",
+   "何度も名前を呼ばれた",
+   "丁寧に名前を呼ばれた"
+  ],
+  "answer": 0,
+  "explanationVi": "不意に ≈ 突然 (bất chợt).",
+  "week": 40,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-082",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「社長は辞任を<u>ほのめかした</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "社長は辞任をそれとなく示した",
+   "社長は辞任をはっきり否定した",
+   "社長は辞任を正式に発表した",
+   "社長は辞任を強く求めた"
+  ],
+  "answer": 0,
+  "explanationVi": "ほのめかす = nói bóng gió.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-083",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼女の記憶力は<u>抜群だ</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "彼女の記憶力は特に優れている",
+   "彼女の記憶力はごく普通だ",
+   "彼女の記憶力は衰えている",
+   "彼女の記憶力はあまりよくない"
+  ],
+  "answer": 0,
+  "explanationVi": "抜群 = xuất chúng.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-084",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「今年の冬は<u>とりわけ</u>寒い。」に意味が最も近いものはどれか。",
+  "options": [
+   "今年の冬は特に寒い",
+   "今年の冬は例年どおり寒い",
+   "今年の冬は少しだけ寒い",
+   "今年の冬は思ったより寒い"
+  ],
+  "answer": 0,
+  "explanationVi": "とりわけ ≈ 特に (đặc biệt là).",
+  "week": 43,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-085",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「その説には<u>裏付け</u>がない。」に意味が最も近いものはどれか。",
+  "options": [
+   "その説には証拠がない",
+   "その説には利益がない",
+   "その説には反対がない",
+   "その説には説得力がない"
+  ],
+  "answer": 0,
+  "explanationVi": "裏付け ≈ 証拠 (bằng chứng).",
+  "week": 44,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-086",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「息子の将来が<u>気がかりだ</u>。」に意味が最も近いものはどれか。",
+  "options": [
+   "息子の将来が心配だ",
+   "息子の将来が楽しみだ",
+   "息子の将来が自慢だ",
+   "息子の将来がはっきりしている"
+  ],
+  "answer": 0,
+  "explanationVi": "気がかり ≈ 心配 (canh cánh lo).",
+  "week": 45,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-087",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「彼女は気持ちを<u>ストレートに</u>伝えた。」に意味が最も近いものはどれか。",
+  "options": [
+   "彼女は気持ちを率直に伝えた",
+   "彼女は気持ちを控えめに伝えた",
+   "彼女は気持ちを丁寧に伝えた",
+   "彼女は気持ちを感情的に伝えた"
+  ],
+  "answer": 0,
+  "explanationVi": "ストレートに ≈ 率直に (thẳng thắn).",
+  "week": 46,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-088",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "「これは<u>画期的な</u>発明だ。」に意味が最も近いものはどれか。",
+  "options": [
+   "これは今までにない発明だ",
+   "これは時代遅れの発明だ",
+   "これはとても高価な発明だ",
+   "これはよく知られた発明だ"
+  ],
+  "answer": 0,
+  "explanationVi": "画期的 = mang tính đột phá.",
+  "week": 47,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-101",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「目覚ましい」の使い方として最もよいものはどれか。",
+  "options": [
+   "この十年で、その国の経済は目覚ましい発展を遂げた",
+   "毎朝、目覚ましい音で起きている",
+   "彼は目覚ましい性格なので、朝が早い",
+   "目覚ましい太陽が目に入ってまぶしい"
+  ],
+  "answer": 0,
+  "explanationVi": "目覚ましい = (tiến bộ, phát triển) nổi bật, vượt bậc.",
+  "week": 30,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-102",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「手際」の使い方として最もよいものはどれか。",
+  "options": [
+   "母は手際よく料理を並べていった",
+   "食事の前に手際をきれいに洗った",
+   "駅は家から手際な距離にある",
+   "この道具は手際なので持ち運びやすい"
+  ],
+  "answer": 0,
+  "explanationVi": "手際よく = làm việc khéo, gọn gàng.",
+  "week": 31,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-103",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「ひしひしと」の使い方として最もよいものはどれか。",
+  "options": [
+   "部長になって、責任の重さをひしひしと感じた",
+   "赤ん坊がひしひしと笑った",
+   "時計の針がひしひしと動いている",
+   "暖かくなって、雪がひしひしと解けた"
+  ],
+  "answer": 0,
+  "explanationVi": "ひしひしと感じる = cảm nhận thấm thía.",
+  "week": 32,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-104",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「配布」の使い方として最もよいものはどれか。",
+  "options": [
+   "会場の入り口で参加者に資料を配布した",
+   "注文した家具が昨日自宅に配布された",
+   "毎朝、庭の花に水を配布している",
+   "新入社員を大阪支店に配布した"
+  ],
+  "answer": 0,
+  "explanationVi": "配布 = phát (tài liệu…). Giao hàng = 配達, bố trí người = 配属.",
+  "week": 33,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-105",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「心構え」の使い方として最もよいものはどれか。",
+  "options": [
+   "災害に対する日ごろの心構えが大切だ",
+   "この建物の心構えはとても立派だ",
+   "彼は心構えが悪くて入院した",
+   "友人が心構えの手紙を送ってくれた"
+  ],
+  "answer": 0,
+  "explanationVi": "心構え = sự chuẩn bị về tinh thần.",
+  "week": 34,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-106",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「有数」の使い方として最もよいものはどれか。",
+  "options": [
+   "この地域は国内有数の米の産地だ",
+   "有数な時間を無駄にしてはいけない",
+   "会場には有数の人しかおらず、空席が目立った",
+   "財布に有数のお金しか入っていない"
+  ],
+  "answer": 0,
+  "explanationVi": "有数 = thuộc hàng đầu, hiếm có.",
+  "week": 35,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-107",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「食い違う」の使い方として最もよいものはどれか。",
+  "options": [
+   "事故について、二人の証言が食い違っている",
+   "道で友人と食い違ったが、気づかなかった",
+   "電車が駅で食い違うのを待った",
+   "慌てて食い違って、隣の家に入ってしまった"
+  ],
+  "answer": 0,
+  "explanationVi": "食い違う = mâu thuẫn, không khớp. Đi lướt qua nhau = すれ違う.",
+  "week": 36,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-108",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「発足」の使い方として最もよいものはどれか。",
+  "options": [
+   "来月、新しい委員会が発足する",
+   "弟は今朝、東京へ発足した",
+   "春になって、花が一斉に発足した",
+   "列車は定刻に駅を発足した"
+  ],
+  "answer": 0,
+  "explanationVi": "発足 = thành lập (tổ chức). Xuất phát = 出発.",
+  "week": 37,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-109",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「総じて」の使い方として最もよいものはどれか。",
+  "options": [
+   "この作家の小説は総じて評価が高い",
+   "一人千円なので、総じて五千円になります",
+   "彼は総じて立ち上がり、部屋を出ていった",
+   "駅に着いたら総じて電話してください"
+  ],
+  "answer": 0,
+  "explanationVi": "総じて = nhìn chung. Tổng cộng = 合計.",
+  "week": 38,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-110",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「くまなく」の使い方として最もよいものはどれか。",
+  "options": [
+   "なくした指輪を探して、部屋中をくまなく調べた",
+   "彼は毎日くまなく遅刻する",
+   "会議は予定どおりくまなく終わった",
+   "この本はくまなく面白いので、おすすめだ"
+  ],
+  "answer": 0,
+  "explanationVi": "くまなく = khắp nơi, không sót chỗ nào.",
+  "week": 39,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-111",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「見合わせる」の使い方として最もよいものはどれか。",
+  "options": [
+   "台風の影響で、電車は運転を見合わせている",
+   "駅で友達と見合わせて、映画に行った",
+   "窓から美しい海を見合わせた",
+   "忘れ物がないか、かばんの中を見合わせた"
+  ],
+  "answer": 0,
+  "explanationVi": "見合わせる = tạm hoãn, tạm ngừng.",
+  "week": 40,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-112",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「軌道」の使い方として最もよいものはどれか。",
+  "options": [
+   "苦労したが、新しい事業がようやく軌道に乗った",
+   "駅までの軌道を地図で教えてもらった",
+   "子どもたちは軌道の上で遊んでいる公園が好きだ",
+   "彼は軌道のいい人なので、皆に好かれる"
+  ],
+  "answer": 0,
+  "explanationVi": "軌道に乗る = đi vào quỹ đạo, vào guồng.",
+  "week": 41,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-113",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「禁物」の使い方として最もよいものはどれか。",
+  "options": [
+   "勝っていても、最後まで油断は禁物だ",
+   "この部屋でたばこを吸うのは禁物されている",
+   "医者は父に酒を禁物した",
+   "禁物を犯した人は法律で罰せられる"
+  ],
+  "answer": 0,
+  "explanationVi": "〜は禁物だ = tuyệt đối không nên. Cấm = 禁止する.",
+  "week": 42,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-v-n1-114",
+  "skill": "vocab",
+  "format": "usage",
+  "stem": "「赴任」の使い方として最もよいものはどれか。",
+  "options": [
+   "父は来月から海外の支店に赴任する",
+   "週末は家族で温泉に赴任した",
+   "新しい仕事を部下に赴任した",
+   "会議室に全員が赴任するのを待った"
+  ],
+  "answer": 0,
+  "explanationVi": "赴任 = đến nơi nhận công tác.",
+  "week": 43,
+  "source": "curated",
+  "reviewed": true
  }
 ]

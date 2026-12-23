@@ -20,7 +20,7 @@
   explanationVi: Hội trường phụ thuộc số người, mà phải xác nhận số chính xác trước → việc đầu tiên là hỏi đối tác số người tham gia.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-002
   skill: listening
   format: listen-task
@@ -42,7 +42,7 @@
   explanationVi: Thầy bảo tạm dừng thu thập tài liệu, trước hết viết câu hỏi nghiên cứu thành một câu.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-003
   skill: listening
   format: listen-point
@@ -63,7 +63,7 @@
   explanationVi: Làm việc tại nhà 4 ngày/tuần, cần thêm một phòng để tách công việc và sinh hoạt.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-004
   skill: listening
   format: listen-point
@@ -84,7 +84,7 @@
   explanationVi: Thiết kế, dễ dùng, giá đều tốt; vấn đề là nặng, cầm lâu bị mỏi.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-005
   skill: listening
   format: listen-gist
@@ -99,7 +99,7 @@
   explanationVi: 'Ý chính: muốn hiệu quả, việc quyết định "không làm gì" cũng quan trọng như việc làm gì → lập danh sách những việc không làm.'
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-006
   skill: listening
   format: listen-gist
@@ -114,7 +114,7 @@
   explanationVi: Nói về việc cải tạo tòa nhà cũ thành khách sạn, nhà trẻ… cùng các lợi ích (tiết kiệm chi phí, ít rác, giữ diện mạo phố).
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-007
   skill: listening
   format: listen-reply
@@ -129,7 +129,7 @@
   explanationVi: 判断を仰ぐ = xin quyết định của cấp trên → đồng ý đi hỏi trưởng phòng.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-008
   skill: listening
   format: listen-reply
@@ -144,7 +144,7 @@
   explanationVi: Từ chối lời mời vì có hẹn trước → đáp "vậy hẹn dịp khác".
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-009
   skill: listening
   format: listen-reply
@@ -159,7 +159,7 @@
   explanationVi: 思いもよらない = không ngờ tới → đồng tình là bất ngờ.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-010
   skill: listening
   format: listen-integrated
@@ -181,7 +181,7 @@
   explanationVi: Muốn học nhóm → さくら hoặc ひかり; ひかり chỉ có lớp tối, mà ông muốn học ban ngày → さくら教室.
   week: 45
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-011
   skill: listening
   format: listen-task
@@ -202,11 +202,11 @@
   explanationVi: Trưởng nhóm bảo trước hết hỏi khách sạn có thêm được một đêm không; vé tàu để sau.
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-012
   skill: listening
   format: listen-task
-  stem: 女の人はこのあと何をしなければなりませんか。
+  stem: 男の人はこのあとまず何をしますか。
   script: |-
     男：すみません、この図書館のカードを作りたいんですが、娘の分も一緒に作れますか。
     女：はい、お作りできます。お二人とも、市内にお住まいでしょうか。
@@ -225,7 +225,7 @@
   explanationVi: 'Việc phải làm ngay: điền đơn cho cả hai người. Thẻ của con gái nhận lần sau khi mang thẻ bảo hiểm.'
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-013
   skill: listening
   format: listen-point
@@ -245,7 +245,7 @@
   explanationVi: Xe, quần áo giảm như dự đoán; bất ngờ là du lịch tăng, nhất là đi một mình.
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-014
   skill: listening
   format: listen-point
@@ -265,7 +265,7 @@
   explanationVi: Số liệu và biểu đồ đều ổn; vì trưởng phòng kinh doanh tham dự, muốn biết kết luận trước → phải tóm tắt ý chính ở trang đầu.
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-015
   skill: listening
   format: listen-gist
@@ -280,7 +280,7 @@
   explanationVi: 'Nói về thái độ khi nghe ý kiến khác mình: đừng vội phán xét, hãy nhìn vào lý do, bối cảnh của đối phương.'
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-016
   skill: listening
   format: listen-gist
@@ -295,7 +295,7 @@
   explanationVi: 'Ý chính: chất lượng giấc ngủ quan trọng hơn chỉ thời lượng, và các thói quen để ngủ ngon.'
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-017
   skill: listening
   format: listen-reply
@@ -310,7 +310,7 @@
   explanationVi: 言い過ぎ = nói quá lời → nhận lỗi, sẽ xin lỗi sau.
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-018
   skill: listening
   format: listen-reply
@@ -325,7 +325,7 @@
   explanationVi: Hỏi báo cáo kịp hạn không → "sát nút nhưng chắc kịp".
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-019
   skill: listening
   format: listen-reply
@@ -340,7 +340,7 @@
   explanationVi: Lời xin chút thời gian lịch sự → đồng ý "được, xin mời".
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-020
   skill: listening
   format: listen-integrated
@@ -361,7 +361,7 @@
   explanationVi: Làm xong 6 rưỡi nên đến buổi tối ngày thường; cuối tuần bận với con → chọn khóa buổi tối (rẻ hơn khóa tự do).
   week: 46
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-021
   skill: listening
   format: listen-task
@@ -386,7 +386,7 @@
   explanationVi: 'Trình tự: sửa đề tài thảo luận nhóm → cho cấp trên xem lại → rồi mới liên hệ giảng viên. Lịch tham quan nhà máy đã xác nhận.'
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-022
   skill: listening
   format: listen-task
@@ -408,7 +408,7 @@
   explanationVi: Giấy xác nhận nơi làm việc mất thời gian nên phải nhờ công ty viết trước; đơn tải trên mạng.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-023
   skill: listening
   format: listen-point
@@ -428,7 +428,7 @@
   explanationVi: Diễn xuất và âm nhạc đều hay, nhưng điều làm cô xúc động nhất là cái kết bỏ ngỏ khiến người xem suy nghĩ.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-024
   skill: listening
   format: listen-point
@@ -448,7 +448,7 @@
   explanationVi: Từ năm sau vào phòng thí nghiệm, ở lại trường muộn, không làm ca tối được.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-025
   skill: listening
   format: listen-gist
@@ -463,7 +463,7 @@
   explanationVi: 'Nói về sự thay đổi cách nhìn với phương ngữ: từ bị xem là đáng xấu hổ đến được đánh giá lại như cá tính địa phương.'
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-026
   skill: listening
   format: listen-reply
@@ -478,7 +478,7 @@
   explanationVi: 言っても始まらない = nói cũng vô ích → chấp nhận, chuyển sang tâm thế khác.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-027
   skill: listening
   format: listen-reply
@@ -493,7 +493,7 @@
   explanationVi: 手が空いたとき = lúc rảnh tay → đáp làm sau khi xong việc hiện tại.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-028
   skill: listening
   format: listen-reply
@@ -508,7 +508,7 @@
   explanationVi: Được giao làm trưởng dự án → nhận lời "xin cố gắng hết sức".
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-029
   skill: listening
   format: listen-integrated
@@ -530,7 +530,7 @@
   explanationVi: Giới thiệu thì ít người; ngân sách eo hẹp → không dùng trang tuyển dụng; không có người đi hội chợ → gửi phiếu tuyển dụng tới phòng việc làm của trường ĐH.
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true
 - id: q-l-n1-030
   skill: listening
   format: listen-integrated
@@ -551,4 +551,4 @@
   explanationVi: Tối ngày thường không được (loại kinh tế học, tiếng Anh); không có máy ảnh, không muốn mua → chọn "Lịch sử Nhật Bản" (khác với người nữ).
   week: 47
   source: curated
-  reviewed: false
+  reviewed: true

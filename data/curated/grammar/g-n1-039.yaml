@@ -17,4 +17,4 @@ examples:
     vi: Thời tiết dạo này thì lúc nóng lúc lạnh.
 week: 40
 source: curated
-reviewed: false
+reviewed: true

@@ -42,10 +42,16 @@ const BLUEPRINT: Record<string, [string, number][]> = {
     ['grammar-select', 12], ['grammar-order', 5], ['grammar-passage', 5],
     ['reading-short', 5], ['reading-medium', 9], ['reading-integrated', 2], ['reading-thematic', 3], ['reading-info', 2],
     ['listen-task', 5], ['listen-point', 6], ['listen-gist', 5], ['listen-reply', 12], ['listen-integrated', 4]
+  ],
+  N1: [
+    ['kanji-reading', 6], ['context', 7], ['paraphrase', 6], ['usage', 6],
+    ['grammar-select', 10], ['grammar-order', 5], ['grammar-passage', 5],
+    ['reading-short', 4], ['reading-medium', 9], ['reading-long', 4], ['reading-integrated', 2], ['reading-thematic', 4], ['reading-info', 2],
+    ['listen-task', 5], ['listen-point', 6], ['listen-gist', 5], ['listen-reply', 11], ['listen-integrated', 3]
   ]
 };
-/** Số đề đầy đủ mỗi cấp; câu hỏi chia luân phiên giữa các đề để ít trùng nhau. */
-const FULL_COUNT = 2;
+/** Số đề đầy đủ mỗi cấp; câu hỏi chia luân phiên giữa các đề để ít trùng nhau. N1 mới đủ câu cho một đề. */
+const FULL_COUNT: Record<string, number> = { N3: 2, N2: 2, N1: 1 };
 
 const hash = (s: string) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
 /** Cấp của câu hỏi, cùng quy tắc với scripts/build-content.ts. */
@@ -67,8 +73,8 @@ function fullMock(level: string, n: number, store: ReturnType<typeof useApp>['st
       units.set(key, [...(units.get(key) ?? []), q]);
     }
     const sorted = [...units.entries()].sort((a, b) => hash(a[0]) - hash(b[0]) || a[0].localeCompare(b[0]));
-    const mine = sorted.filter((_, i) => i % FULL_COUNT === n - 1);
-    const rest = sorted.filter((_, i) => i % FULL_COUNT !== n - 1);
+    const mine = sorted.filter((_, i) => i % FULL_COUNT[level] === n - 1);
+    const rest = sorted.filter((_, i) => i % FULL_COUNT[level] !== n - 1);
     let got = 0;
     for (const [, qs] of [...mine, ...rest]) {
       if (got >= count) break;
@@ -82,7 +88,7 @@ function fullMock(level: string, n: number, store: ReturnType<typeof useApp>['st
 function mockSets(store: ReturnType<typeof useApp>['store']) {
   const m = new Map<string, Question[]>();
   for (const level of Object.keys(BLUEPRINT))
-    for (let n = 1; n <= FULL_COUNT; n++) {
+    for (let n = 1; n <= FULL_COUNT[level]; n++) {
       const qs = fullMock(level, n, store);
       const need = BLUEPRINT[level].reduce((a, [, c]) => a + c, 0);
       if (qs.length >= need * 0.8) m.set(`full-${level.toLowerCase()}-${n}`, qs);
@@ -101,7 +107,7 @@ export function MockPage({ id }: { id?: string }) {
   return (
     <Page title="Thi thử" back="/library">
       <p className="small muted">
-        "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (N3 khoảng 100 câu, N2 khoảng 107 câu), ghép từ kho câu hỏi. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
+        "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (N3 khoảng 100 câu, N2 khoảng 107 câu, N1 khoảng 100 câu), ghép từ kho câu hỏi. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
       </p>
       {!sets.size && <Empty>Chưa có đề thi thử.</Empty>}
       <ul className="list">

@@ -17,4 +17,4 @@ examples:
     vi: Nhắc bao lần không nghe, rốt cuộc thành ra thế này.
 week: 42
 source: curated
-reviewed: false
+reviewed: true

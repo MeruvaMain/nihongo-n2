@@ -32,7 +32,9 @@ interface Row {
   vi: string[];
   viN: string[];
   en: string[];
+  /** Âm Hán Việt bỏ dấu / giữ dấu. */
   hv: string;
+  hvVi: string;
   bonus: number;
 }
 
@@ -49,7 +51,7 @@ const bare = (s: string) => s.replace(/[〜～]/g, '');
 
 function makeRow(hit: Row['hit'], words: string[], reading: string, vi: string, en: string, hv = ''): Row {
   const v = senses(vi);
-  return { hit, words: words.map(bare), reading: toHira(bare(reading)), vi: v, viN: v.map(normVi), en: senses(en).map((x) => x.replace(/^to /, '')), hv: normVi(hv), bonus: BONUS[hit.level ?? ''] ?? 0 };
+  return { hit, words: words.map(bare), reading: toHira(bare(reading)), vi: v, viN: v.map(normVi), en: senses(en).map((x) => x.replace(/^to /, '')), hv: normVi(hv), hvVi: lower(hv), bonus: BONUS[hit.level ?? ''] ?? 0 };
 }
 
 const cache = new WeakMap<ContentStore, { lite: Lite | null; rows: Row[] }>();
@@ -136,7 +138,10 @@ export function search(store: ContentStore, raw: string, lite: Lite | null = nul
       if (!ja) {
         up(strict ? meaningScore(r.vi, q) : meaningScore(r.viN, nq));
         if (!strict && s >= 85 && r.vi.includes(q)) s += 3; // gõ không dấu: ưu tiên nghĩa vốn không dấu
-        if (r.hv && !(strict && hasMarks)) {
+        if (strict && hasMarks) {
+          // gõ đủ âm Hán Việt của cả từ ("hội nghị" → 会議): chỉ xếp sau nghĩa khớp trọn vẹn
+          if (r.hvVi === q) up(q.includes(' ') ? 82 : 60);
+        } else if (r.hv) {
           if (r.hv === nq) up(70);
           else if (hasWord(r.hv, nq)) up(25);
         }
@@ -149,19 +154,20 @@ export function search(store: ContentStore, raw: string, lite: Lite | null = nul
     }
     for (const k of store.kanji.values()) {
       let s = 0;
-      if (q.includes(k.char)) s = 92;
+      // gõ dạng chia (食べます): từ gốc đứng trước từng chữ Kanji
+      if (q.includes(k.char)) s = q === k.char ? 92 : 78;
       else if (!ja && normVi(k.hanViet) === nq) s = hasMarks && !lower(k.hanViet).split(/[\s,/]+/).includes(q) ? 0 : 70;
       if (!ja && !s && meaningScore(senses(k.meaningVi), q) >= 85) s = 60;
       if (kana && [...k.on, ...k.kun].some((x) => toHira(x.replace(/[()（）.\-]/g, '')) === kana)) s = Math.max(s, 40);
       if (s) hits.push({ kind: 'kanji', id: k.id, title: k.char, sub: `${k.hanViet} – ${k.meaningVi}`, score: s, level: k.jlpt });
     }
     for (const [ch, [hv, on, kun, meaning, isVi]] of Object.entries(lite?.kanji ?? {})) {
-      const s = q.includes(ch) ? 91 : !ja && !!hv && lower(hv).split(/[\s,/]+/).some((x) => (hasMarks ? x === q : normVi(x) === nq)) ? 65 : 0;
+      const s = q.includes(ch) ? (q === ch ? 91 : 77) : !ja && !!hv && lower(hv).split(/[\s,/]+/).some((x) => (hasMarks ? x === q : normVi(x) === nq)) ? 65 : 0;
       if (!s) continue;
       const read = [on.length ? `音 ${on.slice(0, 3).join('・')}` : '', kun.length ? `訓 ${kun.slice(0, 3).join('・')}` : ''].filter(Boolean).join('  ');
       hits.push({ kind: 'dict', id: `kanji|${ch}`, title: ch, sub: `${hv ? hv + ' – ' : ''}${meaning}${read ? ' · ' + read : ''}`, score: s, level: 'Kanji', en: !isVi });
     }
-        for (const g of store.grammar.values()) {
+    for (const g of store.grammar.values()) {
       const pat = g.pattern.replace(/[〜～]/g, '');
       let s = 0;
       if (ja && pat.includes(q)) s = pat === q ? 95 : 48;

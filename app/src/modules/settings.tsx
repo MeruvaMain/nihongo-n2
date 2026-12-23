@@ -19,7 +19,22 @@ export function SettingsPage() {
   const num = (key: keyof Settings, label: string, min: number, max: number) => (
     <label className="field">
       <span className="grow">{label}</span>
-      <input className="num-input" type="number" min={min} max={max} value={settings[key] as number} onChange={(e) => set({ [key]: Math.min(max, Math.max(min, Number(e.target.value) || 0)) })} />
+      {/* chỉ lưu khi gõ xong; ép giới hạn lúc đang gõ thì không nhập được số như 100 */}
+      <input
+        key={settings[key] as number}
+        className="num-input"
+        type="number"
+        inputMode="numeric"
+        min={min}
+        max={max}
+        defaultValue={settings[key] as number}
+        onKeyDown={(e) => e.key === 'Enter' && e.currentTarget.blur()}
+        onBlur={(e) => {
+          const v = e.target.value === '' ? (settings[key] as number) : Math.min(max, Math.max(min, Math.round(Number(e.target.value)) || 0));
+          e.target.value = String(v);
+          if (v !== settings[key]) set({ [key]: v });
+        }}
+      />
     </label>
   );
   const check = (key: keyof Settings, label: string, hint?: string) => (
@@ -92,7 +107,7 @@ export function SettingsPage() {
           Phiên bản dữ liệu {store.version} · cấp: {store.levels.join(', ').toUpperCase()} · {store.vocab.size} từ, {store.kanji.size} Kanji, {store.grammar.size} ngữ pháp, {store.reading.size} bài đọc,{' '}
           {store.questions.size} câu hỏi
         </div>
-        {check('includeDraft', `Học cả dữ liệu nháp (${drafts} mục reviewed: false)`)}
+        {drafts > 0 && check('includeDraft', `Học cả ${drafts} mục nháp chưa duyệt`)}
         <button
           className="btn"
           onClick={async () => {
@@ -128,7 +143,9 @@ export function SettingsPage() {
             accept="application/json,.json"
             hidden
             onChange={async (e) => {
-              const f = e.target.files?.[0];
+              const input = e.target;
+              const f = input.files?.[0];
+              input.value = ''; // để chọn lại đúng file đó vẫn nhận
               if (!f) return;
               if (!confirm('Nhập file sẽ thay toàn bộ tiến độ hiện tại trên máy này. Tiếp tục?')) return;
               try {
@@ -138,7 +155,6 @@ export function SettingsPage() {
               } catch (err) {
                 setMsg(`Lỗi: ${(err as Error).message}`);
               }
-              e.target.value = '';
             }}
           />
         </div>

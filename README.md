@@ -30,7 +30,7 @@ npm run icons      # (Windows) sinh lại icon PWA
 
 Nội dung soạn sẵn: N3 – 110 mẫu ngữ pháp, 98 câu từ vựng dạng đề, 15 câu ngữ pháp đoạn văn, 22 bài đọc, 29 bài nghe, 2 đề thi thử; N2 – 120 mẫu ngữ pháp, 115 câu từ vựng dạng đề (có 語形成), 15 câu ngữ pháp đoạn văn, 30 bài đọc, 35 bài nghe, 2 đề thi thử.
 
-Chưa làm (theo lộ trình): nội dung N1 cho ngữ pháp, đọc hiểu, nghe và đề thi thử, phân tích điểm yếu (v1.0).
+Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp hai đề).
 
 ## Dữ liệu
 
@@ -42,7 +42,7 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 ```
 
 - Gói tuần 1 (N3): 70 từ, 30 Kanji, 15 mẫu ngữ pháp, 1 bài đọc kiểm tra trình độ, 17 câu bài tập ngữ pháp, 10 câu kiểm tra tuần.
-- **Toàn bộ dữ liệu tuần 1 là nháp do AI soạn (`reviewed: false`)**. Duyệt từng file, sửa nếu cần, rồi đổi thành `reviewed: true`. Trong app có thể bật "Học cả dữ liệu nháp" để học ngay.
+- **Dữ liệu N4–N1 do AI soạn, đã soát tự động và đọc mẫu, chưa có giáo viên duyệt.** Mục mới thêm nên để `reviewed: false` cho tới khi soát; app không đưa mục nháp vào bài học trừ khi bật trong Cài đặt.
 - `npm run validate` kiểm tra schema, id trùng, tham chiếu id, ngữ pháp ≥ 3 ví dụ, câu hỏi có đúng 1 đáp án + giải thích, mọi mục có `source`.
 - Thêm tuần mới: thêm dòng vào `data/curated/vocab-vi/weekNN.csv`, `kanji-vi/weekNN.csv`, file YAML ngữ pháp/câu hỏi, Markdown bài đọc, rồi liệt kê id trong `curriculum/plan.yaml`.
 
