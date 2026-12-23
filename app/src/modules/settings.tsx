@@ -85,6 +85,8 @@ export function SettingsPage() {
       <section className="card">
         <b>Hiển thị</b>
         {check('furigana', 'Hiện furigana')}
+        {check('pictures', 'Hình minh họa', 'cho từ, Kanji, ngữ pháp, bài nghe')}
+        {check('motion', 'Hoạt ảnh', 'tắt thì hình đứng yên')}
         <label className="field">
           <span className="grow">Giao diện</span>
           <select value={settings.theme} onChange={(e) => set({ theme: e.target.value as Settings['theme'] })}>

@@ -10,6 +10,8 @@ import { pickNew, selectDue } from '../lib/scheduler';
 import { Ja } from '../lib/text';
 import { speak } from '../lib/tts';
 import type { Grammar, Kanji, Vocab } from '../lib/types';
+import { GrammarScenes } from '../grammar-scene';
+import { Daruma, Petals, Picture, StrokeWriter } from '../visuals';
 
 type Entry = { card: StoredCard; isNew: boolean };
 
@@ -244,10 +246,14 @@ function SessionEnd({ tally }: { tally: Tally }) {
   const pct = tally.done ? Math.round((100 * (tally.done - tally.again)) / tally.done) : 100;
   return (
     <div className="session-end center">
-      <Ring value={1} size={140}>
-        <b>{tally.done ? `${pct}%` : '✓'}</b>
-        <span className="small muted">{tally.done ? 'nhớ đúng' : 'xong'}</span>
-      </Ring>
+      <Petals />
+      <div className="end-row">
+        <Daruma done size={112} />
+        <Ring value={1} size={112}>
+          <b>{tally.done ? `${pct}%` : '✓'}</b>
+          <span className="small muted">{tally.done ? 'nhớ đúng' : 'xong'}</span>
+        </Ring>
+      </div>
       <h2>Xong phần thẻ!</h2>
       <p className="muted">
         Đã ôn {tally.done} lượt thẻ
@@ -312,6 +318,9 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
     if (c.type === 'recall')
       front = (
         <div className="card-meaning">
+          <div>
+            <Picture word={v.word} />
+          </div>
           {v.meaningVi.join('; ')}
           <div className="muted small">Viết / nhớ lại từ tiếng Nhật</div>
         </div>
@@ -323,11 +332,11 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
           <div className="muted small">Nghe và đoán từ</div>
         </div>
       );
-    back = <VocabBack v={v} wordShown={c.type === 'rec'} />;
+    back = <VocabBack v={v} wordShown={c.type === 'rec'} picture={c.type !== 'recall'} />;
   } else if (c.kind === 'kanji') {
     const k = store.kanji.get(c.itemId)!;
     reviewed = k.reviewed;
-    if (c.type === 'kanji') front = <div className="card-kanji ja">{k.char}</div>;
+    if (c.type === 'kanji') front = entry.isNew || flipped ? <StrokeWriter k={k} size={entry.isNew ? 170 : 140} /> : <div className="card-kanji ja">{k.char}</div>;
     else {
       const b = k.basicWords?.[0];
       const w =
@@ -382,10 +391,11 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
 }
 
 /** `wordShown`: mặt trước đã hiện từ rồi, mặt sau chỉ cần cách đọc. */
-export function VocabBack({ v, wordShown = false }: { v: Vocab; wordShown?: boolean }) {
+export function VocabBack({ v, wordShown = false, picture = true }: { v: Vocab; wordShown?: boolean; picture?: boolean }) {
   const { settings } = useApp();
   return (
     <div className="stack">
+      {picture && <Picture word={v.word} />}
       <div className="row center-v">
         {!wordShown && <span className="ja big">{v.word}</span>}
         {(wordShown || v.reading !== v.word) && <span className="ja reading-line">{v.reading}</span>}
@@ -425,6 +435,7 @@ export function GrammarBack({ g, full = false }: { g: Grammar; full?: boolean })
   return (
     <div className="stack">
       <div className="meaning">{g.meaningVi}</div>
+      <GrammarScenes id={g.id} />
       <div className="small">{g.connection.map((c) => <div key={c} className="ja">{c}</div>)}</div>
       {full && <div className="small muted">{g.nuance}</div>}
       {examples.map((e, i) => (

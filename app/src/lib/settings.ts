@@ -44,6 +44,10 @@ export interface Settings {
   draftPromptDismissed: boolean;
   /** Chấm thẻ bằng 2 nút Chưa nhớ / Nhớ rồi thay vì 4 nút. */
   simpleGrades: boolean;
+  /** Hình minh họa cho từ, chữ, ngữ pháp, bài nghe. */
+  pictures: boolean;
+  /** Hoạt ảnh; tắt thì hình đứng yên. */
+  motion: boolean;
   /** Đã từ chối gợi ý tăng nhịp học. */
   rampDismissed: boolean;
 }
@@ -60,6 +64,8 @@ export const DEFAULT_SETTINGS: Settings = {
   lastBackup: null,
   draftPromptDismissed: false,
   simpleGrades: true,
+  pictures: true,
+  motion: true,
   rampDismissed: false
 };
 

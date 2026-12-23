@@ -9,6 +9,7 @@ import { loadLite, type Lite } from '../lib/lite';
 import { introduce } from '../lib/progress';
 import { search } from '../lib/search';
 import { VocabBack } from './srs';
+import { StrokeWriter } from '../visuals';
 
 export function LibraryPage() {
   const { store } = useApp();
@@ -200,7 +201,10 @@ export function KanjiDetail({ id }: { id: string }) {
       </div>
       <h3>Thứ tự nét</h3>
       {svgOk ? (
-        <img className="strokes" src={`./${k.strokeSvg}`} alt={`Thứ tự nét chữ ${k.char}`} onError={() => setSvgOk(false)} />
+        <div className="stroke-row">
+          <StrokeWriter k={k} size={150} />
+          <img className="strokes" src={`./${k.strokeSvg}`} alt={`Thứ tự nét chữ ${k.char}`} onError={() => setSvgOk(false)} />
+        </div>
       ) : (
         <p className="small muted">Chưa tải được hình nét. Lần đầu xem mỗi chữ cần có mạng.</p>
       )}

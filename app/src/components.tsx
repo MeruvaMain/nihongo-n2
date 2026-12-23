@@ -4,6 +4,7 @@ import { logAnswer } from './lib/progress';
 import type { Mcq } from './lib/quiz';
 import { Ja, plain } from './lib/text';
 import { hasJapaneseVoice, speak } from './lib/tts';
+import { Daruma, Petals, Picture, Speakers } from './visuals';
 
 export function SpeakButton({ text, rate, label = '🔊' }: { text: string; rate?: number; label?: string }) {
   const { settings } = useApp();
@@ -59,10 +60,11 @@ export function Empty({ children }: { children: ReactNode }) {
 // ----- Trắc nghiệm -----
 
 export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => void }) {
-  const { settings } = useApp();
+  const { settings, store } = useApp();
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
   const correct = picked === q.answer;
+  const word = q.skill === 'vocab' && q.refId ? store.vocab.get(q.refId)?.word : undefined;
   const noVoice = q.audio && !hasJapaneseVoice();
 
   useEffect(() => {
@@ -87,6 +89,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   return (
     <div className="mcq">
       {q.prompt && <div className="muted small">{q.prompt}</div>}
+      {q.audio && <Speakers text={q.audio} />}
       {q.audio ? (
         <div className="audio-row">
           <button className="btn" onClick={() => speak(q.audio!, 0.8)}>▶ 0.8x</button>
@@ -119,6 +122,11 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
           </button>
         ))}
       </div>
+      {answered && word && (
+        <div className="center">
+          <Picture word={word} />
+        </div>
+      )}
       {answered && (
         <div className={`feedback ${correct ? 'ok' : 'ng'}`}>
           <strong>{correct ? 'Đúng!' : 'Chưa đúng.'}</strong> {q.explanationVi}
@@ -146,7 +154,9 @@ export function QuizRunner({ questions, onFinish, title }: { questions: Mcq[]; o
   if (!questions.length) return <Empty>Chưa có câu hỏi phù hợp. Hãy học thêm vài mục mới hoặc bật dữ liệu nháp trong Cài đặt.</Empty>;
   if (done)
     return (
-      <div className="card center">
+      <div className="card center session-end">
+        <Petals />
+        <Daruma done />
         <div className="score">
           {correct}/{questions.length}
         </div>

@@ -6,6 +6,7 @@ import { recordAttempt } from '../lib/progress';
 import { shuffle } from '../lib/quiz';
 import { Ja } from '../lib/text';
 import { fileQuestions, isMockQ } from './content-helpers';
+import { GrammarScenes } from '../grammar-scene';
 import { SrsSession } from './srs';
 
 const FORMAT_LABEL: Record<string, string> = {
@@ -84,6 +85,7 @@ export function GrammarDetail({ id }: { id: string }) {
           <DraftTag reviewed={g.reviewed} />
         </div>
         <div className="meaning">{g.meaningVi}</div>
+        <GrammarScenes id={g.id} />
         <div>
           <b>Cách nối</b>
           {g.connection.map((c) => (

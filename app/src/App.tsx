@@ -123,6 +123,7 @@ export function App() {
     if (!settings) return;
     const dark = settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.documentElement.dataset.motion = settings.motion ? 'on' : 'off';
   }, [settings]);
 
   const ctx = useMemo<AppCtx | null>(

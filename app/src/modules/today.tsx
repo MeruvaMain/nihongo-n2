@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Ring, useStopwatch } from '../components';
+import { DayScene } from '../visuals';
 import { go, useApp } from '../lib/app-context';
 import { db, type SessionRow } from '../lib/db';
 import { addDays, daysBetween, fmtVi, WEEKDAY_VI } from '../lib/dates';
@@ -92,7 +93,8 @@ export function TodayPage() {
       {reminder?.level === 'urgent' && <div className="banner warn">📅 {reminder.text}</div>}
 
       <section className="card hero">
-        <Ring value={progress}>
+        <DayScene progress={progress} days={studied.size} done={allDone} />
+        <Ring value={progress} size={156}>
           {allDone ? (
             <b className="ring-big">✓</b>
           ) : isCards ? (

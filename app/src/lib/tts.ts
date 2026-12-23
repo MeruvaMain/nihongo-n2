@@ -18,24 +18,47 @@ const FEMALE = /google|kyoko|nanami|haruka|ayumi|sayaka|mizuki/i;
 const MALE = /ichiro|keita|otoya|daichi|naoki|male/i;
 const FEMALE_LABEL = /女|母|妻|姉|妹|娘|店員B/;
 
+/** Tách "男：…" thành người nói và lời; dòng không ghi người nói thì who rỗng. */
+export function parseLine(line: string): { who: string; text: string; male: boolean } {
+  const m = line.match(/^([^：:「」\s]{1,6})[：:]\s*(.+)$/);
+  const who = m ? m[1] : '';
+  return { who, text: m ? m[2] : line, male: who !== '' && !FEMALE_LABEL.test(who) };
+}
+
+// Báo ai đang nói để hình nhân vật cử động: tên người nói, '' khi đọc câu thường, null khi im lặng.
+type Listener = (who: string | null) => void;
+const listeners = new Set<Listener>();
+const emit = (who: string | null) => listeners.forEach((f) => f(who));
+export function onSpeaking(f: Listener): () => void {
+  listeners.add(f);
+  return () => void listeners.delete(f);
+}
+let turn = 0;
+
 /** Đọc câu hoặc lời thoại nhiều lượt: mỗi dòng "男：…" / "女：…" là một lượt, giọng nam trầm hơn giọng nữ. */
 export function speak(text: string, rate = 1) {
   if (!ttsSupported()) return;
   speechSynthesis.cancel();
+  const mine = ++turn; // lần đọc cũ bị hủy vẫn có thể báo sự kiện muộn
+  let left = 0;
+  emit(null);
   const female = voices.find((x) => FEMALE.test(x.name)) ?? voices[0];
   const male = voices.find((x) => MALE.test(x.name));
   for (const raw of plain(text).split(/\n+/)) {
     const line = raw.trim();
     if (!line) continue;
-    const m = line.match(/^([^：:「」\s]{1,6})[：:]\s*(.+)$/);
-    const who = m ? m[1] : '';
-    const u = new SpeechSynthesisUtterance(m ? m[2] : line);
+    const { who, text: words, male: isMale } = parseLine(line);
+    const u = new SpeechSynthesisUtterance(words);
     u.lang = 'ja-JP';
     u.rate = rate;
-    const isMale = who !== '' && !FEMALE_LABEL.test(who);
     const v = isMale && male ? male : female;
     if (v) u.voice = v;
     if (isMale && !male) u.pitch = 0.6;
+    left++;
+    u.onstart = () => mine === turn && emit(who);
+    u.onend = u.onerror = () => {
+      if (--left === 0 && mine === turn) emit(null);
+    };
     speechSynthesis.speak(u);
   }
 }
