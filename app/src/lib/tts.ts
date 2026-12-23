@@ -25,10 +25,10 @@ export function parseLine(line: string): { who: string; text: string; male: bool
   return { who, text: m ? m[2] : line, male: who !== '' && !FEMALE_LABEL.test(who) };
 }
 
-// Báo ai đang nói để hình nhân vật cử động: tên người nói, '' khi đọc câu thường, null khi im lặng.
-type Listener = (who: string | null) => void;
+// Báo ai đang nói để hình nhân vật cử động: tên người nói ('' khi đọc câu thường, null khi im lặng) và số thứ tự lượt lời.
+type Listener = (who: string | null, line: number) => void;
 const listeners = new Set<Listener>();
-const emit = (who: string | null) => listeners.forEach((f) => f(who));
+const emit = (who: string | null, line = -1) => listeners.forEach((f) => f(who, line));
 export function onSpeaking(f: Listener): () => void {
   listeners.add(f);
   return () => void listeners.delete(f);
@@ -64,10 +64,11 @@ export function stopSpeaking() {
   if (!ttsSupported()) return;
   turn++;
   speechSynthesis.cancel();
+  emit(null);
 }
 
-/** Đọc câu hoặc lời thoại nhiều lượt: mỗi dòng "男：…" / "女：…" là một lượt, giọng nam trầm hơn giọng nữ. */
-export function speak(text: string, rate = 1) {
+/** Đọc câu hoặc lời thoại nhiều lượt: mỗi dòng "男：…" / "女：…" là một lượt, giọng nam trầm hơn giọng nữ. `from`: đọc từ lượt đó, `only`: chỉ lượt đó. */
+export function speak(text: string, rate = 1, { from = 0, only = false }: { from?: number; only?: boolean } = {}) {
   if (!ttsSupported()) return;
   speechSynthesis.cancel();
   const mine = ++turn; // lần đọc cũ bị hủy vẫn có thể báo sự kiện muộn
@@ -75,9 +76,9 @@ export function speak(text: string, rate = 1) {
   emit(null);
   const female = voices.find((x) => FEMALE.test(x.name)) ?? voices[0];
   const male = voices.find((x) => MALE.test(x.name));
-  for (const raw of plain(text).split(/\n+/)) {
-    const line = raw.trim();
-    if (!line) continue;
+  const all = plain(text).split(/\n+/).map((s) => s.trim()).filter(Boolean);
+  for (let i = from; i < (only ? from + 1 : all.length); i++) {
+    const line = all[i];
     const { who, text: words, male: isMale } = parseLine(line);
     const u = new SpeechSynthesisUtterance(words);
     u.lang = 'ja-JP';
@@ -85,8 +86,9 @@ export function speak(text: string, rate = 1) {
     const v = isMale && male ? male : female;
     if (v) u.voice = v;
     if (isMale && !male) u.pitch = 0.6;
+    if (/[2２]$/.test(who)) u.pitch *= isMale ? 0.8 : 1.25; // người thứ hai cùng giới: giọng khác đi cho dễ phân biệt
     left++;
-    u.onstart = () => mine === turn && emit(who);
+    u.onstart = () => mine === turn && emit(who, i);
     u.onend = u.onerror = () => {
       if (--left === 0 && mine === turn) emit(null);
     };

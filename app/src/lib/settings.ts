@@ -48,6 +48,8 @@ export interface Settings {
   pictures: boolean;
   /** Hoạt ảnh; tắt thì hình đứng yên. */
   motion: boolean;
+  /** Tiếng mở cảnh trước bài nghe (chuông điện thoại, chuông trường…). */
+  sounds: boolean;
   /** Đã từ chối gợi ý tăng nhịp học. */
   rampDismissed: boolean;
 }
@@ -66,6 +68,7 @@ export const DEFAULT_SETTINGS: Settings = {
   simpleGrades: true,
   pictures: true,
   motion: true,
+  sounds: true,
   rampDismissed: false
 };
 

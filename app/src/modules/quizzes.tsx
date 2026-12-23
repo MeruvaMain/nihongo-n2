@@ -27,7 +27,7 @@ export function ListeningBlock({ onFinished }: { onFinished: () => void }) {
   return (
     <div>
       <p className="small muted">
-        Bài hội thoại theo dạng đề JLPT: đọc câu hỏi, bấm ▶ để nghe (giọng nam/nữ của máy), rồi chọn đáp án; lời thoại hiện sau khi trả lời. Phần còn lại là nghe câu ví dụ rồi chọn nghĩa.
+        Đọc câu hỏi, nghe rồi chọn. Chạm vào các vạch dưới hình để nghe lại từ lượt đó. Lời thoại hiện sau khi trả lời.
         {!hasJapaneseVoice() && <span className="warn"> Trình duyệt chưa có giọng tiếng Nhật.</span>}
       </p>
       <QuizRunner questions={qs} title="Nghe" onFinish={(r) => void recordAttempt({ kind: 'listening', ...r, seconds: 0 }).then(onFinished)} />

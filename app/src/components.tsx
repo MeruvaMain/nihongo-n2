@@ -5,7 +5,8 @@ import type { Mcq } from './lib/quiz';
 import { Ja, plain } from './lib/text';
 import { hasJapaneseVoice, speak } from './lib/tts';
 import { savedKey, toggleSaved, useSaved, type SavedWord } from './lib/saved';
-import { Daruma, Petals, Picture, Speakers } from './visuals';
+import { Dialogue, ListenStage } from './listening';
+import { Daruma, Petals, Picture } from './visuals';
 
 export function SpeakButton({ text, rate, label = '🔊' }: { text: string; rate?: number; label?: string }) {
   const { settings } = useApp();
@@ -75,12 +76,11 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
   const correct = picked === q.answer;
-  const word = q.skill === 'vocab' && q.refId ? store.vocab.get(q.refId)?.word : undefined;
+  const word = (q.skill === 'vocab' || q.format === 'listen-sentence') && q.refId ? store.vocab.get(q.refId)?.word : undefined;
   const noVoice = q.audio && !hasJapaneseVoice();
 
   useEffect(() => {
     setPicked(null);
-    if (q.audio) speak(q.audio, settings.ttsRate);
   }, [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const choose = (i: number) => {
@@ -100,14 +100,8 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   return (
     <div className="mcq">
       {q.prompt && <div className="muted small">{q.prompt}</div>}
-      {q.audio && <Speakers text={q.audio} />}
-      {q.audio ? (
-        <div className="audio-row">
-          <button className="btn" onClick={() => speak(q.audio!, 0.8)}>▶ 0.8x</button>
-          <button className="btn" onClick={() => speak(q.audio!, 1)}>▶ 1x</button>
-          {noVoice && <span className="warn small">Máy chưa có giọng tiếng Nhật – cài thêm giọng "Japanese" trong cài đặt hệ điều hành.</span>}
-        </div>
-      ) : null}
+      {q.audio && <ListenStage key={q.id} q={q} answered={answered} correct={correct} />}
+      {noVoice && <div className="warn small">Máy chưa có giọng tiếng Nhật – cài thêm giọng "Japanese" trong cài đặt hệ điều hành.</div>}
       {q.passage && (
         <details className="passage" open>
           <summary>{q.passage.title}</summary>
@@ -141,17 +135,17 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
       {answered && (
         <div className={`feedback ${correct ? 'ok' : 'ng'}`}>
           <strong>{correct ? 'Đúng!' : 'Chưa đúng.'}</strong> {q.explanationVi}
-          {q.transcript && (
-            <details className="transcript">
-              <summary>Xem lời thoại</summary>
-              <Ja text={q.transcript} furigana={settings.furigana} />
-            </details>
-          )}
           <div className="row end">
             <button className="btn primary" autoFocus onClick={() => onDone(correct)}>
               Tiếp →
             </button>
           </div>
+          {q.transcript && (
+            <details className="transcript">
+              <summary>Xem lời thoại, nghe từng câu</summary>
+              <Dialogue q={q} />
+            </details>
+          )}
         </div>
       )}
     </div>

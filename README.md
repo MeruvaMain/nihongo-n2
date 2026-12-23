@@ -39,6 +39,12 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
+## Bài nghe
+
+- `app/src/listening.tsx`: sân khấu SVG tự vẽ, nhân vật cử động theo giọng đọc, lời thoại dạng tin nhắn sau khi trả lời.
+- `app/src/lib/listen-places.ts`: bối cảnh của từng bài, gán bằng tay. Thêm bài nghe mới thì thêm vào bảng này (có test nhắc). Không vẽ thứ gợi ý đáp án.
+- `app/src/lib/chime.ts`: tiếng mở đầu tự tạo bằng Web Audio, tắt được trong Cài đặt.
+
 ## Tiện ích
 
 - **Hoàn tác** thẻ vừa chấm (nút trên thanh tiến độ, phím `z`): trả lại thẻ, lượt ôn, thống kê và sổ lỗi (`undo` trong `app/src/lib/progress.ts`).

@@ -1,9 +1,8 @@
 // Hình minh họa và hoạt ảnh dùng chung: hình từ vựng, nét chữ Kanji, cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 // Tất cả là SVG tự vẽ hoặc emoji của máy, không tải thêm (trừ nét chữ KanjiVG đã có sẵn trong app).
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useApp } from './lib/app-context';
 import { pictureOf } from './lib/pictures';
-import { onSpeaking, parseLine } from './lib/tts';
 import type { Kanji } from './lib/types';
 
 // ----- Từ vựng -----
@@ -168,52 +167,5 @@ export function DayScene({ progress, days, done }: { progress: number; days: num
         </span>
       )}
     </button>
-  );
-}
-
-// ----- Bài nghe -----
-
-/** Nhân vật trong hội thoại: người đang nói thì cử động. Câu không ghi người nói thì chỉ hiện sóng âm. */
-export function Speakers({ text }: { text: string }) {
-  const { settings } = useApp();
-  const [now, setNow] = useState<string | null>(null);
-  useEffect(() => onSpeaking(setNow), []);
-  const people = useMemo(() => {
-    const m = new Map<string, boolean>();
-    for (const raw of text.split(/\n+/)) {
-      const { who, male } = parseLine(raw.trim());
-      if (who && !m.has(who)) m.set(who, male);
-    }
-    return [...m].slice(0, 4);
-  }, [text]);
-  if (!settings.pictures) return null;
-  return (
-    <div className="speakers" aria-hidden="true">
-      {people.map(([who, male]) => (
-        <div key={who} className={`speaker ${now === who ? 'on' : ''}`}>
-          <Face male={male} />
-          <small className="ja">{who}</small>
-        </div>
-      ))}
-      <div className={`wave ${now !== null ? 'on' : ''}`}>
-        {[0, 1, 2, 3, 4].map((i) => <i key={i} style={{ animationDelay: `${i * 0.12}s` }} />)}
-      </div>
-    </div>
-  );
-}
-
-function Face({ male }: { male: boolean }) {
-  return (
-    <svg viewBox="0 0 80 80" width="64" height="64">
-      <circle cx="40" cy="40" r="39" className={male ? 'face-bg m' : 'face-bg f'} />
-      {!male && <path d="M18 62C12 26 24 12 40 12S68 26 62 62Z" fill="#4a332a" />}
-      <path d="M14 80C16 62 28 58 40 58S64 62 66 80Z" fill={male ? '#3f6ea8' : '#d9688a'} />
-      <rect x="34" y="50" width="12" height="13" rx="5" fill="#eebf9c" />
-      <ellipse cx="40" cy="38" rx="16" ry="18" fill="#f8d3b4" />
-      {male ? <path d="M23 36C21 18 30 13 41 13S60 19 57 36C54 27 48 25 40 26S26 27 23 36Z" fill="#33261f" /> : <path d="M23 38C22 22 30 17 40 17S58 22 57 38C54 28 46 27 38 24C34 29 26 29 23 38Z" fill="#4a332a" />}
-      <circle cx="33.5" cy="39" r="2.1" fill="#2a211c" />
-      <circle cx="46.5" cy="39" r="2.1" fill="#2a211c" />
-      <ellipse cx="40" cy="48" rx="4.4" ry="1.5" fill="#b4473f" className="mouth" />
-    </svg>
   );
 }
