@@ -39,6 +39,14 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
+## Tiện ích
+
+- **Hoàn tác** thẻ vừa chấm (nút trên thanh tiến độ, phím `z`): trả lại thẻ, lượt ôn, thống kê và sổ lỗi (`undo` trong `app/src/lib/progress.ts`).
+- **Tra cả câu**: `app/src/lib/segment.ts` tách câu bằng từ điển + `Intl.Segmenter`. Mẩu hiragana ngắn dễ nhầm thì bỏ qua.
+- **Từ đã lưu (☆)**: `app/src/lib/saved.ts`, nằm trong bảng `settings` nên đi cùng file sao lưu; không vào lịch ôn.
+- **Nghe rảnh tay**: `app/src/modules/listen.tsx`. Giọng đọc của trình duyệt dừng khi khóa màn hình.
+- **Lối tắt và Chia sẻ** (Android, khi đã cài app): khai báo trong `vite.config.ts`.
+
 ## Dữ liệu
 
 ```

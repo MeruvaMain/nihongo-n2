@@ -5,7 +5,7 @@ import { useApp } from '../lib/app-context';
 import { addDays, todayKey } from '../lib/dates';
 import { db } from '../lib/db';
 import { previewIntervals, Rating, type CardKind, type Grade, type StoredCard } from '../lib/fsrs';
-import { countIntroducedToday, getSession, introduce, markKnown, rate } from '../lib/progress';
+import { countIntroducedToday, getSession, introduce, markKnown, rate, snapshot, undo } from '../lib/progress';
 import { pickNew, selectDue } from '../lib/scheduler';
 import { Ja } from '../lib/text';
 import { speak } from '../lib/tts';
@@ -78,6 +78,8 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
   const [tally, setTally] = useState<Tally>({ total: 0, done: 0, again: 0, combo: 0, best: 0, learned: [] });
   const busy = useRef(false); // chặn chấm hai lần khi bấm nhanh
   const [dx, setDx] = useState(0);
+  /** Bước vừa làm, để hoàn tác khi bấm hoặc vuốt nhầm. */
+  const [last, setLast] = useState<{ queue: Entry[]; tally: Tally; restore: () => Promise<void> } | null>(null);
   const touch = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
@@ -109,7 +111,9 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
     once(async () => {
       if (!cur || !queue) return;
       const { label, detail } = describe(ctx, cur.card);
+      const before = await snapshot(cur.card.itemId, cur.card.kind);
       const next = await rate(cur.card, g, label, detail);
+      setLast({ queue, tally, restore: () => undo(before, { cardId: cur.card.id, correct: g !== Rating.Again }) });
       const rest = queue.slice(1);
       // thẻ còn trong bước học (đến hạn trong 20 phút) quay lại cuối hàng đợi
       if (next.dueTs - Date.now() < 20 * 60000) rest.push({ card: next, isNew: false });
@@ -134,16 +138,29 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
     once(async () => {
       if (!cur || !queue) return;
       const { itemId, kind } = cur.card;
+      const before = await snapshot(itemId, kind);
       await markKnown(itemId);
       // bỏ mọi thẻ của mục này khỏi hàng đợi, bù 1 mục mới cùng loại
       const more = await introduceNew(ctx, kind, 1);
       const rest = queue.filter((e) => e.card.itemId !== itemId);
+      setLast({ queue, tally, restore: () => undo(before, undefined, more.map((e) => e.card.itemId)) });
       setFlipped(false);
       setQueue([...more, ...rest]);
     });
 
+  const back = () =>
+    once(async () => {
+      if (!last) return;
+      await last.restore();
+      setTally(last.tally);
+      setQueue(last.queue);
+      setFlipped(true); // hiện sẵn đáp án để chấm lại
+      setLast(null);
+    });
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'z' && last && !(e.target as HTMLElement).closest?.('input, textarea')) return void back();
       if (!cur || (e.target as HTMLElement).closest?.('input, textarea')) return;
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
@@ -168,6 +185,11 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
           <div style={{ width: `${(100 * (tally.total - queue.length)) / Math.max(1, tally.total)}%` }} />
         </div>
         <span className="small muted">còn {queue.length}</span>
+        {last && (
+          <button className="btn ghost small undo" onClick={() => void back()}>
+            ↶ Hoàn tác
+          </button>
+        )}
       </div>
       <div className="combo small" aria-live="polite">
         {tally.combo >= 3 && <span key={tally.combo}>{tally.combo} thẻ nhớ liên tiếp</span>}

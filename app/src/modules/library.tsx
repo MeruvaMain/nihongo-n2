@@ -1,13 +1,15 @@
 // Thư viện: danh sách từ vựng, Kanji (F-14), tra cứu (F-15).
-import { useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { DraftTag, Empty, Page, SpeakButton } from '../components';
+import { DraftTag, Empty, Page, SaveButton, SpeakButton } from '../components';
 import { go, useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { isMature } from '../lib/fsrs';
 import { loadLite, type Lite } from '../lib/lite';
 import { introduce } from '../lib/progress';
-import { search } from '../lib/search';
+import { clearRecent, recentSearches, rememberSearch, useSaved } from '../lib/saved';
+import { search, type WordHit } from '../lib/search';
+import { looksLikeSentence, segment } from '../lib/segment';
 import { VocabBack } from './srs';
 import { StrokeWriter } from '../visuals';
 
@@ -21,6 +23,7 @@ export function LibraryPage() {
     ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading'],
     ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
     ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
+    ['聴', 'Nghe rảnh tay', 'từ đã học, tự chạy', '/listen'],
     ['練', 'Luyện đề', 'từng dạng câu JLPT', '/drill'],
     ['試', 'Thi thử', 'đề JLPT đầy đủ và rút gọn', '/mock']
   ];
@@ -128,6 +131,7 @@ export function VocabDetail({ id }: { id: string }) {
           <DraftTag reviewed={v.reviewed} />
           <span className="grow" />
           <AddToSrs kind="vocab" id={v.id} />
+          <SaveButton word={{ word: v.word, reading: v.reading, meaning: v.meaningVi.join('; '), id: v.id }} />
         </div>
         <VocabBack v={v} />
         {v.variants?.length ? (
@@ -242,44 +246,126 @@ export function KanjiDetail({ id }: { id: string }) {
   );
 }
 
+const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', dict: 'Từ' };
+/** Ô tra cứu giữ nguyên khi mở một từ rồi quay lại. */
+export const QUERY_KEY = 'search-q';
+
+function HitRow({ h, surface, onOpen }: { h: WordHit; surface?: string; onOpen: () => void }) {
+  const dict = h.kind === 'dict';
+  const word = dict && !h.id.startsWith('kanji|') ? h.id.split('|')[0] : '';
+  return (
+    <li className={dict ? 'plain' : ''} onClick={() => (onOpen(), dict || go(`/${h.kind}/${h.id}`))}>
+      <span className="tag">{h.kind === 'vocab' || dict ? (h.level ?? 'Từ') : KIND[h.kind]}</span>
+      <span className="grow">
+        <span className="ja" lang="ja">{h.title}</span>
+        {surface && !h.title.startsWith(surface) && <span className="ja small muted" lang="ja"> ← {surface}</span>}
+        <span className="small muted hit-sub">
+          {h.en && <span className="kpop-tag">EN</span>} {h.sub}
+        </span>
+      </span>
+      {h.reading && <SpeakButton text={h.reading} />}
+      {word && <SaveButton word={{ word, reading: h.reading!, meaning: h.sub }} />}
+    </li>
+  );
+}
+
 export function SearchPage() {
   const { store } = useApp();
-  const [q, setQ] = useState('');
+  const [q, setQuery] = useState(() => sessionStorage.getItem(QUERY_KEY) ?? '');
   const [lite, setLite] = useState<Lite | null>(null);
   const [liteError, setLiteError] = useState(false);
+  const [recent, setRecent] = useState(recentSearches);
+  const saved = useSaved();
+  const input = useRef<HTMLInputElement>(null);
+  const setQ = (s: string) => (sessionStorage.setItem(QUERY_KEY, s), setQuery(s));
   useEffect(() => {
     loadLite().then(setLite, () => setLiteError(true));
   }, []);
   const dq = useDeferredValue(q);
   const hits = useMemo(() => search(store, dq, lite), [store, dq, lite]);
-  const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', dict: 'Từ' };
+  // Dán cả câu: tách ra từng từ thay vì liệt kê chữ Kanji rời
+  const words = useMemo(
+    () => (looksLikeSentence(dq) && !hits.some((h) => h.score >= 80 && (h.kind === 'vocab' || h.kind === 'dict' || h.kind === 'grammar') && !h.id.startsWith('kanji|')) ? segment(store, dq, lite) : []),
+    [store, dq, lite, hits]
+  );
+  const keep = () => (rememberSearch(q), setRecent(recentSearches()));
+  const canPaste = !!navigator.clipboard?.readText;
   return (
     <Page title="Tra cứu">
-      <input
-        className="search"
-        autoFocus
-        placeholder="Kanji, kana, romaji, Hán Việt, nghĩa tiếng Việt…"
-        value={q}
-        onChange={(e) => setQ(e.target.value)}
-      />
-      <p className="small muted">
-        Ví dụ: đi · 行った · たべる · kankei · quan hệ. Có cả từ N5–N4{lite ? '' : liteError ? ' (chưa tải được, cần có mạng lần đầu)' : ' (đang tải…)'}.
-      </p>
+      <div className="search-box">
+        <input
+          ref={input}
+          className="search"
+          autoFocus={!q}
+          enterKeyHint="search"
+          placeholder="Từ, nghĩa hoặc cả câu…"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          onKeyDown={(e) => e.key === 'Enter' && (keep(), e.currentTarget.blur())}
+        />
+        {q ? (
+          <button className="btn ghost small" aria-label="Xóa ô tra cứu" onClick={() => (setQ(''), input.current?.focus())}>
+            ✕
+          </button>
+        ) : (
+          canPaste && (
+            <button className="btn ghost small" onClick={() => void navigator.clipboard.readText().then((t) => t.trim() && setQ(t.trim().slice(0, 300)), () => input.current?.focus())}>
+              Dán
+            </button>
+          )
+        )}
+      </div>
+      {!q && (
+        <p className="small muted">
+          Ví dụ: đi · 行った · kankei · quan hệ. Dán cả câu để xem từng từ{lite ? '' : liteError ? ' (từ điển N5–N4 chưa tải được, cần có mạng lần đầu)' : ''}.
+        </p>
+      )}
+      {!q && recent.length > 0 && (
+        <>
+          <div className="row center-v">
+            <h3 className="grow">Tra gần đây</h3>
+            <button className="btn ghost small" onClick={() => (clearRecent(), setRecent([]))}>
+              Xóa
+            </button>
+          </div>
+          <div className="row wrap">
+            {recent.map((r) => (
+              <button key={r} className="chip ja small" onClick={() => setQ(r)}>
+                {r}
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+      {!q && !!saved?.length && (
+        <>
+          <div className="row center-v">
+            <h3 className="grow">Từ đã lưu</h3>
+            <button className="btn ghost small" onClick={() => go('/listen')}>
+              Nghe
+            </button>
+          </div>
+          <ul className="list">
+            {saved.map((s) => (
+              <li key={s.word + s.reading} className={s.id ? '' : 'plain'} onClick={() => s.id && go(`/vocab/${s.id}`)}>
+                <span className="grow">
+                  <span className="ja" lang="ja">{s.word === s.reading ? s.word : `${s.word}（${s.reading}）`}</span>
+                  <span className="small muted hit-sub">{s.meaning}</span>
+                </span>
+                <SpeakButton text={s.reading} />
+                <SaveButton word={s} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {words.length > 1 && <h3>Các từ trong câu</h3>}
       <ul className="list">
-        {hits.map((h) => (
-          <li key={h.kind + h.id} className={h.kind === 'dict' ? 'plain' : ''} onClick={h.kind === 'dict' ? undefined : () => go(`/${h.kind}/${h.id}`)}>
-            <span className="tag">{h.kind === 'vocab' || h.kind === 'dict' ? (h.level ?? 'Từ') : KIND[h.kind]}</span>
-            <span className="grow">
-              <span className="ja" lang="ja">{h.title}</span>
-              <span className="small muted hit-sub">
-                {h.en && <span className="kpop-tag">EN</span>} {h.sub}
-              </span>
-            </span>
-            {h.reading && <SpeakButton text={h.reading} />}
-          </li>
-        ))}
+        {words.length > 1
+          ? words.map((t) => <HitRow key={t.hit.id} h={t.hit} surface={t.surface} onOpen={() => {}} />)
+          : hits.map((h) => <HitRow key={h.kind + h.id} h={h} onOpen={keep} />)}
       </ul>
-      {q && q === dq && (lite || liteError) && !hits.length && <Empty>Không tìm thấy “{q}”.</Empty>}
+      {q && q === dq && (lite || liteError) && !hits.length && words.length < 2 && <Empty>Không tìm thấy “{q}”.</Empty>}
     </Page>
   );
 }

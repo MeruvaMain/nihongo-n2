@@ -584,6 +584,22 @@ main:not(.focus) .srs { min-height: calc(100dvh - 160px - env(safe-area-inset-to
 .flashcard .back { animation: back-in 0.28s ease-out; }
 @keyframes back-in { from { opacity: 0; transform: translateY(10px); } }
 
+/* Tiện ích: tra cứu, lưu từ, hoàn tác, nghe rảnh tay */
+.list:empty { display: none; }
+.search-box { position: relative; }
+.search-box .search { padding-right: 64px; }
+.search-box .btn { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); color: var(--accent); }
+.chip.small { font-size: 0.95rem; background: var(--card); cursor: pointer; max-width: 100%; }
+button.chip { font-family: var(--ja); }
+.star.on { color: var(--accent); }
+.undo { color: var(--muted); white-space: nowrap; }
+.listen { display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 400px; text-align: center; }
+.listen-more { display: flex; flex-direction: column; align-items: center; gap: 10px; transition: opacity 0.25s; }
+.listen-more.wait { opacity: 0; }
+.listen-more .example { text-align: left; }
+.listen-bar { display: grid; grid-template-columns: 72px 1fr 72px; gap: 10px; margin-top: 12px; }
+.listen-bar .btn { min-height: 60px; font-size: 1.05rem; }
+
 /* Tắt hoạt ảnh: theo công tắc trong Cài đặt hoặc theo máy. Trạng thái gốc đã là trạng thái cuối nên hình vẫn đủ. */
 [data-motion='off'] *, [data-motion='off'] *::before { animation: none !important; transition: none !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }

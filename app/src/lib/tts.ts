@@ -35,6 +35,37 @@ export function onSpeaking(f: Listener): () => void {
 }
 let turn = 0;
 
+export const hasVietnameseVoice = () => ttsSupported() && speechSynthesis.getVoices().some((v) => /^vi\b|^vi[-_]/i.test(v.lang));
+
+let speaking: SpeechSynthesisUtterance | null = null; // giữ tham chiếu, Chrome có thể dọn mất trước khi báo xong
+/** Đọc một câu và chờ đọc xong (hoặc bị dừng). Có hạn chót vì vài máy không báo sự kiện kết thúc. */
+export function say(text: string, lang: 'ja' | 'vi', rate = 1): Promise<void> {
+  if (!ttsSupported()) return Promise.resolve();
+  speechSynthesis.cancel();
+  turn++;
+  return new Promise((resolve) => {
+    const u = new SpeechSynthesisUtterance(text);
+    speaking = u;
+    u.lang = lang === 'ja' ? 'ja-JP' : 'vi-VN';
+    u.rate = rate;
+    const v = lang === 'ja' ? (refresh(), voices.find((x) => FEMALE.test(x.name)) ?? voices[0]) : speechSynthesis.getVoices().find((x) => /^vi/i.test(x.lang));
+    if (v) u.voice = v;
+    const end = () => {
+      clearTimeout(limit);
+      if (speaking === u) speaking = null;
+      resolve();
+    };
+    const limit = setTimeout(end, 4000 + (text.length * 450) / rate);
+    u.onend = u.onerror = end;
+    speechSynthesis.speak(u);
+  });
+}
+export function stopSpeaking() {
+  if (!ttsSupported()) return;
+  turn++;
+  speechSynthesis.cancel();
+}
+
 /** Đọc câu hoặc lời thoại nhiều lượt: mỗi dòng "男：…" / "女：…" là một lượt, giọng nam trầm hơn giọng nữ. */
 export function speak(text: string, rate = 1) {
   if (!ttsSupported()) return;

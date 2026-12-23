@@ -17,7 +17,8 @@ import { ProgressPage } from './modules/progress';
 import { ReadingList, ReadingPage } from './modules/reading';
 import { SettingsPage } from './modules/settings';
 import { ReviewPage } from './modules/srs';
-import { BlockRunner, TodayPage } from './modules/today';
+import { ListenPage } from './modules/listen';
+import { BlockRunner, StartPage, TodayPage } from './modules/today';
 
 setFuzz(true);
 
@@ -52,6 +53,10 @@ function Route({ path }: { path: string }) {
       return <TodayPage />;
     case 'block':
       return <BlockRunner index={Number(b)} />;
+    case 'start':
+      return <StartPage />;
+    case 'listen':
+      return <ListenPage />;
     case 'review':
       return <ReviewPage />;
     case 'library':
@@ -149,7 +154,7 @@ export function App() {
       {!inBlock && (
         <nav className="tabbar">
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? top === '/' : top === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock'].includes(top));
+            const on = to === '/' ? top === '/' : top === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(top));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

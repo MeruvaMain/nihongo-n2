@@ -86,6 +86,25 @@ function rowsOf(store: ContentStore, lite: Lite | null): Row[] {
   return rows;
 }
 
+export type WordHit = Omit<Hit, 'score'>;
+const indexCache = new WeakMap<Row[], { byWord: Map<string, WordHit>; byKana: Map<string, WordHit> }>();
+/** Tra đúng một từ theo chữ hoặc theo kana; trùng thì lấy từ ở cấp thấp hơn (thông dụng hơn). */
+export function wordIndex(store: ContentStore, lite: Lite | null) {
+  const rows = rowsOf(store, lite);
+  const hit = indexCache.get(rows);
+  if (hit) return hit;
+  const byWord = new Map<string, WordHit>();
+  const byKana = new Map<string, WordHit>();
+  // từ có nghĩa tiếng Việt trước, rồi tới cấp thấp trước; giữ thứ tự gốc khi bằng nhau
+  for (const r of [...rows].sort((a, b) => Number(!!a.hit.en) - Number(!!b.hit.en) || b.bonus - a.bonus)) {
+    for (const w of r.words) if (!byWord.has(w)) byWord.set(w, r.hit);
+    if (!byKana.has(r.reading)) byKana.set(r.reading, r.hit);
+  }
+  const out = { byWord, byKana };
+  indexCache.set(rows, out);
+  return out;
+}
+
 const hasWord = (text: string, q: string) => ` ${text} `.includes(` ${q} `);
 
 function meaningScore(segs: string[], q: string): number {

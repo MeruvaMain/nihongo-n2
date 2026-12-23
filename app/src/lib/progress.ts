@@ -115,6 +115,34 @@ export async function rate(card: StoredCard, rating: Grade, label: string, detai
   return next;
 }
 
+/** Trạng thái một mục ngay trước khi bấm nút, để hoàn tác khi lỡ tay. */
+export interface Before { itemId: string; kind: CardKind; cards: StoredCard[]; mistake?: MistakeRow }
+export async function snapshot(itemId: string, kind: CardKind): Promise<Before> {
+  return { itemId, kind, cards: await db.cards.where('itemId').equals(itemId).toArray(), mistake: await db.mistakes.get(`${kind}:${itemId}`) };
+}
+
+/** Trả thẻ về như trước; `rated`: thẻ vừa chấm thì gỡ cả lượt ôn, thống kê và sổ lỗi. `added`: mục mới được bù vào thì bỏ ra. */
+export async function undo(b: Before, rated?: { cardId: string; correct: boolean }, added: string[] = []) {
+  await db.transaction('rw', db.cards, db.reviews, db.sessions, db.mistakes, async () => {
+    await db.cards.bulkPut(b.cards);
+    for (const id of added) await db.cards.where('itemId').equals(id).delete();
+    if (!rated) return;
+    const last = await db.reviews.where('cardId').equals(rated.cardId).last();
+    if (last) await db.reviews.delete(last.id!);
+    const s = await getSession(last?.date);
+    s.reviewed = Math.max(0, s.reviewed - 1);
+    const st = s.stats[b.kind];
+    if (st) {
+      const k = rated.correct ? 'correct' : 'wrong';
+      st[k] = Math.max(0, st[k] - 1);
+      if (!st.correct && !st.wrong) delete s.stats[b.kind];
+    }
+    await db.sessions.put(s);
+    if (b.mistake) await db.mistakes.put(b.mistake);
+    else await db.mistakes.delete(`${b.kind}:${b.itemId}`);
+  });
+}
+
 export async function countIntroducedToday(kind: CardKind) {
   const today = todayKey();
   const rows = await db.cards.where('introducedOn').equals(today).toArray();

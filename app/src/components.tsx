@@ -4,6 +4,7 @@ import { logAnswer } from './lib/progress';
 import type { Mcq } from './lib/quiz';
 import { Ja, plain } from './lib/text';
 import { hasJapaneseVoice, speak } from './lib/tts';
+import { savedKey, toggleSaved, useSaved, type SavedWord } from './lib/saved';
 import { Daruma, Petals, Picture, Speakers } from './visuals';
 
 export function SpeakButton({ text, rate, label = '🔊' }: { text: string; rate?: number; label?: string }) {
@@ -11,6 +12,16 @@ export function SpeakButton({ text, rate, label = '🔊' }: { text: string; rate
   return (
     <button className="btn icon" type="button" aria-label="Phát âm" onClick={(e) => (e.stopPropagation(), speak(text, rate ?? settings.ttsRate))}>
       {label}
+    </button>
+  );
+}
+
+/** ☆ lưu từ để xem lại và nghe; không đưa vào lịch ôn. */
+export function SaveButton({ word, className = 'btn icon' }: { word: Omit<SavedWord, 'ts'>; className?: string }) {
+  const on = useSaved()?.some((s) => savedKey(s) === savedKey(word)) ?? false;
+  return (
+    <button className={`${className} star ${on ? 'on' : ''}`} type="button" aria-label={on ? 'Bỏ lưu' : 'Lưu từ'} aria-pressed={on} onClick={(e) => (e.stopPropagation(), void toggleSaved(word))}>
+      {on ? '★' : '☆'}
     </button>
   );
 }

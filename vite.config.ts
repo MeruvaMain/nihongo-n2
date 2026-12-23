@@ -23,6 +23,14 @@ export default defineConfig({
         orientation: 'portrait',
         background_color: '#111318',
         theme_color: '#c2410c',
+        // giữ biểu tượng app để mở nhanh
+        shortcuts: [
+          { name: 'Học ngay', url: './#/start', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Tra cứu', url: './#/search', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Nghe rảnh tay', url: './#/listen', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] }
+        ],
+        // Android: bôi đen chữ ở app khác → Chia sẻ → app này để tra
+        share_target: { action: './', method: 'GET', params: { title: 'title', text: 'text', url: 'url' } },
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },

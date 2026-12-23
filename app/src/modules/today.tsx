@@ -36,6 +36,17 @@ function usePlan() {
   return { session, studied, away, plan: planDay(today, { tired: session.mode === 'tired', pace: settings.pace, comeback }) };
 }
 
+/** Lối tắt "Học ngay" từ biểu tượng app: vào thẳng phần chưa xong, xong hết thì về Hôm nay. */
+export function StartPage() {
+  const data = usePlan();
+  useEffect(() => {
+    if (!data) return;
+    const i = data.plan.blocks.findIndex((b, n) => !data.session.blocks[`${n}-${b.type}`]);
+    location.replace(i < 0 ? '#/' : `#/block/${i}`);
+  }, [data]);
+  return null;
+}
+
 export function TodayPage() {
   const ctx = useApp();
   const { today, settings, store, week } = ctx;

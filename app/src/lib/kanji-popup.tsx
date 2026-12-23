@@ -2,6 +2,7 @@
 // Gắn một lần ở gốc app (bắt sự kiện click toàn trang), không cần bọc từng chữ.
 // Vùng có thuộc tính data-nopop (câu hỏi chưa trả lời, mặt trước thẻ ôn…) không tra để tránh lộ đáp án.
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { SaveButton } from '../components';
 import { useApp } from './app-context';
 import { loadLite, push, stemOf, toHira, type Lite, type LiteWord } from './lite';
 import { speak } from './tts';
@@ -11,7 +12,7 @@ const KANJI = /[㐀-䶿一-鿿々〆ヶ]/;
 const HIRA = /[ぁ-ゟ]/;
 const SKIP = 'a, button:not(.option), input, textarea, select, summary, label, nav, [role="button"], [data-nopop], .kpop';
 
-interface Entry { word: string; reading: string; meaning: string; en: boolean; hanViet?: string }
+interface Entry { word: string; reading: string; meaning: string; en: boolean; hanViet?: string; id?: string }
 interface Hit { start: number; end: number; entries: Entry[]; ruby: string }
 interface Popup { hit: Hit; text: string; rect: DOMRect }
 
@@ -73,7 +74,7 @@ function buildContext(hitNode: Text, hitIndex: number): Ctx | null {
 
 // ---------- Tra từ ----------
 interface Dict { byWord: Map<string, Vocab[]>; byStem: Map<string, Vocab[]>; byChar: Map<string, Kanji> }
-const fromVocab = (v: Vocab): Entry => ({ word: v.word, reading: v.reading, meaning: v.meaningVi.join('; '), en: false, hanViet: v.hanViet });
+const fromVocab = (v: Vocab): Entry => ({ word: v.word, reading: v.reading, meaning: v.meaningVi.join('; '), en: false, hanViet: v.hanViet, id: v.id });
 const fromLite = (e: LiteWord): Entry => ({ word: e[0], reading: toHira(e[1]), meaning: e[2], en: !e[3] });
 
 function lookup(c: Ctx, dict: Dict, lite: Lite): Hit {
@@ -255,6 +256,7 @@ export function KanjiPopup() {
             🔊
           </button>
         )}
+        {main && <SaveButton className="kpop-btn" word={{ word: main.word, reading: main.reading, meaning: main.meaning, id: main.id }} />}
         <button className="kpop-btn" aria-label="Đóng" onClick={() => setPop(null)}>
           ✕
         </button>
