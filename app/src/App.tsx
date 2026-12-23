@@ -131,7 +131,12 @@ export function App() {
   );
 
   if (error) return <div className="page"><div className="banner warn">Không tải được dữ liệu học: {error}. Lần đầu mở app cần có mạng.</div></div>;
-  if (!ctx) return <div className="splash ja">日本語</div>;
+  if (!ctx) return <div className="splash">
+      <div className="center">
+        <div className="ja">日本語</div>
+        <p className="splash-note">Đang chuẩn bị bài học. Lần đầu mở mất vài giây.</p>
+      </div>
+    </div>;
   const top = '/' + (path.split('/')[1] ?? '');
   const inBlock = path.startsWith('/block/');
   return (

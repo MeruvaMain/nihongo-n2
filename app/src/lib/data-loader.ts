@@ -28,14 +28,18 @@ export function levelsNeeded(_week: number): string[] {
   return ['n4', 'n3', 'n2', 'n1'];
 }
 
-async function installPack(manifest: Manifest, lvl: string) {
+async function fetchPack(manifest: Manifest, lvl: string): Promise<ContentRow[] | null> {
   const pack = manifest.packs[lvl];
-  if (!pack) return;
-  const rows: ContentRow[] = [];
-  for (const [key, file] of Object.entries(pack.files)) {
-    const items = await getJson<{ id: string }[]>(file);
-    for (const it of items) rows.push({ id: it.id, kind: FILE_KIND[key], level: lvl, data: it });
-  }
+  if (!pack) return null;
+  const files = await Promise.all(
+    Object.entries(pack.files).map(async ([key, file]) =>
+      (await getJson<{ id: string }[]>(file)).map((it) => ({ id: it.id, kind: FILE_KIND[key], level: lvl, data: it }) as ContentRow)
+    )
+  );
+  return files.flat();
+}
+
+async function savePack(lvl: string, rows: ContentRow[]) {
   await db.transaction('rw', db.content, async () => {
     await db.content.where('level').equals(lvl).delete();
     await db.content.bulkPut(rows);
@@ -43,8 +47,9 @@ async function installPack(manifest: Manifest, lvl: string) {
 }
 
 export async function installData(manifest: Manifest, levels: string[]) {
-  const curriculum = await getJson<Curriculum>(manifest.curriculum);
-  for (const lvl of levels) await installPack(manifest, lvl);
+  // Tải hết cùng lúc rồi mới ghi: nhanh hơn, và mất mạng giữa chừng thì dữ liệu cũ còn nguyên.
+  const [curriculum, packs] = await Promise.all([getJson<Curriculum>(manifest.curriculum), Promise.all(levels.map((l) => fetchPack(manifest, l)))]);
+  for (const [i, rows] of packs.entries()) if (rows) await savePack(levels[i], rows);
   await db.meta.bulkPut([
     { key: 'manifest', value: manifest },
     { key: 'curriculum', value: curriculum },
