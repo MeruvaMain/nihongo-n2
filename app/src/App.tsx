@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useLiveQuery } from 'dexie-react-hooks';
 import { AppContext, type AppCtx } from './lib/app-context';
 import { checkForUpdate, loadContent, type ContentStore } from './lib/data-loader';
 import { todayKey } from './lib/dates';
+import { db } from './lib/db';
 import { setFuzz } from './lib/fsrs';
-import { TOTAL_WEEKS, weekOf } from './lib/scheduler';
+import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
 import { useSettings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, LibraryPage, SearchPage, VocabDetail, VocabList } from './modules/library';
@@ -91,25 +93,31 @@ export function App() {
   const settings = useSettings();
   const today = useToday();
   const path = useHash();
-  const week = Math.min(TOTAL_WEEKS, Math.max(1, weekOf(today)));
+  const calWeek = Math.min(TOTAL_WEEKS, Math.max(1, weekOf(today)));
   const [store, setStore] = useState<ContentStore | null>(null);
   const [error, setError] = useState('');
 
-  const reload = useCallback(async () => setStore(await loadContent(week)), [week]);
+  const reload = useCallback(async () => setStore(await loadContent(calWeek)), [calWeek]);
+  const includeDraft = !!settings?.includeDraft;
+  const week = useLiveQuery(async () => {
+    if (!store) return undefined;
+    const introduced = new Set((await db.cards.where('kind').equals('grammar').toArray()).map((c) => c.itemId));
+    return studyWeek([...store.grammar.values()].filter((g) => g.reviewed || includeDraft), introduced);
+  }, [store, includeDraft]);
 
   useEffect(() => {
-    loadContent(week)
+    loadContent(calWeek)
       .then(async (s) => {
         setStore(s);
         // F-81: có mạng thì kiểm tra gói dữ liệu mới, giữ nguyên tiến độ nhờ khớp id
         try {
-          if (await checkForUpdate(week)) setStore(await loadContent(week));
+          if (await checkForUpdate(calWeek)) setStore(await loadContent(calWeek));
         } catch {
           /* offline hoặc lỗi mạng: dùng dữ liệu đã có */
         }
       })
       .catch((e: Error) => setError(e.message));
-  }, [week]);
+  }, [calWeek]);
 
   useEffect(() => {
     if (!settings) return;
@@ -118,8 +126,8 @@ export function App() {
   }, [settings]);
 
   const ctx = useMemo<AppCtx | null>(
-    () => (store && settings ? { store, settings, today, week, usable: (x) => x.reviewed || settings.includeDraft, reload } : null),
-    [store, settings, today, week, reload]
+    () => (store && settings && week ? { store, settings, today, week, calWeek, usable: (x) => x.reviewed || settings.includeDraft, reload } : null),
+    [store, settings, today, week, calWeek, reload]
   );
 
   if (error) return <div className="page"><div className="banner warn">Không tải được dữ liệu học: {error}. Lần đầu mở app cần có mạng.</div></div>;

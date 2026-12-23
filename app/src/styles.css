@@ -150,6 +150,12 @@ ruby rt { font-size: 0.55em; color: var(--muted); }
 .stat b { font-size: 1.25rem; }
 .num-input { width: 76px; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; }
 
+.today-lead { margin: 0; font-size: 1.05rem; }
+.big-start { font-size: 1.1rem; min-height: 54px; }
+.done-more { justify-content: center; }
+.paces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
+.paces .btn { display: flex; flex-direction: column; align-items: center; }
+
 /* Khối */
 .block-head { position: sticky; top: 0; z-index: 5; display: flex; gap: 10px; align-items: center; background: var(--bg); padding: calc(8px + env(safe-area-inset-top)) 0 8px; }
 .timer { font-variant-numeric: tabular-nums; font-size: 1.3rem; font-weight: 700; padding: 4px 10px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); cursor: pointer; }
@@ -220,6 +226,8 @@ ruby rt { font-size: 0.55em; color: var(--muted); }
 .list { list-style: none; padding: 0; margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .list li { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-top: 1px solid var(--line); cursor: pointer; }
 .list li:first-child { border-top: none; }
+.list li.plain { cursor: default; }
+.hit-sub { display: block; }
 .tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .tile { display: flex; flex-direction: column; gap: 2px; align-items: flex-start; text-align: left; padding: 14px; border-radius: var(--radius); border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; cursor: pointer; }
 .tile.disabled { opacity: 0.5; }

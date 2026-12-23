@@ -7,10 +7,11 @@ import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
 import { checkForUpdate } from '../lib/data-loader';
 import { db } from '../lib/db';
 import { fmtVi } from '../lib/dates';
-import { updateSettings, type Settings } from '../lib/settings';
+import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
+import { monthsToLearn } from '../lib/stats';
 
 export function SettingsPage() {
-  const { settings, store, week, reload } = useApp();
+  const { settings, store, calWeek, reload } = useApp();
   const [msg, setMsg] = useState('');
   const file = useRef<HTMLInputElement>(null);
   const counts = useLiveQuery(async () => ({ cards: await db.cards.count(), reviews: await db.reviews.count(), sessions: await db.sessions.count() }), []);
@@ -30,16 +31,37 @@ export function SettingsPage() {
       <input type="checkbox" checked={settings[key] as boolean} onChange={(e) => set({ [key]: e.target.checked })} />
     </label>
   );
+  const learned = useLiveQuery(async () => new Set((await db.cards.where('kind').equals('vocab').toArray()).map((c) => c.itemId)), []);
+  const left = (levels: string[]) => [...store.vocab.values()].filter((v) => levels.includes(v.jlpt) && !learned?.has(v.id)).length;
+  const months = (levels: string[]) => {
+    const m = monthsToLearn(left(levels), settings.newVocabPerDay);
+    return Number.isFinite(m) ? `${Math.max(1, Math.round(m))} tháng` : '—';
+  };
   const drafts = [...store.vocab.values(), ...store.kanji.values(), ...store.grammar.values(), ...store.reading.values(), ...store.questions.values()].filter((x) => !x.reviewed).length;
 
   return (
     <Page title="Cài đặt">
       <section className="card">
-        <b>Học mỗi ngày</b>
+        <b>Nhịp học</b>
+        <div className="paces">
+          {(Object.keys(PACES) as Pace[]).map((p) => (
+            <button key={p} className={`btn ${settings.pace === p ? 'primary' : ''}`} aria-pressed={settings.pace === p} onClick={() => void setPace(p)}>
+              {PACES[p].label}
+              <small>{PACES[p].minutes} phút</small>
+            </button>
+          ))}
+        </div>
+        <p className="small muted">
+          {PACES[settings.pace].label}: {PACES[settings.pace].hint}. Với {settings.newVocabPerDay} từ mới/ngày, gặp hết từ N3 sau khoảng {months(['N4', 'N3'])}, hết N2 sau{' '}
+          {months(['N4', 'N3', 'N2'])}, hết N1 sau {months(['N4', 'N3', 'N2', 'N1'])}. Từ bấm “Đã biết” không tính, nên thực tế sẽ nhanh hơn.
+        </p>
+      </section>
+      <section className="card">
+        <b>Chỉnh chi tiết</b>
         {num('newVocabPerDay', 'Từ mới mỗi ngày', 0, 50)}
         {num('newKanjiPerDay', 'Kanji mới mỗi ngày', 0, 20)}
         {num('newGrammarPerDay', 'Mẫu ngữ pháp mới mỗi ngày', 0, 10)}
-        {num('maxReviewsPerDay', 'Trần thẻ ôn mỗi ngày (~25 phút)', 20, 500)}
+        {num('maxReviewsPerDay', 'Trần thẻ ôn mỗi ngày', 20, 500)}
         {check('cardRecall', 'Thẻ nhớ lại (nghĩa → chữ)')}
         {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
         {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
@@ -75,7 +97,7 @@ export function SettingsPage() {
           onClick={async () => {
             setMsg('Đang kiểm tra…');
             try {
-              const v = await checkForUpdate(week);
+              const v = await checkForUpdate(calWeek);
               if (v) await reload();
               setMsg(v ? `Đã cập nhật dữ liệu ${v}. Tiến độ ôn được giữ nguyên.` : 'Dữ liệu đã là bản mới nhất.');
             } catch (e) {

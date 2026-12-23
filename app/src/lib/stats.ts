@@ -47,6 +47,9 @@ export function minutesByWeek(sessions: { date: string; seconds: number }[]): Ma
   return m;
 }
 
+/** Số tháng để học hết `remaining` từ mới với `perDay` từ mỗi ngày, 6 ngày/tuần. */
+export const monthsToLearn = (remaining: number, perDay: number) => (perDay > 0 ? remaining / (perDay * 6 * (365.25 / 12 / 7)) : Infinity);
+
 export const weekRange = (week: number) => {
   const from = addDays(PLAN_START, (week - 1) * 7);
   return { from, to: addDays(from, 6) };

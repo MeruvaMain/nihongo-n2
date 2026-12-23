@@ -3,50 +3,13 @@
 // Vùng có thuộc tính data-nopop (câu hỏi chưa trả lời, mặt trước thẻ ôn…) không tra để tránh lộ đáp án.
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from './app-context';
+import { loadLite, push, stemOf, toHira, type Lite, type LiteWord } from './lite';
 import { speak } from './tts';
 import type { Kanji, Vocab } from './types';
 
 const KANJI = /[㐀-䶿一-鿿々〆ヶ]/;
 const HIRA = /[ぁ-ゟ]/;
 const SKIP = 'a, button:not(.option), input, textarea, select, summary, label, nav, [role="button"], [data-nopop], .kpop';
-
-type LiteWord = [string, string, string, number];
-type LiteKanji = [string, string[], string[], string, number];
-interface Lite { words: Map<string, LiteWord[]>; stems: Map<string, LiteWord[]>; kanji: Record<string, LiteKanji> }
-
-let litePromise: Promise<Lite> | null = null;
-function loadLite(): Promise<Lite> {
-  litePromise ??= Promise.all([
-    fetch('./data/dict-lite.json', { cache: 'no-cache' }).then((r) => r.json() as Promise<LiteWord[]>),
-    fetch('./data/kanji-lite.json', { cache: 'no-cache' }).then((r) => r.json() as Promise<Record<string, LiteKanji>>)
-  ])
-    .then(([d, kanji]) => {
-      const words = new Map<string, LiteWord[]>();
-      const stems = new Map<string, LiteWord[]>();
-      for (const e of d) {
-        push(words, e[0], e);
-        const st = stemOf(e[0]);
-        if (st) push(stems, st, e);
-      }
-      return { words, stems, kanji };
-    })
-    .catch((e) => {
-      litePromise = null;
-      throw e;
-    });
-  return litePromise;
-}
-function push<T>(m: Map<string, T[]>, k: string, v: T) {
-  const a = m.get(k);
-  if (a) a.push(v);
-  else m.set(k, [v]);
-}
-/** 減らす → 減, 食べる → 食, 取り入れる → 取り入 (phần trước đuôi okurigana cuối). */
-function stemOf(word: string) {
-  const m = word.match(/^(.*[㐀-鿿々])([ぁ-ゟ]+)$/);
-  return m ? m[1] : null;
-}
-const toHira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 interface Entry { word: string; reading: string; meaning: string; en: boolean; hanViet?: string }
 interface Hit { start: number; end: number; entries: Entry[]; ruby: string }
@@ -220,7 +183,7 @@ export function KanjiPopup() {
       ev.stopPropagation();
       ev.preventDefault();
       void loadLite()
-        .catch(() => ({ words: new Map(), stems: new Map(), kanji: {} }) as Lite)
+        .catch(() => ({ all: [], words: new Map(), stems: new Map(), kanji: {} }) as Lite)
         .then((l) => {
           setLite(l);
           const hit = lookup(found, dict, l);

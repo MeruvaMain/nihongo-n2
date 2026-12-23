@@ -6,7 +6,10 @@ export interface AppCtx {
   store: ContentStore;
   settings: Settings;
   today: string;
-  week: number; // 1..TOTAL_WEEKS
+  /** Tuần nội dung theo trình độ thật (mục đã học), không phụ thuộc lịch. */
+  week: number;
+  /** Tuần theo lịch, tính từ ngày bắt đầu lộ trình. */
+  calWeek: number;
   usable: (x: { reviewed: boolean }) => boolean;
   reload: () => Promise<void>;
 }

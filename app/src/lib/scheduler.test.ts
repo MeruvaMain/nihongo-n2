@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { addDays } from './dates';
-import { pickNew, planDay, registrationReminder, selectDue, weekOf, WEEK_TEMPLATE } from './scheduler';
+import { daysAway, pickNew, planDay, registrationReminder, selectDue, studyWeek, weekOf, WEEK_TEMPLATE } from './scheduler';
+import { PACES, resolveSettings, type Pace } from './settings';
 
 describe('weekOf (F-03)', () => {
   it('tính tuần theo số ngày kể từ 14/12/2026 chia 7 cộng 1', () => {
@@ -74,15 +75,68 @@ describe('chọn thẻ', () => {
     expect(selectDue(cards, ['vocab', 'kanji'], 1000, 2).map((c) => c.id)).toEqual(['c', 'b']);
     expect(selectDue(cards, ['vocab'], 1000, 0)).toEqual([]);
   });
-  it('pickNew ưu tiên tuần hiện tại, bù tuần trước, không lấy tuần sau (F-11)', () => {
+  it('pickNew học theo thứ tự N3 → N2 → N1, trong cấp thì theo tuần, không phụ thuộc lịch', () => {
     const items = [
-      { id: 'w1-a', week: 1 },
-      { id: 'w2-a', week: 2 },
-      { id: 'w2-b', week: 2 },
-      { id: 'w3-a', week: 3 }
+      { id: 'v-n1-1', week: 30 },
+      { id: 'v-n2-1', week: 5 },
+      { id: 'v-n3-2', week: 12 },
+      { id: 'v-n4-1', week: 1 },
+      { id: 'v-n3-1', week: 1 }
     ];
-    expect(pickNew(items, new Set(), 2, 3).map((i) => i.id)).toEqual(['w2-a', 'w2-b', 'w1-a']);
-    expect(pickNew(items, new Set(['w2-a']), 2, 1).map((i) => i.id)).toEqual(['w2-b']);
-    expect(pickNew(items, new Set(), 2, 0)).toEqual([]);
+    expect(pickNew(items, new Set(), 9).map((i) => i.id)).toEqual(['v-n3-1', 'v-n4-1', 'v-n3-2', 'v-n2-1', 'v-n1-1']);
+    expect(pickNew(items, new Set(['v-n3-1']), 1).map((i) => i.id)).toEqual(['v-n4-1']);
+    expect(pickNew(items, new Set(), 0)).toEqual([]);
+  });
+  it('studyWeek là tuần của mẫu ngữ pháp kế tiếp chưa học', () => {
+    const g = [
+      { id: 'g-n3-1', week: 1 },
+      { id: 'g-n3-2', week: 2 },
+      { id: 'g-n2-1', week: 5 }
+    ];
+    expect(studyWeek(g, new Set())).toBe(1);
+    expect(studyWeek(g, new Set(['g-n3-1']))).toBe(2);
+    expect(studyWeek(g, new Set(g.map((x) => x.id)))).toBe(5);
+    expect(studyWeek([], new Set())).toBe(1);
+  });
+});
+
+describe('nhịp học', () => {
+  it('Nhẹ 15 phút, Vừa 30 phút, Đủ 60 phút, thứ 2 → thứ 7', () => {
+    for (const [pace, { minutes }] of Object.entries(PACES))
+      for (let i = 0; i < 6; i++) {
+        const p = planDay(addDays('2026-12-14', i), { pace: pace as Pace });
+        expect(p.totalMinutes).toBe(minutes);
+      }
+  });
+  it('mỗi tuần nhịp Nhẹ và Vừa đều có ngữ pháp, đọc, nghe', () => {
+    for (const pace of ['light', 'normal'] as const) {
+      const types = Array.from({ length: 6 }, (_, i) => planDay(addDays('2026-12-14', i), { pace })).flatMap((p) => p.blocks.map((b) => b.type));
+      expect(types).toEqual(expect.arrayContaining(['due', 'grammar', 'reading', 'listening']));
+    }
+  });
+  it('nghỉ dài thì phiên quay lại chỉ 5 phút, kể cả chủ nhật', () => {
+    for (const d of ['2026-12-23', '2026-12-20']) {
+      const p = planDay(d, { pace: 'full', comeback: true });
+      expect(p.blocks).toEqual([{ type: 'due', minutes: 5 }]);
+      expect(p.rest).toBe(false);
+    }
+  });
+  it('daysAway đếm ngày trống trước hôm nay, không đổi sau khi đã học hôm nay', () => {
+    expect(daysAway([], '2026-12-23')).toBeNull();
+    expect(daysAway(['2026-12-22'], '2026-12-23')).toBe(0);
+    expect(daysAway(['2026-12-15', '2026-12-18'], '2026-12-23')).toBe(4);
+    expect(daysAway(['2026-12-18', '2026-12-23'], '2026-12-23')).toBe(4);
+  });
+});
+
+describe('chuyển cài đặt cũ sang nhịp học', () => {
+  it('người mới: nhịp Nhẹ', () => expect(resolveSettings(undefined)).toMatchObject({ pace: 'light', ...PACES.light.numbers }));
+  it('số còn đúng mặc định cũ thì giảm, số tự chỉnh thì giữ', () => {
+    const s = resolveSettings({ ...PACES.full.numbers, newVocabPerDay: 20, furigana: false });
+    expect(s).toMatchObject({ ...PACES.light.numbers, pace: 'light', newVocabPerDay: 20, furigana: false });
+  });
+  it('đã chọn nhịp thì không đụng vào nữa', () => {
+    const s = resolveSettings({ pace: 'full', ...PACES.full.numbers });
+    expect(s).toMatchObject({ pace: 'full', ...PACES.full.numbers });
   });
 });

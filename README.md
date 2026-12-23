@@ -1,6 +1,6 @@
-# Nihongo N2 – 60 phút mỗi ngày
+# Nihongo N3 → N1
 
-PWA cá nhân theo lộ trình 51 tuần: N2 (14/12/2026 – thi 04/07/2027, 60 phút/ngày) rồi N1 (thi 05/12/2027, khuyến nghị ~2 giờ/ngày). Chạy trên điện thoại và máy tính, học offline, tiến độ chỉ nằm trên máy (IndexedDB).
+PWA cá nhân theo lộ trình 51 tuần: N2 (thi 04/07/2027) rồi N1 (thi 05/12/2027). Mặc định học 15 phút/ngày, đổi được sang 30 hoặc 60 phút; nội dung đi theo trình độ thật chứ không theo lịch. Chạy trên điện thoại và máy tính, học offline, tiến độ chỉ nằm trên máy (IndexedDB).
 
 ## Chạy thử
 
@@ -17,8 +17,8 @@ npm run icons      # (Windows) sinh lại icon PWA
 
 | Module | Tính năng |
 |---|---|
-| M1 Hôm nay | Phiên 60 phút tự sinh theo tuần/giai đoạn/thứ (F-01–03), đồng hồ mỗi khối, bỏ qua/+5 phút, chế độ "ngày mệt" 15 phút (F-04), nhật ký phiên (F-05), đếm ngược ngày thi + nhắc đăng ký (F-06) |
-| M2 Từ vựng & Kanji | FSRS (ts-fsrs) 4 nút Quên/Khó/Được/Dễ (F-10), hạn mức mới/ngày + trần ôn (F-11), 4 kiểu thẻ nhận diện/nhớ lại/đọc Kanji trong từ ghép/nghe (F-12), furigana bật/tắt, Hán Việt, ví dụ, phát âm (F-13), trang Kanji (F-14), tra cứu Kanji/kana/romaji/Hán Việt/nghĩa Việt (F-15) |
+| M1 Hôm nay | Ba nhịp học Nhẹ 15′ / Vừa 30′ / Đủ 60′ (Cài đặt), phiên tự sinh theo thứ (F-01–03); nghỉ từ 3 ngày thì phiên quay lại chỉ 5 phút, tối đa 15 thẻ; tồn nhiều thẻ thì tạm ngưng mục mới; đồng hồ mỗi khối, bỏ qua/+5 phút, "ngày mệt" (F-04), nhật ký phiên (F-05), nhắc đăng ký khi tới hạn (F-06; đếm ngược ở trang Tiến độ) |
+| M2 Từ vựng & Kanji | FSRS (ts-fsrs) 4 nút Quên/Khó/Được/Dễ (F-10), hạn mức mới/ngày + trần ôn (F-11), 4 kiểu thẻ nhận diện/nhớ lại/đọc Kanji trong từ ghép/nghe (F-12), furigana bật/tắt, Hán Việt, ví dụ, phát âm (F-13), trang Kanji (F-14), tra cứu Kanji/kana/romaji/Hán Việt/nghĩa Việt, cả dạng đã chia và từ N5–N4 ngoài gói học (F-15, `dict-lite.json`; nghĩa Việt ở `data/curated/vi/basic-vocab-*.txt`) |
 | M3 Ngữ pháp | Thẻ mẫu đủ cấu trúc, cách nối, sắc thái, mẫu dễ nhầm, 3 ví dụ (F-20), bài tập chọn ngữ pháp + sắp xếp ★ (F-21), ôn FSRS (F-22) |
 | M4 Đọc hiểu | Bài đọc hẹn giờ, "đoán trước, tra sau" (F-31, F-32), giải thích đáp án, một chạm thêm từ vào lịch ôn (F-33) |
 | M5 Nghe | Bài hội thoại soạn sẵn theo 5 dạng đề (課題理解, ポイント理解, 概要理解, 発話表現, 即時応答; N2 thêm 統合理解), đọc bằng Web Speech API với giọng nam/nữ, lời thoại hiện sau khi trả lời; nghe câu ví dụ 0.8x/1x (F-40, F-42) |

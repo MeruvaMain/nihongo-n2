@@ -14,13 +14,13 @@ const FORMAT_LABEL: Record<string, string> = {
   'grammar-passage': 'Ngữ pháp trong đoạn văn'
 };
 
-export function GrammarBlock() {
+export function GrammarBlock({ onFinished }: { onFinished: () => void }) {
   const ctx = useApp();
   const [stage, setStage] = useState<'cards' | 'quiz'>('cards');
   const questions = useMemo(() => {
     const qs = fileQuestions(ctx, (q) => q.skill === 'grammar' && q.week <= ctx.week && !q.set);
-    return shuffle(qs).slice(0, 6);
-  }, [ctx]);
+    return shuffle(qs).slice(0, ctx.settings.pace === 'light' ? 3 : 6);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div>
       <div className="tabs">
@@ -33,13 +33,13 @@ export function GrammarBlock() {
       </div>
       {stage === 'cards' ? (
         <>
-          <SrsSession kinds={['grammar']} newKinds={['grammar']} />
+          <SrsSession kinds={['grammar']} newKinds={['grammar']} onEmpty={ctx.settings.pace === 'light' ? onFinished : undefined} />
           <button className="btn block" onClick={() => setStage('quiz')}>
             Sang bài tập →
           </button>
         </>
       ) : (
-        <QuizRunner questions={questions} title="Bài tập ngữ pháp" onFinish={(r) => void recordAttempt({ kind: 'grammarQuiz', ...r, seconds: 0 })} />
+        <QuizRunner questions={questions} title="Bài tập ngữ pháp" onFinish={(r) => void recordAttempt({ kind: 'grammarQuiz', ...r, seconds: 0 }).then(onFinished)} />
       )}
     </div>
   );

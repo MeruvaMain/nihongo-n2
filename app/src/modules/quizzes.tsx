@@ -16,11 +16,12 @@ function useIntroduced() {
 export function ListeningBlock({ onFinished }: { onFinished: () => void }) {
   const ctx = useApp();
   const intro = useIntroduced();
+  const short = ctx.settings.pace === 'light';
   const qs = useMemo(() => {
     if (!intro) return [];
     // Bài nghe soạn sẵn theo 5 dạng đề (tới tuần hiện tại, không lấy câu dành cho đề thi thử), rồi bù bằng câu ví dụ
-    const files = shuffle(fileQuestions(ctx, (q) => q.skill === 'listening' && !q.set && q.week <= ctx.week)).slice(0, 3);
-    return [...files, ...listeningSet(ctx, 6 - files.length, intro)];
+    const files = shuffle(fileQuestions(ctx, (q) => q.skill === 'listening' && !q.set && q.week <= ctx.week)).slice(0, short ? 2 : 3);
+    return [...files, ...listeningSet(ctx, (short ? 3 : 6) - files.length, intro)];
   }, [intro === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!intro) return null;
   return (
@@ -48,7 +49,7 @@ export function WeekTestBlock({ onFinished }: { onFinished: () => void }) {
   const qs = useMemo(() => {
     const fromFile = fileQuestions(ctx, (q) => q.set === set);
     return fromFile.length ? fromFile : mixedQuiz(ctx, 10);
-  }, [ctx, set]);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div>
       <p className="small muted">{qs.some((q) => q.questionId) ? `Đề ${set}` : 'Tuần này chưa có đề soạn sẵn – dùng câu hỏi sinh tự động.'}</p>

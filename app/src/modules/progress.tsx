@@ -6,12 +6,12 @@ import { useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { addDays, fmtShort, fmtVi, keyToUtc } from '../lib/dates';
 import { isMature } from '../lib/fsrs';
-import { updateSettings } from '../lib/settings';
+import { PACES, updateSettings } from '../lib/settings';
 import { computeStreak, MILESTONES, minutesByWeek, retention, tiktokLimit, weekRange } from '../lib/stats';
-import { TOTAL_WEEKS } from '../lib/scheduler';
+import { daysToExam, nextExam, registrationReminder, TOTAL_WEEKS } from '../lib/scheduler';
 
 export function ProgressPage() {
-  const { week } = useApp();
+  const { calWeek: week } = useApp();
   const [w, setW] = useState(week);
   return (
     <Page title="Tiến độ">
@@ -37,12 +37,16 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
   }, [week]);
   if (!data) return null;
   const raw = store.curriculum.weeks.find((x) => x.week === week)?.targets ?? { vocab: 0, kanji: 0, grammar: 0, reading: 0 };
-  // mục tiêu khả thi: không vượt hạn mức mới mỗi ngày × 6 ngày học
+  // mục tiêu khả thi: không vượt hạn mức mới mỗi ngày × số ngày có học loại đó trong tuần
+  const light = settings.pace === 'light';
+  const dayGoal = light ? 4 : 6;
+  const readingGoal = settings.pace === 'full' ? Math.max(1, raw.reading) : 1;
+  const grammarDays = settings.pace === 'full' ? 4 : 3;
   const t = {
     ...raw,
     vocab: Math.min(raw.vocab, settings.newVocabPerDay * 6),
     kanji: Math.min(raw.kanji, settings.newKanjiPerDay * 6),
-    grammar: Math.min(raw.grammar, settings.newGrammarPerDay * 6)
+    grammar: Math.min(raw.grammar, settings.newGrammarPerDay * grammarDays)
   };
   const items = (kind: string) => new Set(data.cards.filter((c) => c.kind === kind).map((c) => c.itemId)).size;
   const studyDays = data.sessions.filter((s) => s.seconds >= 60 || s.reviewed > 0).length;
@@ -52,15 +56,18 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
     return lim !== null && x.minutes > lim;
   }).length;
   const rows: { key: string; label: string; value: string; auto: boolean }[] = [
-    { key: 'sessions', label: 'Học ít nhất 6 buổi', value: `${studyDays}/6`, auto: studyDays >= 6 },
+    { key: 'sessions', label: `Học ít nhất ${dayGoal} buổi`, value: `${studyDays}/${dayGoal}`, auto: studyDays >= dayGoal },
     { key: 'vocab', label: 'Từ mới theo mục tiêu', value: `${items('vocab')}/${t.vocab}`, auto: items('vocab') >= t.vocab && t.vocab > 0 },
     { key: 'kanji', label: 'Kanji mới theo mục tiêu', value: `${items('kanji')}/${t.kanji}`, auto: items('kanji') >= t.kanji && t.kanji > 0 },
     { key: 'grammar', label: 'Mẫu ngữ pháp mới', value: `${items('grammar')}/${t.grammar}`, auto: items('grammar') >= t.grammar && t.grammar > 0 },
-    { key: 'reading', label: 'Bài đọc', value: `${count('reading')}/${Math.max(1, t.reading)}`, auto: count('reading') >= Math.max(1, t.reading) },
-    { key: 'listening', label: 'Bài nghe (≥ 2)', value: `${count('listening')}/2`, auto: count('listening') >= 2 },
-    { key: 'weekTest', label: 'Bài kiểm tra tuần', value: count('weekTest') ? 'đã làm' : 'chưa', auto: count('weekTest') > 0 },
-    { key: 'tiktok', label: 'TikTok trong giới hạn', value: `${data.tiktok.length} ngày ghi, ${overDays} ngày vượt`, auto: data.tiktok.length >= 5 && overDays === 0 }
+    { key: 'reading', label: 'Bài đọc', value: `${count('reading')}/${readingGoal}`, auto: count('reading') >= readingGoal },
+    { key: 'listening', label: 'Bài nghe', value: `${count('listening')}/${settings.pace === 'full' ? 2 : 1}`, auto: count('listening') >= (settings.pace === 'full' ? 2 : 1) },
+    light
+      ? { key: 'weekTest', label: 'Tự kiểm tra', value: count('check') + count('weekTest') ? 'đã làm' : 'chưa', auto: count('check') + count('weekTest') > 0 }
+      : { key: 'weekTest', label: 'Bài kiểm tra tuần', value: count('weekTest') ? 'đã làm' : 'chưa', auto: count('weekTest') > 0 }
   ];
+  if (settings.tiktokStart)
+    rows.push({ key: 'tiktok', label: 'TikTok trong giới hạn', value: `${data.tiktok.length} ngày ghi, ${overDays} ngày vượt`, auto: data.tiktok.length >= 5 && overDays === 0 });
   const toggle = async (key: string, cur: boolean) => {
     await db.tracker.put({ week, overrides: { ...data.override, [key]: !cur } });
   };
@@ -79,7 +86,7 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
         <div className="grow center">
           <b>Bảng theo dõi tuần {week}</b>
           <div className="small muted">
-            {fmtShort(data.from)} – {fmtShort(data.to)} · {doneN}/8 mục
+            {fmtShort(data.from)} – {fmtShort(data.to)} · {doneN}/{rows.length} mục
           </div>
         </div>
         <button className="btn icon ghost" disabled={week >= TOTAL_WEEKS} onClick={() => setWeek(week + 1)}>
@@ -112,7 +119,8 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
 }
 
 function Stats() {
-  const { week, today } = useApp();
+  const { calWeek: week, today, settings } = useApp();
+  const goal = PACES[settings.pace].minutes * 6;
   const s = useLiveQuery(async () => {
     const sessions = await db.sessions.toArray();
     const cards = await db.cards.toArray();
@@ -129,7 +137,7 @@ function Stats() {
   }, [today]);
   if (!s) return null;
   const weeks = Array.from({ length: Math.max(1, Math.min(TOTAL_WEEKS, week)) }, (_, i) => i + 1);
-  const max = Math.max(60 * 6, ...weeks.map((w) => s.byWeek.get(w) ?? 0));
+  const max = Math.max(goal, ...weeks.map((w) => s.byWeek.get(w) ?? 0));
   return (
     <section className="card">
       <b>Thống kê</b>
@@ -151,13 +159,13 @@ function Stats() {
           <span className="small muted">chuỗi ngày</span>
         </div>
       </div>
-      <div className="small muted">Số phút học mỗi tuần (mục tiêu 360 phút)</div>
+      <div className="small muted">Số phút học mỗi tuần (mục tiêu {goal} phút)</div>
       <div className="bars">
         {weeks.map((w) => {
           const m = Math.round(s.byWeek.get(w) ?? 0);
           return (
             <div key={w} className="bar" title={`Tuần ${w}: ${m} phút`}>
-              <div style={{ height: `${(100 * m) / max}%` }} className={m >= 360 ? 'full' : ''} />
+              <div style={{ height: `${(100 * m) / max}%` }} className={m >= goal ? 'full' : ''} />
               <span>{w}</span>
             </div>
           );
@@ -175,6 +183,9 @@ function Milestones() {
   return (
     <section className="card">
       <b>Cột mốc</b>
+      <div className="small muted">
+        Còn {Math.max(0, daysToExam(today))} ngày tới JLPT {nextExam(today).level} ({fmtVi(nextExam(today).date)}). {registrationReminder(today)?.text} Các mốc dưới đây là của lịch luyện thi 60 phút/ngày, chỉ để tham khảo.
+      </div>
       <ul className="milestones">
         {MILESTONES.map((m) => {
           const passed = today > m.date;

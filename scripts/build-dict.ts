@@ -1,10 +1,10 @@
-// Từ điển tra nhanh cho popup Kanji: các từ/chữ cơ bản (N5–N4, từ thông dụng JMdict) chưa có trong gói N3–N1.
-// → data/build/dict-lite.json  : [từ, cách đọc, nghĩa, 1 nếu nghĩa tiếng Việt][]
+// Từ điển phụ cho trang Tra cứu và popup Kanji: từ N5–N4 và từ thông dụng JMdict (cả từ chỉ viết bằng kana) chưa có trong gói N4–N1.
+// → data/build/dict-lite.json  : [từ, cách đọc, nghĩa, 1 nếu nghĩa tiếng Việt, 'N5' | 'N4' | ''][]
 // → data/build/kanji-lite.json : { chữ: [Hán Việt, On, Kun, nghĩa, 1 nếu nghĩa tiếng Việt] }
 // Nghĩa tiếng Việt tự soạn: data/curated/vi/basic-vocab-*.txt (từ|đọc|nghĩa), basic-kanji.txt (chữ|nghĩa).
 import type { Kanji, Vocab } from '../app/src/lib/types';
 import { writeFileSync } from 'node:fs';
-import { listFiles, p, readJson, readText } from './common';
+import { listFiles, p, readCsv, readJson, readText } from './common';
 const writeJson = (f: string, d: unknown) => writeFileSync(f, JSON.stringify(d), 'utf8');
 
 const vocab: Vocab[] = listFiles(p('data/build'), '.json')
@@ -33,32 +33,50 @@ const viLines = (prefix: string) =>
 const basicVi = new Map<string, string>();
 for (const [w, r, m] of viLines('basic-vocab')) if (w && r && m) basicVi.set(w + '|' + r, m);
 
-const dict: [string, string, string, number][] = [];
+// Cấp N5/N4 theo danh sách tanos; mỗi ô có thể gồm nhiều cách viết "足; 脚", "～円".
+const bare = (s: string) => s.replace(/[～〜\s]/g, '');
+const toHira = (s: string) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+const levelOf = new Map<string, string>();
+for (const lvl of ['n4', 'n5'])
+  for (const r of readCsv(p(`data/raw/tanos/${lvl}.csv`)))
+    for (const w of r.expression.split(/[;；、]/))
+      for (const y of (r.reading || w).split(/[;；、]/)) levelOf.set(bare(w) + '|' + toHira(bare(y)), lvl.toUpperCase());
+const level = (word: string, reading: string) => levelOf.get(word + '|' + toHira(reading)) ?? '';
+
+const dict: [string, string, string, number, string][] = [];
 const seen = new Set<string>();
+const add = (word: string, reading: string, en: string) => {
+  const key = word + '|' + reading;
+  if (have.has(key) || seen.has(key)) return;
+  seen.add(key);
+  const vi = basicVi.get(key);
+  dict.push([word, reading, vi ?? en, vi ? 1 : 0, level(word, reading)]);
+};
+const glossOf = (w: JmWord) =>
+  w.sense
+    .slice(0, 2)
+    .map((s) => s.gloss.slice(0, 3).map((g) => g.text).join(', '))
+    .join('; ');
 for (const w of jm) {
+  // Từ chỉ có kana (コーヒー), thường viết kana (いつ) hoặc không có dạng Kanji thông dụng: lấy kana làm từ.
+  const usuallyKana = w.sense[0]?.misc.includes('uk');
+  if (!w.kanji.some((k) => k.common) || usuallyKana)
+    for (const r of w.kana) if (r.common && !w.kanji.some((k) => have.has(k.text + '|' + r.text))) add(r.text, r.text, glossOf(w));
   for (const k of w.kanji) {
     if (!k.common || !KANJI.test(k.text)) continue;
     const r = w.kana.find((x) => x.appliesToKanji.includes('*') || x.appliesToKanji.includes(k.text));
     if (!r) continue;
-    const key = k.text + '|' + r.text;
-    if (have.has(key) || seen.has(key)) continue;
-    seen.add(key);
-    const en = w.sense
-      .slice(0, 2)
-      .map((s) => s.gloss.slice(0, 3).map((g) => g.text).join(', '))
-      .join('; ');
-    const vi = basicVi.get(key);
-    dict.push([k.text, r.text, vi ?? en, vi ? 1 : 0]);
+    add(k.text, r.text, glossOf(w));
   }
 }
 for (const [key, m] of basicVi) {
   if (have.has(key) || seen.has(key)) continue;
   const [w, r] = key.split('|');
   seen.add(key);
-  dict.push([w, r, m, 1]);
+  dict.push([w, r, m, 1, level(w, r)]);
 }
 // Từ có nghĩa tiếng Việt đứng trước để popup ưu tiên
-dict.sort((a, b) => b[3] - a[3]);
+dict.sort((a, b) => b[3] - a[3] || Number(!!b[4]) - Number(!!a[4]));
 writeJson(p('data/build/dict-lite.json'), dict);
 
 // Âm Hán Việt: data/curated/hanviet.txt (dạng 日NHẬT 一NHẤT …)

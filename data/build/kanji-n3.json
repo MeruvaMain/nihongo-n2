@@ -398,6 +398,11 @@
     "word": "回る",
     "reading": "まわる",
     "meaningVi": "quay; đi vòng quanh"
+   },
+   {
+    "word": "回す",
+    "reading": "まわす",
+    "meaningVi": "xoay, quay; chuyển vòng"
    }
   ],
   "week": 1,
@@ -1411,7 +1416,13 @@
    "v-n3-5095",
    "v-n3-5428"
   ],
-  "basicWords": [],
+  "basicWords": [
+   {
+    "word": "ご主人",
+    "reading": "ごしゅじん",
+    "meaningVi": "chồng (của người khác); chủ nhà"
+   }
+  ],
   "week": 2,
   "source": "kanjidic2+curated",
   "license": "CC BY-SA 4.0",
@@ -2508,6 +2519,11 @@
     "word": "都合",
     "reading": "つごう",
     "meaningVi": "hoàn cảnh, sự thuận tiện"
+   },
+   {
+    "word": "都",
+    "reading": "と",
+    "meaningVi": "đô (đơn vị hành chính: Tokyo)"
    }
   ],
   "week": 1,
@@ -5257,6 +5273,11 @@
     "word": "消す",
     "reading": "けす",
     "meaningVi": "tắt; xóa"
+   },
+   {
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaningVi": "cục tẩy"
    }
   ],
   "week": 3,
@@ -9750,6 +9771,11 @@
     "word": "押し入れ",
     "reading": "おしいれ",
     "meaningVi": "tủ âm tường"
+   },
+   {
+    "word": "押える",
+    "reading": "おさえる",
+    "meaningVi": "giữ, đè, kìm lại"
    }
   ],
   "week": 6,
@@ -10520,6 +10546,11 @@
    {
     "word": "引っ越す",
     "reading": "ひっこす",
+    "meaningVi": "chuyển nhà"
+   },
+   {
+    "word": "引越し",
+    "reading": "ひっこし",
     "meaningVi": "chuyển nhà"
    }
   ],

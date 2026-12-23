@@ -216,7 +216,7 @@ export function ReadingBlock({ onFinished }: { onFinished: () => void }) {
     const list = [...ctx.store.reading.values()].filter((r) => ctx.usable(r) && r.week <= ctx.week && !mock.has(r.id));
     const last = new Map<string, number>();
     for (const a of attempts) if (a.refId) last.set(a.refId, Math.max(last.get(a.refId) ?? 0, a.ts));
-    return list.sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0) || b.week - a.week)[0] ?? null;
+    return list.sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0) || a.week - b.week)[0] ?? null;
   }, [attempts === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
   if (reading === undefined) return null;
   if (!reading) return <Empty>Chưa có bài đọc cho tuần này (hoặc bài đọc đang là nháp).</Empty>;

@@ -17,7 +17,8 @@ const basic = listFiles(p('data/curated/vi'), '.txt')
     const [word, reading, meaningVi] = l.split('|');
     return { word, reading, meaningVi };
   })
-  .filter((b) => b.meaningVi && !known.has(b.word));
+  // bỏ cách viết cũ (代る) và mục chỉ là kana: không dùng làm từ ví dụ cho Kanji
+  .filter((b) => b.meaningVi && !known.has(b.word) && !b.meaningVi.includes('cách viết khác'));
 
 const out: Kanji[] = [];
 for (const file of listFiles(p('data/curated/kanji-vi'), '.csv')) {

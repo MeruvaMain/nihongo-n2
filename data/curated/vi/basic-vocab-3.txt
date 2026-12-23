@@ -1,0 +1,461 @@
+# Từ N5–N4 thường viết bằng kana, tiếp đầu/tiếp vĩ ngữ và vài từ N3–N1 còn sót. Dạng: từ|cách đọc|nghĩa. Tự soạn, CC BY-SA 4.0.
+# --- N5: từ chỉ thị, từ để hỏi ---
+これ|これ|cái này
+それ|それ|cái đó
+あれ|あれ|cái kia
+どれ|どれ|cái nào
+この|この|(danh từ) này
+その|その|(danh từ) đó
+あの|あの|(danh từ) kia; à… ờ… (gọi, ngập ngừng)
+どの|どの|(danh từ) nào
+ここ|ここ|chỗ này, ở đây
+そこ|そこ|chỗ đó, ở đó
+あそこ|あそこ|chỗ kia, đằng kia
+どこ|どこ|ở đâu, chỗ nào
+こちら|こちら|phía này; vị này (lịch sự)
+そちら|そちら|phía đó; phía bạn (lịch sự)
+あちら|あちら|phía kia; vị kia (lịch sự)
+どちら|どちら|phía nào; cái nào; ở đâu (lịch sự)
+こっち|こっち|bên này
+そっち|そっち|bên đó
+あっち|あっち|bên kia
+どっち|どっち|bên nào, cái nào (trong hai)
+こんな|こんな|như thế này
+そんな|そんな|như thế, như vậy
+あんな|あんな|như thế kia
+どんな|どんな|như thế nào, loại nào
+こう|こう|như thế này
+そう|そう|như vậy; đúng thế
+どう|どう|như thế nào, ra sao
+いつ|いつ|khi nào, bao giờ
+いくつ|いくつ|mấy cái; mấy tuổi
+いくら|いくら|bao nhiêu tiền; bao nhiêu
+いかが|いかが|như thế nào (lịch sự); có dùng… không ạ
+なぜ|なぜ|tại sao, vì sao
+どうして|どうして|tại sao, vì sao
+どなた|どなた|ai, vị nào (lịch sự)
+あなた|あなた|bạn, anh, chị
+みんな|みんな|mọi người, tất cả
+# --- N5: động từ, tính từ, phó từ, chào hỏi ---
+する|する|làm; chơi; đeo (cà vạt, nhẫn)
+なる|なる|trở nên, trở thành
+やる|やる|làm; cho (em nhỏ, thú nuôi), tưới (cây)
+できる|できる|có thể; làm xong; được tạo ra
+かかる|かかる|mất, tốn (thời gian, tiền); treo; mắc (bệnh)
+かける|かける|gọi (điện thoại); treo; đeo (kính); ngồi xuống
+かぶる|かぶる|đội (mũ)
+はく|はく|mặc (quần, váy), đi (giày, tất)
+つける|つける|bật (đèn, máy); gắn vào
+ない|ない|không có, không
+いい|いい|tốt, hay, được
+よい|よい|tốt, hay, được
+うるさい|うるさい|ồn ào; phiền phức
+つまらない|つまらない|chán, tẻ nhạt; không đáng kể
+まずい|まずい|dở (đồ ăn); không ổn, gay go
+にぎやか|にぎやか|náo nhiệt, nhộn nhịp
+りっぱ|りっぱ|tuyệt vời, đáng nể, đường hoàng
+よく|よく|thường, hay; giỏi, kỹ
+いつも|いつも|lúc nào cũng, luôn luôn
+とても|とても|rất
+ちょっと|ちょっと|một chút, một lát
+もっと|もっと|hơn nữa, thêm nữa
+もう|もう|đã… rồi; thêm nữa
+まだ|まだ|vẫn, vẫn còn; chưa
+また|また|lại, lần nữa; hơn nữa
+すぐに|すぐに|ngay, ngay lập tức
+すぐ|すぐ|ngay, ngay lập tức; ngay sát
+まっすぐ|まっすぐ|thẳng
+ゆっくりと|ゆっくりと|chậm rãi, thong thả
+ゆっくり|ゆっくり|chậm rãi, thong thả
+しかし|しかし|tuy nhiên, nhưng
+でも|でも|nhưng; dù… cũng
+では|では|vậy thì, thế thì
+じゃ|じゃ|vậy thì, thế thì (thân mật)
+じゃあ|じゃあ|vậy thì, thế thì (thân mật)
+それから|それから|sau đó, rồi thì; và
+それでは|それでは|vậy thì, thế thì
+そして|そして|và, rồi
+そうして|そうして|và rồi, sau đó
+はい|はい|vâng, dạ; có
+いいえ|いいえ|không
+ええ|ええ|vâng, ừ
+ああ|ああ|à, ôi
+さあ|さあ|nào; để xem…
+どうぞ|どうぞ|xin mời
+どうも|どうも|cảm ơn; xin chào; hình như
+すみません|すみません|xin lỗi; làm ơn cho hỏi; cảm ơn
+もしもし|もしもし|a lô
+# --- N5: người, đồ vật ---
+うち|うち|nhà (mình); gia đình; bên trong
+おじいさん|おじいさん|ông; cụ ông
+おばあさん|おばあさん|bà; cụ bà
+おじさん|おじさん|bác, chú, cậu; ông chú (trung niên)
+おばさん|おばさん|bác, cô, dì; bà cô (trung niên)
+伯母さん|おばさん|bác gái (chị của bố mẹ)
+叔母さん|おばさん|cô, dì (em của bố mẹ)
+伯父さん|おじさん|bác trai (anh của bố mẹ)
+叔父さん|おじさん|chú, cậu (em của bố mẹ)
+おまわりさん|おまわりさん|chú cảnh sát
+おととし|おととし|năm kia
+さ来年|さらいねん|năm sau nữa
+再来年|さらいねん|năm sau nữa
+アパート|アパート|căn hộ, nhà trọ
+エレベーター|エレベーター|thang máy
+カップ|カップ|cốc, tách (có quai)
+コップ|コップ|cốc, ly
+かばん|かばん|cặp, túi xách
+カメラ|カメラ|máy ảnh
+カレー|カレー|cà ri
+カレンダー|カレンダー|lịch
+ギター|ギター|đàn ghi-ta
+キロ|キロ|ki-lô-gam; ki-lô-mét
+キログラム|キログラム|ki-lô-gam
+キロメートル|キロメートル|ki-lô-mét
+グラム|グラム|gam
+メートル|メートル|mét
+クラス|クラス|lớp học
+コート|コート|áo khoác dài; sân (tennis)
+コーヒー|コーヒー|cà phê
+コピーする|コピーする|photo, sao chép
+コピー|コピー|bản sao, bản photo
+シャツ|シャツ|áo sơ mi, áo
+ワイシャツ|ワイシャツ|áo sơ mi trắng (nam)
+シャワー|シャワー|vòi sen; tắm vòi sen
+スカート|スカート|váy
+ズボン|ズボン|quần dài
+ストーブ|ストーブ|lò sưởi
+スプーン|スプーン|thìa, muỗng
+フォーク|フォーク|nĩa
+ナイフ|ナイフ|dao
+スポーツ|スポーツ|thể thao
+セーター|セーター|áo len
+ゼロ|ゼロ|số không
+そば|そば|bên cạnh, gần; mì soba
+タクシー|タクシー|xe taxi
+たて|たて|chiều dọc
+たばこ|たばこ|thuốc lá
+テープ|テープ|băng (dính, từ)
+テープレコーダー|テープレコーダー|máy ghi âm
+テーブル|テーブル|cái bàn
+テスト|テスト|bài kiểm tra
+デパート|デパート|trung tâm thương mại
+テレビ|テレビ|ti vi
+ドア|ドア|cửa
+トイレ|トイレ|nhà vệ sinh
+ニュース|ニュース|tin tức
+ネクタイ|ネクタイ|cà vạt
+ノート|ノート|quyển vở
+パーティー|パーティー|bữa tiệc
+バス|バス|xe buýt; bồn tắm
+バター|バター|bơ
+パン|パン|bánh mì
+ハンカチ|ハンカチ|khăn tay
+フィルム|フィルム|phim (chụp ảnh)
+プール|プール|hồ bơi
+ページ|ページ|trang (sách)
+ベッド|ベッド|giường
+ペット|ペット|thú cưng
+ペン|ペン|bút
+ボールペン|ボールペン|bút bi
+ポケット|ポケット|túi (áo, quần)
+ポスト|ポスト|hòm thư; vị trí, chức vụ
+ボタン|ボタン|cúc áo; nút bấm
+ホテル|ホテル|khách sạn
+マッチ|マッチ|que diêm; trận đấu
+ラジオ|ラジオ|radio
+ラジカセ|ラジカセ|máy radio cát-sét
+レコード|レコード|đĩa than; kỷ lục
+レストラン|レストラン|nhà hàng
+# --- N5–N4: tiếp đầu ngữ, tiếp vĩ ngữ, mẫu câu ---
+か月|かげつ|… tháng (khoảng thời gian)
+がる|がる|(người khác) cảm thấy, tỏ ra…
+くらい|くらい|khoảng, chừng
+ぐらい|ぐらい|khoảng, chừng
+ころ|ころ|khoảng (thời điểm), hồi
+ごろ|ごろ|khoảng (thời điểm)
+さん|さん|anh, chị, ông, bà (sau tên)
+ちゃん|ちゃん|bé, em (gọi thân mật sau tên)
+すぎ|すぎ|quá, hơn (giờ, mức)
+ずつ|ずつ|mỗi lần, mỗi người (bao nhiêu)
+だけ|だけ|chỉ
+たち|たち|các, những (số nhiều)
+など|など|vân vân, như là
+ございます|ございます|có; là (rất lịch sự)
+しまう|しまう|cất đi; (Vて) làm mất rồi, lỡ… mất
+ばかり|ばかり|chỉ toàn; (Vた) vừa mới
+だす|だす|(Vます) bắt đầu, bỗng…
+やすい|やすい|(Vます) dễ…
+にくい|にくい|(Vます) khó…
+おわる|おわる|(Vます) … xong
+まま|まま|nguyên như thế, để nguyên
+おき|おき|cách mỗi…
+について|について|về (chủ đề)
+によると|によると|theo (nguồn tin)
+御|お|(tiếp đầu ngữ lịch sự)
+御|ご|(tiếp đầu ngữ lịch sự)
+建て|だて|nhà … tầng
+# --- N4: động từ, tính từ ---
+もらう|もらう|nhận, được cho
+あげる|あげる|cho, tặng (người khác)
+くれる|くれる|cho, tặng (mình)
+くださる|くださる|cho, tặng (kính ngữ của くれる)
+いただく|いただく|nhận; ăn, uống (khiêm nhường)
+うかがう|うかがう|hỏi; nghe; đến thăm (khiêm nhường)
+ごらんになる|ごらんになる|xem, nhìn (kính ngữ của 見る)
+おいでになる|おいでになる|đi, đến, ở (kính ngữ)
+いじめる|いじめる|bắt nạt
+かまう|かまう|để ý, bận tâm
+けんかする|けんかする|cãi nhau, đánh nhau
+けんか|けんか|cãi nhau, đánh nhau
+けがする|けがする|bị thương
+けが|けが|vết thương
+チェックする|チェックする|kiểm tra
+びっくりする|びっくりする|giật mình, ngạc nhiên
+おかしい|おかしい|kỳ lạ; buồn cười
+うまい|うまい|ngon; giỏi
+ひどい|ひどい|tệ, kinh khủng, quá đáng
+だめ|だめ|không được; vô ích, hỏng
+# --- N4: phó từ, liên từ ---
+もし|もし|nếu
+ほとんど|ほとんど|hầu hết; hầu như (không)
+しっかり|しっかり|chắc chắn, vững; đàng hoàng
+すっかり|すっかり|hoàn toàn, hẳn
+はっきり|はっきり|rõ ràng
+すっと|すっと|nhanh gọn, nhẹ nhàng
+ずっと|ずっと|suốt; hơn hẳn
+とうとう|とうとう|cuối cùng (thì cũng)
+やっと|やっと|cuối cùng cũng, mãi mới
+ちっとも|ちっとも|chẳng… chút nào
+できるだけ|できるだけ|hết sức có thể
+なるべく|なるべく|cố gắng hết mức có thể
+さっき|さっき|vừa nãy
+どんどん|どんどん|ào ào, liên tục, nhanh chóng
+もちろん|もちろん|tất nhiên
+きっと|きっと|chắc chắn, nhất định
+まず|まず|trước hết, đầu tiên
+しばらく|しばらく|một lúc; một thời gian, lâu rồi
+そろそろ|そろそろ|sắp, đến lúc
+たまに|たまに|thỉnh thoảng
+もうすぐ|もうすぐ|sắp, sắp sửa
+これから|これから|từ bây giờ, sắp tới
+それほど|それほど|(không) đến mức đó
+そんなに|そんなに|(không) đến thế
+なるほど|なるほど|ra là vậy, thảo nào
+それに|それに|hơn nữa, thêm vào đó
+それで|それで|vì thế; rồi sao nữa
+だから|だから|vì vậy, cho nên
+すると|すると|thế rồi, ngay lúc đó; vậy thì
+または|または|hoặc là
+けれど|けれど|nhưng, tuy
+けれども|けれども|nhưng, tuy
+いくら～ても|いくら～ても|dù có… bao nhiêu đi nữa
+うん|うん|ừ
+あ|あ|a, à
+つもり|つもり|ý định, dự định
+はず|はず|chắc là, đáng lẽ phải
+# --- N4: danh từ ---
+ガソリン|ガソリン|xăng
+ガソリンスタンド|ガソリンスタンド|trạm xăng
+ガス|ガス|ga, khí đốt
+ガラス|ガラス|kính, thủy tinh
+ステレオ|ステレオ|dàn âm thanh
+テキスト|テキスト|sách giáo khoa; văn bản
+オートバイ|オートバイ|xe máy
+エスカレーター|エスカレーター|thang cuốn
+アルバイト|アルバイト|việc làm thêm
+パート|パート|việc bán thời gian; phần
+サンドイッチ|サンドイッチ|bánh mì kẹp
+ビル|ビル|tòa nhà
+ぶどう|ぶどう|nho
+パパ|パパ|bố
+ママ|ママ|mẹ
+ベル|ベル|chuông
+スクリーン|スクリーン|màn hình, màn ảnh
+サラダ|サラダ|rau trộn, sa-lát
+ステーキ|ステーキ|bít tết
+ハンバーグ|ハンバーグ|thịt băm viên áp chảo
+ケーキ|ケーキ|bánh ngọt
+ジャム|ジャム|mứt
+アルコール|アルコール|cồn; đồ uống có cồn
+ごちそう|ごちそう|bữa ăn ngon; chiêu đãi
+オーバー|オーバー|áo khoác ngoài; vượt quá
+スーツ|スーツ|bộ vest
+サンダル|サンダル|dép xăng-đan
+アクセサリー|アクセサリー|phụ kiện, trang sức
+スーツケース|スーツケース|va li
+アナウンサー|アナウンサー|phát thanh viên
+おつり|おつり|tiền thối lại
+レジ|レジ|quầy thu ngân
+スーパー|スーパー|siêu thị
+スーパーマーケット|スーパーマーケット|siêu thị
+コンサート|コンサート|buổi hòa nhạc
+パソコン|パソコン|máy tính cá nhân
+コンピュータ|コンピュータ|máy tính
+コンピューター|コンピューター|máy tính
+ワープロ|ワープロ|máy soạn thảo văn bản
+ファックス|ファックス|máy fax
+ソフト|ソフト|phần mềm; mềm
+タイプ|タイプ|kiểu, loại
+カーテン|カーテン|rèm cửa
+おもちゃ|おもちゃ|đồ chơi
+プレゼント|プレゼント|quà tặng
+ひげ|ひげ|râu
+すり|すり|kẻ móc túi
+テニス|テニス|quần vợt
+ピアノ|ピアノ|đàn piano
+アジア|アジア|châu Á
+アフリカ|アフリカ|châu Phi
+アメリカ|アメリカ|nước Mỹ
+ご主人|ごしゅじん|chồng (của người khác); chủ nhà
+消しゴム|けしゴム|cục tẩy
+この間|このあいだ|hôm trước, dạo gần đây
+都|と|đô (đơn vị hành chính: Tokyo)
+都|みやこ|kinh đô, thủ đô
+下る|くだる|đi xuống, xuôi xuống
+下る|さがる|hạ xuống, lùi lại (cách viết khác của 下がる)
+真中|まんなか|chính giữa (cách viết khác của 真ん中)
+終る|おわる|kết thúc (cách viết khác của 終わる)
+曲る|まがる|rẽ, cong (cách viết khác của 曲がる)
+落る|おちる|rơi (cách viết khác của 落ちる)
+落す|おとす|đánh rơi (cách viết khác của 落とす)
+楽む|たのしむ|tận hưởng (cách viết khác của 楽しむ)
+答|こたえ|câu trả lời, đáp án
+# --- Cách đọc khác của chữ quen (trước đây hiện nghĩa tiếng Anh) ---
+一月|いちがつ|tháng Một
+下手|したて|thế dưới, vị trí thấp hơn
+家|うち|nhà (mình), gia đình
+開ける|ひらける|mở ra, thoáng ra; phát triển
+角|かく|góc (hình học)
+角|つの|sừng
+空|から|trống rỗng
+本|もと|gốc, nguồn gốc
+後|のち|sau, sau đó
+後|ご|sau (khi)
+私|あたし|tôi (nữ, thân mật)
+始め|はじめ|lúc bắt đầu, phần đầu
+初め|はじめ|lúc đầu, đầu tiên
+上|かみ|phía trên, thượng nguồn
+上|じょう|về mặt…; trên
+辛い|つらい|khổ sở, đau khổ, vất vả
+前|ぜん|trước, cựu…
+側|そば|bên cạnh, gần
+脚|あし|chân (bàn, ghế; cả cẳng chân)
+足|あし|chân, bàn chân
+大勢|たいせい|xu thế chung
+弾く|はじく|búng, gảy, làm bật ra
+度|たび|mỗi lần, mỗi khi
+頭|とう|con (đếm động vật lớn)
+入る|いる|vào (dùng trong 気に入る…)
+杯|さかずき|chén rượu
+背|せい|chiều cao, vóc dáng
+風|ふう|kiểu, phong cách
+分|ぶん|phần
+方|ほう|phía, hướng; bên (so sánh)
+居る|おる|ở, có mặt (khiêm nhường)
+居る|いる|ở, có (người, động vật)
+店|てん|cửa hàng, tiệm (tiếp vĩ ngữ)
+円い|まるい|tròn
+丸い|まるい|tròn
+下|もと|dưới (sự hướng dẫn, luật…)
+外|がい|ngoài… (tiếp vĩ ngữ)
+止まる|とどまる|dừng lại, ở lại
+一|ひと|một
+昨夜|さくや|tối qua
+回す|まわす|xoay, quay; chuyển vòng
+回る|まわる|quay, đi vòng
+間|ま|khoảng trống, khoảng thời gian
+間|かん|trong khoảng; giữa
+軒|のき|mái hiên
+子|ね|Tý (con giáp chuột)
+市|いち|chợ
+畳|じょう|chiếu (đơn vị diện tích phòng)
+通り|どおり|đúng như, theo như
+力|りょく|năng lực, sức (tiếp vĩ ngữ)
+心|しん|tâm, lõi
+内|ない|trong… (tiếp vĩ ngữ)
+米|べい|nước Mỹ (viết tắt)
+音|おん|âm thanh, âm
+音|ね|tiếng, âm sắc
+固い|かたい|cứng, chắc
+堅い|かたい|cứng, chắc chắn
+硬い|かたい|cứng
+高等学校|こうとうがっこう|trường trung học phổ thông
+# --- Từ N3–N1 còn sót ---
+しまった|しまった|chết rồi!, thôi hỏng rồi!
+知合い|しりあい|người quen (cách viết khác của 知り合い)
+すくなくとも|すくなくとも|ít nhất
+押える|おさえる|giữ, đè, kìm lại
+代る|かわる|thay thế (cách viết khác của 代わる)
+よろしく|よろしく|xin nhờ giúp đỡ; gửi lời hỏi thăm
+たしか|たしか|nếu nhớ không nhầm; chắc chắn
+引越し|ひっこし|chuyển nhà
+まるごと|まるごと|nguyên cả, toàn bộ
+さす|さす|che (ô); cắm; chỉ
+おしまい|おしまい|kết thúc, hết
+きる|きる|(Vます) … hết, … trọn vẹn
+あみもの|あみもの|đồ đan, việc đan len
+あらわす|あらわす|thể hiện, biểu thị
+かけざん|かけざん|phép nhân
+かしょ|かしょ|chỗ, địa điểm
+かたづく|かたづく|được dọn gọn; được giải quyết xong
+かび|かび|mốc
+下品|げひん|thô tục, thiếu lịch sự
+もみじ|もみじ|lá đỏ, cây phong
+こくせき|こくせき|quốc tịch
+しいんと|しいんと|im phăng phắc
+しんと|しんと|im phăng phắc
+しかくい|しかくい|hình vuông
+しめた|しめた|được rồi!, ngon rồi!
+しめる|しめる|ẩm, bị ẩm; đóng; buộc
+じゅうたん|じゅうたん|thảm trải sàn
+カーペット|カーペット|thảm trải sàn
+しわ|しわ|nếp nhăn
+タイヤ|タイヤ|lốp xe
+だいいち|だいいち|thứ nhất; trước hết là
+田んぼ|たんぼ|ruộng lúa
+つうか|つうか|tiền tệ; đi ngang qua
+どういたしまして|どういたしまして|không có gì (đáp lời cảm ơn)
+なだらか|なだらか|thoai thoải
+なにしろ|なにしろ|dù sao đi nữa, vì rằng
+なんとも|なんとも|thật là; không… gì cả
+ばつ|ばつ|dấu X, dấu sai
+引受ける|ひきうける|đảm nhận (cách viết khác của 引き受ける)
+ひゃっかじてん|ひゃっかじてん|bách khoa toàn thư
+朗らか|ほがらか|vui tươi, cởi mở
+まく|まく|cuộn, quấn; rắc, gieo
+まざる|まざる|bị trộn lẫn
+まじる|まじる|lẫn vào, pha lẫn
+まぜる|まぜる|trộn
+みじめ|みじめ|thảm hại, khổ sở
+ミリ|ミリ|mi-li, mi-li-mét
+もやす|もやす|đốt
+よごす|よごす|làm bẩn
+レクリエーション|レクリエーション|hoạt động giải trí
+こす|こす|lọc; vượt qua
+こつ|こつ|bí quyết, mẹo
+ごらんなさい|ごらんなさい|hãy nhìn xem; hãy thử làm
+コンタクト|コンタクト|kính áp tròng; sự liên lạc
+コンタクトレンズ|コンタクトレンズ|kính áp tròng
+さきに|さきに|trước, trước đó
+さぞ|さぞ|hẳn là, chắc là
+さらう|さらう|bắt cóc; cuốn đi
+とげ|とげ|gai, dằm
+おごる|おごる|khao, đãi
+くじ|くじ|rút thăm, xổ số
+あせる|あせる|phai (màu); sốt ruột, cuống
+生ける|いける|cắm (hoa)
+すくう|すくう|múc, vớt; cứu
+そり|そり|xe trượt tuyết
+つじつま|つじつま|sự ăn khớp, mạch lạc
+つぶる|つぶる|nhắm (mắt)
+またがる|またがる|cưỡi, ngồi vắt chân qua; trải qua, trải khắp
+よし|よし|được!, tốt!
+よって|よって|do đó, vì vậy
+ひび|ひび|vết nứt
+お|お|(tiếp đầu ngữ lịch sự)
+そうです|そうです|đúng vậy; nghe nói là
+レポート|レポート|bài báo cáo
+やはり|やはり|quả nhiên, đúng là
+やっぱり|やっぱり|quả nhiên, đúng là (thân mật)
+ラジオカセ|ラジオカセ|máy radio cát-sét (thường nói ラジカセ)
+よると|よると|(に) theo (nguồn tin)

@@ -14,35 +14,42 @@ type Entry = { card: StoredCard; isNew: boolean };
 
 /** Đưa mục mới vào học, tối đa chỉ tiêu còn lại hôm nay của loại đó. */
 async function introduceNew(ctx: ReturnType<typeof useApp>, kind: CardKind, max = Infinity): Promise<Entry[]> {
-  const { store, settings, week, usable } = ctx;
+  const { store, settings, usable } = ctx;
   const introduced = new Set((await db.cards.toArray()).map((c) => c.itemId));
   const perDay: Record<CardKind, number> = { vocab: settings.newVocabPerDay, kanji: settings.newKanjiPerDay, grammar: settings.newGrammarPerDay };
   const quota = Math.min(max, perDay[kind] - (await countIntroducedToday(kind)));
   const pool = [...(kind === 'vocab' ? store.vocab : kind === 'kanji' ? store.kanji : store.grammar).values()].filter(usable);
   const out: Entry[] = [];
-  for (const item of pickNew(pool, introduced, week, quota)) {
+  for (const item of pickNew(pool, introduced, quota)) {
     const [card] = await introduce(store, settings, kind, item.id);
     if (card) out.push({ card, isNew: true });
   }
   return out;
 }
 
-/** Xây hàng đợi: thẻ đến hạn (có trần mỗi ngày) xen kẽ với mục mới của tuần. */
+/**
+ * Xây hàng đợi: thẻ đến hạn (có trần mỗi ngày) xen kẽ với mục mới.
+ * Tồn quá một ngày ôn thì tạm ngưng mục mới để không bị dồn thẻ. `limit`: trần riêng, không tính số thẻ đã ôn hôm nay.
+ */
 export async function buildQueue(
   ctx: ReturnType<typeof useApp>,
   kinds: CardKind[],
-  newKinds: CardKind[]
+  newKinds: CardKind[],
+  limit?: number
 ): Promise<Entry[]> {
   const { store, settings } = ctx;
   const now = Date.now();
   const all = await db.cards.toArray();
   const session = await getSession();
-  const cap = settings.maxReviewsPerDay - session.reviewed;
+  const cap = limit ?? settings.maxReviewsPerDay - session.reviewed;
   const exists = (c: StoredCard) => (c.kind === 'vocab' ? store.vocab : c.kind === 'kanji' ? store.kanji : store.grammar).has(c.itemId);
-  const due = selectDue(all.filter(exists), kinds, now, cap).map((card) => ({ card, isNew: false }));
+  const known = all.filter(exists);
+  const due = selectDue(known, kinds, now, cap).map((card) => ({ card, isNew: false }));
+  const backlog = selectDue(known, ['vocab', 'kanji', 'grammar'], now, Infinity).length;
 
   const fresh: Entry[] = [];
-  for (const kind of newKinds) fresh.push(...(await introduceNew(ctx, kind)));
+  // Phiên có trần riêng (quay lại sau khi nghỉ): còn thẻ cũ thì chỉ ôn, hết thẻ cũ mới đưa mục mới.
+  if (limit !== undefined ? !due.length : backlog <= settings.maxReviewsPerDay) for (const kind of newKinds) fresh.push(...(await introduceNew(ctx, kind)));
   // xen kẽ: 1 thẻ mới sau mỗi 2 thẻ ôn
   const out: Entry[] = [];
   let i = 0;
@@ -55,15 +62,18 @@ export async function buildQueue(
   return out;
 }
 
-export function SrsSession({ kinds, newKinds, onCountChange }: { kinds: CardKind[]; newKinds: CardKind[]; onCountChange?: (n: number) => void }) {
+export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKind[]; newKinds: CardKind[]; limit?: number; onEmpty?: () => void }) {
   const ctx = useApp();
   const [queue, setQueue] = useState<Entry[] | null>(null);
   const [flipped, setFlipped] = useState(false);
   const [done, setDone] = useState(0);
 
   useEffect(() => {
-    void buildQueue(ctx, kinds, newKinds).then(setQueue);
+    void buildQueue(ctx, kinds, newKinds, limit).then(setQueue);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    if (queue && !queue.length) onEmpty?.();
+  }, [queue]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const cur = queue?.[0];
 
@@ -77,7 +87,6 @@ export function SrsSession({ kinds, newKinds, onCountChange }: { kinds: CardKind
     setQueue(rest);
     setFlipped(false);
     setDone((d) => d + 1);
-    onCountChange?.(done + 1);
   };
 
   const known = async () => {
@@ -106,9 +115,7 @@ export function SrsSession({ kinds, newKinds, onCountChange }: { kinds: CardKind
   if (!cur)
     return (
       <Empty>
-        {done ? `Xong! Đã ôn ${done} lượt thẻ.` : 'Không còn thẻ đến hạn và đã đủ mục mới hôm nay.'}
-        <br />
-        <span className="small muted">Có thể chỉnh số mục mới mỗi ngày trong Cài đặt.</span>
+        {done ? `Xong! Đã ôn ${done} lượt thẻ.` : 'Không còn thẻ nào cần ôn lúc này.'}
       </Empty>
     );
 
@@ -319,12 +326,12 @@ export function GrammarBack({ g, full = false }: { g: Grammar; full?: boolean })
   );
 }
 
-/** Ôn tự do ngoài phiên: mọi thẻ đến hạn. */
+/** Ôn thêm ngoài phiên, từng lượt 20 thẻ, không tính vào trần hôm nay. */
 export function ReviewPage() {
   const [key, setKey] = useState(0);
   return (
-    <Page title="Ôn thẻ đến hạn" right={<button className="btn ghost small" onClick={() => setKey((k) => k + 1)}>Làm mới</button>}>
-      <SrsSession key={key} kinds={['vocab', 'kanji', 'grammar']} newKinds={[]} />
+    <Page title="Ôn thêm" right={<button className="btn ghost small" onClick={() => setKey((k) => k + 1)}>20 thẻ nữa</button>}>
+      <SrsSession key={key} kinds={['vocab', 'kanji', 'grammar']} newKinds={[]} limit={20} />
     </Page>
   );
 }

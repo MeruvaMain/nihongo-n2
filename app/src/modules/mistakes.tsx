@@ -27,8 +27,8 @@ export function MistakesPage() {
           </button>
         ))}
       </div>
-      {ctx.store.curriculum.weeks.find((w) => w.week === ctx.week)?.mistakesReview && (
-        <div className="banner info">Tuần {ctx.week} là tuần ôn lỗi sai – phiên Hôm nay đã có khối "Ôn lỗi sai".</div>
+      {ctx.store.curriculum.weeks.find((w) => w.week === ctx.calWeek)?.mistakesReview && ctx.settings.pace === 'full' && (
+        <div className="banner info">Tuần {ctx.calWeek} là tuần ôn lỗi sai – phiên Hôm nay đã có khối "Ôn lỗi sai".</div>
       )}
       {practice ? (
         <QuizRunner questions={qs} title="Ôn lỗi sai" onFinish={(r) => void recordAttempt({ kind: 'mistakes', ...r, seconds: 0 })} />

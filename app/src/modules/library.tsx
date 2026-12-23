@@ -1,10 +1,11 @@
 // Thư viện: danh sách từ vựng, Kanji (F-14), tra cứu (F-15).
-import { useMemo, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { DraftTag, Empty, Page, SpeakButton } from '../components';
 import { go, useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { isMature } from '../lib/fsrs';
+import { loadLite, type Lite } from '../lib/lite';
 import { introduce } from '../lib/progress';
 import { search } from '../lib/search';
 import { VocabBack } from './srs';
@@ -222,8 +223,14 @@ export function KanjiDetail({ id }: { id: string }) {
 export function SearchPage() {
   const { store } = useApp();
   const [q, setQ] = useState('');
-  const hits = useMemo(() => search(store, q), [store, q]);
-  const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp' };
+  const [lite, setLite] = useState<Lite | null>(null);
+  const [liteError, setLiteError] = useState(false);
+  useEffect(() => {
+    loadLite().then(setLite, () => setLiteError(true));
+  }, []);
+  const dq = useDeferredValue(q);
+  const hits = useMemo(() => search(store, dq, lite), [store, dq, lite]);
+  const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', dict: 'Từ' };
   return (
     <Page title="Tra cứu">
       <input
@@ -233,17 +240,24 @@ export function SearchPage() {
         value={q}
         onChange={(e) => setQ(e.target.value)}
       />
-      <p className="small muted">Ví dụ: 関係 · かんけい · kankei · quan he · liên lạc</p>
+      <p className="small muted">
+        Ví dụ: đi · 行った · たべる · kankei · quan hệ. Có cả từ N5–N4{lite ? '' : liteError ? ' (chưa tải được, cần có mạng lần đầu)' : ' (đang tải…)'}.
+      </p>
       <ul className="list">
         {hits.map((h) => (
-          <li key={h.kind + h.id} onClick={() => go(`/${h.kind}/${h.id}`)}>
-            <span className="tag">{KIND[h.kind]}</span>
-            <span className="ja">{h.title}</span>
-            <span className="grow small muted">{h.sub}</span>
+          <li key={h.kind + h.id} className={h.kind === 'dict' ? 'plain' : ''} onClick={h.kind === 'dict' ? undefined : () => go(`/${h.kind}/${h.id}`)}>
+            <span className="tag">{h.kind === 'vocab' || h.kind === 'dict' ? (h.level ?? 'Từ') : KIND[h.kind]}</span>
+            <span className="grow">
+              <span className="ja" lang="ja">{h.title}</span>
+              <span className="small muted hit-sub">
+                {h.en && <span className="kpop-tag">EN</span>} {h.sub}
+              </span>
+            </span>
+            {h.reading && <SpeakButton text={h.reading} />}
           </li>
         ))}
       </ul>
-      {q && !hits.length && <Empty>Không tìm thấy “{q}”.</Empty>}
+      {q && q === dq && (lite || liteError) && !hits.length && <Empty>Không tìm thấy “{q}”.</Empty>}
     </Page>
   );
 }

@@ -8,7 +8,8 @@ export interface MetaRow { key: string; value: unknown }
 export interface SkillStat { correct: number; wrong: number }
 export interface SessionRow {
   date: string;
-  mode: 'normal' | 'tired';
+  /** 'regular' = vừa nghỉ dài nhưng chọn học phiên thường thay vì phiên quay lại. */
+  mode: 'normal' | 'tired' | 'regular';
   blocks: Record<string, { status: 'done' | 'skipped'; seconds: number }>;
   stats: Partial<Record<Skill, SkillStat>>;
   reviewed: number;

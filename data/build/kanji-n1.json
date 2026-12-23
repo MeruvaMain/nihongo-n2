@@ -9016,7 +9016,13 @@
    "v-n1-5802",
    "v-n1-6584"
   ],
-  "basicWords": [],
+  "basicWords": [
+   {
+    "word": "脚",
+    "reading": "あし",
+    "meaningVi": "chân (bàn, ghế; cả cẳng chân)"
+   }
+  ],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -17200,6 +17206,11 @@
     "word": "伯父",
     "reading": "おじ",
     "meaningVi": "bác, chú (anh của bố/mẹ)"
+   },
+   {
+    "word": "伯母さん",
+    "reading": "おばさん",
+    "meaningVi": "bác gái (chị của bố mẹ)"
    }
   ],
   "week": 41,
@@ -20310,7 +20321,13 @@
    "v-n2-5178",
    "v-n2-6542"
   ],
-  "basicWords": [],
+  "basicWords": [
+   {
+    "word": "叔母さん",
+    "reading": "おばさん",
+    "meaningVi": "cô, dì (em của bố mẹ)"
+   }
+  ],
   "week": 44,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",

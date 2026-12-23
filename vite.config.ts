@@ -13,9 +13,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        name: 'Nihongo N2 – 60 phút mỗi ngày',
+        name: 'Nihongo N3 → N1',
         short_name: 'N2',
-        description: 'Lộ trình N2 29 tuần, 60 phút mỗi ngày',
+        description: 'Học tiếng Nhật từ N3 tới N1, mỗi ngày 15 phút',
         lang: 'vi',
         start_url: './',
         scope: './',
