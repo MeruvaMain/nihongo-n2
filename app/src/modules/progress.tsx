@@ -14,11 +14,17 @@ export function ProgressPage() {
   const { calWeek: week } = useApp();
   const [w, setW] = useState(week);
   return (
-    <Page title="Tiến độ">
-      <WeekTracker week={w} setWeek={setW} />
-      <Stats />
-      <Milestones />
-      <TiktokLog />
+    <Page title="Tiến độ" wide>
+      <div className="cols">
+        <div>
+          <WeekTracker week={w} setWeek={setW} />
+          <Stats />
+        </div>
+        <div>
+          <Milestones />
+          <TiktokLog />
+        </div>
+      </div>
     </Page>
   );
 }

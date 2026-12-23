@@ -105,12 +105,12 @@ export function MockPage({ id }: { id?: string }) {
   const attempts = useLiveQuery(() => db.attempts.where('kind').equals('mock').toArray(), []);
   if (id && sets.has(id)) return <MockRun set={id} questions={sets.get(id)!} />;
   return (
-    <Page title="Thi thử" back="/library">
+    <Page title="Thi thử" back="/library" wide>
       <p className="small muted">
         "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (N3 khoảng 100 câu, N2 khoảng 107 câu, N1 khoảng 100 câu), ghép từ kho câu hỏi. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
       </p>
       {!sets.size && <Empty>Chưa có đề thi thử.</Empty>}
-      <ul className="list">
+      <ul className="list cols">
         {[...sets.entries()].map(([set, qs]) => {
           const doing = loadSaved(set, qs.length);
           const last = attempts?.filter((a) => a.refId === set).sort((a, b) => b.ts - a.ts)[0];
@@ -204,7 +204,7 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
   const cur = items[i];
   const sec = SECTIONS.find((s) => s.key === sectionOf(cur.q))!;
   return (
-    <Page title={setTitle(set)} back="/mock">
+    <Page title={setTitle(set)} back="/mock" wide>
       <div className="mock-head">
         <span className="mock-section" lang="ja">
           {sec.title}

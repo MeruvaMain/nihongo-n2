@@ -47,7 +47,7 @@ export function DrillPage() {
 
   if (run)
     return (
-      <Page title={`Luyện ${formatLabel(run.format)} – N${level}`} back="/drill" right={<button className="btn small" onClick={() => setRun(null)}>Đổi dạng</button>}>
+      <Page title={`Luyện ${formatLabel(run.format)} – N${level}`} back="/drill" wide right={<button className="btn small" onClick={() => setRun(null)}>Đổi dạng</button>}>
         <QuizRunner
           key={run.key}
           questions={questions}
@@ -66,7 +66,7 @@ export function DrillPage() {
     );
 
   return (
-    <Page title="Luyện đề theo dạng" back="/library">
+    <Page title="Luyện đề theo dạng" back="/library" wide>
       <p className="small muted">
         Luyện riêng từng dạng câu của đề JLPT, mỗi lượt {N} câu (câu từng làm sai được đưa lên trước). Không lấy câu trong đề thi thử, nên đề thi thử vẫn giữ được giá trị đánh giá.
       </p>
@@ -77,6 +77,7 @@ export function DrillPage() {
           </button>
         ))}
       </div>
+      <div className="cards2">
       {SECTIONS.map((s) => {
         const fs = s.formats.filter((f) => count(level, f) > 0);
         return (
@@ -94,6 +95,7 @@ export function DrillPage() {
           </section>
         );
       })}
+      </div>
     </Page>
   );
 }

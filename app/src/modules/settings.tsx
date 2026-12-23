@@ -55,7 +55,9 @@ export function SettingsPage() {
   const drafts = [...store.vocab.values(), ...store.kanji.values(), ...store.grammar.values(), ...store.reading.values(), ...store.questions.values()].filter((x) => !x.reviewed).length;
 
   return (
-    <Page title="Cài đặt">
+    <Page title="Cài đặt" wide>
+      <div className="cols">
+      <div>
       <section className="card">
         <b>Nhịp học</b>
         <div className="paces">
@@ -82,6 +84,8 @@ export function SettingsPage() {
         {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
         {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
       </section>
+      </div>
+      <div>
       <section className="card">
         <b>Hiển thị</b>
         {check('furigana', 'Hiện furigana')}
@@ -177,6 +181,8 @@ export function SettingsPage() {
           Xóa tiến độ
         </button>
       </section>
+      </div>
+      </div>
       <p className="small muted center">
         Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không thu thập dữ liệu, không dùng công cụ phân tích.
       </p>

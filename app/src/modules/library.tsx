@@ -16,26 +16,37 @@ import { StrokeWriter } from '../visuals';
 export function LibraryPage() {
   const { store } = useApp();
   const mistakes = useLiveQuery(() => db.mistakes.count(), []);
-  const items: [string, string, string, string][] = [
+  const groups: { title: string; items: [string, string, string, string][] }[] = [
+    { title: 'Học', items: [
     ['語', 'Từ vựng', `${store.vocab.size} từ`, '/vocab'],
     ['字', 'Kanji', `${store.kanji.size} chữ`, '/kanji'],
     ['文', 'Ngữ pháp', `${store.grammar.size} mẫu`, '/grammar'],
-    ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading'],
+    ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading']
+    ] },
+    { title: 'Ôn lại', items: [
     ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
     ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
-    ['聴', 'Nghe rảnh tay', 'từ đã học, tự chạy', '/listen'],
+    ['聴', 'Nghe rảnh tay', 'từ đã học, tự chạy', '/listen']
+    ] },
+    { title: 'Luyện thi', items: [
     ['練', 'Luyện đề', 'từng dạng câu JLPT', '/drill'],
     ['試', 'Thi thử', 'đề JLPT đầy đủ và rút gọn', '/mock']
+    ] }
   ];
   return (
-    <Page title="Học">
+    <Page title="Học" wide>
       <div className="tiles">
-        {items.map(([icon, title, sub, to]) => (
-          <button key={title} className={`tile ${to ? '' : 'disabled'}`} disabled={!to} onClick={() => go(to)}>
-            <span className="tile-icon ja">{icon}</span>
-            <b>{title}</b>
-            <span className="small muted">{sub}</span>
-          </button>
+        {groups.map((g) => (
+          <section key={g.title} className="tile-group">
+            <h3>{g.title}</h3>
+            {g.items.map(([icon, title, sub, to]) => (
+              <button key={title} className="tile" onClick={() => go(to)}>
+                <span className="tile-icon ja">{icon}</span>
+                <b>{title}</b>
+                <span className="small muted">{sub}</span>
+              </button>
+            ))}
+          </section>
         ))}
       </div>
     </Page>
@@ -71,7 +82,7 @@ function useLevel(key: string, levels: string[]) {
   return { level, tabs };
 }
 
-export function VocabList() {
+export function VocabList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const cards = useCardMap();
   const { level, tabs } = useLevel('vocab-level', ['N4', 'N3', 'N2', 'N1']);
@@ -82,9 +93,9 @@ export function VocabList() {
       {Object.entries(byWeek).map(([w, list], i) => (
         <section key={w} className="lazy">
           <h3>Bài {i + 1}</h3>
-          <ul className="list">
+          <ul className="list cols">
             {list!.map((v) => (
-              <li key={v.id} onClick={() => go(`/vocab/${v.id}`)} className={usable(v) ? '' : 'dim'}>
+              <li key={v.id} onClick={() => go(`/vocab/${v.id}`)} className={`${usable(v) ? '' : 'dim'} ${sel === `/vocab/${v.id}` ? 'sel' : ''}`}>
                 <span className="ja">{v.word}</span>
                 <span className="ja muted small">{v.reading}</span>
                 <span className="grow small">{v.meaningVi[0]}</span>
@@ -158,7 +169,7 @@ export function VocabDetail({ id }: { id: string }) {
   );
 }
 
-export function KanjiList() {
+export function KanjiList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const cards = useCardMap();
   const { level, tabs } = useLevel('kanji-level', ['N3', 'N2', 'N1']);
@@ -167,7 +178,7 @@ export function KanjiList() {
       {tabs}
       <div className="kanji-grid">
         {[...store.kanji.values()].filter((k) => k.jlpt === level).map((k) => (
-          <button key={k.id} className={`kanji-cell ${cards?.get(k.id) ?? ''} ${usable(k) ? '' : 'dim'}`} onClick={() => go(`/kanji/${k.id}`)}>
+          <button key={k.id} className={`kanji-cell ${cards?.get(k.id) ?? ''} ${usable(k) ? '' : 'dim'} ${sel === `/kanji/${k.id}` ? 'sel' : ''}`} onClick={() => go(`/kanji/${k.id}`)}>
             <span className="ja">{k.char}</span>
             <small>{k.hanViet}</small>
           </button>
@@ -250,11 +261,11 @@ const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', dict: 'T�
 /** Ô tra cứu giữ nguyên khi mở một từ rồi quay lại. */
 export const QUERY_KEY = 'search-q';
 
-function HitRow({ h, surface, onOpen }: { h: WordHit; surface?: string; onOpen: () => void }) {
+function HitRow({ h, surface, onOpen, sel }: { h: WordHit; surface?: string; onOpen: () => void; sel: string }) {
   const dict = h.kind === 'dict';
   const word = dict && !h.id.startsWith('kanji|') ? h.id.split('|')[0] : '';
   return (
-    <li className={dict ? 'plain' : ''} onClick={() => (onOpen(), dict || go(`/${h.kind}/${h.id}`))}>
+    <li className={dict ? 'plain' : sel === `/${h.kind}/${h.id}` ? 'sel' : ''} onClick={() => (onOpen(), dict || go(`/${h.kind}/${h.id}`))}>
       <span className="tag">{h.kind === 'vocab' || dict ? (h.level ?? 'Từ') : KIND[h.kind]}</span>
       <span className="grow">
         <span className="ja" lang="ja">{h.title}</span>
@@ -269,7 +280,7 @@ function HitRow({ h, surface, onOpen }: { h: WordHit; surface?: string; onOpen: 
   );
 }
 
-export function SearchPage() {
+export function SearchPage({ sel }: { sel: string }) {
   const { store } = useApp();
   const [q, setQuery] = useState(() => sessionStorage.getItem(QUERY_KEY) ?? '');
   const [lite, setLite] = useState<Lite | null>(null);
@@ -347,7 +358,7 @@ export function SearchPage() {
           </div>
           <ul className="list">
             {saved.map((s) => (
-              <li key={s.word + s.reading} className={s.id ? '' : 'plain'} onClick={() => s.id && go(`/vocab/${s.id}`)}>
+              <li key={s.word + s.reading} className={!s.id ? 'plain' : sel === `/vocab/${s.id}` ? 'sel' : ''} onClick={() => s.id && go(`/vocab/${s.id}`)}>
                 <span className="grow">
                   <span className="ja" lang="ja">{s.word === s.reading ? s.word : `${s.word}（${s.reading}）`}</span>
                   <span className="small muted hit-sub">{s.meaning}</span>
@@ -362,8 +373,8 @@ export function SearchPage() {
       {words.length > 1 && <h3>Các từ trong câu</h3>}
       <ul className="list">
         {words.length > 1
-          ? words.map((t) => <HitRow key={t.hit.id} h={t.hit} surface={t.surface} onOpen={() => {}} />)
-          : hits.map((h) => <HitRow key={h.kind + h.id} h={h} onOpen={keep} />)}
+          ? words.map((t) => <HitRow key={t.hit.id} h={t.hit} surface={t.surface} onOpen={() => {}} sel={sel} />)
+          : hits.map((h) => <HitRow key={h.kind + h.id} h={h} onOpen={keep} sel={sel} />)}
       </ul>
       {q && q === dq && (lite || liteError) && !hits.length && words.length < 2 && <Empty>Không tìm thấy “{q}”.</Empty>}
     </Page>

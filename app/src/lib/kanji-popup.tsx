@@ -202,13 +202,15 @@ export function KanjiPopup() {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
     document.addEventListener('click', onClick, true);
     document.addEventListener('keydown', onKey);
-    window.addEventListener('scroll', close, { passive: true });
+    // bắt cả cuộn trong từng khung (danh sách | chi tiết), trừ cuộn bên trong chính popup
+    const onScroll = (e: Event) => !(e.target instanceof Element && e.target.closest('.kpop')) && close();
+    window.addEventListener('scroll', onScroll, { passive: true, capture: true });
     window.addEventListener('resize', close);
     window.addEventListener('hashchange', close);
     return () => {
       document.removeEventListener('click', onClick, true);
       document.removeEventListener('keydown', onKey);
-      window.removeEventListener('scroll', close);
+      window.removeEventListener('scroll', onScroll, true);
       window.removeEventListener('resize', close);
       window.removeEventListener('hashchange', close);
     };

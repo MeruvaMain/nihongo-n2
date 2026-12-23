@@ -49,7 +49,7 @@ export function GrammarBlock({ onFinished }: { onFinished: () => void }) {
   );
 }
 
-export function GrammarList() {
+export function GrammarList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const list = [...store.grammar.values()].sort((a, b) => a.week - b.week || a.id.localeCompare(b.id));
   return (
@@ -57,7 +57,7 @@ export function GrammarList() {
       {!list.length && <Empty>Chưa có dữ liệu.</Empty>}
       <ul className="list">
         {list.map((g) => (
-          <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={usable(g) ? '' : 'dim'}>
+          <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={`${usable(g) ? '' : 'dim'} ${sel === `/grammar/${g.id}` ? 'sel' : ''}`}>
             <span className="ja">{g.pattern}</span>
             <span className="muted grow">{g.meaningVi}</span>
             <span className="tag">{g.id.match(/n\d/)?.[0].toUpperCase()}</span>

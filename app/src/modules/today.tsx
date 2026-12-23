@@ -83,7 +83,7 @@ export function TodayPage() {
   const minutesLeft = Math.max(1, Math.round(plan.totalMinutes - doneMinutes - partial));
 
   return (
-    <div className="page">
+    <div className="page wide today">
       <header className="today-head">
         <div>
           <div className="muted small">
@@ -103,7 +103,7 @@ export function TodayPage() {
       {plan.examPassed && <div className="banner info">Kỳ thi N1 đã qua. Bạn vẫn có thể tiếp tục học và ôn thẻ.</div>}
       {reminder?.level === 'urgent' && <div className="banner warn">📅 {reminder.text}</div>}
 
-      <section className="card hero">
+      <section className="card hero area-main">
         <DayScene progress={progress} days={studied.size} done={allDone} />
         <Ring value={progress} size={156}>
           {allDone ? (
@@ -173,6 +173,24 @@ export function TodayPage() {
         )}
       </section>
 
+      <div className="area-side">
+      {plan.blocks.length > 1 && (
+        <section className="card plan-list">
+          <b>Bài hôm nay</b>
+          <ul className="blocks">
+            {plan.blocks.map((b, i) => (
+              <li key={i} className={isDone(i) ? 'done' : ''} onClick={() => go(`/block/${i}`)}>
+                <span className="block-icon ja">{BLOCK_INFO[b.type].icon}</span>
+                <span className="grow">
+                  <b>{BLOCK_INFO[b.type].title}</b>
+                  <span className="small muted">{BLOCK_INFO[b.type].desc}</span>
+                </span>
+                <span className={isDone(i) ? 'status' : 'mins small'}>{isDone(i) ? '✓' : `${b.minutes} phút`}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {summary && <SessionSummary s={session} onClose={() => setSummary(false)} />}
 
       {suggestRamp && (
@@ -213,6 +231,7 @@ export function TodayPage() {
         </div>
       )}
       {settings.tiktokStart && <TiktokQuick />}
+      </div>
     </div>
   );
 }
@@ -222,7 +241,7 @@ const DAY_SHORT = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 function WeekStrip({ today, weekday, studied }: { today: string; weekday: number; studied: Set<string> }) {
   const offset = (weekday + 6) % 7;
   return (
-    <div className="week-strip">
+    <div className="week-strip area-week">
       {DAY_SHORT.map((label, i) => {
         const d = addDays(today, i - offset);
         const on = studied.has(d);

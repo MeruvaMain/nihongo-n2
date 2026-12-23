@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { AppContext, type AppCtx } from './lib/app-context';
 import { checkForUpdate, loadContent, type ContentStore } from './lib/data-loader';
@@ -46,6 +46,78 @@ function useToday() {
   return t;
 }
 
+/** Đủ rộng (iPad ngang, laptop) thì hiện danh sách và chi tiết cạnh nhau. Khớp với mốc 1000px trong styles.css. */
+function useWide() {
+  const [wide, setWide] = useState(() => matchMedia('(min-width: 1000px)').matches);
+  useEffect(() => {
+    const m = matchMedia('(min-width: 1000px)');
+    const f = () => setWide(m.matches);
+    m.addEventListener('change', f);
+    return () => m.removeEventListener('change', f);
+  }, []);
+  return wide;
+}
+
+/** Các mục có danh sách bên trái, chi tiết bên phải. */
+const MASTERS: Record<string, { list: (p: { sel: string }) => ReactNode; hint: string }> = {
+  vocab: { list: VocabList, hint: 'Chọn một từ để xem nghĩa, ví dụ và Kanji.' },
+  kanji: { list: KanjiList, hint: 'Chọn một chữ để xem cách đọc, thứ tự nét và từ ghép.' },
+  grammar: { list: GrammarList, hint: 'Chọn một mẫu để xem cách nối, sắc thái và ví dụ.' },
+  search: { list: SearchPage, hint: 'Kết quả tra cứu mở ở đây, danh sách bên trái vẫn giữ nguyên.' }
+};
+
+/**
+ * Máy hẹp: mỗi lúc một khung. Máy rộng: hai khung.
+ * Đang ở danh sách nào thì khung trái giữ danh sách đó, kể cả khi khung phải mở sang mục khác (Kanji → từ ghép).
+ */
+function Split({ path, master, wide }: { path: string; master: string; wide: boolean }) {
+  const [, a, id] = path.split('/');
+  const left = useRef<HTMLDivElement>(null);
+  const right = useRef<HTMLDivElement>(null);
+  const { list: List, hint } = MASTERS[master];
+
+  useEffect(() => {
+    right.current?.scrollTo(0, 0);
+    left.current?.querySelector('.sel')?.scrollIntoView({ block: 'nearest' });
+  }, [path]);
+  useEffect(() => {
+    if (!wide) return;
+    // ↑ ↓: chuyển mục trong danh sách
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const t = e.target as HTMLElement;
+      if (t.closest?.('input, textarea, select') && !t.classList.contains('search')) return;
+      const items = [...(left.current?.querySelectorAll<HTMLElement>('.list li:not(.plain), .kanji-cell') ?? [])];
+      const next = items[items.findIndex((x) => x.classList.contains('sel')) + (e.key === 'ArrowDown' ? 1 : -1)];
+      if (!next) return;
+      e.preventDefault();
+      next.click();
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  }, [wide]);
+
+  return (
+    <div className={`split ${wide ? 'two' : ''}`}>
+      <div className="pane-list" ref={left}>
+        {(wide || !id) && <List key={master} sel={path} />}
+      </div>
+      <div className={`pane-detail ${a === master ? 'same' : ''}`} ref={right}>
+        {id ? (
+          <div key={path}>{a === 'vocab' ? <VocabDetail id={id} /> : a === 'kanji' ? <KanjiDetail id={id} /> : <GrammarDetail id={id} />}</div>
+        ) : (
+          wide && (
+            <div className="pane-empty">
+              <span className="ja">{master === 'search' ? '探' : master === 'kanji' ? '字' : master === 'grammar' ? '文' : '語'}</span>
+              <p>{hint}</p>
+            </div>
+          )
+        )}
+      </div>
+    </div>
+  );
+}
+
 function Route({ path }: { path: string }) {
   const [, a, b] = path.split('/');
   switch (a) {
@@ -61,12 +133,6 @@ function Route({ path }: { path: string }) {
       return <ReviewPage />;
     case 'library':
       return <LibraryPage />;
-    case 'vocab':
-      return b ? <VocabDetail id={b} /> : <VocabList />;
-    case 'kanji':
-      return b ? <KanjiDetail id={b} /> : <KanjiList />;
-    case 'grammar':
-      return b ? <GrammarDetail id={b} /> : <GrammarList />;
     case 'reading':
       return b ? <ReadingPage id={b} /> : <ReadingList />;
     case 'mistakes':
@@ -75,8 +141,6 @@ function Route({ path }: { path: string }) {
       return <DrillPage />;
     case 'mock':
       return <MockPage id={b} />;
-    case 'search':
-      return <SearchPage />;
     case 'progress':
       return <ProgressPage />;
     case 'settings':
@@ -98,6 +162,8 @@ export function App() {
   const settings = useSettings();
   const today = useToday();
   const path = useHash();
+  const wide = useWide();
+  const master = useRef('');
   const calWeek = Math.min(TOTAL_WEEKS, Math.max(1, weekOf(today)));
   const [store, setStore] = useState<ContentStore | null>(null);
   const [error, setError] = useState('');
@@ -131,6 +197,18 @@ export function App() {
     document.documentElement.dataset.motion = settings.motion ? 'on' : 'off';
   }, [settings]);
 
+  useEffect(() => {
+    // phím "/": sang ô tra cứu, trừ lúc đang gõ hoặc đang làm bài
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || (e.target as HTMLElement).closest?.('input, textarea, select') || location.hash.startsWith('#/block/') || location.hash.startsWith('#/mock/')) return;
+      e.preventDefault();
+      location.hash = '#/search';
+      setTimeout(() => document.querySelector<HTMLInputElement>('.search')?.select(), 60);
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  }, []);
+
   const ctx = useMemo<AppCtx | null>(
     () => (store && settings && week ? { store, settings, today, week, calWeek, usable: (x) => x.reviewed || settings.includeDraft, reload } : null),
     [store, settings, today, week, calWeek, reload]
@@ -145,16 +223,23 @@ export function App() {
     </div>;
   const top = '/' + (path.split('/')[1] ?? '');
   const inBlock = path.startsWith('/block/');
+  const [, section, item] = path.split('/');
+  // mở chi tiết thì giữ danh sách đang xem; vào thẳng một danh sách hoặc rời đi thì đổi theo
+  if (!(section in MASTERS)) master.current = '';
+  else if (!item || !master.current) master.current = section;
+  const tab = wide && master.current === 'search' ? '/search' : top;
   return (
     <AppContext.Provider value={ctx}>
-      <main className={inBlock ? 'focus' : ''}>
-        <Route path={path} />
-      </main>
+      <main className={inBlock ? 'focus' : ''}>{master.current ? <Split path={path} master={master.current} wide={wide} /> : <Route path={path} />}</main>
       <KanjiPopup />
       {!inBlock && (
         <nav className="tabbar">
+          <div className="brand" aria-hidden="true">
+            <b className="ja">日本語</b>
+            <small>N3 → N1</small>
+          </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? top === '/' : top === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(top));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>
@@ -162,6 +247,13 @@ export function App() {
               </a>
             );
           })}
+          <div className="keys">
+            <span><kbd>/</kbd> Tra cứu</span>
+            <span><kbd>↑</kbd> <kbd>↓</kbd> Chuyển mục</span>
+            <span><kbd>Space</kbd> Lật thẻ</span>
+            <span><kbd>1</kbd>–<kbd>4</kbd> Trả lời</span>
+            <span><kbd>Z</kbd> Hoàn tác thẻ</span>
+          </div>
         </nav>
       )}
     </AppContext.Provider>

@@ -31,12 +31,13 @@ export function DraftTag({ reviewed }: { reviewed: boolean }) {
   return reviewed ? null : <span className="tag draft" title="Chưa duyệt (reviewed: false)">nháp</span>;
 }
 
-export function Page({ title, back, children, right }: { title: string; back?: string; children: ReactNode; right?: ReactNode }) {
+/** `wide`: trang có nhiều khối độc lập, được trải thành nhiều cột trên iPad và laptop. */
+export function Page({ title, back, children, right, wide }: { title: string; back?: string; children: ReactNode; right?: ReactNode; wide?: boolean }) {
   return (
-    <div className="page">
+    <div className={`page ${wide ? 'wide' : ''}`}>
       <header className="page-head">
         {back !== undefined && (
-          <button className="btn icon ghost" onClick={() => (back ? (location.hash = back) : history.back())} aria-label="Quay lại">
+          <button className="btn icon ghost back" onClick={() => (back ? (location.hash = back) : history.back())} aria-label="Quay lại">
             ←
           </button>
         )}
@@ -97,8 +98,28 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
     });
   };
 
+  useEffect(() => {
+    // phím 1–4 chọn đáp án; Enter bấm "Tiếp" vì nút đó được chọn sẵn
+    const onKey = (e: KeyboardEvent) => {
+      if (answered || e.ctrlKey || e.metaKey || e.altKey || (e.target as HTMLElement).closest?.('input, textarea, select')) return;
+      const n = Number(e.key);
+      if (n >= 1 && n <= q.options.length) choose(n - 1);
+    };
+    addEventListener('keydown', onKey);
+    return () => removeEventListener('keydown', onKey);
+  });
+
+  // Máy rộng: bên trái là thứ phải nghe hoặc đọc, bên phải là câu hỏi và đáp án. Không có bài nghe/đọc thì câu hỏi nằm bên trái.
+  const media = !!(q.audio || q.passage);
+  const stem = (!q.audio || q.transcript || answered) && (
+    <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' ? 'big' : ''}`}>
+      <Ja text={q.stem} furigana={settings.furigana && q.format !== 'kanji-reading'} />
+    </div>
+  );
+
   return (
-    <div className="mcq">
+    <div className={`mcq ${media ? 'media' : ''}`}>
+      <div className="mcq-q">
       {q.prompt && <div className="muted small">{q.prompt}</div>}
       {q.audio && <ListenStage key={q.id} q={q} answered={answered} correct={correct} />}
       {noVoice && <div className="warn small">Máy chưa có giọng tiếng Nhật – cài thêm giọng "Japanese" trong cài đặt hệ điều hành.</div>}
@@ -110,11 +131,10 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
           </div>
         </details>
       )}
-      {(!q.audio || q.transcript || answered) && (
-        <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' ? 'big' : ''}`}>
-          <Ja text={q.stem} furigana={settings.furigana && q.format !== 'kanji-reading'} />
-        </div>
-      )}
+      {!media && stem}
+      </div>
+      <div className="mcq-a">
+      {media && stem}
       <div className="options" data-nopop={answered ? undefined : ''}>
         {q.options.map((o, i) => (
           <button
@@ -148,6 +168,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
           )}
         </div>
       )}
+      </div>
     </div>
   );
 }

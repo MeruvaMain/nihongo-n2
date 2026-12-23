@@ -20,7 +20,7 @@ export default defineConfig({
         start_url: './',
         scope: './',
         display: 'standalone',
-        orientation: 'portrait',
+        orientation: 'any',
         background_color: '#111318',
         theme_color: '#c2410c',
         // giữ biểu tượng app để mở nhanh

@@ -21,7 +21,7 @@ export function MistakesPage() {
   const list = rows.filter((r) => filter === 'all' || r.skill === filter);
   const qs = practice ?? mistakeQuestions(ctx, list);
   return (
-    <Page title="Sổ lỗi sai" back="/library">
+    <Page title="Sổ lỗi sai" back="/library" wide>
       <div className="tabs">
         {(['all', 'vocab', 'kanji', 'grammar', 'reading', 'listening'] as const).map((s) => (
           <button key={s} className={filter === s ? 'on' : ''} onClick={() => (setFilter(s), setPractice(null))}>

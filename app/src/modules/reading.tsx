@@ -103,7 +103,8 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
 
   const target = reading.targetMinutes * 60;
   return (
-    <div>
+    <div className="read">
+      <div className="read-text">
       <div className="row small muted">
         <span className="tag">{READING_TYPE[reading.type]}</span>
         <span>{reading.charCount} chữ</span>
@@ -147,6 +148,8 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
         </div>
       )}
 
+      </div>
+      <div className="read-q">
       <h3>Câu hỏi</h3>
       {questions.map((q, qi) => (
         <div key={q.id} className="card" data-nopop={submitted ? undefined : ''}>
@@ -203,6 +206,7 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
           </ul>
         </>
       )}
+      </div>
     </div>
   );
 }
@@ -228,9 +232,9 @@ export function ReadingList() {
   const mock = mockReadingIds(store);
   const list = [...store.reading.values()].filter((r) => !mock.has(r.id)).sort((a, b) => a.week - b.week);
   return (
-    <Page title="Đọc hiểu" back="/library">
+    <Page title="Đọc hiểu" back="/library" wide>
       {!list.length && <Empty>Chưa có bài đọc.</Empty>}
-      <ul className="list">
+      <ul className="list cols">
         {list.map((r) => (
           <li key={r.id} onClick={() => go(`/reading/${r.id}`)} className={usable(r) ? '' : 'dim'}>
             <span className="ja grow">{r.title}</span>
@@ -247,5 +251,5 @@ export function ReadingList() {
 export function ReadingPage({ id }: { id: string }) {
   const { store } = useApp();
   const r = store.reading.get(id);
-  return <Page title="Đọc hiểu" back="/reading">{r ? <ReadingView reading={r} /> : <Empty>Không tìm thấy bài.</Empty>}</Page>;
+  return <Page title="Đọc hiểu" back="/reading" wide>{r ? <ReadingView reading={r} /> : <Empty>Không tìm thấy bài.</Empty>}</Page>;
 }

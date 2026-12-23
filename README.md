@@ -39,6 +39,13 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
+## Bố cục theo loại máy
+
+- Điện thoại (dưới 720px): một cột, thanh nút ở dưới.
+- iPad dọc (720–999px): thanh nút dọc bên trái, các khối độc lập chia 2–3 cột.
+- iPad ngang, laptop (từ 1000px): hai khung – danh sách | chi tiết, bài nghe/đọc | câu hỏi, mặt trước | mặt sau thẻ. Từ 1280px menu có chữ, có chuột thì hiện phím tắt.
+- Chia khung danh sách | chi tiết nằm ở `Split` trong `app/src/App.tsx`; phần còn lại chỉ dùng CSS nên xoay máy không mất bài đang làm. Mốc 1000px phải khớp giữa `useWide()` và `styles.css`.
+
 ## Bài nghe
 
 - `app/src/listening.tsx`: sân khấu SVG tự vẽ, nhân vật cử động theo giọng đọc, lời thoại dạng tin nhắn sau khi trả lời.

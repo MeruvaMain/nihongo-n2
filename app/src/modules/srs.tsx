@@ -160,13 +160,16 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (e.key === 'z' && last && !(e.target as HTMLElement).closest?.('input, textarea')) return void back();
       if (!cur || (e.target as HTMLElement).closest?.('input, textarea')) return;
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
         if (open) void answer(Rating.Good);
         else setFlipped(true);
-      } else if (open && !cur.isNew && ['1', '2', '3', '4'].includes(e.key)) void answer(simple ? (e.key === '1' ? Rating.Again : Rating.Good) : (Number(e.key) as Grade));
+      } else if (cur.isNew && e.key === '1') void known();
+      else if (cur.isNew && e.key === '2') void answer(Rating.Good);
+      else if (open && !cur.isNew && ['1', '2', '3', '4'].includes(e.key)) void answer(simple ? (e.key === '1' ? Rating.Again : Rating.Good) : (Number(e.key) as Grade));
     };
     addEventListener('keydown', onKey);
     return () => removeEventListener('keydown', onKey);
@@ -218,17 +221,17 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
         {cur.isNew ? (
           <div className="grades two">
             <button className="btn grade" onClick={() => void known()}>
-              <span>Đã biết</span>
+              <span>Đã biết <kbd>1</kbd></span>
               <small>bỏ qua từ này</small>
             </button>
             <button className="btn grade primary" onClick={() => void answer(Rating.Good)}>
-              <span>Học từ này</span>
+              <span>Học từ này <kbd>Space</kbd></span>
               <small>lát nữa hỏi lại</small>
             </button>
           </div>
         ) : !open ? (
           <button className="btn primary block" onClick={() => setFlipped(true)}>
-            Xem đáp án
+            Xem đáp án <kbd>Space</kbd>
           </button>
         ) : (
           <div className={`grades ${simple ? 'two' : ''}`}>
@@ -244,9 +247,9 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
                     [Rating.Good, 'Được', 'good'],
                     [Rating.Easy, 'Dễ', 'easy']
                   ]) as [Grade, string, string][]
-            ).map(([g, label, cls]) => (
+            ).map(([g, label, cls], n) => (
               <button key={g} className={`btn grade ${cls}`} onClick={() => void answer(g)}>
-                <span>{label}</span>
+                <span>{label} <kbd>{n + 1}</kbd></span>
                 <small>{simple ? `gặp lại sau ${iv[g]}` : iv[g]}</small>
               </button>
             ))}
