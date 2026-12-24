@@ -186,16 +186,16 @@ function Bust({ male, look, place, gaze = 0, flip = false }: { male: boolean; lo
     <g>
       {!male && look !== 1 && <path d={look === 0 ? 'M24 70C16 28 30 10 50 10S84 28 76 70Z' : 'M26 56C18 24 32 9 50 9S82 24 74 56Z'} fill={hair} />}
       {!male && look === 1 && <circle cx={50} cy={9} r={9} fill={hair} />}
-      <path d="M8 136C8 98 26 86 50 86S92 98 92 136Z" fill={cloth} />
+      <path d="M8 136C8 92 24 75 50 75S92 92 92 136Z" fill={cloth} />
       {formal ? (
         <>
-          <path d="M38 87L50 112L62 87Z" fill="#fff" />
-          {male && <path d="M47 91H53L55 108L50 114L45 108Z" fill="#c2410c" />}
+          <path d="M39 76L50 101L61 76Z" fill="#fff" />
+          {male && <path d="M47 80H53L55 97L50 103L45 97Z" fill="#c2410c" />}
         </>
       ) : (
-        <path d="M38 87Q50 99 62 87" fill="none" stroke="#fff" strokeOpacity={0.65} strokeWidth={3} />
+        <path d="M40 76Q50 88 60 76" fill="none" stroke="#fff" strokeOpacity={0.65} strokeWidth={3} />
       )}
-      <rect x={42} y={66} width={16} height={24} rx={8} fill="#eebf9c" />
+      <path d="M41 62H59V75Q50 86 41 75Z" fill="#eebf9c" />
       <g className="head">
         <circle cx={29} cy={48} r={5} fill="#f2c6a4" />
         <circle cx={71} cy={48} r={5} fill="#f2c6a4" />
