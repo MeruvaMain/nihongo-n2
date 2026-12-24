@@ -2,10 +2,11 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { Page } from '../components';
 import { LandmarkView } from '../landmarks';
-import { checkVerified, deleteAccount, errorText, resendMail, sendReset, signIn, signOutHere, signUp, sync, useAccount } from '../lib/account';
+import { checkVerified, confirmMail, deleteAccount, errorText, resendMail, resetPassword, sendReset, signIn, signOutHere, signUp, sync, useAccount } from '../lib/account';
 import { go, useApp } from '../lib/app-context';
 import { downloadBackup } from '../lib/backup';
 import { landmarkOf } from '../lib/landmarks';
+import { doneMailLink, mailLink } from '../lib/mail-link';
 
 /** Người mới chọn học trước, đăng nhập sau: không hỏi lại. */
 export const SKIP = 'account-skip';
@@ -18,6 +19,7 @@ export function AccountPage({ view }: { view?: string }) {
         <section className="card">Phần tài khoản chưa được bật. Tiến độ của bạn vẫn lưu trên máy này.</section>
       </Page>
     );
+  if (view === 'mail' && mailLink()) return <FromMail />;
   if (a.status === 'loading') return <Shell title="Tài khoản"><p className="muted center">Đang mở tài khoản…</p></Shell>;
   if (a.status === 'unverified') return <Verify email={a.email!} />;
   if (a.status === 'ask-merge' || a.status === 'ask-foreign') return <Choose foreign={a.status === 'ask-foreign'} email={a.email!} />;
@@ -213,9 +215,7 @@ function Forgot() {
             e.preventDefault();
             void run(async () => {
               // email không có tài khoản cũng trả lời y hệt, để không ai dò được ai đã đăng ký
-              await sendReset(email.trim()).catch((err: { code?: string }) => {
-                if (!err.code?.includes('user-not-found')) throw err;
-              });
+              await sendReset(email.trim());
               setSent(true);
             });
           }}
@@ -234,6 +234,58 @@ function Forgot() {
   );
 }
 
+/** Mở từ link trong mail: xác nhận email, hoặc đặt mật khẩu mới. */
+function FromMail() {
+  const [link] = useState(mailLink);
+  const { busy, error, run } = useAction();
+  const [password, setPassword] = useState('');
+  const [elsewhere, setElsewhere] = useState(link?.kind === 'opened');
+  const started = useRef(false);
+  const leave = () => {
+    doneMailLink();
+    go('/account');
+  };
+  useEffect(() => {
+    if (link?.kind !== 'email' || started.current) return;
+    started.current = true; // mã chỉ dùng được một lần
+    void run(async () => ((await confirmMail(link.token)) ? leave() : setElsewhere(true)));
+  }, []);
+  if (link?.kind === 'recovery')
+    return (
+      <Shell title="Đặt mật khẩu mới">
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            void run(async () => {
+              await resetPassword(link.token, password);
+              leave();
+            });
+          }}
+        >
+          <Password label="Mật khẩu mới" value={password} onChange={setPassword} fresh hint="Ít nhất 8 ký tự, không dùng chung với nơi khác." />
+          <ErrorLine text={error} />
+          <button className="btn primary block" disabled={busy}>
+            {busy ? 'Đang lưu…' : 'Lưu mật khẩu'}
+          </button>
+        </form>
+        <button className="btn ghost block" onClick={() => (doneMailLink(), go('/account/forgot'))}>
+          Xin mail mới
+        </button>
+      </Shell>
+    );
+  const bad = link?.kind === 'expired' ? 'Link này đã hết hạn hoặc đã dùng rồi. Nếu bạn đã xác nhận trước đó thì cứ đăng nhập bình thường.' : error;
+  return (
+    <Shell title="Xác nhận email">
+      {bad ? <ErrorLine text={bad} /> : elsewhere ? <p className="center">Email đã xác nhận xong. Bạn quay lại app đang mở, hoặc đăng nhập ở đây.</p> : <p className="center muted">Đang xác nhận…</p>}
+      {(bad || elsewhere) && (
+        <button className="btn primary block" onClick={leave}>
+          Đăng nhập
+        </button>
+      )}
+    </Shell>
+  );
+}
+
 function Verify({ email }: { email: string }) {
   const { busy, error, setError, run } = useAction();
   const [wait, setWait] = useState(60);
@@ -245,10 +297,14 @@ function Verify({ email }: { email: string }) {
   useEffect(() => {
     // bấm link trong mail xong quay lại app là vào luôn, không phải bấm gì thêm
     let n = 0;
+    let last = Date.now();
     const look = () => {
-      if (document.visibilityState === 'visible' && navigator.onLine) void checkVerified().catch(() => {});
+      // thưa thôi: máy chủ giới hạn số lần thử đăng nhập
+      if (document.visibilityState !== 'visible' || !navigator.onLine || Date.now() - last < 8000) return;
+      last = Date.now();
+      void checkVerified().catch(() => {});
     };
-    const i = setInterval(() => (++n <= 60 ? look() : clearInterval(i)), 5000);
+    const i = setInterval(() => (++n <= 20 ? look() : clearInterval(i)), 15000);
     addEventListener('focus', look);
     document.addEventListener('visibilitychange', look);
     return () => {
@@ -264,7 +320,7 @@ function Verify({ email }: { email: string }) {
         <br />
         <b className="mail">{email}</b>
       </p>
-      <p className="center muted small">Mở mail và bấm vào link để xác nhận. Không thấy thì xem mục Thư rác.</p>
+      <p className="center muted small">Mở mail và bấm vào link để xác nhận. Không thấy thì xem mục Thư rác. Nếu từng đăng ký email này rồi, bạn đăng nhập hoặc lấy lại mật khẩu nhé.</p>
       <ErrorLine text={error} />
       {note && !error && <p className="banner" role="status">{note}</p>}
       <button
@@ -444,12 +500,12 @@ export function PrivacyPage() {
         <ul>
           <li>Tên gọi và email bạn điền.</li>
           <li>Tiến độ học: thẻ đã ôn, bài đã làm, từ đã lưu, cài đặt.</li>
-          <li>Mật khẩu do Google Firebase giữ ở dạng đã mã hóa một chiều. App và người làm app không đọc được.</li>
-          <li>Google tự ghi địa chỉ mạng lúc đăng nhập trong một thời gian ngắn để chống dò mật khẩu.</li>
+          <li>Mật khẩu do Supabase giữ ở dạng đã mã hóa một chiều. App và người làm app không đọc được.</li>
+          <li>Supabase tự ghi địa chỉ mạng và loại trình duyệt lúc đăng nhập để chống dò mật khẩu.</li>
         </ul>
         <h3>Lưu ở đâu, ai xem được</h3>
         <ul>
-          <li>Lưu trên Google Firebase. Đường truyền và nơi lưu đều được mã hóa.</li>
+          <li>Lưu trên Supabase, máy chủ đặt ở Singapore. Mail xác nhận đi qua một dịch vụ gửi mail, dịch vụ này thấy email của bạn. Đường truyền và nơi lưu đều được mã hóa.</li>
           <li>Người dùng khác không xem được dữ liệu của bạn. Database chỉ mở đúng ngăn của tài khoản đã xác nhận mail.</li>
           <li>Người quản lý app xem được tên, email và tiến độ trong trang quản trị, chỉ dùng để vận hành app.</li>
           <li>Không bán, không quảng cáo, không gắn công cụ theo dõi.</li>
@@ -457,7 +513,7 @@ export function PrivacyPage() {
         <h3>Quyền của bạn</h3>
         <ul>
           <li>Tải toàn bộ dữ liệu của mình về máy.</li>
-          <li>Xóa tài khoản bất cứ lúc nào trong trang Tài khoản. Dữ liệu bị xóa khỏi database ngay, bản sao lưu nội bộ của Google cần thêm thời gian.</li>
+          <li>Xóa tài khoản bất cứ lúc nào trong trang Tài khoản. Dữ liệu bị xóa khỏi database ngay.</li>
         </ul>
       </section>
     </Page>

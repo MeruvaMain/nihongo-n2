@@ -24,7 +24,8 @@ export interface Account {
 /** Tiến độ đang nằm trên máy là của ai, đã khớp với bản nào trong database. */
 interface Link { uid: string; rev: number; digest: string; at: number }
 
-const FLAG = 'account-on'; // máy này có người đăng nhập → mở app thì nạp Firebase
+const FLAG = 'account-on'; // máy này có người đăng nhập → mở app thì nạp Supabase
+const PENDING = 'account-pending'; // máy này vừa tạo tài khoản, đang chờ bấm link trong mail
 let state: Account = { status: !cloudReady ? 'off' : localStorage.getItem(FLAG) ? 'loading' : 'out' };
 const subs = new Set<() => void>();
 const set = (s: Account) => {
@@ -63,9 +64,10 @@ async function enter(w: Who | null) {
     localStorage.removeItem(FLAG);
     return set({ status: 'out' });
   }
-  localStorage.setItem(FLAG, '1');
   const base = { uid: w.uid, email: w.email, name: w.name };
   if (!w.verified) return set({ status: 'unverified', ...base });
+  localStorage.setItem(FLAG, '1');
+  localStorage.removeItem(PENDING);
   if (state.uid === w.uid && state.status !== 'unverified' && state.status !== 'loading') return; // tab báo lại cùng một người
   const link = await getLink();
   if (link && link.uid !== w.uid) return set({ status: 'ask-foreign', ...base });
@@ -74,7 +76,11 @@ async function enter(w: Who | null) {
 }
 
 // ----- Đăng nhập, tạo tài khoản -----
-export const signUp = async (name: string, email: string, password: string) => enter(await (await load()).register(name, email, password));
+export async function signUp(name: string, email: string, password: string) {
+  const w = await (await load()).register(name, email, password);
+  localStorage.setItem(PENDING, '1');
+  await enter(w);
+}
 export const signIn = async (email: string, password: string) => enter(await (await load()).login(email, password));
 export const resendMail = async () => (await load()).resend();
 export const sendReset = async (email: string) => (await load()).forgot(email);
@@ -85,20 +91,54 @@ export async function checkVerified(): Promise<boolean> {
   return w.verified;
 }
 
-/** Lỗi của Firebase → câu dễ hiểu, không để lộ email nào đã có tài khoản. */
+/** Bấm link xác nhận trong mail. true: vào luôn. false: link mở ở máy khác với máy đăng ký, chỉ xác nhận chứ không đăng nhập ở đây. */
+export async function confirmMail(token: string): Promise<boolean> {
+  const c = await load();
+  leaving = true;
+  try {
+    const w = await c.openMail('email', token);
+    if (localStorage.getItem(PENDING)) {
+      await enter(w);
+      return true;
+    }
+    await c.logout();
+    return false;
+  } finally {
+    leaving = false;
+  }
+}
+let opened: Who | undefined;
+/** Đặt mật khẩu mới từ link trong mail, xong thì vào luôn. Mã trong link chỉ đổi được một lần nên nhớ lại cho lần bấm sau. */
+export async function resetPassword(token: string, password: string) {
+  const c = await load();
+  leaving = true;
+  try {
+    opened ??= await c.openMail('recovery', token);
+    await c.newPassword(password);
+    await enter(opened);
+    opened = undefined;
+  } finally {
+    leaving = false;
+  }
+}
+
+/** Lỗi của Supabase → câu dễ hiểu, không để lộ email nào đã có tài khoản. */
 export function errorText(e: unknown): string {
-  const code = String((e as { code?: string }).code ?? (e as Error).message ?? '');
+  const { code: c = '', message = '', status = '' } = e as { code?: string; message?: string; status?: number };
+  const code = `${c} ${message} ${status}`;
   const has = (...k: string[]) => k.some((x) => code.includes(x));
-  if (has('invalid-credential', 'wrong-password', 'user-not-found', 'user-disabled')) return 'Email hoặc mật khẩu không đúng.';
-  if (has('email-already-in-use')) return 'Không tạo được tài khoản với email này. Nếu bạn từng đăng ký, hãy đăng nhập hoặc lấy lại mật khẩu.';
-  if (has('invalid-email', 'missing-email')) return 'Email chưa đúng, bạn xem lại giúp nhé.';
-  if (has('weak-password', 'password-does-not-meet')) return 'Mật khẩu yếu quá. Bạn đặt ít nhất 8 ký tự nhé.';
-  if (has('too-many-requests', 'resource-exhausted', 'quota')) return 'Thử nhiều lần quá. Bạn chờ vài phút rồi thử lại nhé.';
-  // Firestore báo mất mạng bằng mã 'unknown'
-  if (!navigator.onLine || has('network', 'unavailable', 'unknown', 'Failed to fetch', 'dynamically imported')) return 'Không kết nối được mạng. Tiến độ trên máy vẫn còn nguyên, bạn thử lại khi có mạng nhé.';
-  if (has('signed-out', 'user-token-expired', 'requires-recent-login', 'unauthenticated')) return 'Phiên đăng nhập đã hết. Bạn đăng nhập lại nhé.';
+  if (has('invalid_credentials', 'user_not_found', 'user_banned')) return 'Email hoặc mật khẩu không đúng.';
+  if (has('user_already_exists', 'email_exists')) return 'Không tạo được tài khoản với email này. Nếu bạn từng đăng ký, hãy đăng nhập hoặc lấy lại mật khẩu.';
+  if (has('email_address_not_authorized')) return 'Chưa gửi được mail tới địa chỉ này. Bạn báo người quản lý app giúp nhé.';
+  if (has('otp_expired', 'otp_disabled', 'flow_state')) return 'Link này đã hết hạn hoặc đã dùng rồi. Bạn xin mail mới nhé.';
+  if (has('same_password')) return 'Mật khẩu mới phải khác mật khẩu cũ.';
+  if (has('email_address_invalid', 'validation_failed')) return 'Email chưa đúng, bạn xem lại giúp nhé.';
+  if (has('weak_password')) return 'Mật khẩu yếu quá. Bạn đặt ít nhất 8 ký tự nhé.';
+  if (has('rate_limit', '429')) return 'Thử nhiều lần quá. Bạn chờ vài phút rồi thử lại nhé.';
+  if (!navigator.onLine || has('Failed to fetch', 'NetworkError', 'Load failed', 'dynamically imported')) return 'Không kết nối được mạng. Tiến độ trên máy vẫn còn nguyên, bạn thử lại khi có mạng nhé.';
+  if (has('signed-out', 'session_not_found', 'session_expired', 'refresh_token', 'reauth', 'PGRST301', 'PGRST303')) return 'Phiên đăng nhập đã hết. Bạn đăng nhập lại nhé.';
   if (has('sync-too-big')) return 'Tiến độ lớn quá mức lưu được. Bạn xuất file sao lưu trong Cài đặt nhé.';
-  if (has('permission-denied')) return 'Database từ chối lưu. Bạn đăng xuất rồi đăng nhập lại nhé.';
+  if (has('42501')) return 'Database từ chối lưu. Bạn đăng xuất rồi đăng nhập lại nhé.';
   return 'Có lỗi, chưa xong. Bạn thử lại sau ít phút nhé.';
 }
 
@@ -136,7 +176,7 @@ async function syncOnce(c: Cloud, uid: string, first?: 'merge' | 'theirs') {
   let base = remoteRev;
 
   // database trống mà máy từng lưu: tài khoản có thể đã bị xóa ở máy khác. Hỏi lại, đã xóa thì lỗi ở đây chứ không ghi dữ liệu trở lại
-  if (!remoteRev && mineLink?.rev) await c.recheck();
+  if (!remoteRev && mineLink?.rev) await c.stillThere();
   if (remoteRev !== (mineLink?.rev ?? 0)) {
     // tài khoản có bản mà máy này chưa thấy
     if (!mineLink && !first && (await hasProgress())) return patch({ status: 'ask-merge' });
@@ -194,7 +234,7 @@ export function sync(first?: 'merge' | 'theirs'): Promise<boolean> {
             break;
           } catch (e) {
             // máy khác vừa ghi trước một nhịp: đọc lại rồi gộp
-            if (i >= 3 || !/sync-conflict|aborted|failed-precondition/.test(`${(e as { code?: string }).code} ${(e as Error).message}`)) throw e;
+            if (i >= 3 || (e as { code?: string }).code !== 'sync-conflict') throw e;
           }
         }
         return (state.status as string) === 'in' && !state.error;

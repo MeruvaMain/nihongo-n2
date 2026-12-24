@@ -10,5 +10,3 @@ nihongo-backup-*.json
 !.env.example
 data/inbox/*
 !data/inbox/.gitkeep
-*-debug.log
-.firebase/

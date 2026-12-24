@@ -4,11 +4,10 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 /**
- * Hàng rào của trình duyệt (CSP): chỉ chạy mã của chính app, chỉ gửi dữ liệu về app và Firebase.
+ * Hàng rào của trình duyệt (CSP): chỉ chạy mã của chính app, chỉ gửi dữ liệu về app và đúng dự án Supabase của app.
  * Lỡ có mã lạ lọt vào trang thì cũng không gửi được dữ liệu người dùng đi nơi khác.
  */
-function csp(emulator: boolean): Plugin {
-  const cloud = ['https://identitytoolkit.googleapis.com', 'https://securetoken.googleapis.com', 'https://firestore.googleapis.com'];
+function csp(cloud = ''): Plugin {
   const policy = [
     "default-src 'none'",
     "script-src 'self'",
@@ -17,7 +16,7 @@ function csp(emulator: boolean): Plugin {
     "font-src 'self'",
     "manifest-src 'self'",
     "worker-src 'self'",
-    `connect-src 'self' ${(emulator ? ['http://127.0.0.1:9099', 'http://127.0.0.1:8085'] : cloud).join(' ')}`,
+    `connect-src 'self' ${cloud && new URL(cloud).origin}`.trim(),
     "form-action 'none'",
     "base-uri 'none'"
   ].join('; ');
@@ -34,7 +33,7 @@ export default defineConfig(({ mode }) => ({
   base: './',
   build: { outDir: '../dist', emptyOutDir: true },
   plugins: [
-    csp(loadEnv(mode, '.').VITE_FIREBASE_EMULATOR === '1'),
+    csp(loadEnv(mode, '.').VITE_SUPABASE_URL),
     react(),
     VitePWA({
       registerType: 'autoUpdate',
