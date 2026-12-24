@@ -8,9 +8,42 @@ import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
 import { checkForUpdate } from '../lib/data-loader';
 import { db } from '../lib/db';
 import { fmtVi } from '../lib/dates';
+import { googleCalendarUrl, reminderIcs } from '../lib/reminder';
 import { LANDMARKS } from '../lib/landmarks';
 import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
 import { monthsToLearn } from '../lib/stats';
+
+/** Nhắc học qua lịch của máy. App không tự gửi thông báo và không bật sẵn. */
+function Reminder() {
+  const { settings } = useApp();
+  const home = location.origin + location.pathname;
+  const time = settings.reminderTime;
+  const download = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([reminderIcs(time, home)], { type: 'text/calendar;charset=utf-8' }));
+    a.download = 'nhac-hoc-tieng-nhat.ics';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  };
+  return (
+    <section className="card">
+      <b>Nhắc học</b>
+      <label className="field">
+        <span className="grow">Giờ nhắc mỗi ngày</span>
+        <input className="num-input time" type="time" value={time} onChange={(e) => e.target.value && void updateSettings({ reminderTime: e.target.value })} />
+      </label>
+      <div className="grid2">
+        <a className="btn" href={googleCalendarUrl(time, home)} target="_blank" rel="noreferrer">
+          Google Calendar
+        </a>
+        <button className="btn" onClick={download}>
+          Lịch iPhone, Outlook
+        </button>
+      </div>
+      <p className="small muted">Thêm một lời nhắc lặp hằng ngày vào lịch của bạn. Đổi giờ hoặc thôi nhắc thì sửa, xóa ngay trong lịch.</p>
+    </section>
+  );
+}
 
 export function SettingsPage() {
   const { settings, store, calWeek, reload } = useApp();
@@ -99,6 +132,7 @@ export function SettingsPage() {
         {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
         {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
       </section>
+      <Reminder />
       </div>
       <div>
       <section className="card">

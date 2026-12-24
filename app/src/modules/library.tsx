@@ -24,11 +24,14 @@ export function LibraryPage() {
     ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading']
     ] },
     { title: 'Ôn lại', items: [
+    ['弱', 'Điểm yếu', 'dạng hay sai, từ hay quên', '/weak'],
     ['✗', 'Sổ lỗi sai', `${mistakes ?? 0} mục`, '/mistakes'],
     ['↻', 'Ôn thẻ đến hạn', 'ngoài phiên học', '/review'],
     ['聴', 'Nghe rảnh tay', 'từ đã học, tự chạy', '/listen']
     ] },
-    { title: 'Luyện thi', items: [
+    { title: 'Luyện tập', items: [
+    ['書', 'Viết Kanji', 'app chấm từng nét', '/write'],
+    ['活', 'Chia động từ', 'các thể và kính ngữ', '/verbs'],
     ['練', 'Luyện đề', 'từng dạng câu JLPT', '/drill'],
     ['試', 'Thi thử', 'đề JLPT đầy đủ và rút gọn', '/mock']
     ] }
@@ -214,7 +217,12 @@ export function KanjiDetail({ id }: { id: string }) {
           <AddToSrs kind="kanji" id={k.id} />
         </div>
       </div>
-      <h3>Thứ tự nét</h3>
+      <div className="row center-v">
+        <h3 className="grow">Thứ tự nét</h3>
+        <button className="btn small" onClick={() => go(`/write/${k.id}`)}>
+          Luyện viết
+        </button>
+      </div>
       {svgOk ? (
         <div className="stroke-row">
           <StrokeWriter k={k} size={150} />

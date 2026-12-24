@@ -6,6 +6,7 @@ import { useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { recordAttempt } from '../lib/progress';
 import { fromQuestion, grammarMeaningQ, kanjiQ, shuffle, shuffleOptions, vocabMeaningQ, type Mcq } from '../lib/quiz';
+import { verbQFromId } from '../lib/conjugate';
 import { hasJapaneseVoice } from '../lib/tts';
 import { fileQuestions, listeningSet, mixedQuiz } from './content-helpers';
 
@@ -68,6 +69,7 @@ export function mistakeQuestions(ctx: ReturnType<typeof useApp>, rows: import('.
     if (m.questionId && store.questions.has(m.questionId)) q = shuffleOptions(fromQuestion(store.questions.get(m.questionId)!));
     else if (m.skill === 'vocab' && store.vocab.has(m.refId)) q = vocabMeaningQ(store.vocab.get(m.refId)!, [...store.vocab.values()]);
     else if (m.skill === 'kanji' && store.kanji.has(m.refId)) q = kanjiQ(store.kanji.get(m.refId)!, [...store.kanji.values()]);
+    else if (/^(conj|keigo):/.test(m.refId)) q = verbQFromId(m.refId);
     else if (m.skill === 'grammar' && store.grammar.has(m.refId)) q = grammarMeaningQ(store.grammar.get(m.refId)!, [...store.grammar.values()]);
     // câu đọc hiểu cần cả bài đọc nên ôn lại trong mục Đọc hiểu
     if (q && !q.format.startsWith('reading')) out.push(q);

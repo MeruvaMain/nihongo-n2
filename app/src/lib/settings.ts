@@ -52,6 +52,8 @@ export interface Settings {
   motion: boolean;
   /** Tiếng mở cảnh trước bài nghe (chuông điện thoại, chuông trường…). */
   sounds: boolean;
+  /** Giờ điền sẵn khi tạo lời nhắc trong lịch, dạng HH:MM. */
+  reminderTime: string;
   /** Đã từ chối gợi ý tăng nhịp học. */
   rampDismissed: boolean;
 }
@@ -72,6 +74,7 @@ export const DEFAULT_SETTINGS: Settings = {
   pictures: true,
   motion: true,
   sounds: true,
+  reminderTime: '20:30',
   rampDismissed: false
 };
 

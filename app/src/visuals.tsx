@@ -28,7 +28,7 @@ export function Picture({ word, size = 'big' }: { word: string; size?: 'big' | '
 // ----- Kanji -----
 
 const strokeCache = new Map<string, string[]>();
-async function loadStrokes(url: string): Promise<string[]> {
+export async function loadStrokes(url: string): Promise<string[]> {
   const hit = strokeCache.get(url);
   if (hit) return hit;
   const res = await fetch(`./${url}`);

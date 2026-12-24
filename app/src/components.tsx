@@ -93,6 +93,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
       correct: ok,
       refId: q.refId ?? q.id,
       questionId: q.questionId,
+      format: q.level ? `${q.level}:${q.format}` : /^(conj|keigo)-/.test(q.format) ? `v:${q.format}` : undefined,
       label: plain(q.stem).slice(0, 80),
       detail: `Đáp án: ${q.options[q.answer]} – ${q.explanationVi}`
     });
@@ -112,7 +113,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   // Máy rộng: bên trái là thứ phải nghe hoặc đọc, bên phải là câu hỏi và đáp án. Không có bài nghe/đọc thì câu hỏi nằm bên trái.
   const media = !!(q.audio || q.passage);
   const stem = (!q.audio || q.transcript || answered) && (
-    <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' ? 'big' : ''}`}>
+    <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' || /^(conj|keigo)-/.test(q.format) ? 'big' : ''}`}>
       <Ja text={q.stem} furigana={settings.furigana && q.format !== 'kanji-reading'} />
     </div>
   );
@@ -120,7 +121,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   return (
     <div className={`mcq ${media ? 'media' : ''}`}>
       <div className="mcq-q">
-      {q.prompt && <div className="muted small">{q.prompt}</div>}
+      {q.prompt && <div className={/^(conj|keigo)-/.test(q.format) ? 'ask' : 'muted small'}>{q.prompt}</div>}
       {q.audio && <ListenStage key={q.id} q={q} answered={answered} correct={correct} />}
       {noVoice && <div className="warn small">Máy chưa có giọng tiếng Nhật – cài thêm giọng "Japanese" trong cài đặt hệ điều hành.</div>}
       {q.passage && (

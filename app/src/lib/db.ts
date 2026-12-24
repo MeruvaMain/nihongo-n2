@@ -12,6 +12,8 @@ export interface SessionRow {
   mode: 'normal' | 'tired' | 'regular';
   blocks: Record<string, { status: 'done' | 'skipped'; seconds: number }>;
   stats: Partial<Record<Skill, SkillStat>>;
+  /** Kết quả theo từng dạng câu, khóa là `${cấp}:${dạng}` (vd '3:context'); dùng cho trang Điểm yếu. */
+  formats?: Record<string, SkillStat>;
   reviewed: number;
   seconds: number;
   finished: boolean;
@@ -33,7 +35,7 @@ export interface MistakeRow {
 }
 export interface AttemptRow {
   id?: number;
-  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock' | 'drill';
+  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock' | 'drill' | 'verbs' | 'write' | 'weak';
   refId?: string;
   date: string;
   ts: number;

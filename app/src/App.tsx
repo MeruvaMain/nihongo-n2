@@ -14,6 +14,9 @@ import { MistakesPage } from './modules/mistakes';
 import { KanjiPopup } from './lib/kanji-popup';
 import { DrillPage } from './modules/drill';
 import { MockPage } from './modules/mock';
+import { VerbsPage } from './modules/verbs';
+import { WeakPage } from './modules/weak';
+import { WritePage } from './modules/write';
 import { PlacesPage } from './modules/places';
 import { ProgressPage } from './modules/progress';
 import { ReadingList, ReadingPage } from './modules/reading';
@@ -145,6 +148,12 @@ function Route({ path }: { path: string }) {
       return <DrillPage />;
     case 'mock':
       return <MockPage id={b} />;
+    case 'verbs':
+      return <VerbsPage />;
+    case 'weak':
+      return <WeakPage />;
+    case 'write':
+      return <WritePage key={b} id={b} />;
     case 'progress':
       return <ProgressPage />;
     case 'places':
@@ -271,7 +280,7 @@ export function App() {
             <small>N3 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && ['/account', '/privacy', '/places'].includes(tab)) || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && ['/account', '/privacy', '/places'].includes(tab)) || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

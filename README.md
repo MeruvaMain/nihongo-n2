@@ -30,7 +30,7 @@ npm run icons      # (Windows) sinh lại icon PWA
 
 Nội dung soạn sẵn: N3 – 110 mẫu ngữ pháp, 98 câu từ vựng dạng đề, 15 câu ngữ pháp đoạn văn, 22 bài đọc, 29 bài nghe, 2 đề thi thử; N2 – 120 mẫu ngữ pháp, 115 câu từ vựng dạng đề (có 語形成), 15 câu ngữ pháp đoạn văn, 30 bài đọc, 35 bài nghe, 2 đề thi thử.
 
-Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp hai đề).
+Chưa làm: N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp hai đề).
 
 ## Hình minh họa và hoạt ảnh
 
@@ -59,6 +59,10 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 - **Tra cả câu**: `app/src/lib/segment.ts` tách câu bằng từ điển + `Intl.Segmenter`. Mẩu hiragana ngắn dễ nhầm thì bỏ qua.
 - **Từ đã lưu (☆)**: `app/src/lib/saved.ts`, nằm trong bảng `settings` nên đi cùng file sao lưu; không vào lịch ôn.
 - **Nghe rảnh tay**: `app/src/modules/listen.tsx`. Giọng đọc của trình duyệt dừng khi khóa màn hình.
+- **Điểm yếu** (`#/weak`): dạng câu đúng dưới 80% (từ 5 câu trở lên) và mục bị quên từ 3 lần trong 60 ngày. Tính ở `app/src/lib/weak.ts`, số liệu theo dạng nằm trong `sessions.formats`. Luyện ở đây không đổi lịch ôn.
+- **Viết Kanji** (`#/write`): so từng nét với nét mẫu KanjiVG (`app/src/lib/stroke-match.ts`), báo ngược chiều và sai thứ tự; sai hai lần thì hiện nét mẫu.
+- **Chia động từ, kính ngữ** (`#/verbs`): `app/src/lib/conjugate.ts`, sinh câu từ bảng động từ soạn tay. Dạng cũng được coi là đúng thì không đưa ra làm phương án sai.
+- **Nhắc học**: `app/src/lib/reminder.ts` tạo sự kiện lặp trong lịch của người học (file .ics hoặc Google Calendar). App không gửi thông báo.
 - **Lối tắt và Chia sẻ** (Android, khi đã cài app): khai báo trong `vite.config.ts`.
 
 ## Tài khoản và database

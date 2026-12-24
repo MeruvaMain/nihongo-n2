@@ -51,6 +51,8 @@ export interface AnswerInfo {
   label: string;
   detail?: string;
   questionId?: string;
+  /** Dạng câu để tính điểm yếu, vd '3:context'. */
+  format?: string;
 }
 
 /** Ghi một câu trả lời: cộng thống kê phiên, câu sai vào sổ lỗi. Câu đúng ở chế độ ôn lỗi thì tăng fixedCount. */
@@ -59,6 +61,10 @@ export async function logAnswer(a: AnswerInfo) {
     const st = (s.stats[a.skill] ??= { correct: 0, wrong: 0 });
     if (a.correct) st.correct++;
     else st.wrong++;
+    if (a.format) {
+      const f = ((s.formats ??= {})[a.format] ??= { correct: 0, wrong: 0 });
+      f[a.correct ? 'correct' : 'wrong']++;
+    }
   });
   const id = `${a.skill}:${a.questionId ?? a.refId}`;
   const now = Date.now();

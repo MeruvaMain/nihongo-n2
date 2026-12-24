@@ -1,0 +1,232 @@
+// Luyện viết Kanji: nhìn nghĩa rồi viết bằng tay, app so từng nét với nét mẫu KanjiVG. Không đụng tới lịch ôn.
+import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { Empty, Page, useStopwatch } from '../components';
+import { useApp } from '../lib/app-context';
+import { db } from '../lib/db';
+import { addStudySeconds, recordAttempt } from '../lib/progress';
+import { shuffle } from '../lib/quiz';
+import { matchNext, type Pt } from '../lib/stroke-match';
+import type { Kanji } from '../lib/types';
+import { Daruma, loadStrokes, Petals } from '../visuals';
+
+const N = 8;
+/** Sai một nét tới lần này thì hiện nét mẫu. */
+const HINT_AFTER = 2;
+
+function sample(d: string): Pt[] {
+  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  p.setAttribute('d', d);
+  const len = p.getTotalLength();
+  return Array.from({ length: 24 }, (_, i) => {
+    const q = p.getPointAtLength((len * i) / 23);
+    return [q.x, q.y];
+  });
+}
+
+export function WritePage({ id }: { id?: string }) {
+  const { store, usable } = useApp();
+  const [round, setRound] = useState(0);
+  const cards = useLiveQuery(async () => (await db.cards.where('kind').equals('kanji').toArray()).map((c) => ({ id: c.itemId, s: c.stability })), []);
+  // chốt danh sách lúc vào trang, học thêm thẻ ở máy khác cũng không đổi giữa chừng
+  const list = useMemo(() => {
+    if (id) return [store.kanji.get(id)].filter((k): k is Kanji => !!k);
+    if (!cards) return null;
+    const learned = [...new Map([...cards].sort((a, b) => b.s - a.s).map((c) => [c.id, c.s])).entries()].sort((a, b) => a[1] - b[1]).map(([x]) => store.kanji.get(x)).filter((k): k is Kanji => !!k);
+    // một nửa là chữ nhớ kém nhất, nửa kia lấy ngẫu nhiên trong các chữ đã học
+    const weak = learned.slice(0, N / 2);
+    const mine = [...weak, ...shuffle(learned.slice(N / 2)).slice(0, N - weak.length)];
+    const fill = [...store.kanji.values()].filter((k) => k.jlpt === 'N3' && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
+    return [...shuffle(mine), ...fill.slice(0, N - mine.length)];
+  }, [id, !cards, round, store]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!list) return null;
+  if (!list.length) return <Page title="Viết Kanji" back="/library"><Empty>Không tìm thấy chữ này.</Empty></Page>;
+  return (
+    <Page title="Viết Kanji" back={id ? '' : '/library'}>
+      <WriteRun key={round} list={list} single={!!id} onAgain={() => setRound(round + 1)} />
+    </Page>
+  );
+}
+
+function WriteRun({ list, single, onAgain }: { list: Kanji[]; single: boolean; onAgain: () => void }) {
+  const [i, setI] = useState(0);
+  const [clean, setClean] = useState(0);
+  const [ghost, setGhost] = useState(single);
+  const [result, setResult] = useState<{ misses: number; hinted: boolean } | null>(null);
+  const [again, setAgain] = useState(0);
+  const clock = useStopwatch(i < list.length);
+  const saved = useRef(false);
+
+  useEffect(() => {
+    if (i < list.length || saved.current) return;
+    saved.current = true;
+    void recordAttempt({ kind: 'write', correct: clean, total: list.length, seconds: clock.get() });
+    void addStudySeconds(clock.get());
+  }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (i >= list.length)
+    return (
+      <div className="card center session-end">
+        <Petals />
+        <Daruma done />
+        <div className="score">
+          {clean}/{list.length}
+        </div>
+        <p className="muted">chữ viết được mà không cần gợi ý</p>
+        <button className="btn primary block" onClick={onAgain}>
+          {single ? 'Viết lại' : `Viết thêm ${N} chữ`}
+        </button>
+      </div>
+    );
+
+  const k = list[i];
+  const next = () => {
+    if (result && !result.hinted) setClean(clean + 1);
+    setResult(null);
+    setAgain(0);
+    setI(i + 1);
+  };
+  return (
+    <div className="write">
+      {!single && (
+        <>
+          <div className="progress-line">
+            <div style={{ width: `${(100 * i) / list.length}%` }} />
+          </div>
+          <div className="muted small">
+            Chữ {i + 1}/{list.length}
+          </div>
+        </>
+      )}
+      <div className="write-ask">
+        <div>
+          <b>{k.hanViet}</b> – {k.meaningVi}
+        </div>
+        <div className="ja small muted" lang="ja">
+          {[...k.on, ...k.kun].slice(0, 4).join('、')}
+        </div>
+      </div>
+      <Board key={`${i}-${again}`} k={k} ghost={ghost} onDone={setResult} onSkip={next} />
+      <div className="write-foot">
+        {result ? (
+          <>
+            <button className="btn" onClick={() => (setResult(null), setAgain(again + 1))}>
+              Viết lại
+            </button>
+            <button className="btn primary" autoFocus onClick={next}>
+              {i + 1 < list.length ? 'Chữ tiếp →' : 'Xong'}
+            </button>
+          </>
+        ) : (
+          <label className="small">
+            <input type="checkbox" checked={ghost} onChange={(e) => setGhost(e.target.checked)} /> Hiện chữ mờ để tô theo
+          </label>
+        )}
+      </div>
+    </div>
+  );
+}
+
+function Board({ k, ghost, onDone, onSkip }: { k: Kanji; ghost: boolean; onDone: (r: { misses: number; hinted: boolean }) => void; onSkip: () => void }) {
+  const [paths, setPaths] = useState<string[] | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [n, setN] = useState(0);
+  const [misses, setMisses] = useState(0);
+  const [total, setTotal] = useState(0);
+  const [hinted, setHinted] = useState(ghost);
+  const [drawn, setDrawn] = useState<Pt[]>([]);
+  const [note, setNote] = useState('');
+  const active = useRef<number | null>(null);
+  const pts = useRef<Pt[]>([]);
+
+  useEffect(() => {
+    let live = true;
+    loadStrokes(k.strokeSvg).then((d) => live && setPaths(d), () => live && setFailed(true));
+    return () => void (live = false);
+  }, [k.strokeSvg]);
+  useEffect(() => {
+    if (ghost) setHinted(true);
+  }, [ghost]);
+  const models = useMemo(() => paths?.map(sample) ?? [], [paths]);
+  const done = !!paths && n >= paths.length;
+
+  const at = (e: PointerEvent<SVGSVGElement>): Pt => {
+    const r = e.currentTarget.getBoundingClientRect();
+    return [((e.clientX - r.left) / r.width) * 109, ((e.clientY - r.top) / r.height) * 109];
+  };
+  const down = (e: PointerEvent<SVGSVGElement>) => {
+    // một ngón hoặc một bút mỗi lần, để lòng bàn tay chạm vào không phá nét
+    if (!paths || done || active.current !== null || e.button > 0) return;
+    active.current = e.pointerId;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    pts.current = [at(e)];
+    setDrawn(pts.current);
+    setNote('');
+  };
+  const move = (e: PointerEvent<SVGSVGElement>) => {
+    if (active.current !== e.pointerId) return;
+    pts.current = [...pts.current, at(e)];
+    setDrawn(pts.current);
+  };
+  const up = (e: PointerEvent<SVGSVGElement>) => {
+    if (active.current !== e.pointerId) return;
+    active.current = null;
+    const res = e.type === 'pointercancel' ? null : matchNext(pts.current, models, n);
+    setDrawn([]);
+    if (!res) return;
+    if (res === 'ok') {
+      setN(n + 1);
+      setMisses(0);
+      setNote('');
+      if (n + 1 >= models.length) onDone({ misses: total, hinted: hinted || ghost });
+      return;
+    }
+    const m = misses + 1;
+    setMisses(m);
+    setTotal(total + 1);
+    if (m >= HINT_AFTER) setHinted(true);
+    setNote(res === 'reversed' ? 'Đúng chỗ rồi nhưng ngược chiều.' : res === 'later' ? 'Nét này viết sau. Còn một nét trước đó.' : m >= HINT_AFTER ? 'Viết theo nét đang chạy.' : 'Chưa khớp, thử lại nét này.');
+  };
+
+  if (failed)
+    return (
+      <Empty>
+        Chưa tải được nét chữ này. Lần đầu viết mỗi chữ cần có mạng.
+        <div>
+          <button className="btn" onClick={onSkip}>
+            Bỏ qua chữ này
+          </button>
+        </div>
+      </Empty>
+    );
+  const hint = !!paths && !done && misses >= HINT_AFTER;
+  return (
+    <>
+      <svg className={`board ${done ? 'done' : ''}`} viewBox="0 0 109 109" role="img" aria-label={done ? `Chữ ${k.char}` : `Ô viết, nét ${n + 1} trên ${paths?.length ?? k.strokes}`} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
+        <path d="M54.5 4V105M4 54.5H105" className="writer-grid" />
+        {ghost && paths?.slice(n).map((d, i) => <path key={i} d={d} className="writer-ghost" />)}
+        {paths?.slice(0, n).map((d, i) => <path key={i} d={d} className="board-ink" />)}
+        {hint && <path key={`h${misses}`} d={paths[n]} pathLength={1} className="board-hint" />}
+        {drawn.length > 1 && <polyline points={drawn.map((p) => p.join()).join(' ')} className="board-draw" />}
+      </svg>
+      <div className="write-note small" aria-live="polite">
+        {done ? (
+          <span className="ok">
+            <span className="ja" lang="ja">{k.char}</span> – {total ? `xong, ${total} lần viết lại nét` : 'đúng hết các nét'}
+          </span>
+        ) : note ? (
+          <span className="warn">{note}</span>
+        ) : (
+          <span className="muted">
+            Nét {Math.min(n + 1, paths?.length ?? k.strokes)}/{paths?.length ?? k.strokes}
+          </span>
+        )}
+        {!done && paths && !hint && (
+          <button className="btn ghost small" onClick={() => (setMisses(HINT_AFTER), setHinted(true), setNote('Viết theo nét đang chạy.'))}>
+            Gợi ý nét
+          </button>
+        )}
+      </div>
+    </>
+  );
+}

@@ -1,4 +1,5 @@
 // Câu hỏi trắc nghiệm: từ file câu hỏi hoặc sinh tự động từ dữ liệu học.
+import { withRuby } from './ruby';
 import type { Example, Grammar, Kanji, Question, Skill, Vocab } from './types';
 
 export interface Mcq {
@@ -15,6 +16,8 @@ export interface Mcq {
   explanationVi: string;
   refId?: string;
   questionId?: string;
+  /** Cấp JLPT của câu soạn sẵn. Câu sinh từ từ vựng không có, vì đã tính ở thẻ ôn. */
+  level?: string;
 }
 
 export function shuffle<T>(arr: T[], rnd = Math.random): T[] {
@@ -54,6 +57,19 @@ export const EXAM_FORMATS: Record<string, string> = {
   'grammar-passage': 'Ngữ pháp đoạn văn (文章の文法): chọn từ điền vào ô trống của bài'
 };
 
+const READING_FORMATS: Record<string, string> = {
+  'reading-short': 'Đoạn ngắn (短文)',
+  'reading-medium': 'Đoạn trung bình (中文)',
+  'reading-long': 'Đoạn dài (長文)',
+  'reading-integrated': 'Đọc tổng hợp (統合理解)',
+  'reading-thematic': 'Đọc chủ đề (主張理解)',
+  'reading-info': 'Tìm thông tin (情報検索)'
+};
+export const formatLabel = (f: string) => (READING_FORMATS[f] ?? EXAM_FORMATS[f] ?? LISTEN_FORMATS[f] ?? f).split(':')[0];
+/** Cấp của câu hỏi soạn sẵn: '1'…'4'. */
+export const questionLevel = (q: Pick<Question, 'id' | 'set' | 'refId'>) =>
+  q.id.match(/-n([1-5])-/)?.[1] ?? q.set?.match(/^mock-n(\d)/)?.[1] ?? q.id.match(/^q-m(\d)/)?.[1] ?? q.refId?.match(/-n(\d)-/)?.[1] ?? '3';
+
 export const fromQuestion = (q: Question): Mcq => ({
   id: q.id,
   skill: q.skill,
@@ -66,7 +82,8 @@ export const fromQuestion = (q: Question): Mcq => ({
   answer: q.answer,
   explanationVi: q.explanationVi,
   refId: q.refId,
-  questionId: q.id
+  questionId: q.id,
+  level: questionLevel(q)
 });
 
 function distractors<T>(pool: T[], self: T, key: (t: T) => string, n = 3, rnd = Math.random): string[] {
@@ -96,7 +113,7 @@ const sameLang = <T extends { source: string }>(pool: T[], self: T) => pool.filt
 
 export function vocabMeaningQ(v: Vocab, pool: Vocab[]): Mcq | null {
   return build(
-    { id: `gen-vm-${v.id}`, skill: 'vocab', format: 'meaning', stem: `${v.word}[${v.reading}]`, prompt: 'Nghĩa của từ này là gì?', explanationVi: `${v.word}（${v.reading}）: ${firstMeaning(v)}${v.hanViet ? ` – ${v.hanViet}` : ''}`, refId: v.id },
+    { id: `gen-vm-${v.id}`, skill: 'vocab', format: 'meaning', stem: withRuby(v.word, v.reading), prompt: 'Nghĩa của từ này là gì?', explanationVi: `${v.word}（${v.reading}）: ${firstMeaning(v)}${v.hanViet ? ` – ${v.hanViet}` : ''}`, refId: v.id },
     firstMeaning(v),
     distractors(sameLang(pool, v), v, firstMeaning)
   );

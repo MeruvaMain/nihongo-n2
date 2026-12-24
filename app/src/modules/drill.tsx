@@ -5,8 +5,7 @@ import { Empty, Page, QuizRunner } from '../components';
 import { useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { recordAttempt } from '../lib/progress';
-import { EXAM_FORMATS, LISTEN_FORMATS, shuffle } from '../lib/quiz';
-import type { Question } from '../lib/types';
+import { formatLabel, questionLevel as levelOf, shuffle } from '../lib/quiz';
 import { fileQuestions, isMockQ } from './content-helpers';
 
 const SECTIONS: { key: string; label: string; formats: string[] }[] = [
@@ -15,16 +14,6 @@ const SECTIONS: { key: string; label: string; formats: string[] }[] = [
   { key: 'reading', label: 'Đọc hiểu', formats: ['reading-short', 'reading-medium', 'reading-long', 'reading-integrated', 'reading-thematic', 'reading-info'] },
   { key: 'listening', label: 'Nghe', formats: ['listen-task', 'listen-point', 'listen-gist', 'listen-say', 'listen-reply', 'listen-integrated'] }
 ];
-const READING_LABEL: Record<string, string> = {
-  'reading-short': 'Đoạn ngắn (短文)',
-  'reading-medium': 'Đoạn trung bình (中文)',
-  'reading-long': 'Đoạn dài (長文)',
-  'reading-integrated': 'Đọc tổng hợp (統合理解)',
-  'reading-thematic': 'Đọc chủ đề (主張理解)',
-  'reading-info': 'Tìm thông tin (情報検索)'
-};
-const formatLabel = (f: string) => (READING_LABEL[f] ?? EXAM_FORMATS[f] ?? LISTEN_FORMATS[f] ?? f).split(':')[0];
-const levelOf = (q: Question) => q.id.match(/-n([1-5])-/)?.[1];
 const N = 10;
 
 export function DrillPage() {

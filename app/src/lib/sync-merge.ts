@@ -52,10 +52,13 @@ function mergeSession(m: SessionRow, t: SessionRow): SessionRow {
   const blocks = { ...early.blocks };
   for (const [k, v] of Object.entries(late.blocks)) if (blocks[k]?.status !== 'done') blocks[k] = v;
   const size = (s: SessionRow) => Object.values(s.stats).reduce((n, x) => n + (x?.correct ?? 0) + (x?.wrong ?? 0), 0);
+  const { formats: _, ...rest } = late;
+  const more = size(early) > size(late) ? early : late;
   return {
-    ...late,
+    ...rest,
     blocks,
-    stats: size(early) > size(late) ? early.stats : late.stats,
+    stats: more.stats,
+    ...(more.formats && { formats: more.formats }),
     reviewed: Math.max(m.reviewed, t.reviewed),
     seconds: Math.max(m.seconds, t.seconds),
     finished: m.finished || t.finished

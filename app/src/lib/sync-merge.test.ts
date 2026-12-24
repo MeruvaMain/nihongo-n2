@@ -31,6 +31,12 @@ describe('gộp tiến độ hai máy', () => {
     expect(m.sessions[0].reviewed).toBe(8);
   });
 
+  it('kết quả theo dạng đi cùng bản thống kê đầy đủ hơn', () => {
+    const s = (updatedAt: number, wrong: number, formats?: object) => ({ date: '2026-12-24', mode: 'normal', blocks: {}, stats: { grammar: { correct: 0, wrong } }, reviewed: 0, seconds: 0, finished: false, updatedAt, ...(formats && { formats }) }) as never;
+    const f = { '3:usage': { correct: 0, wrong: 9 } };
+    expect(mergeTables({ ...empty(), sessions: [s(2, 1)] }, { ...empty(), sessions: [s(1, 9, f)] }).sessions[0].formats).toEqual(f);
+    expect(mergeTables({ ...empty(), sessions: [s(2, 9)] }, { ...empty(), sessions: [s(1, 1, f)] }).sessions[0]).not.toHaveProperty('formats');
+  });
   it('máy mới đăng nhập lấy cài đặt của tài khoản; từ đã lưu thì gộp', () => {
     const w = (word: string, ts: number) => ({ word, reading: '', meaning: '', ts });
     const a = { ...empty(), settings: [{ key: 'settings', value: { pace: 'light' } }, { key: 'saved-words', value: [w('猫', 1)] }] };
