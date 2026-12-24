@@ -38,6 +38,8 @@ export interface Settings {
   furigana: boolean;
   includeDraft: boolean;
   theme: 'auto' | 'light' | 'dark';
+  /** Khung cảnh Nhật làm chủ đề: 'daily' (mỗi ngày một nơi) hoặc id trong landmarks.ts. */
+  landmark: string;
   ttsRate: number;
   tiktokStart: string | null;
   lastBackup: string | null;
@@ -61,6 +63,7 @@ export const DEFAULT_SETTINGS: Settings = {
   furigana: true,
   includeDraft: false,
   theme: 'auto',
+  landmark: 'daily',
   ttsRate: 1,
   tiktokStart: null,
   lastBackup: null,

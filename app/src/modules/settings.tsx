@@ -7,6 +7,7 @@ import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
 import { checkForUpdate } from '../lib/data-loader';
 import { db } from '../lib/db';
 import { fmtVi } from '../lib/dates';
+import { LANDMARKS } from '../lib/landmarks';
 import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
 import { monthsToLearn } from '../lib/stats';
 
@@ -90,6 +91,12 @@ export function SettingsPage() {
         <b>Hiển thị</b>
         {check('furigana', 'Hiện furigana')}
         {check('pictures', 'Hình minh họa', 'cho từ, Kanji, ngữ pháp, bài nghe')}
+        {settings.pictures && (
+          <a className="field" href="#/places">
+            <span className="grow">Khung cảnh Nhật</span>
+            <span className="small">{LANDMARKS.find((l) => l.id === settings.landmark)?.vi ?? 'Mỗi ngày một nơi'} ›</span>
+          </a>
+        )}
         {check('motion', 'Hoạt ảnh', 'tắt thì hình đứng yên')}
         {check('sounds', 'Tiếng mở đầu bài nghe', 'chuông điện thoại, chuông trường…')}
         <label className="field">

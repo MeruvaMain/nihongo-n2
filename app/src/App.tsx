@@ -5,6 +5,7 @@ import { checkForUpdate, loadContent, type ContentStore } from './lib/data-loade
 import { todayKey } from './lib/dates';
 import { db } from './lib/db';
 import { setFuzz } from './lib/fsrs';
+import { accentVars, landmarkOf } from './lib/landmarks';
 import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
 import { useSettings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
@@ -13,6 +14,7 @@ import { MistakesPage } from './modules/mistakes';
 import { KanjiPopup } from './lib/kanji-popup';
 import { DrillPage } from './modules/drill';
 import { MockPage } from './modules/mock';
+import { PlacesPage } from './modules/places';
 import { ProgressPage } from './modules/progress';
 import { ReadingList, ReadingPage } from './modules/reading';
 import { SettingsPage } from './modules/settings';
@@ -143,6 +145,8 @@ function Route({ path }: { path: string }) {
       return <MockPage id={b} />;
     case 'progress':
       return <ProgressPage />;
+    case 'places':
+      return <PlacesPage />;
     case 'settings':
       return <SettingsPage />;
     default:
@@ -195,7 +199,15 @@ export function App() {
     const dark = settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     document.documentElement.dataset.motion = settings.motion ? 'on' : 'off';
-  }, [settings]);
+    // tông màu theo khung cảnh; tắt hình minh họa thì về màu gốc
+    const l = landmarkOf(settings.landmark, today);
+    const colors = accentVars(l, dark);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', settings.pictures ? l.accent.light : '#c2410c');
+    for (const [k, v] of Object.entries(colors)) {
+      if (settings.pictures) document.documentElement.style.setProperty(k, v);
+      else document.documentElement.style.removeProperty(k);
+    }
+  }, [settings, today]);
 
   useEffect(() => {
     // phím "/": sang ô tra cứu, trừ lúc đang gõ hoặc đang làm bài

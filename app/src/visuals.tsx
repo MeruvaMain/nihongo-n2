@@ -1,8 +1,11 @@
 // Hình minh họa và hoạt ảnh dùng chung: hình từ vựng, nét chữ Kanji, cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 // Tất cả là SVG tự vẽ hoặc emoji của máy, không tải thêm (trừ nét chữ KanjiVG đã có sẵn trong app).
 import { useEffect, useState } from 'react';
-import { useApp } from './lib/app-context';
+import { LandmarkView } from './landmarks';
+import { go, useApp } from './lib/app-context';
+import { landmarkOf } from './lib/landmarks';
 import { pictureOf } from './lib/pictures';
+import { plain } from './lib/text';
 import type { Kanji } from './lib/types';
 
 // ----- Từ vựng -----
@@ -114,40 +117,16 @@ const BLOOMS: [number, number][] = [
   [324, 30], [272, 48], [284, 34], [340, 36], [352, 70], [266, 66], [312, 82], [336, 84], [288, 86], [354, 38]
 ];
 
-/** Mặt trời lên theo phần đã học hôm nay; cây nở thêm theo tổng số ngày đã học (nghỉ không bị rụng). */
+/** Khung cảnh Nhật đang chọn. Mặt trời lên theo phần đã học hôm nay; cây nở thêm theo tổng số ngày đã học (nghỉ không bị rụng). */
 export function DayScene({ progress, days, done }: { progress: number; days: number; done: boolean }) {
-  const { settings } = useApp();
-  const [tip, setTip] = useState(false);
+  const { settings, today } = useApp();
   if (!settings.pictures) return null;
+  const l = landmarkOf(settings.landmark, today);
   const p = Math.min(1, Math.max(0, progress));
   const blooms = Math.min(BLOOMS.length, days + 1); // ngày đầu đã có sẵn một cụm
   return (
-    <button type="button" className={`scene ${done ? 'done' : ''}`} onClick={() => setTip((t) => !t)} aria-label={`Cảnh hôm nay: đã học ${Math.round(p * 100)}%, cây có ${blooms} cụm hoa`}>
-      <svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" className="sky-a" />
-            <stop offset="1" className="sky-b" />
-          </linearGradient>
-          <linearGradient id="fuji" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" className="fuji-a" />
-            <stop offset="1" className="fuji-b" />
-          </linearGradient>
-        </defs>
-        <rect width="360" height="150" fill="url(#sky)" />
-        <g className="stars">
-          {[[40, 22], [92, 40], [132, 14], [214, 24], [252, 12], [20, 54]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.3" />)}
-        </g>
-        <g className="sun" style={{ transform: `translateY(${-78 * p}px)` }}>
-          <circle cx="96" cy="112" r="30" className="sun-glow" />
-          <circle cx="96" cy="112" r="18" className="sun-core" />
-        </g>
-        <g className="cloud c1"><path d="M30 44a9 9 0 0 1 16-6a12 12 0 0 1 22 3a8 8 0 0 1 2 16H32a7 7 0 0 1-2-13z" /></g>
-        <g className="cloud c2"><path d="M214 34a7 7 0 0 1 13-4a10 10 0 0 1 18 2a6 6 0 0 1 1 13h-31a6 6 0 0 1-1-11z" /></g>
-        <path d="M60 130L150 48Q158 42 166 46Q174 42 182 48L276 130Z" fill="url(#fuji)" />
-        <path d="M150 48Q158 42 166 46Q174 42 182 48L200 64L188 62L180 72L170 62L160 74L150 62L134 63Z" className="snow" />
-        <path d="M0 122Q90 104 190 120T360 114V150H0Z" className="hill-a" />
-        <path d="M0 136Q120 122 220 134T360 128V150H0Z" className="hill-b" />
+    <button type="button" className={`scene ${done ? 'done' : ''}`} onClick={() => go('/places')} aria-label={`${l.vi}: đã học ${Math.round(p * 100)}%, cây có ${blooms} cụm hoa. Chạm để đổi khung cảnh`}>
+      <LandmarkView l={l} sun={p}>
         <g className="tree">
           <path d="M308 134C310 110 304 100 308 84M308 100C300 88 290 84 282 68M308 92C318 80 330 76 336 60M308 84C308 66 306 56 312 40" />
           {BLOOMS.slice(0, blooms).map(([x, y], i) => (
@@ -159,13 +138,9 @@ export function DayScene({ progress, days, done }: { progress: number; days: num
           ))}
         </g>
         <g transform="translate(20 98) scale(.36)"><DarumaShape done={done} /></g>
-      </svg>
+      </LandmarkView>
       {done && <Petals n={10} />}
-      {tip && (
-        <span className="scene-tip">
-          Mặt trời lên theo phần đã học hôm nay. Cây nở thêm một cụm hoa sau mỗi ngày học, nghỉ cũng không rụng. Xong bài thì Daruma có đủ hai mắt.
-        </span>
-      )}
+      <span className="scene-name ja" lang="ja">{plain(l.ja)}</span>
     </button>
   );
 }

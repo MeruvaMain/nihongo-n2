@@ -36,7 +36,8 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 
 - `app/src/lib/pictures.ts`: hình cho từ vựng (emoji của máy) và kiểu chuyển động. Từ không có hình hợp nghĩa thì để trống.
 - `app/src/lib/grammar-scenes.ts` + `app/src/grammar-scene.tsx`: sơ đồ SVG tự vẽ cho mẫu ngữ pháp.
-- `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
+- `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma.
+- `app/src/landmarks.tsx` và `app/src/lib/landmarks.ts`: 10 khung cảnh nổi tiếng ở Nhật (tự vẽ) cho trang Hôm nay, mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places` (chạm vào cảnh, hoặc Cài đặt).
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
 ## Bố cục theo loại máy

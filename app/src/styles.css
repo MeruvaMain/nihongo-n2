@@ -541,17 +541,29 @@ main:not(.focus) .srs { min-height: calc(100dvh - 160px - env(safe-area-inset-to
 .scene > svg { display: block; width: 100%; aspect-ratio: 360 / 150; max-height: 230px; }
 .hero > .ring { margin-top: 22px; }
 .scene + .ring { margin-top: -44px; z-index: 1; background: var(--card); border-radius: 50%; }
-.sky-a { stop-color: #a9d7f5; } .sky-b { stop-color: #fde7d3; } .fuji-a { stop-color: #6d86b3; } .fuji-b { stop-color: #a9bcd8; }
-.hill-a { fill: #a8cf9b; } .hill-b { fill: #86b97c; } .snow { fill: #fff; } .stars { display: none; }
+.sky-a { stop-color: var(--s1); } .sky-b { stop-color: var(--s2); } .stars, .night { display: none; }
 .sun { transition: transform 1.4s ease-out; } .sun-core { fill: #ff8a4c; } .sun-glow { fill: #ffb27a; opacity: 0.35; }
 .scene.done .sun-core { fill: #ffb01f; }
 .cloud path { fill: #fff; opacity: 0.85; } .cloud { animation: drift 26s ease-in-out infinite alternate; } .cloud.c2 { animation-duration: 34s; animation-direction: alternate-reverse; }
 .tree > path { fill: none; stroke: #7a5542; stroke-width: 4; stroke-linecap: round; }
 .bloom { fill: #f9b4c8; animation: gs-pop 0.5s backwards; transform-box: fill-box; transform-origin: center; } .bloom .heart { fill: #e8708f; }
-[data-theme='dark'] .sky-a { stop-color: #141a33; } [data-theme='dark'] .sky-b { stop-color: #46395e; } [data-theme='dark'] .fuji-a { stop-color: #3d4a70; } [data-theme='dark'] .fuji-b { stop-color: #2c3553; }
-[data-theme='dark'] .hill-a { fill: #26402f; } [data-theme='dark'] .hill-b { fill: #1e3427; } [data-theme='dark'] .stars { display: block; fill: #fff; opacity: 0.8; }
-[data-theme='dark'] .cloud path { fill: #6b7090; opacity: 0.35; } [data-theme='dark'] .snow { fill: #cdd6ea; } [data-theme='dark'] .sun-core { fill: #ffe3a3; } [data-theme='dark'] .sun-glow { fill: #ffe3a3; opacity: 0.16; } [data-theme='dark'] .bloom { fill: #e48aa6; }
-.scene-tip { position: absolute; left: 12px; right: 12px; top: 10px; padding: 8px 12px; border-radius: 12px; background: var(--card); color: var(--text); font-size: 0.8rem; line-height: 1.4; text-align: left; box-shadow: 0 4px 16px rgba(20, 20, 30, 0.18); animation: gs-fade 0.2s; }
+[data-theme='dark'] .sky-a { stop-color: #141a33; } [data-theme='dark'] .sky-b { stop-color: #46395e; }
+[data-theme='dark'] .night { display: block; fill: #0e1330; opacity: 0.45; } [data-theme='dark'] .stars { display: block; fill: #fff; opacity: 0.8; }
+[data-theme='dark'] .cloud path { fill: #6b7090; opacity: 0.35; } [data-theme='dark'] .sun-core { fill: #ffe3a3; } [data-theme='dark'] .sun-glow { fill: #ffe3a3; opacity: 0.16; } [data-theme='dark'] .bloom { fill: #e48aa6; }
+.scene-name { position: absolute; left: 12px; top: 10px; padding: 3px 11px; border-radius: 99px; background: rgba(255, 255, 255, 0.82); color: #3a332c; font-size: 13px; }
+.spot-sign { font: 700 17px var(--ja); fill: #fff; text-anchor: middle; }
+.flake { animation: flake 17s linear infinite; } @keyframes flake { from { transform: translate(0, -6px); } to { transform: translate(16px, 156px); } }
+.blink { animation: m-blink 2.4s infinite; }
+/* Trang chọn khung cảnh */
+.place-now { overflow: hidden; padding-top: 0; } .place-now > svg { display: block; width: calc(100% + 32px); margin: 0 -16px 12px; aspect-ratio: 360 / 150; }
+.place-now h2 { margin: 0; } .place-now h2 .ja { font-size: 24px; } .place-say { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.place-daily { margin: 12px 0; }
+.place-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.place-grid button { padding: 0; border: 0; border-radius: 16px; background: var(--card); color: var(--text); font: inherit; font-size: 0.85rem; overflow: hidden; cursor: pointer; }
+.place-grid svg { display: block; width: 100%; aspect-ratio: 360 / 200; } .place-grid span { display: block; padding: 7px 8px 9px; }
+.place-grid .on { box-shadow: 0 0 0 3px var(--accent); font-weight: 600; }
+.place-grid .sun, .place-grid .cloud, .place-grid .drift, .place-grid .sway, .place-grid .flake { animation: none; } /* ảnh nhỏ đứng yên cho nhẹ máy */
+a.field { color: inherit; } a.field .small { color: var(--accent); }
 @keyframes drift { from { transform: translateX(-10px); } to { transform: translateX(26px); } }
 .petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .petals i { position: absolute; top: -14px; width: 11px; height: 9px; border-radius: 80% 10% 80% 30%; background: #f59ab5; opacity: 0; animation: petal 3s linear both; }
@@ -748,6 +760,7 @@ button.chip { font-family: var(--ja); }
   .area-main { align-self: start; padding-bottom: 28px; }
   .area-main .big-start { max-width: 440px; min-height: 60px; }
   .scene > svg { max-height: 34vh; }
+  .places { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0 24px; align-items: start; } .place-now { position: sticky; top: 12px; }
   /* Học: ba nhóm thành ba cột */
   .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
   .tiles .tile-group { grid-template-columns: 1fr; gap: 10px; }
