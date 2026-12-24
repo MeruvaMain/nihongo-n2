@@ -9,6 +9,12 @@ const git = (path) => execFileSync('git', ['show', `${ref}:${path}`], { maxBuffe
 let keep = [];
 try {
   const names = new Set(git('site/index.html').toString().match(/assets\/[\w.-]+\.(?:js|css)/g) ?? []);
+  // phần tải sau (đăng nhập) chỉ được nhắc tên bên trong file JS chính
+  const listed = execFileSync('git', ['ls-tree', '--name-only', ref, 'site/assets/']).toString().trim().split('\n').map((f) => f.slice(5));
+  for (const main of [...names]) if (main.endsWith('.js')) {
+    const code = git('site/' + main).toString();
+    for (const f of listed) if (code.includes(f.slice(7))) names.add(f);
+  }
   keep = [...names].map((name) => [name, git('site/' + name)]);
 } catch {
   console.warn(`Không đọc được site/ ở ${ref}, bỏ qua bước giữ file cũ.`);

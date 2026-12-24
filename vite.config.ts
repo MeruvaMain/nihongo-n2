@@ -1,13 +1,40 @@
 /// <reference types="vitest/config" />
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
-export default defineConfig({
+/**
+ * Hàng rào của trình duyệt (CSP): chỉ chạy mã của chính app, chỉ gửi dữ liệu về app và Firebase.
+ * Lỡ có mã lạ lọt vào trang thì cũng không gửi được dữ liệu người dùng đi nơi khác.
+ */
+function csp(emulator: boolean): Plugin {
+  const cloud = ['https://identitytoolkit.googleapis.com', 'https://securetoken.googleapis.com', 'https://firestore.googleapis.com'];
+  const policy = [
+    "default-src 'none'",
+    "script-src 'self'",
+    "style-src 'self' 'unsafe-inline'",
+    "img-src 'self' data: blob:",
+    "font-src 'self'",
+    "manifest-src 'self'",
+    "worker-src 'self'",
+    `connect-src 'self' ${(emulator ? ['http://127.0.0.1:9099', 'http://127.0.0.1:8085'] : cloud).join(' ')}`,
+    "form-action 'none'",
+    "base-uri 'none'"
+  ].join('; ');
+  return {
+    name: 'csp',
+    apply: 'build',
+    transformIndexHtml: () => [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: policy }, injectTo: 'head-prepend' }]
+  };
+}
+
+export default defineConfig(({ mode }) => ({
   root: 'app',
+  envDir: '..', // .env nằm ở thư mục gốc
   base: './',
   build: { outDir: '../dist', emptyOutDir: true },
   plugins: [
+    csp(loadEnv(mode, '.').VITE_FIREBASE_EMULATOR === '1'),
     react(),
     VitePWA({
       registerType: 'autoUpdate',
@@ -48,4 +75,4 @@ export default defineConfig({
     })
   ],
   test: { root: '.', include: ['app/src/**/*.test.ts', 'scripts/**/*.test.ts'] }
-});
+}));

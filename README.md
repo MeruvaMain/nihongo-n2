@@ -61,6 +61,13 @@ Chưa làm: phân tích điểm yếu. N1 mới có một đề thi thử đầy
 - **Nghe rảnh tay**: `app/src/modules/listen.tsx`. Giọng đọc của trình duyệt dừng khi khóa màn hình.
 - **Lối tắt và Chia sẻ** (Android, khi đã cài app): khai báo trong `vite.config.ts`.
 
+## Tài khoản và database
+
+- Trang `#/account`: đăng nhập, tạo tài khoản, xác nhận qua mail, quên mật khẩu, tải dữ liệu, xóa tài khoản. Không bắt buộc, chưa đăng nhập vẫn học được.
+- Dùng Firebase (Authentication + Firestore). Chưa có `.env` thì phần này tắt hẳn. Cách bật và cách dữ liệu được bảo vệ: [docs/tai-khoan.md](docs/tai-khoan.md).
+- Tiến độ lưu trên máy trước, tự đưa lên tài khoản sau mỗi phần học; hai máy cùng học thì được gộp (`lib/sync-merge.ts`).
+- Luật khóa database ở `firestore.rules`, thử bằng `npm run test:rules`.
+
 ## Dữ liệu
 
 ```

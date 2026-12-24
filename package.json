@@ -15,12 +15,14 @@
     "preview": "vite preview",
     "serve": "vite --port 5173 --strictPort",
     "test": "vitest run",
+    "test:rules": "node scripts/test-rules.mjs",
     "icons": "powershell -ExecutionPolicy Bypass -File scripts/make-icons.ps1",
     "site": "npm run build && node scripts/publish-site.mjs"
   },
   "dependencies": {
     "dexie": "^4.4.7",
     "dexie-react-hooks": "^4.4.0",
+    "firebase": "^13.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^6.0.1",

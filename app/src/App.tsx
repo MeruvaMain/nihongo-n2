@@ -21,6 +21,8 @@ import { SettingsPage } from './modules/settings';
 import { ReviewPage } from './modules/srs';
 import { ListenPage } from './modules/listen';
 import { BlockRunner, StartPage, TodayPage } from './modules/today';
+import { AccountPage, PrivacyPage, SKIP } from './modules/account';
+import { REPLACED, useAccount } from './lib/account';
 
 setFuzz(true);
 
@@ -149,6 +151,10 @@ function Route({ path }: { path: string }) {
       return <PlacesPage />;
     case 'settings':
       return <SettingsPage />;
+    case 'account':
+      return <AccountPage view={b} />;
+    case 'privacy':
+      return <PrivacyPage />;
     default:
       return <TodayPage />;
   }
@@ -173,6 +179,20 @@ export function App() {
   const [error, setError] = useState('');
 
   const reload = useCallback(async () => setStore(await loadContent(calWeek)), [calWeek]);
+  const account = useAccount();
+  useEffect(() => {
+    const f = () => void reload();
+    addEventListener(REPLACED, f);
+    return () => removeEventListener(REPLACED, f);
+  }, [reload]);
+  useEffect(() => {
+    // người mới tinh: mở trang đăng nhập một lần, có nút bỏ qua để học luôn
+    if (path !== '/' || account.status !== 'out' || localStorage.getItem(SKIP)) return;
+    void Promise.all([db.cards.count(), db.sessions.count()]).then(([c, s]) => {
+      if (c + s === 0) location.replace('#/account');
+      else localStorage.setItem(SKIP, '1');
+    });
+  }, [path, account.status]);
   const includeDraft = !!settings?.includeDraft;
   const week = useLiveQuery(async () => {
     if (!store) return undefined;
@@ -251,7 +271,7 @@ export function App() {
             <small>N3 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && ['/account', '/privacy', '/places'].includes(tab)) || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

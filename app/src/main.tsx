@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import { App } from './App';
+import { startAccount } from './lib/account';
 import { sharedText } from './lib/share';
 import { QUERY_KEY } from './modules/library';
 import './styles.css';
@@ -15,4 +16,5 @@ if (location.search) {
   history.replaceState(null, '', location.pathname + (text ? '#/search' : location.hash));
 }
 
+startAccount();
 createRoot(document.getElementById('root')!).render(<App />);

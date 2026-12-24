@@ -1,0 +1,49 @@
+rules_version = '2';
+// Luật khóa dữ liệu khách hàng. Mặc định: cấm hết. Mỗi người chỉ mở được đúng ngăn của mình,
+// và chỉ sau khi đã bấm link xác nhận trong mail.
+// Sửa file này thì chạy `npm run test:rules` rồi mới dán lên Firebase.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.email_verified == true;
+    }
+
+    match /users/{uid} {
+      function validProfile(d) {
+        return d.keys().hasOnly(['name', 'policy', 'createdAt'])
+          && d.keys().hasAll(['name', 'policy', 'createdAt'])
+          && d.name is string && d.name.size() <= 60
+          && d.policy is string && d.policy.size() <= 20
+          && d.createdAt is timestamp;
+      }
+      // Chỉ `get` (biết đúng uid của mình), không bao giờ `list`: không ai liệt kê được danh sách khách hàng.
+      allow get, delete: if isOwner(uid);
+      allow create: if isOwner(uid) && validProfile(request.resource.data) && request.resource.data.createdAt == request.time;
+      allow update: if isOwner(uid) && validProfile(request.resource.data) && request.resource.data.createdAt == resource.data.createdAt;
+
+      // Tiến độ học: `head` là số hiệu bản lưu, `p0`…`p9` là nội dung đã nén.
+      match /sync/head {
+        function validHead(d) {
+          return d.keys().hasOnly(['rev', 'parts', 'updatedAt'])
+            && d.rev is int && d.rev > 0
+            && d.parts is int && d.parts >= 1 && d.parts <= 10
+            && d.updatedAt == request.time;
+        }
+        allow get, delete: if isOwner(uid);
+        // rev phải tăng đúng 1: máy cầm bản cũ không ghi đè được bản mới
+        allow create: if isOwner(uid) && validHead(request.resource.data) && request.resource.data.rev == 1;
+        allow update: if isOwner(uid) && validHead(request.resource.data) && request.resource.data.rev == resource.data.rev + 1;
+      }
+      match /sync/{part} {
+        allow get, delete: if isOwner(uid) && part.matches('p[0-9]');
+        allow create, update: if isOwner(uid) && part.matches('p[0-9]')
+          && request.resource.data.keys().hasOnly(['rev', 'data'])
+          && request.resource.data.rev is int
+          && request.resource.data.data is bytes
+          && request.resource.data.data.size() <= 900000;
+      }
+    }
+  }
+}
