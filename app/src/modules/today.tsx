@@ -10,7 +10,7 @@ import { addStudySeconds, finishSession, getSession, setBlock, setMode } from '.
 import { BLOCK_INFO, COMEBACK_AFTER_DAYS, COMEBACK_CARDS, daysAway, planDay, registrationReminder, type Block } from '../lib/scheduler';
 import { isMature, type StoredCard } from '../lib/fsrs';
 import { PACES, setPace, updateSettings } from '../lib/settings';
-import { computeStreak, tiktokLimit } from '../lib/stats';
+import { computeStreak, isStudied, tiktokLimit } from '../lib/stats';
 import { GrammarBlock } from './grammar';
 import { CheckBlock, ListeningBlock, MistakesBlock, WeekTestBlock } from './quizzes';
 import { ReadingBlock } from './reading';
@@ -22,8 +22,6 @@ function useSession() {
   const { today } = useApp();
   return useLiveQuery(() => getSession(today), [today]);
 }
-
-const isStudied = (s: SessionRow) => s.seconds >= 60 || s.reviewed > 0;
 
 /** Kế hoạch hôm nay theo nhịp học; nghỉ từ 3 ngày trở lên thì chuyển sang phiên quay lại 5 phút. */
 function usePlan() {

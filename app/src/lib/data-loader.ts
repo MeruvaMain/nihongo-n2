@@ -1,5 +1,5 @@
 // Tải manifest + gói dữ liệu theo cấp vào IndexedDB (F-81). Tiến độ khớp theo id nên không bị mất khi cập nhật.
-import { db, type ContentRow } from './db';
+import { contentDb, db, type ContentRow } from './db';
 import type { ContentKind, Curriculum, Grammar, Kanji, Manifest, Question, Reading, Vocab } from './types';
 
 export interface ContentStore {
@@ -40,9 +40,9 @@ async function fetchPack(manifest: Manifest, lvl: string): Promise<ContentRow[] 
 }
 
 async function savePack(lvl: string, rows: ContentRow[]) {
-  await db.transaction('rw', db.content, async () => {
-    await db.content.where('level').equals(lvl).delete();
-    await db.content.bulkPut(rows);
+  await contentDb.transaction('rw', contentDb.content, async () => {
+    await contentDb.content.where('level').equals(lvl).delete();
+    await contentDb.content.bulkPut(rows);
   });
 }
 
@@ -50,7 +50,7 @@ export async function installData(manifest: Manifest, levels: string[]) {
   // Tải hết cùng lúc rồi mới ghi: nhanh hơn, và mất mạng giữa chừng thì dữ liệu cũ còn nguyên.
   const [curriculum, packs] = await Promise.all([getJson<Curriculum>(manifest.curriculum), Promise.all(levels.map((l) => fetchPack(manifest, l)))]);
   for (const [i, rows] of packs.entries()) if (rows) await savePack(levels[i], rows);
-  await db.meta.bulkPut([
+  await contentDb.meta.bulkPut([
     { key: 'manifest', value: manifest },
     { key: 'curriculum', value: curriculum },
     { key: 'levels', value: levels }
@@ -61,8 +61,8 @@ export async function installData(manifest: Manifest, levels: string[]) {
 export async function checkForUpdate(week: number): Promise<string | null> {
   if (typeof navigator !== 'undefined' && !navigator.onLine) return null;
   const manifest = await getJson<Manifest>('manifest.json');
-  const cur = (await db.meta.get('manifest'))?.value as Manifest | undefined;
-  const have = ((await db.meta.get('levels'))?.value as string[] | undefined) ?? [];
+  const cur = (await contentDb.meta.get('manifest'))?.value as Manifest | undefined;
+  const have = ((await contentDb.meta.get('levels'))?.value as string[] | undefined) ?? [];
   const need = [...new Set([...have, ...levelsNeeded(week)])].filter((l) => manifest.packs[l]);
   const missing = need.filter((l) => !have.includes(l));
   if (cur?.dataVersion === manifest.dataVersion && !missing.length) return null;
@@ -71,13 +71,13 @@ export async function checkForUpdate(week: number): Promise<string | null> {
 }
 
 export async function loadContent(week: number): Promise<ContentStore> {
-  if (!(await db.meta.get('manifest'))) {
+  if (!(await contentDb.meta.get('manifest'))) {
     const manifest = await getJson<Manifest>('manifest.json');
     await installData(manifest, levelsNeeded(week).filter((l) => manifest.packs[l]));
   }
-  const manifest = (await db.meta.get('manifest'))!.value as Manifest;
-  const curriculum = (await db.meta.get('curriculum'))!.value as Curriculum;
-  const levels = ((await db.meta.get('levels'))?.value as string[]) ?? [];
+  const manifest = (await contentDb.meta.get('manifest'))!.value as Manifest;
+  const curriculum = (await contentDb.meta.get('curriculum'))!.value as Curriculum;
+  const levels = ((await contentDb.meta.get('levels'))?.value as string[]) ?? [];
   const store: ContentStore = {
     version: manifest.dataVersion,
     vocab: new Map(),
@@ -88,7 +88,7 @@ export async function loadContent(week: number): Promise<ContentStore> {
     curriculum,
     levels
   };
-  const all = await db.content.toArray();
+  const all = await contentDb.content.toArray();
   for (const row of all) {
     const map = (row.kind === 'question' ? store.questions : store[row.kind]) as Map<string, unknown>;
     map.set(row.id, row.data);

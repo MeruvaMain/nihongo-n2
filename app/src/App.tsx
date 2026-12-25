@@ -24,8 +24,10 @@ import { SettingsPage } from './modules/settings';
 import { ReviewPage } from './modules/srs';
 import { ListenPage } from './modules/listen';
 import { BlockRunner, StartPage, TodayPage } from './modules/today';
-import { AccountPage, PrivacyPage, SKIP } from './modules/account';
-import { REPLACED, useAccount } from './lib/account';
+import { SlotPage, TEAM_SEEN, TeamPage } from './modules/team';
+import { memberId } from './lib/member';
+import { REPLACED } from './lib/team';
+import { SLOTS } from './lib/team-logic';
 
 setFuzz(true);
 
@@ -160,10 +162,8 @@ function Route({ path }: { path: string }) {
       return <PlacesPage />;
     case 'settings':
       return <SettingsPage />;
-    case 'account':
-      return <AccountPage view={b} />;
-    case 'privacy':
-      return <PrivacyPage />;
+    case 'team':
+      return Number(b) >= 1 && Number(b) <= SLOTS ? <SlotPage key={b} slot={Number(b)} /> : <TeamPage />;
     default:
       return <TodayPage />;
   }
@@ -174,6 +174,7 @@ const NAV: [string, string, string][] = [
   ['/library', '学', 'Học'],
   ['/search', '探', 'Tra cứu'],
   ['/progress', '進', 'Tiến độ'],
+  ['/team', '組', 'Nhóm'],
   ['/settings', '設', 'Cài đặt']
 ];
 
@@ -188,20 +189,15 @@ export function App() {
   const [error, setError] = useState('');
 
   const reload = useCallback(async () => setStore(await loadContent(calWeek)), [calWeek]);
-  const account = useAccount();
   useEffect(() => {
     const f = () => void reload();
     addEventListener(REPLACED, f);
     return () => removeEventListener(REPLACED, f);
   }, [reload]);
   useEffect(() => {
-    // người mới tinh: mở trang đăng nhập một lần, có nút bỏ qua để học luôn
-    if (path !== '/' || account.status !== 'out' || localStorage.getItem(SKIP)) return;
-    void Promise.all([db.cards.count(), db.sessions.count()]).then(([c, s]) => {
-      if (c + s === 0) location.replace('#/account');
-      else localStorage.setItem(SKIP, '1');
-    });
-  }, [path, account.status]);
+    // chưa chọn khung: mở bảng 11 khung một lần, có nút để sau
+    if (path === '/' && !memberId && !localStorage.getItem(TEAM_SEEN)) location.replace('#/team');
+  }, [path]);
   const includeDraft = !!settings?.includeDraft;
   const week = useLiveQuery(async () => {
     if (!store) return undefined;
@@ -280,7 +276,7 @@ export function App() {
             <small>N3 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && ['/account', '/privacy', '/places'].includes(tab)) || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

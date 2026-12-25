@@ -2,7 +2,6 @@
 import { useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Page } from '../components';
-import { useAccount } from '../lib/account';
 import { useApp } from '../lib/app-context';
 import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
 import { checkForUpdate } from '../lib/data-loader';
@@ -12,6 +11,7 @@ import { googleCalendarUrl, reminderIcs } from '../lib/reminder';
 import { LANDMARKS } from '../lib/landmarks';
 import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
 import { monthsToLearn } from '../lib/stats';
+import { myRow, useTeam } from '../lib/team';
 
 /** Nhắc học qua lịch của máy. App không tự gửi thông báo và không bật sẵn. */
 function Reminder() {
@@ -47,8 +47,9 @@ function Reminder() {
 
 export function SettingsPage() {
   const { settings, store, calWeek, reload } = useApp();
-  const account = useAccount();
-  const signedIn = account.status === 'in';
+  const team = useTeam();
+  const me = myRow(team.rows);
+  const online = team.status === 'on' && !!me && !me.gone;
   const [msg, setMsg] = useState('');
   const file = useRef<HTMLInputElement>(null);
   const counts = useLiveQuery(async () => ({ cards: await db.cards.count(), reviews: await db.reviews.count(), sessions: await db.sessions.count() }), []);
@@ -93,17 +94,13 @@ export function SettingsPage() {
 
   return (
     <Page title="Cài đặt" wide>
-      {account.status !== 'off' && (
-        <a className="card account-link" href="#/account">
-          <span className="grow">
-            <b>{account.status === 'out' || account.status === 'loading' ? 'Đăng nhập' : account.name || 'Tài khoản'}</b>
-            <span className="small muted mail">
-              {signedIn ? account.email : account.status === 'unverified' ? 'Còn một bước: xác nhận email' : account.status === 'out' ? 'Giữ tiến độ khi đổi máy hoặc mất máy' : account.email}
-            </span>
-          </span>
-          <span aria-hidden="true">›</span>
-        </a>
-      )}
+      <a className="card account-link" href={me ? `#/team/${me.slot}` : '#/team'}>
+        <span className="grow">
+          <b>{me ? me.name : 'Chọn khung của bạn'}</b>
+          <span className="small muted">{me ? `Khung ${me.slot} · ${me.level}${online ? ' · lưu trên Supabase' : ''}` : 'Mỗi người một khung, tiến độ tách riêng'}</span>
+        </span>
+        <span aria-hidden="true">›</span>
+      </a>
       <div className="cols">
       <div>
       <section className="card">
@@ -189,7 +186,7 @@ export function SettingsPage() {
       <section className="card">
         <b>Sao lưu tiến độ</b>
         <div className="small muted">
-          {signedIn ? 'Tiến độ đang được lưu vào tài khoản' : 'Tiến độ chỉ nằm trên máy này'}: {counts?.cards ?? 0} thẻ, {counts?.reviews ?? 0} lượt ôn, {counts?.sessions ?? 0} ngày học. Lần sao lưu gần nhất:{' '}
+          {online ? 'Tiến độ đang được lưu trên Supabase' : 'Tiến độ chỉ nằm trên máy này'}: {counts?.cards ?? 0} thẻ, {counts?.reviews ?? 0} lượt ôn, {counts?.sessions ?? 0} ngày học. Lần sao lưu gần nhất:{' '}
           {settings.lastBackup ? fmtVi(settings.lastBackup) : 'chưa có'}. Trên iPhone hãy cài app lên màn hình chính để dữ liệu không bị xóa.
         </div>
         <div className="row wrap">
@@ -227,7 +224,7 @@ export function SettingsPage() {
         <button
           className="btn danger"
           onClick={async () => {
-            if (confirm(`Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký) trên máy này${signedIn ? ' và trong tài khoản' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
+            if (confirm(`Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký) ${me ? ` của ${me.name}` : ''} trên máy này${online ? ' và trên Supabase' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
               await resetProgress();
               setMsg('Đã xóa tiến độ.');
             }
@@ -239,7 +236,7 @@ export function SettingsPage() {
       </div>
       </div>
       <p className="small muted center">
-        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không dùng công cụ phân tích. <a href="#/privacy">Quyền riêng tư</a>
+        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không dùng công cụ phân tích.
       </p>
     </Page>
   );

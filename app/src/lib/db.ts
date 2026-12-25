@@ -1,6 +1,7 @@
 // IndexedDB qua Dexie. Nội dung học (content/meta) tách khỏi tiến độ cá nhân (các bảng còn lại).
 import Dexie, { type EntityTable } from 'dexie';
 import type { ReviewEntry, StoredCard } from './fsrs';
+import { BASE_DB, currentDb } from './member';
 import type { ContentKind, Skill } from './types';
 
 export interface ContentRow { id: string; kind: ContentKind; level: string; data: unknown }
@@ -47,7 +48,7 @@ export interface AttemptRow {
 export interface TrackerRow { week: number; overrides: Record<string, boolean> }
 export interface SettingRow { key: string; value: unknown }
 
-export const db = new Dexie('nihongo-n2') as Dexie & {
+type AppDb = Dexie & {
   content: EntityTable<ContentRow, 'id'>;
   meta: EntityTable<MetaRow, 'key'>;
   cards: EntityTable<StoredCard, 'id'>;
@@ -60,18 +61,27 @@ export const db = new Dexie('nihongo-n2') as Dexie & {
   settings: EntityTable<SettingRow, 'key'>;
 };
 
-db.version(1).stores({
-  content: 'id, kind, level',
-  meta: 'key',
-  cards: 'id, itemId, kind, dueTs, state, introducedOn',
-  reviews: '++id, cardId, itemId, ts, date',
-  sessions: 'date',
-  tiktok: 'date',
-  mistakes: 'id, skill, lastTs',
-  attempts: '++id, kind, refId, date',
-  tracker: 'week',
-  settings: 'key'
-});
+function open(name: string): AppDb {
+  const d = new Dexie(name) as AppDb;
+  d.version(1).stores({
+    content: 'id, kind, level',
+    meta: 'key',
+    cards: 'id, itemId, kind, dueTs, state, introducedOn',
+    reviews: '++id, cardId, itemId, ts, date',
+    sessions: 'date',
+    tiktok: 'date',
+    mistakes: 'id, skill, lastTs',
+    attempts: '++id, kind, refId, date',
+    tracker: 'week',
+    settings: 'key'
+  });
+  return d;
+}
+
+/** Tiến độ của người đang mở khung. */
+export const db = open(currentDb);
+/** Bài học, dùng chung cho mọi khung trên máy. */
+export const contentDb = currentDb === BASE_DB ? db : open(BASE_DB);
 
 /** Các bảng thuộc "tiến độ cá nhân" – được sao lưu/khôi phục. */
 export const PROGRESS_TABLES = ['cards', 'reviews', 'sessions', 'tiktok', 'mistakes', 'attempts', 'tracker', 'settings'] as const;

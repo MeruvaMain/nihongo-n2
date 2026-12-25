@@ -22,6 +22,9 @@ export function computeStreak(studied: Set<string>, today: string): { streak: nu
   return { streak, missedInRow: missedInRow < 0 ? missed : missedInRow };
 }
 
+/** Ngày có học: từ 1 phút hoặc có ôn thẻ. */
+export const isStudied = (s: { seconds: number; reviewed: number }) => s.seconds >= 60 || s.reviewed > 0;
+
 /** F-72: giới hạn TikTok theo chương trình 28 ngày. null = tuần 1 chỉ ghi nhận. */
 export function tiktokLimit(start: string | null, date: string): number | null {
   if (!start) return null;

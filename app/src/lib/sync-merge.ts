@@ -1,4 +1,4 @@
-// Gộp tiến độ học của hai máy cùng một tài khoản. Hàm thuần, không đụng database.
+// Gộp tiến độ học của hai máy cùng mở một khung. Hàm thuần, không đụng database.
 import type { AttemptRow, MistakeRow, SessionRow, SettingRow, TiktokRow, TrackerRow } from './db';
 import type { ReviewEntry, StoredCard } from './fsrs';
 import type { SavedWord } from './saved';
@@ -74,8 +74,8 @@ function mergeSetting(m: SettingRow, t: SettingRow, preferTheirs: boolean): Sett
 }
 
 /**
- * Gộp bản trên máy (`mine`) với bản trong tài khoản (`theirs`): không bỏ lượt ôn nào, thẻ thì lấy lần ôn sau cùng.
- * `preferTheirs`: máy vừa đăng nhập lần đầu, cài đặt lấy theo tài khoản.
+ * Gộp bản trên máy (`mine`) với bản trên Supabase (`theirs`): không bỏ lượt ôn nào, thẻ thì lấy lần ôn sau cùng.
+ * `preferTheirs`: máy vừa mở khung này lần đầu, cài đặt lấy theo Supabase.
  */
 export function mergeTables(mine: Tables, theirs: Tables, preferTheirs = false): Tables {
   return normalize({

@@ -3,6 +3,7 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { Empty, McqView, Page, mmss, useStopwatch } from '../components';
+import { ownKey } from '../lib/member';
 import { go, useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { recordAttempt } from '../lib/progress';
@@ -131,7 +132,7 @@ export function MockPage({ id }: { id?: string }) {
 
 /** Bài thi đang làm dở, để lỡ thoát ra vẫn làm tiếp được. */
 type Saved = { i: number; score: Record<SectionKey, { ok: number; n: number }>; sec: number };
-const savedKey = (set: string) => `mock-progress:${set}`;
+const savedKey = (set: string) => ownKey(`mock-progress:${set}`);
 function loadSaved(set: string, total: number): Saved | null {
   try {
     const s = JSON.parse(localStorage.getItem(savedKey(set)) ?? 'null') as Saved | null;

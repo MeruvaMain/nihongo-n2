@@ -1,6 +1,7 @@
 // Từ đã lưu (☆): từ gặp ở bất cứ đâu, kể cả ngoài gói học. Không vào lịch ôn, chỉ để xem lại và nghe.
 // Nằm trong bảng settings nên đi cùng file sao lưu.
 import { useLiveQuery } from 'dexie-react-hooks';
+import { ownKey } from './member';
 import { db } from './db';
 
 export interface SavedWord {
@@ -30,7 +31,7 @@ export function toggleSaved(w: Omit<SavedWord, 'ts'>) {
 }
 
 // ----- Từ khóa tra gần đây: chỉ nhớ trên máy này -----
-const RECENT = 'recent-search';
+const RECENT = ownKey('recent-search');
 export function recentSearches(): string[] {
   try {
     const v = JSON.parse(localStorage.getItem(RECENT) ?? '[]');

@@ -65,12 +65,13 @@ Chưa làm: N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp 
 - **Nhắc học**: `app/src/lib/reminder.ts` tạo sự kiện lặp trong lịch của người học (file .ics hoặc Google Calendar). App không gửi thông báo.
 - **Lối tắt và Chia sẻ** (Android, khi đã cài app): khai báo trong `vite.config.ts`.
 
-## Tài khoản và database
+## Nhóm 11 khung
 
-- Trang `#/account`: đăng nhập, tạo tài khoản, xác nhận qua mail, quên mật khẩu, tải dữ liệu, xóa tài khoản. Không bắt buộc, chưa đăng nhập vẫn học được.
-- Dùng Supabase (Auth + Postgres). Chưa có `.env` thì phần này tắt hẳn. Cách bật và cách dữ liệu được bảo vệ: [docs/tai-khoan.md](docs/tai-khoan.md).
-- Tiến độ lưu trên máy trước, tự đưa lên tài khoản sau mỗi phần học; hai máy cùng học thì được gộp (`lib/sync-merge.ts`).
-- Bảng và luật khóa ở `supabase/schema.sql`, thử bằng `npm run test:db` (chạy trên Postgres ngay trong máy, không cần mạng).
+- Trang `#/team`: 11 khung, trình độ N5–N1 và chuyên cần 7 ngày qua. Không có đăng nhập.
+- Mỗi khung một database riêng trong trình duyệt (`lib/member.ts`); bài học dùng chung ở database gốc `nihongo-n2`.
+- Lưu lên Supabase khi có `.env` và máy đã mở link nhóm. Cách bật và ai xem được gì: [docs/nhom.md](docs/nhom.md).
+- Tiến độ lưu trên máy trước, tự đưa lên sau mỗi phần học; hai máy cùng một khung thì được gộp (`lib/sync-merge.ts`).
+- Bảng, hàm và luật khóa ở `supabase/schema.sql`, thử bằng `npm run test:db` (Postgres ngay trong máy, không cần mạng).
 
 ## Dữ liệu
 

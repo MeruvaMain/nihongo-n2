@@ -7,7 +7,7 @@ import { db } from '../lib/db';
 import { addDays, fmtShort, fmtVi, keyToUtc } from '../lib/dates';
 import { isMature } from '../lib/fsrs';
 import { PACES, updateSettings } from '../lib/settings';
-import { computeStreak, MILESTONES, minutesByWeek, retention, tiktokLimit, weekRange } from '../lib/stats';
+import { computeStreak, isStudied, MILESTONES, minutesByWeek, retention, tiktokLimit, weekRange } from '../lib/stats';
 import { daysToExam, nextExam, registrationReminder, TOTAL_WEEKS } from '../lib/scheduler';
 
 export function ProgressPage() {
@@ -131,7 +131,7 @@ function Stats() {
     const sessions = await db.sessions.toArray();
     const cards = await db.cards.toArray();
     const reviews = await db.reviews.toArray();
-    const studied = new Set(sessions.filter((x) => x.seconds >= 60 || x.reviewed > 0).map((x) => x.date));
+    const studied = new Set(sessions.filter(isStudied).map((x) => x.date));
     return {
       byWeek: minutesByWeek(sessions),
       items: new Set(cards.map((c) => c.itemId)).size,
