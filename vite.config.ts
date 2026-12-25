@@ -27,7 +27,14 @@ function csp(cloud = ''): Plugin {
   };
 }
 
-export default defineConfig(({ mode }) => ({
+/** Mọi thứ trong bản dựng đều công khai, nên chỉ nhận Publishable key. Lỡ dán Secret key thì dừng, không dựng. */
+function publicKeyOnly(key = '') {
+  if (key.trim() && !key.trim().startsWith('sb_publishable_')) throw new Error('VITE_SUPABASE_KEY trong .env không phải Publishable key (sb_publishable_…). Dừng để không làm lộ key bí mật.');
+}
+
+export default defineConfig(({ mode }) => {
+  publicKeyOnly(loadEnv(mode, '.').VITE_SUPABASE_KEY);
+  return {
   root: 'app',
   envDir: '..', // .env nằm ở thư mục gốc
   base: './',
@@ -74,4 +81,5 @@ export default defineConfig(({ mode }) => ({
     })
   ],
   test: { root: '.', include: ['app/src/**/*.test.ts', 'scripts/**/*.test.ts'] }
-}));
+};
+});
