@@ -6,16 +6,22 @@ export const SLOTS = 11;
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const;
 export type Level = (typeof LEVELS)[number];
 
+/** Số liệu của mục tiếng Trung. */
+export interface ZhStats { days: string[]; learned: number; lessons: number }
+
 export interface MemberRow {
   id: string;
   /** Số khung, 1–11. */
   slot: number;
   name: string;
-  level: Level;
-  /** Những ngày có học trong 28 ngày gần đây. */
+  /** null: chỉ học tiếng Trung, chưa chọn trình độ tiếng Nhật. */
+  level: Level | null;
+  /** Những ngày có học tiếng Nhật trong 28 ngày gần đây. */
   days: string[];
-  /** Số mục đã học. */
+  /** Số mục tiếng Nhật đã học. */
   learned: number;
+  /** Không có: Supabase chưa chạy bản schema.sql có tiếng Trung. */
+  zh?: ZhStats;
   /** Mới có trên máy này, chưa đưa lên Supabase. */
   local?: boolean;
   /** Vừa đổi tên hoặc trình độ trên máy này, Supabase chưa nhận. */
@@ -55,7 +61,7 @@ export function freeSlot(rows: Pick<MemberRow, 'slot'>[], want = 1): number | nu
  * `me` không còn trên Supabase: khung đã bị để trống ở máy khác, đánh dấu chứ không quên, vì tiến độ vẫn nằm trên máy.
  */
 export function mergeBoard(server: MemberRow[], here: MemberRow[], me: string | null = null): MemberRow[] {
-  const out = server.map(({ id, slot, name, level, days, learned }) => ({ id, slot, name, level, days, learned }) as MemberRow);
+  const out = server.map(({ id, slot, name, level, days, learned, zh }): MemberRow => ({ id, slot, name, level, days, learned, ...(zh && { zh }) }));
   for (const r of here) {
     const same = out.find((x) => x.id === r.id);
     if (same && r.dirty) Object.assign(same, { name: r.name, level: r.level, dirty: true });

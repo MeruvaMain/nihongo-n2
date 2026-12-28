@@ -89,6 +89,7 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 
 ### Mục tiếng Trung (`#/zh`)
 
+- Hai tiếng tách hẳn trong một app: mở lên thì chọn tiếng (`app/src/choose.tsx`, `app/src/lib/lang.ts`), vào rồi chỉ thấy tiếng đó, đổi tiếng trong Cài đặt. Thẻ, cài đặt, sao lưu và bảng nhóm đều tính riêng từng tiếng.
 - Bài học tự soạn ở `data/curated/zh/` (20 bài, 259 từ, mức HSK 1 bản cũ). `scripts/build-zh.ts` đối chiếu phiên âm từng chữ với CC-CEDICT, kiểm luật biến thanh của 一 và 不, rồi ghi `app/public/data/zh/`.
 - Cần hai nguồn trong `data/raw/zh/`: `cedict/cedict.txt` (CC-CEDICT, tải ở mdbg.net) và `hanzi/package/` (giải nén gói npm `hanzi-writer-data` 2.0.1).
 - Giao diện ở `app/src/zh/`, tải riêng khi mở. Tiến độ nằm ở database `<database của khung>-zh`; khi lưu lên Supabase thì đi chung một gói với tiếng Nhật, trong khóa `zh`.

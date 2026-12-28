@@ -5,23 +5,22 @@ import { Page } from '../components';
 import { useApp } from '../lib/app-context';
 import { downloadBackup, importBackup, resetProgress } from '../lib/backup';
 import { checkForUpdate } from '../lib/data-loader';
-import { db } from '../lib/db';
+import { db, zhDb } from '../lib/db';
 import { fmtVi } from '../lib/dates';
 import { googleCalendarUrl, reminderIcs } from '../lib/reminder';
+import { CHOOSE, TEAM, type Lang } from '../lib/lang';
 import { LANDMARKS } from '../lib/landmarks';
 import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
 import { monthsToLearn } from '../lib/stats';
 import { myRow, useTeam } from '../lib/team';
 
 /** Nhắc học qua lịch của máy. App không tự gửi thông báo và không bật sẵn. */
-function Reminder() {
-  const { settings } = useApp();
+export function Reminder({ lang, time, onTime }: { lang: Lang; time: string; onTime: (t: string) => void }) {
   const home = location.origin + location.pathname;
-  const time = settings.reminderTime;
   const download = () => {
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([reminderIcs(time, home)], { type: 'text/calendar;charset=utf-8' }));
-    a.download = 'nhac-hoc-tieng-nhat.ics';
+    a.href = URL.createObjectURL(new Blob([reminderIcs(time, home, lang)], { type: 'text/calendar;charset=utf-8' }));
+    a.download = lang === 'zh' ? 'nhac-hoc-tieng-trung.ics' : 'nhac-hoc-tieng-nhat.ics';
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   };
@@ -30,10 +29,10 @@ function Reminder() {
       <b>Nhắc học</b>
       <label className="field">
         <span className="grow">Giờ nhắc mỗi ngày</span>
-        <input className="num-input time" type="time" value={time} onChange={(e) => e.target.value && void updateSettings({ reminderTime: e.target.value })} />
+        <input className="num-input time" type="time" value={time} onChange={(e) => e.target.value && onTime(e.target.value)} />
       </label>
       <div className="grid2">
-        <a className="btn" href={googleCalendarUrl(time, home)} target="_blank" rel="noreferrer">
+        <a className="btn" href={googleCalendarUrl(time, home, lang)} target="_blank" rel="noreferrer">
           Google Calendar
         </a>
         <button className="btn" onClick={download}>
@@ -45,14 +44,80 @@ function Reminder() {
   );
 }
 
+/** Khung đang mở và tiếng đang học. */
+export function AccountLink({ lang }: { lang: Lang }) {
+  const team = useTeam();
+  const me = myRow(team.rows);
+  const online = team.status === 'on' && !!me && !me.gone;
+  return (
+    <div className="account-links">
+    <a className="card account-link" href={me ? `${TEAM[lang]}/${me.slot}` : TEAM[lang]}>
+      <span className="grow">
+        <b>{me ? me.name : 'Chọn khung của bạn'}</b>
+        <span className="small muted">{me ? `Khung ${me.slot}${lang === 'ja' && me.level ? ` · ${me.level}` : ''}${online ? ' · lưu trên Supabase' : ''}` : 'Mỗi người một khung, tiến độ tách riêng'}</span>
+      </span>
+      <span aria-hidden="true">›</span>
+    </a>
+    <a className="card account-link" href={CHOOSE}>
+      <span className="grow">
+        <b>Đang học {lang === 'zh' ? 'tiếng Trung' : 'tiếng Nhật'}</b>
+        <span className="small muted">Bấm để chọn tiếng khác. Tiến độ mỗi tiếng giữ riêng.</span>
+      </span>
+      <span aria-hidden="true">›</span>
+    </a>
+    </div>
+  );
+}
+
+export function BackupCard({ lang, lastBackup, online, onMsg, onRestored }: { lang: Lang; lastBackup: string | null; online: boolean; onMsg: (s: string) => void; onRestored?: () => Promise<void> }) {
+  const file = useRef<HTMLInputElement>(null);
+  const d = lang === 'zh' ? zhDb : db;
+  const counts = useLiveQuery(async () => ({ cards: await d.cards.count(), reviews: await d.reviews.count(), sessions: await d.sessions.count() }), [d]);
+  return (
+    <section className="card">
+      <b>Sao lưu tiến độ {lang === 'zh' ? 'tiếng Trung' : 'tiếng Nhật'}</b>
+      <div className="small muted">
+        {online ? 'Tiến độ đang được lưu trên Supabase' : 'Tiến độ chỉ nằm trên máy này'}: {counts?.cards ?? 0} thẻ, {counts?.reviews ?? 0} lượt ôn, {counts?.sessions ?? 0} ngày học. Lần sao lưu gần nhất:{' '}
+        {lastBackup ? fmtVi(lastBackup) : 'chưa có'}. Trên iPhone hãy cài app lên màn hình chính để dữ liệu không bị xóa.
+      </div>
+      <div className="row wrap">
+        <button className="btn primary" onClick={() => void downloadBackup(lang).then(() => onMsg('Đã xuất file sao lưu.'))}>
+          Xuất file JSON
+        </button>
+        <button className="btn" onClick={() => file.current?.click()}>
+          Nhập từ file…
+        </button>
+        <input
+          ref={file}
+          type="file"
+          accept="application/json,.json"
+          hidden
+          onChange={async (e) => {
+            const input = e.target;
+            const f = input.files?.[0];
+            input.value = ''; // để chọn lại đúng file đó vẫn nhận
+            if (!f) return;
+            if (!confirm('Nhập file sẽ thay tiến độ hiện tại trên máy này bằng tiến độ trong file. Tiếp tục?')) return;
+            try {
+              const n = await importBackup(await f.text());
+              onMsg(`Đã khôi phục ${n.langs}: ${n.cards} thẻ, ${n.reviews} lượt ôn, ${n.sessions} ngày học.`);
+              await onRestored?.();
+            } catch (err) {
+              onMsg(`Lỗi: ${(err as Error).message}`);
+            }
+          }}
+        />
+      </div>
+    </section>
+  );
+}
+
 export function SettingsPage() {
   const { settings, store, calWeek, reload } = useApp();
   const team = useTeam();
   const me = myRow(team.rows);
   const online = team.status === 'on' && !!me && !me.gone;
   const [msg, setMsg] = useState('');
-  const file = useRef<HTMLInputElement>(null);
-  const counts = useLiveQuery(async () => ({ cards: await db.cards.count(), reviews: await db.reviews.count(), sessions: await db.sessions.count() }), []);
   const set = (patch: Partial<Settings>) => void updateSettings(patch);
   const num = (key: keyof Settings, label: string, min: number, max: number) => (
     <label className="field">
@@ -94,13 +159,7 @@ export function SettingsPage() {
 
   return (
     <Page title="Cài đặt" wide>
-      <a className="card account-link" href={me ? `#/team/${me.slot}` : '#/team'}>
-        <span className="grow">
-          <b>{me ? me.name : 'Chọn khung của bạn'}</b>
-          <span className="small muted">{me ? `Khung ${me.slot} · ${me.level}${online ? ' · lưu trên Supabase' : ''}` : 'Mỗi người một khung, tiến độ tách riêng'}</span>
-        </span>
-        <span aria-hidden="true">›</span>
-      </a>
+      <AccountLink lang="ja" />
       <div className="cols">
       <div>
       <section className="card">
@@ -129,7 +188,7 @@ export function SettingsPage() {
         {check('cardCompound', 'Thẻ đọc Kanji trong từ ghép')}
         {check('cardListen', 'Thẻ nghe (âm thanh → từ)', 'cần giọng tiếng Nhật')}
       </section>
-      <Reminder />
+      <Reminder lang="ja" time={settings.reminderTime} onTime={(reminderTime) => set({ reminderTime })} />
       </div>
       <div>
       <section className="card">
@@ -183,49 +242,15 @@ export function SettingsPage() {
           Kiểm tra dữ liệu mới
         </button>
       </section>
-      <section className="card">
-        <b>Sao lưu tiến độ</b>
-        <div className="small muted">
-          {online ? 'Tiến độ đang được lưu trên Supabase' : 'Tiến độ chỉ nằm trên máy này'}: {counts?.cards ?? 0} thẻ, {counts?.reviews ?? 0} lượt ôn, {counts?.sessions ?? 0} ngày học. Lần sao lưu gần nhất:{' '}
-          {settings.lastBackup ? fmtVi(settings.lastBackup) : 'chưa có'}. Trên iPhone hãy cài app lên màn hình chính để dữ liệu không bị xóa.
-        </div>
-        <div className="row wrap">
-          <button className="btn primary" onClick={() => void downloadBackup().then(() => setMsg('Đã xuất file sao lưu.'))}>
-            Xuất file JSON
-          </button>
-          <button className="btn" onClick={() => file.current?.click()}>
-            Nhập từ file…
-          </button>
-          <input
-            ref={file}
-            type="file"
-            accept="application/json,.json"
-            hidden
-            onChange={async (e) => {
-              const input = e.target;
-              const f = input.files?.[0];
-              input.value = ''; // để chọn lại đúng file đó vẫn nhận
-              if (!f) return;
-              if (!confirm('Nhập file sẽ thay toàn bộ tiến độ hiện tại trên máy này. Tiếp tục?')) return;
-              try {
-                const n = await importBackup(await f.text());
-                setMsg(`Đã khôi phục: ${n.cards} thẻ, ${n.reviews} lượt ôn, ${n.sessions} ngày học.`);
-                await reload();
-              } catch (err) {
-                setMsg(`Lỗi: ${(err as Error).message}`);
-              }
-            }}
-          />
-        </div>
-      </section>
+      <BackupCard lang="ja" lastBackup={settings.lastBackup} online={online} onMsg={setMsg} onRestored={reload} />
       {msg && <div className="banner info">{msg}</div>}
       <section className="card">
         <b>Vùng nguy hiểm</b>
         <button
           className="btn danger"
           onClick={async () => {
-            if (confirm(`Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký, cả tiếng Nhật và tiếng Trung)${me ? ` của ${me.name}` : ''} trên máy này${online ? ' và trên Supabase' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
-              await resetProgress();
+            if (confirm(`Xóa toàn bộ tiến độ tiếng Nhật (thẻ, lịch sử, nhật ký)${me ? ` của ${me.name}` : ''} trên máy này${online ? ' và trên Supabase' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
+              await resetProgress('ja');
               setMsg('Đã xóa tiến độ.');
             }
           }}
@@ -236,7 +261,7 @@ export function SettingsPage() {
       </div>
       </div>
       <p className="small muted center">
-        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Tiếng Trung: CC-CEDICT (CC BY-SA 4.0), nét chữ <a href="./data/zh/ARPHICPL.TXT">Make Me a Hanzi (Arphic Public License)</a>. Không dùng công cụ phân tích.
+        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không dùng công cụ phân tích.
       </p>
     </Page>
   );

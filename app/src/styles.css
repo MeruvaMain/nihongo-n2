@@ -857,6 +857,17 @@ a.btn { display: block; text-align: center; text-decoration: none; }
 [data-motion='off'] *, [data-motion='off'] *::before { animation: none !important; transition: none !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
 
-/* Chuyển tiếng Nhật / tiếng Trung */
-.lang-switch { display: flex; gap: 4px; width: fit-content; margin: 0 auto 10px; padding: 4px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); }
-.lang-switch a { min-height: 36px; padding: 6px 18px; border-radius: 99px; color: var(--muted); font-size: 0.92rem; } @media (min-width: 1000px) { .today > .lang-switch { grid-area: head; justify-self: center; align-self: center; margin: 0; } } .lang-switch a.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* Màn hình chọn tiếng */
+.choose { min-height: 100dvh; display: flex; flex-direction: column; justify-content: center; gap: 20px; max-width: 900px; margin: 0 auto; padding: calc(24px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+.choose h1 { text-align: center; } .choose-cards { display: grid; gap: 14px; }
+.choose-card { padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: var(--card); color: var(--text); font: inherit; text-align: left; cursor: pointer; box-shadow: 0 6px 22px rgba(0, 0, 0, 0.06); }
+.choose-art { display: block; height: 132px; overflow: hidden; } .choose-art .scene { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; } .choose-art svg { display: block; width: 100%; height: 100%; max-height: none; }
+.choose-text { display: grid; grid-template-columns: auto 1fr; gap: 0 14px; align-items: center; padding: 14px 18px 16px; } .choose-text b { grid-row: span 2; font-size: 1.7rem; color: var(--accent); min-width: 88px; } .choose-name { font-size: 1.12rem; font-weight: 600; }
+.choose-always { display: flex; gap: 10px; align-items: flex-start; justify-content: center; } .choose-always input { width: 22px; height: 22px; accent-color: var(--accent); flex: none; } .choose-always small { display: block; }
+@media (min-width: 720px) { .choose-cards { grid-template-columns: 1fr 1fr; gap: 20px; } .choose-art { height: 210px; } }
+@media (max-height: 480px) { .choose { gap: 10px; padding-block: 10px; } .choose-art { height: 110px; } }
+@media (hover: hover) and (pointer: fine) { .choose-card:hover { border-color: var(--accent); } }
+/* Bảng nhóm tiếng Trung: số bài HSK đã xong */
+.slot-level small { font-size: 0.85rem; font-weight: 400; color: var(--muted); } .slot .progress-line { margin: 0; }
+@media (min-width: 720px) { .account-links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } }
+.card > .small + .row { margin-top: 10px; }

@@ -27,7 +27,7 @@ export function as(pg: PGlite, role: 'anon' | 'authenticated', sql: string, para
   });
 }
 
-const ARGS: Record<string, string> = { code: 'text', member: 'uuid', slot: 'integer', name: 'text', level: 'text', days: 'date[]', learned: 'integer', base: 'integer', data: 'text' };
+const ARGS: Record<string, string> = { code: 'text', member: 'uuid', slot: 'integer', name: 'text', level: 'text', days: 'date[]', learned: 'integer', lessons: 'integer', base: 'integer', data: 'text' };
 /** Gọi hàm bằng JSON, đọc tham số theo đúng cách PostgREST làm. */
 export async function rpc(pg: PGlite, fn: string, args: Record<string, unknown>, role: 'anon' | 'authenticated' = 'anon'): Promise<any> {
   if (!/^\w+$/.test(fn)) throw new Error('tên hàm sai');

@@ -1,7 +1,7 @@
 // M1: Hôm nay – phiên học 15/30/60 phút sinh tự động theo nhịp học (F-01 … F-06).
 import { useEffect, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { LangSwitch, Ring, useStopwatch } from '../components';
+import { Ring, useStopwatch } from '../components';
 import { DayScene } from '../visuals';
 import { go, useApp } from '../lib/app-context';
 import { db, type SessionRow } from '../lib/db';
@@ -82,7 +82,6 @@ export function TodayPage() {
 
   return (
     <div className="page wide today">
-      <LangSwitch on="ja" />
       <header className="today-head">
         <div>
           <div className="muted small">

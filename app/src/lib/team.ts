@@ -4,7 +4,8 @@ import Dexie from 'dexie';
 import { cloudReady } from './cloud-config';
 import { todayKey } from './dates';
 import { BASE_DB, currentDb, forgetMember, memberId, openMember } from './member';
-import { db, PROGRESS_TABLES, zhDb, zhDbName, type AppDb } from './db';
+import { db, PROGRESS_TABLES, zhDb, zhDbName, type AppDb, type SessionRow } from './db';
+import { enterLang, hereLang, HOME, TEAM, teamHash } from './lang';
 import { isStudied } from './stats';
 import { mergeTables, pack, unpack, type Payload, type Tables } from './sync-merge';
 import * as api from './team-api';
@@ -46,6 +47,7 @@ const setMine = (p: Partial<MemberRow>) => patch({ rows: state.rows.map((r) => (
 
 export function errorText(e: unknown): string {
   const m = `${(e as Error)?.name} ${(e as Error)?.message}`;
+  if (m.includes('23502')) return 'Database của nhóm chưa cập nhật cho mục tiếng Trung. Người quản lý cần chạy lại file schema.sql trên Supabase.';
   if (m.includes('team-code')) return 'Link nhóm không đúng hoặc đã được đổi. Bạn xin link mới rồi dán lại nhé.';
   if (m.includes('team-full')) return 'Nhóm đã đủ 11 người. Cần để trống một khung trước.';
   if (m.includes('slot-taken')) return 'Khung này vừa có người nhận. Bạn chọn khung khác nhé.';
@@ -55,14 +57,16 @@ export function errorText(e: unknown): string {
 }
 
 // ----- Khung -----
-/** Số ngày học và số mục đã học của người đang mở khung, tính cả tiếng Nhật lẫn tiếng Trung. */
+/** Ngày học và số mục đã học của người đang mở khung, mỗi tiếng tính riêng. */
 export async function mySummary() {
-  const [sessions, zhSessions, items, zhItems] = await Promise.all([db.sessions.toArray(), zhDb.sessions.toArray(), db.cards.orderBy('itemId').uniqueKeys(), zhDb.cards.count()]);
-  const days = new Set([...sessions, ...zhSessions].filter(isStudied).map((s) => s.date));
-  return { days: recentDays([...days], todayKey()), learned: items.length + zhItems };
+  const [sessions, items, zhSessions, zhLearned, zhTracker] = await Promise.all([db.sessions.toArray(), db.cards.orderBy('itemId').uniqueKeys(), zhDb.sessions.toArray(), zhDb.cards.count(), zhDb.tracker.toArray()]);
+  const days = (s: SessionRow[]) => recentDays(s.filter(isStudied).map((x) => x.date), todayKey());
+  return { days: days(sessions), learned: items.length, zh: { days: days(zhSessions), learned: zhLearned, lessons: zhTracker.filter((t) => t.overrides.done).length } };
 }
 const enter = () => {
-  location.replace('#/');
+  const l = hereLang();
+  enterLang(l); // vừa đổi khung nên phần nhớ của lần mở này đã bị dọn
+  location.replace(HOME[l]);
   location.reload();
 };
 /** Trước khi rời khung đang mở: cố lưu nốt, tối đa vài giây. Không kịp thì lần mở sau lưu tiếp. */
@@ -121,7 +125,7 @@ export async function leaveMine() {
     else await Dexie.delete(name);
     zhDb.close();
     await Dexie.delete(zhDbName(name));
-    location.replace('#/team');
+    location.replace(TEAM[hereLang()]);
     location.reload();
   } catch (e) {
     leaving = false;
@@ -143,7 +147,7 @@ export async function useLink(text: string): Promise<boolean> {
 export function takeLink() {
   const c = location.hash.startsWith('#/team/') && codeIn(location.hash);
   if (!c) return;
-  history.replaceState(null, '', location.pathname + '#/team');
+  history.replaceState(null, '', location.pathname + teamHash());
   useLink(c).catch((e) => patch({ error: errorText(e) }));
 }
 
@@ -220,7 +224,10 @@ async function syncOnce(c: string) {
   }
   await syncProgress(c, memberId);
   const mine = myRow()!;
-  const rows = await api.save(c, { ...mine, ...(await mySummary()) });
+  const sum = await mySummary();
+  let rows = await api.save(c, { ...mine, ...sum });
+  const there = rows.find((r) => r.id === memberId)?.zh; // không có: database chưa cập nhật, bỏ qua phần tiếng Trung
+  if (there && JSON.stringify([there.days, there.learned, there.lessons]) !== JSON.stringify([sum.zh.days, sum.zh.learned, sum.zh.lessons])) rows = await api.saveZh(c, mine.id, sum.zh);
   const late = myRow()!;
   if (late.name === mine.name && late.level === mine.level) setMine({ dirty: undefined });
   patch({ rows: mergeBoard(rows, state.rows, memberId), syncedAt: Date.now(), error: undefined });
@@ -276,6 +283,6 @@ export function startTeam() {
   auto();
   document.addEventListener('visibilitychange', () => (document.visibilityState === 'hidden' || !busy()) && auto());
   addEventListener('online', auto);
-  addEventListener('hashchange', (e) => (doing(e.oldURL) || location.hash === '#/team') && !busy() && auto());
+  addEventListener('hashchange', (e) => (doing(e.oldURL) || /^#\/(zh\/)?team$/.test(location.hash)) && !busy() && auto());
   setInterval(() => document.visibilityState === 'visible' && !busy() && auto(), 5 * 60_000);
 }

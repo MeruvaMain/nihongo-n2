@@ -23,6 +23,11 @@ create table if not exists private.members (
   learned integer not null default 0 check (learned between 0 and 100000),
   updated_at timestamptz not null default now()
 );
+-- Bảng tiếng Trung tính riêng. Người chỉ học tiếng Trung thì để trống trình độ N5–N1.
+alter table private.members alter column level drop not null;
+alter table private.members add column if not exists zh_days date[] not null default '{}' check (cardinality(zh_days) <= 28);
+alter table private.members add column if not exists zh_learned integer not null default 0 check (zh_learned between 0 and 100000);
+alter table private.members add column if not exists zh_lessons integer not null default 0 check (zh_lessons between 0 and 1000);
 create table if not exists private.progress (
   member_id uuid primary key references private.members (id) on delete cascade,
   rev integer not null check (rev > 0),
@@ -58,7 +63,8 @@ create or replace function public.team_board(code text) returns json
 language plpgsql stable security definer set search_path = '' as $$
 begin
   perform private.check_code(code);
-  return (select coalesce(json_agg(json_build_object('id', m.id, 'slot', m.slot, 'name', m.name, 'level', m.level, 'days', m.days, 'learned', m.learned) order by m.slot), '[]'::json) from private.members m);
+  return (select coalesce(json_agg(json_build_object('id', m.id, 'slot', m.slot, 'name', m.name, 'level', m.level, 'days', m.days, 'learned', m.learned,
+    'zh', json_build_object('days', m.zh_days, 'learned', m.zh_learned, 'lessons', m.zh_lessons)) order by m.slot), '[]'::json) from private.members m);
 end $$;
 
 -- Nhận khung trống. Khung đã có người thì báo 23505, app tự chọn khung khác.
@@ -79,6 +85,18 @@ begin
   update private.members m
   set name = btrim(team_save.name), level = team_save.level, days = team_save.days, learned = team_save.learned, updated_at = now()
   where m.id = team_save.member;
+  if not found then raise exception 'member-gone'; end if;
+  return public.team_board(code);
+end $$;
+
+-- Số liệu tiếng Trung đi riêng, để bản app cũ vẫn gọi team_save như trước.
+create or replace function public.team_save_zh(code text, member uuid, days date[], learned integer, lessons integer) returns json
+language plpgsql security definer set search_path = '' as $$
+begin
+  perform private.check_code(code);
+  update private.members m
+  set zh_days = team_save_zh.days, zh_learned = team_save_zh.learned, zh_lessons = team_save_zh.lessons, updated_at = now()
+  where m.id = team_save_zh.member;
   if not found then raise exception 'member-gone'; end if;
   return public.team_board(code);
 end $$;
@@ -131,6 +149,7 @@ revoke all on function
   public.team_board(text),
   public.team_join(text, uuid, integer, text, text, date[], integer),
   public.team_save(text, uuid, text, text, date[], integer),
+  public.team_save_zh(text, uuid, date[], integer, integer),
   public.team_leave(text, uuid),
   public.team_rev(text, uuid),
   public.team_pull(text, uuid),
@@ -140,11 +159,14 @@ grant execute on function
   public.team_board(text),
   public.team_join(text, uuid, integer, text, text, date[], integer),
   public.team_save(text, uuid, text, text, date[], integer),
+  public.team_save_zh(text, uuid, date[], integer, integer),
   public.team_leave(text, uuid),
   public.team_rev(text, uuid),
   public.team_pull(text, uuid),
   public.team_push(text, uuid, integer, text)
 to anon;
+
+notify pgrst, 'reload schema';
 
 -- Chạy xong file này thì chạy riêng dòng dưới (bỏ hai dấu gạch) để lấy link nhóm. Link chỉ hiện một lần.
 -- Lỡ lộ link thì chạy lại dòng đó: link cũ hết hiệu lực, dữ liệu còn nguyên.

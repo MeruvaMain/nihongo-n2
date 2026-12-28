@@ -48,7 +48,7 @@ export default defineConfig(({ mode }) => {
       manifest: {
         name: 'Nihongo N3 → N1',
         short_name: 'N2',
-        description: 'Học tiếng Nhật từ N3 tới N1, mỗi ngày 15 phút',
+        description: 'Học tiếng Nhật từ N3 tới N1 hoặc tiếng Trung HSK 1, mỗi ngày 15 phút',
         lang: 'vi',
         start_url: './',
         scope: './',
@@ -58,9 +58,8 @@ export default defineConfig(({ mode }) => {
         theme_color: '#c2410c',
         // giữ biểu tượng app để mở nhanh
         shortcuts: [
-          { name: 'Học ngay', url: './#/start', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
-          { name: 'Tra cứu', url: './#/search', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
-          { name: 'Nghe rảnh tay', url: './#/listen', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] }
+          { name: 'Tiếng Nhật', url: './#/ja', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] },
+          { name: 'Tiếng Trung', url: './#/zh', icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }] }
         ],
         // Android: bôi đen chữ ở app khác → Chia sẻ → app này để tra
         share_target: { action: './', method: 'GET', params: { title: 'title', text: 'text', url: 'url' } },

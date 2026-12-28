@@ -1,6 +1,6 @@
 // Nơi DUY NHẤT nói chuyện với Supabase. Không có đăng nhập: mỗi lệnh kèm mã nhóm, database tự kiểm tra (supabase/schema.sql).
 import { CLOUD } from './cloud-config';
-import type { MemberRow } from './team-logic';
+import type { MemberRow, ZhStats } from './team-logic';
 
 export class TeamError extends Error {}
 
@@ -22,6 +22,7 @@ const info = (r: MemberRow) => ({ member: r.id, name: r.name, level: r.level, da
 export const board = (code: string) => call<MemberRow[]>('team_board', { code });
 export const join = (code: string, r: MemberRow) => call<MemberRow[]>('team_join', { code, slot: r.slot, ...info(r) });
 export const save = (code: string, r: MemberRow) => call<MemberRow[]>('team_save', { code, ...info(r) });
+export const saveZh = (code: string, member: string, zh: ZhStats) => call<MemberRow[]>('team_save_zh', { code, member, ...zh });
 export const leave = (code: string, member: string) => call<MemberRow[]>('team_leave', { code, member });
 export const readRev = (code: string, member: string) => call<number>('team_rev', { code, member });
 

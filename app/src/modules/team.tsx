@@ -2,9 +2,10 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Page } from '../components';
-import { useApp } from '../lib/app-context';
 import { downloadBackup } from '../lib/backup';
+import { todayKey } from '../lib/dates';
 import { db, zhDb } from '../lib/db';
+import { HOME, TEAM, type Lang } from '../lib/lang';
 import { knownHere, memberId } from '../lib/member';
 import { isStudied } from '../lib/stats';
 import { claim, editMine, errorText, leaveMine, mySummary, myRow, openSlot, sync, useLink, useTeam } from '../lib/team';
@@ -22,7 +23,7 @@ function useBoard() {
 }
 
 /** Chặng N5 → N1, chấm lớn là chỗ đang đứng. */
-function Track({ level }: { level?: Level }) {
+function Track({ level }: { level?: Level | null }) {
   const at = level ? LEVELS.indexOf(level) : -1;
   return (
     <span className="track" aria-hidden="true">
@@ -35,31 +36,60 @@ function Track({ level }: { level?: Level }) {
   );
 }
 
-export function TeamPage() {
-  const { today } = useApp();
+/** Mỗi tiếng một bảng: tiếng Nhật theo N5–N1, tiếng Trung theo số bài HSK đã xong (`total`: tổng số bài). */
+interface Board { lang?: Lang; total?: number }
+const daysOf = (r: MemberRow, lang: Lang) => (lang === 'zh' ? (r.zh?.days ?? []) : r.days);
+const started = (r: MemberRow, lang: Lang) => (lang === 'zh' ? !!r.zh && r.zh.learned + r.zh.days.length > 0 : !!r.level);
+
+function Where({ r, lang, total }: { r: MemberRow; lang: Lang; total: number }) {
+  if (!started(r, lang)) return <span className="small muted slot-none">{lang === 'zh' ? 'Chưa học' : 'Chưa chọn trình độ'}</span>;
+  if (lang === 'ja')
+    return (
+      <>
+        <b className="slot-level">{r.level}</b>
+        <Track level={r.level} />
+      </>
+    );
+  return (
+    <>
+      <b className="slot-level">
+        {r.zh!.lessons}
+        <small>/{total} bài</small>
+      </b>
+      <div className="progress-line"><div style={{ width: `${(100 * r.zh!.lessons) / total}%` }} /></div>
+      <span className="small muted">{r.zh!.learned} từ</span>
+    </>
+  );
+}
+
+export function TeamPage({ lang = 'ja', total = 0 }: Board) {
+  const today = todayKey();
   const team = useBoard();
   useEffect(seen, []);
   const live = team.rows.filter((r) => !r.gone);
   const me = myRow(team.rows);
+  const steady = live.filter((r) => started(r, lang));
+  const old = team.status === 'on' && lang === 'zh' && live.some((r) => r.id !== memberId && !r.zh);
   const slots = Array.from({ length: SLOTS }, (_, i) => live.find((r) => r.slot === i + 1) ?? i + 1);
   return (
-    <Page title="Nhóm mình" wide>
+    <Page title={lang === 'zh' ? 'Nhóm tiếng Trung' : 'Nhóm tiếng Nhật'} wide>
       {me?.gone && <div className="banner warn">Khung của bạn đã được để trống ở máy khác. Tiến độ trên máy này vẫn còn: chọn một khung trống để học tiếp.</div>}
       {team.status === 'link' && <LinkBox />}
       {team.error && <div className="banner warn">{team.error}</div>}
+      {old && <div className="banner info">Chưa xem được phần tiếng Trung của người khác: database của nhóm cần chạy lại file schema.sql một lần.</div>}
       {!me && (
         <p className="team-hint">
-          Chọn khung của bạn để bắt đầu. <a href="#/">Để sau</a>
+          Chọn khung của bạn để bắt đầu. <a href={HOME[lang]}>Để sau</a>
         </p>
       )}
       <div className="team">
         <section>
-          <h2>Trình độ</h2>
+          <h2>{lang === 'zh' ? 'HSK 1' : 'Trình độ'}</h2>
           <ul className="slots">
             {slots.map((r) =>
               typeof r === 'number' ? (
                 <li key={r}>
-                  <a className="slot free" href={`#/team/${r}`}>
+                  <a className="slot free" href={`${TEAM[lang]}/${r}`}>
                     <span className="slot-name">Khung {r}</span>
                     <span className="slot-plus" aria-hidden="true">＋</span>
                     <span className="small">Còn trống</span>
@@ -67,27 +97,26 @@ export function TeamPage() {
                 </li>
               ) : (
                 <li key={r.slot}>
-                  <a className={`slot ${r.id === memberId ? 'mine' : ''}`} href={`#/team/${r.slot}`} aria-label={`${r.name}, đang ở ${r.level}`}>
+                  <a className={`slot ${r.id === memberId ? 'mine' : ''}`} href={`${TEAM[lang]}/${r.slot}`} aria-label={`${r.name}, ${!started(r, lang) ? 'chưa học' : lang === 'zh' ? `đã xong ${r.zh!.lessons} bài` : `đang ở ${r.level}`}`}>
                     <Name r={r} />
-                    <b className="slot-level">{r.level}</b>
-                    <Track level={r.level} />
+                    <Where r={r} lang={lang} total={total} />
                   </a>
                 </li>
               )
             )}
           </ul>
         </section>
-        {live.length > 0 && (
+        {steady.length > 0 && (
           <section>
             <h2>
               Chuyên cần <small>7 ngày qua</small>
             </h2>
             <ul className="steady">
-              {live.map((r) => {
-                const week = lastWeek(r.days, today);
+              {steady.map((r) => {
+                const week = lastWeek(daysOf(r, lang), today);
                 const n = week.filter(Boolean).length;
                 return (
-                  <li key={r.id} className={`warm${warmth(r.days, today)}`} aria-label={`${r.name}: học ${n} trên 7 ngày`}>
+                  <li key={r.id} className={`warm${warmth(daysOf(r, lang), today)}`} aria-label={`${r.name}: học ${n} trên 7 ngày`}>
                     <Name r={r} />
                     <span className="week-dots" aria-hidden="true">
                       {week.map((on, i) => (
@@ -104,7 +133,7 @@ export function TeamPage() {
       </div>
       <p className="small muted">
         {team.status === 'on'
-          ? 'Cả nhóm thấy tên, trình độ và ngày học của nhau. Bài làm và lỗi sai nằm riêng trong khung của từng người.'
+          ? lang === 'zh' ? 'Cả nhóm thấy tên, số bài đã xong và ngày học của nhau. Bài làm và lỗi sai nằm riêng trong khung của từng người.' : 'Cả nhóm thấy tên, trình độ và ngày học của nhau. Bài làm và lỗi sai nằm riêng trong khung của từng người.'
           : 'Các khung này đang nằm trên máy này. Mỗi khung giữ tiến độ riêng, không lẫn vào nhau.'}
       </p>
     </Page>
@@ -176,25 +205,26 @@ function useLoose() {
   );
 }
 
-export function SlotPage({ slot }: { slot: number }) {
+export function SlotPage({ slot, lang = 'ja', total = 0 }: Board & { slot: number }) {
   const team = useBoard();
   const row = team.rows.find((r) => r.slot === slot && !r.gone);
   const loose = useLoose();
   return (
-    <Page title={row ? row.name : `Khung ${slot}`} back="#/team">
-      <section className="card slot-card">{!row ? <Claim slot={slot} loose={loose} /> : row.id === memberId ? <Mine key={row.id} r={row} /> : <Other r={row} loose={loose} />}</section>
+    <Page title={row ? row.name : `Khung ${slot}`} back={TEAM[lang]}>
+      <section className="card slot-card">{!row ? <Claim slot={slot} loose={loose} lang={lang} /> : row.id === memberId ? <Mine key={row.id} r={row} lang={lang} total={total} /> : <Other r={row} loose={loose} lang={lang} total={total} />}</section>
     </Page>
   );
 }
 
-function Fields({ name, level, onName, onLevel }: { name: string; level?: Level; onName: (s: string) => void; onLevel: (l: Level) => void }) {
+/** Mục tiếng Trung không hỏi trình độ N5–N1 (không truyền onLevel). */
+function Fields({ name, level, onName, onLevel }: { name: string; level?: Level | null; onName: (s: string) => void; onLevel?: (l: Level) => void }) {
   return (
     <>
       <label className="input">
         <span>Tên của bạn</span>
         <input value={name} onChange={(e) => onName(e.target.value)} maxLength={40} autoComplete="off" required />
       </label>
-      <div className="input" role="radiogroup" aria-label="Đang ở trình độ">
+      {onLevel && <div className="input" role="radiogroup" aria-label="Đang ở trình độ">
         <span>Đang ở trình độ</span>
         <div className="levels">
           {LEVELS.map((l) => (
@@ -203,7 +233,7 @@ function Fields({ name, level, onName, onLevel }: { name: string; level?: Level;
             </button>
           ))}
         </div>
-      </div>
+      </div>}
     </>
   );
 }
@@ -218,39 +248,39 @@ function Adopt({ loose, on, set }: { loose: number; on: boolean; set: (b: boolea
   );
 }
 
-function Claim({ slot, loose }: { slot: number; loose: number }) {
+function Claim({ slot, loose, lang }: { slot: number; loose: number; lang: Lang }) {
   const team = useTeam();
   const back = myRow(team.rows)?.gone ? myRow(team.rows) : undefined;
   const [name, setName] = useState(back?.name ?? '');
-  const [level, setLevel] = useState<Level | undefined>(back?.level);
+  const [level, setLevel] = useState<Level | null>(back?.level ?? null);
+  const ready = !!name.trim() && (lang === 'zh' || !!level);
   const [adopt, setAdopt] = useState(true);
   const { busy, error, run } = useRun();
-  if (team.status === 'link') return <p>Máy này chưa nối với nhóm. <a href="#/team">Dán link nhóm</a> trước rồi chọn khung.</p>;
+  if (team.status === 'link') return <p>Máy này chưa nối với nhóm. <a href={TEAM[lang]}>Dán link nhóm</a> trước rồi chọn khung.</p>;
   return (
     <form
       onSubmit={(e) => {
         e.preventDefault();
-        if (name.trim() && level) void run(() => claim(slot, name, level, adopt && loose > 0));
+        if (ready) void run(() => claim(slot, name, level, adopt && loose > 0));
       }}
     >
-      <Fields name={name} level={level} onName={setName} onLevel={setLevel} />
+      <Fields name={name} level={level} onName={setName} onLevel={lang === 'ja' ? setLevel : undefined} />
       <Adopt loose={loose} on={adopt} set={setAdopt} />
       {error && <p className="ng">{error}</p>}
-      <button className="btn primary block" disabled={busy || !name.trim() || !level}>
+      <button className="btn primary block" disabled={busy || !ready}>
         {busy ? 'Đang mở khung…' : 'Nhận khung này'}
       </button>
     </form>
   );
 }
 
-function Other({ r, loose }: { r: MemberRow; loose: number }) {
+function Other({ r, loose, lang, total }: { r: MemberRow; loose: number; lang: Lang; total: number }) {
   const [adopt, setAdopt] = useState(false);
   const { busy, error, run } = useRun();
   return (
     <>
       <div className="slot-open">
-        <b className="slot-level">{r.level}</b>
-        <Track level={r.level} />
+        <Where r={r} lang={lang} total={total} />
       </div>
       <p>
         Đây là khung của <b>{r.name}</b>. Chỉ mở nếu bạn là {r.name}: bài học và lịch ôn sẽ chuyển sang khung này.
@@ -260,14 +290,14 @@ function Other({ r, loose }: { r: MemberRow; loose: number }) {
       <button className="btn primary block" disabled={busy} onClick={() => void run(() => openSlot(r.id, adopt && loose > 0))}>
         {busy ? 'Đang mở…' : `Mình là ${r.name}`}
       </button>
-      <a className="btn" href="#/team">
+      <a className="btn" href={TEAM[lang]}>
         Không phải mình
       </a>
     </>
   );
 }
 
-function Mine({ r }: { r: MemberRow }) {
+function Mine({ r, lang, total }: { r: MemberRow; lang: Lang; total: number }) {
   const team = useTeam();
   const [name, setName] = useState(r.name);
   const [ask, setAsk] = useState(false);
@@ -283,14 +313,14 @@ function Mine({ r }: { r: MemberRow }) {
         }}
         onBlur={(e) => e.target instanceof HTMLInputElement && saveName()}
       >
-        <Fields name={name} level={r.level} onName={setName} onLevel={(level) => void run(() => editMine({ name: r.name, level }))} />
+        <Fields name={name} level={r.level} onName={setName} onLevel={lang === 'ja' ? (level) => void run(() => editMine({ name: r.name, level })) : undefined} />
       </form>
       <p className="small muted">
-        {r.learned} mục đã học.{' '}
+        {lang === 'zh' ? `Đã học ${r.zh?.learned ?? 0} từ, xong ${r.zh?.lessons ?? 0}/${total} bài.` : `${r.learned} mục đã học.`}{' '}
         {team.status === 'on' ? (team.syncing ? 'Đang lưu lên Supabase…' : team.syncedAt ? `Đã lưu lên Supabase lúc ${new Date(team.syncedAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.` : 'Chưa lưu lần nào trong hôm nay.') : 'Tiến độ đang nằm trên máy này.'}
       </p>
       {(error || team.error) && <p className="ng">{error || team.error}</p>}
-      <a className="btn primary" href="#/">
+      <a className="btn primary" href={HOME[lang]}>
         Vào học
       </a>
       {team.status === 'on' && (
@@ -304,7 +334,7 @@ function Mine({ r }: { r: MemberRow }) {
         </button>
       ) : (
         <div className="banner warn">
-          Xóa {r.name} và toàn bộ tiến độ {where}, nhường khung cho người khác. Không khôi phục được nếu chưa có file sao lưu.
+          Xóa {r.name} và toàn bộ tiến độ cả tiếng Nhật lẫn tiếng Trung {where}, nhường khung cho người khác. Không khôi phục được nếu chưa có file sao lưu.
           <div className="row wrap">
             <button className="btn small" onClick={() => void downloadBackup()}>
               Tải file sao lưu

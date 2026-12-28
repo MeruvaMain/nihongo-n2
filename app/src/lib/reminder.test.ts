@@ -9,7 +9,7 @@ describe('nhắc học', () => {
     expect(firstReminder('23:50', now).end).toBe('20270101T000500');
   });
   it('file lịch đúng chuẩn: CRLF, dòng ≤ 75 byte, lặp hằng ngày, có báo', () => {
-    const s = reminderIcs('20:30', 'https://example.com/' + 'a'.repeat(90) + '/', now);
+    const s = reminderIcs('20:30', 'https://example.com/' + 'a'.repeat(90) + '/', 'ja', now);
     const lines = s.split('\r\n');
     expect(s).not.toMatch(/[^\r]\n/);
     for (const l of lines) expect(new TextEncoder().encode(l).length).toBeLessThanOrEqual(75);
@@ -18,8 +18,10 @@ describe('nhắc học', () => {
     expect(s.replace(/\r\n /g, '')).toContain('a'.repeat(90));
   });
   it('link Google Calendar mang đủ giờ và lặp', () => {
-    const u = new URL(googleCalendarUrl('20:30', 'https://example.com/', now));
+    const u = new URL(googleCalendarUrl('20:30', 'https://example.com/', 'zh', now));
     expect(u.searchParams.get('dates')).toBe('20261231T203000/20261231T204500');
+    expect(u.searchParams.get('text')).toContain('tiếng Trung');
+    expect(u.searchParams.get('details')).toContain('https://example.com/#/zh');
     expect(u.searchParams.get('recur')).toBe('RRULE:FREQ=DAILY');
   });
 });

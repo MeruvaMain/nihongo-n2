@@ -1,14 +1,16 @@
 // F-80: xuất / nhập toàn bộ tiến độ ra file JSON.
 import { db, PROGRESS_TABLES, zhDb, type AppDb } from './db';
 import { todayKey } from './dates';
+import type { Lang } from './lang';
 import { updateSettings } from './settings';
 
 export interface BackupFile {
   app: 'nihongo-n2';
   format: 1;
   exportedAt: string;
-  tables: Record<string, unknown[]>;
-  /** Tiến độ mục tiếng Trung. File cũ không có. */
+  /** Tiến độ tiếng Nhật. File sao lưu riêng tiếng Trung thì không có. */
+  tables?: Record<string, unknown[]>;
+  /** Tiến độ tiếng Trung. */
   zh?: Record<string, unknown[]>;
 }
 
@@ -26,32 +28,36 @@ const restore = (d: AppDb, tables: Record<string, unknown[]>) =>
     }
   });
 
-export async function exportBackup(): Promise<BackupFile> {
-  await updateSettings({ lastBackup: todayKey() });
-  return { app: 'nihongo-n2', format: 1, exportedAt: new Date().toISOString(), tables: await dump(db), zh: await dump(zhDb) };
+/** Sao lưu một tiếng; bỏ trống `lang` thì lấy cả hai (dùng trước khi để trống khung). */
+export async function exportBackup(lang?: Lang): Promise<BackupFile> {
+  if (lang !== 'zh') await updateSettings({ lastBackup: todayKey() });
+  if (lang === 'zh') await updateSettings({ lastBackup: todayKey() }, zhDb);
+  return { app: 'nihongo-n2', format: 1, exportedAt: new Date().toISOString(), ...(lang !== 'zh' && { tables: await dump(db) }), ...(lang !== 'ja' && { zh: await dump(zhDb) }) };
 }
 
-export async function downloadBackup() {
-  const data = await exportBackup();
+export async function downloadBackup(lang?: Lang) {
+  const data = await exportBackup(lang);
   const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `nihongo-backup-${todayKey()}.json`;
+  a.download = `${lang === 'zh' ? 'tieng-trung' : 'nihongo'}-backup-${todayKey()}.json`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
+/** Chỉ thay phần có trong file: file tiếng nào thì thay tiếng đó. Trả về số dòng đã nhập. */
 export async function importBackup(json: string) {
   const data = JSON.parse(json) as BackupFile;
-  if (data.app !== 'nihongo-n2' || !data.tables) throw new Error('File không phải bản sao lưu của app này');
-  await restore(db, data.tables);
-  if (data.zh) await restore(zhDb, data.zh); // file cũ chưa có tiếng Trung: giữ nguyên phần đang học
-  return Object.fromEntries(PROGRESS_TABLES.map((t) => [t, data.tables[t]?.length ?? 0]));
+  if (data.app !== 'nihongo-n2' || !(data.tables || data.zh)) throw new Error('File không phải bản sao lưu của app này');
+  if (data.tables) await restore(db, data.tables);
+  if (data.zh) await restore(zhDb, data.zh);
+  const count = (t: string) => (data.tables?.[t]?.length ?? 0) + (data.zh?.[t]?.length ?? 0);
+  return { cards: count('cards'), reviews: count('reviews'), sessions: count('sessions'), langs: [data.tables && 'tiếng Nhật', data.zh && 'tiếng Trung'].filter(Boolean).join(' và ') };
 }
 
-export async function resetProgress() {
-  for (const d of [db, zhDb])
-    await d.transaction('rw', PROGRESS_TABLES.filter((t) => t !== 'settings').map((t) => d.table(t)), async () => {
-      for (const t of PROGRESS_TABLES) if (t !== 'settings') await d.table(t).clear();
-    });
+export async function resetProgress(lang: Lang) {
+  const d = lang === 'zh' ? zhDb : db;
+  await d.transaction('rw', PROGRESS_TABLES.filter((t) => t !== 'settings').map((t) => d.table(t)), async () => {
+    for (const t of PROGRESS_TABLES) if (t !== 'settings') await d.table(t).clear();
+  });
 }

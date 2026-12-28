@@ -1,6 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import { lazy, Suspense, useEffect } from 'react';
 import { App, useHash } from './App';
+import { DIRECT, enterLang, lastLang, langOf, startHash } from './lib/lang';
 import { sharedText } from './lib/share';
 import { startTeam } from './lib/team';
 import { QUERY_KEY } from './modules/library';
@@ -14,30 +15,29 @@ document.addEventListener('touchmove', (e) => { if (e.touches.length > 1) e.prev
 if (location.search) {
   const text = sharedText(location.search);
   if (text) sessionStorage.setItem(QUERY_KEY, text);
-  history.replaceState(null, '', location.pathname + (text ? '#/search' : location.hash));
+  history.replaceState(null, '', location.pathname + (!text ? location.hash : lastLang() === 'zh' ? '#/zh/search' : '#/search'));
 }
 
 startTeam();
-// Mục tiếng Trung là một phần riêng: chỉ tải khi mở, và mở nó thì không phải nạp bài tiếng Nhật.
+// Mỗi tiếng là một phần riêng: mở tiếng nào chỉ tải tiếng đó.
 const ZhApp = lazy(() => import('./zh/app'));
-const LANG = 'lang';
-// mở app lại thì về đúng tiếng đang học
-if (/^#?\/?$/.test(location.hash) && localStorage.getItem(LANG) === 'zh') history.replaceState(null, '', location.pathname + '#/zh');
+const Choose = lazy(() => import('./choose'));
+const openAt = () => {
+  const to = startHash();
+  if (to && to !== location.hash) history.replaceState(null, '', location.pathname + to);
+};
+openAt();
+addEventListener('hashchange', () => location.hash === DIRECT.ja && openAt()); // app đang mở sẵn
 
 function Root() {
   const path = useHash();
-  const zh = path === '/zh' || path.startsWith('/zh/');
+  const lang = langOf('#' + path);
   useEffect(() => {
-    if (zh) localStorage.setItem(LANG, 'zh');
-    else if (path === '/') localStorage.setItem(LANG, 'ja');
-  }, [zh, path]);
-  return zh ? (
-    <Suspense fallback={<div className="splash"><span lang="zh-CN">中文</span></div>}>
-      <ZhApp path={path.slice(3) || '/'} />
-    </Suspense>
-  ) : (
-    <App />
-  );
+    if (lang) enterLang(lang);
+    document.title = lang === 'zh' ? 'Tiếng Trung HSK 1' : lang ? 'Nihongo N3 → N1' : 'Học tiếng Nhật, tiếng Trung';
+  }, [lang]);
+  if (lang === 'ja') return <App />;
+  return <Suspense fallback={<div className="splash" />}>{lang ? <ZhApp path={path.slice(3) || '/'} /> : <Choose />}</Suspense>;
 }
 
 createRoot(document.getElementById('root')!).render(<Root />);

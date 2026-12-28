@@ -7,6 +7,7 @@ const B = '00000000-0000-4000-8000-00000000000b';
 const C = '00000000-0000-4000-8000-00000000000c';
 const who = (member: string, slot: number, name: string) => ({ member, slot, name, level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12 });
 const card = (member: string, name: string) => ({ member, name, level: 'N2', days: [], learned: 13 });
+const noZh = { days: [], learned: 0, lessons: 0 };
 let pg: Awaited<ReturnType<typeof database>>;
 let code: string;
 
@@ -22,8 +23,8 @@ beforeAll(async () => {
 describe('người trong nhóm', () => {
   it('thấy bảng, không kèm tiến độ chi tiết', async () => {
     expect(await rpc(pg, 'team_board', { code })).toEqual([
-      { id: A, slot: 1, name: 'An', level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12 },
-      { id: B, slot: 2, name: 'Bình', level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12 }
+      { id: A, slot: 1, name: 'An', level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12, zh: noZh },
+      { id: B, slot: 2, name: 'Bình', level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12, zh: noZh }
     ]);
   });
   it('mỗi khung một ngăn dữ liệu, ghi ngăn này không đụng ngăn kia', async () => {
@@ -36,6 +37,19 @@ describe('người trong nhóm', () => {
     await expect(rpc(pg, 'team_push', { code, member: A, base: 0, data: 'cu' })).rejects.toThrow('sync-conflict');
     await expect(rpc(pg, 'team_push', { code, member: A, base: 9, data: 'nhay' })).rejects.toThrow('sync-conflict');
     expect(await rpc(pg, 'team_rev', { code, member: A })).toBe(2);
+  });
+  it('tiếng Trung lưu riêng, không đụng số liệu tiếng Nhật và ngược lại', async () => {
+    const zh = { days: ['2026-12-25'], learned: 30, lessons: 2 };
+    const of = (rows: { id: string }[]) => rows.find((r) => r.id === A);
+    expect(of(await rpc(pg, 'team_save_zh', { code, member: A, ...zh }))).toMatchObject({ level: 'N3', learned: 12, zh });
+    expect(of(await rpc(pg, 'team_save', { code, ...card(A, 'An'), level: 'N3', days: ['2026-12-24', '2026-12-25'], learned: 12 }))).toMatchObject({ learned: 12, zh });
+    await expect(rpc(pg, 'team_save_zh', { code, member: A, ...zh, lessons: -1 })).rejects.toThrow(/violates check/);
+    await expect(rpc(pg, 'team_save_zh', { code, member: A, ...zh, days: Array.from({ length: 29 }, () => '2026-12-01') })).rejects.toThrow(/violates check/);
+    await expect(rpc(pg, 'team_save_zh', { code, member: C, ...zh })).rejects.toThrow('member-gone');
+  });
+  it('chỉ học tiếng Trung thì không cần trình độ N5–N1', async () => {
+    expect((await rpc(pg, 'team_join', { code, ...who(C, 9, 'Chi'), level: null })).at(-1)).toMatchObject({ slot: 9, level: null });
+    await rpc(pg, 'team_leave', { code, member: C });
   });
   it('không chiếm được khung đã có người; gửi trùng lệnh thì không sao', async () => {
     await expect(rpc(pg, 'team_join', { code, ...who(C, 1, 'Chi') })).rejects.toThrow(/duplicate key/);
@@ -61,6 +75,7 @@ describe('không có mã nhóm', () => {
     ['team_board', {}],
     ['team_join', who(C, 5, 'Lạ')],
     ['team_save', card(A, 'Bị sửa')],
+    ['team_save_zh', { member: A, days: [], learned: 0, lessons: 0 }],
     ['team_leave', { member: A }],
     ['team_rev', { member: A }],
     ['team_pull', { member: A }],

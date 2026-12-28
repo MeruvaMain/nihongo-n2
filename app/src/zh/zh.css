@@ -72,3 +72,7 @@
 @media (min-width: 1280px) { .zh-lessons { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-height: 480px) { .zh-stem { min-height: 70px; } .say-big { width: 70px; height: 70px; font-size: 30px; } .zh-learn .pic.big { display: none; } }
 @media (hover: hover) and (pointer: fine) { .zh a.card:hover, .zh-sound:hover, .zh-tone:hover { border-color: var(--accent); } }
+
+/* Điện thoại: thanh dưới 5 mục, Phát âm và Tập viết nằm đầu trang Bài học */
+.zh-subs { display: none; }
+@media (max-width: 719px), (max-height: 480px) { .zh .tabbar .sub { display: none; } .zh .tabbar .on-sub { color: var(--accent); } .zh-subs { display: grid; margin-bottom: 12px; } }

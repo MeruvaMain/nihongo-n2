@@ -13,12 +13,18 @@ Mỗi người một khung, một bộ tiến độ riêng. Không có đăng nh
 
 Trên iPhone, app cài ở màn hình chính không dùng chung dữ liệu với Safari: mở app, vào **Nhóm**, dán link vào ô **Link nhóm**.
 
+## Mỗi tiếng một bảng
+
+Một người vẫn chỉ có một khung và một link nhóm, nhưng app có hai bảng tách rời: bảng tiếng Nhật tính trình độ N5–N1 và ngày học tiếng Nhật, bảng tiếng Trung tính số bài HSK đã xong và ngày học tiếng Trung. Để trống khung thì xóa cả hai phần.
+
+Database tạo trước ngày 28/12/2026 cần dán lại toàn bộ [`supabase/schema.sql`](../supabase/schema.sql) và bấm **Run** một lần, không phải tạo link mới. Chưa chạy thì app vẫn học và lưu bình thường, chỉ là bảng tiếng Trung chưa thấy số liệu của người khác, và người chỉ học tiếng Trung chưa nhận khung được.
+
 ## Ai xem được gì
 
 | Ai | Xem được |
 | --- | --- |
 | Người lạ mở web | Không thấy ai trong nhóm: chưa có link nhóm thì database từ chối mọi lệnh |
-| Người có link nhóm | Tên, trình độ, ngày học của cả nhóm. Mở được khung của người khác nếu bấm "Mình là …", vì không có mật khẩu |
+| Người có link nhóm | Tên, trình độ hoặc số bài, ngày học của cả nhóm. Mở được khung của người khác nếu bấm "Mình là …", vì không có mật khẩu |
 | Người quản lý dự án Supabase | Toàn bộ dữ liệu |
 
 Vì vậy **link nhóm là chìa khóa**: đừng đăng công khai, đừng đưa vào kho mã. Nên bật xác minh 2 bước cho tài khoản Supabase.

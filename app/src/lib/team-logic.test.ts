@@ -34,6 +34,11 @@ describe('khung', () => {
     expect(mergeBoard(s, [row('a', 1, { level: 'N2', dirty: true })])[0]).toMatchObject({ level: 'N2', dirty: true, learned: 9 });
     expect(mergeBoard(s, [row('a', 1, { level: 'N2' })])[0].level).toBe('N3');
   });
+  it('giữ số liệu tiếng Trung khi Supabase có, không bịa ra khi Supabase chưa có', () => {
+    const zh = { days: ago(0), learned: 30, lessons: 2 };
+    expect(mergeBoard([row('a', 1, { zh, level: null })], [])[0]).toEqual(row('a', 1, { zh, level: null }));
+    expect('zh' in mergeBoard([row('a', 1)], [row('a', 1, { zh })])[0]).toBe(false);
+  });
   it('mình không còn trên Supabase thì đánh dấu, không quên', () => {
     expect(mergeBoard([], [row('a', 3), row('b', 4)], 'a')).toEqual([row('a', 3, { gone: true })]);
   });

@@ -20,6 +20,10 @@ export function LessonsPage({ course }: ZhCtx) {
   if (!data) return null;
   return (
     <Page title="Bài học HSK 1" wide>
+      <div className="grid2 zh-subs">
+        <a className="btn" href="#/zh/sounds">🎵 Phát âm</a>
+        <a className="btn" href="#/zh/write">✍️ Tập viết</a>
+      </div>
       <div className="zh-lessons">
         {course.lessons.map((l) => {
           const n = l.words.filter((w) => data.have.has(w.id)).length;

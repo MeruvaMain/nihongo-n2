@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { db } from './db';
+import { db, zhDb, type AppDb } from './db';
 
 /** Nhịp học: quyết định độ dài phiên và số mục mới mỗi ngày. */
 export type Pace = 'light' | 'normal' | 'full';
@@ -92,18 +92,19 @@ export function resolveSettings(stored: Partial<Settings> | undefined): Settings
   return s;
 }
 
-export async function getSettings(): Promise<Settings> {
-  const row = await db.settings.get('settings');
+/** Mỗi tiếng giữ cài đặt riêng. Tiếng Trung chưa chỉnh gì thì theo cài đặt đang có của tiếng Nhật. */
+export async function getSettings(d: AppDb = db): Promise<Settings> {
+  const row = (await d.settings.get('settings')) ?? (d === zhDb ? await db.settings.get('settings') : undefined);
   return resolveSettings(row?.value as Partial<Settings> | undefined);
 }
 
-export async function updateSettings(patch: Partial<Settings>) {
-  const cur = await getSettings();
-  await db.settings.put({ key: 'settings', value: { ...cur, ...patch } });
+export async function updateSettings(patch: Partial<Settings>, d: AppDb = db) {
+  const cur = await getSettings(d);
+  await d.settings.put({ key: 'settings', value: { ...cur, ...patch } });
 }
 
 export const setPace = (pace: Pace) => updateSettings({ pace, ...PACES[pace].numbers });
 
-export function useSettings(): Settings | undefined {
-  return useLiveQuery(getSettings, []);
+export function useSettings(d: AppDb = db): Settings | undefined {
+  return useLiveQuery(() => getSettings(d), [d]);
 }

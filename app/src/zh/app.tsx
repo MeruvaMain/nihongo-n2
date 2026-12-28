@@ -2,14 +2,19 @@
 import { useEffect, useMemo } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useTheme, useToday } from '../App';
-import { LangSwitch, Ring } from '../components';
+import { Ring } from '../components';
 import { fmtVi, WEEKDAY_VI, weekdayOf } from '../lib/dates';
+import { CHOOSE, TEAM } from '../lib/lang';
+import { memberId } from '../lib/member';
 import { useSettings, type Settings } from '../lib/settings';
 import { isStudied } from '../lib/stats';
+import { SLOTS } from '../lib/team-logic';
+import { SlotPage, TEAM_SEEN, TeamPage } from '../modules/team';
 import { WeekStrip } from '../modules/today';
 import { Learn } from './learn';
 import { LessonPage, LessonsPage, PracticePage, SearchPage, SoundsPage, TonesPage, WritePage } from './pages';
 import { Han, WallScene } from './parts';
+import { ZhSettingsPage } from './settings';
 import { stopZh } from './speech';
 import { planZh, useCourse, zhDb, type Course } from './store';
 import './zh.css';
@@ -19,22 +24,29 @@ const NAV: [string, string, string][] = [
   ['/lessons', '课', 'Bài học'],
   ['/sounds', '音', 'Phát âm'],
   ['/write', '写', 'Tập viết'],
-  ['/search', '查', 'Tra từ']
+  ['/search', '查', 'Tra từ'],
+  ['/team', '组', 'Nhóm'],
+  ['/settings', '设', 'Cài đặt']
 ];
+/** Điện thoại chỉ đủ chỗ cho 5 mục: hai mục này nằm đầu trang Bài học. */
+const IN_LESSONS = ['/sounds', '/write'];
 const GROUP: Record<string, string> = { lesson: '/lessons', practice: '/lessons', tones: '/sounds' };
 
 export interface ZhCtx { course: Course; settings: Settings; today: string }
 
 export default function ZhApp({ path }: { path: string }) {
-  const settings = useSettings();
+  const settings = useSettings(zhDb);
   const today = useToday();
   const { course, error } = useCourse();
   const dark = useTheme(settings);
   useEffect(() => {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#111318' : '#b3261e');
   }, [dark]);
+  useEffect(() => {
+    if (path === '/' && !memberId && !localStorage.getItem(TEAM_SEEN)) location.replace(TEAM.zh);
+  }, [path]);
   useEffect(() => stopZh, [path]); // rời trang thì thôi đọc
-  if (error) return <div className="zh page"><div className="banner warn">Không tải được bài tiếng Trung: {error}. Lần đầu mở cần có mạng. <a href="#/">Về tiếng Nhật</a></div></div>;
+  if (error) return <div className="zh page"><div className="banner warn">Không tải được bài tiếng Trung: {error}. Lần đầu mở cần có mạng. <a href={CHOOSE}>Chọn tiếng khác</a></div></div>;
   if (!course || !settings) return <div className="zh splash"><Han>中文</Han></div>;
   const [, a = '', b = ''] = path.split('/');
   const ctx: ZhCtx = { course, settings, today };
@@ -52,13 +64,15 @@ export default function ZhApp({ path }: { path: string }) {
           : a === 'tones' ? <TonesPage {...ctx} />
           : a === 'write' ? <WritePage key={b} {...ctx} char={decodeURIComponent(b)} />
           : a === 'search' ? <SearchPage {...ctx} />
+          : a === 'team' ? (Number(b) >= 1 && Number(b) <= SLOTS ? <SlotPage key={b} slot={Number(b)} lang="zh" total={course.lessons.length} /> : <TeamPage lang="zh" total={course.lessons.length} />)
+          : a === 'settings' ? <ZhSettingsPage {...ctx} />
           : <Today {...ctx} />}
       </main>
       {!focus && (
         <nav className="tabbar">
           <div className="brand" aria-hidden="true"><b lang="zh-CN">中文</b><small>HSK 1</small></div>
           {NAV.map(([to, icon, label]) => (
-            <a key={to} href={`#/zh${to}`} className={tab === to ? 'on' : ''} aria-current={tab === to ? 'page' : undefined}>
+            <a key={to} href={`#/zh${to}`} className={`${tab === to ? 'on' : ''} ${IN_LESSONS.includes(to) ? 'sub' : ''} ${to === '/lessons' && IN_LESSONS.includes(tab) ? 'on-sub' : ''}`} aria-current={tab === to ? 'page' : undefined}>
               <span className="ja" lang="zh-CN">{icon}</span>
               <small>{label}</small>
             </a>
@@ -89,7 +103,6 @@ function Today({ course, settings, today }: ZhCtx) {
   const weekday = weekdayOf(today);
   return (
     <div className="page wide today">
-      <LangSwitch on="zh" />
       <header className="today-head">
         <div>
           <div className="muted small">{WEEKDAY_VI[weekday]}, {fmtVi(today)}</div>
@@ -137,7 +150,6 @@ function Today({ course, settings, today }: ZhCtx) {
             <span className="grow"><b>Mới bắt đầu?</b><span className="small muted">Nghe thử 4 thanh điệu trước, chỉ mất vài phút.</span></span>
           </a>
         )}
-        <p className="small muted center"><a href="#/team">Nhóm</a> · <a href="#/settings">Cài đặt</a></p>
       </div>
     </div>
   );
