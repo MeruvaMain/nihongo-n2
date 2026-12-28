@@ -7,7 +7,7 @@ import { db } from './lib/db';
 import { setFuzz } from './lib/fsrs';
 import { accentVars, landmarkOf } from './lib/landmarks';
 import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
-import { useSettings } from './lib/settings';
+import { useSettings, type Settings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, LibraryPage, SearchPage, VocabDetail, VocabList } from './modules/library';
 import { MistakesPage } from './modules/mistakes';
@@ -31,7 +31,7 @@ import { SLOTS } from './lib/team-logic';
 
 setFuzz(true);
 
-function useHash() {
+export function useHash() {
   const [h, setH] = useState(location.hash.slice(1) || '/');
   useEffect(() => {
     const f = () => {
@@ -44,7 +44,7 @@ function useHash() {
   return h;
 }
 
-function useToday() {
+export function useToday() {
   const [t, setT] = useState(todayKey());
   useEffect(() => {
     const i = setInterval(() => setT(todayKey()), 60000);
@@ -178,8 +178,21 @@ const NAV: [string, string, string][] = [
   ['/settings', '設', 'Cài đặt']
 ];
 
+/** Sáng/tối và hoạt ảnh theo cài đặt, dùng chung cho hai mục tiếng. */
+export function useTheme(settings?: Settings): boolean {
+  const dark = !!settings && (settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches));
+  const motion = settings?.motion;
+  useEffect(() => {
+    if (motion === undefined) return;
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    document.documentElement.dataset.motion = motion ? 'on' : 'off';
+  }, [dark, motion]);
+  return dark;
+}
+
 export function App() {
   const settings = useSettings();
+  const dark = useTheme(settings);
   const today = useToday();
   const path = useHash();
   const wide = useWide();
@@ -221,9 +234,6 @@ export function App() {
 
   useEffect(() => {
     if (!settings) return;
-    const dark = settings.theme === 'dark' || (settings.theme === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
-    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    document.documentElement.dataset.motion = settings.motion ? 'on' : 'off';
     // tông màu theo khung cảnh; tắt hình minh họa thì về màu gốc
     const l = landmarkOf(settings.landmark, today);
     const colors = accentVars(l, dark);
@@ -232,7 +242,7 @@ export function App() {
       if (settings.pictures) document.documentElement.style.setProperty(k, v);
       else document.documentElement.style.removeProperty(k);
     }
-  }, [settings, today]);
+  }, [settings, today, dark]);
 
   useEffect(() => {
     // phím "/": sang ô tra cứu, trừ lúc đang gõ hoặc đang làm bài

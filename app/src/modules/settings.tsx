@@ -224,7 +224,7 @@ export function SettingsPage() {
         <button
           className="btn danger"
           onClick={async () => {
-            if (confirm(`Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký) ${me ? ` của ${me.name}` : ''} trên máy này${online ? ' và trên Supabase' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
+            if (confirm(`Xóa toàn bộ tiến độ học (thẻ, lịch sử, nhật ký, cả tiếng Nhật và tiếng Trung)${me ? ` của ${me.name}` : ''} trên máy này${online ? ' và trên Supabase' : ''}? Không thể hoàn tác nếu chưa sao lưu.`)) {
               await resetProgress();
               setMsg('Đã xóa tiến độ.');
             }
@@ -236,7 +236,7 @@ export function SettingsPage() {
       </div>
       </div>
       <p className="small muted center">
-        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Không dùng công cụ phân tích.
+        Nihongo N3 → N1 · Dữ liệu: JMdict, KANJIDIC2 (CC BY-SA 4.0), KanjiVG (CC BY-SA 3.0), Tatoeba (CC BY 2.0 FR), Unihan. Tiếng Trung: CC-CEDICT (CC BY-SA 4.0), nét chữ <a href="./data/zh/ARPHICPL.TXT">Make Me a Hanzi (Arphic Public License)</a>. Không dùng công cụ phân tích.
       </p>
     </Page>
   );

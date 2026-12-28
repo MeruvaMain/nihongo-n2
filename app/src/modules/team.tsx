@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { Page } from '../components';
 import { useApp } from '../lib/app-context';
 import { downloadBackup } from '../lib/backup';
-import { db } from '../lib/db';
+import { db, zhDb } from '../lib/db';
 import { knownHere, memberId } from '../lib/member';
 import { isStudied } from '../lib/stats';
 import { claim, editMine, errorText, leaveMine, mySummary, myRow, openSlot, sync, useLink, useTeam } from '../lib/team';
@@ -167,7 +167,13 @@ function useRun() {
 
 /** Tiến độ có sẵn trên máy mà chưa thuộc khung nào. */
 function useLoose() {
-  return useLiveQuery(async () => (memberId ? 0 : Math.max((await db.sessions.toArray()).filter(isStudied).length, (await db.cards.count()) ? 1 : 0)), []) ?? 0;
+  return (
+    useLiveQuery(async () => {
+      if (memberId) return 0;
+      const days = new Set([...(await db.sessions.toArray()), ...(await zhDb.sessions.toArray())].filter(isStudied).map((s) => s.date));
+      return Math.max(days.size, (await db.cards.count()) + (await zhDb.cards.count()) ? 1 : 0);
+    }, []) ?? 0
+  );
 }
 
 export function SlotPage({ slot }: { slot: number }) {

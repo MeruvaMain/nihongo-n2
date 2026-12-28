@@ -75,7 +75,11 @@ export default defineConfig(({ mode }) => {
         // ~1.800 hình nét KanjiVG: không tải trước, lưu dần khi mở (dùng được offline sau lần xem đầu)
         globIgnores: ['kanjivg/**'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-        runtimeCaching: [{ urlPattern: /\/kanjivg\/.*\.svg$/, handler: 'CacheFirst', options: { cacheName: 'kanjivg', expiration: { maxEntries: 2500 } } }],
+        runtimeCaching: [
+          { urlPattern: /\/kanjivg\/.*\.svg$/, handler: 'CacheFirst', options: { cacheName: 'kanjivg', expiration: { maxEntries: 2500 } } },
+          // từ điển Trung–Anh ~3 MB: chỉ tải khi mở trang Tra từ, sau đó dùng được khi mất mạng
+          { urlPattern: /\/data\/zh\/dict\.txt$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'zh-dict' } }
+        ],
         navigateFallback: 'index.html'
       }
     })

@@ -1,0 +1,213 @@
+= 11 | 我的书在哪儿 | Đồ vật và vị trí | 🪑
+桌子|zhuōzi|cái bàn|🪵|书在桌子上。|Shū zài zhuōzi shang.|Sách ở trên bàn.
+椅子|yǐzi|cái ghế|🪑|这是我的椅子。|Zhè shì wǒ de yǐzi.|Đây là ghế của tôi.
+杯子|bēizi|cái cốc|🥛|我买了一个杯子。|Wǒ mǎi le yí ge bēizi.|Tôi đã mua một cái cốc.
+电脑|diànnǎo|máy tính|💻|公司有很多电脑。|Gōngsī yǒu hěn duō diànnǎo.|Công ty có rất nhiều máy tính.
+手机|shǒujī|điện thoại di động|📱|我的手机在哪儿？|Wǒ de shǒujī zài nǎr?|Điện thoại của tôi ở đâu?
+上|shàng|trên, lên|⬆️|手机在桌子上。|Shǒujī zài zhuōzi shang.|Điện thoại ở trên bàn.
+下|xià|dưới, xuống|⬇️|猫在桌子下。|Māo zài zhuōzi xià.|Con mèo ở dưới gầm bàn.
+里|lǐ|trong|📥|水在杯子里。|Shuǐ zài bēizi li.|Nước ở trong cốc.
+前面|qiánmiàn|phía trước|⏩|医院在学校前面。|Yīyuàn zài xuéxiào qiánmiàn.|Bệnh viện ở phía trước trường học.
+后面|hòumiàn|phía sau|⏪|商店在公司后面。|Shāngdiàn zài gōngsī hòumiàn.|Cửa hàng ở phía sau công ty.
+猫|māo|con mèo|🐱|我家有一只猫。|Wǒ jiā yǒu yì zhī māo.|Nhà tôi có một con mèo.
+狗|gǒu|con chó|🐶|狗在椅子下。|Gǒu zài yǐzi xià.|Con chó ở dưới ghế.
+本|běn|quyển (lượng từ)|📕|我有三本书。|Wǒ yǒu sān běn shū.|Tôi có ba quyển sách.
+@ A 在 B 上 / 下 / 里|Từ chỉ vị trí đứng SAU đồ vật: "bàn trên" = trên bàn. 上 và 里 lúc này đọc nhẹ.|书 在 桌子 上 。|Shū zài zhuōzi shang.|Sách ở trên bàn.|手机 在 椅子 下 。|Shǒujī zài yǐzi xià.|Điện thoại ở dưới ghế.
+@ Nơi chốn + 有 + vật|"Ở đâu có cái gì". Câu này nói về nơi chốn trước.|桌子 上 有 一 本 书 。|Zhuōzi shang yǒu yì běn shū.|Trên bàn có một quyển sách.|杯子 里 没有 水 。|Bēizi li méiyǒu shuǐ.|Trong cốc không có nước.
+> A|我的手机在哪儿？|Wǒ de shǒujī zài nǎr?|Điện thoại của mình đâu nhỉ?
+> B|在桌子上吗？|Zài zhuōzi shang ma?|Trên bàn phải không?
+> A|不在，桌子上有一本书。|Bú zài, zhuōzi shang yǒu yì běn shū.|Không, trên bàn có một quyển sách.
+> B|在椅子下！|Zài yǐzi xià!|Ở dưới ghế kìa!
+> A|太好了，谢谢！|Tài hǎo le, xièxie!|Tốt quá, cảm ơn nhé!
+
+= 12 | 你怎么去公司 | Đi lại | 🚕
+来|lái|đến, tới|🚪|他明天来我家。|Tā míngtiān lái wǒ jiā.|Ngày mai anh ấy đến nhà tôi.
+怎么|zěnme|như thế nào, bằng cách nào|🤔|你怎么去公司？|Nǐ zěnme qù gōngsī?|Bạn đi làm bằng gì?
+坐|zuò|ngồi, đi (xe)|💺|请坐！|Qǐng zuò!|Mời ngồi!
+请|qǐng|mời, xin|🫴|请喝茶。|Qǐng hē chá.|Mời uống trà.
+出租车|chūzūchē|taxi|🚕|我坐出租车去。|Wǒ zuò chūzūchē qù.|Tôi đi bằng taxi.
+飞机|fēijī|máy bay|✈️|我坐飞机去北京。|Wǒ zuò fēijī qù Běijīng.|Tôi đi máy bay đến Bắc Kinh.
+火车|huǒchē|tàu hỏa|🚆|火车几点开？|Huǒchē jǐ diǎn kāi?|Tàu mấy giờ chạy?
+车|chē|xe|🚗|他的车很大。|Tā de chē hěn dà.|Xe của anh ấy rất to.
+开|kāi|lái (xe), mở, chạy|🔓|爸爸开车去公司。|Bàba kāichē qù gōngsī.|Bố lái xe đến công ty.
+走|zǒu|đi bộ, đi khỏi|🚶‍♀️|我们走吧！|Wǒmen zǒu ba!|Chúng ta đi thôi!
+路|lù|đường|🛣️|这条路很长。|Zhè tiáo lù hěn cháng.|Con đường này rất dài.
+吧|ba|nhé, đi, thôi (rủ rê)|🙌|我们去吃饭吧。|Wǒmen qù chī fàn ba.|Chúng ta đi ăn đi.
+远|yuǎn|xa|🔭|学校很远。|Xuéxiào hěn yuǎn.|Trường học rất xa.
+@ 坐 + phương tiện + 去 + nơi|Nói phương tiện trước, nơi đến sau.|我 坐 飞机 去 中国 。|Wǒ zuò fēijī qù Zhōngguó.|Tôi đi máy bay sang Trung Quốc.|她 坐 出租车 回 家 。|Tā zuò chūzūchē huí jiā.|Cô ấy đi taxi về nhà.
+@ 怎么 + động từ|Hỏi cách làm.|你 怎么 去 学校 ？|Nǐ zěnme qù xuéxiào?|Bạn đến trường bằng gì?|这个 字 怎么 写 ？|Zhège zì zěnme xiě?|Chữ này viết thế nào?
+> A|你怎么去公司？|Nǐ zěnme qù gōngsī?|Bạn đi làm bằng gì?
+> B|我开车去。你呢？|Wǒ kāichē qù. Nǐ ne?|Mình lái xe. Còn bạn?
+> A|我家很远，我坐火车去。|Wǒ jiā hěn yuǎn, wǒ zuò huǒchē qù.|Nhà mình xa, mình đi tàu.
+> B|明天坐我的车吧！|Míngtiān zuò wǒ de chē ba!|Mai đi xe mình nhé!
+> A|太好了！|Tài hǎo le!|Hay quá!
+
+= 13 | 今天天气怎么样 | Thời tiết | 🌦️
+天气|tiānqì|thời tiết|🌤️|今天天气很好。|Jīntiān tiānqì hěn hǎo.|Hôm nay thời tiết đẹp.
+怎么样|zěnmeyàng|thế nào, ra sao|🤷|天气怎么样？|Tiānqì zěnmeyàng?|Thời tiết thế nào?
+冷|lěng|lạnh|🥶|北京很冷。|Běijīng hěn lěng.|Bắc Kinh rất lạnh.
+热|rè|nóng|🥵|今天太热了！|Jīntiān tài rè le!|Hôm nay nóng quá!
+下雨|xiàyǔ|mưa|🌧️|明天下雨吗？|Míngtiān xiàyǔ ma?|Mai có mưa không?
+下雪|xiàxuě|tuyết rơi|🌨️|北京下雪了。|Běijīng xiàxuě le.|Bắc Kinh có tuyết rồi.
+雨伞|yǔsǎn|cái ô|☂️|我没有雨伞。|Wǒ méiyǒu yǔsǎn.|Tôi không có ô.
+大|dà|to, lớn|🐘|雨很大。|Yǔ hěn dà.|Mưa rất to.
+小|xiǎo|nhỏ, bé|🐭|这个杯子太小了。|Zhège bēizi tài xiǎo le.|Cái cốc này nhỏ quá.
+多|duō|nhiều|🧮|人很多。|Rén hěn duō.|Rất đông người.
+少|shǎo|ít|🤏|他钱很少。|Tā qián hěn shǎo.|Anh ấy có rất ít tiền.
+会|huì|sẽ; biết (nhờ học)|🔮|明天会下雨。|Míngtiān huì xiàyǔ.|Ngày mai sẽ mưa.
+@ … 怎么样？|Hỏi ý kiến hoặc tình trạng: "… thế nào?".|今天 天气 怎么样 ？|Jīntiān tiānqì zěnmeyàng?|Hôm nay thời tiết thế nào?|这个 饭店 怎么样 ？|Zhège fàndiàn zěnmeyàng?|Nhà hàng này thế nào?
+@ 会 + động từ (dự đoán)|会 nói việc nhiều khả năng sẽ xảy ra. Phủ định: 不会.|明天 会 下雨 。|Míngtiān huì xiàyǔ.|Ngày mai sẽ mưa.|他 今天 不 会 来 。|Tā jīntiān bú huì lái.|Hôm nay anh ấy sẽ không đến.
+> A|今天天气怎么样？|Jīntiān tiānqì zěnmeyàng?|Hôm nay thời tiết thế nào?
+> B|很热。明天会下雨。|Hěn rè. Míngtiān huì xiàyǔ.|Nóng lắm. Mai sẽ mưa.
+> A|你有雨伞吗？|Nǐ yǒu yǔsǎn ma?|Bạn có ô không?
+> B|有。北京天气呢？|Yǒu. Běijīng tiānqì ne?|Có. Thời tiết Bắc Kinh thì sao?
+> A|北京很冷，下雪了。|Běijīng hěn lěng, xiàxuě le.|Bắc Kinh lạnh lắm, có tuyết rồi.
+
+= 14 | 我会说一点儿汉语 | Khả năng | 💪
+能|néng|có thể (đủ điều kiện)|✅|明天你能来吗？|Míngtiān nǐ néng lái ma?|Mai bạn đến được không?
+可以|kěyǐ|có thể, được phép|👌|我可以坐吗？|Wǒ kěyǐ zuò ma?|Tôi ngồi được không?
+一点儿|yìdiǎnr|một chút|🤏|我会说一点儿汉语。|Wǒ huì shuō yìdiǎnr Hànyǔ.|Tôi biết nói một chút tiếng Trung.
+写|xiě|viết|✍️|你会写汉字吗？|Nǐ huì xiě Hànzì ma?|Bạn biết viết chữ Hán không?
+读|dú|đọc|📖|请读这个字。|Qǐng dú zhège zì.|Mời đọc chữ này.
+听|tīng|nghe|👂|我听老师说。|Wǒ tīng lǎoshī shuō.|Tôi nghe thầy nói.
+字|zì|chữ|🔤|这个字怎么读？|Zhège zì zěnme dú?|Chữ này đọc thế nào?
+汉字|Hànzì|chữ Hán|🈶|汉字很漂亮。|Hànzì hěn piàoliang.|Chữ Hán rất đẹp.
+英语|Yīngyǔ|tiếng Anh|🇬🇧|她会说英语。|Tā huì shuō Yīngyǔ.|Cô ấy biết nói tiếng Anh.
+问|wèn|hỏi|🙋|我可以问老师吗？|Wǒ kěyǐ wèn lǎoshī ma?|Tôi hỏi thầy được không?
+懂|dǒng|hiểu|💡|我不懂。|Wǒ bù dǒng.|Tôi không hiểu.
+知道|zhīdào|biết (thông tin)|🧠|我不知道。|Wǒ bù zhīdào.|Tôi không biết.
+难|nán|khó|🧗|汉语不难。|Hànyǔ bù nán.|Tiếng Trung không khó.
+@ 会 hay 能|会 là biết làm nhờ học. 能 là đủ điều kiện, đủ sức để làm.|我 会 说 汉语 。|Wǒ huì shuō Hànyǔ.|Tôi biết nói tiếng Trung.|明天 我 不 能 去 。|Míngtiān wǒ bù néng qù.|Mai tôi không đi được.
+@ Động từ + 一点儿 + danh từ|Làm một chút gì đó. Hay dùng để nói khiêm tốn hoặc mời mọc.|我 会 写 一点儿 汉字 。|Wǒ huì xiě yìdiǎnr Hànzì.|Tôi biết viết một ít chữ Hán.|喝 一点儿 水 吧 。|Hē yìdiǎnr shuǐ ba.|Uống chút nước đi.
+> A|你会说汉语吗？|Nǐ huì shuō Hànyǔ ma?|Bạn biết nói tiếng Trung không?
+> B|会说一点儿。|Huì shuō yìdiǎnr.|Biết nói một chút.
+> A|你会写汉字吗？|Nǐ huì xiě Hànzì ma?|Bạn biết viết chữ Hán không?
+> B|会写一点儿，汉字很难。|Huì xiě yìdiǎnr, Hànzì hěn nán.|Biết viết một chút, chữ Hán khó lắm.
+> A|你说得很好！|Nǐ shuō de hěn hǎo!|Bạn nói tốt lắm!
+
+= 15 | 你在做什么呢 | Đang làm gì | ⏳
+打电话|dǎ diànhuà|gọi điện thoại|📞|她在打电话。|Tā zài dǎ diànhuà.|Cô ấy đang gọi điện.
+喂|wèi|a lô|☎️|喂，你好！|Wèi, nǐ hǎo!|A lô, xin chào!
+电视|diànshì|ti vi|📺|弟弟在看电视。|Dìdi zài kàn diànshì.|Em trai đang xem ti vi.
+电影|diànyǐng|phim|🎬|我们去看电影吧。|Wǒmen qù kàn diànyǐng ba.|Chúng ta đi xem phim đi.
+音乐|yīnyuè|âm nhạc|🎵|姐姐在听音乐。|Jiějie zài tīng yīnyuè.|Chị gái đang nghe nhạc.|ÂM NHẠC
+和|hé|và, với|🤝|我和你去。|Wǒ hé nǐ qù.|Tôi đi với bạn.
+他们|tāmen|họ|👥|他们在吃饭。|Tāmen zài chī fàn.|Họ đang ăn cơm.
+正在|zhèngzài|đang|🔄|我正在学习。|Wǒ zhèngzài xuéxí.|Tôi đang học.
+等|děng|đợi, chờ|⏳|请等一下。|Qǐng děng yíxià.|Xin đợi một chút.
+一下|yíxià|một chút, một cái|☝️|我看一下。|Wǒ kàn yíxià.|Để tôi xem một chút.
+玩|wán|chơi|🎮|孩子在玩。|Háizi zài wán.|Trẻ con đang chơi.
+孩子|háizi|trẻ con, con cái|🧒|他有两个孩子。|Tā yǒu liǎng ge háizi.|Anh ấy có hai con.
+@ 在 / 正在 + động từ (+ 呢)|Việc đang diễn ra. Cuối câu có thể thêm 呢.|他 在 看 电视 呢 。|Tā zài kàn diànshì ne.|Anh ấy đang xem ti vi.|妈妈 正在 打 电话 。|Māma zhèngzài dǎ diànhuà.|Mẹ đang gọi điện.
+@ Động từ + 一下|Làm một chút, làm thử. Câu nghe nhẹ nhàng, lịch sự hơn.|请 等 一下 。|Qǐng děng yíxià.|Xin đợi một chút.|我 问 一下 老师 。|Wǒ wèn yíxià lǎoshī.|Để tôi hỏi thầy một chút.
+> A|喂，你在做什么呢？|Wèi, nǐ zài zuò shénme ne?|A lô, bạn đang làm gì đấy?
+> B|我在看电视。|Wǒ zài kàn diànshì.|Mình đang xem ti vi.
+> A|我们去看电影，好吗？|Wǒmen qù kàn diànyǐng, hǎo ma?|Mình đi xem phim nhé?
+> B|好！请等一下，我正在吃饭。|Hǎo! Qǐng děng yíxià, wǒ zhèngzài chī fàn.|Được! Đợi chút, mình đang ăn cơm.
+> A|没关系，我等你。|Méi guānxi, wǒ děng nǐ.|Không sao, mình đợi.
+
+= 16 | 你喜欢什么 | Sở thích | ⚽
+喜欢|xǐhuan|thích|😍|我喜欢你。|Wǒ xǐhuan nǐ.|Tôi thích bạn.
+跑步|pǎobù|chạy bộ|🏃|他每天跑步。|Tā měi tiān pǎobù.|Ngày nào anh ấy cũng chạy bộ.
+游泳|yóuyǒng|bơi|🏊|你会游泳吗？|Nǐ huì yóuyǒng ma?|Bạn biết bơi không?
+足球|zúqiú|bóng đá|⚽|弟弟喜欢看足球。|Dìdi xǐhuan kàn zúqiú.|Em trai thích xem bóng đá.
+唱歌|chànggē|hát|🎤|妹妹喜欢唱歌。|Mèimei xǐhuan chànggē.|Em gái thích hát.
+照片|zhàopiàn|ảnh chụp|📷|这是我家的照片。|Zhè shì wǒ jiā de zhàopiàn.|Đây là ảnh gia đình tôi.
+每天|měi tiān|mỗi ngày|🔁|我每天学习汉语。|Wǒ měi tiān xuéxí Hànyǔ.|Ngày nào tôi cũng học tiếng Trung.
+常常|chángcháng|thường xuyên|📈|我们常常去公园。|Wǒmen chángcháng qù gōngyuán.|Chúng tôi hay đi công viên.
+公园|gōngyuán|công viên|🌳|他在公园跑步。|Tā zài gōngyuán pǎobù.|Anh ấy chạy bộ ở công viên.
+为什么|wèi shénme|tại sao|🤨|你为什么喜欢她？|Nǐ wèi shénme xǐhuan tā?|Sao bạn thích cô ấy?
+因为|yīnwèi|bởi vì|📌|因为她很好。|Yīnwèi tā hěn hǎo.|Vì cô ấy rất tốt.
+有意思|yǒu yìsi|thú vị|🤩|这本书很有意思。|Zhè běn shū hěn yǒu yìsi.|Quyển sách này rất thú vị.
+@ 喜欢 + danh từ / động từ|Thích cái gì hoặc thích làm gì. Không cần thêm từ nối.|我 喜欢 听 音乐 。|Wǒ xǐhuan tīng yīnyuè.|Tôi thích nghe nhạc.|她 不 喜欢 猫 。|Tā bù xǐhuan māo.|Cô ấy không thích mèo.
+@ 为什么 …？因为 …|Hỏi và nêu lý do.|你 为什么 学习 汉语 ？|Nǐ wèi shénme xuéxí Hànyǔ?|Sao bạn học tiếng Trung?|因为 汉语 很 有意思 。|Yīnwèi Hànyǔ hěn yǒu yìsi.|Vì tiếng Trung rất thú vị.
+> A|你喜欢做什么？|Nǐ xǐhuan zuò shénme?|Bạn thích làm gì?
+> B|我喜欢跑步，也喜欢听音乐。|Wǒ xǐhuan pǎobù, yě xǐhuan tīng yīnyuè.|Mình thích chạy bộ, cũng thích nghe nhạc.
+> A|你在哪儿跑步？|Nǐ zài nǎr pǎobù?|Bạn chạy ở đâu?
+> B|在公园。你为什么不去？|Zài gōngyuán. Nǐ wèi shénme bú qù?|Ở công viên. Sao bạn không đi?
+> A|因为我太忙了！|Yīnwèi wǒ tài máng le!|Vì mình bận quá!
+
+= 17 | 昨天你做什么了 | Việc đã làm | ✔️
+了|le|đã, rồi|☑️|我吃了。|Wǒ chī le.|Tôi ăn rồi.
+看见|kànjiàn|nhìn thấy|👁️|我看见他了。|Wǒ kànjiàn tā le.|Tôi nhìn thấy anh ấy rồi.
+已经|yǐjīng|đã, đã … rồi|🏁|他已经回家了。|Tā yǐjīng huí jiā le.|Anh ấy đã về nhà rồi.
+还|hái|vẫn, còn|⏸️|我还没吃饭。|Wǒ hái méi chī fàn.|Tôi vẫn chưa ăn cơm.|HOÀN
+没|méi|chưa, không (đã)|✖️|昨天他没来。|Zuótiān tā méi lái.|Hôm qua anh ấy không đến.|MỘT
+给|gěi|cho, đưa cho|🎁|妈妈给我钱。|Māma gěi wǒ qián.|Mẹ cho tôi tiền.
+送|sòng|tặng, tiễn, giao|📦|他送我一本书。|Tā sòng wǒ yì běn shū.|Anh ấy tặng tôi một quyển sách.
+礼物|lǐwù|quà|🎀|这是我的生日礼物。|Zhè shì wǒ de shēngrì lǐwù.|Đây là quà sinh nhật của tôi.
+刚才|gāngcái|vừa nãy|⏮️|刚才下雨了。|Gāngcái xiàyǔ le.|Vừa nãy trời mưa.
+去年|qùnián|năm ngoái|📆|我去年去了中国。|Wǒ qùnián qù le Zhōngguó.|Năm ngoái tôi đã sang Trung Quốc.
+次|cì|lần|🔂|我去了三次。|Wǒ qù le sān cì.|Tôi đã đi ba lần.
+一起|yìqǐ|cùng nhau|👫|我们一起吃饭吧。|Wǒmen yìqǐ chī fàn ba.|Chúng ta cùng ăn cơm nhé.
+@ Động từ + 了|Việc đã xong. Có số lượng thì 了 đứng ngay sau động từ: 买了三本书.|我 买 了 三 本 书 。|Wǒ mǎi le sān běn shū.|Tôi đã mua ba quyển sách.|他 已经 来 了 。|Tā yǐjīng lái le.|Anh ấy đã đến rồi.
+@ 没 + động từ|Phủ định việc đã qua thì dùng 没 và bỏ 了. Không nói 没…了 ở đây.|昨天 我 没 去 公司 。|Zuótiān wǒ méi qù gōngsī.|Hôm qua tôi không đến công ty.|她 还 没 起床 。|Tā hái méi qǐchuáng.|Cô ấy vẫn chưa dậy.
+> A|昨天你做什么了？|Zuótiān nǐ zuò shénme le?|Hôm qua bạn làm gì?
+> B|我和朋友去看电影了。|Wǒ hé péngyou qù kàn diànyǐng le.|Mình đi xem phim với bạn.
+> A|电影怎么样？|Diànyǐng zěnmeyàng?|Phim thế nào?
+> B|很有意思。你呢？|Hěn yǒu yìsi. Nǐ ne?|Hay lắm. Còn bạn?
+> A|我没去玩，我在家学习了。|Wǒ méi qù wán, wǒ zài jiā xuéxí le.|Mình không đi chơi, mình ở nhà học.
+
+= 18 | 你身体怎么样 | Sức khỏe | 🩺
+身体|shēntǐ|cơ thể, sức khỏe|🧍|爸爸身体很好。|Bàba shēntǐ hěn hǎo.|Bố rất khỏe.
+生病|shēngbìng|bị ốm|🤒|她昨天生病了。|Tā zuótiān shēngbìng le.|Hôm qua cô ấy bị ốm.
+头|tóu|đầu|🙂|我头疼。|Wǒ tóu téng.|Tôi đau đầu.
+疼|téng|đau|🤕|你哪儿疼？|Nǐ nǎr téng?|Bạn đau ở đâu?
+累|lèi|mệt|😩|今天我很累。|Jīntiān wǒ hěn lèi.|Hôm nay tôi rất mệt.
+药|yào|thuốc|💊|你吃药了吗？|Nǐ chī yào le ma?|Bạn uống thuốc chưa?
+休息|xiūxi|nghỉ ngơi|🛋️|你休息一下吧。|Nǐ xiūxi yíxià ba.|Bạn nghỉ một chút đi.
+要|yào|muốn, cần, phải|❕|你要多喝水。|Nǐ yào duō hē shuǐ.|Bạn phải uống nhiều nước.
+觉得|juéde|cảm thấy|💬|我觉得很冷。|Wǒ juéde hěn lěng.|Tôi thấy rất lạnh.
+舒服|shūfu|dễ chịu, thoải mái|🧘|我不舒服。|Wǒ bù shūfu.|Tôi thấy không khỏe.
+别|bié|đừng|✋|别喝咖啡了。|Bié hē kāfēi le.|Đừng uống cà phê nữa.
+快|kuài|nhanh, mau|⚡|快去医院吧！|Kuài qù yīyuàn ba!|Mau đi bệnh viện đi!
+@ 要 + động từ|Cần phải hoặc muốn làm gì. Khuyên người khác thì dùng 要 hoặc 别 (đừng).|你 要 休息 一下 。|Nǐ yào xiūxi yíxià.|Bạn cần nghỉ một chút.|今天 别 去 公司 。|Jīntiān bié qù gōngsī.|Hôm nay đừng đến công ty.
+@ 觉得 + câu|Nêu cảm nhận, ý kiến.|我 觉得 很 累 。|Wǒ juéde hěn lèi.|Tôi thấy rất mệt.|你 觉得 这 本 书 怎么样 ？|Nǐ juéde zhè běn shū zěnmeyàng?|Bạn thấy quyển sách này thế nào?
+> A|你怎么了？|Nǐ zěnme le?|Bạn sao thế?
+> B|我不舒服，头很疼。|Wǒ bù shūfu, tóu hěn téng.|Mình khó chịu, đau đầu lắm.
+> A|你吃药了吗？|Nǐ chī yào le ma?|Bạn uống thuốc chưa?
+> B|还没吃。|Hái méi chī.|Chưa uống.
+> A|快去看医生吧，今天别工作了。|Kuài qù kàn yīshēng ba, jīntiān bié gōngzuò le.|Mau đi khám đi, hôm nay đừng làm việc nữa.
+
+= 19 | 在饭店 | Gọi món và khen chê | 🥢
+服务员|fúwùyuán|nhân viên phục vụ|🧑‍🍳|服务员，我要点菜。|Fúwùyuán, wǒ yào diǎn cài.|Em ơi, cho anh gọi món.
+菜单|càidān|thực đơn|📋|请给我菜单。|Qǐng gěi wǒ càidān.|Cho tôi xin thực đơn.
+牛肉|niúròu|thịt bò|🥩|牛肉面很好吃。|Niúròu miàn hěn hǎochī.|Mì bò rất ngon.
+鸡蛋|jīdàn|trứng gà|🥚|我早上吃两个鸡蛋。|Wǒ zǎoshang chī liǎng ge jīdàn.|Buổi sáng tôi ăn hai quả trứng.
+鱼|yú|cá|🐟|这条鱼多少钱？|Zhè tiáo yú duōshao qián?|Con cá này bao nhiêu tiền?
+早上|zǎoshang|sáng sớm|🌅|早上好！|Zǎoshang hǎo!|Chào buổi sáng!
+碗|wǎn|bát|🥣|我要一碗面条。|Wǒ yào yì wǎn miàntiáo.|Cho tôi một bát mì.
+杯|bēi|cốc (lượng từ)|🍺|一杯咖啡|yì bēi kāfēi|một cốc cà phê
+辣|là|cay|🌶️|这个菜太辣了！|Zhège cài tài là le!|Món này cay quá!
+饿|è|đói|🫃|我很饿。|Wǒ hěn è.|Tôi rất đói.
+还是|háishi|hay là (trong câu hỏi)|⚖️|你喝茶还是喝咖啡？|Nǐ hē chá háishi hē kāfēi?|Bạn uống trà hay cà phê?|HOÀN THỊ
+最|zuì|nhất|🥇|我最喜欢吃鱼。|Wǒ zuì xǐhuan chī yú.|Tôi thích ăn cá nhất.
+@ A 还是 B？|Hỏi chọn một trong hai. Không thêm 吗 ở cuối.|你 吃 米饭 还是 面条 ？|Nǐ chī mǐfàn háishi miàntiáo?|Bạn ăn cơm hay mì?|他 是 老师 还是 学生 ？|Tā shì lǎoshī háishi xuésheng?|Anh ấy là giáo viên hay học sinh?
+@ 我要 + số + lượng từ + món|Câu gọi món cơ bản. Mỗi món có lượng từ riêng: 碗 (bát), 杯 (cốc).|我 要 两 碗 米饭 。|Wǒ yào liǎng wǎn mǐfàn.|Cho tôi hai bát cơm.|我们 要 三 杯 茶 。|Wǒmen yào sān bēi chá.|Cho chúng tôi ba cốc trà.
+> A|您好！您想吃什么？|Nín hǎo! Nín xiǎng chī shénme?|Xin chào! Anh chị muốn ăn gì ạ?
+> B|我要一碗牛肉面，不要太辣。|Wǒ yào yì wǎn niúròu miàn, bú yào tài là.|Cho tôi một bát mì bò, đừng cay quá.
+> A|您喝茶还是喝咖啡？|Nín hē chá háishi hē kāfēi?|Anh chị uống trà hay cà phê?
+> B|一杯茶，谢谢。|Yì bēi chá, xièxie.|Một cốc trà, cảm ơn.
+> A|好，请等一下。|Hǎo, qǐng děng yíxià.|Vâng, xin đợi một chút.
+
+= 20 | 在公司 | Ở công ty | 🏢
+同事|tóngshì|đồng nghiệp|🧑‍💼|他是我的新同事。|Tā shì wǒ de xīn tóngshì.|Anh ấy là đồng nghiệp mới của tôi.
+经理|jīnglǐ|giám đốc, quản lý|👔|经理在开会。|Jīnglǐ zài kāihuì.|Quản lý đang họp.
+开会|kāihuì|họp|📊|我们下午两点开会。|Wǒmen xiàwǔ liǎng diǎn kāihuì.|Hai giờ chiều chúng ta họp.
+上班|shàngbān|đi làm, vào ca|🏙️|你几点上班？|Nǐ jǐ diǎn shàngbān?|Bạn vào làm lúc mấy giờ?
+下班|xiàbān|tan làm|🌆|我五点半下班。|Wǒ wǔ diǎn bàn xiàbān.|Năm rưỡi tôi tan làm.
+新|xīn|mới|✨|这是新电脑。|Zhè shì xīn diànnǎo.|Đây là máy tính mới.
+帮|bāng|giúp|🦾|你能帮我吗？|Nǐ néng bāng wǒ ma?|Bạn giúp tôi được không?
+问题|wèntí|câu hỏi, vấn đề|❓|我有一个问题。|Wǒ yǒu yí ge wèntí.|Tôi có một câu hỏi.
+电话|diànhuà|điện thoại|☎️|你的电话是多少？|Nǐ de diànhuà shì duōshao?|Số điện thoại của bạn là bao nhiêu?
+客人|kèrén|khách|🧳|客人已经来了。|Kèrén yǐjīng lái le.|Khách đã đến rồi.
+见|jiàn|gặp|🫱|明天下午见。|Míngtiān xiàwǔ jiàn.|Chiều mai gặp nhé.
+欢迎|huānyíng|chào mừng|🎉|欢迎你来我们公司！|Huānyíng nǐ lái wǒmen gōngsī!|Chào mừng bạn đến công ty chúng tôi!
+慢|màn|chậm|🐢|请说慢一点儿。|Qǐng shuō màn yìdiǎnr.|Xin nói chậm một chút.
+@ 从 A 到 B|Từ A đến B, dùng cho cả thời gian và nơi chốn.|我 从 八 点 到 五 点 上班 。|Wǒ cóng bā diǎn dào wǔ diǎn shàngbān.|Tôi làm từ tám giờ đến năm giờ.|从 我 家 到 公司 很 远 。|Cóng wǒ jiā dào gōngsī hěn yuǎn.|Từ nhà tôi đến công ty rất xa.
+@ 请 + động từ|Đề nghị lịch sự.|请 说 慢 一点儿 。|Qǐng shuō màn yìdiǎnr.|Xin nói chậm một chút.|请 帮 我 一下 。|Qǐng bāng wǒ yíxià.|Làm ơn giúp tôi một chút.
+> A|你好！我是新同事，我叫小兰。|Nǐ hǎo! Wǒ shì xīn tóngshì, wǒ jiào Xiǎo Lán.|Xin chào! Mình là đồng nghiệp mới, tên Tiểu Lan.
+> B|欢迎！我叫小明，认识你很高兴。|Huānyíng! Wǒ jiào Xiǎo Míng, rènshi nǐ hěn gāoxìng.|Chào mừng bạn! Mình là Tiểu Minh, rất vui được quen bạn.
+> A|我们几点开会？|Wǒmen jǐ diǎn kāihuì?|Mấy giờ mình họp?
+> B|下午两点。经理也会来。|Xiàwǔ liǎng diǎn. Jīnglǐ yě huì lái.|Hai giờ chiều. Quản lý cũng sẽ đến.
+> A|好，谢谢你帮我！|Hǎo, xièxie nǐ bāng wǒ!|Vâng, cảm ơn bạn đã giúp mình!

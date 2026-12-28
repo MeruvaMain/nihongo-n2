@@ -87,6 +87,13 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 - `npm run validate` kiểm tra schema, id trùng, tham chiếu id, ngữ pháp ≥ 3 ví dụ, câu hỏi có đúng 1 đáp án + giải thích, mọi mục có `source`.
 - Thêm tuần mới: thêm dòng vào `data/curated/vocab-vi/weekNN.csv`, `kanji-vi/weekNN.csv`, file YAML ngữ pháp/câu hỏi, Markdown bài đọc, rồi liệt kê id trong `curriculum/plan.yaml`.
 
+### Mục tiếng Trung (`#/zh`)
+
+- Bài học tự soạn ở `data/curated/zh/` (20 bài, 259 từ, mức HSK 1 bản cũ). `scripts/build-zh.ts` đối chiếu phiên âm từng chữ với CC-CEDICT, kiểm luật biến thanh của 一 và 不, rồi ghi `app/public/data/zh/`.
+- Cần hai nguồn trong `data/raw/zh/`: `cedict/cedict.txt` (CC-CEDICT, tải ở mdbg.net) và `hanzi/package/` (giải nén gói npm `hanzi-writer-data` 2.0.1).
+- Giao diện ở `app/src/zh/`, tải riêng khi mở. Tiến độ nằm ở database `<database của khung>-zh`; khi lưu lên Supabase thì đi chung một gói với tiếng Nhật, trong khóa `zh`.
+- **Nội dung do AI soạn, đã soát tự động, chưa có giáo viên duyệt.**
+
 ## Cách làm việc với Git
 
 - `main` luôn chạy được; tính năng trên `feat/<tên>`, dữ liệu trên `data/<tuần>`.

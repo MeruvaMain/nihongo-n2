@@ -1,0 +1,229 @@
+# Bài tiếng Trung cho người mới (HSK 1), tự soạn, CC BY-SA 4.0.
+# "= số | tên bài | chủ đề | hình"
+# từ:      chữ|pinyin|nghĩa|hình|câu ví dụ|pinyin|nghĩa câu   (thêm |ÂM HÁN VIỆT khi chữ có nhiều âm)
+# mẫu câu: @ mẫu|giải thích|câu (cách nhau bằng dấu cách để làm bài xếp câu)|pinyin|nghĩa|câu 2|pinyin|nghĩa
+# hội thoại: > A|câu|pinyin|nghĩa
+
+= 1 | 你好 | Chào hỏi | 👋
+你|nǐ|bạn, anh, chị|🫵|你好！|Nǐ hǎo!|Xin chào!
+好|hǎo|tốt, khỏe|👍|我很好。|Wǒ hěn hǎo.|Tôi rất khỏe.
+你好|nǐ hǎo|xin chào|👋|老师，你好！|Lǎoshī, nǐ hǎo!|Em chào thầy (cô) ạ!
+您|nín|ngài, ông, bà (kính trọng)|🙇|您好！|Nín hǎo!|Kính chào ông (bà)!
+我|wǒ|tôi, mình|🙋|我很好，谢谢。|Wǒ hěn hǎo, xièxie.|Tôi rất khỏe, cảm ơn.
+很|hěn|rất||他很好。|Tā hěn hǎo.|Anh ấy rất tốt.
+老师|lǎoshī|thầy cô giáo|🧑‍🏫|老师，您好！|Lǎoshī, nín hǎo!|Em chào thầy (cô) ạ!
+吗|ma|… không? (từ để hỏi)|❓|你好吗？|Nǐ hǎo ma?|Bạn khỏe không?
+呢|ne|còn … thì sao?|💭|我很好，你呢？|Wǒ hěn hǎo, nǐ ne?|Tôi khỏe, còn bạn?
+谢谢|xièxie|cảm ơn|🙏|谢谢你！|Xièxie nǐ!|Cảm ơn bạn!
+不客气|bú kèqi|không có gì|😊|不客气！|Bú kèqi!|Không có gì!
+对不起|duìbuqǐ|xin lỗi|🙇‍♂️|对不起！|Duìbuqǐ!|Xin lỗi!
+没关系|méi guānxi|không sao|🙆|没关系！|Méi guānxi!|Không sao đâu!
+再见|zàijiàn|tạm biệt|👋|老师，再见！|Lǎoshī, zàijiàn!|Em chào thầy (cô) ạ, tạm biệt!
+@ Chủ ngữ + 很 + tính từ|Tiếng Trung không dùng "là" trước tính từ. Đặt 很 vào giữa cho câu trọn vẹn, nghĩa "rất" ở đây khá nhẹ.|我 很 好 。|Wǒ hěn hǎo.|Tôi khỏe.|老师 很 好 。|Lǎoshī hěn hǎo.|Thầy giáo rất tốt.
+@ Câu kể + 吗？|Thêm 吗 vào cuối câu là thành câu hỏi có hay không. Trật tự từ giữ nguyên.|你 好 吗 ？|Nǐ hǎo ma?|Bạn khỏe không?|老师 好 吗 ？|Lǎoshī hǎo ma?|Thầy có khỏe không?
+> A|你好！|Nǐ hǎo!|Xin chào!
+> B|你好！你好吗？|Nǐ hǎo! Nǐ hǎo ma?|Xin chào! Bạn khỏe không?
+> A|我很好，你呢？|Wǒ hěn hǎo, nǐ ne?|Mình khỏe, còn bạn?
+> B|我很好，谢谢！|Wǒ hěn hǎo, xièxie!|Mình khỏe, cảm ơn!
+> A|再见！|Zàijiàn!|Tạm biệt!
+
+= 2 | 你叫什么名字 | Tên và làm quen | 🪪
+叫|jiào|gọi, tên là|🗣️|我叫小兰。|Wǒ jiào Xiǎo Lán.|Tôi tên là Tiểu Lan.
+什么|shénme|cái gì, gì|❔|你叫什么？|Nǐ jiào shénme?|Bạn tên là gì?
+名字|míngzi|tên|📛|你的名字很好听。|Nǐ de míngzi hěn hǎotīng.|Tên bạn nghe hay quá.
+是|shì|là|🟰|我是学生。|Wǒ shì xuésheng.|Tôi là học sinh.
+他|tā|anh ấy, nó (nam)|👦|他是老师。|Tā shì lǎoshī.|Anh ấy là giáo viên.
+她|tā|chị ấy, cô ấy|👧|她叫什么名字？|Tā jiào shénme míngzi?|Cô ấy tên gì?
+谁|shéi|ai|🕵️|他是谁？|Tā shì shéi?|Anh ấy là ai?
+不|bù|không|🚫|我不是老师。|Wǒ bú shì lǎoshī.|Tôi không phải giáo viên.
+学生|xuésheng|học sinh, sinh viên|🧑‍🎓|她是学生。|Tā shì xuésheng.|Cô ấy là học sinh.
+同学|tóngxué|bạn học|👭|她是我同学。|Tā shì wǒ tóngxué.|Cô ấy là bạn học của tôi.
+朋友|péngyou|bạn bè|🤝|他是我朋友。|Tā shì wǒ péngyou.|Anh ấy là bạn tôi.
+认识|rènshi|quen, biết (người)|🤗|我认识他。|Wǒ rènshi tā.|Tôi quen anh ấy.
+高兴|gāoxìng|vui|😄|认识你很高兴。|Rènshi nǐ hěn gāoxìng.|Rất vui được quen bạn.
+@ A 是 B|是 nối hai danh từ, nghĩa là "là". Phủ định thì thêm 不 ở trước: 不是.|他 是 我 朋友 。|Tā shì wǒ péngyou.|Anh ấy là bạn tôi.|她 不 是 学生 。|Tā bú shì xuésheng.|Cô ấy không phải học sinh.
+@ … 什么 …？|Từ để hỏi đứng đúng chỗ của câu trả lời, không đưa lên đầu câu như tiếng Anh. Đã có từ để hỏi thì không thêm 吗.|你 叫 什么 名字 ？|Nǐ jiào shénme míngzi?|Bạn tên gì?|她 是 谁 ？|Tā shì shéi?|Cô ấy là ai?
+> A|你好！你叫什么名字？|Nǐ hǎo! Nǐ jiào shénme míngzi?|Chào bạn! Bạn tên gì?
+> B|我叫小兰。你呢？|Wǒ jiào Xiǎo Lán. Nǐ ne?|Mình tên Tiểu Lan. Còn bạn?
+> A|我叫小明。他是谁？|Wǒ jiào Xiǎo Míng. Tā shì shéi?|Mình tên Tiểu Minh. Anh ấy là ai?
+> B|他是我朋友。|Tā shì wǒ péngyou.|Anh ấy là bạn mình.
+> A|认识你们很高兴！|Rènshi nǐmen hěn gāoxìng!|Rất vui được quen hai bạn!
+
+= 3 | 你是哪国人 | Nước và tiếng nói | 🌏
+哪|nǎ|nào|❓|你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?
+国|guó|nước, quốc gia|🏳️|你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?
+人|rén|người|🧍|他是越南人。|Tā shì Yuènán rén.|Anh ấy là người Việt Nam.
+中国|Zhōngguó|Trung Quốc|🇨🇳|老师是中国人。|Lǎoshī shì Zhōngguó rén.|Thầy giáo là người Trung Quốc.
+越南|Yuènán|Việt Nam|🇻🇳|我是越南人。|Wǒ shì Yuènán rén.|Tôi là người Việt Nam.
+日本|Rìběn|Nhật Bản|🇯🇵|她是日本人。|Tā shì Rìběn rén.|Cô ấy là người Nhật.
+北京|Běijīng|Bắc Kinh|🏯|他在北京。|Tā zài Běijīng.|Anh ấy ở Bắc Kinh.
+汉语|Hànyǔ|tiếng Trung, tiếng Hán|🈶|我学习汉语。|Wǒ xuéxí Hànyǔ.|Tôi học tiếng Trung.
+说|shuō|nói|💬|他说汉语。|Tā shuō Hànyǔ.|Anh ấy nói tiếng Trung.
+学习|xuéxí|học tập|📖|我们学习汉语。|Wǒmen xuéxí Hànyǔ.|Chúng tôi học tiếng Trung.
+我们|wǒmen|chúng tôi, chúng ta|👥|我们是学生。|Wǒmen shì xuésheng.|Chúng tôi là học sinh.
+都|dōu|đều|✅|我们都是越南人。|Wǒmen dōu shì Yuènán rén.|Chúng tôi đều là người Việt Nam.
+也|yě|cũng|➕|我也是越南人。|Wǒ yě shì Yuènán rén.|Tôi cũng là người Việt Nam.
+@ 你是哪国人？|Hỏi quốc tịch. Trả lời bằng tên nước + 人.|你 是 哪 国 人 ？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?|我 是 越南 人 。|Wǒ shì Yuènán rén.|Tôi là người Việt Nam.
+@ 也 / 都 + động từ|也 (cũng) và 都 (đều) luôn đứng trước động từ. Dùng cả hai thì 也 đứng trước 都.|他 也 是 老师 。|Tā yě shì lǎoshī.|Anh ấy cũng là giáo viên.|我们 都 学习 汉语 。|Wǒmen dōu xuéxí Hànyǔ.|Chúng tôi đều học tiếng Trung.
+> A|你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?
+> B|我是越南人。你呢？|Wǒ shì Yuènán rén. Nǐ ne?|Mình là người Việt Nam. Còn bạn?
+> A|我是中国人。你说汉语吗？|Wǒ shì Zhōngguó rén. Nǐ shuō Hànyǔ ma?|Mình là người Trung Quốc. Bạn nói tiếng Trung à?
+> B|我学习汉语。|Wǒ xuéxí Hànyǔ.|Mình đang học tiếng Trung.
+> A|很好！|Hěn hǎo!|Tốt quá!
+
+= 4 | 你几岁 | Số đếm và tuổi | 🔢
+一|yī|một|1️⃣|一个人|yí ge rén|một người
+二|èr|hai|2️⃣|二月|èryuè|tháng hai
+三|sān|ba|3️⃣|三个朋友|sān ge péngyou|ba người bạn
+四|sì|bốn|4️⃣|四个学生|sì ge xuésheng|bốn học sinh
+五|wǔ|năm|5️⃣|五个老师|wǔ ge lǎoshī|năm giáo viên
+六|liù|sáu|6️⃣|六个人|liù ge rén|sáu người
+七|qī|bảy|7️⃣|七岁|qī suì|bảy tuổi
+八|bā|tám|8️⃣|八个同学|bā ge tóngxué|tám bạn học
+九|jiǔ|chín|9️⃣|九岁|jiǔ suì|chín tuổi
+十|shí|mười|🔟|十二|shí'èr|mười hai
+两|liǎng|hai (đi với lượng từ)|✌️|我有两个朋友。|Wǒ yǒu liǎng ge péngyou.|Tôi có hai người bạn.
+个|gè|cái, người (lượng từ chung)|📦|三个人|sān ge rén|ba người
+几|jǐ|mấy|❓|你有几个朋友？|Nǐ yǒu jǐ ge péngyou?|Bạn có mấy người bạn?
+岁|suì|tuổi|🎂|他八岁。|Tā bā suì.|Em ấy tám tuổi.
+多大|duō dà|bao nhiêu tuổi, to cỡ nào|🎈|你多大？|Nǐ duō dà?|Bạn bao nhiêu tuổi?
+@ Số + 个 + danh từ|Giữa số và danh từ phải có lượng từ. 个 là lượng từ dùng được cho hầu hết mọi thứ. Đọc nhẹ là "ge".|我 有 三 个 朋友 。|Wǒ yǒu sān ge péngyou.|Tôi có ba người bạn.|两 个 学生|liǎng ge xuésheng|hai học sinh
+@ 二 hay 两|Đếm số, số điện thoại, ngày tháng thì dùng 二. Trước lượng từ thì dùng 两: 两个, không nói 二个.|我 认识 两 个 老师 。|Wǒ rènshi liǎng ge lǎoshī.|Tôi quen hai giáo viên.|他 十二 岁 。|Tā shí'èr suì.|Em ấy mười hai tuổi.
+> A|你几岁？|Nǐ jǐ suì?|Cháu mấy tuổi?
+> B|我七岁。|Wǒ qī suì.|Cháu bảy tuổi ạ.
+> A|你有几个朋友？|Nǐ yǒu jǐ ge péngyou?|Cháu có mấy người bạn?
+> B|我有五个朋友。|Wǒ yǒu wǔ ge péngyou.|Cháu có năm bạn ạ.
+
+= 5 | 我的家 | Gia đình | 👨‍👩‍👧
+家|jiā|nhà, gia đình|🏠|我家有四个人。|Wǒ jiā yǒu sì ge rén.|Nhà tôi có bốn người.
+有|yǒu|có|🈶|我有两个儿子。|Wǒ yǒu liǎng ge érzi.|Tôi có hai con trai.
+没有|méiyǒu|không có|🈚|我没有哥哥。|Wǒ méiyǒu gēge.|Tôi không có anh trai.
+的|de|của|🔗|这是我的书。|Zhè shì wǒ de shū.|Đây là sách của tôi.|ĐÍCH
+爸爸|bàba|bố|👨|我爸爸是医生。|Wǒ bàba shì yīshēng.|Bố tôi là bác sĩ.
+妈妈|māma|mẹ|👩|妈妈很漂亮。|Māma hěn piàoliang.|Mẹ rất đẹp.
+哥哥|gēge|anh trai|👱‍♂️|哥哥在家。|Gēge zài jiā.|Anh trai ở nhà.
+姐姐|jiějie|chị gái|👱‍♀️|姐姐是老师。|Jiějie shì lǎoshī.|Chị gái là giáo viên.
+弟弟|dìdi|em trai|👦|弟弟五岁。|Dìdi wǔ suì.|Em trai năm tuổi.
+妹妹|mèimei|em gái|👧|妹妹很高兴。|Mèimei hěn gāoxìng.|Em gái rất vui.
+儿子|érzi|con trai|👶|他儿子三岁。|Tā érzi sān suì.|Con trai anh ấy ba tuổi.
+女儿|nǚ'ér|con gái|👧|我女儿叫小兰。|Wǒ nǚ'ér jiào Xiǎo Lán.|Con gái tôi tên Tiểu Lan.
+爱|ài|yêu|❤️|我爱我家。|Wǒ ài wǒ jiā.|Tôi yêu gia đình tôi.
+漂亮|piàoliang|đẹp, xinh|🌸|她很漂亮。|Tā hěn piàoliang.|Cô ấy rất xinh.
+@ A 有 B / A 没有 B|有 là "có". Phủ định của 有 luôn là 没有, không bao giờ nói 不有.|我 有 一 个 妹妹 。|Wǒ yǒu yí ge mèimei.|Tôi có một em gái.|他 没有 弟弟 。|Tā méiyǒu dìdi.|Anh ấy không có em trai.
+@ A 的 B|"B của A", thứ tự ngược với tiếng Việt. Với người thân thì hay bỏ 的: 我妈妈.|老师 的 名字|lǎoshī de míngzi|tên của thầy giáo|这 是 我 妈妈 。|Zhè shì wǒ māma.|Đây là mẹ tôi.
+> A|你家有几个人？|Nǐ jiā yǒu jǐ ge rén?|Nhà bạn có mấy người?
+> B|四个人：爸爸、妈妈、姐姐和我。|Sì ge rén: bàba, māma, jiějie hé wǒ.|Bốn người: bố, mẹ, chị gái và mình.
+> A|你姐姐多大？|Nǐ jiějie duō dà?|Chị bạn bao nhiêu tuổi?
+> B|她二十岁，她很漂亮。|Tā èrshí suì, tā hěn piàoliang.|Chị ấy hai mươi tuổi, xinh lắm.
+
+= 6 | 你做什么工作 | Nghề nghiệp | 💼
+工作|gōngzuò|công việc, làm việc|💼|你做什么工作？|Nǐ zuò shénme gōngzuò?|Bạn làm nghề gì?
+做|zuò|làm|🛠️|你做什么？|Nǐ zuò shénme?|Bạn làm gì đấy?
+在|zài|ở, tại|📍|我在家。|Wǒ zài jiā.|Tôi ở nhà.
+哪儿|nǎr|ở đâu|🗺️|你在哪儿？|Nǐ zài nǎr?|Bạn ở đâu?
+医生|yīshēng|bác sĩ|🧑‍⚕️|她是医生。|Tā shì yīshēng.|Cô ấy là bác sĩ.
+医院|yīyuàn|bệnh viện|🏥|妈妈在医院工作。|Māma zài yīyuàn gōngzuò.|Mẹ làm việc ở bệnh viện.
+学校|xuéxiào|trường học|🏫|老师在学校。|Lǎoshī zài xuéxiào.|Thầy giáo ở trường.
+公司|gōngsī|công ty|🏢|我在公司工作。|Wǒ zài gōngsī gōngzuò.|Tôi làm việc ở công ty.
+先生|xiānsheng|ông, ngài, chồng|🤵|王先生，您好！|Wáng xiānsheng, nín hǎo!|Chào ông Vương!
+小姐|xiǎojiě|cô (cách gọi lịch sự)|👩‍💼|李小姐是医生。|Lǐ xiǎojiě shì yīshēng.|Cô Lý là bác sĩ.
+住|zhù|sống, ở|🏡|我住在河内。|Wǒ zhù zài Hénèi.|Tôi sống ở Hà Nội.
+忙|máng|bận|😵|爸爸很忙。|Bàba hěn máng.|Bố rất bận.
+@ 在 + nơi chốn + động từ|Nơi chốn đứng TRƯỚC động từ, ngược với tiếng Việt: "ở bệnh viện làm việc".|她 在 医院 工作 。|Tā zài yīyuàn gōngzuò.|Cô ấy làm việc ở bệnh viện.|我们 在 学校 学习 。|Wǒmen zài xuéxiào xuéxí.|Chúng tôi học ở trường.
+@ … 在哪儿？|Hỏi người hay vật ở đâu.|你 妈妈 在 哪儿 ？|Nǐ māma zài nǎr?|Mẹ bạn ở đâu?|医院 在 哪儿 ？|Yīyuàn zài nǎr?|Bệnh viện ở đâu?
+> A|您做什么工作？|Nín zuò shénme gōngzuò?|Anh làm nghề gì ạ?
+> B|我是医生，我在医院工作。|Wǒ shì yīshēng, wǒ zài yīyuàn gōngzuò.|Tôi là bác sĩ, tôi làm ở bệnh viện.
+> A|您忙吗？|Nín máng ma?|Anh có bận không?
+> B|我很忙。你呢？|Wǒ hěn máng. Nǐ ne?|Tôi rất bận. Còn bạn?
+> A|我也很忙，我在公司工作。|Wǒ yě hěn máng, wǒ zài gōngsī gōngzuò.|Tôi cũng rất bận, tôi làm ở công ty.
+
+= 7 | 今天几号 | Ngày tháng | 📅
+今天|jīntiān|hôm nay|📅|今天是星期一。|Jīntiān shì xīngqīyī.|Hôm nay là thứ hai.
+明天|míngtiān|ngày mai|➡️|明天见！|Míngtiān jiàn!|Mai gặp nhé!
+昨天|zuótiān|hôm qua|⬅️|昨天是五号。|Zuótiān shì wǔ hào.|Hôm qua là mùng năm.
+年|nián|năm|🗓️|一年有十二个月。|Yì nián yǒu shí'èr ge yuè.|Một năm có mười hai tháng.
+月|yuè|tháng|🌙|现在是三月。|Xiànzài shì sānyuè.|Bây giờ là tháng ba.
+号|hào|ngày (trong tháng), số|#️⃣|今天八号。|Jīntiān bā hào.|Hôm nay mùng tám.
+星期|xīngqī|tuần, thứ|📆|今天星期几？|Jīntiān xīngqī jǐ?|Hôm nay thứ mấy?
+星期天|xīngqītiān|chủ nhật|🌞|星期天我在家。|Xīngqītiān wǒ zài jiā.|Chủ nhật tôi ở nhà.
+生日|shēngrì|sinh nhật|🎂|今天是我的生日。|Jīntiān shì wǒ de shēngrì.|Hôm nay là sinh nhật tôi.
+快乐|kuàilè|vui vẻ|🥳|生日快乐！|Shēngrì kuàilè!|Chúc mừng sinh nhật!
+去|qù|đi|🚶|明天我去学校。|Míngtiān wǒ qù xuéxiào.|Ngày mai tôi đến trường.
+看|kàn|xem, nhìn, đọc|👀|我看书。|Wǒ kàn shū.|Tôi đọc sách.
+书|shū|sách|📚|他看什么书？|Tā kàn shénme shū?|Anh ấy đọc sách gì?
+@ Tháng trước, ngày sau|Tiếng Trung nói từ lớn đến nhỏ: năm, tháng, ngày, thứ. Thứ hai là 星期一, đếm lên đến 星期六.|今天 三月 五 号 。|Jīntiān sānyuè wǔ hào.|Hôm nay mùng năm tháng ba.|明天 是 星期四 。|Míngtiān shì xīngqīsì.|Ngày mai là thứ năm.
+@ Thời gian + chủ ngữ + 去 + nơi|Từ chỉ thời gian đứng đầu câu hoặc ngay sau chủ ngữ, không để cuối câu.|明天 我 去 医院 。|Míngtiān wǒ qù yīyuàn.|Ngày mai tôi đi bệnh viện.|他 今天 去 学校 。|Tā jīntiān qù xuéxiào.|Hôm nay anh ấy đến trường.
+> A|今天几号？|Jīntiān jǐ hào?|Hôm nay ngày mấy?
+> B|今天九月十号，星期四。|Jīntiān jiǔyuè shí hào, xīngqīsì.|Hôm nay mùng mười tháng chín, thứ năm.
+> A|今天是我的生日！|Jīntiān shì wǒ de shēngrì!|Hôm nay là sinh nhật mình!
+> B|生日快乐！|Shēngrì kuàilè!|Chúc mừng sinh nhật!
+> A|谢谢！|Xièxie!|Cảm ơn bạn!
+
+= 8 | 现在几点 | Giờ giấc | 🕗
+现在|xiànzài|bây giờ|⏱️|现在八点。|Xiànzài bā diǎn.|Bây giờ tám giờ.
+点|diǎn|giờ|🕐|现在几点？|Xiànzài jǐ diǎn?|Bây giờ mấy giờ?
+分|fēn|phút|⏲️|三点十分|sān diǎn shí fēn|ba giờ mười phút
+分钟|fēnzhōng|phút (khoảng thời gian)|⌛|我看十分钟书。|Wǒ kàn shí fēnzhōng shū.|Tôi đọc sách mười phút.
+半|bàn|rưỡi, nửa|🌓|七点半|qī diǎn bàn|bảy giờ rưỡi
+上午|shàngwǔ|buổi sáng|🌤️|上午我在公司。|Shàngwǔ wǒ zài gōngsī.|Buổi sáng tôi ở công ty.
+中午|zhōngwǔ|buổi trưa|☀️|中午我们吃饭。|Zhōngwǔ wǒmen chī fàn.|Buổi trưa chúng tôi ăn cơm.
+下午|xiàwǔ|buổi chiều|🌇|下午三点见。|Xiàwǔ sān diǎn jiàn.|Ba giờ chiều gặp nhé.
+晚上|wǎnshang|buổi tối|🌃|晚上我学习汉语。|Wǎnshang wǒ xuéxí Hànyǔ.|Buổi tối tôi học tiếng Trung.
+起床|qǐchuáng|thức dậy|🛏️|我六点起床。|Wǒ liù diǎn qǐchuáng.|Tôi dậy lúc sáu giờ.
+睡觉|shuìjiào|ngủ|😴|他十点睡觉。|Tā shí diǎn shuìjiào.|Anh ấy ngủ lúc mười giờ.
+回|huí|về, quay lại|↩️|我五点回家。|Wǒ wǔ diǎn huí jiā.|Năm giờ tôi về nhà.
+时候|shíhou|lúc, khi|🕰️|你什么时候回家？|Nǐ shénme shíhou huí jiā?|Khi nào bạn về nhà?
+@ Giờ + 点 + phút + 分|7:30 là 七点半 hoặc 七点三十分. Buổi nói trước giờ: 下午三点.|现在 七 点 半 。|Xiànzài qī diǎn bàn.|Bây giờ bảy giờ rưỡi.|下午 两 点 见 。|Xiàwǔ liǎng diǎn jiàn.|Hai giờ chiều gặp nhé.
+@ 什么时候 / 几点 + động từ|Hỏi khi nào, mấy giờ làm việc gì. Đặt trước động từ.|你 几 点 睡觉 ？|Nǐ jǐ diǎn shuìjiào?|Bạn ngủ lúc mấy giờ?|他 什么 时候 去 北京 ？|Tā shénme shíhou qù Běijīng?|Khi nào anh ấy đi Bắc Kinh?
+> A|你几点起床？|Nǐ jǐ diǎn qǐchuáng?|Bạn dậy lúc mấy giờ?
+> B|六点半。你呢？|Liù diǎn bàn. Nǐ ne?|Sáu giờ rưỡi. Còn bạn?
+> A|我七点起床，八点去公司。|Wǒ qī diǎn qǐchuáng, bā diǎn qù gōngsī.|Bảy giờ mình dậy, tám giờ đi làm.
+> B|你什么时候回家？|Nǐ shénme shíhou huí jiā?|Khi nào bạn về nhà?
+> A|下午五点。|Xiàwǔ wǔ diǎn.|Năm giờ chiều.
+
+= 9 | 你想吃什么 | Ăn uống | 🍜
+吃|chī|ăn|🍽️|你吃什么？|Nǐ chī shénme?|Bạn ăn gì?
+喝|hē|uống|🥤|我喝茶。|Wǒ hē chá.|Tôi uống trà.
+想|xiǎng|muốn, nhớ|💭|我想喝水。|Wǒ xiǎng hē shuǐ.|Tôi muốn uống nước.
+饭|fàn|cơm, bữa ăn|🍚|我们去吃饭。|Wǒmen qù chī fàn.|Chúng ta đi ăn cơm đi.
+米饭|mǐfàn|cơm trắng|🍚|我吃米饭。|Wǒ chī mǐfàn.|Tôi ăn cơm.
+菜|cài|món ăn, rau|🥬|中国菜很好吃。|Zhōngguó cài hěn hǎochī.|Món Trung Quốc rất ngon.
+面条|miàntiáo|mì|🍜|他想吃面条。|Tā xiǎng chī miàntiáo.|Anh ấy muốn ăn mì.
+水|shuǐ|nước|💧|请喝水。|Qǐng hē shuǐ.|Mời uống nước.
+茶|chá|trà|🍵|爸爸爱喝茶。|Bàba ài hē chá.|Bố thích uống trà.
+咖啡|kāfēi|cà phê|☕|越南咖啡很好喝。|Yuènán kāfēi hěn hǎohē.|Cà phê Việt Nam rất ngon.
+水果|shuǐguǒ|hoa quả|🍇|她爱吃水果。|Tā ài chī shuǐguǒ.|Cô ấy thích ăn hoa quả.
+苹果|píngguǒ|quả táo|🍎|我想吃苹果。|Wǒ xiǎng chī píngguǒ.|Tôi muốn ăn táo.
+好吃|hǎochī|ngon (đồ ăn)|😋|这个菜很好吃。|Zhège cài hěn hǎochī.|Món này rất ngon.
+饭店|fàndiàn|nhà hàng, khách sạn|🏨|我们去饭店吃饭。|Wǒmen qù fàndiàn chī fàn.|Chúng ta đến nhà hàng ăn cơm.
+@ 想 + động từ|想 nghĩa là "muốn (làm gì)". Phủ định: 不想.|我 想 喝 咖啡 。|Wǒ xiǎng hē kāfēi.|Tôi muốn uống cà phê.|他 不 想 吃饭 。|Tā bù xiǎng chī fàn.|Anh ấy không muốn ăn cơm.
+@ 去 + nơi + động từ|Đi đâu để làm gì: nói nơi trước, việc sau.|我们 去 饭店 吃饭 。|Wǒmen qù fàndiàn chī fàn.|Chúng tôi đến nhà hàng ăn cơm.|她 去 公司 工作 。|Tā qù gōngsī gōngzuò.|Cô ấy đến công ty làm việc.
+> A|中午你想吃什么？|Zhōngwǔ nǐ xiǎng chī shénme?|Trưa nay bạn muốn ăn gì?
+> B|我想吃面条。你呢？|Wǒ xiǎng chī miàntiáo. Nǐ ne?|Mình muốn ăn mì. Còn bạn?
+> A|我想吃米饭和菜。|Wǒ xiǎng chī mǐfàn hé cài.|Mình muốn ăn cơm với thức ăn.
+> B|你喝什么？|Nǐ hē shénme?|Bạn uống gì?
+> A|我喝茶，谢谢。|Wǒ hē chá, xièxie.|Mình uống trà, cảm ơn.
+
+= 10 | 多少钱 | Mua sắm | 🛍️
+买|mǎi|mua|🛒|我想买水果。|Wǒ xiǎng mǎi shuǐguǒ.|Tôi muốn mua hoa quả.
+钱|qián|tiền|💰|我没有钱。|Wǒ méiyǒu qián.|Tôi không có tiền.
+多少|duōshao|bao nhiêu|🔢|多少钱？|Duōshao qián?|Bao nhiêu tiền?
+块|kuài|đồng, tệ (tiền)|💴|十块钱|shí kuài qián|mười tệ
+东西|dōngxi|đồ, đồ vật|🎁|你买什么东西？|Nǐ mǎi shénme dōngxi?|Bạn mua đồ gì?
+商店|shāngdiàn|cửa hàng|🏪|她去商店买东西。|Tā qù shāngdiàn mǎi dōngxi.|Cô ấy đến cửa hàng mua đồ.
+衣服|yīfu|quần áo|👕|这件衣服很漂亮。|Zhè jiàn yīfu hěn piàoliang.|Bộ quần áo này rất đẹp.
+这|zhè|này, đây|👇|这是什么？|Zhè shì shénme?|Đây là cái gì?
+那|nà|kia, đó|👉|那是我的书。|Nà shì wǒ de shū.|Kia là sách của tôi.
+些|xiē|một ít, những|🧺|我买一些水果。|Wǒ mǎi yìxiē shuǐguǒ.|Tôi mua ít hoa quả.
+太|tài|quá, lắm|❗|太好了！|Tài hǎo le!|Tốt quá!
+贵|guì|đắt|💸|这个太贵了。|Zhège tài guì le.|Cái này đắt quá.
+便宜|piányi|rẻ|🏷️|苹果很便宜。|Píngguǒ hěn piányi.|Táo rất rẻ.|TIỆN NGHI
+百|bǎi|trăm|💯|一百块钱|yìbǎi kuài qián|một trăm tệ
+@ … 多少钱？|Hỏi giá. Trả lời: số + 块 (钱).|这个 苹果 多少 钱 ？|Zhège píngguǒ duōshao qián?|Quả táo này bao nhiêu tiền?|这 本 书 二十 块 。|Zhè běn shū èrshí kuài.|Quyển sách này hai mươi tệ.
+@ 太 + tính từ + 了|"… quá!", dùng để khen hoặc than phiền.|这个 太 贵 了 ！|Zhège tài guì le!|Cái này đắt quá!|你 太 好 了 ！|Nǐ tài hǎo le!|Bạn tốt quá!
+> A|您想买什么？|Nín xiǎng mǎi shénme?|Anh chị muốn mua gì ạ?
+> B|我想买苹果，多少钱？|Wǒ xiǎng mǎi píngguǒ, duōshao qián?|Tôi muốn mua táo, bao nhiêu tiền?
+> A|十块钱三个。|Shí kuài qián sān ge.|Mười tệ ba quả.
+> B|太贵了！|Tài guì le!|Đắt quá!
+> A|八块钱，好吗？|Bā kuài qián, hǎo ma?|Tám tệ nhé, được không?
+> B|好，我买三个。|Hǎo, wǒ mǎi sān ge.|Được, tôi mua ba quả.

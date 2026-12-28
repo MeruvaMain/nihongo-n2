@@ -10,5 +10,17 @@
   "downloadedAt": "2026-12-14",
   "license": "CC BY-SA 3.0",
   "url": "https://github.com/KanjiVG/kanjivg"
+ },
+ "cc-cedict": {
+  "version": "2026-12-27",
+  "downloadedAt": "2026-12-27",
+  "license": "CC BY-SA 4.0",
+  "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict"
+ },
+ "hanzi-writer-data": {
+  "version": "2.0.1",
+  "downloadedAt": "2026-12-27",
+  "license": "Arphic Public License",
+  "url": "https://www.npmjs.com/package/hanzi-writer-data"
  }
 }

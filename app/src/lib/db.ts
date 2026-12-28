@@ -48,7 +48,7 @@ export interface AttemptRow {
 export interface TrackerRow { week: number; overrides: Record<string, boolean> }
 export interface SettingRow { key: string; value: unknown }
 
-type AppDb = Dexie & {
+export type AppDb = Dexie & {
   content: EntityTable<ContentRow, 'id'>;
   meta: EntityTable<MetaRow, 'key'>;
   cards: EntityTable<StoredCard, 'id'>;
@@ -82,6 +82,10 @@ function open(name: string): AppDb {
 export const db = open(currentDb);
 /** Bài học, dùng chung cho mọi khung trên máy. */
 export const contentDb = currentDb === BASE_DB ? db : open(BASE_DB);
+
+/** Tiến độ mục tiếng Trung của người đang mở khung: database riêng, không lẫn với tiếng Nhật. */
+export const zhDbName = (name: string) => `${name}-zh`;
+export const zhDb = open(zhDbName(currentDb));
 
 /** Các bảng thuộc "tiến độ cá nhân" – được sao lưu/khôi phục. */
 export const PROGRESS_TABLES = ['cards', 'reviews', 'sessions', 'tiktok', 'mistakes', 'attempts', 'tracker', 'settings'] as const;

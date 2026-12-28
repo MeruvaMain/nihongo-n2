@@ -1,5 +1,5 @@
 // Luyện viết Kanji: nhìn nghĩa rồi viết bằng tay, app so từng nét với nét mẫu KanjiVG. Không đụng tới lịch ôn.
-import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Empty, Page, useStopwatch } from '../components';
 import { useApp } from '../lib/app-context';
@@ -24,34 +24,49 @@ function sample(d: string): Pt[] {
   });
 }
 
+/** Một chữ để viết. Dùng chung cho Kanji và chữ Trung, nên mỗi mục tự biết cách tải nét của mình. */
+export interface WriteItem { char: string; strokes: number; load: () => Promise<string[]>; ask: ReactNode; sub: string; lang: 'ja' | 'zh-CN' }
+const kanjiItem = (k: Kanji): WriteItem => ({
+  char: k.char,
+  strokes: k.strokes,
+  load: () => loadStrokes(k.strokeSvg),
+  ask: <><b>{k.hanViet}</b> – {k.meaningVi}</>,
+  sub: [...k.on, ...k.kun].slice(0, 4).join('、'),
+  lang: 'ja'
+});
+const saveKanji = (correct: number, total: number, seconds: number) => {
+  void recordAttempt({ kind: 'write', correct, total, seconds });
+  void addStudySeconds(seconds);
+};
+
 export function WritePage({ id }: { id?: string }) {
   const { store, usable } = useApp();
   const [round, setRound] = useState(0);
   const cards = useLiveQuery(async () => (await db.cards.where('kind').equals('kanji').toArray()).map((c) => ({ id: c.itemId, s: c.stability })), []);
   // chốt danh sách lúc vào trang, học thêm thẻ ở máy khác cũng không đổi giữa chừng
   const list = useMemo(() => {
-    if (id) return [store.kanji.get(id)].filter((k): k is Kanji => !!k);
+    if (id) return [store.kanji.get(id)].filter((k): k is Kanji => !!k).map(kanjiItem);
     if (!cards) return null;
     const learned = [...new Map([...cards].sort((a, b) => b.s - a.s).map((c) => [c.id, c.s])).entries()].sort((a, b) => a[1] - b[1]).map(([x]) => store.kanji.get(x)).filter((k): k is Kanji => !!k);
     // một nửa là chữ nhớ kém nhất, nửa kia lấy ngẫu nhiên trong các chữ đã học
     const weak = learned.slice(0, N / 2);
     const mine = [...weak, ...shuffle(learned.slice(N / 2)).slice(0, N - weak.length)];
     const fill = [...store.kanji.values()].filter((k) => k.jlpt === 'N3' && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
-    return [...shuffle(mine), ...fill.slice(0, N - mine.length)];
+    return [...shuffle(mine), ...fill.slice(0, N - mine.length)].map(kanjiItem);
   }, [id, !cards, round, store]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!list) return null;
   if (!list.length) return <Page title="Viết Kanji" back="/library"><Empty>Không tìm thấy chữ này.</Empty></Page>;
   return (
     <Page title="Viết Kanji" back={id ? '' : '/library'}>
-      <WriteRun key={round} list={list} single={!!id} onAgain={() => setRound(round + 1)} />
+      <WriteRun key={round} list={list} single={!!id} onAgain={() => setRound(round + 1)} onSave={saveKanji} />
     </Page>
   );
 }
 
-function WriteRun({ list, single, onAgain }: { list: Kanji[]; single: boolean; onAgain: () => void }) {
+export function WriteRun({ list, single, guide = single, onAgain, onSave, art = <Daruma done /> }: { list: WriteItem[]; single: boolean; /** Hiện sẵn chữ mờ, cho chữ chưa học. */ guide?: boolean; onAgain: () => void; onSave: (correct: number, total: number, seconds: number) => void; art?: ReactNode }) {
   const [i, setI] = useState(0);
   const [clean, setClean] = useState(0);
-  const [ghost, setGhost] = useState(single);
+  const [ghost, setGhost] = useState(guide);
   const [result, setResult] = useState<{ misses: number; hinted: boolean } | null>(null);
   const [again, setAgain] = useState(0);
   const clock = useStopwatch(i < list.length);
@@ -60,21 +75,20 @@ function WriteRun({ list, single, onAgain }: { list: Kanji[]; single: boolean; o
   useEffect(() => {
     if (i < list.length || saved.current) return;
     saved.current = true;
-    void recordAttempt({ kind: 'write', correct: clean, total: list.length, seconds: clock.get() });
-    void addStudySeconds(clock.get());
+    onSave(clean, list.length, clock.get());
   }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (i >= list.length)
     return (
       <div className="card center session-end">
         <Petals />
-        <Daruma done />
+        {art}
         <div className="score">
           {clean}/{list.length}
         </div>
         <p className="muted">chữ viết được mà không cần gợi ý</p>
         <button className="btn primary block" onClick={onAgain}>
-          {single ? 'Viết lại' : `Viết thêm ${N} chữ`}
+          {single ? 'Viết lại' : `Viết thêm ${list.length} chữ`}
         </button>
       </div>
     );
@@ -99,11 +113,9 @@ function WriteRun({ list, single, onAgain }: { list: Kanji[]; single: boolean; o
         </>
       )}
       <div className="write-ask">
-        <div>
-          <b>{k.hanViet}</b> – {k.meaningVi}
-        </div>
-        <div className="ja small muted" lang="ja">
-          {[...k.on, ...k.kun].slice(0, 4).join('、')}
+        <div>{k.ask}</div>
+        <div className="ja small muted" lang={k.lang}>
+          {k.sub}
         </div>
       </div>
       <Board key={`${i}-${again}`} k={k} ghost={ghost} onDone={setResult} onSkip={next} />
@@ -127,7 +139,7 @@ function WriteRun({ list, single, onAgain }: { list: Kanji[]; single: boolean; o
   );
 }
 
-function Board({ k, ghost, onDone, onSkip }: { k: Kanji; ghost: boolean; onDone: (r: { misses: number; hinted: boolean }) => void; onSkip: () => void }) {
+function Board({ k, ghost, onDone, onSkip }: { k: WriteItem; ghost: boolean; onDone: (r: { misses: number; hinted: boolean }) => void; onSkip: () => void }) {
   const [paths, setPaths] = useState<string[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [n, setN] = useState(0);
@@ -141,9 +153,9 @@ function Board({ k, ghost, onDone, onSkip }: { k: Kanji; ghost: boolean; onDone:
 
   useEffect(() => {
     let live = true;
-    loadStrokes(k.strokeSvg).then((d) => live && setPaths(d), () => live && setFailed(true));
+    k.load().then((d) => live && setPaths(d), () => live && setFailed(true));
     return () => void (live = false);
-  }, [k.strokeSvg]);
+  }, [k.char]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (ghost) setHinted(true);
   }, [ghost]);
@@ -212,7 +224,7 @@ function Board({ k, ghost, onDone, onSkip }: { k: Kanji; ghost: boolean; onDone:
       <div className="write-note small" aria-live="polite">
         {done ? (
           <span className="ok">
-            <span className="ja" lang="ja">{k.char}</span> – {total ? `xong, ${total} lần viết lại nét` : 'đúng hết các nét'}
+            <span className="ja" lang={k.lang}>{k.char}</span> – {total ? `xong, ${total} lần viết lại nét` : 'đúng hết các nét'}
           </span>
         ) : note ? (
           <span className="warn">{note}</span>

@@ -14,6 +14,17 @@ export interface Tables {
   settings: SettingRow[];
 }
 
+/** Gói tiến độ lưu trên Supabase: tiếng Nhật ở ngoài như trước giờ, tiếng Trung (nếu có học) trong `zh`. */
+export type Payload = Tables & { zh?: Tables };
+export const emptyTables = (): Tables => ({ cards: [], reviews: [], sessions: [], tiktok: [], mistakes: [], attempts: [], tracker: [], settings: [] });
+export function pack(ja: Tables, zh: Tables): Payload {
+  // chưa học tiếng Trung thì gói giữ nguyên dạng cũ
+  return { ...normalize(ja), ...(Object.values(zh).some((rows) => rows.length) && { zh: normalize(zh) }) };
+}
+export function unpack(p: Partial<Payload>): { ja: Tables; zh: Tables } {
+  return { ja: normalize({ ...emptyTables(), ...p }), zh: normalize({ ...emptyTables(), ...p.zh }) };
+}
+
 const reviewKey = (r: ReviewEntry) => `${r.cardId}|${r.ts}`;
 const attemptKey = (a: AttemptRow) => `${a.kind}|${a.refId ?? ''}|${a.ts}`;
 const cmp = (a: string | number, b: string | number) => (a < b ? -1 : a > b ? 1 : 0);

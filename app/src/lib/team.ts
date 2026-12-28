@@ -4,9 +4,9 @@ import Dexie from 'dexie';
 import { cloudReady } from './cloud-config';
 import { todayKey } from './dates';
 import { BASE_DB, currentDb, forgetMember, memberId, openMember } from './member';
-import { db, PROGRESS_TABLES } from './db';
+import { db, PROGRESS_TABLES, zhDb, zhDbName, type AppDb } from './db';
 import { isStudied } from './stats';
-import { mergeTables, normalize, type Tables } from './sync-merge';
+import { mergeTables, pack, unpack, type Payload, type Tables } from './sync-merge';
 import * as api from './team-api';
 import { codeIn, freeSlot, mergeBoard, recentDays, type MemberRow } from './team-logic';
 
@@ -55,10 +55,11 @@ export function errorText(e: unknown): string {
 }
 
 // ----- Khung -----
-/** Số ngày học và số mục đã học của người đang mở khung. */
+/** Số ngày học và số mục đã học của người đang mở khung, tính cả tiếng Nhật lẫn tiếng Trung. */
 export async function mySummary() {
-  const [sessions, items] = await Promise.all([db.sessions.toArray(), db.cards.orderBy('itemId').uniqueKeys()]);
-  return { days: recentDays(sessions.filter(isStudied).map((s) => s.date), todayKey()), learned: items.length };
+  const [sessions, zhSessions, items, zhItems] = await Promise.all([db.sessions.toArray(), zhDb.sessions.toArray(), db.cards.orderBy('itemId').uniqueKeys(), zhDb.cards.count()]);
+  const days = new Set([...sessions, ...zhSessions].filter(isStudied).map((s) => s.date));
+  return { days: recentDays([...days], todayKey()), learned: items.length + zhItems };
 }
 const enter = () => {
   location.replace('#/');
@@ -118,6 +119,8 @@ export async function leaveMine() {
     const name = forgetMember(me.id);
     if (name === BASE_DB) await clearLocal(); // database gốc còn giữ bài học, chỉ xóa phần tiến độ
     else await Dexie.delete(name);
+    zhDb.close();
+    await Dexie.delete(zhDbName(name));
     location.replace('#/team');
     location.reload();
   } catch (e) {
@@ -145,13 +148,23 @@ export function takeLink() {
 }
 
 // ----- Lưu tiến độ -----
-const tables = () => PROGRESS_TABLES.map((t) => db.table(t));
-async function readRows(): Promise<Tables> {
+const tables = (d: AppDb = db) => PROGRESS_TABLES.map((t) => d.table(t));
+async function readRows(d: AppDb): Promise<Tables> {
   const out: Record<string, unknown[]> = {};
-  for (const t of PROGRESS_TABLES) out[t] = await db.table(t).toArray();
-  return normalize(out as unknown as Tables);
+  for (const t of PROGRESS_TABLES) out[t] = await d.table(t).toArray();
+  return out as unknown as Tables;
 }
-const EMPTY = Object.fromEntries(PROGRESS_TABLES.map((t) => [t, []])) as unknown as Tables;
+const readAll = async () => JSON.stringify(pack(await readRows(db), await readRows(zhDb)));
+/** Gộp bản trên Supabase vào một database. Đọc lại trong transaction: thẻ vừa chấm lúc đang tải vẫn được gộp. */
+const mergeInto = (d: AppDb, theirs: Tables, preferTheirs: boolean, after?: () => Promise<unknown>) =>
+  d.transaction('rw', [...tables(d), d.meta], async () => {
+    const merged = mergeTables(await readRows(d), theirs, preferTheirs);
+    for (const name of PROGRESS_TABLES) {
+      await d.table(name).clear();
+      if (merged[name].length) await d.table(name).bulkAdd(merged[name] as object[]);
+    }
+    await after?.();
+  });
 async function digestOf(json: string) {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(json));
   return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -172,27 +185,21 @@ async function syncProgress(c: string, id: string) {
   const link = await getLink();
   const remote = await api.readRev(c, id);
   let base = remote;
-  let json = JSON.stringify(await readRows());
+  let json = await readAll();
   let digest = await digestOf(json);
   if (remote !== (link?.rev ?? 0) && remote) {
     // Supabase có bản mà máy này chưa thấy
     const got = await api.pull(c, id);
     base = got.rev;
-    const theirs = normalize({ ...EMPTY, ...(JSON.parse(got.json || '{}') as Partial<Tables>) });
+    const theirs = unpack(JSON.parse(got.json || '{}') as Partial<Payload>);
     const clean = link?.digest === digest; // máy không có gì mới
-    await db.transaction('rw', [...tables(), db.meta], async () => {
-      // đọc lại trong transaction: thẻ vừa chấm lúc đang tải vẫn được gộp
-      const merged = mergeTables(await readRows(), theirs, !link || clean);
-      for (const name of PROGRESS_TABLES) {
-        await db.table(name).clear();
-        if (merged[name].length) await db.table(name).bulkAdd(merged[name] as object[]);
-      }
-      await setLink({ rev: got.rev, digest: '', at: Date.now() });
-    });
+    // tiếng Trung trước: chỉ ghi "đã thấy bản này" khi cả hai phần đều vào máy, tắt giữa chừng thì lần sau gộp lại
+    await mergeInto(zhDb, theirs.zh, !link || clean);
+    await mergeInto(db, theirs.ja, !link || clean, () => setLink({ rev: got.rev, digest: '', at: Date.now() }));
     dispatchEvent(new Event(REPLACED));
-    json = JSON.stringify(await readRows());
+    json = await readAll();
     digest = await digestOf(json);
-    if (digest !== (await digestOf(JSON.stringify(theirs)))) base = await api.push(c, id, base, json);
+    if (digest !== (await digestOf(JSON.stringify(pack(theirs.ja, theirs.zh))))) base = await api.push(c, id, base, json);
   } else if (!link || link.digest !== digest || link.rev !== remote) base = await api.push(c, id, base, json);
   await setLink({ rev: base, digest, at: Date.now() });
 }
@@ -263,11 +270,12 @@ export function startTeam() {
   if (!cloudReady) return;
   takeLink();
   addEventListener('hashchange', takeLink);
-  const busy = () => /^#\/(block|mock|review|drill|verbs|weak|write)/.test(location.hash);
+  const doing = (url: string) => /#\/(block|mock|review|drill|verbs|weak|write|zh\/(learn|practice|tones|write))/.test(url);
+  const busy = () => doing(location.hash);
   const auto = () => void (state.status === 'on' && navigator.onLine && sync());
   auto();
   document.addEventListener('visibilitychange', () => (document.visibilityState === 'hidden' || !busy()) && auto());
   addEventListener('online', auto);
-  addEventListener('hashchange', (e) => (/#\/(block|mock|review|drill|verbs|weak|write)/.test(e.oldURL) || location.hash === '#/team') && !busy() && auto());
+  addEventListener('hashchange', (e) => (doing(e.oldURL) || location.hash === '#/team') && !busy() && auto());
   setInterval(() => document.visibilityState === 'visible' && !busy() && auto(), 5 * 60_000);
 }

@@ -66,6 +66,20 @@ export function Ring({ value, size = 176, children }: { value: number; size?: nu
   );
 }
 
+/** Chuyển giữa hai mục học. Mỗi mục có bài, thẻ và tiến độ riêng. */
+export function LangSwitch({ on }: { on: 'ja' | 'zh' }) {
+  return (
+    <nav className="lang-switch" aria-label="Chọn tiếng đang học">
+      <a href="#/" className={on === 'ja' ? 'on' : ''} aria-current={on === 'ja' || undefined}>
+        Tiếng Nhật
+      </a>
+      <a href="#/zh" className={on === 'zh' ? 'on' : ''} aria-current={on === 'zh' || undefined}>
+        Tiếng Trung
+      </a>
+    </nav>
+  );
+}
+
 export function Empty({ children }: { children: ReactNode }) {
   return <div className="empty">{children}</div>;
 }

@@ -1,7 +1,7 @@
 // M1: Hôm nay – phiên học 15/30/60 phút sinh tự động theo nhịp học (F-01 … F-06).
 import { useEffect, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { Ring, useStopwatch } from '../components';
+import { LangSwitch, Ring, useStopwatch } from '../components';
 import { DayScene } from '../visuals';
 import { go, useApp } from '../lib/app-context';
 import { db, type SessionRow } from '../lib/db';
@@ -82,6 +82,7 @@ export function TodayPage() {
 
   return (
     <div className="page wide today">
+      <LangSwitch on="ja" />
       <header className="today-head">
         <div>
           <div className="muted small">
@@ -236,7 +237,7 @@ export function TodayPage() {
 
 const DAY_SHORT = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 /** Bảy ngày trong tuần: ngày đã học được tô đậm, ngày bỏ trống để trống, không phạt. */
-function WeekStrip({ today, weekday, studied }: { today: string; weekday: number; studied: Set<string> }) {
+export function WeekStrip({ today, weekday, studied }: { today: string; weekday: number; studied: Set<string> }) {
   const offset = (weekday + 6) % 7;
   return (
     <div className="week-strip area-week">

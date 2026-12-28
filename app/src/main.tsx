@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
-import { App } from './App';
+import { lazy, Suspense, useEffect } from 'react';
+import { App, useHash } from './App';
 import { sharedText } from './lib/share';
 import { startTeam } from './lib/team';
 import { QUERY_KEY } from './modules/library';
@@ -17,4 +18,26 @@ if (location.search) {
 }
 
 startTeam();
-createRoot(document.getElementById('root')!).render(<App />);
+// Mục tiếng Trung là một phần riêng: chỉ tải khi mở, và mở nó thì không phải nạp bài tiếng Nhật.
+const ZhApp = lazy(() => import('./zh/app'));
+const LANG = 'lang';
+// mở app lại thì về đúng tiếng đang học
+if (/^#?\/?$/.test(location.hash) && localStorage.getItem(LANG) === 'zh') history.replaceState(null, '', location.pathname + '#/zh');
+
+function Root() {
+  const path = useHash();
+  const zh = path === '/zh' || path.startsWith('/zh/');
+  useEffect(() => {
+    if (zh) localStorage.setItem(LANG, 'zh');
+    else if (path === '/') localStorage.setItem(LANG, 'ja');
+  }, [zh, path]);
+  return zh ? (
+    <Suspense fallback={<div className="splash"><span lang="zh-CN">中文</span></div>}>
+      <ZhApp path={path.slice(3) || '/'} />
+    </Suspense>
+  ) : (
+    <App />
+  );
+}
+
+createRoot(document.getElementById('root')!).render(<Root />);
