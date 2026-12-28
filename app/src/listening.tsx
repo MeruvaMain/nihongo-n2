@@ -34,7 +34,7 @@ export function ListenStage({ q, answered, correct }: { q: Mcq; answered: boolea
   const { settings } = useApp();
   const [now, setNow] = useState<{ who: string; line: number } | null>(null);
   const [replying, setReplying] = useState(false);
-  const wait = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const wait = useRef<() => void>(undefined);
   const place = placeOf(q.id, q.format);
   const people = useMemo(() => peopleOf(q), [q]);
   const turns = useMemo(() => lines(q.audio!), [q]);
@@ -43,16 +43,18 @@ export function ListenStage({ q, answered, correct }: { q: Mcq; answered: boolea
   useEffect(() => onSpeaking((who, line) => setNow(who === null ? null : { who, line })), []);
   useEffect(() => {
     // tự phát lần đầu: tiếng mở cảnh rồi mới tới lời thoại
-    const ms = settings.sounds ? chime(place) : 0;
-    wait.current = setTimeout(() => speak(q.audio!, settings.ttsRate), ms);
+    const read = () => speak(q.audio!, settings.ttsRate);
+    // chờ một nhịp để hình lên trước; rời trang ngay thì không phát
+    const t = setTimeout(() => (settings.sounds ? (wait.current = chime(place, read)) : read()));
+    wait.current = () => clearTimeout(t);
     return () => {
-      clearTimeout(wait.current);
+      wait.current?.();
       stopSpeaking();
     };
   }, [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!answered) return;
-    clearTimeout(wait.current);
+    wait.current?.();
     if (reply) {
       setReplying(true);
       speak(reply, settings.ttsRate);
@@ -60,11 +62,11 @@ export function ListenStage({ q, answered, correct }: { q: Mcq; answered: boolea
   }, [answered]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const play = (rate: number, from = 0) => {
-    clearTimeout(wait.current);
+    wait.current?.();
     setReplying(false);
     speak(q.audio!, rate, { from });
   };
-  const stop = () => (clearTimeout(wait.current), stopSpeaking());
+  const stop = () => (wait.current?.(), stopSpeaking());
   // lời dẫn không ghi người nói: chỉ hiện sóng âm, trừ khi trên hình có đúng một người kể
   const narrated = now?.who === '' && q.format === 'listen-say';
   const talking = now === null || narrated ? -1 : now.who === '' ? 0 : people.findIndex((p) => p.who === now.who);

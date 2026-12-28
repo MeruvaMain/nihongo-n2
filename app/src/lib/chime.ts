@@ -1,4 +1,5 @@
 // Tiếng báo ngắn mở đầu bài nghe (chuông điện thoại, chuông trường, chuông cửa hàng…), tự tạo bằng Web Audio, không dùng file.
+import { whenAwake } from './audio-out';
 import type { Place } from './listen-places';
 
 /** [tần số Hz, lúc bắt đầu, độ dài] tính bằng giây. */
@@ -14,34 +15,35 @@ const TUNES: Partial<Record<Place, Note[]>> = {
   office: [[587, 0, 0.35], [880, 0.16, 0.5]]
 };
 
-let ctx: AudioContext | null = null;
-/** Phát tiếng mở đầu; trả về số mili giây cần chờ trước khi đọc (0 nếu trình duyệt chưa cho phát). */
-export function chime(place: Place): number {
+/** Phát tiếng mở đầu rồi gọi `then` (gọi luôn nếu không có tiếng nào để phát). Trả về hàm hủy. */
+export function chime(place: Place, then: () => void): () => void {
   const tune = TUNES[place];
-  if (!tune || typeof AudioContext === 'undefined') return 0;
-  try {
-    ctx ??= new AudioContext();
-    if (ctx.state !== 'running') {
-      void ctx.resume();
-      return 0;
-    }
-    const t0 = ctx.currentTime + 0.03;
-    let end = 0;
-    for (const [f, at, len] of tune) {
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = place === 'phone' ? 'sine' : 'triangle';
-      o.frequency.value = f;
-      g.gain.setValueAtTime(0.0001, t0 + at);
-      g.gain.exponentialRampToValueAtTime(0.09, t0 + at + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + len);
-      o.connect(g).connect(ctx.destination);
-      o.start(t0 + at);
-      o.stop(t0 + at + len + 0.05);
-      end = Math.max(end, at + len);
-    }
-    return end * 1000 + 120;
-  } catch {
-    return 0;
+  if (!tune) {
+    then();
+    return () => {};
   }
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const cancel = whenAwake((ctx) => {
+    timer = setTimeout(then, ctx ? play(ctx, tune, place) : 0);
+  });
+  return () => (cancel(), clearTimeout(timer));
+}
+/** Trả về số mili giây tới khi hết tiếng. */
+function play(ctx: AudioContext, tune: Note[], place: Place): number {
+  const t0 = ctx.currentTime + 0.03;
+  let end = 0;
+  for (const [f, at, len] of tune) {
+    const o = ctx.createOscillator();
+    const g = ctx.createGain();
+    o.type = place === 'phone' ? 'sine' : 'triangle';
+    o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t0 + at);
+    g.gain.exponentialRampToValueAtTime(0.09, t0 + at + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + len);
+    o.connect(g).connect(ctx.destination);
+    o.start(t0 + at);
+    o.stop(t0 + at + len + 0.05);
+    end = Math.max(end, at + len);
+  }
+  return end * 1000 + 120;
 }

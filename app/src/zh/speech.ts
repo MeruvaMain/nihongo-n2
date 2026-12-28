@@ -1,5 +1,5 @@
 // Giọng đọc tiếng Trung phổ thông bằng giọng có sẵn trong máy.
-import { stopSpeaking, ttsSupported } from '../lib/tts';
+import { speakWhenReady, stopSpeaking, ttsSupported } from '../lib/tts';
 
 let voices: SpeechSynthesisVoice[] = [];
 const subs = new Set<() => void>();
@@ -25,7 +25,7 @@ export function speakZh(text: string | string[], rate = 1, onLine?: (i: number) 
   stopSpeaking();
   const mine = ++turn;
   const lines = Array.isArray(text) ? text : [text];
-  lines.forEach((line, i) => {
+  const queue = lines.map((line, i) => {
     const u = new SpeechSynthesisUtterance(line);
     u.lang = 'zh-CN';
     u.rate = rate * 0.9; // người mới học: chậm hơn một chút
@@ -34,7 +34,8 @@ export function speakZh(text: string | string[], rate = 1, onLine?: (i: number) 
     if (lines.length > 1) u.pitch = i % 2 ? 0.8 : 1.1;
     u.onstart = () => mine === turn && onLine?.(i);
     u.onend = u.onerror = () => mine === turn && i === lines.length - 1 && onLine?.(-1);
-    speechSynthesis.speak(u);
+    return u;
   });
+  speakWhenReady(() => queue.forEach((u) => speechSynthesis.speak(u)));
 }
 export const stopZh = () => (turn++, stopSpeaking());

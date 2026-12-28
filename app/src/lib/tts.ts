@@ -1,4 +1,5 @@
 // F-40: giọng đọc máy bằng Web Speech API tiếng Nhật.
+import { whenAwake } from './audio-out';
 import { plain } from './text';
 
 let voices: SpeechSynthesisVoice[] = [];
@@ -37,11 +38,34 @@ let turn = 0;
 
 export const hasVietnameseVoice = () => ttsSupported() && speechSynthesis.getVoices().some((v) => /^vi\b|^vi[-_]/i.test(v.lang));
 
+/** Lượt đọc đang chờ loa thức. */
+let waiting: { cancel: () => void; drop?: () => void } | null = null;
+/** Dừng mọi tiếng đang đọc hoặc sắp đọc. */
+function hush() {
+  if (waiting) {
+    const { cancel, drop } = waiting;
+    waiting = null;
+    cancel();
+    drop?.();
+  }
+  speechSynthesis.cancel();
+}
+/** Dừng tiếng cũ, chờ loa thức hẳn rồi mới đọc để âm đầu không bị nhỏ. `drop`: bị dừng trong lúc chờ. */
+export function speakWhenReady(run: () => void, drop?: () => void) {
+  hush();
+  let ran = false;
+  const cancel = whenAwake(() => {
+    ran = true;
+    waiting = null;
+    run();
+  });
+  if (!ran) waiting = { cancel, drop };
+}
+
 let speaking: SpeechSynthesisUtterance | null = null; // giữ tham chiếu, Chrome có thể dọn mất trước khi báo xong
 /** Đọc một câu và chờ đọc xong (hoặc bị dừng). Có hạn chót vì vài máy không báo sự kiện kết thúc. */
 export function say(text: string, lang: 'ja' | 'vi', rate = 1): Promise<void> {
   if (!ttsSupported()) return Promise.resolve();
-  speechSynthesis.cancel();
   turn++;
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(text);
@@ -55,23 +79,26 @@ export function say(text: string, lang: 'ja' | 'vi', rate = 1): Promise<void> {
       if (speaking === u) speaking = null;
       resolve();
     };
-    const limit = setTimeout(end, 4000 + (text.length * 450) / rate);
+    let limit: ReturnType<typeof setTimeout> | undefined;
     u.onend = u.onerror = end;
-    speechSynthesis.speak(u);
+    speakWhenReady(() => {
+      limit = setTimeout(end, 4000 + (text.length * 450) / rate);
+      speechSynthesis.speak(u);
+    }, end);
   });
 }
 export function stopSpeaking() {
   if (!ttsSupported()) return;
   turn++;
-  speechSynthesis.cancel();
+  hush();
   emit(null);
 }
 
 /** Đọc câu hoặc lời thoại nhiều lượt: mỗi dòng "男：…" / "女：…" là một lượt, giọng nam trầm hơn giọng nữ. `from`: đọc từ lượt đó, `only`: chỉ lượt đó. */
 export function speak(text: string, rate = 1, { from = 0, only = false }: { from?: number; only?: boolean } = {}) {
   if (!ttsSupported()) return;
-  speechSynthesis.cancel();
   const mine = ++turn; // lần đọc cũ bị hủy vẫn có thể báo sự kiện muộn
+  const queue: SpeechSynthesisUtterance[] = [];
   let left = 0;
   emit(null);
   const female = voices.find((x) => FEMALE.test(x.name)) ?? voices[0];
@@ -92,6 +119,7 @@ export function speak(text: string, rate = 1, { from = 0, only = false }: { from
     u.onend = u.onerror = () => {
       if (--left === 0 && mine === turn) emit(null);
     };
-    speechSynthesis.speak(u);
+    queue.push(u);
   }
+  speakWhenReady(() => queue.forEach((u) => speechSynthesis.speak(u)));
 }
