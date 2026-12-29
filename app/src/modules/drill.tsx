@@ -18,7 +18,7 @@ const N = 10;
 
 export function DrillPage() {
   const ctx = useApp();
-  const [level, setLevel] = useState('3');
+  const [level, setLevel] = useState(ctx.settings.level.slice(1));
   const [run, setRun] = useState<{ format: string; key: number; done?: boolean } | null>(null);
   const wrongIds = useLiveQuery(async () => new Set((await db.mistakes.toArray()).flatMap((m) => (m.questionId ? [m.questionId] : []))), []);
 
@@ -55,7 +55,7 @@ export function DrillPage() {
     );
 
   return (
-    <Page title="Luyện đề theo dạng" back="/library" wide>
+    <Page title="Luyện đề theo dạng" back="/more" wide>
       <p className="small muted">
         Luyện riêng từng dạng câu của đề JLPT, mỗi lượt {N} câu (câu từng làm sai được đưa lên trước). Không lấy câu trong đề thi thử, nên đề thi thử vẫn giữ được giá trị đánh giá.
       </p>

@@ -41,7 +41,7 @@ export function ListenPage() {
   const sources = (Object.keys(LABEL) as Source[]).filter((s) => lists[s].length);
   const source = picked && lists[picked].length ? picked : sources[0];
   return (
-    <Page title="Nghe rảnh tay" back="/library">
+    <Page title="Nghe rảnh tay" back="/more">
       {sources.length > 1 && (
         <div className="tabs">
           {sources.map((s) => (

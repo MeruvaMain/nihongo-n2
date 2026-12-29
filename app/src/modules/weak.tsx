@@ -55,13 +55,13 @@ export function WeakPage() {
 
   if (run)
     return (
-      <Page title={run.title} back="/library" wide right={<button className="btn small" onClick={() => setRun(null)}>Xong</button>}>
+      <Page title={run.title} back="/weak" wide right={<button className="btn small" onClick={() => setRun(null)}>Xong</button>}>
         <Round qs={run.qs} title={run.title} />
       </Page>
     );
 
   return (
-    <Page title="Điểm yếu" back="/library" wide>
+    <Page title="Điểm yếu" back="/more" wide>
       <div className="cards2">
         <section>
           <h3>Dạng câu hay sai</h3>

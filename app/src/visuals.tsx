@@ -1,11 +1,8 @@
 // Hình minh họa và hoạt ảnh dùng chung: hình từ vựng, nét chữ Kanji, cảnh trang Hôm nay, Daruma, nhân vật bài nghe.
 // Tất cả là SVG tự vẽ hoặc emoji của máy, không tải thêm (trừ nét chữ KanjiVG đã có sẵn trong app).
 import { useEffect, useState } from 'react';
-import { LandmarkView } from './landmarks';
-import { go, useApp } from './lib/app-context';
-import { landmarkOf } from './lib/landmarks';
+import { useApp } from './lib/app-context';
 import { pictureOf } from './lib/pictures';
-import { plain } from './lib/text';
 import type { Kanji } from './lib/types';
 
 // ----- Từ vựng -----
@@ -109,38 +106,3 @@ export function Petals({ n = 14 }: { n?: number }) {
   );
 }
 
-// ----- Cảnh trang Hôm nay -----
-
-/** Vị trí cụm hoa trên tán cây, xếp từ trong ra ngoài để cây nở dần. */
-const BLOOMS: [number, number][] = [
-  [306, 62], [322, 50], [292, 50], [336, 64], [310, 40], [280, 64], [326, 74], [296, 74], [346, 50], [300, 28],
-  [324, 30], [272, 48], [284, 34], [340, 36], [352, 70], [266, 66], [312, 82], [336, 84], [288, 86], [354, 38]
-];
-
-/** Khung cảnh Nhật đang chọn. Mặt trời lên theo phần đã học hôm nay; cây nở thêm theo tổng số ngày đã học (nghỉ không bị rụng). */
-export function DayScene({ progress, days, done }: { progress: number; days: number; done: boolean }) {
-  const { settings, today } = useApp();
-  if (!settings.pictures) return null;
-  const l = landmarkOf(settings.landmark, today);
-  const p = Math.min(1, Math.max(0, progress));
-  const blooms = Math.min(BLOOMS.length, days + 1); // ngày đầu đã có sẵn một cụm
-  return (
-    <button type="button" className={`scene ${done ? 'done' : ''}`} onClick={() => go('/places')} aria-label={`${l.vi}: đã học ${Math.round(p * 100)}%, cây có ${blooms} cụm hoa. Chạm để đổi khung cảnh`}>
-      <LandmarkView l={l} sun={p}>
-        <g className="tree">
-          <path d="M308 134C310 110 304 100 308 84M308 100C300 88 290 84 282 68M308 92C318 80 330 76 336 60M308 84C308 66 306 56 312 40" />
-          {BLOOMS.slice(0, blooms).map(([x, y], i) => (
-            <g key={i} transform={`translate(${x} ${y})`}>
-              <g className="bloom" style={{ animationDelay: `${i * 0.04}s` }}>
-                <circle r="8.5" /><circle cx="6" cy="4" r="6" /><circle cx="-6" cy="3" r="6" /><circle r="2" className="heart" />
-              </g>
-            </g>
-          ))}
-        </g>
-        <g transform="translate(20 98) scale(.36)"><DarumaShape done={done} /></g>
-      </LandmarkView>
-      {done && <Petals n={10} />}
-      <span className="scene-name ja" lang="ja">{plain(l.ja)}</span>
-    </button>
-  );
-}

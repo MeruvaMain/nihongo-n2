@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Empty, Page, useStopwatch } from '../components';
+import { inLevel } from '../lib/course';
 import { useApp } from '../lib/app-context';
 import { db } from '../lib/db';
 import { addStudySeconds, recordAttempt } from '../lib/progress';
@@ -40,7 +41,7 @@ const saveKanji = (correct: number, total: number, seconds: number) => {
 };
 
 export function WritePage({ id }: { id?: string }) {
-  const { store, usable } = useApp();
+  const { store, usable, settings } = useApp();
   const [round, setRound] = useState(0);
   const cards = useLiveQuery(async () => (await db.cards.where('kind').equals('kanji').toArray()).map((c) => ({ id: c.itemId, s: c.stability })), []);
   // chốt danh sách lúc vào trang, học thêm thẻ ở máy khác cũng không đổi giữa chừng
@@ -51,13 +52,13 @@ export function WritePage({ id }: { id?: string }) {
     // một nửa là chữ nhớ kém nhất, nửa kia lấy ngẫu nhiên trong các chữ đã học
     const weak = learned.slice(0, N / 2);
     const mine = [...weak, ...shuffle(learned.slice(N / 2)).slice(0, N - weak.length)];
-    const fill = [...store.kanji.values()].filter((k) => k.jlpt === 'N3' && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
+    const fill = [...store.kanji.values()].filter((k) => inLevel(k.jlpt, settings.level) && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
     return [...shuffle(mine), ...fill.slice(0, N - mine.length)].map(kanjiItem);
   }, [id, !cards, round, store]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!list) return null;
-  if (!list.length) return <Page title="Viết Kanji" back="/library"><Empty>Không tìm thấy chữ này.</Empty></Page>;
+  if (!list.length) return <Page title="Viết Kanji" back="/more"><Empty>Không tìm thấy chữ này.</Empty></Page>;
   return (
-    <Page title="Viết Kanji" back={id ? '' : '/library'}>
+    <Page title="Viết Kanji" back={id ? '' : '/more'}>
       <WriteRun key={round} list={list} single={!!id} onAgain={() => setRound(round + 1)} onSave={saveKanji} />
     </Page>
   );

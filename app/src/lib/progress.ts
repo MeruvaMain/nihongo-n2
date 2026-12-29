@@ -127,11 +127,10 @@ export async function snapshot(itemId: string, kind: CardKind): Promise<Before> 
   return { itemId, kind, cards: await db.cards.where('itemId').equals(itemId).toArray(), mistake: await db.mistakes.get(`${kind}:${itemId}`) };
 }
 
-/** Trả thẻ về như trước; `rated`: thẻ vừa chấm thì gỡ cả lượt ôn, thống kê và sổ lỗi. `added`: mục mới được bù vào thì bỏ ra. */
-export async function undo(b: Before, rated?: { cardId: string; correct: boolean }, added: string[] = []) {
+/** Trả thẻ về như trước; `rated`: thẻ vừa chấm thì gỡ cả lượt ôn, thống kê và sổ lỗi. */
+export async function undo(b: Before, rated?: { cardId: string; correct: boolean }) {
   await db.transaction('rw', db.cards, db.reviews, db.sessions, db.mistakes, async () => {
     await db.cards.bulkPut(b.cards);
-    for (const id of added) await db.cards.where('itemId').equals(id).delete();
     if (!rated) return;
     const last = await db.reviews.where('cardId').equals(rated.cardId).last();
     if (last) await db.reviews.delete(last.id!);
@@ -149,10 +148,22 @@ export async function undo(b: Before, rated?: { cardId: string; correct: boolean
   });
 }
 
-export async function countIntroducedToday(kind: CardKind) {
-  const today = todayKey();
-  const rows = await db.cards.where('introducedOn').equals(today).toArray();
-  return new Set(rows.filter((c) => c.kind === kind).map((c) => c.itemId)).size;
+/** Mục mới vừa kiểm tra trong bài học: đúng thì hẹn ngày ôn, sai thì lát nữa hỏi lại. Không tính vào trần thẻ ôn hôm nay. */
+export async function gradeNew(itemId: string, ok: boolean, now = new Date()) {
+  const card = (await db.cards.where('itemId').equals(itemId).toArray()).find((c) => ['rec', 'kanji', 'grammar'].includes(c.type));
+  if (!card || card.reps > 0) return;
+  const seen = reviewCard(card, 3, now).card;
+  const next = ok ? reviewCard(seen, 3, now).card : seen;
+  await patchSession((s) => void (s.learned = (s.learned ?? 0) + 1));
+  await db.cards.put(next);
+  await db.reviews.add({ cardId: card.id, itemId, kind: card.kind, rating: ok ? 3 : 1, stateBefore: card.state, ts: now.getTime(), date: todayKey(), scheduledDays: next.scheduled_days });
+}
+
+/** Bắt đầu bài mới khi không có thẻ nào chờ ôn: coi như đã ôn xong, để thẻ của bài mới không bắt ôn lại ngay hôm nay. */
+export async function closeEmptyReview() {
+  const s = await getSession();
+  if (s.blocks['0-due'] || (await db.cards.where('dueTs').belowOrEqual(Date.now()).count())) return;
+  await patchSession((x) => void (x.blocks['0-due'] ??= { status: 'done', seconds: 0 }));
 }
 
 /**

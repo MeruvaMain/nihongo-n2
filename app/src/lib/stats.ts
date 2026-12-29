@@ -23,7 +23,7 @@ export function computeStreak(studied: Set<string>, today: string): { streak: nu
 }
 
 /** Ngày có học: từ 1 phút hoặc có ôn thẻ. */
-export const isStudied = (s: { seconds: number; reviewed: number }) => s.seconds >= 60 || s.reviewed > 0;
+export const isStudied = (s: { seconds: number; reviewed: number; learned?: number }) => s.seconds >= 60 || s.reviewed > 0 || !!s.learned;
 
 /** F-72: giới hạn TikTok theo chương trình 28 ngày. null = tuần 1 chỉ ghi nhận. */
 export function tiktokLimit(start: string | null, date: string): number | null {
@@ -50,8 +50,6 @@ export function minutesByWeek(sessions: { date: string; seconds: number }[]): Ma
   return m;
 }
 
-/** Số tháng để học hết `remaining` từ mới với `perDay` từ mỗi ngày, 6 ngày/tuần. */
-export const monthsToLearn = (remaining: number, perDay: number) => (perDay > 0 ? remaining / (perDay * 6 * (365.25 / 12 / 7)) : Infinity);
 
 export const weekRange = (week: number) => {
   const from = addDays(PLAN_START, (week - 1) * 7);

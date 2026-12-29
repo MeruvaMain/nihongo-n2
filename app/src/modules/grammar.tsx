@@ -1,13 +1,10 @@
 // M3: ngữ pháp – thẻ mẫu, bài tập 3 dạng JLPT (F-20 … F-22).
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { DraftTag, Empty, Page, QuizRunner, SpeakButton } from '../components';
 import { go, useApp } from '../lib/app-context';
-import { recordAttempt } from '../lib/progress';
-import { shuffle } from '../lib/quiz';
 import { Ja } from '../lib/text';
 import { fileQuestions, isMockQ } from './content-helpers';
 import { GrammarScenes } from '../grammar-scene';
-import { SrsSession } from './srs';
 
 const FORMAT_LABEL: Record<string, string> = {
   'grammar-select': 'Chọn ngữ pháp đúng',
@@ -15,45 +12,11 @@ const FORMAT_LABEL: Record<string, string> = {
   'grammar-passage': 'Ngữ pháp trong đoạn văn'
 };
 
-export function GrammarBlock({ onFinished }: { onFinished: () => void }) {
-  const ctx = useApp();
-  const [stage, setStage] = useState<'cards' | 'quiz'>('cards');
-  const [cardsDone, setCardsDone] = useState(false);
-  const questions = useMemo(() => {
-    const qs = fileQuestions(ctx, (q) => q.skill === 'grammar' && q.week <= ctx.week && !q.set);
-    return shuffle(qs).slice(0, ctx.settings.pace === 'light' ? 3 : 6);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  return (
-    <div>
-      <div className="tabs">
-        <button className={stage === 'cards' ? 'on' : ''} onClick={() => setStage('cards')}>
-          1. Thẻ ngữ pháp
-        </button>
-        <button className={stage === 'quiz' ? 'on' : ''} onClick={() => setStage('quiz')}>
-          2. Bài tập ({questions.length})
-        </button>
-      </div>
-      {stage === 'cards' ? (
-        <>
-          <SrsSession kinds={['grammar']} newKinds={['grammar']} onEmpty={() => (questions.length ? setCardsDone(true) : onFinished())} />
-          {cardsDone && (
-            <button className="btn primary block" onClick={() => setStage('quiz')}>
-              Làm {questions.length} câu bài tập →
-            </button>
-          )}
-        </>
-      ) : (
-        <QuizRunner questions={questions} title="Bài tập ngữ pháp" onFinish={(r) => void recordAttempt({ kind: 'grammarQuiz', ...r, seconds: 0 }).then(onFinished)} />
-      )}
-    </div>
-  );
-}
-
 export function GrammarList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const list = [...store.grammar.values()].sort((a, b) => a.week - b.week || a.id.localeCompare(b.id));
   return (
-    <Page title="Ngữ pháp" back="/library">
+    <Page title="Ngữ pháp" back="/more">
       {!list.length && <Empty>Chưa có dữ liệu.</Empty>}
       <ul className="list">
         {list.map((g) => (

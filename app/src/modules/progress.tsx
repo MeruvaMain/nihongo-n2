@@ -8,7 +8,7 @@ import { addDays, fmtShort, fmtVi, keyToUtc } from '../lib/dates';
 import { isMature } from '../lib/fsrs';
 import { PACES, updateSettings } from '../lib/settings';
 import { computeStreak, isStudied, MILESTONES, minutesByWeek, retention, tiktokLimit, weekRange } from '../lib/stats';
-import { daysToExam, nextExam, registrationReminder, TOTAL_WEEKS } from '../lib/scheduler';
+import { daysToExam, nextExam, PARTS_PER_DAY, registrationReminder, TOTAL_WEEKS } from '../lib/scheduler';
 
 export function ProgressPage() {
   const { calWeek: week } = useApp();
@@ -30,7 +30,7 @@ export function ProgressPage() {
 }
 
 function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => void }) {
-  const { store, settings } = useApp();
+  const { settings } = useApp();
   const data = useLiveQuery(async () => {
     const { from, to } = weekRange(week);
     const inRange = (d: string) => d >= from && d <= to;
@@ -42,19 +42,9 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
     return { sessions, cards, attempts, tiktok, override, from, to };
   }, [week]);
   if (!data) return null;
-  const raw = store.curriculum.weeks.find((x) => x.week === week)?.targets ?? { vocab: 0, kanji: 0, grammar: 0, reading: 0 };
-  // mục tiêu khả thi: không vượt hạn mức mới mỗi ngày × số ngày có học loại đó trong tuần
   const light = settings.pace === 'light';
   const dayGoal = light ? 4 : 6;
-  const readingGoal = settings.pace === 'full' ? Math.max(1, raw.reading) : 1;
-  const grammarDays = settings.pace === 'full' ? 4 : 3;
-  const t = {
-    ...raw,
-    vocab: Math.min(raw.vocab, settings.newVocabPerDay * 6),
-    kanji: Math.min(raw.kanji, settings.newKanjiPerDay * 6),
-    grammar: Math.min(raw.grammar, settings.newGrammarPerDay * grammarDays)
-  };
-  const items = (kind: string) => new Set(data.cards.filter((c) => c.kind === kind).map((c) => c.itemId)).size;
+  const partGoal = PARTS_PER_DAY[settings.pace] * (light ? 4 : 5);
   const studyDays = data.sessions.filter((s) => s.seconds >= 60 || s.reviewed > 0).length;
   const count = (k: string) => data.attempts.filter((a) => a.kind === k).length;
   const overDays = data.tiktok.filter((x) => {
@@ -63,11 +53,7 @@ function WeekTracker({ week, setWeek }: { week: number; setWeek: (w: number) => 
   }).length;
   const rows: { key: string; label: string; value: string; auto: boolean }[] = [
     { key: 'sessions', label: `Học ít nhất ${dayGoal} buổi`, value: `${studyDays}/${dayGoal}`, auto: studyDays >= dayGoal },
-    { key: 'vocab', label: 'Từ mới theo mục tiêu', value: `${items('vocab')}/${t.vocab}`, auto: items('vocab') >= t.vocab && t.vocab > 0 },
-    { key: 'kanji', label: 'Kanji mới theo mục tiêu', value: `${items('kanji')}/${t.kanji}`, auto: items('kanji') >= t.kanji && t.kanji > 0 },
-    { key: 'grammar', label: 'Mẫu ngữ pháp mới', value: `${items('grammar')}/${t.grammar}`, auto: items('grammar') >= t.grammar && t.grammar > 0 },
-    { key: 'reading', label: 'Bài đọc', value: `${count('reading')}/${readingGoal}`, auto: count('reading') >= readingGoal },
-    { key: 'listening', label: 'Bài nghe', value: `${count('listening')}/${settings.pace === 'full' ? 2 : 1}`, auto: count('listening') >= (settings.pace === 'full' ? 2 : 1) },
+    { key: 'lesson', label: 'Học bài mới', value: `${count('lesson')}/${partGoal} phần`, auto: count('lesson') >= partGoal },
     light
       ? { key: 'weekTest', label: 'Tự kiểm tra', value: count('check') + count('weekTest') ? 'đã làm' : 'chưa', auto: count('check') + count('weekTest') > 0 }
       : { key: 'weekTest', label: 'Bài kiểm tra tuần', value: count('weekTest') ? 'đã làm' : 'chưa', auto: count('weekTest') > 0 }

@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import type { CourseLevel } from './course';
 import { db, zhDb, type AppDb } from './db';
 
 /** Nhịp học: quyết định độ dài phiên và số mục mới mỗi ngày. */
@@ -27,6 +28,8 @@ export const PACES: Record<Pace, { label: string; minutes: number; hint: string;
 };
 
 export interface Settings {
+  /** Cấp đang học: giáo trình, bài mới và câu hỏi đều theo cấp này. */
+  level: CourseLevel;
   pace: Pace;
   newVocabPerDay: number;
   newKanjiPerDay: number;
@@ -59,6 +62,7 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  level: 'N3',
   pace: 'light',
   ...PACES.light.numbers,
   cardListen: false,

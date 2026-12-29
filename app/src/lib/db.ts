@@ -16,6 +16,8 @@ export interface SessionRow {
   /** Kết quả theo từng dạng câu, khóa là `${cấp}:${dạng}` (vd '3:context'); dùng cho trang Điểm yếu. */
   formats?: Record<string, SkillStat>;
   reviewed: number;
+  /** Mục mới đã học trong bài; có thì tính là ngày đã học. */
+  learned?: number;
   seconds: number;
   finished: boolean;
   updatedAt: number;
@@ -36,7 +38,7 @@ export interface MistakeRow {
 }
 export interface AttemptRow {
   id?: number;
-  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock' | 'drill' | 'verbs' | 'write' | 'weak';
+  kind: 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'grammarQuiz' | 'mistakes' | 'mock' | 'drill' | 'verbs' | 'write' | 'weak' | 'lesson';
   refId?: string;
   date: string;
   ts: number;
@@ -44,6 +46,8 @@ export interface AttemptRow {
   total: number;
   seconds: number;
   unknownWords?: string[];
+  /** Thi thử: điểm quy đổi trên 180. */
+  score?: number;
 }
 export interface TrackerRow { week: number; overrides: Record<string, boolean> }
 export interface SettingRow { key: string; value: unknown }

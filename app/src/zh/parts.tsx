@@ -97,36 +97,6 @@ export const LanternShape = () => (
   </g>
 );
 
-/** Cảnh Vạn Lý Trường Thành trên trang đầu: mặt trời lên dần theo phần đã học, đèn lồng sáng khi xong. */
-export function WallScene({ progress, done }: { progress: number; done: boolean }) {
-  return (
-    <div className={`scene zh-scene ${done ? 'done' : ''}`} aria-hidden="true">
-      <svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMax slice">
-        <rect width="360" height="150" className="zs-sky" />
-        <circle cx="112" cy={92 - 52 * progress} r="17" className="zs-sun" />
-        <g className="zs-cloud"><path d="M40 40h46a8 8 0 0 0 0-14h-6a12 12 0 0 0-23-3a9 9 0 0 0-15 6a7 7 0 0 0-2 11Z" /></g>
-        <g className="zs-cloud slow"><path d="M214 30h40a7 7 0 0 0 0-12h-5a11 11 0 0 0-21-2a8 8 0 0 0-13 5a6 6 0 0 0-1 9Z" /></g>
-        <path className="zs-far" d="M0 104L38 74L70 96L112 62L160 98L206 66L252 96L300 60L360 100V150H0Z" />
-        <path className="zs-mid" d="M0 124C40 100 72 110 104 98S168 82 204 98S292 116 360 86V150H0Z" />
-        <g className="zs-wall">
-          <path d="M-4 128C40 104 72 114 104 102S168 86 204 102S292 120 364 90V101C292 131 240 124 204 113S140 100 104 113S40 116 -4 140Z" />
-          <path className="zs-teeth" d="M-4 126C40 102 72 112 104 100S168 84 204 100S292 118 364 88" />
-          {[[96, 82, 1], [196, 80, 1.05], [312, 80, 1.2]].map(([x, y, k]) => (
-            <g key={x} transform={`translate(${x} ${y}) scale(${k})`}>
-              <path d="M0 6H22V32H0Z" />
-              <path d="M-2 6V0H3V3H8V0H14V3H19V0H24V6Z" />
-              <path className="zs-door" d="M8 32V21A3 3 0 0 1 14 21V32ZM4 11h3v4H4ZM15 11h3v4h-3Z" />
-            </g>
-          ))}
-        </g>
-        <path className="zs-near" d="M0 146C60 126 110 140 170 132S300 146 360 126V150H0Z" />
-        <g transform="translate(18 -4) scale(.46)"><LanternShape /></g>
-        <g transform="translate(296 -10) scale(.56)"><LanternShape /></g>
-      </svg>
-    </div>
-  );
-}
-
 // ----- Làm bài -----
 
 export function Quiz({ questions, rate, onAnswer, onDone }: { questions: ZhQuestion[]; rate: number; onAnswer?: (q: ZhQuestion, ok: boolean) => void; onDone: (correct: number) => void }) {

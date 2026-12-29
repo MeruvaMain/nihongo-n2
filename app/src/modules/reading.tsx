@@ -58,7 +58,7 @@ function tokenize(body: string, glossary: GlossaryEntry[]): Span[] {
   return spans;
 }
 
-export function ReadingView({ reading, onFinished }: { reading: Reading; onFinished?: (r: { correct: number; total: number; seconds: number }) => void }) {
+export function ReadingView({ reading }: { reading: Reading }) {
   const ctx = useApp();
   const { settings, store } = ctx;
   const [submitted, setSubmitted] = useState(false);
@@ -83,10 +83,9 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
       await logAnswer({ skill: 'reading', correct: ok, refId: reading.id, questionId: q.questionId, label: plain(q.stem), detail: `Đáp án: ${q.options[q.answer]} – ${q.explanationVi}` });
     }
     await recordAttempt({ kind: 'reading', refId: reading.id, correct, total: questions.length, seconds, unknownWords: [...unknown] });
-    if (!onFinished) await addStudySeconds(seconds);
+    await addStudySeconds(seconds);
     setResult({ correct, seconds });
     setSubmitted(true);
-    onFinished?.({ correct, total: questions.length, seconds });
   };
 
   const tapWord = (g: GlossaryEntry) => {
@@ -211,28 +210,12 @@ export function ReadingView({ reading, onFinished }: { reading: Reading; onFinis
   );
 }
 
-export function ReadingBlock({ onFinished }: { onFinished: () => void }) {
-  const ctx = useApp();
-  const attempts = useLiveQuery(() => db.attempts.where('kind').equals('reading').toArray(), []);
-  const reading = useMemo(() => {
-    if (!attempts) return undefined;
-    const mock = mockReadingIds(ctx.store);
-    const list = [...ctx.store.reading.values()].filter((r) => ctx.usable(r) && r.week <= ctx.week && !mock.has(r.id));
-    const last = new Map<string, number>();
-    for (const a of attempts) if (a.refId) last.set(a.refId, Math.max(last.get(a.refId) ?? 0, a.ts));
-    return list.sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0) || a.week - b.week)[0] ?? null;
-  }, [attempts === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (reading === undefined) return null;
-  if (!reading) return <Empty>Chưa có bài đọc cho tuần này (hoặc bài đọc đang là nháp).</Empty>;
-  return <ReadingView reading={reading} onFinished={onFinished} />;
-}
-
 export function ReadingList() {
   const { store, usable } = useApp();
   const mock = mockReadingIds(store);
   const list = [...store.reading.values()].filter((r) => !mock.has(r.id)).sort((a, b) => a.week - b.week);
   return (
-    <Page title="Đọc hiểu" back="/library" wide>
+    <Page title="Đọc hiểu" back="/more" wide>
       {!list.length && <Empty>Chưa có bài đọc.</Empty>}
       <ul className="list cols">
         {list.map((r) => (

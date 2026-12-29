@@ -11,7 +11,8 @@ import { googleCalendarUrl, reminderIcs } from '../lib/reminder';
 import { CHOOSE, TEAM, type Lang } from '../lib/lang';
 import { LANDMARKS } from '../lib/landmarks';
 import { PACES, setPace, updateSettings, type Pace, type Settings } from '../lib/settings';
-import { monthsToLearn } from '../lib/stats';
+import { PARTS_PER_DAY } from '../lib/scheduler';
+import { LevelPick } from './lesson';
 import { myRow, useTeam } from '../lib/team';
 
 /** Nhắc học qua lịch của máy. App không tự gửi thông báo và không bật sẵn. */
@@ -149,12 +150,6 @@ export function SettingsPage() {
       <input type="checkbox" checked={settings[key] as boolean} onChange={(e) => set({ [key]: e.target.checked })} />
     </label>
   );
-  const learned = useLiveQuery(async () => new Set((await db.cards.where('kind').equals('vocab').toArray()).map((c) => c.itemId)), []);
-  const left = (levels: string[]) => [...store.vocab.values()].filter((v) => levels.includes(v.jlpt) && !learned?.has(v.id)).length;
-  const months = (levels: string[]) => {
-    const m = monthsToLearn(left(levels), settings.newVocabPerDay);
-    return Number.isFinite(m) ? `${Math.max(1, Math.round(m))} tháng` : '—';
-  };
   const drafts = [...store.vocab.values(), ...store.kanji.values(), ...store.grammar.values(), ...store.reading.values(), ...store.questions.values()].filter((x) => !x.reviewed).length;
 
   return (
@@ -173,15 +168,13 @@ export function SettingsPage() {
           ))}
         </div>
         <p className="small muted">
-          {PACES[settings.pace].label}: {PACES[settings.pace].hint}. Với {settings.newVocabPerDay} từ mới/ngày, gặp hết từ N3 sau khoảng {months(['N4', 'N3'])}, hết N2 sau{' '}
-          {months(['N4', 'N3', 'N2'])}, hết N1 sau {months(['N4', 'N3', 'N2', 'N1'])}. Từ bấm “Đã biết” không tính, nên thực tế sẽ nhanh hơn.
+          {PACES[settings.pace].label}: {PACES[settings.pace].hint}. Mỗi ngày ôn thẻ rồi học {PARTS_PER_DAY[settings.pace]} phần bài.
         </p>
+        <b>Trình độ</b>
+        <LevelPick />
       </section>
       <section className="card">
         <b>Chỉnh chi tiết</b>
-        {num('newVocabPerDay', 'Từ mới mỗi ngày', 0, 50)}
-        {num('newKanjiPerDay', 'Kanji mới mỗi ngày', 0, 20)}
-        {num('newGrammarPerDay', 'Mẫu ngữ pháp mới mỗi ngày', 0, 10)}
         {num('maxReviewsPerDay', 'Trần thẻ ôn mỗi ngày', 20, 500)}
         {check('simpleGrades', 'Chấm thẻ bằng 2 nút', 'tắt để dùng 4 nút Quên/Khó/Được/Dễ')}
         {check('cardRecall', 'Thẻ nhớ lại (nghĩa → chữ)')}

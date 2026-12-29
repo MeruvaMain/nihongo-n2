@@ -25,7 +25,7 @@ export function VerbsPage() {
     );
 
   return (
-    <Page title="Chia động từ" back="/library" wide>
+    <Page title="Chia động từ" back="/more" wide>
       <div className="grid2 verbs-start">
         <button className="btn primary" onClick={() => start('forms')}>
           Trộn 9 thể

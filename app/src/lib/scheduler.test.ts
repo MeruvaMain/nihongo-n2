@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { addDays } from './dates';
-import { daysAway, pickNew, planDay, registrationReminder, selectDue, studyWeek, weekOf, WEEK_TEMPLATE } from './scheduler';
+import { daysAway, PARTS_PER_DAY, pickNew, planDay, registrationReminder, selectDue, studyWeek, weekOf, WEEK_TEMPLATE } from './scheduler';
 import { PACES, resolveSettings, type Pace } from './settings';
 
 describe('weekOf (F-03)', () => {
@@ -26,13 +26,13 @@ describe('planDay (F-01, F-02)', () => {
     }
   });
 
-  it('trọng tâm đúng theo bảng luân phiên', () => {
-    const types = (d: string) => planDay(d).blocks.map((b) => b.type);
-    expect(types('2026-12-14')).toEqual(expect.arrayContaining(['vocab', 'kanji', 'grammar'])); // T2
-    expect(types('2026-12-15')).toEqual(expect.arrayContaining(['vocab', 'kanji', 'reading'])); // T3
-    expect(types('2026-12-16')).toEqual(expect.arrayContaining(['grammar', 'reading', 'listening'])); // T4
-    expect(types('2026-12-18')).toEqual(expect.arrayContaining(['reading', 'grammar', 'listening'])); // T6
-    expect(types('2026-12-19')).toEqual(expect.arrayContaining(['weekReview', 'weekTest'])); // T7
+  it('ngày thường ôn thẻ rồi học bài, thứ 7 chỉ ôn và kiểm tra', () => {
+    for (const pace of ['light', 'normal', 'full'] as const) {
+      const types = (d: string) => planDay(d, { pace }).blocks.map((b) => b.type);
+      for (let i = 0; i < 5; i++) expect(types(addDays('2026-12-14', i))).toEqual(['due', 'lesson']);
+      expect(types('2026-12-19')).not.toContain('lesson');
+      expect(types('2026-12-19')).toContain(pace === 'light' ? 'check' : 'weekTest');
+    }
   });
 
   it('chủ nhật là chế độ nghỉ, chỉ nghe nhẹ', () => {
@@ -108,11 +108,10 @@ describe('nhịp học', () => {
         expect(p.totalMinutes).toBe(minutes);
       }
   });
-  it('mỗi tuần nhịp Nhẹ và Vừa đều có ngữ pháp, đọc, nghe', () => {
-    for (const pace of ['light', 'normal'] as const) {
-      const types = Array.from({ length: 6 }, (_, i) => planDay(addDays('2026-12-14', i), { pace })).flatMap((p) => p.blocks.map((b) => b.type));
-      expect(types).toEqual(expect.arrayContaining(['due', 'grammar', 'reading', 'listening']));
-    }
+  it('nhịp nhanh hơn thì học nhiều phần bài hơn, nhịp Nhẹ không quá 2 phần', () => {
+    expect(PARTS_PER_DAY.light).toBe(2);
+    expect(PARTS_PER_DAY.normal).toBeGreaterThan(PARTS_PER_DAY.light);
+    expect(PARTS_PER_DAY.full).toBeGreaterThan(PARTS_PER_DAY.normal);
   });
   it('nghỉ dài thì phiên quay lại chỉ 5 phút, kể cả chủ nhật', () => {
     for (const d of ['2026-12-23', '2026-12-20']) {

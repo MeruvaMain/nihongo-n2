@@ -2,18 +2,18 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Ring, useStopwatch } from '../components';
-import { DayScene } from '../visuals';
+import { Scene } from '../scene';
 import { go, useApp } from '../lib/app-context';
 import { db, type SessionRow } from '../lib/db';
 import { addDays, daysBetween, fmtVi, WEEKDAY_VI } from '../lib/dates';
 import { addStudySeconds, finishSession, getSession, setBlock, setMode } from '../lib/progress';
 import { BLOCK_INFO, COMEBACK_AFTER_DAYS, COMEBACK_CARDS, daysAway, planDay, registrationReminder, type Block } from '../lib/scheduler';
-import { isMature, type StoredCard } from '../lib/fsrs';
+import { landmarkOf } from '../lib/landmarks';
 import { PACES, setPace, updateSettings } from '../lib/settings';
+import { plain } from '../lib/text';
 import { computeStreak, isStudied, tiktokLimit } from '../lib/stats';
-import { GrammarBlock } from './grammar';
 import { CheckBlock, ListeningBlock, MistakesBlock, WeekTestBlock } from './quizzes';
-import { ReadingBlock } from './reading';
+import { PART_NAME, useCourse } from './lesson';
 import { SrsSession } from './srs';
 
 const SKILL_VI: Record<string, string> = { vocab: 'Từ vựng', kanji: 'Kanji', grammar: 'Ngữ pháp', reading: 'Đọc', listening: 'Nghe' };
@@ -23,212 +23,187 @@ function useSession() {
   return useLiveQuery(() => getSession(today), [today]);
 }
 
-/** Kế hoạch hôm nay theo nhịp học; nghỉ từ 3 ngày trở lên thì chuyển sang phiên quay lại 5 phút. */
+/** Kế hoạch hôm nay theo nhịp học; nghỉ từ 3 ngày trở lên mà còn thẻ chờ thì chuyển sang phiên quay lại 5 phút. */
 function usePlan() {
   const { today, settings } = useApp();
   const session = useSession();
-  const studied = useLiveQuery(async () => new Set((await db.sessions.toArray()).filter(isStudied).map((s) => s.date)), []);
-  if (!session || !studied) return null;
-  const away = daysAway(studied, today) ?? 0;
-  const comeback = away >= COMEBACK_AFTER_DAYS && session.mode !== 'regular';
-  return { session, studied, away, plan: planDay(today, { tired: session.mode === 'tired', pace: settings.pace, comeback }) };
+  const course = useCourse();
+  const data = useLiveQuery(async () => ({
+    studied: new Set((await db.sessions.toArray()).filter(isStudied).map((s) => s.date)),
+    cards: await db.cards.count(),
+    due: await db.cards.where('dueTs').belowOrEqual(Date.now()).count()
+  }), []);
+  if (!session || !course || !data) return null;
+  const away = daysAway(data.studied, today) ?? 0;
+  const comeback = away >= COMEBACK_AFTER_DAYS && session.mode !== 'regular' && (data.due > 0 || !!session.blocks['0-due']);
+  const plan = planDay(today, { tired: session.mode === 'tired', pace: settings.pace, comeback });
+  // thẻ ôn còn lại hôm nay, trong trần
+  const reviews = Math.min(data.due, comeback ? COMEBACK_CARDS : Math.max(0, settings.maxReviewsPerDay - session.reviewed));
+  const steps = plan.blocks
+    .map((b, i) => ({
+      ...b,
+      i,
+      done: !!session.blocks[`${i}-${b.type}`] || (b.type === 'lesson' && (course.today >= course.goal || !course.next)),
+      // không có thẻ nào chờ thì không bắt mở phần ôn
+      empty: b.type === 'due' && !reviews
+    }))
+    .filter((b) => b.done || !b.empty);
+  return { ...data, session, course, away, plan, reviews, steps };
 }
+
+const hrefOf = (b: { type: string; i: number }) => (b.type === 'lesson' ? '/learn' : `/block/${b.i}`);
 
 /** Lối tắt "Học ngay" từ biểu tượng app: vào thẳng phần chưa xong, xong hết thì về Hôm nay. */
 export function StartPage() {
   const data = usePlan();
   useEffect(() => {
     if (!data) return;
-    const i = data.plan.blocks.findIndex((b, n) => !data.session.blocks[`${n}-${b.type}`]);
-    location.replace(i < 0 ? '#/' : `#/block/${i}`);
+    const next = data.steps.find((b) => !b.done);
+    location.replace('#' + (next ? hrefOf(next) : '/'));
   }, [data]);
   return null;
 }
 
 export function TodayPage() {
-  const ctx = useApp();
-  const { today, settings, store, week } = ctx;
+  const { today, settings, course } = useApp();
   const data = usePlan();
-  const cards = useLiveQuery(() => db.cards.toArray(), []);
   const [summary, setSummary] = useState(false);
-  if (!data || !cards) return null;
+  if (!data) return null;
 
-  const { session, studied, away, plan } = data;
+  const { session, studied, away, plan, steps, reviews, course: c } = data;
   const { streak } = computeStreak(studied, today);
   const reminder = registrationReminder(today);
-  // Chỉ đếm mục nháp đã tới trình độ đang học (N1 còn nháp nhưng chưa dùng tới).
-  const draftCount = [...store.vocab.values(), ...store.grammar.values(), ...store.kanji.values()].filter((x) => !x.reviewed && x.week <= week).length;
-  const needBackup = cards.length > 0 && (settings.lastBackup ? daysBetween(settings.lastBackup, today) >= 14 : studied.size >= 7);
-  const isDone = (i: number) => !!session.blocks[`${i}-${plan.blocks[i].type}`];
-  const firstOpen = plan.blocks.findIndex((_, i) => !isDone(i));
-  const allDone = firstOpen < 0;
-  const next = allDone ? null : plan.blocks[firstOpen];
+  const needBackup = data.cards > 0 && (settings.lastBackup ? daysBetween(settings.lastBackup, today) >= 14 : studied.size >= 7);
+  const next = steps.find((b) => !b.done);
   const suggestRamp = settings.pace === 'light' && streak >= 7 && !settings.rampDismissed && !plan.comeback;
 
-  // Số thẻ của phần thẻ sắp học: thẻ đến hạn (trong trần) + mục mới còn lại hôm nay
-  const due = cards.filter((c) => c.dueTs <= Date.now()).length;
-  const cap = plan.comeback ? COMEBACK_CARDS : Math.max(0, settings.maxReviewsPerDay - session.reviewed);
-  const introduced = (kind: StoredCard['kind']) => new Set(cards.filter((c) => c.kind === kind && c.introducedOn === today).map((c) => c.itemId)).size;
-  const quota = Math.max(0, settings.newVocabPerDay - introduced('vocab')) + Math.max(0, settings.newKanjiPerDay - introduced('kanji'));
-  const fresh = (plan.comeback ? due > 0 : due > settings.maxReviewsPerDay) ? 0 : quota;
-  const cardsLeft = Math.min(due, cap) + fresh;
-  const isCards = next && ['due', 'vocab', 'kanji'].includes(next.type);
-
-  // Vòng tiến độ: theo số phút các phần đã xong, phần thẻ đang dở tính theo số thẻ đã ôn
-  const doneMinutes = plan.blocks.reduce((n, b, i) => n + (isDone(i) ? b.minutes : 0), 0);
-  const partial = isCards && firstOpen === 0 && session.reviewed ? (next.minutes * session.reviewed) / (session.reviewed + cardsLeft) : 0;
-  const progress = allDone ? 1 : (doneMinutes + partial) / plan.totalMinutes;
-  const minutesLeft = Math.max(1, Math.round(plan.totalMinutes - doneMinutes - partial));
+  // Vòng tiến độ theo số phút; phần đang dở tính theo số thẻ đã ôn hoặc số phần bài đã học
+  const part = (b: (typeof steps)[number]) =>
+    b.done ? 1 : b.type === 'lesson' ? c.today / c.goal : b.type === 'due' && session.reviewed ? session.reviewed / (session.reviewed + reviews) : 0;
+  const total = steps.reduce((n, b) => n + b.minutes, 0);
+  const progress = next ? steps.reduce((n, b) => n + b.minutes * part(b), 0) / total : 1;
+  const lesson = c.next;
+  const place = landmarkOf(settings.landmark, today);
 
   return (
-    <div className="page wide today">
+    <div className={`page wide today ${settings.pictures ? 'with-view' : ''}`}>
+      {settings.pictures && <Scene id={place.id} progress={progress} days={studied.size} className="back" />}
       <header className="today-head">
-        <div>
-          <div className="muted small">
+        <div className="grow">
+          <div className="small">
             {WEEKDAY_VI[plan.weekday]}, {fmtVi(today)}
           </div>
-          <h1>{plan.comeback ? 'Mừng bạn quay lại!' : allDone ? 'Xong hôm nay!' : 'Hôm nay'}</h1>
+          <h1>{plan.comeback ? 'Mừng bạn quay lại!' : next ? 'Hôm nay' : 'Xong hôm nay!'}</h1>
         </div>
-        {studied.size > 0 && (
-          <div className="streak">
-            <b>{studied.size}</b> <span className="small">ngày đã học</span>
-          </div>
+        {settings.pictures && (
+          <a className="place-tag ja" lang="ja" href="#/places" aria-label={`${place.vi}. Chạm để đổi khung cảnh`}>
+            {plain(place.ja)}
+          </a>
         )}
       </header>
 
-      <WeekStrip today={today} weekday={plan.weekday} studied={studied} />
+      <div className="today-cards">
+        {plan.examPassed && <div className="banner info">Kỳ thi N1 đã qua. Bạn vẫn có thể tiếp tục học và ôn thẻ.</div>}
+        {reminder?.level === 'urgent' && <div className="banner warn">📅 {reminder.text}</div>}
 
-      {plan.examPassed && <div className="banner info">Kỳ thi N1 đã qua. Bạn vẫn có thể tiếp tục học và ôn thẻ.</div>}
-      {reminder?.level === 'urgent' && <div className="banner warn">📅 {reminder.text}</div>}
-
-      <section className="card hero area-main">
-        <DayScene progress={progress} days={studied.size} done={allDone} />
-        <Ring value={progress} size={156}>
-          {allDone ? (
-            <b className="ring-big">✓</b>
-          ) : isCards ? (
-            <>
-              <b className="ring-big">{cardsLeft}</b>
-              <span className="muted">thẻ</span>
-            </>
+        <section className="card hero">
+          <div className="hero-now">
+            <div className="grow">
+              <div className="small muted">
+                {!next ? (studied.size ? `${studied.size} ngày đã học` : 'Đủ cho hôm nay') : next.type === 'lesson' ? `${settings.level} · Bài ${lesson!.lesson.no}/${course.lessons.length}` : `Còn ${Math.max(1, Math.round(total * (1 - progress)))} phút`}
+              </div>
+              <h2>{!next ? 'Hẹn gặp bạn ngày mai' : next.type === 'lesson' ? PART_NAME[lesson!.part] : next.type === 'due' ? `Ôn ${reviews} thẻ` : BLOCK_INFO[next.type].title}</h2>
+              {(plan.comeback || plan.rest) && next && (
+                <div className="muted">{plan.comeback ? `Nghỉ ${away} ngày không sao cả, ôn vài thẻ là đủ.` : 'Chủ nhật là ngày nghỉ. Muốn thì nghe nhẹ một chút.'}</div>
+              )}
+            </div>
+            <Ring value={progress} size={84}>
+              {next ? <b>{Math.round(progress * 100)}%</b> : <b>✓</b>}
+            </Ring>
+          </div>
+          {next ? (
+            <button className="btn primary block big-start" onClick={() => go(hrefOf(next))}>
+              {progress > 0 ? 'Học tiếp' : 'Học ngay'}
+            </button>
           ) : (
-            <>
-              <span className="ring-big ja">{BLOCK_INFO[next!.type].icon}</span>
-              <span className="muted">{BLOCK_INFO[next!.type].title}</span>
-            </>
-          )}
-        </Ring>
-        <p className="hero-text">
-          {allDone
-            ? 'Vậy là đủ rồi. Hẹn gặp bạn ngày mai.'
-            : plan.comeback
-              ? `Nghỉ ${away} ngày không sao cả. ${due ? 'Ôn lại vài thẻ' : 'Học vài từ mới'} là đủ cho hôm nay.`
-              : plan.rest
-                ? 'Chủ nhật là ngày nghỉ. Muốn thì nghe nhẹ một chút.'
-                : isCards && fresh > 0
-                  ? due
-                    ? `${Math.min(due, cap)} thẻ ôn, ${fresh} mục mới`
-                    : `${fresh} mục mới, chưa có thẻ cần ôn`
-                  : BLOCK_INFO[next!.type].desc}
-        </p>
-        {next ? (
-          <button className="btn primary block big-start" onClick={() => go(`/block/${firstOpen}`)}>
-            {progress > 0 ? 'Học tiếp' : 'Học ngay'} <small>{minutesLeft} phút</small>
-          </button>
-        ) : (
-          <div className="row wrap done-more">
-            <button className="btn small" onClick={() => go('/review')}>
-              Ôn thêm 20 thẻ
-            </button>
-            <button className="btn small" onClick={() => go('/library')}>
-              Tự chọn bài
-            </button>
-            <button className="btn small" onClick={() => void finishSession().then(() => setSummary(true))}>
-              Xem kết quả
-            </button>
-          </div>
-        )}
-        {plan.blocks.length > 1 && (
-          <div className="steps">
-            {plan.blocks.map((b, i) => (
-              <button key={i} className={`step ${isDone(i) ? 'done' : i === firstOpen ? 'next' : ''}`} onClick={() => go(`/block/${i}`)}>
-                {isDone(i) ? '✓ ' : ''}
-                {BLOCK_INFO[b.type].title}
+            <div className="row wrap done-more">
+              {lesson && (
+                <button className="btn small" onClick={() => go('/learn')}>
+                  Học thêm một phần
+                </button>
+              )}
+              <button className="btn small" onClick={() => go('/review')}>
+                Ôn thêm 20 thẻ
               </button>
-            ))}
-          </div>
-        )}
-        {plan.comeback && !progress && (
-          <button className="btn ghost small" onClick={() => void setMode('regular')}>
-            Học phiên thường ({PACES[settings.pace].minutes} phút)
-          </button>
-        )}
-        {!plan.comeback && !plan.rest && settings.pace !== 'light' && !allDone && (
-          <label className="switch small">
-            <input type="checkbox" checked={session.mode === 'tired'} onChange={(e) => void setMode(e.target.checked ? 'tired' : 'regular')} />
-            Hôm nay mệt: chỉ ôn thẻ 15 phút
-          </label>
-        )}
-      </section>
-
-      <div className="area-side">
-      {plan.blocks.length > 1 && (
-        <section className="card plan-list">
-          <b>Bài hôm nay</b>
-          <ul className="blocks">
-            {plan.blocks.map((b, i) => (
-              <li key={i} className={isDone(i) ? 'done' : ''} onClick={() => go(`/block/${i}`)}>
-                <span className="block-icon ja">{BLOCK_INFO[b.type].icon}</span>
-                <span className="grow">
-                  <b>{BLOCK_INFO[b.type].title}</b>
-                  <span className="small muted">{BLOCK_INFO[b.type].desc}</span>
-                </span>
-                <span className={isDone(i) ? 'status' : 'mins small'}>{isDone(i) ? '✓' : `${b.minutes} phút`}</span>
-              </li>
-            ))}
-          </ul>
+              <button className="btn ghost small" onClick={() => void finishSession().then(() => setSummary(true))}>
+                Xem kết quả
+              </button>
+            </div>
+          )}
+          {steps.length > 1 && (
+            <div className="steps">
+              {steps.map((b) => (
+                <button key={b.i} className={`step ${b.done ? 'done' : b === next ? 'next' : ''}`} onClick={() => go(hrefOf(b))}>
+                  {b.done ? '✓ ' : ''}
+                  {BLOCK_INFO[b.type].title}
+                  {b.type === 'lesson' && !b.done && ` ${c.today}/${c.goal}`}
+                </button>
+              ))}
+            </div>
+          )}
+          {plan.comeback && !progress && (
+            <button className="btn ghost small" onClick={() => void setMode('regular')}>
+              Học phiên thường ({PACES[settings.pace].minutes} phút)
+            </button>
+          )}
+          {!plan.comeback && !plan.rest && settings.pace !== 'light' && next && (
+            <label className="switch small">
+              <input type="checkbox" checked={session.mode === 'tired'} onChange={(e) => void setMode(e.target.checked ? 'tired' : 'regular')} />
+              Hôm nay mệt: chỉ ôn thẻ 15 phút
+            </label>
+          )}
         </section>
-      )}
-      {summary && <SessionSummary s={session} onClose={() => setSummary(false)} />}
 
-      {suggestRamp && (
-        <div className="banner info">
-          Bạn đã học {streak} ngày liền. Muốn tăng lên nhịp Vừa ({PACES.normal.minutes} phút) để tới N2 nhanh hơn không?
-          <div className="row">
-            <button className="btn primary small" onClick={() => void setPace('normal')}>
-              Tăng lên {PACES.normal.minutes} phút
-            </button>
-            <button className="btn ghost small" onClick={() => void updateSettings({ rampDismissed: true })}>
-              Giữ nhịp nhẹ
+        <section className="card week-card">
+          <WeekStrip today={today} weekday={plan.weekday} studied={studied} />
+        </section>
+
+        <a className="card course-card" href="#/library">
+          <span className="row">
+            <b className="grow">Giáo trình {settings.level}</b>
+            <span className="small muted">
+              {c.doneLessons}/{course.lessons.length} bài
+            </span>
+          </span>
+          <span className="progress-line thick">
+            <i style={{ width: `${100 * c.share.all}%` }} />
+          </span>
+        </a>
+
+        {summary && <SessionSummary s={session} onClose={() => setSummary(false)} />}
+
+        {suggestRamp && (
+          <div className="banner info">
+            Bạn đã học {streak} ngày liền. Muốn tăng lên nhịp Vừa ({PACES.normal.minutes} phút) để đi nhanh hơn không?
+            <div className="row">
+              <button className="btn primary small" onClick={() => void setPace('normal')}>
+                Tăng lên {PACES.normal.minutes} phút
+              </button>
+              <button className="btn ghost small" onClick={() => void updateSettings({ rampDismissed: true })}>
+                Giữ nhịp nhẹ
+              </button>
+            </div>
+          </div>
+        )}
+        {needBackup && !next && (
+          <div className="banner info">
+            Nên sao lưu tiến độ một lần để không mất khi đổi máy.{' '}
+            <button className="btn small" onClick={() => go('/settings')}>
+              Sao lưu
             </button>
           </div>
-        </div>
-      )}
-
-      <LevelProgress cards={cards} />
-
-      {!settings.includeDraft && draftCount > 0 && !settings.draftPromptDismissed && (
-        <div className="banner warn">
-          Có {draftCount} mục ở trình độ này đang là <b>nháp</b> (AI soạn, chưa duyệt) nên chưa được đưa vào bài học.
-          <div className="row">
-            <button className="btn primary small" onClick={() => void updateSettings({ includeDraft: true })}>
-              Học cả mục nháp
-            </button>
-            <button className="btn ghost small" onClick={() => void updateSettings({ draftPromptDismissed: true })}>
-              Để sau
-            </button>
-          </div>
-        </div>
-      )}
-      {needBackup && allDone && (
-        <div className="banner info">
-          Nên sao lưu tiến độ một lần để không mất khi đổi máy.{' '}
-          <button className="btn small" onClick={() => go('/settings')}>
-            Sao lưu
-          </button>
-        </div>
-      )}
-      {settings.tiktokStart && <TiktokQuick />}
+        )}
+        {settings.tiktokStart && <TiktokQuick />}
       </div>
     </div>
   );
@@ -251,36 +226,6 @@ export function WeekStrip({ today, weekday, studied }: { today: string; weekday:
         );
       })}
     </div>
-  );
-}
-
-/** Đã đi được bao nhiêu ở cấp đang học (N3 → N2 → N1). */
-function LevelProgress({ cards }: { cards: StoredCard[] }) {
-  const { store } = useApp();
-  const learned = new Set(cards.map((c) => c.itemId));
-  const mature = new Set(cards.filter(isMature).map((c) => c.itemId));
-  const vocab = [...store.vocab.values()];
-  const levels = (['N3', 'N2', 'N1'] as const).map((level) => {
-    // N4 kính ngữ học cùng N3
-    const items = vocab.filter((v) => v.jlpt === level || (level === 'N3' && v.jlpt === 'N4'));
-    return { level, total: items.length, done: items.filter((v) => learned.has(v.id)).length, known: items.filter((v) => mature.has(v.id)).length };
-  });
-  const cur = levels.find((l) => l.done < l.total) ?? levels[2];
-  return (
-    <section className="card">
-      <div className="row">
-        <b className="grow">Đường tới hết từ {cur.level}</b>
-        <span className="small muted">
-          {cur.done}/{cur.total}
-        </span>
-      </div>
-      <div className="progress-line thick">
-        <div style={{ width: `${(100 * cur.done) / Math.max(1, cur.total)}%` }} />
-      </div>
-      <div className="small muted">
-        {cur.known ? `${cur.known} từ đã thuộc lâu.` : 'Gặp từ đã thuộc thì bấm “Đã biết” để đi nhanh hơn.'}
-      </div>
-    </section>
   );
 }
 
@@ -351,8 +296,8 @@ export function BlockRunner({ index }: { index: number }) {
   if (!data) return null;
   const { plan } = data;
   const block = plan.blocks[index];
-  if (!block) {
-    go('/');
+  if (!block || block.type === 'lesson') {
+    location.replace(block ? '#/learn' : '#/');
     return null;
   }
   return <BlockInner key={`${index}-${block.type}`} index={index} blocks={plan.blocks} comeback={plan.comeback} />;
@@ -415,13 +360,7 @@ function BlockInner({ index, blocks, comeback }: { index: number; blocks: Block[
         </div>
       )}
       <div className="block-body">
-        {type === 'vocab' && <SrsSession kinds={['vocab']} newKinds={['vocab']} onEmpty={done} />}
-        {type === 'kanji' && <SrsSession kinds={['kanji']} newKinds={['kanji']} onEmpty={done} />}
-        {type === 'due' && (
-          <SrsSession kinds={['vocab', 'kanji', 'grammar']} newKinds={['vocab', 'kanji']} limit={comeback ? COMEBACK_CARDS : undefined} onEmpty={done} />
-        )}
-        {type === 'grammar' && <GrammarBlock onFinished={done} />}
-        {type === 'reading' && <ReadingBlock onFinished={done} />}
+        {type === 'due' && <SrsSession limit={comeback ? COMEBACK_CARDS : undefined} onEmpty={done} />}
         {type === 'listening' && <ListeningBlock onFinished={done} />}
         {type === 'check' && <CheckBlock onFinished={done} />}
         {type === 'weekReview' && <CheckBlock onFinished={done} n={15} kind="weekReview" />}

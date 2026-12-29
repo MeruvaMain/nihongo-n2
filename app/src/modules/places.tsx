@@ -1,6 +1,6 @@
 // Chọn khung cảnh nổi tiếng ở Nhật làm chủ đề: đổi cảnh trang Hôm nay và tông màu của app.
 import { Page } from '../components';
-import { LandmarkView } from '../landmarks';
+import { Scene, SceneThumb } from '../scene';
 import { useApp } from '../lib/app-context';
 import { landmarkOf, LANDMARKS } from '../lib/landmarks';
 import { updateSettings } from '../lib/settings';
@@ -15,7 +15,7 @@ export function PlacesPage() {
     <Page title="Khung cảnh" back="" wide>
       <div className="places">
         <section className="card place-now">
-          <LandmarkView l={cur} />
+          <Scene id={cur.id} />
           <h2>
             <Ja text={cur.ja} furigana={settings.furigana} />
           </h2>
@@ -42,12 +42,12 @@ export function PlacesPage() {
           <div className="place-grid">
             {LANDMARKS.map((l) => (
               <button key={l.id} className={l.id === cur.id ? 'on' : ''} aria-pressed={!daily && l.id === cur.id} onClick={() => void updateSettings({ landmark: l.id })}>
-                <LandmarkView l={l} />
+                <SceneThumb id={l.id} />
                 <span>{l.vi}</span>
               </button>
             ))}
           </div>
-          <p className="small muted">Ở trang Hôm nay, mặt trời lên theo phần đã học, cây nở thêm một cụm hoa sau mỗi ngày học (nghỉ cũng không rụng), xong bài thì Daruma có đủ hai mắt.</p>
+          <p className="small muted">Cảnh nằm phía sau trang Hôm nay, sáng dần theo phần đã học và thêm một cánh hoa sau mỗi ngày học. Giao diện tối thì cảnh chuyển sang đêm.</p>
         </div>
       </div>
     </Page>

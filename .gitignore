@@ -10,3 +10,6 @@ nihongo-backup-*.json
 !.env.example
 data/inbox/*
 !data/inbox/.gitkeep
+
+# Hồ sơ trình duyệt khi chạy thử
+edge-*/

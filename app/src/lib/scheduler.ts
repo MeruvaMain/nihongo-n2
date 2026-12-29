@@ -17,14 +17,11 @@ export function nextExam(date: string) {
   return EXAMS.find((e) => date <= e.date) ?? EXAMS[EXAMS.length - 1];
 }
 
-export type BlockType = 'vocab' | 'kanji' | 'due' | 'grammar' | 'reading' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'mistakes';
+export type BlockType = 'due' | 'lesson' | 'listening' | 'check' | 'weekReview' | 'weekTest' | 'mistakes';
 
 export const BLOCK_INFO: Record<BlockType, { title: string; icon: string; desc: string }> = {
-  vocab: { icon: '語', title: 'Từ vựng', desc: 'Ôn thẻ đến hạn + từ mới' },
-  kanji: { icon: '字', title: 'Kanji', desc: 'Ôn Kanji + đọc Kanji trong từ ghép' },
-  due: { icon: '↻', title: 'Thẻ hôm nay', desc: 'Ôn thẻ cũ + vài từ và Kanji mới' },
-  grammar: { icon: '文', title: 'Ngữ pháp', desc: 'Mẫu mới, ôn mẫu cũ, bài tập dạng JLPT' },
-  reading: { icon: '読', title: 'Đọc hiểu', desc: 'Một bài vừa trình độ' },
+  due: { icon: '↻', title: 'Ôn thẻ', desc: 'Nhớ lại những gì đã học' },
+  lesson: { icon: '学', title: 'Học bài', desc: 'Đi tiếp giáo trình' },
   listening: { icon: '聴', title: 'Nghe', desc: 'Nghe câu bằng giọng đọc máy' },
   check: { icon: '✓', title: 'Tự kiểm tra', desc: '5 câu nhanh về nội dung tuần' },
   weekReview: { icon: '週', title: 'Ôn toàn bộ tuần', desc: 'Câu hỏi trộn từ, Kanji, ngữ pháp của tuần' },
@@ -54,37 +51,19 @@ export interface DayPlan {
 
 type DayTemplate = { focus: string; blocks: [BlockType, number][] };
 
-/** Lịch luân phiên trong tuần (F-02). Tổng mỗi ngày học = 60 phút. */
-export const WEEK_TEMPLATE: Record<number, DayTemplate> = {
-  1: { focus: 'Từ vựng + Kanji + ngữ pháp', blocks: [['vocab', 20], ['kanji', 15], ['grammar', 20], ['check', 5]] },
-  2: { focus: 'Từ vựng + Kanji + đọc hiểu', blocks: [['vocab', 20], ['kanji', 15], ['reading', 20], ['check', 5]] },
-  3: { focus: 'Ngữ pháp + đọc hiểu + nghe', blocks: [['due', 10], ['grammar', 20], ['reading', 15], ['listening', 15]] },
-  4: { focus: 'Từ vựng + Kanji + ngữ pháp', blocks: [['vocab', 20], ['kanji', 15], ['grammar', 20], ['check', 5]] },
-  5: { focus: 'Đọc hiểu + ngữ pháp + nghe', blocks: [['due', 10], ['reading', 20], ['grammar', 15], ['listening', 15]] },
-  6: { focus: 'Ôn toàn bộ tuần, bài kiểm tra tuần', blocks: [['due', 15], ['weekReview', 20], ['weekTest', 25]] },
-  0: { focus: 'Nghỉ hoặc nghe nhẹ (không bắt buộc)', blocks: [['listening', 15]] }
-};
+/** Số phần bài học mỗi ngày theo nhịp (một bài = 3 phần). */
+export const PARTS_PER_DAY: Record<Pace, number> = { light: 2, normal: 3, full: 5 };
 
-/** Nhịp Nhẹ (15 phút): thẻ hôm nay + một kỹ năng ngắn. */
-const LIGHT_TEMPLATE: Record<number, DayTemplate> = {
-  1: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 10], ['grammar', 5]] },
-  2: { focus: 'Thẻ + nghe', blocks: [['due', 10], ['listening', 5]] },
-  3: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 10], ['grammar', 5]] },
-  4: { focus: 'Thẻ + đọc hiểu', blocks: [['due', 10], ['reading', 5]] },
-  5: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 10], ['grammar', 5]] },
-  6: { focus: 'Thẻ + tự kiểm tra', blocks: [['due', 10], ['check', 5]] },
-  0: WEEK_TEMPLATE[0]
-};
-/** Nhịp Vừa (30 phút). */
-const NORMAL_TEMPLATE: Record<number, DayTemplate> = {
-  1: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 15], ['grammar', 15]] },
-  2: { focus: 'Thẻ + đọc hiểu', blocks: [['due', 15], ['reading', 15]] },
-  3: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 15], ['grammar', 15]] },
-  4: { focus: 'Thẻ + nghe', blocks: [['due', 15], ['listening', 15]] },
-  5: { focus: 'Thẻ + ngữ pháp', blocks: [['due', 15], ['grammar', 15]] },
-  6: { focus: 'Thẻ + bài kiểm tra tuần', blocks: [['due', 15], ['weekTest', 15]] },
-  0: WEEK_TEMPLATE[0]
-};
+const REST: DayTemplate = { focus: 'Nghỉ hoặc nghe nhẹ (không bắt buộc)', blocks: [['listening', 15]] };
+/** Thứ 2 → thứ 6: ôn thẻ rồi học tiếp giáo trình. Thứ 7 dừng bài mới để kiểm tra lại cả tuần. */
+const week = (weekday: DayTemplate, saturday: DayTemplate): Record<number, DayTemplate> => ({ 0: REST, 1: weekday, 2: weekday, 3: weekday, 4: weekday, 5: weekday, 6: saturday });
+/** Lịch 60 phút (F-02). */
+export const WEEK_TEMPLATE = week(
+  { focus: 'Ôn thẻ + học bài', blocks: [['due', 20], ['lesson', 40]] },
+  { focus: 'Ôn toàn bộ tuần, bài kiểm tra tuần', blocks: [['due', 15], ['weekReview', 20], ['weekTest', 25]] }
+);
+const LIGHT_TEMPLATE = week({ focus: 'Ôn thẻ + học bài', blocks: [['due', 5], ['lesson', 10]] }, { focus: 'Ôn thẻ + tự kiểm tra', blocks: [['due', 10], ['check', 5]] });
+const NORMAL_TEMPLATE = week({ focus: 'Ôn thẻ + học bài', blocks: [['due', 10], ['lesson', 20]] }, { focus: 'Ôn thẻ + bài kiểm tra tuần', blocks: [['due', 15], ['weekTest', 15]] });
 const TEMPLATES: Record<Pace, Record<number, DayTemplate>> = { light: LIGHT_TEMPLATE, normal: NORMAL_TEMPLATE, full: WEEK_TEMPLATE };
 
 /** Tuần ôn lỗi sai (26, 28 trước N2; 48, 50 trước N1). */

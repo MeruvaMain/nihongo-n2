@@ -13,13 +13,13 @@
 /* Hôm nay */
 .zh-now { display: flex; gap: 12px; align-items: center; } .zh-now b, .zh-now .han, .zh-now .small { display: block; } .zh-now .han { font-size: 17px; color: var(--muted); }
 .zh-icon { font-size: 30px; line-height: 1; flex: none; font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }
-.zs-sky { fill: #fde9d2; } .zs-sun { fill: #f0643c; transition: cy 1.2s ease-out; } .zs-cloud { fill: #fff; opacity: 0.85; animation: zs-drift 26s ease-in-out infinite alternate; } .zs-cloud.slow { animation-duration: 38s; animation-direction: alternate-reverse; }
-.zs-far { fill: #cfd9c9; } .zs-mid { fill: #9fb998; } .zs-near { fill: #6f9468; }
-.zs-wall { fill: #cbb08a; } .zs-teeth { fill: none; stroke: #b2946a; stroke-width: 4; stroke-dasharray: 4 3; } .zs-door { fill: #7a6040; }
-.zh-scene.done .zs-sky { fill: #ffd9a8; } .lantern-body { transform-origin: 50px 4px; animation: zs-swing 4.5s ease-in-out infinite alternate; }
-.lantern-glow { opacity: 0; transition: opacity 1s; } .zh-scene.done .lantern-glow, .lantern.lit .lantern-glow { opacity: 0.55; }
-[data-theme='dark'] .zs-sky { fill: #232a44; } [data-theme='dark'] .zs-cloud { fill: #46507a; opacity: 0.6; } [data-theme='dark'] .zs-far { fill: #2f3b4d; } [data-theme='dark'] .zs-mid { fill: #2c4540; } [data-theme='dark'] .zs-near { fill: #213a31; }
-[data-theme='dark'] .zs-wall { fill: #83704f; } [data-theme='dark'] .zs-teeth { stroke: #6a593d; } [data-theme='dark'] .zs-door { fill: #33291a; } [data-theme='dark'] .zh-scene .lantern-glow { opacity: 0.35; }
+
+
+
+.lantern-body { transform-origin: 50px 4px; animation: zs-swing 4.5s ease-in-out infinite alternate; }
+.lantern-glow { opacity: 0; transition: opacity 1s; } .lantern.lit .lantern-glow { opacity: 0.55; }
+
+
 @keyframes zs-drift { to { transform: translateX(26px); } } @keyframes zs-swing { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
 [data-motion='off'] .zh * { animation: none !important; transition: none !important; }
 

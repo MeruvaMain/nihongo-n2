@@ -1,12 +1,11 @@
 // Màn hình đầu khi mở app: chọn tiếng muốn học. Vào rồi thì mỗi bên chỉ còn đúng tiếng đó.
 import { useState, type ReactNode } from 'react';
 import { useTheme } from './App';
-import { LandmarkView } from './landmarks';
 import { todayKey } from './lib/dates';
 import { autoLang, choose, lastLang, type Lang } from './lib/lang';
 import { landmarkOf } from './lib/landmarks';
 import { useSettings } from './lib/settings';
-import { WallScene } from './zh/parts';
+import { Scene } from './scene';
 import './zh/zh.css';
 
 export default function Choose() {
@@ -29,8 +28,8 @@ export default function Choose() {
     <main className="choose">
       <h1>Hôm nay học tiếng gì?</h1>
       <div className="choose-cards">
-        {card('ja', '日本語', 'Tiếng Nhật', 'N5 → N1', <span className="scene"><LandmarkView l={landmarkOf(settings.landmark, todayKey())} /></span>)}
-        {card('zh', '中文', 'Tiếng Trung', 'HSK 1, từ số 0', <WallScene progress={0.75} done={false} />)}
+        {card('ja', '日本語', 'Tiếng Nhật', 'N3 → N1', <Scene id={landmarkOf(settings.landmark, todayKey()).id} />)}
+        {card('zh', '中文', 'Tiếng Trung', 'HSK 1, từ số 0', <Scene id="greatwall" />)}
       </div>
       <label className="choose-always">
         <input type="checkbox" checked={always} onChange={(e) => setAlways(e.target.checked)} />

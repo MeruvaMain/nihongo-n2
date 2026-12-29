@@ -174,11 +174,13 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   );
 }
 
-export function QuizRunner({ questions, onFinish, title }: { questions: Mcq[]; onFinish: (r: { correct: number; total: number }) => void; title?: string }) {
+/** `embed`: nằm trong một bài học, thanh tiến độ và màn kết thúc do bài học lo. */
+export function QuizRunner({ questions, onFinish, onAnswer, title, embed }: { questions: Mcq[]; onFinish: (r: { correct: number; total: number }) => void; onAnswer?: (q: Mcq, correct: boolean) => void; title?: string; embed?: boolean }) {
   const [i, setI] = useState(0);
   const [correct, setCorrect] = useState(0);
   const [done, setDone] = useState(false);
   if (!questions.length) return <Empty>Chưa có câu hỏi phù hợp. Hãy học thêm vài mục mới hoặc bật dữ liệu nháp trong Cài đặt.</Empty>;
+  if (done && embed) return null;
   if (done)
     return (
       <div className="card center session-end">
@@ -192,18 +194,24 @@ export function QuizRunner({ questions, onFinish, title }: { questions: Mcq[]; o
     );
   return (
     <div>
-      <div className="progress-line">
-        <div style={{ width: `${(100 * i) / questions.length}%` }} />
-      </div>
-      <div className="muted small">
-        Câu {i + 1}/{questions.length}
-      </div>
+      {!embed && (
+        <>
+          <div className="progress-line">
+            <div style={{ width: `${(100 * i) / questions.length}%` }} />
+          </div>
+          <div className="muted small">
+            Câu {i + 1}/{questions.length}
+          </div>
+        </>
+      )}
       <McqView
         key={i}
         q={questions[i]}
         onDone={(ok) => {
           const c = correct + (ok ? 1 : 0);
           setCorrect(c);
+          onAnswer?.(questions[i], ok);
+          scrollTo(0, 0);
           if (i + 1 >= questions.length) {
             setDone(true);
             onFinish({ correct: c, total: questions.length });

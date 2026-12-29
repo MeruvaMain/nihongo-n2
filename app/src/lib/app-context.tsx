@@ -1,10 +1,13 @@
 import { createContext, useContext } from 'react';
+import type { Course } from './course';
 import type { ContentStore } from './data-loader';
 import type { Settings } from './settings';
 
 export interface AppCtx {
   store: ContentStore;
   settings: Settings;
+  /** Giáo trình của cấp đang chọn. */
+  course: Course;
   today: string;
   /** Tuần nội dung theo trình độ thật (mục đã học), không phụ thuộc lịch. */
   week: number;

@@ -3,15 +3,26 @@ import { useMemo } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { Empty, QuizRunner } from '../components';
 import { useApp } from '../lib/app-context';
+import { inLevel } from '../lib/course';
+import { addDays } from '../lib/dates';
 import { db } from '../lib/db';
 import { recordAttempt } from '../lib/progress';
-import { fromQuestion, grammarMeaningQ, kanjiQ, shuffle, shuffleOptions, vocabMeaningQ, type Mcq } from '../lib/quiz';
+import { fromQuestion, grammarMeaningQ, kanjiQ, questionLevel, shuffle, shuffleOptions, vocabMeaningQ, type Mcq } from '../lib/quiz';
 import { verbQFromId } from '../lib/conjugate';
 import { hasJapaneseVoice } from '../lib/tts';
 import { fileQuestions, listeningSet, mixedQuiz } from './content-helpers';
 
 function useIntroduced() {
   return useLiveQuery(async () => new Set((await db.cards.toArray()).map((c) => c.itemId)), []);
+}
+/** Mục mới học trong 7 ngày qua; ít quá thì lấy mọi mục đã học. */
+function useRecent() {
+  const { today } = useApp();
+  return useLiveQuery(async () => {
+    const cards = (await db.cards.toArray()).filter((c) => c.reps > 0);
+    const week = new Set(cards.filter((c) => c.introducedOn !== 'known' && c.introducedOn > addDays(today, -7)).map((c) => c.itemId));
+    return week.size >= 10 ? week : new Set(cards.map((c) => c.itemId));
+  }, [today]);
 }
 
 export function ListeningBlock({ onFinished }: { onFinished: () => void }) {
@@ -21,7 +32,7 @@ export function ListeningBlock({ onFinished }: { onFinished: () => void }) {
   const qs = useMemo(() => {
     if (!intro) return [];
     // Bài nghe soạn sẵn theo 5 dạng đề (tới tuần hiện tại, không lấy câu dành cho đề thi thử), rồi bù bằng câu ví dụ
-    const files = shuffle(fileQuestions(ctx, (q) => q.skill === 'listening' && !q.set && q.week <= ctx.week)).slice(0, short ? 2 : 3);
+    const files = shuffle(fileQuestions(ctx, (q) => q.skill === 'listening' && !q.set && inLevel(`N${questionLevel(q)}`, ctx.settings.level) && q.week <= ctx.week)).slice(0, short ? 2 : 3);
     return [...files, ...listeningSet(ctx, (short ? 3 : 6) - files.length, intro)];
   }, [intro === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!intro) return null;
@@ -38,7 +49,7 @@ export function ListeningBlock({ onFinished }: { onFinished: () => void }) {
 
 export function CheckBlock({ onFinished, n = 5, kind = 'check' as const }: { onFinished: () => void; n?: number; kind?: 'check' | 'weekReview' }) {
   const ctx = useApp();
-  const intro = useIntroduced();
+  const intro = useRecent();
   const qs = useMemo(() => (intro ? mixedQuiz(ctx, n, intro) : []), [intro === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!intro) return null;
   return <QuizRunner questions={qs} title={kind === 'check' ? 'Tự kiểm tra' : 'Ôn tuần'} onFinish={(r) => void recordAttempt({ kind, ...r, seconds: 0 }).then(onFinished)} />;
@@ -46,14 +57,16 @@ export function CheckBlock({ onFinished, n = 5, kind = 'check' as const }: { onF
 
 export function WeekTestBlock({ onFinished }: { onFinished: () => void }) {
   const ctx = useApp();
+  const intro = useRecent();
   const set = `test-w${String(ctx.week).padStart(2, '0')}`;
   const qs = useMemo(() => {
+    if (!intro) return [];
     const fromFile = fileQuestions(ctx, (q) => q.set === set);
-    return fromFile.length ? fromFile : mixedQuiz(ctx, 10);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+    return fromFile.length ? fromFile : mixedQuiz(ctx, 10, intro);
+  }, [intro === undefined]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!intro) return null;
   return (
     <div>
-      <p className="small muted">{qs.some((q) => q.questionId) ? `Đề ${set}` : 'Tuần này chưa có đề soạn sẵn – dùng câu hỏi sinh tự động.'}</p>
       <QuizRunner questions={qs} title="Kiểm tra tuần" onFinish={(r) => void recordAttempt({ kind: 'weekTest', refId: set, ...r, seconds: 0 }).then(onFinished)} />
     </div>
   );

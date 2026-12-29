@@ -25,7 +25,12 @@ export function weekItems(ctx: AppCtx, week = ctx.week) {
 
 /** Câu hỏi sinh tự động trộn nhiều kỹ năng. */
 export function mixedQuiz(ctx: AppCtx, n: number, introducedIds?: Set<string>): Mcq[] {
-  const { vocab, kanji, grammar } = weekItems(ctx);
+  let { vocab, kanji, grammar } = weekItems(ctx);
+  // đã học đủ nhiều thì chỉ hỏi những mục đã học
+  if (introducedIds && introducedIds.size >= n) {
+    const mine = <T extends { id: string }>(m: Map<string, T>) => [...m.values()].filter((x) => introducedIds.has(x.id));
+    ({ vocab, kanji, grammar } = { vocab: mine(ctx.store.vocab), kanji: mine(ctx.store.kanji), grammar: mine(ctx.store.grammar) });
+  }
   const prefer = <T extends { id: string }>(xs: T[]) => {
     if (!introducedIds?.size) return shuffle(xs);
     const a = xs.filter((x) => introducedIds.has(x.id));

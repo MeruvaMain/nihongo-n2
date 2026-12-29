@@ -4,9 +4,9 @@ import { DraftTag, Empty, Page, Ring, SpeakButton } from '../components';
 import { useApp } from '../lib/app-context';
 import { addDays, todayKey } from '../lib/dates';
 import { db } from '../lib/db';
-import { previewIntervals, Rating, type CardKind, type Grade, type StoredCard } from '../lib/fsrs';
-import { countIntroducedToday, getSession, introduce, markKnown, rate, snapshot, undo } from '../lib/progress';
-import { pickNew, selectDue } from '../lib/scheduler';
+import { previewIntervals, Rating, type Grade, type StoredCard } from '../lib/fsrs';
+import { getSession, markKnown, rate, snapshot, undo } from '../lib/progress';
+import { selectDue } from '../lib/scheduler';
 import { Ja } from '../lib/text';
 import { speak } from '../lib/tts';
 import type { Grammar, Kanji, Vocab } from '../lib/types';
@@ -18,59 +18,16 @@ type Entry = { card: StoredCard; isNew: boolean };
 /** Đã xếp vào học nhưng phiên trước đóng app trước khi xem tới: vẫn phải dạy như mục mới, không hỏi ngay. */
 const neverSeen = (c: StoredCard) => c.reps === 0 && ['rec', 'kanji', 'grammar'].includes(c.type);
 
-/** Đưa mục mới vào học, tối đa chỉ tiêu còn lại hôm nay của loại đó. */
-async function introduceNew(ctx: ReturnType<typeof useApp>, kind: CardKind, max = Infinity): Promise<Entry[]> {
-  const { store, settings, usable } = ctx;
-  const introduced = new Set((await db.cards.toArray()).map((c) => c.itemId));
-  const perDay: Record<CardKind, number> = { vocab: settings.newVocabPerDay, kanji: settings.newKanjiPerDay, grammar: settings.newGrammarPerDay };
-  const quota = Math.min(max, perDay[kind] - (await countIntroducedToday(kind)));
-  const pool = [...(kind === 'vocab' ? store.vocab : kind === 'kanji' ? store.kanji : store.grammar).values()].filter(usable);
-  const out: Entry[] = [];
-  for (const item of pickNew(pool, introduced, quota)) {
-    const [card] = await introduce(store, settings, kind, item.id);
-    if (card) out.push({ card, isNew: true });
-  }
-  return out;
-}
-
-/**
- * Xây hàng đợi: thẻ đến hạn (có trần mỗi ngày) xen kẽ với mục mới.
- * Tồn quá một ngày ôn thì tạm ngưng mục mới để không bị dồn thẻ. `limit`: trần riêng, không tính số thẻ đã ôn hôm nay.
- */
-export async function buildQueue(
-  ctx: ReturnType<typeof useApp>,
-  kinds: CardKind[],
-  newKinds: CardKind[],
-  limit?: number
-): Promise<Entry[]> {
-  const { store, settings } = ctx;
-  const now = Date.now();
-  const all = await db.cards.toArray();
+/** Thẻ đến hạn trong trần. `limit`: trần riêng, không tính số thẻ đã ôn hôm nay. */
+async function buildQueue({ store, settings }: ReturnType<typeof useApp>, limit?: number): Promise<Entry[]> {
   const session = await getSession();
-  const cap = limit ?? settings.maxReviewsPerDay - session.reviewed;
-  const exists = (c: StoredCard) => (c.kind === 'vocab' ? store.vocab : c.kind === 'kanji' ? store.kanji : store.grammar).has(c.itemId);
-  const known = all.filter(exists);
-  const due = selectDue(known, kinds, now, cap).map((card) => ({ card, isNew: neverSeen(card) }));
-  const backlog = selectDue(known, ['vocab', 'kanji', 'grammar'], now, Infinity).length;
-
-  const fresh: Entry[] = [];
-  // Phiên có trần riêng (quay lại sau khi nghỉ): còn thẻ cũ thì chỉ ôn, hết thẻ cũ mới đưa mục mới.
-  if (limit !== undefined ? !due.length : backlog <= settings.maxReviewsPerDay) for (const kind of newKinds) fresh.push(...(await introduceNew(ctx, kind)));
-  // xen kẽ: 1 thẻ mới sau mỗi 2 thẻ ôn
-  const out: Entry[] = [];
-  let i = 0;
-  let j = 0;
-  while (i < due.length || j < fresh.length) {
-    if (i < due.length) out.push(due[i++]);
-    if (i < due.length) out.push(due[i++]);
-    if (j < fresh.length) out.push(fresh[j++]);
-  }
-  return out;
+  const known = (await db.cards.toArray()).filter((c) => (c.kind === 'vocab' ? store.vocab : c.kind === 'kanji' ? store.kanji : store.grammar).has(c.itemId));
+  return selectDue(known, ['vocab', 'kanji', 'grammar'], Date.now(), limit ?? settings.maxReviewsPerDay - session.reviewed).map((card) => ({ card, isNew: neverSeen(card) }));
 }
 
 interface Tally { total: number; done: number; again: number; combo: number; best: number; learned: { label: string; detail: string }[] }
 
-export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKind[]; newKinds: CardKind[]; limit?: number; onEmpty?: () => void }) {
+export function SrsSession({ limit, onEmpty }: { limit?: number; onEmpty?: () => void }) {
   const ctx = useApp();
   const simple = ctx.settings.simpleGrades;
   const [queue, setQueue] = useState<Entry[] | null>(null);
@@ -83,7 +40,7 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
   const touch = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
-    void buildQueue(ctx, kinds, newKinds, limit).then((q) => {
+    void buildQueue(ctx, limit).then((q) => {
       setTally((t) => ({ ...t, total: q.length }));
       setQueue(q);
     });
@@ -140,12 +97,10 @@ export function SrsSession({ kinds, newKinds, limit, onEmpty }: { kinds: CardKin
       const { itemId, kind } = cur.card;
       const before = await snapshot(itemId, kind);
       await markKnown(itemId);
-      // bỏ mọi thẻ của mục này khỏi hàng đợi, bù 1 mục mới cùng loại
-      const more = await introduceNew(ctx, kind, 1);
       const rest = queue.filter((e) => e.card.itemId !== itemId);
-      setLast({ queue, tally, restore: () => undo(before, undefined, more.map((e) => e.card.itemId)) });
+      setLast({ queue, tally, restore: () => undo(before) });
       setFlipped(false);
-      setQueue([...more, ...rest]);
+      setQueue(rest);
     });
 
   const back = () =>
@@ -357,7 +312,7 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
           <div className="muted small">Nghe và đoán từ</div>
         </div>
       );
-    back = <VocabBack v={v} wordShown={c.type === 'rec'} picture={c.type !== 'recall'} />;
+    back = <VocabBack v={v} wordShown={c.type === 'rec'} picture={c.type !== 'recall'} brief />;
   } else if (c.kind === 'kanji') {
     const k = store.kanji.get(c.itemId)!;
     reviewed = k.reviewed;
@@ -415,8 +370,8 @@ function CardView({ entry, flipped, onFlip }: { entry: Entry; flipped: boolean; 
   );
 }
 
-/** `wordShown`: mặt trước đã hiện từ rồi, mặt sau chỉ cần cách đọc. */
-export function VocabBack({ v, wordShown = false, picture = true }: { v: Vocab; wordShown?: boolean; picture?: boolean }) {
+/** `wordShown`: mặt trước đã hiện từ rồi, mặt sau chỉ cần cách đọc. `brief`: lúc ôn chỉ hiện một ví dụ. */
+export function VocabBack({ v, wordShown = false, picture = true, brief = false }: { v: Vocab; wordShown?: boolean; picture?: boolean; brief?: boolean }) {
   const { settings } = useApp();
   return (
     <div className="stack">
@@ -428,7 +383,7 @@ export function VocabBack({ v, wordShown = false, picture = true }: { v: Vocab; 
       </div>
       <div className="meaning">{v.meaningVi.join('; ')}</div>
       {v.hanViet && <div className="hanviet">{v.hanViet}</div>}
-      {v.examples.map((e, i) => (
+      {(brief ? v.examples.slice(0, 1) : v.examples).map((e, i) => (
         <div key={i} className="example">
           <div className="row center-v">
             <Ja text={e.ja} furigana={settings.furigana} />
@@ -481,7 +436,7 @@ export function ReviewPage() {
   const [key, setKey] = useState(0);
   return (
     <Page title="Ôn thêm" right={<button className="btn ghost small" onClick={() => setKey((k) => k + 1)}>20 thẻ nữa</button>}>
-      <SrsSession key={key} kinds={['vocab', 'kanji', 'grammar']} newKinds={[]} limit={20} />
+      <SrsSession key={key} limit={20} />
     </Page>
   );
 }

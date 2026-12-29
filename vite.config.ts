@@ -70,11 +70,13 @@ export default defineConfig(({ mode }) => {
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,png,svg,json}'],
+        globPatterns: ['**/*.{js,css,html,png,svg,json}', 'scenes/*-{s,map}.webp'],
         // ~1.800 hình nét KanjiVG: không tải trước, lưu dần khi mở (dùng được offline sau lần xem đầu)
         globIgnores: ['kanjivg/**'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
+          // ảnh nét của khung cảnh: xem lần đầu thì lưu lại, ảnh nhỏ đã tải trước nên mất mạng vẫn có cảnh
+          { urlPattern: /\/scenes\/.*\.webp$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'scenes' } },
           { urlPattern: /\/kanjivg\/.*\.svg$/, handler: 'CacheFirst', options: { cacheName: 'kanjivg', expiration: { maxEntries: 2500 } } },
           // từ điển Trung–Anh ~3 MB: chỉ tải khi mở trang Tra từ, sau đó dùng được khi mất mạng
           { urlPattern: /\/data\/zh\/dict\.txt$/, handler: 'StaleWhileRevalidate', options: { cacheName: 'zh-dict' } }

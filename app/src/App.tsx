@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { AppContext, type AppCtx } from './lib/app-context';
+import { buildCourse, inLevel } from './lib/course';
 import { checkForUpdate, loadContent, type ContentStore } from './lib/data-loader';
 import { todayKey } from './lib/dates';
 import { db } from './lib/db';
@@ -9,7 +10,8 @@ import { accentVars, landmarkOf } from './lib/landmarks';
 import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
 import { useSettings, type Settings } from './lib/settings';
 import { GrammarDetail, GrammarList } from './modules/grammar';
-import { KanjiDetail, KanjiList, LibraryPage, SearchPage, VocabDetail, VocabList } from './modules/library';
+import { KanjiDetail, KanjiList, MorePage, SearchPage, VocabDetail, VocabList } from './modules/library';
+import { LearnHome, LearnPage, LessonsPage } from './modules/lesson';
 import { MistakesPage } from './modules/mistakes';
 import { KanjiPopup } from './lib/kanji-popup';
 import { DrillPage } from './modules/drill';
@@ -141,7 +143,13 @@ function Route({ path }: { path: string }) {
     case 'review':
       return <ReviewPage />;
     case 'library':
-      return <LibraryPage />;
+      return <LearnHome />;
+    case 'lessons':
+      return <LessonsPage />;
+    case 'learn':
+      return <LearnPage key={path} id={b} />;
+    case 'more':
+      return <MorePage />;
     case 'reading':
       return b ? <ReadingPage id={b} /> : <ReadingList />;
     case 'mistakes':
@@ -212,11 +220,13 @@ export function App() {
     if (path === '/' && !memberId && !localStorage.getItem(TEAM_SEEN)) location.replace('#/team');
   }, [path]);
   const includeDraft = !!settings?.includeDraft;
+  const level = settings?.level;
   const week = useLiveQuery(async () => {
-    if (!store) return undefined;
+    if (!store || !level) return undefined;
     const introduced = new Set((await db.cards.where('kind').equals('grammar').toArray()).map((c) => c.itemId));
-    return studyWeek([...store.grammar.values()].filter((g) => g.reviewed || includeDraft), introduced);
-  }, [store, includeDraft]);
+    return studyWeek([...store.grammar.values()].filter((g) => inLevel(g.level, level) && (g.reviewed || includeDraft)), introduced);
+  }, [store, includeDraft, level]);
+  const course = useMemo(() => store && level && buildCourse(store, level, (x) => x.reviewed || includeDraft), [store, level, includeDraft]);
 
   useEffect(() => {
     loadContent(calWeek)
@@ -247,7 +257,7 @@ export function App() {
   useEffect(() => {
     // phím "/": sang ô tra cứu, trừ lúc đang gõ hoặc đang làm bài
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== '/' || e.ctrlKey || e.metaKey || (e.target as HTMLElement).closest?.('input, textarea, select') || location.hash.startsWith('#/block/') || location.hash.startsWith('#/mock/')) return;
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || (e.target as HTMLElement).closest?.('input, textarea, select') || /^#\/(block|learn|mock)(\/|$)/.test(location.hash)) return;
       e.preventDefault();
       location.hash = '#/search';
       setTimeout(() => document.querySelector<HTMLInputElement>('.search')?.select(), 60);
@@ -257,8 +267,8 @@ export function App() {
   }, []);
 
   const ctx = useMemo<AppCtx | null>(
-    () => (store && settings && week ? { store, settings, today, week, calWeek, usable: (x) => x.reviewed || settings.includeDraft, reload } : null),
-    [store, settings, today, week, calWeek, reload]
+    () => (store && settings && week && course ? { store, settings, course, today, week, calWeek, usable: (x) => x.reviewed || settings.includeDraft, reload } : null),
+    [store, settings, course, today, week, calWeek, reload]
   );
 
   if (error) return <div className="page"><div className="banner warn">Không tải được dữ liệu học: {error}. Lần đầu mở app cần có mạng.</div></div>;
@@ -269,7 +279,7 @@ export function App() {
       </div>
     </div>;
   const top = '/' + (path.split('/')[1] ?? '');
-  const inBlock = path.startsWith('/block/');
+  const inBlock = /^\/(block|learn)(\/|$)/.test(path);
   const [, section, item] = path.split('/');
   // mở chi tiết thì giữ danh sách đang xem; vào thẳng một danh sách hoặc rời đi thì đổi theo
   if (!(section in MASTERS)) master.current = '';
@@ -286,7 +296,7 @@ export function App() {
             <small>N3 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/lessons', '/more', '/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

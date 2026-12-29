@@ -37,7 +37,9 @@ Chưa làm: N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp 
 - `app/src/lib/pictures.ts`: hình cho từ vựng (emoji của máy) và kiểu chuyển động. Từ không có hình hợp nghĩa thì để trống.
 - `app/src/lib/grammar-scenes.ts` + `app/src/grammar-scene.tsx`: sơ đồ SVG tự vẽ cho mẫu ngữ pháp.
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma.
-- `app/src/landmarks.tsx` và `app/src/lib/landmarks.ts`: 10 khung cảnh nổi tiếng ở Nhật (tự vẽ) cho trang Hôm nay, mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places` (chạm vào cảnh, hoặc Cài đặt).
+- `scripts/scenes/`: bộ dựng cảnh 3D tự viết (WebGL2, không dùng thư viện ngoài). `node scripts/scenes/render.mjs [tên…]` dựng lại ảnh ngày, đêm và bản đồ độ sâu vào `app/public/scenes/`; thêm `--draft` để xem nháp.
+- `app/src/scene.tsx` hiện cảnh có chiều sâu, nước, gió và cánh hoa; `app/src/lib/landmarks.ts`: 10 nơi ở Nhật, mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places`.
+- `app/src/lib/course.ts`: chia từ, Kanji, ngữ pháp và câu hỏi của N3, N2, N1 thành các bài nối tiếp; `app/src/modules/lesson.tsx`: trang Học và màn chạy bài.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
 ## Bố cục theo loại máy

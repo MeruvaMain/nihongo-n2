@@ -13,11 +13,12 @@ import { looksLikeSentence, segment } from '../lib/segment';
 import { VocabBack } from './srs';
 import { StrokeWriter } from '../visuals';
 
-export function LibraryPage() {
+/** Kho học và các công cụ luyện thêm, ngoài giáo trình. */
+export function MorePage() {
   const { store } = useApp();
   const mistakes = useLiveQuery(() => db.mistakes.count(), []);
   const groups: { title: string; items: [string, string, string, string][] }[] = [
-    { title: 'Học', items: [
+    { title: 'Kho học', items: [
     ['語', 'Từ vựng', `${store.vocab.size} từ`, '/vocab'],
     ['字', 'Kanji', `${store.kanji.size} chữ`, '/kanji'],
     ['文', 'Ngữ pháp', `${store.grammar.size} mẫu`, '/grammar'],
@@ -37,7 +38,7 @@ export function LibraryPage() {
     ] }
   ];
   return (
-    <Page title="Học" wide>
+    <Page title="Luyện thêm" back="/library" wide>
       <div className="tiles">
         {groups.map((g) => (
           <section key={g.title} className="tile-group">
@@ -72,7 +73,8 @@ const STATUS_VI = { learning: 'đang học', mature: 'đã thuộc', new: 'mới
 
 /** Chọn cấp cho danh sách; nhớ lựa chọn khi quay lại từ trang chi tiết. */
 function useLevel(key: string, levels: string[]) {
-  const [level, setLevel] = useState(() => sessionStorage.getItem(key) ?? 'N3');
+  const { settings } = useApp();
+  const [level, setLevel] = useState<string>(() => sessionStorage.getItem(key) ?? settings.level);
   const tabs = (
     <div className="tabs">
       {levels.map((l) => (
@@ -91,7 +93,7 @@ export function VocabList({ sel }: { sel: string }) {
   const { level, tabs } = useLevel('vocab-level', ['N4', 'N3', 'N2', 'N1']);
   const byWeek = useMemo(() => Object.groupBy([...store.vocab.values()].filter((v) => v.jlpt === level), (v) => v.week), [store, level]);
   return (
-    <Page title="Từ vựng" back="/library">
+    <Page title="Từ vựng" back="/more">
       {tabs}
       {Object.entries(byWeek).map(([w, list], i) => (
         <section key={w} className="lazy">
@@ -177,7 +179,7 @@ export function KanjiList({ sel }: { sel: string }) {
   const cards = useCardMap();
   const { level, tabs } = useLevel('kanji-level', ['N3', 'N2', 'N1']);
   return (
-    <Page title="Kanji" back="/library">
+    <Page title="Kanji" back="/more">
       {tabs}
       <div className="kanji-grid">
         {[...store.kanji.values()].filter((k) => k.jlpt === level).map((k) => (

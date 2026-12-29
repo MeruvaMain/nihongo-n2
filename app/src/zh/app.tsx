@@ -13,7 +13,8 @@ import { SlotPage, TEAM_SEEN, TeamPage } from '../modules/team';
 import { WeekStrip } from '../modules/today';
 import { Learn } from './learn';
 import { LessonPage, LessonsPage, PracticePage, SearchPage, SoundsPage, TonesPage, WritePage } from './pages';
-import { Han, WallScene } from './parts';
+import { Han } from './parts';
+import { Scene } from '../scene';
 import { ZhSettingsPage } from './settings';
 import { stopZh } from './speech';
 import { planZh, useCourse, zhDb, type Course } from './store';
@@ -95,55 +96,50 @@ function Today({ course, settings, today }: ZhCtx) {
   const allDone = !left && !talk;
   const have = new Set(data.cards.map((c) => c.itemId));
   const learned = course.words.filter((w) => have.has(w.id)).length;
-  const inLesson = lesson.words.filter((w) => have.has(w.id)).length;
   const finished = learned === course.words.length && data.done.size >= course.lessons.length;
   // phần đã làm hôm nay so với việc còn lại; đi cùng mặt trời trong cảnh
   const did = data.session?.reviewed ?? 0;
   const progress = allDone ? 1 : did / (did + left + (talk ? 3 : 0));
   const weekday = weekdayOf(today);
   return (
-    <div className="page wide today">
+    <div className={`page wide today ${settings.pictures ? 'with-view' : ''}`}>
+      {settings.pictures && <Scene id="greatwall" progress={progress} days={data.studied.size} className="back" />}
       <header className="today-head">
-        <div>
-          <div className="muted small">{WEEKDAY_VI[weekday]}, {fmtVi(today)}</div>
+        <div className="grow">
+          <div className="small">{WEEKDAY_VI[weekday]}, {fmtVi(today)}</div>
           <h1>{allDone ? 'Xong hôm nay!' : 'Hôm nay'}</h1>
         </div>
-        {data.studied.size > 0 && <div className="streak"><b>{data.studied.size}</b> <span className="small">ngày đã học</span></div>}
       </header>
-      <WeekStrip today={today} weekday={weekday} studied={data.studied} />
-      <section className="card hero area-main">
-        {settings.pictures && <WallScene progress={progress} done={allDone} />}
-        <Ring value={progress} size={156}>
-          {allDone ? <b className="ring-big">✓</b> : left ? <><b className="ring-big">{left}</b><span className="muted">từ</span></> : <><span className="ring-big">{talk!.icon}</span><span className="muted">Mẫu câu</span></>}
-        </Ring>
-        <p className="hero-text">
-          {finished && allDone ? 'Bạn đã học hết 20 bài HSK 1. Giờ chỉ cần ôn lại mỗi ngày.'
-            : allDone ? 'Vậy là đủ rồi. Hẹn gặp bạn ngày mai.'
-            : [due.length && `${due.length} từ ôn`, fresh.length && `${fresh.length} từ mới`, talk && `mẫu câu bài ${talk.no}`].filter(Boolean).join(', ')}
-        </p>
-        {!allDone ? (
-          <a className="btn primary block big-start" href="#/zh/learn">{did ? 'Học tiếp' : 'Học ngay'} <small>{Math.max(2, Math.round(due.length * 0.15 + fresh.length * 0.9 + (talk ? 4 : 0)))} phút</small></a>
-        ) : (
-          <div className="row wrap done-more">
-            {learned < course.words.length && <a className="btn small" href="#/zh/learn/more">Học thêm {settings.newVocabPerDay} từ</a>}
-            <a className="btn small" href={`#/zh/practice/${lesson.no}`}>Luyện bài {lesson.no}</a>
+      <div className="today-cards">
+        <section className="card hero">
+          <div className="hero-now">
+            <div className="grow">
+              <div className="small muted">{allDone ? (data.studied.size ? `${data.studied.size} ngày đã học` : 'Đủ cho hôm nay') : `Khoảng ${Math.max(2, Math.round(due.length * 0.15 + fresh.length * 0.9 + (talk ? 4 : 0)))} phút`}</div>
+              <h2>{allDone ? 'Hẹn gặp bạn ngày mai' : due.length ? `Ôn ${due.length} từ` : fresh.length ? `Học ${fresh.length} từ mới` : `Mẫu câu bài ${talk!.no}`}</h2>
+              <div className="muted">
+                {finished && allDone ? 'Bạn đã học hết 20 bài HSK 1. Giờ chỉ cần ôn lại mỗi ngày.'
+                  : allDone ? ''
+                  : [due.length && fresh.length && `rồi học ${fresh.length} từ mới`, left > 0 && talk && `mẫu câu bài ${talk.no}`].filter(Boolean).join(', ')}
+              </div>
+            </div>
+            <Ring value={progress} size={84}><b>{allDone ? '✓' : `${Math.round(progress * 100)}%`}</b></Ring>
           </div>
-        )}
-      </section>
-      <div className="area-side">
-        <a className="card zh-now" href={`#/zh/lesson/${lesson.no}`}>
-          <span className="zh-icon" aria-hidden="true">{lesson.icon}</span>
-          <span className="grow">
-            <span className="small muted">Bài {lesson.no}/{course.lessons.length}</span>
-            <b>{lesson.vi}</b>
-            <Han>{lesson.zh}</Han>
-          </span>
-          <span className="small muted">{inLesson}/{lesson.words.length} từ</span>
+          {!allDone ? (
+            <a className="btn primary block big-start" href="#/zh/learn">{did ? 'Học tiếp' : 'Học ngay'}</a>
+          ) : (
+            <div className="row wrap done-more">
+              {learned < course.words.length && <a className="btn small" href="#/zh/learn/more">Học thêm {settings.newVocabPerDay} từ</a>}
+              <a className="btn small" href={`#/zh/practice/${lesson.no}`}>Luyện bài {lesson.no}</a>
+            </div>
+          )}
+        </section>
+        <section className="card week-card">
+          <WeekStrip today={today} weekday={weekday} studied={data.studied} />
+        </section>
+        <a className="card course-card" href={`#/zh/lesson/${lesson.no}`}>
+          <span className="row"><b className="grow">Bài {lesson.no}: {lesson.vi}</b><span className="small muted">{learned}/{course.words.length} từ</span></span>
+          <span className="progress-line thick"><i style={{ width: `${(100 * learned) / course.words.length}%` }} /></span>
         </a>
-        <div className="card">
-          <div className="row"><b className="grow">HSK 1</b><span className="small muted">{learned}/{course.words.length} từ</span></div>
-          <div className="progress-line"><div style={{ width: `${(100 * learned) / course.words.length}%` }} /></div>
-        </div>
         {learned === 0 && (
           <a className="card zh-now" href="#/zh/sounds">
             <span className="zh-icon" aria-hidden="true">🎵</span>
