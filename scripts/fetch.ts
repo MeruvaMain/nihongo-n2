@@ -4,6 +4,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { readUnits } from './basic-source';
 import { listFiles, p, readCsv, readJson, writeJson } from './common';
 
 const onlyKanjivg = process.argv.includes('--kanjivg');
@@ -12,7 +13,7 @@ const lock: Record<string, unknown> = existsSync(lockFile) ? readJson(lockFile) 
 const today = new Date().toISOString().slice(0, 10);
 
 async function download(url: string, dest: string) {
-  const res = await fetch(url, { headers: { 'User-Agent': 'nihongo-n2-data-script' } });
+  const res = await fetch(url, { headers: { 'User-Agent': 'data-script' } });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   writeFileSync(dest, Buffer.from(await res.arrayBuffer()));
 }
@@ -40,19 +41,30 @@ async function fetchJmdictSimplified() {
   lock['jmdict-simplified'] = { version: rel.tag_name, downloadedAt: today, license: 'CC BY-SA 4.0', url: 'https://github.com/scriptin/jmdict-simplified' };
 }
 
+/** Chỉ nhận đúng file nét chữ: có nét, không kèm mã chạy hay link ra ngoài. */
+function isStrokeSvg(text: string, hex: string) {
+  const body = text.replace(/<!--[\s\S]*?-->/g, '').replace(/<!DOCTYPE[\s\S]*?\]>/, '');
+  return body.includes(`kvg:StrokePaths_${hex}`) && /<path [^>]*\bd="M/.test(body) && !/<script|<foreignObject|<image|\son\w+=|href=|javascript:/i.test(body);
+}
+
 async function fetchKanjivg() {
   const dir = p('app/public/kanjivg');
   mkdirSync(dir, { recursive: true });
-  const chars = listFiles(p('data/curated/kanji-vi'), '.csv').flatMap((f) => readCsv(f).map((r) => r.char));
-  let n = 0;
-  for (const c of chars) {
-    const hex = c.codePointAt(0)!.toString(16).padStart(5, '0');
-    const dest = join(dir, `${hex}.svg`);
-    if (existsSync(dest)) continue;
-    await download(`https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/${hex}.svg`, dest);
-    n++;
-  }
-  console.log(`KanjiVG: tải mới ${n}/${chars.length} hình nét`);
+  const chars = [...new Set([...listFiles(p('data/curated/kanji-vi'), '.csv').flatMap((f) => readCsv(f).map((r) => r.char)), ...readUnits().flatMap((u) => u.kanji)])];
+  const todo = chars.map((c) => c.codePointAt(0)!.toString(16).padStart(5, '0')).filter((hex) => !existsSync(join(dir, `${hex}.svg`)));
+  const queue = [...todo];
+  const failed: string[] = [];
+  const worker = async () => {
+    for (let hex = queue.shift(); hex; hex = queue.shift()) {
+      const res = await fetch(`https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/${hex}.svg`, { headers: { 'User-Agent': 'data-script' } });
+      const text = res.ok ? await res.text() : '';
+      if (isStrokeSvg(text, hex)) writeFileSync(join(dir, `${hex}.svg`), text);
+      else failed.push(`${String.fromCodePoint(parseInt(hex, 16))} (${hex}, HTTP ${res.status})`);
+    }
+  };
+  await Promise.all(Array.from({ length: 5 }, worker));
+  console.log(`KanjiVG: tải mới ${todo.length - failed.length}/${chars.length} hình nét`);
+  if (failed.length) throw new Error(`Không nhận: ${failed.join(', ')}`);
   lock['kanjivg'] = { version: 'master', downloadedAt: today, license: 'CC BY-SA 3.0', url: 'https://github.com/KanjiVG/kanjivg' };
 }
 

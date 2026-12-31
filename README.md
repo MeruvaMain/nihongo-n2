@@ -96,7 +96,7 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 - Mỗi bài một file `data/curated/basic/NN.txt`: từ (`W`), mẫu ngữ pháp (`G`), câu hỏi theo dạng đề (`Q O K V C P`), bài đọc (`R`), bài nghe (`L`). Cách ghi xem đầu file `scripts/basic-source.ts`. `ids.csv` giữ id cố định của từng mục, script tự nối thêm; không sửa tay để khỏi mất tiến độ của người học.
 - `npx tsx scripts/check-basic.ts [từ bài] [đến bài]` đối chiếu cách đọc với JMdict, furigana, chữ chưa học và đáp án; phải ra 0 lỗi. Thêm `--miss` để xem chữ và từ của cấp còn thiếu.
 - Trang từng bài `#/lesson/n5-3`, bảng chữ cái `#/kana` (`app/src/lib/kana.ts`). Kính ngữ N4 soạn trước đó (mục không có `unit`) vẫn học cùng N3 nên bài N3–N1 không đổi.
-- Chữ N5, N4 chưa có file nét KanjiVG thì app hiện chữ in và ẩn phần luyện viết.
+- Thêm chữ mới vào bài thì chạy `npm run fetch -- --kanjivg` để lấy nét (chỉ tải chữ còn thiếu). Chữ chưa có file nét thì app hiện chữ in và ẩn phần luyện viết.
 - **Nội dung do AI soạn, đã soát tự động, chưa có giáo viên duyệt.**
 
 ### Mục tiếng Trung (`#/zh`)
