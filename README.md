@@ -37,8 +37,8 @@ Chưa làm: N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp 
 - `app/src/lib/pictures.ts`: hình cho từ vựng (emoji của máy) và kiểu chuyển động. Từ không có hình hợp nghĩa thì để trống.
 - `app/src/lib/grammar-scenes.ts` + `app/src/grammar-scene.tsx`: sơ đồ SVG tự vẽ cho mẫu ngữ pháp.
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma.
-- `scripts/scenes/`: bộ dựng cảnh 3D tự viết (WebGL2, không dùng thư viện ngoài). `node scripts/scenes/render.mjs [tên…]` dựng lại ảnh ngày, đêm và bản đồ độ sâu vào `app/public/scenes/`; thêm `--draft` để xem nháp.
-- `app/src/scene.tsx` hiện cảnh có chiều sâu, nước, gió và cánh hoa; `app/src/lib/landmarks.ts`: 10 nơi ở Nhật, mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places`.
+- `scripts/scenes/`: bộ dựng cảnh 3D tự viết, không dùng thư viện ngoài: `engine.js` hình khối, `kit.js` nhà phố và bảng hiệu, `places.js` + `streets.js` các cảnh, `pt.js` dò tia bằng WebGPU (nắng, đèn, phản chiếu, ánh sáng dội). `node scripts/scenes/render.mjs [tên…]` dựng lại ảnh ngày, đêm và bản đồ độ sâu vào `app/public/scenes/`; thêm `--draft` để xem nháp.
+- `app/src/scene.tsx` hiện cảnh có chiều sâu, nước, gió và cánh hoa; `app/src/lib/landmarks.ts`: 17 nơi ở Nhật (7 con đường, 10 danh thắng), mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places`.
 - `app/src/lib/course.ts`: chia từ, Kanji, ngữ pháp và câu hỏi của N3, N2, N1 thành các bài nối tiếp; `app/src/modules/lesson.tsx`: trang Học và màn chạy bài.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
@@ -87,6 +87,7 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 - Gói tuần 1 (N3): 70 từ, 30 Kanji, 15 mẫu ngữ pháp, 1 bài đọc kiểm tra trình độ, 17 câu bài tập ngữ pháp, 10 câu kiểm tra tuần.
 - **Dữ liệu N4–N1 do AI soạn, đã soát tự động và đọc mẫu, chưa có giáo viên duyệt.** Mục mới thêm nên để `reviewed: false` cho tới khi soát; app không đưa mục nháp vào bài học trừ khi bật trong Cài đặt.
 - `npm run validate` kiểm tra schema, id trùng, tham chiếu id, ngữ pháp ≥ 3 ví dụ, câu hỏi có đúng 1 đáp án + giải thích, mọi mục có `source`.
+- Kho mở rộng (ngoài giáo trình, không tăng bài mỗi ngày): `data/curated/extra/` gồm tình huống đời sống (`life/`), bộ từ (`lists/`), nhóm từ, Kanji, mẫu ngữ pháp dễ nhầm, từ đồng âm, từ nhiều nghĩa. `scripts/build-extra.ts` gộp thành `data/build/extra.json`; `npx tsx scripts/check-extra.ts` đối chiếu cách đọc từng từ và furigana từng câu với JMdict và KANJIDIC2, phải ra 0 lỗi (thêm `--all` để xem những chỗ cần soát bằng mắt). Giao diện: `app/src/modules/extra.tsx`.
 - Thêm tuần mới: thêm dòng vào `data/curated/vocab-vi/weekNN.csv`, `kanji-vi/weekNN.csv`, file YAML ngữ pháp/câu hỏi, Markdown bài đọc, rồi liệt kê id trong `curriculum/plan.yaml`.
 
 ### Mục tiếng Trung (`#/zh`)

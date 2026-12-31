@@ -10,6 +10,8 @@ import { introduce } from '../lib/progress';
 import { clearRecent, recentSearches, rememberSearch, useSaved } from '../lib/saved';
 import { search, type WordHit } from '../lib/search';
 import { looksLikeSentence, segment } from '../lib/segment';
+import { useExtra } from '../lib/extra';
+import { KanjiMore, VocabMore } from './extra';
 import { VocabBack } from './srs';
 import { StrokeWriter } from '../visuals';
 
@@ -23,6 +25,12 @@ export function MorePage() {
     ['字', 'Kanji', `${store.kanji.size} chữ`, '/kanji'],
     ['文', 'Ngữ pháp', `${store.grammar.size} mẫu`, '/grammar'],
     ['読', 'Đọc hiểu', `${store.reading.size} bài`, '/reading']
+    ] },
+    { title: 'Kho mở rộng', items: [
+    ['暮', 'Đời sống', 'đi chợ, đi khám, đi làm', '/life'],
+    ['似', 'Dễ nhầm', 'từ, mẫu câu, chữ giống nhau', '/alike'],
+    ['集', 'Bộ từ', 'từ láy, thành ngữ, cách đếm', '/sets'],
+    ['月', 'Theo tháng', 'lễ và từ của tháng này', '/months']
     ] },
     { title: 'Ôn lại', items: [
     ['弱', 'Điểm yếu', 'dạng hay sai, từ hay quên', '/weak'],
@@ -72,14 +80,14 @@ function useCardMap() {
 const STATUS_VI = { learning: 'đang học', mature: 'đã thuộc', new: 'mới' };
 
 /** Chọn cấp cho danh sách; nhớ lựa chọn khi quay lại từ trang chi tiết. */
-function useLevel(key: string, levels: string[]) {
+export function useLevel(key: string, levels: string[], n4 = 'N4 kính ngữ') {
   const { settings } = useApp();
   const [level, setLevel] = useState<string>(() => sessionStorage.getItem(key) ?? settings.level);
   const tabs = (
     <div className="tabs">
       {levels.map((l) => (
         <button key={l} className={level === l ? 'on' : ''} onClick={() => (setLevel(l), sessionStorage.setItem(key, l))}>
-          {l === 'N4' ? 'N4 kính ngữ' : l}
+          {l === 'N4' ? n4 : l}
         </button>
       ))}
     </div>
@@ -170,6 +178,7 @@ export function VocabDetail({ id }: { id: string }) {
           </div>
         </>
       )}
+      <VocabMore v={v} />
     </Page>
   );
 }
@@ -262,12 +271,13 @@ export function KanjiDetail({ id }: { id: string }) {
           </ul>
         </>
       )}
+      <KanjiMore k={k} />
       <p className="small muted">Nguồn: {k.source} · {k.license}</p>
     </Page>
   );
 }
 
-const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', dict: 'Từ' };
+const KIND = { vocab: 'Từ', kanji: 'Kanji', grammar: 'Ngữ pháp', life: 'Đời sống', dict: 'Từ' };
 /** Ô tra cứu giữ nguyên khi mở một từ rồi quay lại. */
 export const QUERY_KEY = 'search-q';
 
@@ -302,8 +312,9 @@ export function SearchPage({ sel }: { sel: string }) {
   useEffect(() => {
     loadLite().then(setLite, () => setLiteError(true));
   }, []);
+  const { x } = useExtra();
   const dq = useDeferredValue(q);
-  const hits = useMemo(() => search(store, dq, lite), [store, dq, lite]);
+  const hits = useMemo(() => search(store, dq, lite, x), [store, dq, lite, x]);
   // Dán cả câu: tách ra từng từ thay vì liệt kê chữ Kanji rời
   const words = useMemo(
     () => (looksLikeSentence(dq) && !hits.some((h) => h.score >= 80 && (h.kind === 'vocab' || h.kind === 'dict' || h.kind === 'grammar') && !h.id.startsWith('kanji|')) ? segment(store, dq, lite) : []),

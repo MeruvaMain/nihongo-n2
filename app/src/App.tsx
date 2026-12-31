@@ -9,6 +9,7 @@ import { setFuzz } from './lib/fsrs';
 import { accentVars, landmarkOf } from './lib/landmarks';
 import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
 import { useSettings, type Settings } from './lib/settings';
+import { AlikeDetail, AlikeList, LifeDetail, LifeList, MonthsPage, SetDetail, SetsList } from './modules/extra';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, MorePage, SearchPage, VocabDetail, VocabList } from './modules/library';
 import { LearnHome, LearnPage, LessonsPage } from './modules/lesson';
@@ -70,11 +71,14 @@ function useWide() {
 }
 
 /** Các mục có danh sách bên trái, chi tiết bên phải. */
-const MASTERS: Record<string, { list: (p: { sel: string }) => ReactNode; hint: string }> = {
-  vocab: { list: VocabList, hint: 'Chọn một từ để xem nghĩa, ví dụ và Kanji.' },
-  kanji: { list: KanjiList, hint: 'Chọn một chữ để xem cách đọc, thứ tự nét và từ ghép.' },
-  grammar: { list: GrammarList, hint: 'Chọn một mẫu để xem cách nối, sắc thái và ví dụ.' },
-  search: { list: SearchPage, hint: 'Kết quả tra cứu mở ở đây, danh sách bên trái vẫn giữ nguyên.' }
+const MASTERS: Record<string, { list: (p: { sel: string }) => ReactNode; detail?: (p: { id: string }) => ReactNode; icon: string; hint: string }> = {
+  vocab: { list: VocabList, detail: VocabDetail, icon: '語', hint: 'Chọn một từ để xem nghĩa, ví dụ và Kanji.' },
+  kanji: { list: KanjiList, detail: KanjiDetail, icon: '字', hint: 'Chọn một chữ để xem cách đọc, thứ tự nét và từ ghép.' },
+  grammar: { list: GrammarList, detail: GrammarDetail, icon: '文', hint: 'Chọn một mẫu để xem cách nối, sắc thái và ví dụ.' },
+  life: { list: LifeList, detail: LifeDetail, icon: '暮', hint: 'Chọn một tình huống để xem câu cần nói, câu sẽ nghe và hội thoại.' },
+  alike: { list: AlikeList, detail: AlikeDetail, icon: '似', hint: 'Chọn một nhóm để xem khác nhau ở đâu.' },
+  sets: { list: SetsList, detail: SetDetail, icon: '集', hint: 'Chọn một bộ để xem và luyện.' },
+  search: { list: SearchPage, icon: '探', hint: 'Kết quả tra cứu mở ở đây, danh sách bên trái vẫn giữ nguyên.' }
 };
 
 /**
@@ -85,7 +89,8 @@ function Split({ path, master, wide }: { path: string; master: string; wide: boo
   const [, a, id] = path.split('/');
   const left = useRef<HTMLDivElement>(null);
   const right = useRef<HTMLDivElement>(null);
-  const { list: List, hint } = MASTERS[master];
+  const { list: List, hint, icon } = MASTERS[master];
+  const Detail = MASTERS[a]?.detail;
 
   useEffect(() => {
     right.current?.scrollTo(0, 0);
@@ -114,12 +119,12 @@ function Split({ path, master, wide }: { path: string; master: string; wide: boo
         {(wide || !id) && <List key={master} sel={path} />}
       </div>
       <div className={`pane-detail ${a === master ? 'same' : ''}`} ref={right}>
-        {id ? (
-          <div key={path}>{a === 'vocab' ? <VocabDetail id={id} /> : a === 'kanji' ? <KanjiDetail id={id} /> : <GrammarDetail id={id} />}</div>
+        {id && Detail ? (
+          <div key={path}><Detail id={id} /></div>
         ) : (
           wide && (
             <div className="pane-empty">
-              <span className="ja">{master === 'search' ? '探' : master === 'kanji' ? '字' : master === 'grammar' ? '文' : '語'}</span>
+              <span className="ja">{icon}</span>
               <p>{hint}</p>
             </div>
           )
@@ -166,6 +171,8 @@ function Route({ path }: { path: string }) {
       return <WritePage key={b} id={b} />;
     case 'progress':
       return <ProgressPage />;
+    case 'months':
+      return <MonthsPage />;
     case 'places':
       return <PlacesPage />;
     case 'settings':
@@ -296,7 +303,7 @@ export function App() {
             <small>N3 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/lessons', '/more', '/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/lessons', '/more', '/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write', '/life', '/alike', '/sets', '/months'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

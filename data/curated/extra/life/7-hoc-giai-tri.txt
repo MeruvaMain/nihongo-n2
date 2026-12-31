@@ -1,0 +1,80 @@
+# jlpt|📝|Học, giải trí|Đi thi JLPT|日本語能力試験を受ける
+W 受験票|じゅけんひょう|phiếu dự thi
+W 身分証明書|みぶんしょうめいしょ|giấy tờ tùy thân
+W 会場|かいじょう|địa điểm thi
+W 鉛筆|えんぴつ|bút chì
+W 消しゴム|けしゴム|cục tẩy
+W 解答用紙|かいとうようし|giấy làm bài
+W 問題用紙|もんだいようし|đề thi
+W 聴解|ちょうかい|phần nghe
+W 申し込み|もうしこみ|đăng ký
+W 合格|ごうかく|đỗ
+> 受験票[じゅけんひょう]を忘[わす]れてしまいました。|Tôi để quên phiếu dự thi rồi.
+> 会場[かいじょう]はこの建物[たてもの]で合[あ]っていますか。|Địa điểm thi đúng là tòa nhà này không ạ?
+> 音[おと]がよく聞[き]こえないんですが。|Tôi nghe không rõ ạ.
+> 気分[きぶん]が悪[わる]いので、少[すこ]し外[そと]に出[で]てもいいですか。|Tôi thấy mệt, xin ra ngoài một chút được không ạ?
+> 結果[けっか]はいつ分[わ]かりますか。|Khi nào có kết quả ạ?
+< 携帯電話[けいたいでんわ]の電源[でんげん]を切[き]って、かばんにしまってください。|Tắt nguồn điện thoại và cất vào cặp.
+< 合図[あいず]があるまで、問題用紙[もんだいようし]を開[ひら]かないでください。|Chưa có hiệu lệnh thì không mở đề.
+< 受験番号[じゅけんばんごう]と名前[なまえ]を確認[かくにん]してください。|Kiểm tra số báo danh và tên.
+< 鉛筆[えんぴつ]を置[お]いてください。試験[しけん]を終[お]わります。|Đặt bút xuống. Hết giờ làm bài.
+D 受験者|すみません、N2の教室[きょうしつ]はどこですか。|Xin lỗi, phòng thi N2 ở đâu ạ?
+D 係員|受験票[じゅけんひょう]を見[み]せてください。三階[さんがい]の三番[さんばん]教室[きょうしつ]です。|Cho tôi xem phiếu dự thi. Phòng số 3, tầng 3.
+D 受験者|試験[しけん]の前[まえ]にトイレに行[い]ってもいいですか。|Trước giờ thi tôi đi vệ sinh được không ạ?
+D 係員|ええ。あと十五分[じゅうごふん]で始[はじ]まりますから、早[はや]めに戻[もど]ってください。|Được ạ. Còn 15 phút nữa là bắt đầu nên anh/chị quay lại sớm nhé.
+D 受験者|分[わ]かりました。ありがとうございます。|Tôi hiểu rồi. Cảm ơn ạ.
+T Mỗi năm thi hai lần, chủ nhật đầu tháng 7 và đầu tháng 12. Thi ở Nhật thì đăng ký qua mạng, khoảng tháng 3–4 cho đợt tháng 7 và tháng 8–9 cho đợt tháng 12; xem ngày chính xác trên trang JLPT. Mang bút chì, tẩy, giấy tờ tùy thân và đồng hồ đeo tay thường (không dùng đồng hồ thông minh). Đến muộn thì không được vào thi phần nghe.
+
+# library|📚|Học, giải trí|Thư viện, lớp học tiếng Nhật|図書館・日本語教室
+W 図書館|としょかん|thư viện
+W 貸し出し|かしだし|cho mượn
+W 返却|へんきゃく|trả lại
+W 延長|えんちょう|gia hạn
+W 予約|よやく|đặt trước
+W 自習|じしゅう|tự học
+W 教室|きょうしつ|lớp học
+W 初級|しょきゅう|sơ cấp
+W 中級|ちゅうきゅう|trung cấp
+W 無料|むりょう|miễn phí
+> 図書館[としょかん]のカードを作[つく]りたいんですが。|Tôi muốn làm thẻ thư viện ạ.
+> 一度[いちど]に何冊[なんさつ]まで借[か]りられますか。|Một lần mượn được mấy quyển ạ?
+> この本[ほん]、もう一週間[いっしゅうかん]延長[えんちょう]できますか。|Quyển này gia hạn thêm một tuần được không ạ?
+> やさしい日本語[にほんご]の本[ほん]はどこにありますか。|Sách tiếng Nhật dễ đọc ở đâu ạ?
+> 日本語[にほんご]の教室[きょうしつ]に申[もう]し込[こ]みたいです。|Tôi muốn đăng ký lớp tiếng Nhật.
+< 住所[じゅうしょ]が確認[かくにん]できるものをお持[も]ちですか。|Anh/chị có giấy tờ nào ghi địa chỉ không ạ?
+< 返却[へんきゃく]は再来週[さらいしゅう]の日曜日[にちようび]までです。|Hạn trả là chủ nhật tuần sau nữa ạ.
+< その本[ほん]は今[いま]ほかの方[かた]が借[か]りています。予約[よやく]なさいますか。|Sách đó đang có người mượn. Anh/chị có đặt trước không ạ?
+D 利用者|この本[ほん]を借[か]りたいんですが、カードを持[も]っていません。|Tôi muốn mượn quyển này nhưng chưa có thẻ ạ.
+D 職員|すぐ作[つく]れますよ。在留[ざいりゅう]カードをお持[も]ちですか。|Làm được ngay ạ. Anh/chị có thẻ cư trú không?
+D 利用者|はい、これです。お金[かね]はかかりますか。|Có, đây ạ. Có mất tiền không?
+D 職員|いいえ、無料[むりょう]です。五冊[ごさつ]まで二週間[にしゅうかん]借[か]りられます。|Không, miễn phí ạ. Mượn được tối đa 5 quyển trong hai tuần.
+D 利用者|ありがとうございます。じゃ、お願[ねが]いします。|Cảm ơn anh/chị. Vậy nhờ anh/chị ạ.
+T Nhiều thành phố có lớp tiếng Nhật do tình nguyện viên dạy, miễn phí hoặc vài trăm yên một buổi; hỏi ở tòa thị chính hoặc hội giao lưu quốc tế (国際交流協会[こくさいこうりゅうきょうかい]). Sách thiếu nhi trong thư viện có furigana, rất hợp để tập đọc.
+
+# leisure|🎤|Học, giải trí|Rạp phim, karaoke, bảo tàng|映画館・カラオケ・美術館
+W 映画館|えいがかん|rạp phim
+W 字幕|じまく|phụ đề
+W 吹き替え|ふきかえ|lồng tiếng
+W 前売り|まえうり|bán vé trước
+W 割引|わりびき|giảm giá
+W 飲み放題|のみほうだい|uống thả ga
+W 入場料|にゅうじょうりょう|phí vào cửa
+W 撮影|さつえい|chụp ảnh, quay phim
+W 閉館|へいかん|đóng cửa (bảo tàng, rạp)
+W 展覧会|てんらんかい|triển lãm
+> 次[つぎ]の回[かい]のチケットを二枚[にまい]お願[ねが]いします。|Cho tôi hai vé suất tiếp theo.
+> これは字幕[じまく]ですか、吹[ふ]き替[か]えですか。|Phim này có phụ đề hay lồng tiếng ạ?
+> 後[うし]ろの真[ま]ん中[なか]の席[せき]がいいです。|Tôi muốn ghế giữa ở phía sau.
+> 三人[さんにん]で二時間[にじかん]、飲[の]み放題[ほうだい]でお願[ねが]いします。|Ba người, hai tiếng, gói uống thả ga ạ.
+> あと一時間[いちじかん]延長[えんちょう]できますか。|Thêm một tiếng nữa được không ạ?
+> 中[なか]で写真[しゃしん]を撮[と]ってもいいですか。|Bên trong chụp ảnh được không ạ?
+< お席[せき]をお選[えら]びください。|Mời anh/chị chọn ghế ạ.
+< 終了[しゅうりょう]十分[じゅっぷん]前[まえ]です。延長[えんちょう]なさいますか。|Còn 10 phút nữa hết giờ. Anh/chị có thêm giờ không ạ?
+< 学生証[がくせいしょう]をお持[も]ちでしたら、割引[わりびき]になります。|Có thẻ sinh viên thì được giảm giá ạ.
+< 展示室[てんじしつ]での撮影[さつえい]はご遠慮[えんりょ]ください。|Xin không chụp ảnh trong phòng trưng bày ạ.
+D 店員|いらっしゃいませ。何名様[なんめいさま]ですか。|Xin chào. Mấy người ạ?
+D 客|四人[よにん]で、二時間[にじかん]お願[ねが]いします。|Bốn người, hai tiếng ạ.
+D 店員|ただいま満室[まんしつ]で、三十分[さんじゅっぷん]ほどお待[ま]ちいただきますが。|Hiện hết phòng nên phải đợi khoảng 30 phút ạ.
+D 客|じゃ、待[ま]ちます。ここに名前[なまえ]を書[か]けばいいですか。|Vậy chúng tôi đợi. Ghi tên vào đây là được ạ?
+D 店員|はい、お願[ねが]いいたします。|Vâng, nhờ anh/chị ạ.
+T Rạp phim hay có ngày giảm giá, ví dụ ngày 1 hằng tháng hoặc suất tối muộn. Karaoke tính tiền theo đầu người và theo giờ, ban ngày ngày thường rẻ hơn nhiều. Bảo tàng phần lớn nghỉ thứ Hai; nếu thứ Hai là ngày lễ thì nghỉ sang hôm sau.

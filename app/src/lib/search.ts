@@ -3,6 +3,7 @@
 import { toHiragana, isRomaji } from 'wanakana';
 import type { ContentStore } from './data-loader';
 import { deinflect } from './deinflect';
+import type { Extra } from './extra-types';
 import { toHira, type Lite } from './lite';
 
 export const normVi = (s: string) =>
@@ -12,7 +13,7 @@ const JA = /[\u3040-\u30ff\u3400-\u9fff々]/;
 
 export interface Hit {
   /** 'dict' = từ/chữ chỉ có trong từ điển phụ, không có trang chi tiết. */
-  kind: 'vocab' | 'kanji' | 'grammar' | 'dict';
+  kind: 'vocab' | 'kanji' | 'grammar' | 'life' | 'dict';
   id: string;
   title: string;
   sub: string;
@@ -119,7 +120,7 @@ function meaningScore(segs: string[], q: string): number {
   return best;
 }
 
-export function search(store: ContentStore, raw: string, lite: Lite | null = null): Hit[] {
+export function search(store: ContentStore, raw: string, lite: Lite | null = null, extra: Pick<Extra, 'grammar' | 'life'> | null = null): Hit[] {
   const q = lower(raw).replace(/[〜～]/g, '').replace(/\s+/g, ' ').trim();
   if (!q) return [];
   const ja = JA.test(q);
@@ -186,13 +187,19 @@ export function search(store: ContentStore, raw: string, lite: Lite | null = nul
       const read = [on.length ? `音 ${on.slice(0, 3).join('・')}` : '', kun.length ? `訓 ${kun.slice(0, 3).join('・')}` : ''].filter(Boolean).join('  ');
       hits.push({ kind: 'dict', id: `kanji|${ch}`, title: ch, sub: `${hv ? hv + ' – ' : ''}${meaning}${read ? ' · ' + read : ''}`, score: s, level: 'Kanji', en: !isVi });
     }
-    for (const g of store.grammar.values()) {
+    for (const g of [...store.grammar.values(), ...(extra?.grammar ?? [])]) {
       const pat = g.pattern.replace(/[〜～]/g, '');
       let s = 0;
       if (ja && pat.includes(q)) s = pat === q ? 95 : 48;
       else if (!ja && kana.length > 1 && pat.includes(kana)) s = pat === kana ? 83 : 36;
       if (!ja) s = Math.max(s, Math.min(50, meaningScore(strict ? senses(g.meaningVi) : senses(g.meaningVi).map(normVi), strict ? q : nq)));
       if (s) hits.push({ kind: 'grammar', id: g.id, title: g.pattern, sub: g.meaningVi, score: s, level: g.id.match(/n\d/)?.[0].toUpperCase() });
+    }
+    // tình huống đời sống: "khám bệnh", 病院 → trang đi khám bệnh, đứng sau từ vựng khớp hẳn
+    for (const l of extra?.life ?? []) {
+      const vi = strict ? senses(l.vi) : senses(l.vi).map(normVi);
+      const s = ja ? (q.length > 1 && l.ja.includes(q) ? 58 : 0) : Math.min(58, meaningScore(vi, strict ? q : nq) + (vi.some((m) => hasWord(m, strict ? q : nq)) ? 12 : 0));
+      if (s > 20) hits.push({ kind: 'life', id: l.id, title: l.ja, sub: l.vi, score: s });
     }
     return hits;
   };

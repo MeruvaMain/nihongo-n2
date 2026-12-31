@@ -2,8 +2,12 @@
 import { useState } from 'react';
 import { DraftTag, Empty, Page, QuizRunner, SpeakButton } from '../components';
 import { go, useApp } from '../lib/app-context';
+import { useExtra } from '../lib/extra';
 import { Ja } from '../lib/text';
+import type { Grammar } from '../lib/types';
 import { fileQuestions, isMockQ } from './content-helpers';
+import { CompareLinks } from './extra';
+import { useLevel } from './library';
 import { GrammarScenes } from '../grammar-scene';
 
 const FORMAT_LABEL: Record<string, string> = {
@@ -14,29 +18,38 @@ const FORMAT_LABEL: Record<string, string> = {
 
 export function GrammarList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
-  const list = [...store.grammar.values()].sort((a, b) => a.week - b.week || a.id.localeCompare(b.id));
+  const { x } = useExtra();
+  const { level, tabs } = useLevel('grammar-level', ['N4', 'N3', 'N2', 'N1'], 'N4');
+  const list = [...store.grammar.values()].filter((g) => g.level === level).sort((a, b) => a.week - b.week || a.id.localeCompare(b.id));
+  const more = x?.grammar.filter((g) => g.level === level) ?? [];
+  const row = (g: Grammar, extra = false) => (
+    <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={`${extra || usable(g) ? '' : 'dim'} ${sel === `/grammar/${g.id}` ? 'sel' : ''}`}>
+      <span className="grow">
+        <span className="ja" lang="ja">{g.pattern}</span>
+        <span className="small muted hit-sub">{g.meaningVi}</span>
+      </span>
+      {!extra && <DraftTag reviewed={g.reviewed} />}
+    </li>
+  );
   return (
     <Page title="Ngữ pháp" back="/more">
+      {tabs}
       {!list.length && <Empty>Chưa có dữ liệu.</Empty>}
-      <ul className="list">
-        {list.map((g) => (
-          <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={`${usable(g) ? '' : 'dim'} ${sel === `/grammar/${g.id}` ? 'sel' : ''}`}>
-            <span className="ja">{g.pattern}</span>
-            <span className="muted grow">{g.meaningVi}</span>
-            <span className="tag">{g.id.match(/n\d/)?.[0].toUpperCase()}</span>
-            <DraftTag reviewed={g.reviewed} />
-          </li>
-        ))}
-      </ul>
+      {list.length > 0 && <h3>Trong giáo trình · {list.length} mẫu</h3>}
+      <ul className="list cols">{list.map((g) => row(g))}</ul>
+      {more.length > 0 && <h3>Mẫu thêm · {more.length} mẫu</h3>}
+      <ul className="list cols">{more.map((g) => row(g, true))}</ul>
     </Page>
   );
 }
 
 export function GrammarDetail({ id }: { id: string }) {
   const ctx = useApp();
-  const g = ctx.store.grammar.get(id);
+  const { x } = useExtra();
+  const own = ctx.store.grammar.get(id);
+  const g = own ?? x?.grammar.find((e) => e.id === id);
   const [practice, setPractice] = useState(false);
-  if (!g) return <Page title="Không tìm thấy" back="/grammar">—</Page>;
+  if (!g) return <Page title={!x && id.startsWith('x-') ? 'Ngữ pháp' : 'Không tìm thấy'} back="/grammar">{!x && id.startsWith('x-') ? 'Đang mở…' : '—'}</Page>;
   const qs = fileQuestions({ ...ctx, usable: () => true }, (q) => q.refId === g.id && !isMockQ(q));
   return (
     <Page title={g.pattern} back="/grammar">
@@ -45,7 +58,7 @@ export function GrammarDetail({ id }: { id: string }) {
           <span className="ja big">{g.pattern}</span>
           <span className="grow" />
           <span className="tag">{g.level}</span>
-          <DraftTag reviewed={g.reviewed} />
+          {own ? <DraftTag reviewed={g.reviewed} /> : <span className="tag auto">ngoài giáo trình</span>}
         </div>
         <div className="meaning">{g.meaningVi}</div>
         <GrammarScenes id={g.id} />
@@ -84,8 +97,9 @@ export function GrammarDetail({ id }: { id: string }) {
           <div className="muted">{e.vi}</div>
         </div>
       ))}
-      <h3>Luyện tập ({qs.length})</h3>
-      {qs.length ? (
+      <CompareLinks id={g.id} />
+      {own && <h3>Luyện tập ({qs.length})</h3>}
+      {!own ? null : qs.length ? (
         practice ? (
           <QuizRunner questions={qs} onFinish={() => {}} />
         ) : (

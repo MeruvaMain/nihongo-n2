@@ -1,12 +1,19 @@
 // Khung cảnh 3D: ảnh dựng sẵn (scripts/scenes) cộng bản đồ độ sâu, nước và lá để cảnh có chiều sâu và chuyển động.
 // Ảnh nhỏ hiện trước, ảnh nét thay sau. Máy không có WebGL hoặc tắt hoạt ảnh thì xem ảnh tĩnh.
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { LandmarkId } from './lib/landmarks';
 
 export type SceneId = LandmarkId | 'greatwall';
 
-/** `x`: điểm nhấn theo chiều ngang (0..1), giữ trong khung khi màn hình hẹp. `fall`: thứ rơi trong gió. */
-const VIEW: Record<SceneId, { x: number; fall: [number, number, number]; round?: boolean }> = {
+/** `x`: điểm nhấn theo chiều ngang (0..1), giữ trong khung khi màn hình hẹp. `fall`: thứ rơi trong gió. `rain`: đêm có mưa. */
+const VIEW: Record<SceneId, { x: number; fall: [number, number, number]; round?: boolean; rain?: boolean }> = {
+  yasaka: { x: 0.5, fall: [1, 0.8, 0.88] },
+  honcho: { x: 0.5, fall: [1, 0.8, 0.88] },
+  shibuya: { x: 0.45, fall: [1, 0.8, 0.88], rain: true },
+  dotonbori: { x: 0.5, fall: [1, 0.8, 0.88] },
+  yokocho: { x: 0.5, fall: [1, 0.72, 0.45] },
+  kamakura: { x: 0.52, fall: [1, 0.84, 0.92] },
+  otaru: { x: 0.56, fall: [1, 1, 1], round: true },
   fuji: { x: 0.62, fall: [1, 0.8, 0.88] },
   miyajima: { x: 0.5, fall: [1, 0.86, 0.8] },
   fushimi: { x: 0.5, fall: [0.95, 0.5, 0.2] },
@@ -37,13 +44,15 @@ function useRootData(key: 'theme' | 'motion') {
 }
 
 const VERT = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0.,1.);}';
+/** Phần ảnh được thấy: phóng nhẹ để chuyển động không lộ mép. Khớp với .view > img trong styles.css. */
+const ZOOM = 0.955;
 const FRAG = `precision highp float;
-varying vec2 v;uniform sampler2D img,map;uniform vec2 res,tilt;uniform float t,prog,night,fx,count,snow;uniform vec3 fall;
+varying vec2 v;uniform sampler2D img,map;uniform vec2 res,tilt;uniform float t,prog,night,fx,count,snow,rain;uniform vec3 fall;
 float h(float n){return fract(sin(n*127.1)*43758.5453);}
 float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);float a=dot(i,vec2(1.,57.));return mix(mix(h(a),h(a+1.),f.x),mix(h(a+57.),h(a+58.),f.x),f.y);}
 void main(){
   // phủ kín khung, giữ điểm nhấn; phóng nhẹ để chuyển động không lộ mép ảnh
-  float a=res.x/res.y,b=1.6;vec2 s=(a>b?vec2(1.,b/a):vec2(a/b,1.))*.955;
+  float a=res.x/res.y,b=1.6;vec2 s=(a>b?vec2(1.,b/a):vec2(a/b,1.))*${ZOOM};
   vec2 c=vec2(clamp(fx,s.x*.5+.02,1.-s.x*.5-.02),.5),p=c+(v-.5)*s;
   // gần đi nhiều, xa đi ít
   vec2 u=p;for(int i=0;i<5;i++)u=p-tilt*(texture2D(map,u).r-.12);
@@ -66,8 +75,11 @@ void main(){
   vec3 warm=mix(vec3(.9,.94,1.02),vec3(1.06,1.02,.97),prog);
   col*=mix(warm,vec3(1.),night);
   col+=night*smoothstep(.45,.95,l)*col*(.25*prog+.06*sin(t*2.3+u.x*9.));
-  // cánh hoa, lá, tuyết; đêm thành đom đóm
   vec2 q=vec2(v.x*a,v.y);
+  // mưa đêm: ba lớp vệt mảnh, lớp gần dài và nhanh hơn
+  if(rain>.5)for(int i=0;i<3;i++){float k=float(i),g2=mix(95.,42.,k/2.);vec2 r=vec2((q.x+q.y*.045)*g2,q.y*(2.6-k*.55)-t*(3.1+k*.7));
+    float id=floor(r.x),o=h(id+k*57.);r.y+=o*9.;float c=h(id*3.1+floor(r.y)*7.7+k);float s=smoothstep(.16,.0,abs(fract(r.x)-.5))*step(.72,c)*smoothstep(0.,.5,fract(r.y))*smoothstep(1.,.82,fract(r.y));col+=s*vec3(.62,.72,.95)*(.05+.045*k)*(.6+l);}
+  // cánh hoa, lá, tuyết; đêm thành đom đóm
   for(int i=0;i<18;i++){float k=float(i);if(k>=count)break;
     float r1=h(k+1.),r2=h(k+31.),z=.55+r2*.9,sz=mix(.0085,.005,snow)*z;
     float y=fract(r1+t*(.028+.02*r2)*mix(1.,.35,night)),x=fract(h(k+77.)+t*.012*z+sin(t*(.5+r1)+k)*.03);
@@ -113,6 +125,7 @@ function animate(canvas: HTMLCanvasElement, photo: HTMLImageElement, map: HTMLIm
   gl.uniform1f(at('fx'), view.x);
   gl.uniform1f(at('night'), night ? 1 : 0);
   gl.uniform1f(at('snow'), view.round ? 1 : 0);
+  gl.uniform1f(at('rain'), view.rain && night ? 1 : 0);
   gl.uniform3f(at('fall'), ...view.fall);
   const [uRes, uTilt, uT, uProg, uCount] = ['res', 'tilt', 't', 'prog', 'count'].map(at);
 
@@ -162,7 +175,7 @@ function animate(canvas: HTMLCanvasElement, photo: HTMLImageElement, map: HTMLIm
     gl.uniform2f(uTilt, x * 0.02, y * 0.014);
     gl.uniform1f(uT, t);
     gl.uniform1f(uProg, p);
-    gl.uniform1f(uCount, live.current.count);
+    gl.uniform1f(uCount, view.rain && night ? 0 : live.current.count);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     canvas.classList.add('on');
   };
@@ -206,7 +219,23 @@ export function Scene({ id, progress = 1, days = 6, className = '' }: { id: Scen
   const live = useRef<Live>({ progress, count: 0 });
   live.current = { progress: Math.min(1, Math.max(0, progress)), count: Math.min(18, 4 + days) };
   const [sharp, setSharp] = useState('');
+  const box = useRef<HTMLDivElement>(null);
   const src = file(id, time);
+
+  // Ảnh lót canh khung đúng như lớp chuyển động (FRAG), để lúc lớp này hiện lên không bị nhòe hai hình.
+  useLayoutEffect(() => {
+    const el = box.current!;
+    const place = () => {
+      const wide = Math.min(1, el.clientWidth / Math.max(1, el.clientHeight) / 1.6);
+      const half = wide * ZOOM * 0.5 + 0.02;
+      const mid = Math.min(1 - half, Math.max(half, VIEW[id].x));
+      el.style.setProperty('--fx', `${wide < 0.999 ? ((mid - wide / 2) / (1 - wide)) * 100 : 50}%`);
+    };
+    place();
+    const ro = new ResizeObserver(place);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [id]);
 
   useEffect(() => {
     let stop: (() => void) | null = null;
@@ -230,7 +259,7 @@ export function Scene({ id, progress = 1, days = 6, className = '' }: { id: Scen
   }, [src, id, night, motion]);
 
   return (
-    <div className={`view ${className}`} style={{ '--fx': `${VIEW[id].x * 100}%` } as CSSProperties} aria-hidden="true">
+    <div ref={box} className={`view ${className}`} aria-hidden="true">
       <img src={file(id, `${time}-s`)} alt="" />
       {sharp === src && <img src={src} alt="" className="sharp" />}
       {motion && <canvas key={src} ref={canvas} />}

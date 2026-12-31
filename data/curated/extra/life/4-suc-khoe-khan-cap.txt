@@ -1,0 +1,214 @@
+# hospital|🏥|Sức khỏe, khẩn cấp|Đi khám bệnh|病院で
+W 症状|しょうじょう|triệu chứng
+W 熱|ねつ|sốt; nhiệt
+W 咳|せき|ho
+W 吐き気|はきけ|buồn nôn
+W 頭痛|ずつう|đau đầu
+W 診察|しんさつ|khám bệnh
+W 内科|ないか|khoa nội
+W 受診|じゅしん|đi khám
+W 保険証|ほけんしょう|thẻ bảo hiểm
+W 検査|けんさ|xét nghiệm, kiểm tra
+W 注射|ちゅうしゃ|tiêm
+W 下痢|げり|tiêu chảy
+W 問診票|もんしんひょう|phiếu hỏi bệnh
+W 紹介状|しょうかいじょう|giấy giới thiệu
+< 今日[きょう]はどうされましたか。|Hôm nay anh/chị bị sao ạ?
+< いつごろからですか。|Bị từ khi nào ạ?
+< 他[ほか]に薬[くすり]を飲[の]んでいますか。|Anh/chị có đang uống thuốc nào khác không?
+< 口[くち]を大[おお]きく開[あ]けてください。|Há miệng to ra nào.
+< お大事[だいじ]に。|Chúc anh/chị mau khỏe.
+> 昨日[きのう]から熱[ねつ]があります。|Tôi bị sốt từ hôm qua.
+> 喉[のど]が痛[いた]くて、咳[せき]が止[と]まりません。|Tôi đau họng và ho không dứt.
+> この病院[びょういん]は初[はじ]めてです。|Tôi đến bệnh viện này lần đầu.
+> お腹[なか]の右下[みぎした]がずきずき痛[いた]みます。|Bụng dưới bên phải của tôi đau nhói từng cơn.
+> 薬[くすり]のアレルギーがあります。|Tôi bị dị ứng thuốc.
+D 医者|どうされましたか。|Anh/chị bị sao vậy?
+D 患者|おとといから咳[せき]が出[で]て、昨日[きのう]の夜[よる]、三十八度五分[さんじゅうはちどごぶ]の熱[ねつ]が出[で]ました。|Tôi ho từ hôm kia, tối qua sốt 38 độ 5.
+D 医者|食欲[しょくよく]はありますか。吐[は]き気[け]は？|Ăn uống có ngon miệng không? Có buồn nôn không?
+D 患者|食欲[しょくよく]はあまりありません。吐[は]き気[け]はないです。|Tôi không muốn ăn lắm. Không buồn nôn ạ.
+D 医者|インフルエンザの検査[けんさ]をしましょう。結果[けっか]は十五分[じゅうごふん]ほどで出[で]ます。|Ta xét nghiệm cúm nhé. Khoảng 15 phút là có kết quả.
+T Bệnh nhẹ thì đến phòng khám tư (クリニック) gần nhà trước; bệnh viện lớn không có giấy giới thiệu thường thu thêm từ khoảng 7.000 yên. Mang theo thẻ My Number đã đăng ký làm thẻ bảo hiểm hoặc giấy xác nhận tư cách bảo hiểm (資格確認書).
+
+# pharmacy|💊|Sức khỏe, khẩn cấp|Nhà thuốc|薬局で
+W 薬局|やっきょく|nhà thuốc
+W 処方箋|しょほうせん|đơn thuốc
+W 食後|しょくご|sau bữa ăn
+W 食前|しょくぜん|trước bữa ăn
+W 食間|しょっかん|giữa hai bữa ăn (khoảng 2 tiếng sau khi ăn)
+W 錠剤|じょうざい|thuốc viên
+W 粉薬|こなぐすり|thuốc bột
+W 塗り薬|ぬりぐすり|thuốc bôi
+W 目薬|めぐすり|thuốc nhỏ mắt
+W 副作用|ふくさよう|tác dụng phụ
+W 痛み止め|いたみどめ|thuốc giảm đau
+W 花粉症|かふんしょう|dị ứng phấn hoa
+< この薬[くすり]は一日[いちにち]三回[さんかい]、食後[しょくご]に飲[の]んでください。|Thuốc này uống ngày ba lần, sau bữa ăn.
+< 眠[ねむ]くなることがあるので、運転[うんてん]は控[ひか]えてください。|Thuốc có thể gây buồn ngủ nên tránh lái xe.
+< お薬手帳[くすりてちょう]はお持[も]ちですか。|Anh/chị có sổ thuốc không ạ?
+> 風邪薬[かぜぐすり]はどれがいいですか。|Thuốc cảm thì loại nào tốt ạ?
+> この薬[くすり]は子[こ]どもが飲[の]んでも大丈夫[だいじょうぶ]ですか。|Thuốc này trẻ em uống được không ạ?
+> 飲[の]み忘[わす]れたときは、どうすればいいですか。|Nếu quên uống thì phải làm sao ạ?
+D 薬剤師|熱[ねつ]を下[さ]げる薬[くすり]は、三十八度[さんじゅうはちど]以上[いじょう]のときだけ飲[の]んでください。|Thuốc hạ sốt thì chỉ uống khi sốt từ 38 độ trở lên.
+D 患者|何時間[なんじかん]空[あ]ければいいですか。|Phải cách nhau mấy tiếng ạ?
+D 薬剤師|六時間[ろくじかん]以上[いじょう]空[あ]けてください。こちらの抗生物質[こうせいぶっしつ]は、症状[しょうじょう]がなくなっても最後[さいご]まで飲[の]み切[き]ってください。|Cách ít nhất 6 tiếng. Còn thuốc kháng sinh này, dù hết triệu chứng cũng uống cho hết.
+D 患者|分[わ]かりました。ありがとうございます。|Tôi hiểu rồi. Cảm ơn anh/chị.
+T 「食間」 không phải là “trong lúc ăn” mà là khoảng 2 tiếng sau bữa ăn, lúc bụng đói. Đơn thuốc có hạn 4 ngày tính cả ngày được kê, nên lấy thuốc sớm.
+
+# dentist|🦷|Sức khỏe, khẩn cấp|Nha khoa|歯医者で
+W 歯医者|はいしゃ|nha sĩ, phòng khám răng
+W 虫歯|むしば|răng sâu
+W 奥歯|おくば|răng hàm
+W 親知らず|おやしらず|răng khôn
+W 歯茎|はぐき|lợi, nướu
+W 麻酔|ますい|gây tê, gây mê
+W 抜く|ぬく|nhổ, rút ra
+W 詰め物|つめもの|miếng trám
+W 治療|ちりょう|điều trị
+W 腫れる|はれる|sưng
+> 冷[つめ]たいものを飲[の]むと、歯[は]がしみます。|Uống đồ lạnh thì răng tôi buốt.
+> 詰[つ]め物[もの]が取[と]れてしまいました。|Miếng trám của tôi bị rơi ra.
+> できれば抜[ぬ]きたくないんですが。|Nếu được thì tôi không muốn nhổ.
+< 痛[いた]かったら、左手[ひだりて]を上[あ]げてください。|Nếu đau thì giơ tay trái lên nhé.
+< 口[くち]をゆすいでください。|Xin súc miệng.
+< 次[つぎ]の予約[よやく]はいつがよろしいですか。|Lần hẹn tới khi nào thì tiện ạ?
+D 歯科医|奥歯[おくば]が虫歯[むしば]になっていますね。少[すこ]し削[けず]りましょう。|Răng hàm bị sâu rồi. Ta mài đi một chút nhé.
+D 患者|痛[いた]いですか。|Có đau không ạ?
+D 歯科医|麻酔[ますい]をするので大丈夫[だいじょうぶ]ですよ。今日[きょう]は二時間[にじかん]ぐらい食事[しょくじ]を控[ひか]えてください。|Có gây tê nên không sao đâu. Hôm nay tránh ăn khoảng 2 tiếng nhé.
+D 患者|はい。あと何回[なんかい]ぐらい通[かよ]いますか。|Vâng. Tôi còn phải đến khoảng mấy lần nữa ạ?
+T Nha khoa ở Nhật thường phải hẹn trước và chữa thành nhiều buổi. Trám răng thông thường dùng bảo hiểm được; vật liệu sứ hoặc niềng răng thẩm mỹ thì phần lớn tự trả toàn bộ.
+
+# emergency|🚨|Sức khỏe, khẩn cấp|Gọi 119, 110|救急・警察
+W 救急車|きゅうきゅうしゃ|xe cấp cứu
+W 消防車|しょうぼうしゃ|xe cứu hỏa
+W 警察|けいさつ|cảnh sát
+W 交番|こうばん|đồn cảnh sát nhỏ
+W 事故|じこ|tai nạn
+W 火事|かじ|hỏa hoạn
+W 意識|いしき|ý thức
+W 泥棒|どろぼう|kẻ trộm
+W 盗む|ぬすむ|ăn trộm
+W 落とし物|おとしもの|đồ đánh rơi
+W 被害|ひがい|thiệt hại
+W 怪我|けが|vết thương, bị thương
+> 助[たす]けてください。|Cứu tôi với.
+> 救急車[きゅうきゅうしゃ]を呼[よ]んでください。|Xin gọi xe cấp cứu giúp.
+> 人[ひと]が倒[たお]れています。意識[いしき]がありません。|Có người ngã, bất tỉnh.
+> 財布[さいふ]を盗[ぬす]まれました。|Tôi bị trộm ví.
+> 財布[さいふ]を落[お]としてしまいました。|Tôi đánh rơi ví.
+< 火事[かじ]ですか、救急[きゅうきゅう]ですか。|Hỏa hoạn hay cấp cứu ạ?
+< 事件[じけん]ですか、事故[じこ]ですか。|Vụ án hay tai nạn ạ?
+< そこの住所[じゅうしょ]か、近[ちか]くの目印[めじるし]を教[おし]えてください。|Cho tôi biết địa chỉ hoặc vật làm mốc gần đó.
+D 消防|はい、百十九番[ひゃくじゅうきゅうばん]です。火事[かじ]ですか、救急[きゅうきゅう]ですか。|Vâng, tổng đài 119. Hỏa hoạn hay cấp cứu ạ?
+D 通報者|救急[きゅうきゅう]です。父[ちち]が胸[むね]を押[お]さえて苦[くる]しんでいます。|Cấp cứu ạ. Bố tôi ôm ngực, đang rất đau.
+D 消防|お父[とう]さんは話[はな]せますか。おいくつですか。|Bác nói được không? Bác bao nhiêu tuổi?
+D 通報者|少[すこ]し話[はな]せます。六十二歳[ろくじゅうにさい]です。住所[じゅうしょ]は中央二丁目[ちゅうおうにちょうめ]三番地[さんばんち]です。|Nói được một chút. 62 tuổi. Địa chỉ là Chūō khu 2, số 3.
+D 消防|分[わ]かりました。すぐ向[む]かいます。玄関[げんかん]の鍵[かぎ]を開[あ]けておいてください。|Tôi rõ rồi. Xe đến ngay. Hãy mở sẵn khóa cửa ra vào.
+T 119 là cứu hỏa và cấp cứu, 110 là cảnh sát, cả hai gọi miễn phí. Phân vân có nên gọi xe cấp cứu không thì ở nhiều tỉnh gọi #7119 để hỏi. Mất đồ thì đến 「交番」 điền giấy báo mất (遺失届).
+
+# earthquake|🌏|Sức khỏe, khẩn cấp|Động đất, bão|地震・台風
+W 地震|じしん|động đất
+W 津波|つなみ|sóng thần
+W 震度|しんど|cường độ rung (thang Nhật, tối đa 7)
+W 避難|ひなん|sơ tán, lánh nạn
+W 避難所|ひなんじょ|nơi lánh nạn
+W 揺れる|ゆれる|rung lắc
+W 警報|けいほう|cảnh báo
+W 注意報|ちゅういほう|thông báo chú ý (nhẹ hơn 警報)
+W 台風|たいふう|bão
+W 高台|たかだい|chỗ đất cao
+W 非常食|ひじょうしょく|đồ ăn dự trữ khẩn cấp
+W 懐中電灯|かいちゅうでんとう|đèn pin
+W 余震|よしん|dư chấn
+< 緊急地震速報[きんきゅうじしんそくほう]です。強[つよ]い揺[ゆ]れに警戒[けいかい]してください。|Tin khẩn cấp về động đất. Hãy đề phòng rung lắc mạnh.
+< 津波[つなみ]警報[けいほう]が出[で]ました。すぐに高台[たかだい]へ避難[ひなん]してください。|Đã có cảnh báo sóng thần. Hãy lên chỗ đất cao ngay.
+< エレベーターは使[つか]わないでください。|Không dùng thang máy.
+< 台風[たいふう]の接近[せっきん]により、電車[でんしゃ]は午後[ごご]から運転[うんてん]を見合[みあ]わせます。|Do bão đến gần, tàu sẽ ngừng chạy từ buổi chiều.
+> 避難所[ひなんじょ]はどこですか。|Nơi lánh nạn ở đâu ạ?
+> 家族[かぞく]と連絡[れんらく]が取[と]れません。|Tôi không liên lạc được với gia đình.
+> 怪我[けが]はありませんか。|Anh/chị có bị thương không?
+D 同僚|わっ、揺[ゆ]れてる！机[つくえ]の下[した]に入[はい]って！|Ối, đang rung! Chui xuống gầm bàn đi!
+D グエン|はい！大[おお]きいですね。|Vâng! Mạnh quá.
+D 同僚|止[と]まったみたい。火[ひ]は大丈夫[だいじょうぶ]？ドアを開[あ]けておこう。|Hình như ngừng rồi. Lửa có sao không? Mở sẵn cửa ra đi.
+D グエン|津波[つなみ]の心配[しんぱい]はないそうです。ニュースで言[い]っていました。|Nghe nói không lo sóng thần. Trên bản tin nói vậy.
+T Khi rung: che đầu, chui xuống gầm bàn, đợi hết rung rồi mới tắt bếp và mở cửa thoát. Ở gần biển mà rung mạnh hoặc rung lâu thì lên chỗ cao ngay, không đợi thông báo. Để lại lời nhắn cho gia đình bằng số 171. Nên có sẵn nước và đồ ăn cho ít nhất 3 ngày.
+
+# lost|🔍|Sức khỏe, khẩn cấp|Mất đồ, tìm đồ|落とし物・忘れ物
+W 忘れ物|わすれもの|đồ bỏ quên
+W 遺失物|いしつぶつ|đồ thất lạc (từ hành chính)
+W 財布|さいふ|ví
+W 鍵|かぎ|chìa khóa
+W 特徴|とくちょう|đặc điểm
+W 届ける|とどける|đem nộp, giao đến
+W 拾う|ひろう|nhặt
+W 預かる|あずかる|giữ hộ
+W 見つかる|みつかる|được tìm thấy
+W 連絡先|れんらくさき|thông tin liên lạc
+> 電車[でんしゃ]の中[なか]にかばんを忘[わす]れました。|Tôi để quên túi trên tàu.
+> 黒[くろ]いリュックで、中[なか]にパソコンが入[はい]っています。|Ba lô đen, bên trong có máy tính.
+> これ、落[お]としましたよ。|Anh/chị đánh rơi cái này này.
+> 道[みち]で財布[さいふ]を拾[ひろ]ったんですが。|Tôi nhặt được ví trên đường.
+< どんな特徴[とくちょう]がありますか。|Đồ có đặc điểm gì ạ?
+< 見[み]つかりましたら、ご連絡[れんらく]いたします。|Nếu tìm thấy chúng tôi sẽ liên lạc.
+D 乗客|すみません、さっきの電車[でんしゃ]に傘[かさ]を忘[わす]れたんですが。|Xin lỗi, tôi để quên ô trên chuyến tàu vừa rồi.
+D 駅員|何時[なんじ]ごろの、どちら行[ゆ]きの電車[でんしゃ]ですか。|Chuyến khoảng mấy giờ, đi hướng nào ạ?
+D 乗客|八時[はちじ]十分発[じゅっぷんはつ]の東京行[とうきょうゆ]きで、前[まえ]から三両目[さんりょうめ]です。|Chuyến 8 giờ 10 đi Tokyo, toa thứ ba từ đầu tàu.
+D 駅員|終点[しゅうてん]の駅[えき]に確認[かくにん]します。連絡先[れんらくさき]をこちらに書[か]いてください。|Tôi sẽ hỏi ga cuối. Xin ghi thông tin liên lạc vào đây.
+T Nhớ giờ tàu và số toa thì dễ tìm lại hơn nhiều. Đồ nhặt được ở Nhật rất hay được đem nộp, nên cứ hỏi quầy đồ thất lạc của nhà ga và 「交番」.
+
+# checkup|🩺|Sức khỏe, khẩn cấp|Khám sức khỏe định kỳ|健康診断を受ける
+W 健康診断|けんこうしんだん|khám sức khỏe
+W 採血|さいけつ|lấy máu
+W 血圧|けつあつ|huyết áp
+W 身長|しんちょう|chiều cao
+W 体重|たいじゅう|cân nặng
+W 視力|しりょく|thị lực
+W 聴力|ちょうりょく|thính lực
+W 尿|にょう|nước tiểu
+W 再検査|さいけんさ|kiểm tra lại
+W 空腹|くうふく|bụng đói
+W 異常|いじょう|bất thường
+> 健康診断[けんこうしんだん]の受付[うけつけ]はこちらですか。|Đăng ký khám sức khỏe ở đây phải không ạ?
+> 朝[あさ]から何[なに]も食[た]べていません。|Từ sáng tôi chưa ăn gì.
+> 妊娠[にんしん]しているかもしれないので、レントゲンはやめておきます。|Có thể tôi đang mang thai nên xin không chụp X-quang.
+> 注射[ちゅうしゃ]が苦手[にがて]です。|Tôi sợ kim tiêm.
+> 「要再検査[ようさいけんさ]」と書[か]いてありますが、どうすればいいですか。|Trên giấy ghi “cần kiểm tra lại”, tôi phải làm gì ạ?
+< 息[いき]を大[おお]きく吸[す]って、止[と]めてください。|Hít sâu vào rồi nín thở.
+< 腕[うで]を出[だ]して、楽[らく]にしてください。|Đưa tay ra, thả lỏng nhé.
+< 上着[うわぎ]を脱[ぬ]いで、金属[きんぞく]のものを外[はず]してください。|Cởi áo khoác và bỏ đồ kim loại ra ạ.
+< 結果[けっか]は二週間[にしゅうかん]ほどで届[とど]きます。|Khoảng hai tuần sẽ có kết quả.
+D 看護師|次[つぎ]は採血[さいけつ]です。朝[あさ]ご飯[はん]は食[た]べていませんね。|Tiếp theo là lấy máu. Anh/chị chưa ăn sáng đúng không ạ?
+D 社員|はい、昨日[きのう]の夜[よる]九時[くじ]から何[なに]も食[た]べていません。|Vâng, từ 9 giờ tối qua tôi không ăn gì.
+D 看護師|採血[さいけつ]で気分[きぶん]が悪[わる]くなったことはありますか。|Anh/chị đã bao giờ khó chịu khi lấy máu chưa?
+D 社員|いいえ、ありません。|Chưa ạ.
+D 看護師|では、少[すこ]しちくっとしますよ。|Vậy sẽ hơi nhói một chút nhé.
+T Công ty phải cho nhân viên khám sức khỏe mỗi năm một lần. Thường phải nhịn ăn từ tối hôm trước, cứ làm theo giấy hướng dẫn gửi kèm. Kết quả A là bình thường; ghi 「要再検査[ようさいけんさ]」 hoặc 「要精密検査[ようせいみつけんさ]」 thì nên đi khám sớm, đừng để đến năm sau.
+
+# pregnancy|👶|Sức khỏe, khẩn cấp|Mang thai, sinh con|妊娠・出産
+W 妊娠|にんしん|mang thai
+W 出産|しゅっさん|sinh con
+W 産婦人科|さんふじんか|khoa sản phụ khoa
+W 母子手帳|ぼしてちょう|sổ tay mẹ và bé
+W 予定日|よていび|ngày dự sinh
+W 健診|けんしん|khám định kỳ
+W つわり||ốm nghén
+W 陣痛|じんつう|cơn đau đẻ
+W 産休|さんきゅう|nghỉ thai sản
+W 育休|いくきゅう|nghỉ chăm con
+W 赤ちゃん|あかちゃん|em bé
+> 妊娠[にんしん]しているかもしれません。|Có thể tôi đang mang thai.
+> 最後[さいご]の生理[せいり]は十月五日[じゅうがついつか]です。|Kỳ kinh cuối là ngày 5 tháng 10.
+> 母子手帳[ぼしてちょう]はどこでもらえますか。|Sổ tay mẹ và bé nhận ở đâu ạ?
+> つわりがひどくて、何[なに]も食[た]べられません。|Tôi nghén nặng, không ăn được gì.
+> 十分[じゅっぷん]おきに痛[いた]みがあります。|Cứ 10 phút lại đau một lần.
+> 夫[おっと]も一緒[いっしょ]に入[はい]ってもいいですか。|Chồng tôi vào cùng được không ạ?
+< おめでとうございます。今[いま]、八週目[はっしゅうめ]です。|Chúc mừng chị. Bây giờ là tuần thứ 8.
+< 赤[あか]ちゃんは順調[じゅんちょう]に育[そだ]っていますよ。|Em bé đang phát triển tốt.
+< 出血[しゅっけつ]や強[つよ]い痛[いた]みがあれば、すぐ電話[でんわ]してください。|Nếu ra máu hay đau nhiều thì gọi điện ngay nhé.
+< 次[つぎ]の健診[けんしん]は四週間後[よんしゅうかんご]です。|Lần khám sau là 4 tuần nữa.
+D 妊婦|すみません、母子手帳[ぼしてちょう]をもらいたいんですが。|Xin lỗi, tôi muốn nhận sổ tay mẹ và bé.
+D 職員|おめでとうございます。こちらの妊娠届[にんしんとどけ]を書[か]いてください。|Chúc mừng chị. Chị viết giấy báo mang thai này nhé.
+D 妊婦|ベトナム語[ご]の手帳[てちょう]もありますか。|Có sổ bằng tiếng Việt không ạ?
+D 職員|はい、ございます。健診[けんしん]の補助券[ほじょけん]も一緒[いっしょ]にお渡[わた]しします。|Có ạ. Tôi đưa kèm phiếu hỗ trợ tiền khám thai luôn.
+D 妊婦|ありがとうございます。助[たす]かります。|Cảm ơn anh/chị. May quá.
+T Báo mang thai ở tòa thị chính thì được nhận sổ mẹ và bé cùng phiếu hỗ trợ tiền khám; sinh con có trợ cấp một lần (出産育児一時金[しゅっさんいくじいちじきん]). Mức hỗ trợ hay thay đổi nên hỏi ngay tại quầy. Sinh xong phải khai sinh trong vòng 14 ngày và xin tư cách lưu trú cho bé trong vòng 30 ngày.

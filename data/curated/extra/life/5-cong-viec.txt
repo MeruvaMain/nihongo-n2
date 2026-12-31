@@ -1,0 +1,219 @@
+# interview|🤝|Công việc|Phỏng vấn xin việc|面接
+W 面接|めんせつ|phỏng vấn
+W 履歴書|りれきしょ|sơ yếu lý lịch
+W 志望動機|しぼうどうき|lý do ứng tuyển
+W 自己紹介|じこしょうかい|tự giới thiệu
+W 長所|ちょうしょ|điểm mạnh
+W 短所|たんしょ|điểm yếu
+W 経験|けいけん|kinh nghiệm
+W 採用|さいよう|tuyển dụng
+W 御社|おんしゃ|quý công ty (văn nói)
+W 貴社|きしゃ|quý công ty (văn viết)
+W 応募|おうぼ|ứng tuyển
+W 退職|たいしょく|nghỉ việc
+W 給与|きゅうよ|lương
+< 自己紹介[じこしょうかい]をお願[ねが]いします。|Mời anh/chị tự giới thiệu.
+< なぜ当社[とうしゃ]を志望[しぼう]されたのですか。|Vì sao anh/chị chọn công ty chúng tôi?
+< 最後[さいご]に、何[なに]か質問[しつもん]はありますか。|Cuối cùng, anh/chị có câu hỏi gì không?
+> 本日[ほんじつ]はお時間[じかん]をいただき、ありがとうございます。|Cảm ơn quý công ty hôm nay đã dành thời gian.
+> 御社[おんしゃ]の海外事業[かいがいじぎょう]に興味[きょうみ]を持[も]ち、応募[おうぼ]いたしました。|Tôi quan tâm đến mảng kinh doanh nước ngoài của quý công ty nên đã ứng tuyển.
+> 前職[ぜんしょく]では営業[えいぎょう]を三年間[さんねんかん]担当[たんとう]しておりました。|Ở công ty trước tôi phụ trách kinh doanh ba năm.
+> 入社[にゅうしゃ]までに勉強[べんきょう]しておくことはありますか。|Trước khi vào công ty tôi có nên học trước điều gì không ạ?
+D 面接官|どうぞお掛[か]けください。まず、自己紹介[じこしょうかい]をお願[ねが]いします。|Mời anh/chị ngồi. Trước hết xin tự giới thiệu.
+D 応募者|グエン・アンと申[もう]します。ベトナムの大学[だいがく]で機械工学[きかいこうがく]を学[まな]びました。|Tôi là Nguyễn An. Tôi học cơ khí ở một trường đại học tại Việt Nam.
+D 面接官|あなたの長所[ちょうしょ]は何[なん]ですか。|Điểm mạnh của anh/chị là gì?
+D 応募者|最後[さいご]まで粘[ねば]り強[づよ]く取[と]り組[く]むところです。前[まえ]の会社[かいしゃ]では、半年[はんとし]かけて作業[さぎょう]の無駄[むだ]を減[へ]らしました。|Là kiên trì làm đến cùng. Ở công ty trước, tôi mất nửa năm để giảm phần lãng phí trong công việc.
+D 面接官|ありがとうございます。結果[けっか]は一週間以内[いっしゅうかんいない]にご連絡[れんらく]します。|Cảm ơn anh/chị. Kết quả sẽ báo trong vòng một tuần.
+T Khi nói dùng 「御社」, khi viết hồ sơ và email dùng 「貴社」. Đến trước giờ hẹn 5–10 phút. Trước khi ngồi thì đợi được mời; lúc ra về cúi chào và nói 「失礼いたします」.
+
+# office|🏢|Công việc|Trong công ty|職場で
+W 出勤|しゅっきん|đi làm
+W 残業|ざんぎょう|làm thêm giờ
+W 有給休暇|ゆうきゅうきゅうか|nghỉ phép có lương
+W 締め切り|しめきり|hạn chót
+W 打ち合わせ|うちあわせ|họp bàn công việc
+W 会議|かいぎ|cuộc họp
+W 資料|しりょう|tài liệu
+W 上司|じょうし|cấp trên
+W 同僚|どうりょう|đồng nghiệp
+W 部下|ぶか|cấp dưới
+W 報告|ほうこく|báo cáo
+W 相談|そうだん|bàn bạc, hỏi ý kiến
+W 引き継ぎ|ひきつぎ|bàn giao
+W 早退|そうたい|về sớm
+> おはようございます。今日[きょう]もよろしくお願[ねが]いします。|Chào buổi sáng. Hôm nay cũng nhờ mọi người giúp đỡ.
+> 今[いま]、お時間[じかん]よろしいでしょうか。|Bây giờ anh/chị có thời gian không ạ?
+> この資料[しりょう]、確認[かくにん]していただけますか。|Anh/chị kiểm tra tài liệu này giúp tôi được không ạ?
+> 来週[らいしゅう]の金曜日[きんようび]に有給[ゆうきゅう]をいただきたいのですが。|Tôi muốn xin nghỉ phép vào thứ Sáu tuần tới.
+> 電車[でんしゃ]の遅[おく]れで、十分[じゅっぷん]ほど遅刻[ちこく]しそうです。申[もう]し訳[わけ]ありません。|Do tàu trễ, chắc tôi sẽ muộn khoảng 10 phút. Xin lỗi ạ.
+> お先[さき]に失礼[しつれい]します。|Tôi xin phép về trước.
+< お疲[つか]れ様[さま]でした。|Anh/chị vất vả rồi.
+< この件[けん]、進捗[しんちょく]はどうなっていますか。|Việc này tiến độ thế nào rồi?
+< 明日[あした]の昼[ひる]までにお願[ねが]いできますか。|Trưa mai xong giúp tôi được không?
+D 部下|課長[かちょう]、今[いま]よろしいでしょうか。見積書[みつもりしょ]の件[けん]でご相談[そうだん]があるのですが。|Thưa trưởng phòng, bây giờ có tiện không ạ? Tôi muốn hỏi ý kiến về bản báo giá.
+D 課長|うん、いいよ。どうした？|Ừ, được. Có chuyện gì?
+D 部下|金額[きんがく]に誤[あやま]りがありまして、お客様[きゃくさま]に送[おく]る前[まえ]に直[なお]したいのですが、明日[あした]まで待[ま]っていただけますか。|Có chỗ sai về số tiền, tôi muốn sửa trước khi gửi khách, xin chờ đến ngày mai được không ạ?
+D 課長|分[わ]かった。早[はや]めに気[き]がついてよかったよ。直[なお]したら、もう一度[いちど]見[み]せて。|Được rồi. May là phát hiện sớm. Sửa xong cho tôi xem lại nhé.
+T Quy tắc 「ほうれんそう」: báo cáo (報告), liên lạc (連絡), hỏi ý kiến (相談). Có lỗi thì báo ngay, nói kết luận trước rồi mới đến lý do. Với cấp trên nói 「お疲れ様です」, không nói 「ご苦労様です」 vì câu đó dành cho người trên nói với người dưới.
+
+# phonecall|☎️|Công việc|Gọi điện thoại công việc|仕事の電話
+W 電話|でんわ|điện thoại
+W 担当者|たんとうしゃ|người phụ trách
+W 席を外す|せきをはずす|rời chỗ ngồi, không có tại chỗ
+W 外出中|がいしゅつちゅう|đang ra ngoài
+W 折り返す|おりかえす|gọi lại; quay lại
+W 伝言|でんごん|lời nhắn
+W 伝える|つたえる|truyền đạt, nhắn lại
+W 念のため|ねんのため|cho chắc
+W 取り次ぐ|とりつぐ|chuyển (máy, lời)
+W 用件|ようけん|việc cần nói
+> お世話[せわ]になっております。ABC商事[しょうじ]のグエンと申[もう]します。|Cảm ơn quý công ty luôn giúp đỡ. Tôi là Nguyễn, công ty ABC.
+> 営業部[えいぎょうぶ]の佐藤様[さとうさま]はいらっしゃいますか。|Có anh/chị Satō ở phòng kinh doanh đó không ạ?
+> 申[もう]し訳[わけ]ございません。佐藤[さとう]はただいま席[せき]を外[はず]しております。|Xin lỗi, Satō hiện không có tại chỗ.
+> 戻[もど]りましたら、折[お]り返[かえ]しお電話[でんわ]いたします。|Khi Satō về chúng tôi sẽ gọi lại ạ.
+> お電話[でんわ]が少[すこ]し遠[とお]いようなのですが。|Hình như tôi nghe máy hơi nhỏ ạ.
+> もう一度[いちど]、お名前[なまえ]をお願[ねが]いできますか。|Xin cho tôi nghe lại tên một lần nữa được không ạ?
+< ご用件[ようけん]を伺[うかが]ってもよろしいでしょうか。|Cho tôi hỏi việc cần nói được không ạ?
+< 念[ねん]のため、お電話番号[でんわばんごう]をお願[ねが]いいたします。|Cho chắc, xin cho tôi số điện thoại ạ.
+D 受付|はい、さくら電機[でんき]でございます。|Vâng, công ty điện máy Sakura xin nghe.
+D グエン|お世話[せわ]になっております。ABC商事[しょうじ]のグエンと申[もう]します。田中部長[たなかぶちょう]はいらっしゃいますか。|Cảm ơn quý công ty luôn giúp đỡ. Tôi là Nguyễn, công ty ABC. Có trưởng bộ phận Tanaka ở đó không ạ?
+D 受付|申[もう]し訳[わけ]ございません。田中[たなか]は会議中[かいぎちゅう]でして、三時[さんじ]に終[お]わる予定[よてい]です。|Xin lỗi, Tanaka đang họp, dự kiến 3 giờ xong ạ.
+D グエン|では、三時[さんじ]過[す]ぎにこちらからお電話[でんわ]いたします。|Vậy sau 3 giờ tôi sẽ gọi lại ạ.
+D 受付|かしこまりました。お電話[でんわ]があったことを申[もう]し伝[つた]えます。|Vâng ạ. Tôi sẽ nhắn lại là anh/chị có gọi.
+T Nói về người của công ty mình với bên ngoài thì bỏ 「さん」 và chức danh, dùng khiêm nhường: 「田中は席を外しております」. Không dùng 「もしもし」 khi nhận điện thoại công việc, hãy nói 「はい、（tên công ty）でございます」.
+
+# email|📧|Công việc|Viết email|ビジネスメール
+W 件名|けんめい|tiêu đề thư
+W 添付|てんぷ|đính kèm
+W 返信|へんしん|trả lời thư
+W 転送|てんそう|chuyển tiếp
+W 送信|そうしん|gửi đi
+W 宛名|あてな|tên người nhận
+W 署名|しょめい|chữ ký
+W 日程|にってい|lịch trình
+W 至急|しきゅう|gấp
+W 承知|しょうち|đã rõ, đồng ý (khiêm nhường)
+W 恐縮|きょうしゅく|áy náy, ngại (vì làm phiền)
+W 確認|かくにん|xác nhận, kiểm tra
+> いつもお世話[せわ]になっております。|Cảm ơn quý vị luôn giúp đỡ. (câu mở đầu)
+> 資料[しりょう]を添付[てんぷ]いたしましたので、ご確認[かくにん]ください。|Tôi đã đính kèm tài liệu, xin anh/chị kiểm tra.
+> お忙[いそが]しいところ恐縮[きょうしゅく]ですが、ご返信[へんしん]をお願[ねが]いいたします。|Biết anh/chị bận, tôi rất ngại, nhưng xin trả lời giúp.
+> 日程[にってい]の変更[へんこう]について、ご相談[そうだん]があります。|Tôi muốn bàn về việc đổi lịch.
+> 承知[しょうち]いたしました。|Tôi đã rõ ạ.
+> 今後[こんご]ともよろしくお願[ねが]いいたします。|Mong tiếp tục được giúp đỡ. (câu kết)
+> 返信[へんしん]が遅[おそ]くなり、申[もう]し訳[わけ]ございません。|Xin lỗi vì trả lời chậm.
+D グエン（メール）|田中様[たなかさま]。いつもお世話[せわ]になっております。ABC商事[しょうじ]のグエンです。|Kính gửi anh/chị Tanaka. Cảm ơn anh/chị luôn giúp đỡ. Tôi là Nguyễn, công ty ABC.
+D グエン（メール）|次回[じかい]の打[う]ち合[あ]わせの日程[にってい]ですが、六月十日[ろくがつとおか]の午後二時[ごごにじ]はいかがでしょうか。|Về lịch họp lần tới, 2 giờ chiều ngày 10 tháng 6 có được không ạ?
+D 田中（返信）|グエン様[さま]。ご連絡[れんらく]ありがとうございます。その日時[にちじ]で問題[もんだい]ございません。|Kính gửi anh/chị Nguyễn. Cảm ơn anh/chị đã liên lạc. Ngày giờ đó không có vấn đề gì.
+D グエン（メール）|ご確認[かくにん]いただき、ありがとうございます。それでは、当日[とうじつ]お伺[うかが]いいたします。|Cảm ơn anh/chị đã xác nhận. Vậy hôm đó tôi sẽ đến.
+T Khung thư: tên người nhận → câu chào → xưng tên → nội dung → câu kết → chữ ký. Với khách và cấp trên dùng 「承知いたしました」 hoặc 「かしこまりました」, tránh 「了解しました」. Tên công ty nhận thư kèm 「御中」, tên người kèm 「様」, không dùng cả hai cùng lúc.
+
+# factory|🏭|Công việc|Nhà máy, công trường|工場・現場で
+W 作業|さぎょう|thao tác, công việc
+W 安全第一|あんぜんだいいち|an toàn là trên hết
+W 機械|きかい|máy móc
+W 部品|ぶひん|linh kiện
+W 点検|てんけん|kiểm tra, bảo dưỡng
+W 不良品|ふりょうひん|hàng lỗi
+W 故障|こしょう|hỏng máy
+W 非常停止|ひじょうていし|dừng khẩn cấp
+W 手袋|てぶくろ|găng tay
+W 夜勤|やきん|ca đêm
+W 日勤|にっきん|ca ngày
+W 朝礼|ちょうれい|họp ngắn đầu giờ
+W 納期|のうき|hạn giao hàng
+W 立入禁止|たちいりきんし|cấm vào
+< 作業[さぎょう]の前[まえ]に必[かなら]ず点検[てんけん]してください。|Trước khi làm nhất định phải kiểm tra.
+< 危[あぶ]ない！手[て]を離[はな]して！|Nguy hiểm! Bỏ tay ra!
+< ヘルメットをかぶってください。|Xin đội mũ bảo hộ.
+< この機械[きかい]に触[さわ]らないでください。|Đừng chạm vào máy này.
+> 機械[きかい]から変[へん]な音[おと]がします。|Máy phát ra tiếng lạ.
+> やり方[かた]をもう一度[いちど]見[み]せてもらえますか。|Anh/chị làm mẫu lại một lần được không ạ?
+> 不良品[ふりょうひん]が三[みっ]つ見[み]つかりました。|Tôi phát hiện ba sản phẩm lỗi.
+> 指[ゆび]を切[き]ってしまいました。|Tôi bị đứt tay.
+D 班長|今日[きょう]の作業[さぎょう]は組[く]み立[た]てです。昨日[きのう]より二十台[にじゅうだい]多[おお]いので、声[こえ]をかけ合[あ]っていきましょう。|Việc hôm nay là lắp ráp. Nhiều hơn hôm qua 20 máy nên mọi người nhớ gọi nhau.
+D グエン|班長[はんちょう]、三番[さんばん]の機械[きかい]が止[と]まってしまいました。|Tổ trưởng ơi, máy số 3 bị dừng rồi ạ.
+D 班長|触[さわ]らないで、まず電源[でんげん]を切[き]って。すぐ行[い]く。|Đừng chạm vào, tắt nguồn trước đã. Tôi đến ngay.
+D グエン|はい、電源[でんげん]を切[き]りました。|Vâng, tôi tắt nguồn rồi ạ.
+T Có sự cố thì làm theo thứ tự 「止める・呼ぶ・待つ」: dừng máy, gọi người phụ trách, chờ. Không hiểu thì hỏi lại ngay, đừng gật đầu 「はい」 cho xong. Bị thương khi làm việc, dù nhẹ, cũng phải báo để được bảo hiểm tai nạn lao động (労災).
+
+# customer|🙇|Công việc|Tiếp khách, xin lỗi|接客・お詫び
+W 接客|せっきゃく|tiếp khách
+W 名刺|めいし|danh thiếp
+W 応接室|おうせつしつ|phòng tiếp khách
+W 取引先|とりひきさき|đối tác làm ăn
+W 訪問|ほうもん|thăm, đến gặp
+W 謝罪|しゃざい|tạ lỗi
+W 迷惑|めいわく|phiền toái
+W 対応|たいおう|xử lý, ứng đối
+W 見積もり|みつもり|báo giá, ước tính
+W 値引き|ねびき|bớt giá
+W 検討|けんとう|xem xét
+> 初[はじ]めまして。グエンと申[もう]します。よろしくお願[ねが]いいたします。|Xin chào. Tôi là Nguyễn. Mong được giúp đỡ ạ.
+> 応接室[おうせつしつ]へご案内[あんない]いたします。|Tôi xin dẫn quý khách đến phòng tiếp khách.
+> ご迷惑[めいわく]をおかけして、誠[まこと]に申[もう]し訳[わけ]ございません。|Thành thật xin lỗi vì đã gây phiền cho quý khách.
+> 確認[かくにん]いたしまして、改[あらた]めてご連絡[れんらく]いたします。|Tôi sẽ kiểm tra rồi liên lạc lại ạ.
+> 社内[しゃない]で検討[けんとう]させていただきます。|Xin phép để chúng tôi xem xét trong công ty.
+< もう少[すこ]し安[やす]くなりませんか。|Bớt thêm một chút được không?
+< 頼[たの]んだものと違[ちが]うんですが。|Cái này khác với thứ tôi đặt.
+D 客|届[とど]いた商品[しょうひん]の数[かず]が足[た]りないんですが。|Hàng giao tới bị thiếu số lượng.
+D 担当者|ご迷惑[めいわく]をおかけして申[もう]し訳[わけ]ございません。ご注文番号[ちゅうもんばんごう]を伺[うかが]えますでしょうか。|Xin lỗi vì đã gây phiền cho quý khách. Cho tôi xin mã đơn hàng được không ạ?
+D 客|A102です。明日[あした]使[つか]うので急[いそ]いでいるんです。|A102. Ngày mai dùng nên tôi đang gấp.
+D 担当者|承知[しょうち]いたしました。不足分[ふそくぶん]を本日中[ほんじつちゅう]に発送[はっそう]いたします。|Tôi đã rõ. Chúng tôi sẽ gửi phần còn thiếu ngay trong hôm nay.
+T Đưa danh thiếp bằng hai tay, chữ quay về phía người nhận; nhận xong đặt trên bàn, không nhét túi ngay. 「検討します」 trong đàm phán nhiều khi là lời từ chối khéo.
+
+# payslip|💴|Công việc|Lương, thuế, bảo hiểm|給料・税金・保険
+W 給料|きゅうりょう|tiền lương
+W 給与明細|きゅうよめいさい|bảng lương
+W 手取り|てどり|lương thực nhận
+W 残業代|ざんぎょうだい|tiền làm thêm giờ
+W 控除|こうじょ|khấu trừ
+W 所得税|しょとくぜい|thuế thu nhập
+W 住民税|じゅうみんぜい|thuế cư trú
+W 健康保険|けんこうほけん|bảo hiểm y tế
+W 年金|ねんきん|bảo hiểm hưu trí, lương hưu
+W 年末調整|ねんまつちょうせい|quyết toán thuế cuối năm
+W 源泉徴収票|げんせんちょうしゅうひょう|giấy chứng nhận thu nhập và thuế đã nộp
+> 給与明細[きゅうよめいさい]の見方[みかた]を教[おし]えていただけますか。|Chỉ giúp tôi cách xem bảng lương được không ạ?
+> 先月[せんげつ]の残業代[ざんぎょうだい]が入[はい]っていないようです。|Hình như tiền làm thêm tháng trước chưa được tính ạ.
+> この「控除[こうじょ]」というのは何[なん]ですか。|Mục “khấu trừ” này là gì ạ?
+> 源泉徴収票[げんせんちょうしゅうひょう]をもう一度[いちど]出[だ]していただけますか。|Cấp lại giúp tôi giấy chứng nhận thu nhập được không ạ?
+> 給料[きゅうりょう]の振込先[ふりこみさき]を変[か]えたいんですが。|Tôi muốn đổi tài khoản nhận lương ạ.
+< 給料日[きゅうりょうび]は毎月[まいつき]二十五日[にじゅうごにち]です。|Ngày trả lương là 25 hằng tháng.
+< この書類[しょるい]に記入[きにゅう]して、今月中[こんげつちゅう]に出[だ]してください。|Điền giấy này rồi nộp trong tháng này nhé.
+< 二年目[にねんめ]から住民税[じゅうみんぜい]が引[ひ]かれます。|Từ năm thứ hai sẽ bị trừ thuế cư trú.
+< 家族[かぞく]を養[やしな]っている人[ひと]は、証明書[しょうめいしょ]も必要[ひつよう]です。|Ai đang nuôi gia đình thì cần cả giấy chứng minh.
+D 社員|すみません、今月[こんげつ]の手取[てど]りが先月[せんげつ]より少[すく]ないんですが。|Xin lỗi, lương thực nhận tháng này ít hơn tháng trước ạ.
+D 総務|六月[ろくがつ]から住民税[じゅうみんぜい]が引[ひ]かれるようになったからですね。|Vì từ tháng 6 bắt đầu trừ thuế cư trú đấy.
+D 社員|毎年[まいとし]同[おな]じ金額[きんがく]ですか。|Năm nào cũng bằng nhau ạ?
+D 総務|いいえ、前[まえ]の年[とし]の収入[しゅうにゅう]で決[き]まります。|Không, tính theo thu nhập năm trước.
+D 社員|なるほど、よく分[わ]かりました。ありがとうございます。|Ra vậy, tôi hiểu rồi. Cảm ơn anh/chị.
+T Thuế cư trú tính theo thu nhập năm trước và bắt đầu trừ từ tháng 6, nên năm thứ hai đi làm lương thực nhận thường giảm. Giữ kỹ 源泉徴収票[げんせんちょうしゅうひょう]: cần khi chuyển việc, gia hạn visa, vay mua nhà. Về nước hẳn thì trong vòng 2 năm có thể xin hoàn một phần tiền hưu trí (脱退一時金[だったいいちじきん]).
+
+# leave|📅|Công việc|Xin nghỉ, đổi ca|休みを取る
+W 有給休暇|ゆうきゅうきゅうか|nghỉ phép có lương
+W 欠勤|けっきん|nghỉ làm
+W 早退|そうたい|về sớm
+W 遅刻|ちこく|đi muộn
+W 体調|たいちょう|sức khỏe, thể trạng
+W 申請|しんせい|xin, làm đơn
+W 代わり|かわり|người thay, sự thay thế
+W 夜勤|やきん|ca đêm
+W 帰国|きこく|về nước
+W 引き継ぎ|ひきつぎ|bàn giao
+> 来週[らいしゅう]の金曜日[きんようび]に有給[ゆうきゅう]を取[と]りたいんですが。|Thứ Sáu tuần sau tôi muốn nghỉ phép ạ.
+> 熱[ねつ]があるので、今日[きょう]は休[やす]ませていただけますか。|Tôi bị sốt, hôm nay cho tôi nghỉ được không ạ?
+> 電車[でんしゃ]が止[と]まっていて、二十分[にじゅっぷん]ほど遅[おく]れます。|Tàu đang ngừng chạy nên tôi sẽ đến muộn khoảng 20 phút.
+> 体調[たいちょう]が悪[わる]いので、早退[そうたい]してもよろしいでしょうか。|Tôi không khỏe, xin về sớm được không ạ?
+> 土曜日[どようび]のシフトを代[か]わってもらえませんか。|Làm thay tôi ca thứ Bảy được không?
+> 旧正月[きゅうしょうがつ]に帰国[きこく]したいと思[おも]っています。|Dịp Tết âm lịch tôi muốn về nước.
+< お大事[だいじ]に。病院[びょういん]には行[い]きましたか。|Giữ sức khỏe nhé. Đi khám chưa?
+< 早[はや]めに申請書[しんせいしょ]を出[だ]してください。|Nộp đơn sớm nhé.
+< その日[ひ]は人[ひと]が足[た]りないので、別[べつ]の日[ひ]にできませんか。|Hôm đó thiếu người, đổi sang ngày khác được không?
+< 休[やす]みの前[まえ]に仕事[しごと]の引[ひ]き継[つ]ぎをお願[ねが]いします。|Trước khi nghỉ nhớ bàn giao công việc nhé.
+D 部下|課長[かちょう]、今[いま]、少[すこ]しよろしいですか。|Trưởng phòng ơi, anh/chị có rảnh một chút không ạ?
+D 課長|はい、何[なん]でしょう。|Ừ, có gì thế?
+D 部下|二月[にがつ]に一週間[いっしゅうかん]、有給[ゆうきゅう]をいただいて帰国[きこく]したいのですが。|Tháng 2 tôi muốn xin nghỉ phép một tuần để về nước ạ.
+D 課長|分[わ]かりました。忙[いそが]しい時期[じき]なので、早[はや]めに日[ひ]にちを決[き]めてください。|Được rồi. Lúc đó bận nên chốt ngày sớm nhé.
+D 部下|はい。今週中[こんしゅうちゅう]に申請書[しんせいしょ]を出[だ]します。|Vâng. Trong tuần này tôi nộp đơn ạ.
+T Làm toàn thời gian đủ 6 tháng và đi làm từ 80% số ngày trở lên thì có ít nhất 10 ngày nghỉ phép có lương. Nghỉ ốm đột xuất thì báo trước giờ làm theo cách công ty quy định; không cần kể bệnh quá chi tiết.

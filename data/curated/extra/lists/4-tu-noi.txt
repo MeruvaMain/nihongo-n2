@@ -1,0 +1,41 @@
+# Từ nối câu|Chìa khóa của phần đọc: biết câu sau cùng chiều hay ngược chiều
+しかし||nhưng (ngược chiều, văn viết)|努力[どりょく]した。しかし、結果[けっか]は出[で]なかった。|Tôi đã nỗ lực. Nhưng không có kết quả.
+ところが||thế nhưng (kết quả bất ngờ)|晴[は]れると思[おも]った。ところが、大雨[おおあめ]になった。|Tôi tưởng trời nắng. Thế nhưng lại mưa to.
+だが||nhưng (văn viết, ngắn gọn)|値段[ねだん]は高[たか]い。だが、質[しつ]がいい。|Giá cao. Nhưng chất lượng tốt.
+それでも||dù vậy vẫn|何度[なんど]も失敗[しっぱい]した。それでも諦[あきら]めなかった。|Thất bại nhiều lần. Dù vậy tôi vẫn không bỏ cuộc.
+それなのに||vậy mà (trách, tiếc)|一生懸命[いっしょうけんめい]練習[れんしゅう]した。それなのに負[ま]けた。|Tôi luyện tập hết mình. Vậy mà vẫn thua.
+とはいえ||tuy vậy|春[はる]になった。とはいえ、朝[あさ]はまだ寒[さむ]い。|Đã sang xuân. Tuy vậy buổi sáng vẫn lạnh.
+にもかかわらず||mặc dù thế (văn viết)|雪[ゆき]が激[はげ]しかった。にもかかわらず、全員[ぜんいん]が集[あつ]まった。|Tuyết rơi dữ dội. Mặc dù thế mọi người vẫn đến đủ.
+一方|いっぽう|mặt khác, trong khi đó|兄[あに]は静[しず]かだ。一方[いっぽう]、弟[おとうと]はよくしゃべる。|Anh trai trầm lặng. Trong khi đó em trai nói nhiều.
+それに対して|それにたいして|trái lại, so với điều đó|都市[とし]の人口[じんこう]は増[ふ]えている。それに対[たい]して、農村[のうそん]では減[へ]っている。|Dân số đô thị tăng. Trái lại, ở nông thôn lại giảm.
+反対に|はんたいに|ngược lại|雨[あめ]の日[ひ]は客[きゃく]が少[すく]ない。反対[はんたい]に、晴[は]れると混[こ]む。|Ngày mưa ít khách. Ngược lại, trời nắng thì đông.
+だから||vì vậy (văn nói)|明日[あした]は試験[しけん]だ。だから、今夜[こんや]は早[はや]く寝[ね]る。|Mai thi. Vì vậy tối nay tôi ngủ sớm.
+そのため||vì lý do đó (khách quan)|事故[じこ]があった。そのため、道[みち]が混[こ]んでいる。|Có tai nạn. Vì thế đường đang kẹt.
+したがって||do đó (lập luận, văn viết)|材料費[ざいりょうひ]が上[あ]がった。したがって、値上[ねあ]げは避[さ]けられない。|Giá nguyên liệu tăng. Do đó không tránh khỏi tăng giá.
+それで||thế nên; rồi sao nữa|熱[ねつ]が出[で]た。それで、会社[かいしゃ]を休[やす]んだ。|Tôi bị sốt. Thế nên tôi nghỉ làm.
+そこで||trước tình hình đó (nên làm gì đó)|客[きゃく]が減[へ]った。そこで、新[あたら]しいメニューを考[かんが]えた。|Khách giảm. Trước tình hình đó tôi nghĩ ra thực đơn mới.
+すると||thế là, ngay sau đó thì|ボタンを押[お]した。すると、ドアが開[ひら]いた。|Tôi bấm nút. Thế là cửa mở.
+その結果|そのけっか|kết quả là|毎日[まいにち]歩[ある]いた。その結果[けっか]、五[ご]キロやせた。|Tôi đi bộ mỗi ngày. Kết quả là giảm 5 kg.
+それに||thêm vào đó (văn nói)|この店[みせ]は安[やす]い。それに、店員[てんいん]も親切[しんせつ]だ。|Quán này rẻ. Thêm nữa nhân viên cũng tử tế.
+しかも||hơn nữa, lại còn|彼女[かのじょ]は英語[えいご]が話[はな]せる。しかも、中国語[ちゅうごくご]もできる。|Cô ấy nói được tiếng Anh. Lại còn biết cả tiếng Trung.
+その上|そのうえ|đã thế lại còn|道[みち]に迷[まよ]った。その上[うえ]、雨[あめ]まで降[ふ]ってきた。|Tôi lạc đường. Đã thế trời còn mưa nữa.
+さらに||hơn nữa, thêm nữa|風[かぜ]が強[つよ]くなり、さらに雪[ゆき]も降[ふ]り始[はじ]めた。|Gió mạnh lên, thêm nữa tuyết cũng bắt đầu rơi.
+また||ngoài ra, đồng thời|彼[かれ]は医者[いしゃ]であり、また作家[さっか]でもある。|Anh ấy là bác sĩ, đồng thời là nhà văn.
+つまり||nói cách khác, tức là|母[はは]の姉[あね]、つまり私[わたし]の伯母[おば]が来[く]る。|Chị của mẹ, tức là bác tôi, sẽ đến.
+要するに|ようするに|tóm lại|要[よう]するに、時間[じかん]が足[た]りないということだ。|Tóm lại là không đủ thời gian.
+すなわち||tức là (văn viết)|日本[にほん]の首都[しゅと]、すなわち東京[とうきょう]。|Thủ đô của Nhật, tức là Tokyo.
+例えば|たとえば|ví dụ|果物[くだもの]、例[たと]えばりんごやみかんが好[す]きだ。|Tôi thích trái cây, ví dụ táo hay quýt.
+なぜなら||bởi vì|私[わたし]は反対[はんたい]だ。なぜなら、危険[きけん]だからだ。|Tôi phản đối. Bởi vì nguy hiểm.
+というのも||lý do là vì|最近[さいきん]寝不足[ねぶそく]だ。というのも、隣[となり]が工事中[こうじちゅう]なのだ。|Dạo này tôi thiếu ngủ. Lý do là bên cạnh đang xây dựng.
+ただし||tuy nhiên (kèm điều kiện, ngoại lệ)|入場[にゅうじょう]は無料[むりょう]です。ただし、予約[よやく]が必要[ひつよう]です。|Vào cửa miễn phí. Tuy nhiên cần đặt trước.
+もっとも||nhưng nói cho đúng thì (bổ sung hạn chế)|毎日[まいにち]開[あ]いています。もっとも、正月[しょうがつ]は休[やす]みですが。|Ngày nào cũng mở. Nhưng Tết thì nghỉ.
+なお||ngoài ra xin nói thêm|会議[かいぎ]は三時[さんじ]からです。なお、資料[しりょう]は当日[とうじつ]配[くば]ります。|Họp từ 3 giờ. Ngoài ra tài liệu sẽ phát vào hôm đó.
+ちなみに||nhân tiện nói thêm|この寺[てら]は有名[ゆうめい]だ。ちなみに、入場料[にゅうじょうりょう]は無料[むりょう]だ。|Ngôi chùa này nổi tiếng. Nhân tiện, vào cửa miễn phí.
+ところで||à này, nhân đây (đổi chuyện)|ところで、お父[とう]さんはお元気[げんき]ですか。|À này, bố anh/chị khỏe không?
+さて||nào, vậy thì (chuyển ý)|さて、次[つぎ]の話題[わだい]に移[うつ]りましょう。|Nào, ta chuyển sang chủ đề tiếp theo.
+それでは||vậy thì, nào|それでは、始[はじ]めましょう。|Vậy thì ta bắt đầu nhé.
+または||hoặc|電話[でんわ]またはメールでご連絡[れんらく]ください。|Xin liên lạc bằng điện thoại hoặc email.
+あるいは||hoặc là; hoặc có thể|明日[あした]、あるいは明後日[あさって]には届[とど]くだろう。|Mai hoặc ngày kia chắc sẽ tới.
+それとも||hay là (trong câu hỏi)|コーヒーにしますか、それとも紅茶[こうちゃ]にしますか。|Anh/chị dùng cà phê hay hồng trà?
+むしろ||đúng hơn là, thà|寒[さむ]いというより、むしろ痛[いた]いくらいだ。|Không phải lạnh, mà đúng hơn là buốt.
+いわば||có thể nói như là|この町[まち]は、いわば私[わたし]の第二[だいに]の故郷[ふるさと]だ。|Thị trấn này có thể nói là quê hương thứ hai của tôi.

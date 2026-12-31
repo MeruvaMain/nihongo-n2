@@ -1,0 +1,245 @@
+# rent|🏠|Nhà ở|Thuê nhà|部屋を借りる
+W 不動産屋|ふどうさんや|văn phòng nhà đất
+W 家賃|やちん|tiền thuê nhà
+W 敷金|しききん|tiền cọc
+W 礼金|れいきん|tiền lễ trả chủ nhà (không hoàn lại)
+W 管理費|かんりひ|phí quản lý
+W 保証人|ほしょうにん|người bảo lãnh
+W 契約|けいやく|hợp đồng
+W 間取り|まどり|cách bố trí phòng
+W 日当たり|ひあたり|độ đón nắng
+W 大家|おおや|chủ nhà cho thuê
+W 更新|こうしん|gia hạn, cập nhật
+W 築年数|ちくねんすう|tuổi của tòa nhà
+< ご予算[よさん]はどのくらいですか。|Ngân sách của anh/chị khoảng bao nhiêu ạ?
+< 敷金[しききん]と礼金[れいきん]が一[いっ]か月分[げつぶん]ずつ必要[ひつよう]です。|Cần tiền cọc và tiền lễ mỗi khoản một tháng tiền nhà.
+< 保証会社[ほしょうがいしゃ]の審査[しんさ]がございます。|Có phần xét duyệt của công ty bảo lãnh ạ.
+> 駅[えき]から歩[ある]いて十分[じゅっぷん]以内[いない]の部屋[へや]を探[さが]しています。|Tôi đang tìm phòng cách ga dưới 10 phút đi bộ.
+> 外国人[がいこくじん]でも借[か]りられますか。|Người nước ngoài có thuê được không ạ?
+> 部屋[へや]を見学[けんがく]できますか。|Tôi xem phòng được không ạ?
+> 初期費用[しょきひよう]は全部[ぜんぶ]でいくらになりますか。|Chi phí ban đầu tổng cộng bao nhiêu ạ?
+D 不動産屋|こちらは家賃[やちん]が六万円[ろくまんえん]で、日当[ひあ]たりもいいですよ。|Phòng này tiền thuê 60.000 yên, đón nắng cũng tốt.
+D 客|管理費[かんりひ]は含[ふく]まれていますか。|Đã gồm phí quản lý chưa ạ?
+D 不動産屋|いいえ、別[べつ]に月[つき]三千円[さんぜんえん]かかります。|Chưa, tính riêng mỗi tháng 3.000 yên.
+D 客|そうですか。礼金[れいきん]がない部屋[へや]もありますか。|Vậy à. Có phòng nào không mất tiền lễ không ạ?
+D 不動産屋|はい、駅[えき]から少[すこ]し離[はな]れますが、何件[なんけん]かございます。|Có ạ, hơi xa ga một chút nhưng có vài phòng.
+T Ký hiệu phòng: 1K = một phòng và bếp riêng, 1DK = một phòng và bếp kiêm chỗ ăn, 2LDK = hai phòng ngủ và phòng khách liền bếp. Chụp lại vết hỏng có sẵn ngay ngày dọn vào để khi trả phòng không bị trừ tiền cọc.
+
+# garbage|🗑️|Nhà ở|Đổ rác|ごみの出し方
+W 燃えるごみ|もえるごみ|rác đốt được
+W 燃えないごみ|もえないごみ|rác không đốt được
+W 資源ごみ|しげんごみ|rác tái chế
+W 粗大ごみ|そだいごみ|rác cỡ lớn
+W 分別|ぶんべつ|phân loại rác
+W 収集日|しゅうしゅうび|ngày thu gom
+W 指定|してい|chỉ định, quy định sẵn
+W 空き缶|あきかん|vỏ lon
+W 回収|かいしゅう|thu hồi, thu gom
+W 段ボール|だんボール|bìa các tông
+< ごみは決[き]められた日[ひ]の朝[あさ]八時[はちじ]までに出[だ]してください。|Xin bỏ rác trước 8 giờ sáng của ngày quy định.
+< ペットボトルはキャップとラベルを外[はず]して、中[なか]を洗[あら]ってください。|Chai nhựa thì tháo nắp và nhãn, rửa bên trong.
+> すみません、燃[も]えるごみの日[ひ]は何曜日[なんようび]ですか。|Xin lỗi, ngày đổ rác đốt được là thứ mấy ạ?
+> 古[ふる]い冷蔵庫[れいぞうこ]を捨[す]てたいんですが、どうすればいいですか。|Tôi muốn bỏ cái tủ lạnh cũ, phải làm thế nào ạ?
+> この袋[ふくろ]はどこで買[か]えますか。|Loại túi này mua ở đâu ạ?
+D 近所の人|あら、今日[きょう]は缶[かん]の日[ひ]じゃないわよ。|Ơ, hôm nay không phải ngày đổ lon đâu.
+D 新しい住人|えっ、そうなんですか。すみません、引[ひ]っ越[こ]してきたばかりで。|Ơ, vậy ạ. Xin lỗi, tôi vừa mới chuyển đến.
+D 近所の人|市役所[しやくしょ]で分別[ぶんべつ]の表[ひょう]をもらえるから、壁[かべ]に貼[は]っておくといいわよ。|Ở tòa thị chính có phát bảng phân loại, cứ dán lên tường là tiện.
+D 新しい住人|ありがとうございます。助[たす]かります。|Cảm ơn bác. May quá.
+T Cách phân loại và ngày thu gom khác nhau ở từng thành phố. Rác cỡ lớn (粗大ごみ) phải hẹn trước và mua tem dán; ti vi, tủ lạnh, máy giặt, máy lạnh theo luật tái chế riêng nên không bỏ chung được.
+
+# neighbors|👋|Nhà ở|Hàng xóm, chuyển nhà|引っ越し・近所付き合い
+W 引っ越し|ひっこし|chuyển nhà
+W 挨拶|あいさつ|chào hỏi
+W 隣|となり|bên cạnh
+W 騒音|そうおん|tiếng ồn
+W 苦情|くじょう|lời phàn nàn
+W 回覧板|かいらんばん|tập thông báo chuyền tay trong khu
+W 町内会|ちょうないかい|hội khu phố
+W 水漏れ|みずもれ|rò nước
+W 停電|ていでん|mất điện
+W 管理人|かんりにん|người quản lý tòa nhà
+> 隣[となり]に引[ひ]っ越[こ]してきたグエンと申[もう]します。よろしくお願[ねが]いします。|Tôi là Nguyễn, mới chuyển đến nhà bên cạnh. Mong được giúp đỡ.
+> つまらないものですが、どうぞ。|Có chút quà mọn, mời anh/chị nhận cho.
+> 夜[よる]、少[すこ]し静[しず]かにしていただけると助[たす]かります。|Buổi tối nếu anh/chị giữ yên tĩnh hơn một chút thì tốt quá ạ.
+> 台所[だいどころ]の水[みず]が止[と]まらないんですが、来[き]てもらえますか。|Nước ở bếp không ngừng chảy, anh/chị đến giúp được không?
+< 上[うえ]の階[かい]の足音[あしおと]について、苦情[くじょう]が来[き]ています。|Có người phàn nàn về tiếng chân ở tầng trên.
+< 工事[こうじ]のため、明日[あす]は断水[だんすい]します。|Do sửa chữa, ngày mai sẽ cúp nước.
+D グエン|初[はじ]めまして。昨日[きのう]、203号室[ごうしつ]に引[ひ]っ越[こ]してきたグエンです。|Xin chào. Tôi là Nguyễn, hôm qua mới chuyển đến phòng 203.
+D 隣人|ああ、どうも。田中[たなか]です。ご丁寧[ていねい]にありがとうございます。|À, chào anh/chị. Tôi là Tanaka. Anh/chị chu đáo quá.
+D グエン|分[わ]からないことが多[おお]いと思[おも]いますが、よろしくお願[ねが]いします。|Chắc còn nhiều điều tôi chưa biết, mong được giúp đỡ ạ.
+D 隣人|こちらこそ。困[こま]ったことがあったら、何[なん]でも聞[き]いてください。|Tôi cũng vậy. Có gì khó khăn cứ hỏi nhé.
+T Khi chào hàng xóm, quà nhỏ khoảng 500–1.000 yên như khăn, bánh kẹo là đủ. Nhà có vách mỏng nên tránh giặt đồ, hút bụi sau khoảng 9 giờ tối. Ở chung cư đông người độc thân, nhiều người không đi chào, bỏ qua cũng không sao.
+
+# utilities|💡|Nhà ở|Điện, nước, ga, mạng|電気・ガス・水道・ネット
+W 電気代|でんきだい|tiền điện
+W 水道|すいどう|nước máy
+W 光熱費|こうねつひ|tiền điện, ga, nước
+W 請求書|せいきゅうしょ|giấy đòi tiền, hóa đơn
+W 支払期限|しはらいきげん|hạn thanh toán
+W 口座振替|こうざふりかえ|tự trừ qua tài khoản
+W 解約|かいやく|hủy hợp đồng
+W 開栓|かいせん|mở van (ga, nước)
+W 立ち会い|たちあい|có mặt chứng kiến
+W 節約|せつやく|tiết kiệm
+> 来週[らいしゅう]から電気[でんき]を使[つか]いたいんですが。|Tôi muốn dùng điện từ tuần sau.
+> 引[ひ]っ越[こ]すので、ガスを止[と]めてください。|Tôi chuyển nhà nên xin ngừng ga giúp tôi.
+> インターネットがつながらないんですが。|Mạng internet nhà tôi không vào được.
+< ガスの開栓[かいせん]には立[た]ち会[あ]いが必要[ひつよう]です。|Khi mở ga cần có người ở nhà.
+< お客様番号[きゃくさまばんごう]をお願[ねが]いいたします。|Xin cho tôi mã số khách hàng ạ.
+< ルーターの電源[でんげん]を一度[いちど]切[き]って、入[い]れ直[なお]していただけますか。|Anh/chị tắt nguồn bộ phát wifi một lần rồi bật lại giúp tôi được không?
+D 客|四月一日[しがつついたち]に入居[にゅうきょ]するので、ガスの開栓[かいせん]をお願[ねが]いします。|Ngày 1 tháng 4 tôi dọn vào nên nhờ mở ga giúp.
+D 係員|ありがとうございます。立[た]ち会[あ]いは午前[ごぜん]と午後[ごご]、どちらがよろしいですか。|Cảm ơn quý khách. Quý khách tiện có mặt buổi sáng hay buổi chiều ạ?
+D 客|午後[ごご]でお願[ねが]いします。何分[なんぷん]ぐらいかかりますか。|Cho tôi buổi chiều. Mất khoảng bao nhiêu phút ạ?
+D 係員|二十分[にじゅっぷん]ほどです。当日[とうじつ]、お伺[うかが]いする前[まえ]にお電話[でんわ]いたします。|Khoảng 20 phút ạ. Hôm đó trước khi đến chúng tôi sẽ gọi điện.
+T Điện và nước thường mở được qua mạng, còn ga phải có người ở nhà khi nhân viên đến, nên hẹn trước ít nhất một tuần, nhất là tháng 3 và 4. Hóa đơn giấy có thể trả ngay ở cửa hàng tiện lợi.
+
+# cityhall|🏛️|Thủ tục|Tòa thị chính|市役所で
+W 市役所|しやくしょ|tòa thị chính
+W 窓口|まどぐち|quầy giao dịch
+W 住民票|じゅうみんひょう|giấy xác nhận cư trú
+W 転入届|てんにゅうとどけ|đơn báo chuyển đến
+W 転出届|てんしゅつとどけ|đơn báo chuyển đi
+W 国民健康保険|こくみんけんこうほけん|bảo hiểm y tế quốc dân
+W 年金|ねんきん|lương hưu, bảo hiểm hưu trí
+W 手続き|てつづき|thủ tục
+W 記入|きにゅう|điền vào
+W 身分証明書|みぶんしょうめいしょ|giấy tờ tùy thân
+W 手数料|てすうりょう|lệ phí
+W 委任状|いにんじょう|giấy ủy quyền
+< 本日[ほんじつ]はどのようなご用件[ようけん]でしょうか。|Hôm nay anh/chị cần việc gì ạ?
+< こちらの用紙[ようし]にご記入[きにゅう]ください。|Xin điền vào tờ này ạ.
+< 番号札[ばんごうふだ]を取[と]って、お掛[か]けになってお待[ま]ちください。|Xin lấy số rồi ngồi chờ ạ.
+< 本人確認[ほんにんかくにん]ができる書類[しょるい]をお持[も]ちですか。|Anh/chị có giấy tờ xác nhận nhân thân không ạ?
+> 住民票[じゅうみんひょう]を一通[いっつう]お願[ねが]いします。|Cho tôi một bản giấy xác nhận cư trú.
+> 引[ひ]っ越[こ]してきたので、転入届[てんにゅうとどけ]を出[だ]したいんですが。|Tôi mới chuyển đến nên muốn nộp đơn báo chuyển đến.
+> 書[か]き方[かた]を教[おし]えていただけますか。|Chỉ tôi cách điền được không ạ?
+> 代理[だいり]の人[ひと]でも手続[てつづ]きできますか。|Người đại diện làm thủ tục được không ạ?
+D 職員|番号札[ばんごうふだ]十五番[じゅうごばん]の方[かた]、二番[にばん]の窓口[まどぐち]へどうぞ。|Mời người có số 15 đến quầy số 2.
+D 住民|住所変更[じゅうしょへんこう]の手続[てつづ]きをお願[ねが]いします。|Cho tôi làm thủ tục đổi địa chỉ.
+D 職員|在留[ざいりゅう]カードと転出証明書[てんしゅつしょうめいしょ]はお持[も]ちですか。|Anh/chị có thẻ cư trú và giấy chứng nhận chuyển đi không ạ?
+D 住民|はい、こちらです。保険[ほけん]の手続[てつづ]きも必要[ひつよう]ですか。|Có, đây ạ. Có cần làm thủ tục bảo hiểm nữa không ạ?
+D 職員|会社[かいしゃ]の健康保険[けんこうほけん]に入[はい]っていなければ、三番[さんばん]の窓口[まどぐち]で国民健康保険[こくみんけんこうほけん]にご加入[かにゅう]ください。|Nếu chưa tham gia bảo hiểm của công ty, xin anh/chị đăng ký bảo hiểm y tế quốc dân ở quầy số 3.
+T Chuyển nhà thì phải báo trong vòng 14 ngày kể từ ngày dọn vào; mang theo thẻ cư trú để ghi địa chỉ mới ở mặt sau. Có thẻ My Number thì in được 「住民票」 ngay ở máy của cửa hàng tiện lợi, lệ phí thường rẻ hơn ở quầy.
+
+# bank|🏦|Thủ tục|Ngân hàng|銀行で
+W 口座|こうざ|tài khoản
+W 通帳|つうちょう|sổ tài khoản
+W 暗証番号|あんしょうばんごう|mã PIN
+W 振り込む|ふりこむ|chuyển khoản (vào)
+W 引き出す|ひきだす|rút (tiền)
+W 預金|よきん|tiền gửi ngân hàng
+W 残高|ざんだか|số dư
+W 支店|してん|chi nhánh
+W 送金|そうきん|gửi tiền đi
+W 為替|かわせ|hối đoái
+< ご用件[ようけん]を承[うけたまわ]ります。|Xin cho biết anh/chị cần gì ạ.
+< こちらに暗証番号[あんしょうばんごう]を入力[にゅうりょく]してください。|Xin nhập mã PIN vào đây.
+< 在留期限[ざいりゅうきげん]が近[ちか]い場合[ばあい]は、口座[こうざ]を開[ひら]けないことがあります。|Nếu sắp hết hạn lưu trú thì có khi không mở được tài khoản.
+> 口座[こうざ]を開[ひら]きたいんですが。|Tôi muốn mở tài khoản.
+> 振[ふ]り込[こ]みの手数料[てすうりょう]はいくらですか。|Phí chuyển khoản là bao nhiêu ạ?
+> キャッシュカードをなくしたので、止[と]めてください。|Tôi làm mất thẻ rút tiền, xin khóa giúp tôi.
+> ベトナムへ送金[そうきん]したいんですが、何[なに]が必要[ひつよう]ですか。|Tôi muốn gửi tiền về Việt Nam, cần những gì ạ?
+D 客|口座[こうざ]を開[ひら]きたいのですが、今日[きょう]できますか。|Tôi muốn mở tài khoản, hôm nay làm được không ạ?
+D 行員|はい。在留[ざいりゅう]カードと、お勤[つと]め先[さき]が分[わ]かるものをお持[も]ちですか。|Được ạ. Anh/chị có thẻ cư trú và giấy tờ cho biết nơi làm việc không?
+D 客|はい、社員証[しゃいんしょう]があります。|Có, tôi có thẻ nhân viên.
+D 行員|ありがとうございます。キャッシュカードは一週間[いっしゅうかん]ほどでご自宅[じたく]に届[とど]きます。|Cảm ơn anh/chị. Thẻ rút tiền sẽ gửi tới nhà sau khoảng một tuần.
+T Quầy ngân hàng phần lớn đóng lúc 15 giờ và nghỉ cuối tuần. Mã PIN không ai được hỏi, kể cả người xưng là nhân viên ngân hàng hay cảnh sát. Về nước hẳn thì phải đóng tài khoản; bán hoặc cho người khác dùng tài khoản là phạm pháp.
+
+# post|📮|Thủ tục|Bưu điện|郵便局で
+W 切手|きって|tem
+W 封筒|ふうとう|phong bì
+W 速達|そくたつ|gửi nhanh
+W 書留|かきとめ|gửi bảo đảm
+W 小包|こづつみ|bưu kiện
+W 差出人|さしだしにん|người gửi
+W 宛先|あてさき|nơi nhận
+W 船便|ふなびん|gửi đường biển
+W 航空便|こうくうびん|gửi đường hàng không
+W 重さ|おもさ|trọng lượng
+< 中身[なかみ]は何[なん]ですか。|Bên trong là gì ạ?
+< 航空便[こうくうびん]と船便[ふなびん]、どちらになさいますか。|Anh/chị gửi đường hàng không hay đường biển ạ?
+> これを速達[そくたつ]でお願[ねが]いします。|Cho tôi gửi nhanh cái này.
+> ベトナムまで何日[なんにち]ぐらいかかりますか。|Đến Việt Nam mất khoảng mấy ngày ạ?
+> 百十円[ひゃくじゅうえん]の切手[きって]を五枚[ごまい]ください。|Cho tôi năm con tem 110 yên.
+> 書留[かきとめ]で送[おく]りたいんですが。|Tôi muốn gửi bảo đảm.
+D 客|この小包[こづつみ]をベトナムへ送[おく]りたいんですが。|Tôi muốn gửi bưu kiện này về Việt Nam.
+D 局員|こちらに宛先[あてさき]と中身[なかみ]、金額[きんがく]をご記入[きにゅう]ください。|Xin ghi nơi nhận, đồ bên trong và giá tiền vào đây.
+D 客|はい。一番[いちばん]安[やす]い方法[ほうほう]はどれですか。|Vâng. Cách nào rẻ nhất ạ?
+D 局員|船便[ふなびん]ですが、一[いっ]か月[げつ]以上[いじょう]かかります。|Đường biển ạ, nhưng mất hơn một tháng.
+T Gửi ra nước ngoài thường phải khai thông tin qua mạng trước để in phiếu. Pin rời, bình xịt, nước hoa thường không gửi được bằng đường hàng không. Bưu điện cũng nhận giữ hộ thư khi vắng nhà dài ngày.
+
+# immigration|🪪|Thủ tục|Cục xuất nhập cảnh, visa|入管・在留資格
+W 在留資格|ざいりゅうしかく|tư cách lưu trú
+W 在留期間|ざいりゅうきかん|thời hạn lưu trú
+W 申請|しんせい|nộp đơn xin
+W 許可|きょか|cho phép
+W 永住|えいじゅう|vĩnh trú
+W 変更|へんこう|thay đổi
+W 書類|しょるい|giấy tờ
+W 審査|しんさ|xét duyệt
+W 証明写真|しょうめいしゃしん|ảnh thẻ
+W 課税証明書|かぜいしょうめいしょ|giấy chứng nhận thuế
+W 不許可|ふきょか|không cho phép
+W 追加|ついか|bổ sung, thêm
+> 在留期間[ざいりゅうきかん]の更新[こうしん]をしたいんですが。|Tôi muốn gia hạn thời gian lưu trú.
+> 必要[ひつよう]な書類[しょるい]を教[おし]えてください。|Xin cho biết các giấy tờ cần thiết.
+> 転職[てんしょく]した場合[ばあい]、届[とど]け出[で]は必要[ひつよう]ですか。|Khi đổi chỗ làm có cần khai báo không ạ?
+> 結果[けっか]はいつごろ分[わ]かりますか。|Khoảng khi nào thì có kết quả ạ?
+< 会社[かいしゃ]からの書類[しょるい]が一枚[いちまい]足[た]りません。|Còn thiếu một tờ giấy từ công ty.
+< 結果[けっか]ははがきでお知[し]らせします。|Kết quả sẽ báo bằng bưu thiếp.
+D 申請者|ビザの更新[こうしん]の申請[しんせい]に来[き]ました。|Tôi đến nộp đơn gia hạn visa.
+D 職員|申請書[しんせいしょ]と写真[しゃしん]、課税証明書[かぜいしょうめいしょ]を出[だ]してください。|Cho tôi đơn, ảnh và giấy chứng nhận thuế.
+D 申請者|審査中[しんさちゅう]に在留期限[ざいりゅうきげん]が来[き]てしまうんですが、大丈夫[だいじょうぶ]ですか。|Trong lúc xét thì thẻ của tôi hết hạn, có sao không ạ?
+D 職員|期限前[きげんまえ]に申請[しんせい]していれば、結果[けっか]が出[で]るまで、最長[さいちょう]二[に]か月[げつ]はそのまま日本[にほん]にいられます。|Nếu nộp đơn trước ngày hết hạn thì được ở lại Nhật đến khi có kết quả, lâu nhất là hai tháng.
+T Gia hạn được nộp từ khoảng 3 tháng trước ngày hết hạn. Đổi chỗ làm phải khai báo trong vòng 14 ngày. Quy định có thể thay đổi nên hãy xem lại ở trang của Cục Quản lý xuất nhập cảnh hoặc hỏi phòng nhân sự trước khi nộp.
+
+# mobile|📱|Thủ tục|Điện thoại, hợp đồng mạng|携帯電話の契約
+W 携帯電話|けいたいでんわ|điện thoại di động
+W 契約書|けいやくしょ|bản hợp đồng
+W 料金プラン|りょうきんプラン|gói cước
+W 通話料|つうわりょう|cước gọi
+W 通信量|つうしんりょう|lượng dữ liệu
+W 分割払い|ぶんかつばらい|trả góp
+W 一括払い|いっかつばらい|trả một lần
+W 解約金|かいやくきん|tiền phạt hủy hợp đồng
+W 充電|じゅうでん|sạc pin
+W 画面|がめん|màn hình
+> 今[いま]の番号[ばんごう]のまま、会社[かいしゃ]を変[か]えたいんですが。|Tôi muốn đổi nhà mạng mà giữ nguyên số.
+> 一番[いちばん]安[やす]いプランはどれですか。|Gói nào rẻ nhất ạ?
+> 画面[がめん]が割[わ]れてしまったんですが、修理[しゅうり]できますか。|Màn hình bị vỡ, sửa được không ạ?
+> 途中[とちゅう]で解約[かいやく]すると、お金[かね]がかかりますか。|Hủy giữa chừng có mất tiền không ạ?
+< 一[いっ]か月[げつ]にどのくらいデータをお使[つか]いになりますか。|Mỗi tháng anh/chị dùng khoảng bao nhiêu dữ liệu ạ?
+< 本体[ほんたい]は二十四回[にじゅうよんかい]の分割払[ぶんかつばら]いもできます。|Máy có thể trả góp 24 lần ạ.
+D 店員|どのようなご利用[りよう]が多[おお]いですか。|Anh/chị hay dùng vào việc gì ạ?
+D 客|動画[どうが]をよく見[み]ます。電話[でんわ]はあまりしません。|Tôi hay xem video. Gọi điện thì ít.
+D 店員|それでしたら、二十[にじゅう]ギガのプランがおすすめです。通話料[つうわりょう]は別[べつ]になります。|Vậy thì gói 20 GB là hợp ạ. Cước gọi tính riêng.
+D 客|では、それでお願[ねが]いします。支払[しはら]いは口座振替[こうざふりかえ]にできますか。|Vậy cho tôi gói đó. Trả qua tài khoản được không ạ?
+T Trước khi ký, hỏi rõ 「解約金はかかりますか」 và các dịch vụ kèm theo (オプション) có miễn phí mãi hay chỉ tháng đầu. Trong vòng 8 ngày sau khi ký, nhiều hợp đồng viễn thông có thể xin hủy.
+
+# repair|🔧|Nhà ở|Gọi thợ sửa đồ|修理を頼む
+W 修理|しゅうり|sửa chữa
+W 故障|こしょう|hỏng (máy)
+W 壊れる|こわれる|hỏng, vỡ
+W 水漏れ|みずもれ|rò nước
+W 詰まる|つまる|bị tắc
+W 保証書|ほしょうしょ|phiếu bảo hành
+W 見積もり|みつもり|báo giá
+W 部品|ぶひん|linh kiện
+W 交換|こうかん|thay, đổi
+W 業者|ぎょうしゃ|thợ, bên làm dịch vụ
+> エアコンが動[うご]かなくなりました。|Máy lạnh không chạy nữa.
+> 台所[だいどころ]の水道[すいどう]から水[みず]が漏[も]れています。|Vòi nước trong bếp bị rò.
+> トイレが詰[つ]まって流[なが]れません。|Bồn cầu bị tắc, không trôi.
+> 保証期間[ほしょうきかん]はまだ残[のこ]っていますか。|Còn trong thời hạn bảo hành không?
+> 先[さき]に見積[みつ]もりをお願[ねが]いします。|Cho tôi xin báo giá trước.
+> できれば今日中[きょうじゅう]に来[き]ていただけませんか。|Nếu được, anh/chị đến trong hôm nay được không?
+< いつごろから調子[ちょうし]が悪[わる]いですか。|Máy trục trặc từ khi nào ạ?
+< 買[か]い替[か]えたほうが安[やす]いかもしれません。|Có khi mua mới còn rẻ hơn ạ.
+< 部品[ぶひん]を取[と]り寄[よ]せるので、一週間[いっしゅうかん]ほどかかります。|Phải đặt linh kiện nên mất khoảng một tuần ạ.
+< 明日[あした]の午後[ごご]、ご在宅[ざいたく]ですか。|Chiều mai anh/chị có nhà không ạ?
+D 住人|もしもし、二階[にかい]に住[す]んでいる者[もの]ですが、お湯[ゆ]が出[で]ないんです。|A lô, tôi ở tầng hai, nước nóng không ra ạ.
+D 管理会社|いつからですか。ガスは使[つか]えますか。|Từ khi nào ạ? Ga còn dùng được không?
+D 住人|今朝[けさ]からです。台所[だいどころ]のガスは使[つか]えます。|Từ sáng nay ạ. Ga trong bếp thì dùng được.
+D 管理会社|では、今日[きょう]の三時[さんじ]ごろ、業者[ぎょうしゃ]を行[い]かせます。|Vậy khoảng 3 giờ hôm nay tôi cho thợ đến.
+D 住人|助[たす]かります。よろしくお願[ねが]いします。|May quá. Nhờ anh/chị ạ.
+T Ở nhà thuê, đồ có sẵn trong phòng (máy lạnh, bình nóng lạnh) hỏng thì gọi công ty quản lý trước, đừng tự gọi thợ: phần lớn chủ nhà chịu chi phí. Quảng cáo sửa ống nước giá rất rẻ bỏ trong hộp thư hay bị tính thêm tiền, nên xin báo giá rồi mới cho làm.

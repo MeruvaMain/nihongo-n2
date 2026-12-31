@@ -39,14 +39,19 @@ export function PlacesPage() {
             </span>
             <input type="checkbox" checked={daily} onChange={(e) => void updateSettings({ landmark: e.target.checked ? 'daily' : cur.id })} />
           </label>
-          <div className="place-grid">
-            {LANDMARKS.map((l) => (
-              <button key={l.id} className={l.id === cur.id ? 'on' : ''} aria-pressed={!daily && l.id === cur.id} onClick={() => void updateSettings({ landmark: l.id })}>
-                <SceneThumb id={l.id} />
-                <span>{l.vi}</span>
-              </button>
-            ))}
-          </div>
+          {[true, false].map((street) => (
+            <section key={String(street)}>
+              <h2>{street ? 'Con đường' : 'Danh thắng'}</h2>
+              <div className="place-grid">
+                {LANDMARKS.filter((l) => !!l.street === street).map((l) => (
+                  <button key={l.id} className={l.id === cur.id ? 'on' : ''} aria-pressed={!daily && l.id === cur.id} onClick={() => void updateSettings({ landmark: l.id })}>
+                    <SceneThumb id={l.id} />
+                    <span>{l.vi}</span>
+                  </button>
+                ))}
+              </div>
+            </section>
+          ))}
           <p className="small muted">Cảnh nằm phía sau trang Hôm nay, sáng dần theo phần đã học và thêm một cánh hoa sau mỗi ngày học. Giao diện tối thì cảnh chuyển sang đêm.</p>
         </div>
       </div>

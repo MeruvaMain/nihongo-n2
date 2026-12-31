@@ -28,6 +28,9 @@ export function Ja({ text, furigana = true, className = '' }: { text: string; fu
   );
 }
 
+/** Câu tiếng Việt có xen tiếng Nhật kèm furigana (mẹo, ghi chú): giữ nguyên phông chữ của câu. */
+export const Mixed = ({ text, furigana = true }: { text: string; furigana?: boolean }) => <Furi text={text} furigana={furigana} />;
+
 function Furi({ text, furigana }: { text: string; furigana: boolean }) {
   return (
     <>

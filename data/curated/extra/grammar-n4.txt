@@ -1,0 +1,302 @@
+## te-shimau|〜てしまう|Làm xong hết; lỡ… (tiếc)
++ Vて形 + しまう
+~ Hai nghĩa: làm trọn vẹn, hoặc việc xảy ra ngoài ý muốn. Văn nói rút thành 〜ちゃう／〜じゃう.
+- 宿題[しゅくだい]はもう全部[ぜんぶ]やってしまった。|Bài tập tôi đã làm xong hết rồi.
+- 大事[だいじ]な書類[しょるい]をなくしてしまいました。|Tôi lỡ làm mất giấy tờ quan trọng.
+- ケーキを一人[ひとり]で食[た]べちゃった。|Tôi ăn hết cái bánh một mình mất rồi.
+
+## te-oku|〜ておく|Làm sẵn trước; cứ để nguyên như thế
++ Vて形 + おく
+~ Chuẩn bị cho việc sau này, hoặc giữ nguyên trạng thái. Văn nói rút thành 〜とく／〜どく.
+- 会議[かいぎ]の前[まえ]に資料[しりょう]をコピーしておきます。|Tôi sẽ photo sẵn tài liệu trước cuộc họp.
+- 窓[まど]は開[あ]けておいてください。|Cứ để cửa sổ mở nhé.
+- ビールを冷[ひ]やしておいたよ。|Mình ướp lạnh bia sẵn rồi đấy.
+
+## te-miru|〜てみる|Thử làm xem sao
++ Vて形 + みる
+~ Làm rồi mới biết kết quả. みる ở đây viết bằng kana.
+- この服[ふく]を着[き]てみてもいいですか。|Tôi mặc thử bộ này được không?
+- 日本[にほん]の料理[りょうり]を作[つく]ってみました。|Tôi đã thử nấu món Nhật.
+- 分[わ]からなければ、先生[せんせい]に聞[き]いてみよう。|Không hiểu thì thử hỏi thầy cô xem.
+
+## te-aru|〜てある|Đã được làm sẵn, kết quả còn đó
++ Nが + V(tha động từ)て形 + ある
+~ Có người chủ ý làm và kết quả còn lại. Khác 〜ている của tự động từ: chỉ nêu trạng thái, không nghĩ đến người làm.
+- 壁[かべ]に地図[ちず]が貼[は]ってある。|Trên tường có dán bản đồ.
+- ホテルはもう予約[よやく]してあります。|Khách sạn đã đặt sẵn rồi.
+- 冷蔵庫[れいぞうこ]に飲[の]み物[もの]が入[い]れてある。|Trong tủ lạnh có để sẵn đồ uống.
+
+## te-iru|〜ている（進行・状態）|Đang làm; đang ở trạng thái
++ Vて形 + いる
+~ Động từ kéo dài (書く, 食べる) thì là “đang làm”; động từ thay đổi tức thì (結婚する, 開く, 知る) thì là trạng thái còn lại.
+- 今[いま]、手紙[てがみ]を書[か]いている。|Tôi đang viết thư.
+- 兄[あに]は結婚[けっこん]している。|Anh tôi đã có gia đình.
+- 窓[まど]が開[あ]いている。|Cửa sổ đang mở.
+
+## tara|〜たら|Nếu; khi (xong)… thì
++ Vた形 + ら
++ Aい（bỏ い） + かったら
++ Naな（bỏ な）／N + だったら
+~ Dùng được cho cả điều kiện lẫn “sau khi”. Vế sau được phép là lời nhờ, mệnh lệnh, ý muốn. Vế sau ở quá khứ thì có nghĩa “làm rồi mới phát hiện”.
+- 駅[えき]に着[つ]いたら、電話[でんわ]してください。|Đến ga thì gọi cho tôi.
+- 安[やす]かったら買[か]います。|Nếu rẻ thì tôi mua.
+- 窓[まど]を開[あ]けたら、雪[ゆき]が降[ふ]っていた。|Mở cửa sổ ra thì thấy tuyết đang rơi.
+
+## ba|〜ば|Nếu… thì (điều kiện cần)
++ V: đuôi う → え + ば（行く → 行けば）
++ Aい（bỏ い） + ければ
++ Naな（bỏ な）／N + なら
+~ Nhấn vào điều kiện cần để có kết quả. Vế sau thường không là lời nhờ, mệnh lệnh, trừ khi vế trước chỉ trạng thái (あれば, 〜ければ).
+- この薬[くすり]を飲[の]めば、すぐ治[なお]りますよ。|Uống thuốc này thì khỏi ngay thôi.
+- 時間[じかん]があれば、手伝[てつだ]ってください。|Nếu có thời gian thì giúp tôi nhé.
+- 急[いそ]がなければ、間[ま]に合[あ]わない。|Không nhanh lên thì không kịp.
+
+## to-joken|〜と（条件）|Hễ… thì
++ V辞書形／Vない形 + と
++ Aい + と
++ Naな（bỏ な）／N + だと
+~ Kết quả tự nhiên, lúc nào cũng vậy: máy móc, chỉ đường, thiên nhiên, thói quen. Vế sau không dùng lời nhờ, mệnh lệnh, ý muốn.
+- このボタンを押[お]すと、お湯[ゆ]が出[で]ます。|Bấm nút này thì nước nóng chảy ra.
+- 春[はる]になると、桜[さくら]が咲[さ]く。|Cứ đến mùa xuân là hoa anh đào nở.
+- 角[かど]を右[みぎ]に曲[ま]がると、銀行[ぎんこう]があります。|Rẽ phải ở góc đường là thấy ngân hàng.
+
+## nara|〜なら|Nếu là; nếu nói về… thì
++ V普通形／Aい + なら
++ Naな（bỏ な）／N + なら
+~ Tiếp lời người kia để khuyên, đề nghị. Việc ở vế sau có thể xảy ra trước việc ở vế trước.
+- 京都[きょうと]へ行[い]くなら、秋[あき]がいいですよ。|Nếu đi Kyoto thì mùa thu là đẹp.
+- 寒[さむ]いなら、窓[まど]を閉[し]めましょうか。|Nếu lạnh thì tôi đóng cửa sổ nhé?
+- 田中[たなか]さんなら、もう帰[かえ]りましたよ。|Tanaka thì về rồi đấy.
+
+## temo|〜ても|Dù… cũng
++ Vて形 + も
++ Aい（bỏ い） + くても
++ Naな（bỏ な）／N + でも
+~ Hay đi với いくら, どんなに, もし.
+- 雨[あめ]が降[ふ]っても、試合[しあい]は行[おこな]います。|Dù trời mưa trận đấu vẫn diễn ra.
+- いくら考[かんが]えても、分[わ]からない。|Nghĩ mãi vẫn không hiểu.
+- 高[たか]くても、いい物[もの]を買[か]いたい。|Dù đắt tôi vẫn muốn mua đồ tốt.
+
+## noni|〜のに|Vậy mà; dù… (tiếc, trách)
++ V普通形／Aい + のに
++ Naな／N + な + のに
+~ Kết quả khác điều mong đợi, có ý tiếc, trách hoặc bất ngờ. Vế sau không dùng lời nhờ, mệnh lệnh, ý muốn.
+- 薬[くすり]を飲[の]んだのに、熱[ねつ]が下[さ]がらない。|Đã uống thuốc mà không hạ sốt.
+- 日曜日[にちようび]なのに、仕事[しごと]がある。|Chủ nhật mà vẫn có việc.
+- もっと早[はや]く言[い]ってくれればよかったのに。|Giá mà nói sớm hơn thì tốt rồi.
+
+## node|〜ので|Vì… nên (mềm, lịch sự)
++ V普通形／Aい + ので
++ Naな／N + な + ので
+~ Mềm và khách quan hơn から, hợp khi xin phép, xin lỗi, giải thích với người trên.
+- 頭[あたま]が痛[いた]いので、早退[そうたい]してもいいですか。|Tôi bị đau đầu nên xin về sớm được không ạ?
+- 電車[でんしゃ]が遅[おく]れたので、遅刻[ちこく]しました。|Tàu trễ nên tôi đến muộn.
+- 明日[あした]は休[やす]みなので、ゆっくり寝[ね]ます。|Mai được nghỉ nên tôi sẽ ngủ thoải mái.
+
+## sugiru|〜すぎる|Quá mức
++ Vます形（bỏ ます） + すぎる
++ Aい（bỏ い）／Naな（bỏ な） + すぎる
+~ Thường mang ý không tốt. ない → なさすぎる, いい → よすぎる. Dạng danh từ: 食べすぎ, 飲みすぎ.
+- 昨日[きのう]は飲[の]みすぎた。|Hôm qua tôi uống quá nhiều.
+- このかばんは私[わたし]には高[たか]すぎる。|Cái túi này đắt quá với tôi.
+- 静[しず]かすぎて、少[すこ]し怖[こわ]い。|Yên tĩnh quá nên hơi sợ.
+
+## yasui-nikui|〜やすい／〜にくい|Dễ… / khó…
++ Vます形（bỏ ます） + やすい／にくい
+~ Chia như tính từ đuôi い. にくい thiên về tính chất của vật; づらい thiên về thấy khó chịu khi làm.
+- この靴[くつ]は歩[ある]きやすい。|Đôi giày này dễ đi.
+- 先生[せんせい]の字[じ]は小[ちい]さくて読[よ]みにくい。|Chữ của thầy nhỏ nên khó đọc.
+- 冬[ふゆ]は風邪[かぜ]を引[ひ]きやすい。|Mùa đông dễ bị cảm.
+
+## sou-da-yotai|〜そうだ（様態）|Trông có vẻ; sắp… đến nơi
++ Vます形（bỏ ます） + そうだ
++ Aい（bỏ い）／Naな（bỏ な） + そうだ
+~ Nhìn mà đoán. いい → よさそう, ない → なさそう. Khác 〜そうだ（伝聞） nối với thể thường, nghĩa là “nghe nói”.
+- このケーキ、おいしそう。|Cái bánh này trông ngon quá.
+- 雨[あめ]が降[ふ]りそうだから、傘[かさ]を持[も]っていこう。|Trông sắp mưa nên mang ô đi nào.
+- 久[ひさ]しぶりに会[あ]った祖母[そぼ]は元気[げんき]そうだった。|Lâu ngày gặp lại, bà trông có vẻ khỏe.
+
+## kamoshirenai|〜かもしれない|Có thể, có lẽ
++ V普通形／Aい + かもしれない
++ Naな（bỏ な）／N + かもしれない
+~ Khả năng khoảng một nửa. Văn nói thân mật rút còn 〜かも.
+- 道[みち]が混[こ]んでいるから、遅[おく]れるかもしれない。|Đường đông nên có thể sẽ muộn.
+- 彼[かれ]は来[こ]ないかもしれません。|Có lẽ anh ấy không đến.
+- その話[はなし]は本当[ほんとう]かもしれない。|Chuyện đó có thể là thật.
+
+## darou|〜だろう／〜でしょう|Chắc là; … đúng không?
++ V普通形／Aい + だろう／でしょう
++ Naな（bỏ な）／N + だろう／でしょう
+~ Phỏng đoán chắc hơn かもしれない. Lên giọng ở cuối thì là hỏi để người kia đồng tình.
+- 明日[あした]は晴[は]れるでしょう。|Ngày mai chắc trời nắng.
+- 彼女[かのじょ]はもう着[つ]いただろう。|Chắc cô ấy đã đến rồi.
+- これ、おいしいでしょう？|Cái này ngon đúng không?
+
+## tari-tari|〜たり〜たりする|Nào là… nào là; lúc thì… lúc thì
++ Vた形 + り + Vた形 + り + する
++ Aい（bỏ い） + かったり
++ Naな（bỏ な）／N + だったり
+~ Nêu vài ví dụ trong nhiều việc, không theo thứ tự; hoặc hai trạng thái thay nhau.
+- 休[やす]みの日[ひ]は、本[ほん]を読[よ]んだり映画[えいが]を見[み]たりします。|Ngày nghỉ tôi đọc sách, xem phim.
+- 朝[あさ]から雨[あめ]が降[ふ]ったりやんだりしている。|Từ sáng trời cứ mưa rồi lại tạnh.
+- 日[ひ]によって暑[あつ]かったり寒[さむ]かったりする。|Tùy ngày mà lúc nóng lúc lạnh.
+
+## nagara|〜ながら（同時）|Vừa… vừa
++ Vます形（bỏ ます） + ながら
+~ Cùng một người làm hai việc; việc chính nằm ở vế sau.
+- 音楽[おんがく]を聞[き]きながら勉強[べんきょう]する。|Tôi vừa nghe nhạc vừa học.
+- 働[はたら]きながら大学[だいがく]に通[かよ]っている。|Tôi vừa đi làm vừa học đại học.
+- 歩[ある]きながらスマホを見[み]るのは危[あぶ]ない。|Vừa đi vừa xem điện thoại thì nguy hiểm.
+
+## shi|〜し|Vừa… lại vừa; nào là (nêu lý do)
++ V普通形／Aい + し
++ Naな（bỏ な）／N + だ + し
+~ Kể thêm điểm cùng chiều, thường để đưa ra kết luận. Hay đi với も.
+- この店[みせ]は安[やす]いし、おいしい。|Quán này vừa rẻ vừa ngon.
+- 雨[あめ]も降[ふ]っているし、今日[きょう]は家[いえ]にいよう。|Trời lại còn mưa, hôm nay ở nhà thôi.
+- 彼[かれ]は親切[しんせつ]だし、仕事[しごと]も速[はや]い。|Anh ấy tốt bụng, làm việc lại nhanh.
+
+## ukemi|〜れる／〜られる（受身）|Bị, được (thể bị động)
++ Nhóm 1: đuôi う → あ + れる（読む → 読まれる）
++ Nhóm 2: bỏ る + られる（褒める → 褒められる）
++ する → される、来る → 来[こ]られる
+~ Người tác động đi với に. Tiếng Nhật còn dùng bị động khi chịu phiền vì việc của người khác: 雨に降られる, 隣の人に騒がれる.
+- 先生[せんせい]に褒[ほ]められた。|Tôi được thầy khen.
+- 電車[でんしゃ]の中[なか]で足[あし]を踏[ふ]まれた。|Tôi bị giẫm vào chân trên tàu.
+- この寺[てら]は五百年前[ごひゃくねんまえ]に建[た]てられた。|Ngôi chùa này được xây 500 năm trước.
+
+## shieki|〜せる／〜させる（使役）|Bắt làm; cho phép làm
++ Nhóm 1: đuôi う → あ + せる（行く → 行かせる）
++ Nhóm 2: bỏ る + させる（食べる → 食べさせる）
++ する → させる、来る → 来[こ]させる
+~ Tùy ngữ cảnh là “bắt” hay “cho phép”. Tha động từ: người bị sai đi với に; tự động từ: thường đi với を.
+- 母[はは]は弟[おとうと]に部屋[へや]を掃除[そうじ]させた。|Mẹ bắt em trai dọn phòng.
+- 子[こ]どもを公園[こうえん]で遊[あそ]ばせた。|Tôi cho con chơi ở công viên.
+- 冗談[じょうだん]を言[い]ってみんなを笑[わら]わせた。|Tôi nói đùa làm mọi người cười.
+
+## kanou|〜られる／〜ことができる（可能）|Có thể, làm được
++ Nhóm 1: đuôi う → え + る（書く → 書ける）
++ Nhóm 2: bỏ る + られる（食べる → 食べられる）
++ する → できる、来る → 来[こ]られる
++ V辞書形 + ことができる
+~ Tân ngữ thường đổi を thành が. 〜ことができる trang trọng hơn, hay gặp trong thông báo.
+- 漢字[かんじ]が五百字[ごひゃくじ]ぐらい書[か]けます。|Tôi viết được khoảng 500 chữ Kanji.
+- ここでは写真[しゃしん]を撮[と]ることができません。|Ở đây không được chụp ảnh.
+- 明日[あした]は早[はや]く来[こ]られますか。|Mai anh/chị đến sớm được không?
+
+## juju|〜てあげる／〜てもらう／〜てくれる|Làm cho; nhờ được; được làm cho
++ Vて形 + あげる／もらう／くれる
+~ あげる: mình làm cho người. もらう: mình nhờ và được. くれる: người ta làm cho mình, chủ ngữ là người đó. Với người trên tránh nói thẳng 〜てあげる vì nghe như kể công.
+- 友達[ともだち]が荷物[にもつ]を持[も]ってくれた。|Bạn tôi xách đồ giúp tôi.
+- 日本人[にほんじん]の友達[ともだち]に作文[さくぶん]を直[なお]してもらった。|Tôi nhờ bạn người Nhật sửa bài văn cho.
+- 妹[いもうと]に宿題[しゅくだい]を教[おし]えてあげた。|Tôi chỉ bài tập cho em gái.
+
+## nakereba|〜なければならない／〜なくてはいけない|Phải
++ Vない形（bỏ い） + ければならない／くてはいけない
+~ なければならない thiên về quy định, nghĩa vụ chung; なくてはいけない thiên về trường hợp cụ thể. Văn nói: 〜なきゃ, 〜なくちゃ, 〜ないと.
+- 明日[あした]までに返事[へんじ]をしなければならない。|Tôi phải trả lời trước ngày mai.
+- 薬[くすり]を飲[の]まなくてはいけません。|Phải uống thuốc.
+- もう帰[かえ]らなきゃ。|Tôi phải về rồi.
+
+## nakutemo-ii|〜なくてもいい|Không… cũng được, không cần
++ Vない形（bỏ い） + くてもいい
++ Aい（bỏ い） + くなくてもいい
++ Naな（bỏ な）／N + でなくてもいい
+~ Lịch sự hơn: 〜なくてもかまいません.
+- 明日[あした]は来[こ]なくてもいいです。|Ngày mai không đến cũng được.
+- そんなに急[いそ]がなくてもいいよ。|Không cần vội thế đâu.
+- 高[たか]くなくてもいいから、丈夫[じょうぶ]なのが欲[ほ]しい。|Không cần đắt, tôi muốn cái bền.
+
+## temoii-tewaikenai|〜てもいい／〜てはいけない|Được phép / không được
++ Vて形 + もいい／はいけない
+~ Hỏi phép: 〜てもいいですか. Từ chối thẳng 「いけません」 khá nặng, nên nói 「すみません、ちょっと……」. Văn nói: 〜ちゃだめ.
+- ここに座[すわ]ってもいいですか。|Tôi ngồi đây được không?
+- ここで泳[およ]いではいけません。|Không được bơi ở đây.
+- 試験中[しけんちゅう]に話[はな]してはいけない。|Không được nói chuyện trong giờ thi.
+
+## hou-ga-ii|〜たほうがいい／〜ないほうがいい|Nên / không nên
++ Vた形 + ほうがいい
++ Vない形 + ほうがいい
+~ Lời khuyên khá mạnh: không làm thì có hại. Khuyên nhẹ thì dùng 〜といい, 〜たらどうですか.
+- 早[はや]く病院[びょういん]へ行[い]ったほうがいい。|Nên đi bệnh viện sớm.
+- 無理[むり]をしないほうがいいですよ。|Không nên cố quá đâu.
+- もう少[すこ]し休[やす]んだほうがいいと思[おも]う。|Tôi nghĩ nên nghỉ thêm một chút.
+
+## you-to-omou|〜(よ)うと思う|Định, tính sẽ
++ V意向形 + と思う／と思っている
+~ と思っている: đã tính từ trước và vẫn đang nghĩ vậy; nói ý định của người thứ ba thì phải dùng dạng này.
+- 来年[らいねん]、日本[にほん]へ行[い]こうと思[おも]っています。|Tôi đang tính năm sau đi Nhật.
+- 今夜[こんや]は早[はや]く寝[ね]ようと思[おも]う。|Tối nay tôi định ngủ sớm.
+- 新[あたら]しいパソコンを買[か]おうと思[おも]っています。|Tôi đang tính mua máy tính mới.
+
+## tekuru-teiku|〜てくる／〜ていく|Dần… đến nay / dần… từ nay; làm rồi về, rồi đi
++ Vて形 + くる／いく
+~ Lấy lúc nói làm mốc: くる là thay đổi tiến đến hiện tại, いく là tiếp diễn về sau. Với chuyển động: 買ってくる = đi mua rồi quay lại.
+- 日本語[にほんご]が少[すこ]し分[わ]かるようになってきた。|Tôi dần hiểu được chút tiếng Nhật.
+- これからも人口[じんこう]は減[へ]っていくだろう。|Từ nay về sau dân số chắc còn giảm.
+- ちょっと飲[の]み物[もの]を買[か]ってくる。|Tôi đi mua đồ uống một chút rồi về.
+
+## made-madeni|〜まで／〜までに|Cho đến / trước (hạn)
++ N／V辞書形 + まで
++ N／V辞書形 + までに
+~ まで: hành động kéo dài suốt đến lúc đó. までに: việc phải xong vào một lúc nào đó trước hạn.
+- 五時[ごじ]まで会社[かいしゃ]にいます。|Tôi ở công ty đến 5 giờ.
+- 五時[ごじ]までに終[お]わらせてください。|Hãy làm xong trước 5 giờ.
+- 雨[あめ]がやむまで待[ま]ちましょう。|Đợi đến khi tạnh mưa nhé.
+
+## aida|〜間／〜間に|Trong suốt / trong lúc
++ Vている／Vない形 + 間（に）
++ Nの + 間（に）
+~ 間: việc ở vế sau kéo dài suốt khoảng đó. 間に: việc ở vế sau xảy ra tại một thời điểm trong khoảng đó.
+- 夏休[なつやす]みの間[あいだ]、ずっと祖母[そぼ]の家[いえ]にいた。|Suốt kỳ nghỉ hè tôi ở nhà bà.
+- 留守[るす]の間[あいだ]に荷物[にもつ]が届[とど]いた。|Trong lúc tôi vắng nhà thì hàng tới.
+- 子[こ]どもが寝[ね]ている間[あいだ]に掃除[そうじ]をする。|Tôi dọn nhà trong lúc con ngủ.
+
+## no-koto|〜の／〜こと（名詞化）|Việc… (biến câu thành danh từ)
++ V普通形 + の／こと
+~ Với 見る, 聞く, 待つ, 手伝う thì dùng の. Với 〜ことができる, 趣味は〜ことだ, 〜ことにする thì dùng こと.
+- 朝[あさ]早[はや]く起[お]きるのは大変[たいへん]だ。|Dậy sớm buổi sáng thật vất vả.
+- 友達[ともだち]が歌[うた]っているのを聞[き]いた。|Tôi nghe thấy bạn đang hát.
+- 私[わたし]の趣味[しゅみ]は写真[しゃしん]を撮[と]ることです。|Sở thích của tôi là chụp ảnh.
+
+## ka-douka|〜かどうか／〜か|Có… hay không; (hỏi lồng trong câu)
++ V普通形／Aい／Naな（bỏ な）／N + かどうか
++ 疑問詞 + 普通形 + か
+~ Có từ để hỏi (いつ, どこ, 誰…) thì chỉ dùng か, không có từ để hỏi thì dùng かどうか.
+- 彼[かれ]が来[く]るかどうか分[わ]かりません。|Tôi không biết anh ấy có đến không.
+- いつ出発[しゅっぱつ]するか教[おし]えてください。|Cho tôi biết khi nào khởi hành.
+- サイズが合[あ]うかどうか、着[き]てみてください。|Hãy mặc thử xem có vừa cỡ không.
+
+## yori-hou|〜より／〜ほうが|So với… thì … hơn
++ N1は + N2 + より + 〜
++ N1の／V普通形 + ほうが + 〜
+~ Hỏi chọn một trong hai: Aと Bと どちらが〜ですか. Đáp: Aの ほうが〜.
+- 電車[でんしゃ]のほうがバスより速[はや]い。|Tàu điện nhanh hơn xe buýt.
+- 今年[ことし]は去年[きょねん]より寒[さむ]い。|Năm nay lạnh hơn năm ngoái.
+- 一人[ひとり]で悩[なや]むより、誰[だれ]かに相談[そうだん]したほうがいい。|Thay vì trăn trở một mình, nên hỏi ý kiến ai đó.
+
+## koto-ga-aru|〜たことがある／〜ることがある|Đã từng / có khi
++ Vた形 + ことがある
++ V辞書形／Vない形 + ことがある
+~ Vた + ことがある: kinh nghiệm. V辞書形 + ことがある: thỉnh thoảng xảy ra.
+- 富士山[ふじさん]に登[のぼ]ったことがあります。|Tôi đã từng leo núi Phú Sĩ.
+- 納豆[なっとう]を食[た]べたことがない。|Tôi chưa ăn natto bao giờ.
+- 忙[いそが]しくて、昼[ひる]ご飯[はん]を食[た]べないことがある。|Bận quá nên có khi tôi không ăn trưa.
+
+## toki|〜とき|Khi, lúc
++ V辞書形／Vた形／Vない形 + とき
++ Aい + とき
++ Naな + とき、Nの + とき
+~ V辞書形 + とき: lúc việc đó chưa xong. Vた形 + とき: lúc việc đó đã xong. 国へ帰るとき (lúc sắp về, trên đường về) khác 国へ帰ったとき (lúc đã về tới).
+- 出[で]かけるとき、「行[い]ってきます」と言[い]う。|Khi ra khỏi nhà thì nói “ittekimasu”.
+- 日本[にほん]へ来[き]たとき、日本語[にほんご]が話[はな]せなかった。|Khi tới Nhật tôi chưa nói được tiếng Nhật.
+- 暇[ひま]なとき、遊[あそ]びに来[き]てください。|Khi rảnh đến chơi nhé.
+
+## meirei|〜なさい／〜な／命令形|Hãy… đi; đừng… (ra lệnh)
++ Vます形（bỏ ます） + なさい
++ V辞書形 + な
++ 命令形: nhóm 1 đuôi う → え（行け）, nhóm 2 bỏ る + ろ（食べろ）, しろ, 来[こ]い
+~ なさい: bố mẹ, thầy cô nói. 命令形 và 〜な rất nặng, chủ yếu dùng khi khẩn cấp, cổ vũ, trên biển báo.
+- 早[はや]く寝[ね]なさい。|Ngủ sớm đi con.
+- 危[あぶ]ないから、ここに入[はい]るな。|Nguy hiểm, đừng vào đây.
+- 火事[かじ]だ。逃[に]げろ！|Cháy rồi! Chạy đi!

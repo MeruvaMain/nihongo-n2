@@ -1,0 +1,176 @@
+# train|🚃|Đi lại|Đi tàu điện|電車に乗る
+W 改札|かいさつ|cửa soát vé
+W 切符|きっぷ|vé
+W 乗り換え|のりかえ|đổi tàu
+W 各駅停車|かくえきていしゃ|tàu dừng mọi ga
+W 快速|かいそく|tàu nhanh
+W 終電|しゅうでん|chuyến tàu cuối
+W 定期券|ていきけん|vé tháng
+W 遅延|ちえん|trễ, chậm
+W 遅延証明書|ちえんしょうめいしょ|giấy chứng nhận tàu trễ
+W 優先席|ゆうせんせき|ghế ưu tiên
+W 運賃|うんちん|tiền tàu xe
+W 乗り越し|のりこし|đi quá ga ghi trên vé
+< まもなく、二番線[にばんせん]に電車[でんしゃ]がまいります。|Tàu sắp vào đường ray số 2.
+< 黄色[きいろ]い線[せん]の内側[うちがわ]までお下[さ]がりください。|Xin lùi vào phía trong vạch vàng.
+< 人身事故[じんしんじこ]の影響[えいきょう]で、電車[でんしゃ]が遅[おく]れております。|Do tai nạn có người bị nạn, tàu đang bị chậm.
+< この電車[でんしゃ]は、次[つぎ]の駅[えき]で急行[きゅうこう]の待[ま]ち合[あ]わせをいたします。|Tàu này sẽ dừng ở ga tới để chờ tàu tốc hành.
+> 新宿[しんじゅく]へ行[い]くには、どこで乗[の]り換[か]えればいいですか。|Muốn đi Shinjuku thì đổi tàu ở đâu ạ?
+> この電車[でんしゃ]は横浜[よこはま]に止[と]まりますか。|Tàu này có dừng ở Yokohama không ạ?
+> 電車[でんしゃ]に傘[かさ]を忘[わす]れてしまいました。|Tôi để quên ô trên tàu.
+> ICカードの残高[ざんだか]が足[た]りないようです。|Hình như thẻ IC của tôi không đủ tiền.
+D 客|すみません、間違[まちが]えて反対方向[はんたいほうこう]の電車[でんしゃ]に乗[の]ってしまったんですが。|Xin lỗi, tôi lỡ lên nhầm tàu ngược chiều.
+D 駅員|どちらまで行[い]かれますか。|Quý khách đi đến đâu ạ?
+D 客|上野[うえの]までです。|Tôi đến Ueno.
+D 駅員|それでしたら、向[む]かいの三番線[さんばんせん]の電車[でんしゃ]にお乗[の]りください。改札[かいさつ]を出[で]なければ、このままで大丈夫[だいじょうぶ]です。|Vậy mời quý khách lên tàu ở đường ray số 3 đối diện. Chưa ra cửa soát vé thì cứ thế đi là được ạ.
+D 客|助[たす]かりました。ありがとうございます。|May quá. Cảm ơn bạn.
+T Trên tàu để điện thoại ở chế độ im lặng (「マナーモード」) và không gọi điện. Tàu trễ thì xin 「遅延証明書」 ở cửa soát vé hoặc trên trang web của hãng tàu để nộp công ty, trường học.
+
+# bus|🚌|Đi lại|Xe buýt, taxi|バス・タクシー
+W 停留所|ていりゅうじょ|trạm dừng xe buýt
+W 整理券|せいりけん|phiếu ghi số (lấy lúc lên xe)
+W 前払い|まえばらい|trả tiền trước
+W 後払い|あとばらい|trả tiền sau
+W 両替|りょうがえ|đổi tiền
+W 運転手|うんてんしゅ|tài xế
+W 行き先|ゆきさき|nơi đến
+W 渋滞|じゅうたい|kẹt xe
+W 夜行バス|やこうバス|xe buýt đêm
+W 空車|くうしゃ|xe trống (taxi còn nhận khách)
+< 整理券[せいりけん]をお取[と]りください。|Xin lấy phiếu số.
+< お降[お]りの方[かた]はボタンを押[お]してお知[し]らせください。|Quý khách muốn xuống xin bấm nút báo.
+< バスが止[と]まってから席[せき]をお立[た]ちください。|Xin đợi xe dừng hẳn rồi hãy đứng lên.
+> このバスは市役所[しやくしょ]の前[まえ]を通[とお]りますか。|Xe này có đi qua trước tòa thị chính không ạ?
+> 駅[えき]までいくらぐらいかかりますか。|Đến ga khoảng bao nhiêu tiền ạ?
+> 次[つぎ]の信号[しんごう]を右[みぎ]に曲[ま]がってください。|Đến đèn tín hiệu tới thì rẽ phải giúp tôi.
+> ここで降[お]ろしてください。|Cho tôi xuống đây.
+D 客|駅前[えきまえ]のホテルまでお願[ねが]いします。|Cho tôi đến khách sạn trước ga.
+D 運転手|かしこまりました。この時間[じかん]は道[みち]が混[こ]んでいますが、よろしいですか。|Vâng ạ. Giờ này đường đông, có được không ạ?
+D 客|はい、急[いそ]いでいないので大丈夫[だいじょうぶ]です。|Vâng, tôi không vội nên không sao.
+D 運転手|では、シートベルトをお締[し]めください。|Vậy xin quý khách thắt dây an toàn.
+T Cửa sau của taxi do tài xế đóng mở, khách không cần chạm vào. Ở nhiều vùng, xe buýt lên cửa sau, lấy 「整理券」, khi xuống nhìn bảng số ở đầu xe để biết tiền phải trả.
+
+# directions|🗺️|Đi lại|Hỏi đường, chỉ đường|道を聞く
+W 交差点|こうさてん|ngã tư
+W 信号|しんごう|đèn tín hiệu
+W 横断歩道|おうだんほどう|vạch qua đường
+W 踏切|ふみきり|chỗ đường sắt cắt ngang đường
+W 突き当たり|つきあたり|cuối đường, chỗ hết đường
+W 曲がる|まがる|rẽ
+W 真っすぐ|まっすぐ|thẳng
+W 目印|めじるし|vật làm mốc
+W 徒歩|とほ|đi bộ
+W 迷う|まよう|lạc; phân vân
+> すみません、道[みち]に迷[まよ]ってしまったんですが。|Xin lỗi, tôi bị lạc đường.
+> この住所[じゅうしょ]へはどう行[い]けばいいですか。|Đến địa chỉ này thì đi thế nào ạ?
+> 歩[ある]いてどのくらいかかりますか。|Đi bộ mất khoảng bao lâu ạ?
+< この道[みち]を真[ま]っすぐ行[い]って、二[ふた]つ目[め]の角[かど]を左[ひだり]に曲[ま]がってください。|Đi thẳng đường này, đến góc thứ hai thì rẽ trái.
+< 突[つ]き当[あ]たりを右[みぎ]に行[い]くと、左手[ひだりて]に見[み]えます。|Đến cuối đường đi về bên phải thì thấy ở phía tay trái.
+< コンビニの向[む]かい側[がわ]です。|Ở đối diện cửa hàng tiện lợi.
+D 旅行者|すみません、この近[ちか]くに郵便局[ゆうびんきょく]はありますか。|Xin lỗi, gần đây có bưu điện không ạ?
+D 通行人|ええ、あの信号[しんごう]を渡[わた]って、五十[ごじゅう]メートルぐらい先[さき]の右側[みぎがわ]です。|Có, qua chỗ đèn tín hiệu kia, đi khoảng 50 mét nữa, ở bên phải.
+D 旅行者|信号[しんごう]を渡[わた]って右側[みぎがわ]ですね。ありがとうございます。|Qua đèn tín hiệu rồi ở bên phải đúng không ạ. Cảm ơn anh/chị.
+D 通行人|赤[あか]い看板[かんばん]が目印[めじるし]ですよ。|Bảng hiệu màu đỏ là dấu để nhận ra đấy.
+T Nhắc lại ý chính với 「〜ですね」 để người kia xác nhận. Địa chỉ Nhật đi từ lớn đến nhỏ: tỉnh → quận/thành phố → khu → số lô → số nhà, và phần lớn đường không có tên.
+
+# airport|✈️|Đi lại|Sân bay|空港で
+W 搭乗券|とうじょうけん|thẻ lên máy bay
+W 搭乗口|とうじょうぐち|cửa lên máy bay
+W 手荷物|てにもつ|hành lý xách tay
+W 預ける|あずける|gửi, ký gửi
+W 税関|ぜいかん|hải quan
+W 入国審査|にゅうこくしんさ|kiểm tra nhập cảnh
+W 在留カード|ざいりゅうカード|thẻ cư trú
+W 滞在|たいざい|lưu trú
+W 欠航|けっこう|hủy chuyến
+W 窓側|まどがわ|phía cửa sổ
+W 通路側|つうろがわ|phía lối đi
+< お預[あず]けになるお荷物[にもつ]はございますか。|Quý khách có hành lý ký gửi không ạ?
+< 入国[にゅうこく]の目的[もくてき]は何[なん]ですか。|Mục đích nhập cảnh của anh/chị là gì?
+< 天候不良[てんこうふりょう]のため、出発[しゅっぱつ]が一時間[いちじかん]遅[おく]れます。|Do thời tiết xấu, giờ khởi hành chậm một tiếng.
+> 窓側[まどがわ]の席[せき]をお願[ねが]いできますか。|Cho tôi ghế phía cửa sổ được không?
+> 荷物[にもつ]が出[で]てこないんですが。|Hành lý của tôi không thấy ra.
+> 仕事[しごと]で一年間[いちねんかん]滞在[たいざい]する予定[よてい]です。|Tôi dự định ở lại một năm vì công việc.
+D 係員|パスポートと在留[ざいりゅう]カードをお願[ねが]いします。|Cho tôi xem hộ chiếu và thẻ cư trú.
+D 乗客|はい。乗[の]り継[つ]ぎの時間[じかん]が短[みじか]いのですが、間[ま]に合[あ]いますか。|Đây ạ. Thời gian nối chuyến ngắn, có kịp không ạ?
+D 係員|搭乗口[とうじょうぐち]は十二番[じゅうにばん]です。三十分前[さんじゅっぷんまえ]までにお越[こ]しください。|Cửa lên máy bay là số 12. Xin có mặt trước 30 phút.
+D 乗客|分[わ]かりました。ありがとうございます。|Tôi hiểu rồi. Cảm ơn anh/chị.
+T Người có thẻ cư trú khi rời Nhật tạm thời thì đánh dấu ô “再入国” (tái nhập cảnh) trên phiếu xuất cảnh và xuất trình cả thẻ, để giữ nguyên tư cách lưu trú (quay lại trong vòng 1 năm và trước ngày hết hạn visa).
+
+# hotel|🏨|Đi lại|Khách sạn, nhà trọ kiểu Nhật|ホテル・旅館で
+W 予約|よやく|đặt trước
+W 宿泊|しゅくはく|ngủ lại, lưu trú
+W 素泊まり|すどまり|chỉ ngủ, không kèm bữa ăn
+W 朝食付き|ちょうしょくつき|có kèm bữa sáng
+W 和室|わしつ|phòng kiểu Nhật
+W 浴衣|ゆかた|áo yukata
+W 露天風呂|ろてんぶろ|bồn tắm ngoài trời
+W 受付|うけつけ|quầy tiếp nhận, lễ tân
+W 貴重品|きちょうひん|đồ quý giá
+W 暖房|だんぼう|máy sưởi, sưởi ấm
+< ご予約[よやく]のお名前[なまえ]を伺[うかが]ってもよろしいですか。|Cho tôi hỏi tên đặt phòng được không ạ?
+< 朝食[ちょうしょく]は一階[いっかい]のレストランで、七時[しちじ]から九時半[くじはん]までです。|Bữa sáng ở nhà hàng tầng 1, từ 7 giờ đến 9 giờ rưỡi.
+< チェックアウトは十時[じゅうじ]でございます。|Giờ trả phòng là 10 giờ ạ.
+> 予約[よやく]したグエンですが、チェックインをお願[ねが]いします。|Tôi là Nguyễn, có đặt trước, cho tôi nhận phòng.
+> 荷物[にもつ]を預[あず]かっていただけますか。|Giữ hành lý giúp tôi được không ạ?
+> 部屋[へや]のエアコンが動[うご]かないんですが。|Máy lạnh trong phòng không chạy.
+> 部屋[へや]に鍵[かぎ]を忘[わす]れて出[で]てしまいました。|Tôi ra ngoài mà để quên chìa khóa trong phòng.
+D 受付|いらっしゃいませ。ご宿泊[しゅくはく]でいらっしゃいますか。|Kính chào quý khách. Quý khách nghỉ lại ạ?
+D 客|はい、二泊[にはく]で予約[よやく]しているグエンです。|Vâng, tôi là Nguyễn, đặt hai đêm.
+D 受付|グエン様[さま]、お待[ま]ちしておりました。こちらにご記入[きにゅう]をお願[ねが]いいたします。|Anh/chị Nguyễn, chúng tôi đang chờ quý khách. Xin điền vào đây giúp ạ.
+D 客|大浴場[だいよくじょう]は何時[なんじ]まで使[つか]えますか。|Nhà tắm lớn dùng được đến mấy giờ ạ?
+D 受付|夜[よる]十二時[じゅうにじ]までご利用[りよう]いただけます。|Quý khách dùng được đến 12 giờ đêm ạ.
+T Ở nhà tắm chung, tắm rửa sạch bằng vòi sen trước rồi mới vào bồn, không để khăn nhúng xuống nước. Yukata mặc vạt trái đè lên vạt phải; ngược lại là cách mặc cho người đã mất.
+
+# driving|🚗|Đi lại|Lái xe, đi xe đạp|車・自転車
+W 運転免許|うんてんめんきょ|bằng lái xe
+W 駐車場|ちゅうしゃじょう|bãi đỗ xe
+W 駐輪場|ちゅうりんじょう|chỗ để xe đạp
+W 違反|いはん|vi phạm
+W 罰金|ばっきん|tiền phạt
+W 一方通行|いっぽうつうこう|đường một chiều
+W 一時停止|いちじていし|dừng lại (biển 止まれ)
+W 給油|きゅうゆ|đổ xăng
+W 保険|ほけん|bảo hiểm
+W 歩道|ほどう|vỉa hè
+W 高速道路|こうそくどうろ|đường cao tốc
+< レギュラー満[まん]タンでよろしいですか。|Xăng thường, đổ đầy bình đúng không ạ?
+< 免許証[めんきょしょう]を見[み]せてください。|Cho tôi xem bằng lái.
+> 免許[めんきょ]の切[き]り替[か]えをしたいんですが。|Tôi muốn chuyển đổi bằng lái.
+> ここに自転車[じてんしゃ]を止[と]めてもいいですか。|Để xe đạp ở đây được không ạ?
+> レギュラー、二千円分[にせんえんぶん]お願[ねが]いします。|Cho tôi 2.000 yên xăng thường.
+D 警察官|自転車[じてんしゃ]のライトがついていませんよ。|Đèn xe đạp của anh/chị không sáng kìa.
+D 学生|すみません、電池[でんち]が切[き]れてしまったようです。|Xin lỗi, hình như hết pin rồi ạ.
+D 警察官|夜[よる]は危[あぶ]ないので、今日[きょう]は押[お]して帰[かえ]ってください。防犯登録[ぼうはんとうろく]の番号[ばんごう]も確認[かくにん]しますね。|Ban đêm nguy hiểm nên hôm nay anh/chị dắt xe về nhé. Tôi kiểm tra cả số đăng ký chống trộm nữa.
+D 学生|はい、分[わ]かりました。|Vâng, tôi hiểu rồi.
+T Ở Nhật xe đi bên trái. Vừa đi xe đạp vừa cầm điện thoại, hoặc đi xe sau khi uống rượu, đều bị phạt nặng. Mua xe đạp thì đăng ký chống trộm (防犯登録) ngay tại cửa hàng.
+
+# shinkansen|🚄|Đi lại|Tàu shinkansen|新幹線に乗る
+W 新幹線|しんかんせん|tàu cao tốc
+W 指定席|していせき|ghế đặt trước
+W 自由席|じゆうせき|ghế tự do
+W 窓側|まどがわ|phía cửa sổ
+W 通路側|つうろがわ|phía lối đi
+W 往復|おうふく|khứ hồi
+W 片道|かたみち|một chiều
+W 乗車券|じょうしゃけん|vé đi tàu
+W 特急券|とっきゅうけん|vé tốc hành
+W 車両|しゃりょう|toa tàu
+W 発車|はっしゃ|tàu chạy, khởi hành
+> 東京[とうきょう]まで大人[おとな]二枚[にまい]、指定席[していせき]でお願[ねが]いします。|Cho tôi hai vé người lớn đi Tokyo, ghế đặt trước.
+> 窓側[まどがわ]の席[せき]は空[あ]いていますか。|Ghế phía cửa sổ còn không?
+> もう少[すこ]し遅[おそ]い時間[じかん]に変更[へんこう]できますか。|Đổi sang chuyến muộn hơn một chút được không?
+> 大[おお]きい荷物[にもつ]があるんですが、どこに置[お]けますか。|Tôi có hành lý lớn, để ở đâu được ạ?
+> すみません、ここは私[わたし]の席[せき]だと思[おも]うんですが。|Xin lỗi, tôi nghĩ đây là chỗ của tôi.
+> この列車[れっしゃ]は名古屋[なごや]に止[と]まりますか。|Tàu này có dừng ở Nagoya không?
+< 指定席[していせき]と自由席[じゆうせき]、どちらになさいますか。|Anh/chị lấy ghế đặt trước hay ghế tự do ạ?
+< 往復[おうふく]ですか、片道[かたみち]ですか。|Khứ hồi hay một chiều ạ?
+< あいにく窓側[まどがわ]は満席[まんせき]でございます。|Rất tiếc, phía cửa sổ hết chỗ rồi ạ.
+< 切符[きっぷ]を拝見[はいけん]します。|Cho tôi xem vé ạ.
+< まもなく十三番線[じゅうさんばんせん]に列車[れっしゃ]が参[まい]ります。|Tàu sắp vào đường ray số 13.
+D 客|明日[あした]の朝[あさ]、京都[きょうと]まで一枚[いちまい]お願[ねが]いします。|Sáng mai, cho tôi một vé đi Kyoto.
+D 駅員|何時[なんじ]ごろがよろしいですか。|Khoảng mấy giờ thì được ạ?
+D 客|九時[くじ]ごろで、通路側[つうろがわ]の席[せき]がいいんですが。|Khoảng 9 giờ, tôi muốn ghế phía lối đi.
+D 駅員|九時十二分[くじじゅうにふん]発[はつ]の列車[れっしゃ]がございます。五号車[ごごうしゃ]の七番[ななばん]C席[せき]です。|Có chuyến 9 giờ 12. Toa 5, ghế 7C ạ.
+D 客|では、それにします。カードで払[はら]えますか。|Vậy tôi lấy chuyến đó. Trả bằng thẻ được không?
+T Đi shinkansen thường cần hai phần: 乗車券[じょうしゃけん] (tiền đi đường) và 特急券[とっきゅうけん] (tiền chạy nhanh), có khi gộp trong một tấm. Vali có tổng ba chiều trên 160 cm, đi tuyến Tokaido – Sanyo – Kyushu thì phải đặt trước ghế có chỗ để hành lý lớn.

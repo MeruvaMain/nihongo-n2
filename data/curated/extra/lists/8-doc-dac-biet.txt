@@ -1,0 +1,106 @@
+# Từ có cách đọc đặc biệt|Cả từ đọc theo một cách riêng, không ghép từ âm của từng chữ
+明日|あす|ngày mai (trang trọng hơn あした)|明日[あす]の朝[あさ]、出発[しゅっぱつ]します。|Sáng mai tôi khởi hành.
+昨日|きのう|hôm qua|昨日[きのう]は早[はや]く寝[ね]た。|Hôm qua tôi ngủ sớm.
+今日|きょう|hôm nay|今日[きょう]はいい天気[てんき]だ。|Hôm nay trời đẹp.
+今朝|けさ|sáng nay|今朝[けさ]は六時[ろくじ]に起[お]きた。|Sáng nay tôi dậy lúc 6 giờ.
+今年|ことし|năm nay|今年[ことし]の目標[もくひょう]を立[た]てる。|Đặt mục tiêu cho năm nay.
+一昨日|おととい|hôm kia|一昨日[おととい]、友達[ともだち]に会[あ]った。|Hôm kia tôi gặp bạn.
+明後日|あさって|ngày kia|会議[かいぎ]は明後日[あさって]です。|Cuộc họp vào ngày kia.
+一日|ついたち|ngày mùng một|四月[しがつ]一日[ついたち]に入社[にゅうしゃ]した。|Tôi vào công ty ngày 1 tháng 4.
+二日|ふつか|ngày mùng hai; hai ngày|二日[ふつか]続[つづ]けて雨[あめ]だった。|Mưa hai ngày liền.
+二十日|はつか|ngày hai mươi|給料[きゅうりょう]は毎月[まいつき]二十日[はつか]に出[で]る。|Lương trả vào ngày 20 hằng tháng.
+二十歳|はたち|hai mươi tuổi|来年[らいねん]、二十歳[はたち]になる。|Sang năm tôi tròn hai mươi tuổi.
+一人|ひとり|một người, một mình|一人[ひとり]で旅行[りょこう]した。|Tôi đi du lịch một mình.
+二人|ふたり|hai người|子[こ]どもが二人[ふたり]いる。|Tôi có hai con.
+大人|おとな|người lớn|大人[おとな]は千円[せんえん]です。|Người lớn 1.000 yên.
+叔父|おじ|chú, cậu (em trai của bố mẹ)|叔父[おじ]は父[ちち]の弟[おとうと]だ。|Chú là em trai của bố.
+伯父|おじ|bác trai (anh của bố mẹ)|伯父[おじ]は母[はは]の兄[あに]だ。|Bác là anh trai của mẹ.
+叔母|おば|cô, dì (em gái của bố mẹ)|叔母[おば]は母[はは]の妹[いもうと]だ。|Dì là em gái của mẹ.
+伯母|おば|bác gái (chị của bố mẹ)|伯母[おば]は父[ちち]の姉[あね]だ。|Bác là chị gái của bố.
+息子|むすこ|con trai|息子[むすこ]は高校生[こうこうせい]だ。|Con trai tôi học cấp ba.
+友達|ともだち|bạn bè|友達[ともだち]と映画[えいが]を見[み]た。|Tôi xem phim với bạn.
+従兄弟|いとこ|anh em họ|従兄弟[いとこ]と一緒[いっしょ]に育[そだ]った。|Tôi lớn lên cùng anh em họ.
+仲人|なこうど|người mai mối|部長[ぶちょう]に仲人[なこうど]をお願[ねが]いした。|Tôi nhờ trưởng phòng làm người mai mối.
+迷子|まいご|trẻ lạc|デパートで子[こ]どもが迷子[まいご]になった。|Đứa trẻ bị lạc trong trung tâm thương mại.
+若人|わこうど|thanh niên (văn viết)|全国[ぜんこく]の若人[わこうど]が集[あつ]まった。|Thanh niên cả nước tụ về.
+素人|しろうと|người nghiệp dư|素人[しろうと]には違[ちが]いが分[わ]からない。|Người không chuyên thì không nhận ra khác biệt.
+玄人|くろうと|dân trong nghề|彼[かれ]の料理[りょうり]は玄人[くろうと]並[な]みだ。|Món anh ấy nấu chẳng kém dân trong nghề.
+博士|はかせ|tiến sĩ, người biết rộng|弟[おとうと]は虫[むし]に詳[くわ]しく、「昆虫[こんちゅう]博士[はかせ]」と呼[よ]ばれている。|Em trai tôi rành côn trùng, được gọi là “tiến sĩ côn trùng”.
+乙女|おとめ|thiếu nữ|祖母[そぼ]は今[いま]も乙女[おとめ]のように笑[わら]う。|Bà tôi giờ vẫn cười như thiếu nữ.
+猛者|もさ|tay cừ khôi|全国[ぜんこく]から柔道[じゅうどう]の猛者[もさ]が集[あつ]まった。|Các tay judo cừ khôi khắp nước tụ về.
+お巡りさん|おまわりさん|chú công an (cách gọi thân)|お巡[まわ]りさんに道[みち]を聞[き]いた。|Tôi hỏi đường chú cảnh sát.
+風邪|かぜ|cảm|風邪[かぜ]を引[ひ]いて休[やす]んだ。|Tôi bị cảm nên nghỉ.
+笑顔|えがお|gương mặt tươi cười|笑顔[えがお]で挨拶[あいさつ]する。|Chào với gương mặt tươi cười.
+白髪|しらが|tóc bạc|父[ちち]は白髪[しらが]が増[ふ]えた。|Bố tôi thêm nhiều tóc bạc.
+尻尾|しっぽ|cái đuôi|犬[いぬ]が尻尾[しっぽ]を振[ふ]っている。|Con chó đang vẫy đuôi.
+固唾|かたず|nước bọt (nín thở theo dõi)|みんなが固唾[かたず]をのんで結果[けっか]を見守[みまも]った。|Mọi người nín thở dõi theo kết quả.
+意気地|いくじ|khí phách|自分[じぶん]の意気地[いくじ]のなさが情[なさ]けない。|Tôi thấy xấu hổ vì mình thiếu khí phách.
+真面目|まじめ|nghiêm túc, chăm chỉ|彼[かれ]は真面目[まじめ]に働[はたら]いている。|Anh ấy làm việc chăm chỉ.
+上手|じょうず|giỏi|彼女[かのじょ]は字[じ]が上手[じょうず]だ。|Cô ấy viết chữ đẹp.
+下手|へた|kém|私[わたし]は歌[うた]が下手[へた]だ。|Tôi hát dở.
+真っ赤|まっか|đỏ rực|顔[かお]が真[ま]っ赤[か]になった。|Mặt đỏ bừng.
+真っ青|まっさお|xanh ngắt; tái mét|知[し]らせを聞[き]いて真[ま]っ青[さお]になった。|Nghe tin, mặt tái mét.
+部屋|へや|căn phòng|部屋[へや]を掃除[そうじ]する。|Dọn phòng.
+時計|とけい|đồng hồ|時計[とけい]が五分[ごふん]進[すす]んでいる。|Đồng hồ chạy nhanh 5 phút.
+眼鏡|めがね|kính mắt|眼鏡[めがね]をかけると、よく見[み]える。|Đeo kính vào thì nhìn rõ.
+土産|みやげ|quà mua về|お土産[みやげ]にお菓子[かし]を買[か]った。|Tôi mua bánh kẹo làm quà.
+果物|くだもの|trái cây|果物[くだもの]の中[なか]でりんごが一番[いちばん]好[す]きだ。|Trong các loại quả tôi thích táo nhất.
+八百屋|やおや|tiệm rau quả|八百屋[やおや]で野菜[やさい]を買[か]う。|Mua rau ở tiệm rau quả.
+小豆|あずき|đậu đỏ|小豆[あずき]を煮[に]て、甘[あま]いあんを作[つく]る。|Nấu đậu đỏ làm nhân ngọt.
+雑魚|ざこ|cá tạp; kẻ tép riu|網[あみ]には雑魚[ざこ]しか入[はい]っていなかった。|Trong lưới chỉ có cá tạp.
+浴衣|ゆかた|kimono mùa hè|浴衣[ゆかた]を着[き]て花火[はなび]を見[み]に行[い]った。|Tôi mặc yukata đi xem pháo hoa.
+足袋|たび|tất xỏ ngón|着物[きもの]には足袋[たび]を履[は]く。|Mặc kimono thì đi tất xỏ ngón.
+草履|ぞうり|dép quai Nhật|着物[きもの]に合[あ]う草履[ぞうり]を選[えら]んだ。|Tôi chọn đôi dép hợp với kimono.
+木綿|もめん|vải bông|木綿[もめん]のシャツは汗[あせ]をよく吸[す]う。|Áo vải bông thấm mồ hôi tốt.
+蚊帳|かや|cái màn chống muỗi|昔[むかし]は夏[なつ]になると蚊帳[かや]をつって寝[ね]た。|Ngày xưa đến hè thì mắc màn ngủ.
+仮名|かな|chữ kana|漢字[かんじ]に仮名[かな]を振[ふ]る。|Ghi kana lên chữ Kanji.
+為替|かわせ|hối đoái|為替[かわせ]の変動[へんどう]が輸出[ゆしゅつ]に影響[えいきょう]する。|Biến động tỷ giá ảnh hưởng đến xuất khẩu.
+老舗|しにせ|tiệm lâu đời|京都[きょうと]には百年[ひゃくねん]以上[いじょう]続[つづ]く老舗[しにせ]が多[おお]い。|Kyoto có nhiều tiệm hơn trăm năm tuổi.
+相撲|すもう|sumo|テレビで相撲[すもう]を見[み]る。|Xem sumo trên ti vi.
+竹刀|しない|kiếm tre|剣道[けんどう]では竹刀[しない]を使[つか]う。|Kendo dùng kiếm tre.
+三味線|しゃみせん|đàn shamisen|三味線[しゃみせん]の音[おと]が聞[き]こえる。|Nghe tiếng đàn shamisen.
+神楽|かぐら|múa thần đạo|祭[まつ]りの夜[よる]、神社[じんじゃ]で神楽[かぐら]が行[おこな]われる。|Đêm hội, ở đền có múa kagura.
+山車|だし|xe rước lễ hội|祭[まつ]りで大[おお]きな山車[だし]が町[まち]を回[まわ]る。|Trong lễ hội, xe rước lớn đi khắp phố.
+寄席|よせ|rạp tấu hài|寄席[よせ]で落語[らくご]を聞[き]いた。|Tôi nghe rakugo ở rạp.
+数珠|じゅず|chuỗi hạt|葬式[そうしき]に数珠[じゅず]を持[も]っていく。|Mang chuỗi hạt đến đám tang.
+読経|どきょう|tụng kinh|寺[てら]から読経[どきょう]の声[こえ]が聞[き]こえる。|Từ chùa vọng tiếng tụng kinh.
+鍛冶|かじ|nghề rèn|この町[まち]は昔[むかし]、鍛冶[かじ]で栄[さか]えた。|Thị trấn này xưa phát đạt nhờ nghề rèn.
+景色|けしき|phong cảnh|山[やま]の上[うえ]からの景色[けしき]はすばらしい。|Cảnh nhìn từ trên núi thật tuyệt.
+田舎|いなか|nông thôn, quê|夏休[なつやす]みは田舎[いなか]で過[す]ごした。|Nghỉ hè tôi ở quê.
+芝生|しばふ|bãi cỏ|芝生[しばふ]に座[すわ]って弁当[べんとう]を食[た]べた。|Tôi ngồi trên bãi cỏ ăn cơm hộp.
+清水|しみず|nước suối trong|岩[いわ]の間[あいだ]から清水[しみず]が湧[わ]いている。|Nước trong trào ra từ khe đá.
+砂利|じゃり|sỏi|庭[にわ]に砂利[じゃり]を敷[し]く。|Trải sỏi trong sân.
+河原|かわら|bãi sông|河原[かわら]で石[いし]を拾[ひろ]った。|Tôi nhặt đá ở bãi sông.
+海原|うなばら|biển cả|広[ひろ]い海原[うなばら]を船[ふね]が進[すす]む。|Con tàu đi giữa biển rộng.
+波止場|はとば|bến tàu|波止場[はとば]に船[ふね]が着[つ]いた。|Tàu cập bến.
+梅雨|つゆ|mùa mưa|梅雨[つゆ]の間[あいだ]は洗濯物[せんたくもの]が乾[かわ]きにくい。|Mùa mưa quần áo khó khô.
+五月雨|さみだれ|mưa tháng năm âm lịch|五月雨[さみだれ]は梅雨[つゆ]の雨[あめ]を指[さ]す古[ふる]い言葉[ことば]だ。|“Samidare” là từ cổ chỉ mưa mùa tsuyu.
+時雨|しぐれ|mưa rào cuối thu đầu đông|京都[きょうと]の冬[ふゆ]は時雨[しぐれ]が多[おお]い。|Mùa đông Kyoto hay có mưa bóng mây.
+吹雪|ふぶき|bão tuyết|吹雪[ふぶき]で前[まえ]が見[み]えない。|Bão tuyết nên không nhìn thấy phía trước.
+雪崩|なだれ|tuyết lở|雪崩[なだれ]の危険[きけん]があるので、登山[とざん]は禁止[きんし]だ。|Có nguy cơ tuyết lở nên cấm leo núi.
+紅葉|もみじ|lá đỏ, cây phong|庭[にわ]の紅葉[もみじ]が赤[あか]くなった。|Cây phong trong vườn đã đỏ.
+七夕|たなばた|lễ Thất tịch|七夕[たなばた]に願[ねが]い事[ごと]を書[か]く。|Đêm Thất tịch người ta viết điều ước.
+弥生|やよい|tháng ba (cách gọi cổ)|弥生[やよい]は三月[さんがつ]の古[ふる]い呼[よ]び方[かた]だ。|Yayoi là cách gọi cổ của tháng ba.
+師走|しわす|tháng chạp|師走[しわす]の町[まち]は買[か]い物客[ものきゃく]でにぎわう。|Phố tháng chạp nhộn nhịp người mua sắm.
+日和|ひより|thời tiết (đẹp, hợp để…)|今日[きょう]は絶好[ぜっこう]の行楽[こうらく]日和[びより]だ。|Hôm nay thời tiết tuyệt vời để đi chơi.
+硫黄|いおう|lưu huỳnh|温泉[おんせん]は硫黄[いおう]のにおいがした。|Suối nước nóng có mùi lưu huỳnh.
+息吹|いぶき|hơi thở, sức sống|山[やま]に春[はる]の息吹[いぶき]を感[かん]じる。|Cảm nhận hơi thở mùa xuân trên núi.
+心地|ここち|cảm giác|このソファーは座[すわ]り心地[ごこち]がいい。|Ghế sô pha này ngồi rất êm.
+名残|なごり|dấu vết còn lại, luyến tiếc|この町[まち]には昔[むかし]の名残[なごり]がある。|Thị trấn này còn dấu vết ngày xưa.
+行方|ゆくえ|tung tích, hướng đi|猫[ねこ]の行方[ゆくえ]が分[わ]からない。|Không rõ con mèo đi đâu.
+最寄り|もより|gần nhất|最寄[もよ]りの駅[えき]はどこですか。|Ga gần nhất ở đâu ạ?
+凸凹|でこぼこ|lồi lõm|道[みち]が凸凹[でこぼこ]で歩[ある]きにくい。|Đường lồi lõm khó đi.
+手伝う|てつだう|giúp một tay|母[はは]の料理[りょうり]を手伝[てつだ]う。|Phụ mẹ nấu ăn.
+差し支える|さしつかえる|gây trở ngại|飲[の]み過[す]ぎると、明日[あした]の仕事[しごと]に差[さ]し支[つか]える。|Uống quá thì ảnh hưởng đến việc ngày mai.
+立ち退く|たちのく|dọn đi, rời khỏi|工事[こうじ]のため、住民[じゅうみん]は立[た]ち退[の]くことになった。|Vì công trình nên dân phải dọn đi.
+浮気|うわき|ngoại tình|夫[おっと]の浮気[うわき]が原因[げんいん]で離婚[りこん]した。|Ly hôn vì chồng ngoại tình.
+八百長|やおちょう|dàn xếp tỷ số|試合[しあい]に八百長[やおちょう]の疑[うたが]いがある。|Trận đấu bị nghi dàn xếp.
+野良|のら|đồng ruộng; (chó, mèo) hoang|公園[こうえん]に野良猫[のらねこ]がいる。|Trong công viên có mèo hoang.
+大和|やまと|nước Nhật (cách gọi xưa)|大和[やまと]は日本[にほん]の古[ふる]い呼[よ]び名[な]だ。|Yamato là tên gọi xưa của Nhật.
+欠伸|あくび|cái ngáp|会議中[かいぎちゅう]に欠伸[あくび]が出[で]た。|Tôi ngáp giữa cuộc họp.
+団扇|うちわ|quạt tay|団扇[うちわ]であおぐ。|Quạt bằng quạt tay.
+煙草|たばこ|thuốc lá|父[ちち]は煙草[たばこ]をやめた。|Bố tôi đã bỏ thuốc lá.
+案山子|かかし|bù nhìn|田[た]んぼに案山子[かかし]が立[た]っている。|Bù nhìn đứng giữa ruộng.
+紫陽花|あじさい|cẩm tú cầu|梅雨[つゆ]になると紫陽花[あじさい]が咲[さ]く。|Đến mùa mưa hoa cẩm tú cầu nở.
+向日葵|ひまわり|hoa hướng dương|向日葵[ひまわり]が太陽[たいよう]の方[ほう]を向[む]いている。|Hoa hướng dương quay về phía mặt trời.
+流石|さすが|quả đúng là, thật không hổ|流石[さすが]、プロは違[ちが]うね。|Đúng là dân chuyên nghiệp có khác.

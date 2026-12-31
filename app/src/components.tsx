@@ -5,6 +5,7 @@ import type { Mcq } from './lib/quiz';
 import { Ja, plain } from './lib/text';
 import { hasJapaneseVoice, speak } from './lib/tts';
 import { savedKey, toggleSaved, useSaved, type SavedWord } from './lib/saved';
+import { backTo } from './lib/trail';
 import { Dialogue, ListenStage } from './listening';
 import { Daruma, Petals, Picture } from './visuals';
 
@@ -37,7 +38,7 @@ export function Page({ title, back, children, right, wide }: { title: string; ba
     <div className={`page ${wide ? 'wide' : ''}`}>
       <header className="page-head">
         {back !== undefined && (
-          <button className="btn icon ghost back" onClick={() => (back ? (location.hash = back) : history.back())} aria-label="Quay lại">
+          <button className="btn icon ghost back" onClick={() => (back ? (location.hash = backTo(back)) : history.back())} aria-label="Quay lại">
             ←
           </button>
         )}
@@ -88,6 +89,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
     if (answered) return;
     setPicked(i);
     const ok = i === q.answer;
+    if (q.free) return;
     void logAnswer({
       skill: q.skill,
       correct: ok,
@@ -113,7 +115,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
   // Máy rộng: bên trái là thứ phải nghe hoặc đọc, bên phải là câu hỏi và đáp án. Không có bài nghe/đọc thì câu hỏi nằm bên trái.
   const media = !!(q.audio || q.passage);
   const stem = (!q.audio || q.transcript || answered) && (
-    <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' || /^(conj|keigo)-/.test(q.format) ? 'big' : ''}`}>
+    <div data-nopop={answered ? undefined : ''} className={`stem ${q.format === 'meaning' || q.format === 'kanji-reading' || q.format === 'kanji-meaning' || q.format === 'grammar-meaning' || q.format === 'kanji-pick' || q.format === 'kanji-sound' || /^(conj|keigo)-/.test(q.format) ? 'big' : ''}`}>
       <Ja text={q.stem} furigana={settings.furigana && q.format !== 'kanji-reading'} />
     </div>
   );
@@ -144,7 +146,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
             onClick={() => choose(i)}
             aria-disabled={answered}
           >
-            <span className="num">{i + 1}</span> <span lang={/[\u3040-\u9fff]/.test(o) ? 'ja' : undefined}>{o}</span>
+            <span className="num">{i + 1}</span> {o.includes('[') ? <Ja text={o} furigana={settings.furigana} /> : <span lang={/[\u3040-\u9fff]/.test(o) ? 'ja' : undefined}>{o}</span>}
           </button>
         ))}
       </div>
@@ -189,7 +191,11 @@ export function QuizRunner({ questions, onFinish, onAnswer, title, embed }: { qu
         <div className="score">
           {correct}/{questions.length}
         </div>
-        <p className="muted">{title ?? 'Kết quả'}: đúng {Math.round((100 * correct) / questions.length)}%. Câu sai đã vào sổ lỗi sai.</p>
+        <p className="muted">
+          {questions[0].free
+            ? correct / questions.length >= 0.8 ? 'Nhớ chắc rồi.' : correct / questions.length >= 0.5 ? 'Được quá nửa. Xem lại chỗ sai rồi làm lượt nữa là nhớ.' : 'Lần đầu ai cũng vậy. Xem lại bài rồi làm lượt nữa.'
+            : `${title ?? 'Kết quả'}: đúng ${Math.round((100 * correct) / questions.length)}%. Câu sai đã vào sổ lỗi sai.`}
+        </p>
       </div>
     );
   return (

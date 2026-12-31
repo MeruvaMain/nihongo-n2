@@ -1,0 +1,167 @@
+## kanarazushimo|必ずしも〜ない|Không hẳn lúc nào cũng
++ 必ずしも + 〜とは限らない／〜わけではない／〜とは言えない
+~ Phủ định một phần, luôn đi với dạng phủ định ở cuối.
+- 高[たか]い物[もの]が必[かなら]ずしもいいとは限[かぎ]らない。|Đồ đắt không hẳn lúc nào cũng tốt.
+- 多数[たすう]の意見[いけん]が必[かなら]ずしも正[ただ]しいわけではない。|Ý kiến số đông không hẳn lúc nào cũng đúng.
+- 努力[どりょく]が必[かなら]ずしも報[むく]われるとは言[い]えない。|Không thể nói nỗ lực lúc nào cũng được đền đáp.
+
+## mo-ba-mo|〜も〜ば〜も／〜も〜なら〜も|Vừa… mà cũng vừa…
++ N1も + Vば形／Aければ + N2も
++ N1も + Naな（bỏ な）／N + なら + N2も
+~ Xếp hai điều cùng loại hoặc hai mặt đối nhau.
+- 人生[じんせい]には、いい時[とき]もあれば悪[わる]い時[とき]もある。|Đời người có lúc tốt, cũng có lúc xấu.
+- 彼[かれ]は歌[うた]も上手[じょうず]なら、ダンスも上手[じょうず]だ。|Anh ấy hát hay mà nhảy cũng giỏi.
+- この店[みせ]は味[あじ]もよければ、サービスもいい。|Quán này vị ngon mà phục vụ cũng tốt.
+
+## koto-wa-ga|〜ことは〜が|… thì có …, nhưng
++ V普通形 + ことは + V普通形 + が
++ Aい + ことは + Aい + が
++ Naな + ことは + Naな（bỏ な）+ だが
+~ Lặp lại cùng một từ để thừa nhận một nửa rồi nêu điểm chưa ổn.
+- この本[ほん]は、読[よ]んだことは読[よ]んだが、よく分[わ]からなかった。|Quyển này đọc thì có đọc, nhưng không hiểu lắm.
+- この部屋[へや]は、広[ひろ]いことは広[ひろ]いが、駅[えき]から遠[とお]い。|Phòng này rộng thì có rộng nhưng xa ga.
+- 彼[かれ]の説明[せつめい]は、丁寧[ていねい]なことは丁寧[ていねい]だが、長[なが]すぎる。|Anh ấy giải thích kỹ thì có kỹ, nhưng dài quá.
+
+## ori|〜折（に）／〜折は|Nhân dịp, khi (trang trọng)
++ Vた形／V辞書形 + 折（に）
++ Nの + 折（に）
+~ Trang trọng hơn とき, dùng cho dịp tốt; hay gặp trong thư từ.
+- 近[ちか]くにお越[こ]しの折[おり]は、ぜひお立[た]ち寄[よ]りください。|Khi có dịp đến gần đây, mời anh/chị ghé chơi.
+- 先日[せんじつ]お会[あ]いした折[おり]に、お借[か]りした本[ほん]です。|Đây là cuốn sách tôi mượn nhân dịp gặp hôm trước.
+- 出張[しゅっちょう]の折[おり]に、恩師[おんし]を訪[たず]ねた。|Nhân dịp đi công tác, tôi đến thăm thầy cũ.
+
+## to-douji-ni|〜と同時に|Cùng lúc với; vừa… đồng thời
++ V辞書形／N + と同時に
++ N／Naな（bỏ な） + であると同時に
+~ Hai việc xảy ra gần như một lúc, hoặc hai mặt cùng tồn tại.
+- ベルが鳴[な]ると同時[どうじ]に、学生[がくせい]たちは席[せき]を立[た]った。|Chuông vừa reo là học sinh đứng dậy.
+- 彼[かれ]は医者[いしゃ]であると同時[どうじ]に、作家[さっか]でもある。|Anh ấy là bác sĩ, đồng thời cũng là nhà văn.
+- 卒業[そつぎょう]と同時[どうじ]に結婚[けっこん]した。|Tôi kết hôn ngay khi tốt nghiệp.
+
+## tewa-hanpuku|〜ては（反復）|Cứ… rồi lại
++ Vて形 + は + V
+~ Việc lặp đi lặp lại. Hay dùng cặp đối: 〜ては〜、〜ては〜.
+- 書[か]いては消[け]し、消[け]しては書[か]いた。|Tôi cứ viết rồi xóa, xóa rồi lại viết.
+- 雨[あめ]が降[ふ]ってはやみ、降[ふ]ってはやみしている。|Trời cứ mưa rồi tạnh, mưa rồi lại tạnh.
+- 食[た]べては寝[ね]る生活[せいかつ]は体[からだ]によくない。|Cuộc sống ăn rồi lại ngủ không tốt cho cơ thể.
+
+## teite-wa|〜ては／〜ていては|Nếu cứ… thì (kết quả xấu)
++ Vて形 + は
++ Aい（bỏ い） + くては、Naな（bỏ な）／N + では
+~ Vế sau là điều không hay: 困る, だめだ, 〜ない.
+- そんなに甘[あま]やかしていては、子[こ]どものためにならない。|Cứ nuông chiều như thế thì không tốt cho trẻ.
+- ここで諦[あきら]めては、今[いま]までの努力[どりょく]が無駄[むだ]になる。|Bỏ cuộc ở đây thì nỗ lực đến giờ thành vô ích.
+- こう暗[くら]くては、何[なに]も見[み]えない。|Tối thế này thì chẳng thấy gì.
+
+## te-touzen|〜て当然だ／〜て当たり前だ|… là đương nhiên
++ Vて形／Vなくて + 当然だ
++ Aい（bỏ い） + くて当然だ、Naな（bỏ な）／N + で当然だ
+~ 当たり前 là văn nói hơn.
+- あんなひどいことを言[い]えば、怒[おこ]られて当然[とうぜん]だ。|Nói điều tệ như thế thì bị giận là đương nhiên.
+- 練習[れんしゅう]しなければ、負[ま]けて当[あ]たり前[まえ]だ。|Không luyện tập thì thua là phải.
+- 初[はじ]めてなのだから、できなくて当然[とうぜん]だ。|Lần đầu mà, không làm được là đương nhiên.
+
+## ka-to-iu-to|〜かというと／〜かといえば|Nếu hỏi là… thì
++ 普通形 + かというと／かといえば
++ 疑問詞〜 + かというと
+~ Tự nêu câu hỏi rồi trả lời; hay đi với そうでもない, 必ずしも〜ない. どちらかというと = nếu phải chọn thì.
+- お金[かね]があれば幸[しあわ]せかというと、そうでもない。|Nếu hỏi có tiền thì có hạnh phúc không, thì cũng không hẳn.
+- なぜ遅[おく]れたかというと、道[みち]に迷[まよ]ったからです。|Vì sao tôi muộn ư, là vì tôi bị lạc đường.
+- どちらかといえば、私[わたし]は静[しず]かな場所[ばしょ]のほうが好[す]きだ。|Nếu phải nói thì tôi thích nơi yên tĩnh hơn.
+
+## noda-kara|〜のだから／〜わけだから|Đã… thì đương nhiên là
++ V普通形／Aい + のだから
++ Naな／N + な + のだから
+~ Nêu sự thật cả hai cùng biết để đưa ra lời khuyên, yêu cầu, kết luận.
+- もう大人[おとな]なのだから、自分[じぶん]で決[き]めなさい。|Con là người lớn rồi, tự quyết định đi.
+- せっかく来[き]たのだから、ゆっくりしていってください。|Đã mất công đến rồi thì cứ ở chơi thong thả.
+- 初[はじ]めて作[つく]ったわけだから、うまくいかなくても仕方[しかた]がない。|Vì là lần đầu làm nên không được tốt cũng đành chịu.
+
+## nu|〜ぬ／〜ず（文語の否定）|Không (cách nói cổ còn dùng)
++ Vない形（bỏ ない） + ぬ／ず（する → せぬ／せず）
+~ Chủ yếu gặp trong cụm cố định và văn viết: 思わぬ, 知らぬ間に, 〜ず.
+- 知[し]らぬ間[ま]に、雪[ゆき]が積[つ]もっていた。|Không biết từ lúc nào tuyết đã phủ đầy.
+- 思[おも]わぬ所[ところ]で昔[むかし]の友人[ゆうじん]に会[あ]った。|Tôi gặp bạn cũ ở nơi không ngờ tới.
+- 飲[の]まず食[く]わずで一日[いちにち]働[はたら]いた。|Tôi làm cả ngày không ăn không uống.
+
+## toshite-wa|〜としては|Về phần…; xét là… thì
++ N + としては
+~ Hai nghĩa: đứng ở vị trí của ai; hoặc so với mức thường của loại đó.
+- 会社[かいしゃ]としては、その条件[じょうけん]は受[う]け入[い]れられない。|Về phía công ty, điều kiện đó không chấp nhận được.
+- 私[わたし]としては、反対[はんたい]する理由[りゆう]はない。|Về phần tôi, không có lý do gì phản đối.
+- 彼女[かのじょ]はバレーボールの選手[せんしゅ]としては背[せ]が低[ひく]い。|Xét là vận động viên bóng chuyền thì cô ấy thấp.
+
+## bakari-ni-natte-iru|〜ばかりだ／〜ばかりになっている|Chỉ còn việc…
++ V辞書形 + ばかりだ／ばかりになっている
+~ Đã chuẩn bị xong hết. Cẩn thận: V辞書形 + ばかりだ còn có nghĩa “chỉ ngày càng… (xấu đi)”.
+- 料理[りょうり]は、もう食[た]べるばかりになっている。|Đồ ăn đã sẵn sàng, chỉ còn việc ăn.
+- あとは印刷[いんさつ]するばかりになった。|Giờ chỉ còn việc in.
+- 祖父[そふ]の病気[びょうき]は悪[わる]くなるばかりだ。|Bệnh của ông chỉ ngày càng nặng.
+
+## de-sumu|〜で済む／〜て済む|Chỉ cần… là xong
++ N + で済む
++ Vて形 + 済む
+~ Đỡ tốn công, đỡ nặng hơn tưởng. 〜て済む問題ではない: không phải chuyện cứ… là xong.
+- 電話[でんわ]で済[す]む用事[ようじ]なら、わざわざ行[い]かなくてもいい。|Việc gọi điện là xong thì không cần cất công đi.
+- 謝[あやま]って済[す]む問題[もんだい]ではない。|Đây không phải chuyện xin lỗi là xong.
+- 軽[かる]い怪我[けが]で済[す]んでよかった。|May mà chỉ bị thương nhẹ.
+
+## kara-iu-to|〜からいうと／〜からいって|Xét từ… thì
++ N + からいうと／からいえば／からいって
+~ Nêu chỗ đứng hoặc căn cứ để phán đoán. Gần với 〜からすると, 〜から見ると.
+- 経験[けいけん]からいうと、この方法[ほうほう]が一番[いちばん]早[はや]い。|Xét theo kinh nghiệm thì cách này nhanh nhất.
+- 私[わたし]の立場[たちば]からいって、賛成[さんせい]はできません。|Xét từ vị trí của tôi thì không thể tán thành.
+- 今[いま]の成績[せいせき]からいうと、合格[ごうかく]は難[むずか]しい。|Xét theo điểm hiện nay thì khó đỗ.
+
+## kiri-ga-nai|〜ばきりがない／〜たらきりがない|… thì không biết bao giờ cho hết
++ Vば形／Vた形 + ら + きりがない
+~ きり là giới hạn, điểm dừng.
+- 上[うえ]を見[み]ればきりがない。|Nhìn lên thì không biết đâu là cùng.
+- 欠点[けってん]を挙[あ]げればきりがない。|Kể khuyết điểm ra thì không hết.
+- 文句[もんく]を言[い]い出[だ]したらきりがない。|Bắt đầu phàn nàn thì không bao giờ hết.
+
+## mo-douzen|〜も同然だ|Chẳng khác gì, coi như là
++ N + （も）同然だ
++ Vた形 + も同然だ
+~ Sự thật chưa hẳn vậy nhưng gần như thế.
+- この車[くるま]は新品[しんぴん]も同然[どうぜん]だ。|Chiếc xe này gần như mới.
+- 勝負[しょうぶ]は決[き]まったも同然[どうぜん]だ。|Thắng thua coi như đã định.
+- 彼[かれ]とは家族[かぞく]も同然[どうぜん]の付[つ]き合[あ]いだ。|Tôi với anh ấy thân thiết chẳng khác gì người nhà.
+
+## tai-mono-da|〜たいものだ／〜てほしいものだ|Thật muốn; thật mong
++ Vます形（bỏ ます） + たいものだ
++ Vて形 + ほしいものだ／もらいたいものだ
+~ Mong ước sâu, lâu dài. 〜てほしいものだ nhiều khi là trách nhẹ.
+- 一度[いちど]は宇宙[うちゅう]へ行[い]ってみたいものだ。|Thật muốn một lần thử bay vào vũ trụ.
+- 争[あらそ]いのない世界[せかい]になってほしいものだ。|Thật mong có một thế giới không tranh chấp.
+- 人[ひと]の迷惑[めいわく]も考[かんが]えてもらいたいものだ。|Mong là người ta cũng nghĩ đến phiền toái của người khác.
+
+## kai-ga-aru|〜かいがある／〜かいもなく|Bõ công / uổng công
++ Vた形 + かい（が）ある／かいもなく
++ Nの + かい（が）ある／かいもなく
+~ Vます形 + がい thì là “đáng để”: やりがい (đáng làm), 生きがい (lẽ sống).
+- 努力[どりょく]したかいがあって、合格[ごうかく]できた。|Không uổng công cố gắng, tôi đã đỗ.
+- 応援[おうえん]のかいもなく、チームは負[ま]けてしまった。|Uổng công cổ vũ, đội vẫn thua mất.
+- 一時間[いちじかん]並[なら]んだかいがあった。|Thật bõ công xếp hàng một tiếng.
+
+## kara-dewa-osoi|〜てからでは遅い|Để đến lúc… thì muộn
++ Vて形 + からでは遅い
+~ Khuyên làm trước khi việc xấu xảy ra.
+- 事故[じこ]が起[お]きてからでは遅[おそ]い。|Để xảy ra tai nạn rồi thì muộn mất.
+- 病気[びょうき]になってからでは遅[おそ]いので、早[はや]めに検査[けんさ]を受[う]けよう。|Để bệnh rồi thì muộn, nên đi kiểm tra sớm.
+- 締[し]め切[き]りが過[す]ぎてからでは遅[おそ]いですよ。|Để quá hạn rồi thì muộn đấy.
+
+## houdai|〜放題|Tha hồ, mặc sức; bỏ mặc
++ Vます形（bỏ ます） + 放題
++ Vたい + 放題
+~ Nghĩa tốt: 食べ放題. Nghĩa xấu: để mặc, không ai kìm (荒れ放題).
+- この店[みせ]は二時間[にじかん]食[た]べ放題[ほうだい]だ。|Quán này ăn thoải mái trong hai tiếng.
+- 庭[にわ]の草[くさ]は伸[の]び放題[ほうだい]になっている。|Cỏ trong vườn mọc um tùm không ai cắt.
+- 彼[かれ]は言[い]いたい放題[ほうだい]言[い]って帰[かえ]っていった。|Anh ta nói thỏa thích rồi đi về.
+
+## tewa-naranai|〜てはならない|Không được phép (trang trọng)
++ Vて形 + はならない
+~ Mạnh và trang trọng hơn 〜てはいけない; nói về bổn phận, luật, đạo đức.
+- この事故[じこ]を忘[わす]れてはならない。|Không được quên tai nạn này.
+- 個人[こじん]の情報[じょうほう]を他人[たにん]に漏[も]らしてはならない。|Không được để lộ thông tin cá nhân cho người khác.
+- 二度[にど]と同[おな]じ失敗[しっぱい]を繰[く]り返[かえ]してはならない。|Không được lặp lại cùng một thất bại lần thứ hai.

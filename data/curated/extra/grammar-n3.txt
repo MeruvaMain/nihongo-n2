@@ -1,0 +1,143 @@
+## tatoe-temo|たとえ〜ても|Cho dù… cũng
++ たとえ + Vて形 + も
++ たとえ + Aい（bỏ い） + くても
++ たとえ + Naな（bỏ な）／N + でも
+~ Giả định trường hợp khó nhất mà ý vẫn không đổi. たとえ luôn đi với ても／でも.
+- たとえ失敗[しっぱい]しても、後悔[こうかい]はしない。|Cho dù thất bại tôi cũng không hối hận.
+- たとえ冗談[じょうだん]でも、言[い]ってはいけないことがある。|Dù là đùa cũng có điều không được nói.
+- たとえ親[おや]に反対[はんたい]されても、留学[りゅうがく]するつもりだ。|Dù bố mẹ phản đối tôi vẫn định đi du học.
+
+## hajimeru-tsuzukeru|〜始める／〜続ける／〜終わる／〜出す|Bắt đầu / tiếp tục / xong / bỗng bắt đầu
++ Vます形（bỏ ます） + 始める／続ける／終わる／出す
+~ 〜出す: bắt đầu đột ngột, ngoài ý muốn; không dùng với ý định như 〜ましょう, 〜たい.
+- 雨[あめ]が急[きゅう]に降[ふ]り出[だ]した。|Trời bỗng đổ mưa.
+- 日本語[にほんご]を習[なら]い始[はじ]めて三年[さんねん]になる。|Tôi bắt đầu học tiếng Nhật đã được ba năm.
+- 彼[かれ]は三時間[さんじかん]も歩[ある]き続[つづ]けた。|Anh ấy đi bộ liên tục suốt ba tiếng.
+- この本[ほん]を読[よ]み終[お]わったら貸[か]してあげる。|Đọc xong quyển này mình sẽ cho mượn.
+
+## naosu|〜直す|Làm lại (cho đúng, cho tốt)
++ Vます形（bỏ ます） + 直す
+~ Khác また〜する (lại làm nữa): 直す là làm lại vì lần trước chưa ổn.
+- 間違[まちが]えたので、最初[さいしょ]から書[か]き直[なお]した。|Vì sai nên tôi viết lại từ đầu.
+- もう一度[いちど]計画[けいかく]を考[かんが]え直[なお]そう。|Hãy xem xét lại kế hoạch một lần nữa.
+- 電話[でんわ]がつながらないので、後[あと]でかけ直[なお]します。|Điện thoại không nối được nên lát nữa tôi gọi lại.
+
+## au|〜合う|… lẫn nhau, cùng nhau
++ Vます形（bỏ ます） + 合う
+~ Hai bên cùng làm một việc cho nhau. Danh từ: 話し合い, 助け合い.
+- 困[こま]ったときは助[たす]け合[あ]いましょう。|Lúc khó khăn hãy giúp đỡ lẫn nhau.
+- 納得[なっとく]するまで話[はな]し合[あ]った。|Chúng tôi bàn bạc đến khi thông suốt.
+- 私[わたし]たちは長[なが]い間[あいだ]励[はげ]まし合[あ]ってきた。|Chúng tôi đã động viên nhau suốt thời gian dài.
+
+## ni-oite|〜において／〜における|Ở, tại, trong (trang trọng)
++ N + において
++ N + における + N
+~ Bằng で nhưng trang trọng; chỉ nơi, thời kỳ, lĩnh vực. Không dùng cho việc đời thường như “ăn ở nhà”.
+- 会議[かいぎ]は本社[ほんしゃ]において行[おこな]われます。|Cuộc họp được tổ chức tại trụ sở chính.
+- 現代社会[げんだいしゃかい]における家族[かぞく]の役割[やくわり]を考[かんが]える。|Suy nghĩ về vai trò của gia đình trong xã hội hiện đại.
+- 彼[かれ]は数学[すうがく]において優[すぐ]れた才能[さいのう]を持[も]っている。|Anh ấy có tài năng vượt trội về toán.
+
+## mettani|めったに〜ない|Hiếm khi
++ めったに + Vない形
+~ Tần suất rất thấp nhưng không phải là không bao giờ. めったにない + N: hiếm có.
+- 父[ちち]はめったに怒[おこ]らない。|Bố tôi hiếm khi nổi giận.
+- こんな機会[きかい]はめったにない。|Cơ hội như thế này hiếm lắm.
+- この地方[ちほう]では、めったに雪[ゆき]が降[ふ]らない。|Vùng này hiếm khi có tuyết.
+
+## sukoshimo|少しも〜ない／ちっとも〜ない／全く〜ない|Không… chút nào
++ 少しも／ちっとも／全く + phủ định
+~ ちっとも là văn nói; 全く mạnh và dùng được cả văn viết.
+- 彼[かれ]の話[はなし]は少[すこ]しも面白[おもしろ]くない。|Chuyện của anh ta chẳng thú vị chút nào.
+- いくら練習[れんしゅう]しても、ちっとも上手[じょうず]にならない。|Luyện bao nhiêu cũng chẳng giỏi lên chút nào.
+- その話[はなし]は全[まった]く知[し]りませんでした。|Tôi hoàn toàn không biết chuyện đó.
+
+## shukuyaku|〜ちゃう／〜とく／〜てる／〜ちゃ|Các dạng nói tắt (văn nói)
++ 〜てしまう → 〜ちゃう、〜でしまう → 〜じゃう
++ 〜ておく → 〜とく、〜ている → 〜てる
++ 〜ては → 〜ちゃ、〜では → 〜じゃ
++ 〜なければ → 〜なきゃ、〜なくては → 〜なくちゃ
+~ Rất hay gặp trong phần nghe. Không dùng khi viết hoặc nói trang trọng.
+- 早[はや]くしないと、遅[おく]れちゃうよ。|Không nhanh lên là muộn đấy.
+- それ、そこに置[お]いといて。|Cái đó cứ để đấy giúp mình.
+- そんなこと言[い]っちゃだめだよ。|Không được nói thế đâu.
+
+## to-ii|〜といい／〜たらいい／〜ばいい|Nên…; ước gì…
++ V辞書形 + といい
++ Vた形 + らいい
++ Vば形 + いい
+~ Khuyên nhẹ: 〜するといい. Hỏi cách làm: どうすればいいですか. Mong ước: 〜といいなあ.
+- 困[こま]ったときは、先生[せんせい]に相談[そうだん]するといい。|Khi khó khăn thì nên hỏi thầy cô.
+- どうすればいいですか。|Tôi phải làm sao đây ạ?
+- 明日[あした]、晴[は]れるといいなあ。|Ước gì mai trời nắng.
+
+## te-kurenai|〜てくれない？／〜てもらえませんか|… giúp được không?
++ Vて形 + くれない？／くれませんか
++ Vて形 + もらえない？／もらえませんか
++ Vて形 + いただけませんか
+~ Lịch sự tăng dần: 〜て → 〜てくれない？ → 〜てもらえない？ → 〜てもらえませんか → 〜ていただけませんか.
+- ちょっと手伝[てつだ]ってくれない？|Giúp mình một chút được không?
+- 窓[まど]を閉[し]めてもらえませんか。|Anh/chị đóng cửa sổ giúp tôi được không?
+- もう少[すこ]しゆっくり話[はな]していただけませんか。|Anh/chị nói chậm lại một chút được không ạ?
+
+## hodo|〜ほど（程度）|Đến mức
++ V普通形／Vない形 + ほど
++ Aい／Naな + ほど、N + ほど
+~ Nêu mức độ bằng ví dụ. Gần với くらい nhưng ほど hay dùng cho mức độ cao.
+- 涙[なみだ]が出[で]るほど嬉[うれ]しかった。|Tôi vui đến chảy nước mắt.
+- 立[た]っていられないほど足[あし]が痛[いた]い。|Chân đau đến mức không đứng nổi.
+- 今日[きょう]は死[し]ぬほど疲[つか]れた。|Hôm nay mệt muốn chết.
+
+## hodo-wa-nai|〜ほど〜はない|Không gì… bằng
++ N／V辞書形 + ほど + 〜 + N + はない／はいない
+~ Nói theo cảm nhận của người nói: đó là nhất. Người thì dùng いない.
+- 健康[けんこう]ほど大切[たいせつ]なものはない。|Không gì quan trọng bằng sức khỏe.
+- 彼女[かのじょ]ほど努力[どりょく]する人[ひと]はいない。|Không ai nỗ lực bằng cô ấy.
+- 家族[かぞく]と過[す]ごす時間[じかん]ほど楽[たの]しいものはない。|Không gì vui bằng thời gian bên gia đình.
+
+## to-iwarete-iru|〜と言われている|Người ta nói rằng
++ 普通形 + と言われている
+~ Điều nhiều người cho là vậy, không nêu nguồn cụ thể. Hay gặp trong bài đọc.
+- この水[みず]は体[からだ]にいいと言[い]われている。|Người ta nói nước này tốt cho cơ thể.
+- 日本[にほん]は地震[じしん]が多[おお]い国[くに]だと言[い]われています。|Nhật Bản được cho là nước nhiều động đất.
+- この寺[てら]は千年前[せんねんまえ]に建[た]てられたと言[い]われている。|Người ta nói ngôi chùa này được xây cách đây một nghìn năm.
+
+## tara-dou|〜たらどうですか|Thử… xem sao?
++ Vた形 + らどうですか／らどう？
+~ Gợi ý nhẹ. Lịch sự hơn: 〜たらいかがですか. Nói gằn giọng thì thành trách móc.
+- 少[すこ]し休[やす]んだらどうですか。|Anh/chị nghỉ một chút xem sao?
+- 医者[いしゃ]に診[み]てもらったらどう？|Đi bác sĩ khám thử xem sao?
+- もう一度[いちど]話[はな]し合[あ]ってみたらいかがですか。|Anh/chị thử bàn lại một lần nữa xem sao ạ?
+
+## temo-kamawanai|〜てもかまわない|… cũng được, không sao
++ Vて形 + もかまわない
++ Aい（bỏ い） + くてもかまわない
++ Naな（bỏ な）／N + でもかまわない
+~ Gần với 〜てもいい, thêm ý “tôi không phiền”.
+- ここに車[くるま]を止[と]めてもかまいません。|Đỗ xe ở đây cũng được.
+- 返事[へんじ]は明日[あした]でもかまわない。|Trả lời vào ngày mai cũng được.
+- 間違[まちが]えてもかまわないから、話[はな]してみて。|Sai cũng không sao, cứ nói thử đi.
+
+## mo-shika|〜も／〜しか〜ない（数量）|Tận… / chỉ có…
++ Số lượng + も
++ Số lượng／N + しか + phủ định
+~ も: thấy nhiều. しか〜ない: thấy ít. だけ thì chỉ nêu đúng số lượng, không có cảm giác thiếu.
+- 駅[えき]まで一時間[いちじかん]もかかった。|Đến ga mất tận một tiếng.
+- 財布[さいふ]に百円[ひゃくえん]しかない。|Trong ví chỉ có 100 yên.
+- 昨日[きのう]は三時間[さんじかん]しか寝[ね]ていない。|Hôm qua tôi chỉ ngủ ba tiếng.
+
+## yotei-da|〜予定だ|Theo lịch, dự kiến sẽ
++ V辞書形 + 予定だ
++ Nの + 予定だ
+~ 予定だ: lịch đã sắp. つもりだ: ý định trong lòng người nói. ことになっている: đã được định, quy tắc.
+- 会議[かいぎ]は三時[さんじ]に終[お]わる予定[よてい]だ。|Cuộc họp dự kiến kết thúc lúc 3 giờ.
+- 来月[らいげつ]、大阪[おおさか]へ出張[しゅっちょう]の予定[よてい]です。|Tháng sau tôi có lịch đi công tác Osaka.
+- この飛行機[ひこうき]は九時[くじ]に着[つ]く予定[よてい]です。|Chuyến bay này dự kiến đến lúc 9 giờ.
+
+## you-da-suiryou|〜ようだ（推量）|Hình như, có vẻ là
++ V普通形／Aい + ようだ／みたいだ
++ Naな + ようだ、Nの + ようだ
++ Naな（bỏ な）／N + みたいだ
+~ Đoán dựa trên điều mình thấy, nghe, cảm nhận. みたいだ là văn nói.
+- 誰[だれ]か来[き]たようだ。|Hình như có ai đến.
+- 彼[かれ]は疲[つか]れているみたいだ。|Có vẻ anh ấy đang mệt.
+- この店[みせ]は人気[にんき]があるようですね。|Có vẻ quán này đông khách nhỉ.

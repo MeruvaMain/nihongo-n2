@@ -1,0 +1,179 @@
+# konbini|🏪|Ăn uống, mua sắm|Cửa hàng tiện lợi|コンビニで
+W 会計|かいけい|tính tiền, thanh toán
+W 袋|ふくろ|túi
+W 温める|あたためる|hâm nóng
+W 箸|はし|đũa
+W 割引|わりびき|giảm giá
+W 期限|きげん|thời hạn
+W 並ぶ|ならぶ|xếp hàng
+W お釣り|おつり|tiền thối
+W 収入印紙|しゅうにゅういんし|tem thuế (dán lên giấy tờ)
+W 払い込み|はらいこみ|việc nộp tiền (hóa đơn, phí)
+< お弁当[べんとう]は温[あたた]めますか。|Cơm hộp có hâm nóng không ạ?
+< 袋[ふくろ]はご利用[りよう]ですか。|Quý khách có dùng túi không ạ?
+< お箸[はし]は何膳[なんぜん]お付[つ]けしますか。|Quý khách lấy mấy đôi đũa ạ?
+< お次[つぎ]の方[かた]、こちらのレジへどうぞ。|Mời khách tiếp theo sang quầy này ạ.
+> はい、温[あたた]めてください。|Vâng, hâm nóng giúp tôi.
+> 袋[ふくろ]は結構[けっこう]です。|Tôi không cần túi.
+> 支払[しはら]いはカードでお願[ねが]いします。|Tôi thanh toán bằng thẻ.
+> この荷物[にもつ]を送[おく]りたいんですが。|Tôi muốn gửi kiện hàng này.
+D 店員|いらっしゃいませ。お弁当[べんとう]は温[あたた]めますか。|Kính chào quý khách. Cơm hộp có hâm nóng không ạ?
+D 客|はい、お願[ねが]いします。あと、ホットコーヒーのSを一[ひと]つください。|Vâng, nhờ bạn. Cho tôi thêm một cà phê nóng cỡ S.
+D 店員|かしこまりました。袋[ふくろ]はご利用[りよう]ですか。|Vâng ạ. Quý khách có dùng túi không ạ?
+D 客|いえ、袋[ふくろ]は結構[けっこう]です。|Không, tôi không cần túi.
+D 店員|お会計[かいけい]、七百二十円[ななひゃくにじゅうえん]でございます。|Của quý khách hết 720 yên ạ.
+D 客|カードでお願[ねが]いします。|Cho tôi trả bằng thẻ.
+T 「結構です」 trong câu trả lời thường nghĩa là “không cần”. Muốn đồng ý thì nói 「お願いします」 cho rõ. Túi nhựa ở quầy phần lớn tính tiền.
+
+# supermarket|🛒|Ăn uống, mua sắm|Siêu thị|スーパーで
+W 売り場|うりば|quầy bán hàng
+W 特売|とくばい|bán giá đặc biệt
+W 半額|はんがく|nửa giá
+W 賞味期限|しょうみきげん|hạn dùng ngon nhất (hàng để lâu)
+W 消費期限|しょうひきげん|hạn phải dùng (đồ mau hỏng)
+W 税込み|ぜいこみ|đã gồm thuế
+W 税抜き|ぜいぬき|chưa gồm thuế
+W 冷凍食品|れいとうしょくひん|thực phẩm đông lạnh
+W 国産|こくさん|hàng trong nước
+W 品切れ|しなぎれ|hết hàng
+< ポイントカードはお持[も]ちですか。|Quý khách có thẻ tích điểm không ạ?
+< あちらの機械[きかい]でお支払[しはら]いください。|Mời quý khách thanh toán ở máy đằng kia.
+< 申[もう]し訳[わけ]ございません。ただいま品切[しなぎ]れです。|Xin lỗi quý khách, hiện đã hết hàng ạ.
+> すみません、醤油[しょうゆ]はどこにありますか。|Xin lỗi, nước tương ở đâu ạ?
+> これは豚肉[ぶたにく]が入[はい]っていますか。|Cái này có thịt lợn không ạ?
+> もう少[すこ]し小[ちい]さいサイズはありますか。|Có cỡ nhỏ hơn một chút không ạ?
+> レシートをもらえますか。|Cho tôi xin hóa đơn được không?
+D 客|すみません、卵[たまご]の売[う]り場[ば]はどこですか。|Xin lỗi, quầy trứng ở đâu ạ?
+D 店員|三番[さんばん]の通路[つうろ]の奥[おく]にございます。|Ở cuối lối đi số 3 ạ.
+D 客|ありがとうございます。今日[きょう]は特売[とくばい]ですよね。|Cảm ơn bạn. Hôm nay có bán giá đặc biệt đúng không?
+D 店員|はい、お一人様[ひとりさま]一[ひと]パックまで、百五十円[ひゃくごじゅうえん]です。|Vâng, mỗi khách tối đa một vỉ, giá 150 yên ạ.
+T Đồ ăn làm sẵn và cơm hộp thường được dán nhãn 「20%引き」 rồi 「半額」 vào buổi tối, gần giờ đóng cửa. 「賞味期限」 qua rồi vẫn có thể ăn được, còn 「消費期限」 qua rồi thì không nên ăn.
+
+# restaurant|🍜|Ăn uống, mua sắm|Quán ăn|食堂・レストランで
+W 注文|ちゅうもん|gọi món, đặt hàng
+W 定食|ていしょく|suất cơm có canh và món phụ
+W 大盛り|おおもり|suất lớn
+W おかわり|おかわり|thêm lượt nữa (cơm, nước)
+W 相席|あいせき|ngồi chung bàn với khách lạ
+W 満席|まんせき|hết chỗ
+W 食券|しょっけん|phiếu gọi món mua ở máy
+W 禁煙|きんえん|cấm hút thuốc
+W 辛口|からくち|vị cay; (rượu) không ngọt
+W 日替わり|ひがわり|đổi theo ngày (món trong ngày)
+< 何名様[なんめいさま]ですか。|Quý khách đi mấy người ạ?
+< ご注文[ちゅうもん]はお決[き]まりですか。|Quý khách đã chọn món chưa ạ?
+< 少々[しょうしょう]お待[ま]ちください。|Xin quý khách chờ một chút.
+< ただいま満席[まんせき]ですので、こちらにお名前[なまえ]を書[か]いてお待[ま]ちください。|Hiện đã hết chỗ, mời quý khách ghi tên vào đây và chờ ạ.
+> おすすめは何[なん]ですか。|Món nào nên thử ạ?
+> 卵[たまご]アレルギーがあるんですが、これは大丈夫[だいじょうぶ]ですか。|Tôi bị dị ứng trứng, món này có ăn được không ạ?
+> ご飯[はん]を少[すく]なめにしてください。|Cho tôi ít cơm thôi.
+> お会計[かいけい]をお願[ねが]いします。|Cho tôi tính tiền.
+> 別々[べつべつ]に払[はら]えますか。|Chúng tôi trả riêng được không ạ?
+D 店員|いらっしゃいませ。何名様[なんめいさま]ですか。|Kính chào quý khách. Quý khách đi mấy người ạ?
+D 客|二人[ふたり]です。禁煙席[きんえんせき]をお願[ねが]いします。|Hai người. Cho tôi chỗ không hút thuốc.
+D 店員|こちらへどうぞ。ご注文[ちゅうもん]がお決[き]まりになりましたら、お呼[よ]びください。|Mời quý khách đi lối này. Khi nào chọn món xong xin gọi chúng tôi.
+D 客|すみません、日替[ひが]わり定食[ていしょく]を二[ふた]つください。一[ひと]つは大盛[おおも]りで。|Xin lỗi, cho hai suất cơm trong ngày. Một suất lớn nhé.
+D 店員|かしこまりました。お飲[の]み物[もの]は食前[しょくぜん]と食後[しょくご]、どちらになさいますか。|Vâng ạ. Đồ uống quý khách dùng trước hay sau bữa ăn ạ?
+D 客|食後[しょくご]にお願[ねが]いします。|Cho tôi sau bữa ăn.
+T Nước lọc và khăn ướt thường miễn phí, và Nhật không có thói quen để tiền boa. Muốn gọi nhân viên thì nói 「すみません」 hoặc bấm chuông trên bàn.
+
+# izakaya|🍻|Ăn uống, mua sắm|Quán nhậu izakaya|居酒屋で
+W 乾杯|かんぱい|cạn ly
+W 飲み放題|のみほうだい|uống thoải mái theo giờ
+W 食べ放題|たべほうだい|ăn thoải mái
+W お通し|おとおし|món khai vị tự mang ra (có tính tiền)
+W 割り勘|わりかん|chia đều tiền
+W 幹事|かんじ|người đứng ra tổ chức
+W 二次会|にじかい|tăng hai
+W 二日酔い|ふつかよい|say đến hôm sau, choáng sau khi say
+W 枝豆|えだまめ|đậu nành luộc
+W 焼き鳥|やきとり|gà xiên nướng
+< お飲[の]み物[もの]からお伺[うかが]いします。|Xin phép hỏi đồ uống trước ạ.
+< ラストオーダーのお時間[じかん]ですが、ご注文[ちゅうもん]はございますか。|Đến giờ gọi món cuối rồi ạ, quý khách có gọi gì thêm không?
+> とりあえず生[なま]ビールを三[みっ]つお願[ねが]いします。|Trước mắt cho ba bia tươi.
+> お酒[さけ]は飲[の]めないので、ウーロン茶[ちゃ]にします。|Tôi không uống được rượu nên lấy trà ô long.
+> 今日[きょう]は割[わ]り勘[かん]にしましょう。|Hôm nay chia đều nhé.
+> お先[さき]に失礼[しつれい]します。終電[しゅうでん]があるので。|Tôi xin phép về trước, sợ lỡ chuyến tàu cuối.
+D 先輩|みんな、飲[の]み物[もの]は来[き]た？それじゃ、今週[こんしゅう]もお疲[つか]れ様[さま]でした。乾杯[かんぱい]！|Mọi người có đồ uống cả chưa? Vậy thì, tuần này mọi người vất vả rồi. Cạn ly!
+D 全員|乾杯[かんぱい]！|Cạn ly!
+D 後輩|先輩[せんぱい]、もう一杯[いっぱい]いかがですか。|Anh uống thêm một ly nữa nhé?
+D 先輩|ありがとう。でも、明日[あした]早[はや]いから、これで最後[さいご]にするよ。|Cảm ơn em. Nhưng mai anh phải dậy sớm nên ly này là ly cuối.
+T 「お通し」 là món nhỏ mang ra dù không gọi, tính vài trăm yên mỗi người, coi như phí chỗ ngồi. Khi cụng ly với cấp trên, nhiều người hạ ly mình thấp hơn một chút. Không uống rượu thì cứ nói thẳng, không ai coi là thất lễ.
+
+# clothes|👕|Ăn uống, mua sắm|Mua quần áo|服を買う
+W 試着|しちゃく|mặc thử
+W 試着室|しちゃくしつ|phòng thử đồ
+W 返品|へんぴん|trả hàng
+W 交換|こうかん|đổi
+W 在庫|ざいこ|hàng tồn kho, còn hàng
+W 色違い|いろちがい|cùng mẫu khác màu
+W 似合う|にあう|hợp (với người mặc)
+W 丈|たけ|độ dài (áo, quần)
+W 袖|そで|tay áo
+W 裾上げ|すそあげ|lên gấu quần
+< 何[なに]かお探[さが]しですか。|Quý khách đang tìm gì ạ?
+< よろしければ、ご試着[しちゃく]もできますので。|Nếu muốn quý khách có thể mặc thử ạ.
+< サイズはいかがですか。|Cỡ này có vừa không ạ?
+> 見[み]ているだけです。ありがとうございます。|Tôi chỉ xem thôi. Cảm ơn bạn.
+> 試着[しちゃく]してもいいですか。|Tôi mặc thử được không?
+> もう一[ひと]つ大[おお]きいサイズはありますか。|Có cỡ lớn hơn một cỡ không?
+> これの色違[いろちが]いはありますか。|Mẫu này có màu khác không?
+> サイズが合[あ]わなかったので、交換[こうかん]していただけますか。|Cỡ không vừa, bạn đổi giúp tôi được không?
+D 客|すみません、このジャケットを試着[しちゃく]したいんですが。|Xin lỗi, tôi muốn thử chiếc áo khoác này.
+D 店員|どうぞ、こちらの試着室[しちゃくしつ]をお使[つか]いください。いかがですか。|Mời quý khách dùng phòng thử này. Áo thế nào ạ?
+D 客|袖[そで]が少[すこ]し長[なが]いですね。一[ひと]つ小[ちい]さいサイズはありますか。|Tay áo hơi dài. Có cỡ nhỏ hơn một cỡ không?
+D 店員|在庫[ざいこ]を確認[かくにん]してまいります。少々[しょうしょう]お待[ま]ちください。|Tôi đi kiểm tra hàng trong kho ạ. Xin quý khách chờ một chút.
+T Vào phòng thử đồ thì cởi giày trước. Muốn đổi hoặc trả hàng thì giữ hóa đơn và để nguyên mác; nhiều nơi chỉ nhận trong vòng 7 ngày đến một tháng, hàng giảm giá có thể không được đổi.
+
+# online|📦|Ăn uống, mua sắm|Mua hàng qua mạng, nhận hàng|宅配便・通販
+W 宅配便|たくはいびん|dịch vụ giao hàng tận nhà
+W 配達|はいたつ|giao hàng
+W 不在票|ふざいひょう|giấy báo lúc giao vắng nhà
+W 再配達|さいはいたつ|giao lại
+W 送料|そうりょう|phí gửi
+W 着払い|ちゃくばらい|người nhận trả phí
+W 代引き|だいびき|nhận hàng trả tiền
+W 置き配|おきはい|để hàng trước cửa
+W 届く|とどく|đến nơi, được giao tới
+W 印鑑|いんかん|con dấu cá nhân
+< お届[とど]け物[もの]です。こちらにサインをお願[ねが]いします。|Có hàng giao ạ. Xin ký vào đây giúp tôi.
+< ご希望[きぼう]の時間帯[じかんたい]はございますか。|Quý khách muốn nhận vào khung giờ nào ạ?
+> 再配達[さいはいたつ]をお願[ねが]いしたいんですが。|Tôi muốn nhờ giao lại.
+> 明日[あした]の午前中[ごぜんちゅう]に届[とど]けてもらえますか。|Sáng mai giao cho tôi được không?
+> 注文[ちゅうもん]した商品[しょうひん]がまだ届[とど]いていません。|Hàng tôi đặt vẫn chưa tới.
+> 届[とど]いた商品[しょうひん]が壊[こわ]れていました。|Hàng giao tới bị hỏng.
+D 客|もしもし、不在票[ふざいひょう]が入[はい]っていたので、再配達[さいはいたつ]をお願[ねが]いします。|A lô, có giấy báo vắng nhà nên tôi muốn nhờ giao lại.
+D 係員|お問[と]い合[あ]わせ番号[ばんごう]をお願[ねが]いいたします。|Xin cho tôi số tra cứu ạ.
+D 客|一二三四[いちにさんよん]の五六七八[ごろくななはち]です。今夜[こんや]の七時[しちじ]以降[いこう]は大丈夫[だいじょうぶ]ですか。|1234-5678 ạ. Sau 7 giờ tối nay được không?
+D 係員|はい、十九時[じゅうくじ]から二十一時[にじゅういちじ]の間[あいだ]にお届[とど]けいたします。|Vâng, chúng tôi sẽ giao trong khoảng 19 đến 21 giờ.
+T Tờ 「不在票」 có số tra cứu và mã QR; quét mã là hẹn giao lại được mà không cần gọi điện. Khung giờ hay gặp: 「午前中」, 「14–16時」, 「16–18時」, 「18–20時」, 「19–21時」.
+
+# cafe|☕|Ăn uống, mua sắm|Quán cà phê, đồ ăn nhanh|カフェ・ファストフードで
+W 注文|ちゅうもん|gọi món, đặt hàng
+W 持ち帰り|もちかえり|mang về
+W 店内|てんない|trong quán
+W 席|せき|chỗ ngồi
+W 温かい|あたたかい|ấm, nóng (đồ uống)
+W 冷たい|つめたい|lạnh, mát
+W 氷|こおり|đá (nước đá)
+W 砂糖|さとう|đường
+W 牛乳|ぎゅうにゅう|sữa bò
+W 電源|でんげん|nguồn điện, ổ cắm
+W 満席|まんせき|hết chỗ
+> ホットコーヒーのMサイズを一[ひと]つください。|Cho tôi một cà phê nóng cỡ vừa.
+> 店内[てんない]でお願[ねが]いします。|Cho tôi dùng tại quán.
+> 氷[こおり]は少[すく]なめにしてください。|Cho ít đá thôi ạ.
+> 砂糖[さとう]とミルクはいりません。|Tôi không cần đường và sữa.
+> 電源[でんげん]が使[つか]える席[せき]はありますか。|Có chỗ nào dùng được ổ điện không?
+> Wi-Fiのパスワードを教[おし]えてください。|Cho tôi xin mật khẩu Wi-Fi.
+< 店内[てんない]でお召[め]し上[あ]がりですか、お持[も]ち帰[かえ]りですか。|Anh/chị dùng tại quán hay mang về ạ?
+< サイズはいかがなさいますか。|Anh/chị dùng cỡ nào ạ?
+< ご一緒[いっしょ]にポテトはいかがですか。|Anh/chị dùng kèm khoai tây chiên không ạ?
+< 番号[ばんごう]でお呼[よ]びしますので、少々[しょうしょう]お待[ま]ちください。|Chúng tôi sẽ gọi theo số, xin đợi một chút ạ.
+< 先[さき]にお席[せき]をお取[と]りください。|Mời anh/chị giữ chỗ trước ạ.
+D 店員|いらっしゃいませ。ご注文[ちゅうもん]をどうぞ。|Xin chào. Mời anh/chị gọi món ạ.
+D 客|アイスコーヒーを一[ひと]つ、店内[てんない]で。|Một cà phê đá, dùng tại quán.
+D 店員|サイズはいかがなさいますか。|Cỡ nào ạ?
+D 客|Sでお願[ねが]いします。ミルクだけください。|Cỡ nhỏ. Cho tôi sữa thôi ạ.
+D 店員|かしこまりました。三百二十円[さんびゃくにじゅうえん]でございます。|Vâng ạ. Của anh/chị 320 yên.
+T Nhiều quán để khách giữ chỗ trước rồi mới ra quầy gọi món. Dùng xong thường tự mang khay đến chỗ trả (返却口[へんきゃくぐち]). Dùng tại quán và mang về có thể tính thuế khác nhau nên nhân viên luôn hỏi trước.

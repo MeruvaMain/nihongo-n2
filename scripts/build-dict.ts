@@ -5,6 +5,7 @@
 import type { Kanji, Vocab } from '../app/src/lib/types';
 import { writeFileSync } from 'node:fs';
 import { listFiles, p, readCsv, readJson, readText } from './common';
+import { allWords, readExtra } from './extra-source';
 const writeJson = (f: string, d: unknown) => writeFileSync(f, JSON.stringify(d), 'utf8');
 
 const vocab: Vocab[] = listFiles(p('data/build'), '.json')
@@ -32,6 +33,10 @@ const viLines = (prefix: string) =>
     .map((l) => l.split('|'));
 const basicVi = new Map<string, string>();
 for (const [w, r, m] of viLines('basic-vocab')) if (w && r && m) basicVi.set(w + '|' + r, m);
+// Từ trong kho mở rộng có nghĩa Việt mà từ điển phụ còn để nghĩa tiếng Anh. Bỏ các mục ghi chú (so sánh sắc thái) vì không phải nghĩa của từ.
+const extraVi = new Map<string, string>();
+for (const [at, w, r, m] of allWords(readExtra()))
+  if (!/^[wh]\d+$/.test(at) && !/.する$/.test(w) && !/[〜～…]/.test(w) && !basicVi.has(w + '|' + r) && !extraVi.has(w + '|' + r)) extraVi.set(w + '|' + r, m);
 
 // Cấp N5/N4 theo danh sách tanos; mỗi ô có thể gồm nhiều cách viết "足; 脚", "～円".
 const bare = (s: string) => s.replace(/[～〜\s]/g, '');
@@ -49,7 +54,7 @@ const add = (word: string, reading: string, en: string) => {
   const key = word + '|' + reading;
   if (have.has(key) || seen.has(key)) return;
   seen.add(key);
-  const vi = basicVi.get(key);
+  const vi = basicVi.get(key) ?? extraVi.get(key);
   dict.push([word, reading, vi ?? en, vi ? 1 : 0, level(word, reading)]);
 };
 const glossOf = (w: JmWord) =>
@@ -69,7 +74,7 @@ for (const w of jm) {
     add(k.text, r.text, glossOf(w));
   }
 }
-for (const [key, m] of basicVi) {
+for (const [key, m] of [...basicVi, ...extraVi]) {
   if (have.has(key) || seen.has(key)) continue;
   const [w, r] = key.split('|');
   seen.add(key);

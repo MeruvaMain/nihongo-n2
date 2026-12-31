@@ -1,0 +1,411 @@
+# N3|Biết
+* 知る|しる|có thông tin, biết đến; trạng thái biết là 知っている, phủ định là 知らない|その店[みせ]の名前[なまえ]は知[し]っています。|Tôi biết tên quán đó.
+* 分かる|わかる|hiểu, nhận ra; đi với が|この漢字[かんじ]の意味[いみ]が分[わ]かりません。|Tôi không hiểu nghĩa chữ Kanji này.
+! Được hỏi điều mình chưa có thông tin thì đáp 「知りません」; với việc của chính mình hoặc cần suy nghĩ thì đáp 「分かりません」.
+
+# N3|Nghĩ
+* 思う|おもう|ý kiến, cảm giác tự nảy ra; 〜と思う|明日[あした]は雨[あめ]が降[ふ]ると思[おも]います。|Tôi nghĩ mai trời mưa.
+* 考える|かんがえる|suy nghĩ có quá trình, dùng lý trí; 〜を考える|将来[しょうらい]のことを考[かんが]えている。|Tôi đang suy nghĩ về tương lai.
+! Suy nghĩ để tìm cách giải quyết thì dùng 考える, không dùng 思う.
+
+# N3|Mở
+* 開く|あく|tự mở (tự động từ)|ドアが開[あ]いた。|Cửa mở ra.
+* 開ける|あける|ai đó mở (tha động từ)|窓[まど]を開[あ]けてください。|Hãy mở cửa sổ ra.
+* 開く|ひらく|mở rộng ra, tổ chức; dùng cho sách, hoa, cuộc họp|来月[らいげつ]、説明会[せつめいかい]を開[ひら]きます。|Tháng sau chúng tôi tổ chức buổi giải thích.
+! 口座を開く (mở tài khoản), 店を開く (mở tiệm) đọc là ひらく.
+
+# N3|Dừng lại
+* 止まる|とまる|vật đang chuyển động dừng lại|時計[とけい]が止[と]まっている。|Đồng hồ bị đứng.
+* 止める|とめる|làm cho dừng, tắt|車[くるま]を止[と]めてください。|Xin dừng xe.
+* やめる|やめる|bỏ, thôi không làm nữa|たばこをやめることにした。|Tôi quyết định bỏ thuốc lá.
+* 辞める|やめる|thôi việc, từ chức|来月[らいげつ]、会社[かいしゃ]を辞[や]めます。|Tháng sau tôi nghỉ công ty.
+! 泊まる (とまる) là ngủ lại qua đêm: ホテルに泊まる.
+
+# N3|Về, trở lại
+* 帰る|かえる|về nơi mình thuộc về: nhà, quê, nước|九時[くじ]に家[いえ]に帰[かえ]った。|Tôi về nhà lúc 9 giờ.
+* 戻る|もどる|quay lại chỗ vừa ở, trạng thái cũ|忘[わす]れ物[もの]をして、教室[きょうしつ]に戻[もど]った。|Tôi để quên đồ nên quay lại lớp.
+* 返す|かえす|trả lại đồ đã mượn|図書館[としょかん]に本[ほん]を返[かえ]した。|Tôi trả sách cho thư viện.
+* 戻す|もどす|để lại chỗ cũ|使[つか]ったら、元[もと]の場所[ばしょ]に戻[もど]してください。|Dùng xong hãy để lại chỗ cũ.
+
+# N3|Mượn, thuê, cho mượn
+* 借りる|かりる|mượn, thuê (mình nhận)|友達[ともだち]に傘[かさ]を借[か]りた。|Tôi mượn ô của bạn.
+* 貸す|かす|cho mượn, cho thuê (mình đưa)|弟[おとうと]に自転車[じてんしゃ]を貸[か]した。|Tôi cho em trai mượn xe đạp.
+* 雇う|やとう|thuê người làm|店[みせ]でアルバイトを二人[ふたり]雇[やと]った。|Quán thuê hai người làm thêm.
+! Mượn dùng tại chỗ như điện thoại, nhà vệ sinh vẫn nói 借りる: トイレを借りてもいいですか.
+
+# N3|Dạy, học
+* 習う|ならう|học có người dạy|先生[せんせい]にピアノを習[なら]っている。|Tôi đang học piano với cô giáo.
+* 学ぶ|まなぶ|học, tiếp thu (sâu, hơi trang trọng)|失敗[しっぱい]から多[おお]くのことを学[まな]んだ。|Tôi học được nhiều điều từ thất bại.
+* 勉強する|べんきょうする|học bài, bỏ công học|毎日[まいにち]一時間[いちじかん]勉強[べんきょう]している。|Tôi học mỗi ngày một tiếng.
+* 教わる|おそわる|được dạy|母[はは]に料理[りょうり]を教[おそ]わった。|Tôi được mẹ dạy nấu ăn.
+
+# N3|Vui
+* 嬉しい|うれしい|vui vì một việc xảy ra, cảm xúc của người nói|合格[ごうかく]して、とても嬉[うれ]しい。|Đỗ rồi, tôi vui lắm.
+* 楽しい|たのしい|vui trong lúc đang làm gì đó|昨日[きのう]の旅行[りょこう]は楽[たの]しかった。|Chuyến đi hôm qua vui.
+! Nhận quà thì 「嬉しい」; chơi trò chơi thì 「楽しい」.
+
+# N3|Lạnh
+* 寒い|さむい|lạnh do thời tiết, cả người thấy lạnh|今朝[けさ]は寒[さむ]いですね。|Sáng nay lạnh nhỉ.
+* 冷たい|つめたい|vật lạnh khi chạm vào; lạnh nhạt|冷[つめ]たい水[みず]を飲[の]んだ。|Tôi uống nước lạnh.
+* 涼しい|すずしい|mát, dễ chịu|夜[よる]は涼[すず]しくなった。|Ban đêm đã mát hơn.
+
+# N3|Ấm, nóng
+* 暑い|あつい|nóng do thời tiết|今年[ことし]の夏[なつ]は暑[あつ]い。|Mùa hè năm nay nóng.
+* 熱い|あつい|vật nóng|お茶[ちゃ]が熱[あつ]くて飲[の]めない。|Trà nóng quá không uống được.
+* 厚い|あつい|dày|この本[ほん]は厚[あつ]い。|Quyển sách này dày.
+* 暖かい|あたたかい|ấm (thời tiết, không khí)|今日[きょう]は春[はる]のように暖[あたた]かい。|Hôm nay ấm như mùa xuân.
+* 温かい|あたたかい|ấm (đồ ăn, vật, tấm lòng)|温[あたた]かいスープが飲[の]みたい。|Tôi muốn ăn súp ấm.
+
+# N3|Cuối cùng cũng…
+* やっと|やっと|cuối cùng cũng được, sau khi vất vả hoặc chờ lâu|三時間[さんじかん]待[ま]って、やっと順番[じゅんばん]が来[き]た。|Đợi ba tiếng, cuối cùng cũng tới lượt.
+* ついに|ついに|cuối cùng, sau thời gian dài; kết quả tốt hoặc xấu đều được|長[なが]い工事[こうじ]がついに終[お]わった。|Công trình kéo dài cuối cùng đã xong.
+* とうとう|とうとう|rốt cuộc đi đến kết cục sau nhiều diễn biến, hay dùng cho điều không mong|古[ふる]いパソコンがとうとう壊[こわ]れた。|Cái máy tính cũ rốt cuộc cũng hỏng.
+* いよいよ|いよいよ|sắp đến lúc quan trọng, đang tới|いよいよ明日[あした]は試験[しけん]だ。|Vậy là ngày mai đã thi rồi.
+! やっと không dùng cho kết quả xấu và không đi với phủ định; “rốt cuộc không đến” nói là とうとう来なかった.
+
+# N3|Dần dần
+* だんだん|だんだん|dần dần, từng bậc|だんだん寒[さむ]くなってきた。|Trời lạnh dần.
+* どんどん|どんどん|liên tục, nhanh và mạnh|水[みず]がどんどん増[ふ]えている。|Nước dâng lên ào ào.
+* ますます|ますます|càng thêm, so với mức đã cao|彼[かれ]は前[まえ]よりますます忙[いそが]しくなった。|Anh ấy càng bận hơn trước.
+* 次第に|しだいに|dần dần (văn viết)|雨[あめ]は次第[しだい]に弱[よわ]まるでしょう。|Mưa sẽ yếu dần.
+
+# N3|Nhất định
+* きっと|きっと|chắc là, phỏng đoán khá chắc|彼[かれ]ならきっと合格[ごうかく]する。|Anh ấy thì chắc chắn sẽ đỗ.
+* 必ず|かならず|nhất định, luôn luôn; quy tắc, lời hứa|薬[くすり]は必[かなら]ず食後[しょくご]に飲[の]んでください。|Thuốc nhất định phải uống sau bữa ăn.
+* ぜひ|ぜひ|rất mong; đi với てください, たい|ぜひ遊[あそ]びに来[き]てください。|Nhất định đến chơi nhé.
+* 絶対に|ぜったいに|tuyệt đối; đi được với phủ định|約束[やくそく]は絶対[ぜったい]に守[まも]る。|Tôi tuyệt đối giữ lời hứa.
+! Phủ định mạnh dùng 絶対に〜ない, không dùng 必ず〜ない.
+
+# N3|Hầu như
+* ほとんど|ほとんど|gần hết; ほとんど〜ない = hầu như không|宿題[しゅくだい]はほとんど終[お]わった。|Bài tập hầu như xong rồi.
+* だいたい|だいたい|đại khái, khoảng|話[はなし]の内容[ないよう]はだいたい分[わ]かった。|Tôi hiểu đại khái nội dung câu chuyện.
+* たいてい|たいてい|thường thì (tần suất)|休[やす]みの日[ひ]はたいてい家[いえ]にいる。|Ngày nghỉ tôi thường ở nhà.
+
+# N3|Đột nhiên
+* 急に|きゅうに|bỗng nhiên thay đổi nhanh|急[きゅう]に雨[あめ]が降[ふ]り出[だ]した。|Trời bỗng đổ mưa.
+* 突然|とつぜん|đột ngột, không ngờ (chủ yếu sự việc)|友達[ともだち]が突然[とつぜん]訪[たず]ねてきた。|Bạn tôi đột ngột đến chơi.
+* いきなり|いきなり|không báo trước, bỏ qua bước cần có|いきなり怒[おこ]られて、びっくりした。|Tự nhiên bị mắng, tôi giật mình.
+
+# N3|Vừa mới, lúc nãy
+* さっき|さっき|lúc nãy (văn nói)|さっき電話[でんわ]がありました。|Lúc nãy có điện thoại.
+* 先ほど|さきほど|lúc nãy (lịch sự)|先[さき]ほどは失礼[しつれい]いたしました。|Lúc nãy tôi thất lễ quá.
+* この間|このあいだ|hôm nọ, dạo trước|この間[あいだ]、駅[えき]で先生[せんせい]に会[あ]った。|Hôm nọ tôi gặp thầy ở ga.
+
+# N3|Đừng ngại, thoải mái
+* 遠慮なく|えんりょなく|không cần giữ ý|遠慮[えんりょ]なく食[た]べてください。|Cứ ăn tự nhiên nhé.
+* 気軽に|きがるに|thoải mái, nhẹ nhàng|何[なに]かあれば気軽[きがる]に相談[そうだん]してください。|Có gì cứ thoải mái hỏi ý kiến.
+* ゆっくり|ゆっくり|từ từ; thong thả nghỉ ngơi|どうぞごゆっくり。|Mời anh/chị cứ thong thả.
+
+# N3|Sửa, chữa
+* 直す|なおす|sửa đồ, sửa lỗi|間違[まちが]いを直[なお]した。|Tôi sửa lỗi sai.
+* 治す|なおす|chữa bệnh|早[はや]く風邪[かぜ]を治[なお]したい。|Tôi muốn mau khỏi cảm.
+* 修理する|しゅうりする|sửa chữa máy móc|車[くるま]を修理[しゅうり]してもらった。|Tôi nhờ sửa xe.
+! Tự động từ tương ứng: 機械が直る, 病気が治る.
+
+# N3|Tăng, giảm
+* 増える|ふえる|tăng (số lượng)|人口[じんこう]が増[ふ]えている。|Dân số đang tăng.
+* 上がる|あがる|lên (giá, mức, nhiệt độ)|物価[ぶっか]が上[あ]がった。|Vật giá tăng.
+* 減る|へる|giảm (số lượng)|体重[たいじゅう]が三[さん]キロ減[へ]った。|Cân nặng giảm 3 kg.
+* 下がる|さがる|xuống (giá, mức, nhiệt độ)|熱[ねつ]が下[さ]がった。|Hạ sốt rồi.
+! Số đếm được thì 増える・減る; thứ có mức cao thấp thì 上がる・下がる.
+
+# N3|Kết thúc, xong
+* 終わる|おわる|kết thúc|会議[かいぎ]は三時[さんじ]に終[お]わった。|Cuộc họp xong lúc 3 giờ.
+* 済む|すむ|xong xuôi; đủ, không cần thêm|食事[しょくじ]はもう済[す]みましたか。|Anh/chị dùng bữa xong chưa?
+* 仕上げる|しあげる|hoàn thiện cho xong|今日中[きょうじゅう]にレポートを仕上[しあ]げる。|Trong hôm nay tôi làm xong báo cáo.
+
+# N3|Nhìn, xem, ngắm
+* 見る|みる|nhìn, xem|毎晩[まいばん]ニュースを見[み]る。|Tối nào tôi cũng xem tin tức.
+* 見える|みえる|nhìn thấy được, lọt vào mắt|窓[まど]から海[うみ]が見[み]える。|Từ cửa sổ thấy biển.
+* 見られる|みられる|có thể xem (có điều kiện để xem)|この映画[えいが]はネットで見[み]られる。|Phim này xem được trên mạng.
+* 眺める|ながめる|ngắm (cảnh, lâu)|屋上[おくじょう]から夜景[やけい]を眺[なが]めた。|Tôi ngắm cảnh đêm từ sân thượng.
+
+# N3|Nghe
+* 聞こえる|きこえる|nghe thấy (tự lọt vào tai)|隣[となり]の部屋[へや]から音楽[おんがく]が聞[き]こえる。|Nghe thấy tiếng nhạc từ phòng bên.
+* 聞ける|きける|có thể nghe, có dịp nghe|アプリで日本[にほん]のラジオが聞[き]ける。|Nghe được đài Nhật bằng ứng dụng.
+* 聴く|きく|nghe chăm chú (nhạc, bài giảng)|静[しず]かな部屋[へや]で音楽[おんがく]を聴[き]く。|Tôi nghe nhạc trong phòng yên tĩnh.
+
+# N3|Nơi, chỗ
+* 場所|ばしょ|nơi chốn cụ thể|集合[しゅうごう]の場所[ばしょ]を教[おし]えてください。|Xin cho biết chỗ tập trung.
+* 所|ところ|chỗ, nơi; điểm (tính cách)|静[しず]かな所[ところ]に住[す]みたい。|Tôi muốn sống ở nơi yên tĩnh.
+* 席|せき|chỗ ngồi|窓側[まどがわ]の席[せき]に座[すわ]った。|Tôi ngồi ghế phía cửa sổ.
+* 場面|ばめん|cảnh, tình huống|この場面[ばめん]では敬語[けいご]を使[つか]う。|Trong tình huống này dùng kính ngữ.
+
+# N3|Lý do, nguyên nhân
+* 理由|りゆう|lý do (giải thích vì sao làm)|遅刻[ちこく]した理由[りゆう]を説明[せつめい]した。|Tôi giải thích lý do đến muộn.
+* 原因|げんいん|nguyên nhân gây ra sự việc|事故[じこ]の原因[げんいん]を調[しら]べる。|Điều tra nguyên nhân tai nạn.
+* 訳|わけ|lẽ, duyên cớ (văn nói)|何[なに]か訳[わけ]があるに違[ちが]いない。|Chắc là có lý do gì đó.
+* 動機|どうき|động cơ thúc đẩy hành động|志望[しぼう]動機[どうき]を書[か]く。|Viết lý do ứng tuyển.
+
+# N3|Kinh nghiệm
+* 経験|けいけん|trải nghiệm, kinh nghiệm tích lũy|アルバイトの経験[けいけん]がある。|Tôi có kinh nghiệm làm thêm.
+* 体験|たいけん|trải nghiệm trực tiếp, một lần cụ thể|茶道[さどう]を体験[たいけん]した。|Tôi trải nghiệm trà đạo.
+
+# N3|Kế hoạch, dự định
+* 予定|よてい|lịch đã dự kiến|明日[あした]の予定[よてい]を確認[かくにん]する。|Kiểm tra lịch ngày mai.
+* 計画|けいかく|kế hoạch có các bước|旅行[りょこう]の計画[けいかく]を立[た]てる。|Lập kế hoạch du lịch.
+* つもり|つもり|ý định trong lòng|来年[らいねん]、試験[しけん]を受[う]けるつもりだ。|Tôi định năm sau đi thi.
+
+# N3|Cố gắng
+* 頑張る|がんばる|gắng sức, cố lên|最後[さいご]まで頑張[がんば]ろう。|Cố đến cùng nào.
+* 努力する|どりょくする|nỗ lực vì mục tiêu|毎日[まいにち]努力[どりょく]して合格[ごうかく]した。|Tôi nỗ lực mỗi ngày và đã đỗ.
+* 努める|つとめる|cố gắng thực hiện (trang trọng)|サービスの向上[こうじょう]に努[つと]めます。|Chúng tôi cố gắng nâng cao dịch vụ.
+! 勤める (làm việc ở), 務める (giữ vai trò), 努める (cố gắng) cùng đọc つとめる.
+
+# N3|Đổi, thay
+* 変える|かえる|làm thay đổi|髪型[かみがた]を変[か]えた。|Tôi đổi kiểu tóc.
+* 換える|かえる|đổi vật này lấy vật khác|円[えん]をドルに換[か]える。|Đổi yên sang đô la.
+* 替える|かえる|thay cái cũ bằng cái mới|電池[でんち]を替[か]えた。|Tôi thay pin.
+* 代える|かえる|thay thế vai trò|命[いのち]は何物[なにもの]にも代[か]えられない。|Mạng sống không gì thay thế được.
+
+# N3|Gặp
+* 会う|あう|gặp người (đi với に, と)|駅[えき]で友達[ともだち]に会[あ]った。|Tôi gặp bạn ở ga.
+* 出会う|であう|tình cờ gặp, gặp lần đầu|大学[だいがく]で妻[つま]と出会[であ]った。|Tôi gặp vợ ở trường đại học.
+* 合う|あう|khớp, hợp|この靴[くつ]は足[あし]に合[あ]わない。|Đôi giày này không vừa chân.
+* 遭う|あう|gặp phải việc xấu|帰[かえ]り道[みち]で事故[じこ]に遭[あ]った。|Tôi gặp tai nạn trên đường về.
+
+# N3|Rơi, đánh rơi
+* 落ちる|おちる|rơi, rớt (tự)|葉[は]が落[お]ちた。|Lá rụng.
+* 落とす|おとす|làm rơi, đánh rơi|鍵[かぎ]を落[お]としてしまった。|Tôi đánh rơi chìa khóa.
+* 倒れる|たおれる|đổ, ngã xuống|強[つよ]い風[かぜ]で木[き]が倒[たお]れた。|Cây đổ vì gió mạnh.
+* 転ぶ|ころぶ|vấp ngã|雪[ゆき]の道[みち]で転[ころ]んだ。|Tôi ngã trên đường tuyết.
+
+# N3|Giúp
+* 手伝う|てつだう|phụ giúp một việc|引[ひ]っ越[こ]しを手伝[てつだ]った。|Tôi phụ chuyển nhà.
+* 助ける|たすける|cứu, giúp khi khó khăn|川[かわ]でおぼれた子[こ]を助[たす]けた。|Tôi cứu đứa trẻ đuối nước ở sông.
+* 協力する|きょうりょくする|hợp sức cùng làm|みんなで協力[きょうりょく]して完成[かんせい]させた。|Mọi người cùng hợp sức hoàn thành.
+* 支える|ささえる|nâng đỡ, chống đỡ|家族[かぞく]が私[わたし]を支[ささ]えてくれた。|Gia đình đã nâng đỡ tôi.
+
+# N3|Mệt
+* 疲れる|つかれる|mệt|一日中[いちにちじゅう]歩[ある]いて疲[つか]れた。|Đi bộ cả ngày nên mệt.
+* だるい|だるい|người uể oải, rã rời (do ốm)|熱[ねつ]があって体[からだ]がだるい。|Bị sốt nên người rã rời.
+* 眠い|ねむい|buồn ngủ|昨夜[さくや]あまり寝[ね]ていないので眠[ねむ]い。|Đêm qua ngủ ít nên buồn ngủ.
+
+# N2|Có thể, khả năng
+* 可能|かのう|có thể thực hiện được|オンラインでの申[もう]し込[こ]みも可能[かのう]です。|Cũng có thể đăng ký qua mạng.
+* 能力|のうりょく|năng lực làm được việc|語学[ごがく]の能力[のうりょく]を生[い]かす。|Phát huy năng lực ngoại ngữ.
+* 才能|さいのう|tài năng trời cho|彼女[かのじょ]には音楽[おんがく]の才能[さいのう]がある。|Cô ấy có tài năng âm nhạc.
+* 実力|じつりょく|thực lực|試合[しあい]で実力[じつりょく]を出[だ]し切[き]った。|Tôi đã phát huy hết thực lực trong trận đấu.
+
+# N2|Cẩn thận, tỉ mỉ
+* 丁寧|ていねい|cẩn thận; lịch sự|字[じ]を丁寧[ていねい]に書[か]く。|Viết chữ cẩn thận.
+* 慎重|しんちょう|thận trọng, tránh sai sót|慎重[しんちょう]に運転[うんてん]する。|Lái xe thận trọng.
+* 細かい|こまかい|chi tiết, nhỏ|細[こま]かい点[てん]まで確認[かくにん]した。|Tôi kiểm tra đến từng chi tiết.
+* 几帳面|きちょうめん|kỹ tính, ngăn nắp|彼[かれ]は几帳面[きちょうめん]な性格[せいかく]だ。|Anh ấy tính kỹ lưỡng.
+
+# N2|Đúng, chính xác
+* 正しい|ただしい|đúng (không sai, đúng đắn)|正[ただ]しい答[こた]えを選[えら]んでください。|Hãy chọn câu trả lời đúng.
+* 正確|せいかく|chính xác, không lệch|正確[せいかく]な時間[じかん]を知[し]りたい。|Tôi muốn biết giờ chính xác.
+* 確か|たしか|chắc chắn, rõ ràng|確[たし]かな証拠[しょうこ]がある。|Có bằng chứng chắc chắn.
+* 適切|てきせつ|thích hợp với tình huống|適切[てきせつ]な対応[たいおう]が求[もと]められる。|Cần có cách xử lý thích hợp.
+
+# N2|Đơn giản
+* 簡単|かんたん|dễ, đơn giản|簡単[かんたん]な問題[もんだい]から始[はじ]める。|Bắt đầu từ câu dễ.
+* 単純|たんじゅん|đơn thuần, không phức tạp; ngây ngô|単純[たんじゅん]なミスが多[おお]い。|Nhiều lỗi đơn giản.
+* 容易|ようい|dễ dàng (văn viết)|解決[かいけつ]は容易[ようい]ではない。|Giải quyết không dễ.
+* 手軽|てがる|tiện, đỡ tốn công|手軽[てがる]に作[つく]れる料理[りょうり]を教[おし]えて。|Chỉ tôi món nào nấu nhanh gọn đi.
+
+# N2|Phát triển
+* 発展|はってん|phát triển (quốc gia, thành phố, kinh tế)|この町[まち]は急速[きゅうそく]に発展[はってん]した。|Thị trấn này phát triển rất nhanh.
+* 発達|はったつ|phát triển đến mức cao (cơ thể, kỹ thuật, giao thông)|交通[こうつう]が発達[はったつ]している。|Giao thông phát triển.
+* 進歩|しんぽ|tiến bộ|医学[いがく]の進歩[しんぽ]は速[はや]い。|Y học tiến bộ nhanh.
+* 成長|せいちょう|lớn lên, tăng trưởng|子[こ]どもの成長[せいちょう]は早[はや]い。|Trẻ con lớn nhanh.
+* 上達|じょうたつ|giỏi lên (kỹ năng)|日本語[にほんご]が上達[じょうたつ]した。|Tiếng Nhật đã giỏi lên.
+
+# N2|Thay đổi
+* 変化|へんか|biến đổi (tự nhiên)|季節[きせつ]の変化[へんか]を感[かん]じる。|Cảm nhận mùa thay đổi.
+* 変更|へんこう|thay đổi điều đã định|予定[よてい]を変更[へんこう]した。|Tôi đổi lịch.
+* 改正|かいせい|sửa đổi (luật)|法律[ほうりつ]が改正[かいせい]された。|Luật được sửa đổi.
+* 改善|かいぜん|cải thiện cho tốt hơn|生活[せいかつ]習慣[しゅうかん]を改善[かいぜん]する。|Cải thiện thói quen sinh hoạt.
+* 改良|かいりょう|cải tiến (vật, giống, sản phẩm)|製品[せいひん]を改良[かいりょう]する。|Cải tiến sản phẩm.
+
+# N2|Kết quả
+* 結果|けっか|kết quả|検査[けんさ]の結果[けっか]が出[で]た。|Đã có kết quả xét nghiệm.
+* 成果|せいか|thành quả tốt đẹp của nỗ lực|努力[どりょく]の成果[せいか]が現[あらわ]れた。|Thành quả của nỗ lực đã hiện ra.
+* 効果|こうか|hiệu quả, tác dụng|この薬[くすり]はすぐに効果[こうか]が出[で]る。|Thuốc này có tác dụng ngay.
+* 成績|せいせき|thành tích, điểm số|今学期[こんがっき]は成績[せいせき]が上[あ]がった。|Học kỳ này điểm tăng.
+
+# N2|Quy định
+* 規則|きそく|quy tắc, nội quy|学校[がっこう]の規則[きそく]を守[まも]る。|Tuân thủ nội quy trường.
+* 規定|きてい|điều khoản quy định|規定[きてい]の料金[りょうきん]を払[はら]う。|Trả mức phí quy định.
+* 制度|せいど|chế độ, hệ thống|新[あたら]しい奨学金[しょうがくきん]制度[せいど]ができた。|Có chế độ học bổng mới.
+* 基準|きじゅん|tiêu chuẩn làm mốc|安全[あんぜん]基準[きじゅん]を満[み]たす。|Đạt tiêu chuẩn an toàn.
+
+# N2|Ấn tượng, cảm xúc
+* 感動|かんどう|xúc động mạnh vì điều đẹp|映画[えいが]に感動[かんどう]して泣[な]いた。|Tôi xúc động vì bộ phim và khóc.
+* 感激|かんげき|cảm kích, xúc động vì được đối xử tốt|温[あたた]かい歓迎[かんげい]に感激[かんげき]した。|Tôi cảm kích vì sự đón tiếp nồng ấm.
+* 感心|かんしん|khâm phục|子[こ]どもの礼儀正[れいぎただ]しさに感心[かんしん]した。|Tôi khâm phục sự lễ phép của đứa trẻ.
+* 関心|かんしん|quan tâm|環境問題[かんきょうもんだい]に関心[かんしん]がある。|Tôi quan tâm đến vấn đề môi trường.
+! 感心 và 関心 đọc giống nhau; khen người trên mà dùng 感心 dễ thành ra bề trên.
+
+# N2|Lo, bất an
+* 心配|しんぱい|lo lắng về việc cụ thể|母[はは]の体[からだ]が心配[しんぱい]だ。|Tôi lo cho sức khỏe của mẹ.
+* 不安|ふあん|bất an, thấy không yên|将来[しょうらい]が不安[ふあん]だ。|Tôi thấy bất an về tương lai.
+* 恐れ|おそれ|nguy cơ, e rằng|大雨[おおあめ]の恐[おそ]れがある。|Có nguy cơ mưa lớn.
+* 悩み|なやみ|nỗi trăn trở|友人[ゆうじん]に悩[なや]みを相談[そうだん]した。|Tôi tâm sự nỗi trăn trở với bạn.
+
+# N2|Tiếc, hối hận
+* 残念|ざんねん|đáng tiếc|来[こ]られないとは残念[ざんねん]だ。|Không đến được thì tiếc quá.
+* 悔しい|くやしい|ấm ức vì thua, vì không làm được|一点差[いってんさ]で負[ま]けて悔[くや]しい。|Thua một điểm, ấm ức thật.
+* 惜しい|おしい|suýt nữa thì được; tiếc của|惜[お]しい、あと少[すこ]しだったのに。|Tiếc quá, chỉ còn một chút nữa.
+* もったいない|もったいない|phí, uổng|まだ使[つか]えるのに捨[す]てるのはもったいない。|Còn dùng được mà vứt thì phí.
+
+# N2|Phù hợp
+* 似合う|にあう|hợp với người (quần áo, màu)|赤[あか]い服[ふく]がよく似合[にあ]う。|Đồ đỏ rất hợp.
+* ふさわしい|ふさわしい|xứng, thích hợp với địa vị, dịp|結婚式[けっこんしき]にふさわしい服[ふく]を選[えら]ぶ。|Chọn đồ hợp với đám cưới.
+* 適する|てきする|thích hợp về điều kiện (văn viết)|この土地[とち]は米作[こめづく]りに適[てき]している。|Vùng đất này thích hợp trồng lúa.
+* 釣り合う|つりあう|cân xứng|収入[しゅうにゅう]と支出[ししゅつ]が釣[つ]り合[あ]っている。|Thu và chi cân bằng.
+
+# N2|Tính cách mạnh dạn, tích cực
+* 積極的|せっきょくてき|chủ động|積極的[せっきょくてき]に発言[はつげん]する。|Chủ động phát biểu.
+* 前向き|まえむき|lạc quan, hướng về phía trước|前向[まえむ]きに考[かんが]えよう。|Hãy nghĩ theo hướng tích cực.
+* 大胆|だいたん|táo bạo|大胆[だいたん]な計画[けいかく]を立[た]てた。|Tôi lập một kế hoạch táo bạo.
+* 図々しい|ずうずうしい|trơ trẽn, mặt dày|列[れつ]に割[わ]り込[こ]むとは図々[ずうずう]しい。|Chen ngang hàng thì trơ trẽn thật.
+
+# N2|Im lặng, yên tĩnh
+* 静か|しずか|yên tĩnh|図書館[としょかん]の中[なか]は静[しず]かだ。|Trong thư viện yên tĩnh.
+* 黙る|だまる|im lặng, không nói|彼[かれ]は何[なに]も言[い]わずに黙[だま]っていた。|Anh ấy im lặng không nói gì.
+* 穏やか|おだやか|êm đềm, điềm đạm|穏[おだ]やかな海[うみ]を眺[なが]める。|Ngắm biển êm.
+* 落ち着く|おちつく|bình tĩnh lại, ổn định|落[お]ち着[つ]いて話[はな]してください。|Hãy bình tĩnh nói.
+
+# N2|Cãi, phản đối
+* 反対|はんたい|phản đối; ngược lại|父[ちち]は私[わたし]の留学[りゅうがく]に反対[はんたい]した。|Bố phản đối việc tôi du học.
+* 反論|はんろん|phản bác có lý lẽ|根拠[こんきょ]を示[しめ]して反論[はんろん]する。|Phản bác kèm căn cứ.
+* 反抗|はんこう|chống đối|親[おや]に反抗[はんこう]する時期[じき]がある。|Có giai đoạn chống đối bố mẹ.
+* 言い訳|いいわけ|bao biện|言[い]い訳[わけ]をしないで謝[あやま]りなさい。|Đừng bao biện, xin lỗi đi.
+
+# N2|Chỉ, chỉ có
+* 単に|たんに|chỉ đơn thuần|単[たん]に好[す]きだからやっているだけだ。|Tôi làm chỉ đơn giản vì thích.
+* わずか|わずか|chỉ vỏn vẹn, rất ít|締[し]め切[き]りまでわずか三日[みっか]だ。|Chỉ còn vỏn vẹn ba ngày đến hạn.
+* せいぜい|せいぜい|nhiều lắm cũng chỉ|集[あつ]まってもせいぜい十人[じゅうにん]だろう。|Có đến thì nhiều lắm cũng chỉ 10 người.
+* せめて|せめて|ít nhất thì (mong muốn)|せめて一日[いちにち]だけでも休[やす]みたい。|Ít nhất cũng muốn nghỉ một ngày.
+! 少なくとも (ít nhất là, con số khách quan) khác せめて (ít ra cũng mong được).
+
+# N2|Dù sao
+* とにかく|とにかく|dù sao thì cứ|とにかくやってみよう。|Dù sao cứ làm thử đi.
+* どうせ|どうせ|đằng nào cũng (giọng buông xuôi)|どうせ間[ま]に合[あ]わないから、ゆっくり行[い]こう。|Đằng nào cũng không kịp nên cứ đi từ từ.
+* いずれにせよ|いずれにせよ|dù thế nào đi nữa (trang trọng)|いずれにせよ、連絡[れんらく]は必要[ひつよう]だ。|Dù thế nào cũng cần liên lạc.
+* 一応|いちおう|tạm thời, cho chắc|一応[いちおう]、傘[かさ]を持[も]っていこう。|Cứ mang ô theo cho chắc.
+
+# N2|Trái lại, ngược lại
+* かえって|かえって|trái lại, kết quả ngược ý muốn|薬[くすり]を飲[の]んだら、かえって悪[わる]くなった。|Uống thuốc xong lại còn nặng hơn.
+* むしろ|むしろ|đúng hơn là, thà|彼[かれ]は先生[せんせい]というよりむしろ友達[ともだち]だ。|Anh ấy giống bạn hơn là thầy.
+* 逆に|ぎゃくに|ngược lại|安[やす]すぎると逆[ぎゃく]に心配[しんぱい]になる。|Rẻ quá lại thấy lo.
+
+# N2|Bất ngờ, ngoài dự đoán
+* 意外|いがい|bất ngờ, khác điều tưởng|意外[いがい]に簡単[かんたん]だった。|Dễ không ngờ.
+* 案外|あんがい|hóa ra lại (nhẹ, văn nói)|やってみたら、案外[あんがい]難[むずか]しかった。|Làm thử mới thấy khó hơn tưởng.
+* まさか|まさか|không lẽ, không đời nào|まさか雪[ゆき]が降[ふ]るとは思[おも]わなかった。|Tôi không ngờ là có tuyết.
+* さすが|さすが|quả đúng là, xứng danh|さすがプロだ、仕事[しごと]が速[はや]い。|Đúng là dân chuyên, làm nhanh thật.
+* やはり|やはり|quả nhiên, đúng như nghĩ|やはり彼[かれ]が正[ただ]しかった。|Quả nhiên anh ấy đúng.
+
+# N2|Cố ý, vô tình
+* わざと|わざと|cố ý (việc xấu, đùa)|わざと負[ま]けてあげた。|Tôi cố ý thua.
+* わざわざ|わざわざ|cất công|わざわざ来[き]てくれてありがとう。|Cảm ơn đã cất công đến.
+* せっかく|せっかく|đã mất công, dịp hiếm|せっかく作[つく]ったのに、誰[だれ]も食[た]べない。|Đã mất công nấu mà không ai ăn.
+* つい|つい|lỡ, vô tình không kìm được|ダイエット中[ちゅう]なのに、つい食[た]べてしまう。|Đang ăn kiêng mà lỡ ăn mất.
+* うっかり|うっかり|đãng trí, sơ ý|うっかり鍵[かぎ]を忘[わす]れた。|Tôi đãng trí quên chìa khóa.
+
+# N2|Sạch sẽ, gọn, rõ
+* すっかり|すっかり|hoàn toàn, hết sạch|約束[やくそく]をすっかり忘[わす]れていた。|Tôi quên bẵng cuộc hẹn.
+* すっきり|すっきり|gọn gàng, nhẹ nhõm|よく寝[ね]て頭[あたま]がすっきりした。|Ngủ đủ nên đầu óc tỉnh táo.
+* はっきり|はっきり|rõ ràng|理由[りゆう]をはっきり言[い]ってください。|Hãy nói rõ lý do.
+* しっかり|しっかり|chắc chắn, đàng hoàng|朝[あさ]ごはんはしっかり食[た]べる。|Tôi ăn sáng đầy đủ.
+* ぴったり|ぴったり|vừa khít, đúng y|サイズがぴったりだ。|Cỡ vừa khít.
+
+# N2|Đạt được, giành được
+* 得る|える|có được, thu được|信頼[しんらい]を得[え]るには時間[じかん]がかかる。|Có được lòng tin thì mất thời gian.
+* 達する|たっする|đạt tới mức|参加者[さんかしゃ]は千人[せんにん]に達[たっ]した。|Người tham gia lên tới 1.000.
+* 果たす|はたす|hoàn thành (trách nhiệm, vai trò)|責任[せきにん]を果[は]たす。|Hoàn thành trách nhiệm.
+* 獲得|かくとく|giành được (giải, quyền)|金[きん]メダルを獲得[かくとく]した。|Giành huy chương vàng.
+
+# N2|Tiếp nhận
+* 受け取る|うけとる|nhận (vật)|荷物[にもつ]を受[う]け取[と]った。|Tôi nhận kiện hàng.
+* 受け入れる|うけいれる|chấp nhận, tiếp nhận|留学生[りゅうがくせい]を受[う]け入[い]れる。|Tiếp nhận du học sinh.
+* 引き受ける|ひきうける|nhận lời làm|難[むずか]しい仕事[しごと]を引[ひ]き受[う]けた。|Tôi nhận lời làm việc khó.
+* 受け付ける|うけつける|tiếp nhận (đơn, đăng ký)|申[もう]し込[こ]みは明日[あした]まで受[う]け付[つ]けます。|Nhận đăng ký đến hết ngày mai.
+
+# N2|Nói
+* 述べる|のべる|trình bày (văn viết, phát biểu)|会議[かいぎ]で意見[いけん]を述[の]べた。|Tôi nêu ý kiến trong cuộc họp.
+* 語る|かたる|kể, nói về (có chiều sâu)|祖父[そふ]は昔[むかし]のことを語[かた]った。|Ông kể chuyện ngày xưa.
+* しゃべる|しゃべる|nói chuyện, tán chuyện|授業中[じゅぎょうちゅう]にしゃべらないで。|Đừng nói chuyện trong giờ học.
+* 主張|しゅちょう|khẳng định, chủ trương|自分[じぶん]の正[ただ]しさを主張[しゅちょう]する。|Khẳng định mình đúng.
+
+# N2|Thời gian, dịp
+* 機会|きかい|cơ hội, dịp|話[はな]す機会[きかい]がなかった。|Không có dịp nói chuyện.
+* きっかけ|きっかけ|cớ, điểm khởi đầu|映画[えいが]がきっかけで日本語[にほんご]の勉強[べんきょう]を始[はじ]めた。|Tôi bắt đầu học tiếng Nhật nhờ một bộ phim.
+* 時期|じき|thời kỳ, lúc|今[いま]は一年[いちねん]で一番[いちばん]忙[いそが]しい時期[じき]だ。|Bây giờ là lúc bận nhất trong năm.
+* 期間|きかん|khoảng thời gian có đầu có cuối|申[もう]し込[こ]み期間[きかん]は一週間[いっしゅうかん]だ。|Thời gian đăng ký là một tuần.
+* 期限|きげん|hạn cuối|提出[ていしゅつ]期限[きげん]を守[まも]る。|Giữ đúng hạn nộp.
+
+# N1|Chỉ ra, nêu
+* 指摘|してき|chỉ ra (lỗi, vấn đề)|誤[あやま]りを指摘[してき]された。|Tôi bị chỉ ra lỗi sai.
+* 示唆|しさ|gợi ý, ám chỉ|調査[ちょうさ]の結果[けっか]は問題[もんだい]の深刻[しんこく]さを示唆[しさ]している。|Kết quả điều tra gợi cho thấy vấn đề nghiêm trọng.
+* 提唱|ていしょう|đề xướng|新[あたら]しい理論[りろん]を提唱[ていしょう]する。|Đề xướng lý thuyết mới.
+* 言及|げんきゅう|đề cập|首相[しゅしょう]は増税[ぞうぜい]に言及[げんきゅう]した。|Thủ tướng đề cập đến việc tăng thuế.
+
+# N1|Duy trì, giữ
+* 維持|いじ|duy trì trạng thái|健康[けんこう]を維持[いじ]する。|Duy trì sức khỏe.
+* 保つ|たもつ|giữ cho không đổi|室温[しつおん]を一定[いってい]に保[たも]つ。|Giữ nhiệt độ phòng ổn định.
+* 確保|かくほ|bảo đảm có được|食料[しょくりょう]を確保[かくほ]する。|Bảo đảm có lương thực.
+* 保護|ほご|bảo vệ|野生動物[やせいどうぶつ]を保護[ほご]する。|Bảo vệ động vật hoang dã.
+
+# N1|Thúc đẩy, cản trở
+* 促す|うながす|thúc giục, thúc đẩy|参加[さんか]を促[うなが]すメールを送[おく]った。|Tôi gửi thư thúc mọi người tham gia.
+* 促進|そくしん|xúc tiến|販売[はんばい]を促進[そくしん]する。|Xúc tiến bán hàng.
+* 妨げる|さまたげる|cản trở|騒音[そうおん]が睡眠[すいみん]を妨[さまた]げる。|Tiếng ồn cản trở giấc ngủ.
+* 阻止|そし|ngăn chặn|計画[けいかく]の実行[じっこう]を阻止[そし]する。|Ngăn chặn việc thực hiện kế hoạch.
+
+# N1|Khắc phục, vượt qua
+* 克服|こくふく|khắc phục (điểm yếu, khó khăn)|苦手[にがて]な科目[かもく]を克服[こくふく]した。|Tôi khắc phục được môn yếu.
+* 乗り越える|のりこえる|vượt qua|困難[こんなん]を乗[の]り越[こ]える。|Vượt qua khó khăn.
+* 打開|だかい|tháo gỡ thế bế tắc|状況[じょうきょう]を打開[だかい]する方法[ほうほう]を探[さが]す。|Tìm cách tháo gỡ tình thế.
+* 解消|かいしょう|giải tỏa, xóa bỏ|ストレスを解消[かいしょう]する。|Giải tỏa căng thẳng.
+
+# N1|Mơ hồ, rõ ràng
+* 曖昧|あいまい|mơ hồ, nước đôi|曖昧[あいまい]な返事[へんじ]をした。|Tôi trả lời nước đôi.
+* 漠然|ばくぜん|lờ mờ, chung chung|漠然[ばくぜん]とした不安[ふあん]を感[かん]じる。|Cảm thấy bất an lờ mờ.
+* 明確|めいかく|rõ ràng, xác định|目標[もくひょう]を明確[めいかく]にする。|Làm rõ mục tiêu.
+* 顕著|けんちょ|nổi bật, thấy rõ|効果[こうか]が顕著[けんちょ]に現[あらわ]れた。|Hiệu quả hiện ra rõ rệt.
+
+# N1|Kiên trì, cố chấp
+* 粘り強い|ねばりづよい|bền bỉ|粘[ねば]り強[づよ]く交渉[こうしょう]した。|Tôi đàm phán bền bỉ.
+* 頑固|がんこ|bướng bỉnh, cứng đầu|父[ちち]は頑固[がんこ]で意見[いけん]を変[か]えない。|Bố tôi cứng đầu, không đổi ý.
+* 執着|しゅうちゃく|bám víu, quá để tâm|お金[かね]に執着[しゅうちゃく]する。|Quá coi trọng tiền.
+* こだわる|こだわる|câu nệ; cầu kỳ, kỹ tính (khen)|味[あじ]にこだわった料理[りょうり]。|Món ăn cầu kỳ về hương vị.
+
+# N1|Rất, cực kỳ (văn viết)
+* 極めて|きわめて|cực kỳ|極[きわ]めて重要[じゅうよう]な問題[もんだい]だ。|Đây là vấn đề cực kỳ quan trọng.
+* 著しい|いちじるしい|đáng kể, rõ rệt|技術[ぎじゅつ]の進歩[しんぽ]が著[いちじる]しい。|Kỹ thuật tiến bộ rõ rệt.
+* 甚だしい|はなはだしい|quá mức (thường xấu)|誤解[ごかい]も甚[はなは]だしい。|Hiểu lầm quá đáng.
+* 格段に|かくだんに|hơn hẳn (so sánh)|品質[ひんしつ]が格段[かくだん]によくなった。|Chất lượng tốt lên hẳn.
+
+# N1|Lập tức
+* 直ちに|ただちに|ngay lập tức (trang trọng)|直[ただ]ちに避難[ひなん]してください。|Hãy sơ tán ngay lập tức.
+* 即座に|そくざに|tại chỗ, tức thì|彼[かれ]は即座[そくざ]に答[こた]えた。|Anh ấy trả lời tức thì.
+* とっさに|とっさに|theo phản xạ|とっさにブレーキを踏[ふ]んだ。|Tôi đạp phanh theo phản xạ.
+* 早速|さっそく|ngay, sớm (việc muốn làm)|早速[さっそく]試[ため]してみます。|Tôi sẽ thử ngay.
+
+# N1|Tạm thời, lâu dài
+* 当面|とうめん|trước mắt|当面[とうめん]の生活費[せいかつひ]は何[なん]とかなる。|Sinh hoạt phí trước mắt thì xoay được.
+* 差し当たり|さしあたり|tạm thời lúc này|差[さ]し当[あ]たり必要[ひつよう]な物[もの]だけ買[か]う。|Tạm thời chỉ mua đồ cần.
+* 一時的|いちじてき|nhất thời|一時的[いちじてき]な現象[げんしょう]にすぎない。|Chỉ là hiện tượng nhất thời.
+* 恒久|こうきゅう|vĩnh cửu|恒久[こうきゅう]の平和[へいわ]を願[ねが]う。|Cầu mong hòa bình vĩnh cửu.
+
+# N1|Xem xét
+* 検討|けんとう|xem xét để quyết định|導入[どうにゅう]を検討[けんとう]している。|Chúng tôi đang xem xét đưa vào dùng.
+* 考慮|こうりょ|tính đến, cân nhắc|年齢[ねんれい]を考慮[こうりょ]して決[き]める。|Quyết định có tính đến tuổi tác.
+* 考察|こうさつ|khảo sát, suy xét (học thuật)|実験[じっけん]の結果[けっか]を考察[こうさつ]する。|Suy xét kết quả thí nghiệm.
+* 吟味|ぎんみ|chọn lọc kỹ|材料[ざいりょう]を吟味[ぎんみ]する。|Chọn lọc kỹ nguyên liệu.
+
+# N1|Sai sót
+* 誤り|あやまり|chỗ sai|文章[ぶんしょう]の誤[あやま]りを直[なお]す。|Sửa chỗ sai trong bài viết.
+* 過失|かしつ|lỗi do bất cẩn (luật)|運転手[うんてんしゅ]の過失[かしつ]が認[みと]められた。|Lỗi của tài xế được xác nhận.
+* 欠陥|けっかん|khiếm khuyết, lỗi kết cấu|製品[せいひん]に欠陥[けっかん]が見[み]つかった。|Phát hiện sản phẩm có lỗi.
+* 落ち度|おちど|sơ suất phải chịu trách nhiệm|こちらに落[お]ち度[ど]はない。|Phía chúng tôi không có sơ suất.
+
+# N1|Ý định
+* 意図|いと|ý đồ, chủ ý|作者[さくしゃ]の意図[いと]を読[よ]み取[と]る。|Đọc ra chủ ý của tác giả.
+* 意向|いこう|ý muốn, dự định của ai|相手[あいて]の意向[いこう]を確[たし]かめる。|Xác nhận ý muốn của đối phương.
+* 志|こころざし|chí hướng|高[たか]い志[こころざし]を持[も]つ。|Có chí hướng cao.
+* 魂胆|こんたん|mưu tính (xấu)|何[なに]か魂胆[こんたん]があるに違[ちが]いない。|Chắc hẳn có mưu tính gì.

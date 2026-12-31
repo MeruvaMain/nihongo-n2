@@ -1,0 +1,200 @@
+## to-iedomo|〜といえども|Dù là, dẫu cho
++ N／V普通形 + といえども
+~ Văn viết trang trọng. Nêu trường hợp đặc biệt (người giỏi, số nhỏ nhất) mà quy tắc vẫn không đổi.
+- 親[おや]といえども、子[こ]どもの手紙[てがみ]を勝手[かって]に読[よ]んではならない。|Dù là bố mẹ cũng không được tự ý đọc thư của con.
+- 専門家[せんもんか]といえども、間違[まちが]えることはある。|Dù là chuyên gia cũng có khi sai.
+- 一円[いちえん]といえども無駄[むだ]にはできない。|Dù chỉ một yên cũng không được lãng phí.
+
+## taritomo|〜たりとも〜ない|Dù chỉ… cũng không
++ 一 + lượng từ + たりとも + phủ định
+~ Chỉ đi với số một: 一日たりとも, 一人たりとも, 一滴たりとも.
+- 一秒[いちびょう]たりとも無駄[むだ]にできない。|Không được lãng phí dù chỉ một giây.
+- 故郷[こきょう]のことは一日[いちにち]たりとも忘[わす]れたことがない。|Tôi chưa một ngày nào quên quê hương.
+- この部屋[へや]には一人[ひとり]たりとも入[い]れるな。|Không được cho bất cứ ai vào phòng này.
+
+## tote|〜とて|Ngay cả; dù có… thì
++ N + とて
++ Vた形 + とて
+~ Cổ và trang trọng, nghĩa gần với でも, としても.
+- 私[わたし]とて、悲[かな]しくないわけではない。|Ngay cả tôi cũng đâu phải là không buồn.
+- 社長[しゃちょう]とて、規則[きそく]を破[やぶ]ることは許[ゆる]されない。|Dù là giám đốc cũng không được phép phá quy định.
+- 今[いま]さら謝[あやま]ったとて、許[ゆる]してはもらえないだろう。|Giờ có xin lỗi thì chắc cũng không được tha thứ.
+
+## nagara-mo|〜ながらも|Tuy… nhưng
++ Vます形（bỏ ます） + ながらも
++ Aい／Naな（bỏ な）／N + ながらも
+~ Hai điều trái nhau cùng tồn tại. Trang trọng hơn けれども.
+- 小[ちい]さいながらも、自分[じぶん]の店[みせ]を持[も]つことができた。|Tuy nhỏ nhưng tôi đã có được cửa tiệm riêng.
+- 彼女[かのじょ]は緊張[きんちょう]しながらも、最後[さいご]まで話[はな]し続[つづ]けた。|Tuy hồi hộp, cô ấy vẫn nói đến cuối.
+- 貧[まず]しいながらも、家族[かぞく]は幸[しあわ]せに暮[く]らしていた。|Tuy nghèo nhưng gia đình sống hạnh phúc.
+
+## ni-shite|〜にして|Phải đến… mới; chỉ trong; vừa là… vừa là
++ N + にして
+~ Ba cách dùng: mức độ (彼にして初めて), thời điểm (三度目にして), hai tư cách cùng lúc (医者にして作家).
+- 三度目[さんどめ]にして、やっと合格[ごうかく]した。|Đến lần thứ ba tôi mới đỗ.
+- この技[わざ]は、経験[けいけん]豊[ゆた]かな彼[かれ]にして初[はじ]めてできることだ。|Kỹ thuật này phải người dày kinh nghiệm như anh ấy mới làm được.
+- 一瞬[いっしゅん]にして、町[まち]は水[みず]に沈[しず]んだ。|Chỉ trong chốc lát, thị trấn chìm trong nước.
+
+## mono-to-suru|〜ものとする|Quy định là; coi như là
++ V辞書形／Vない形 + ものとする
++ Vた形 + ものとする
+~ Văn bản, hợp đồng. V辞書形: phải làm theo. Vた形: coi như đã.
+- 利用者[りようしゃ]は、月末[げつまつ]までに料金[りょうきん]を支払[しはら]うものとする。|Người dùng phải trả phí trước cuối tháng.
+- 途中[とちゅう]で解約[かいやく]した場合[ばあい]、入会金[にゅうかいきん]は返還[へんかん]しないものとする。|Nếu hủy giữa chừng thì phí gia nhập sẽ không được hoàn lại.
+- 三日[みっか]以内[いない]に返事[へんじ]がなければ、承諾[しょうだく]したものとする。|Nếu trong 3 ngày không trả lời thì coi như đã đồng ý.
+
+## tewa-kanawanai|〜てはかなわない／〜てはたまらない|… thì chịu không nổi
++ Vて形 + はかなわない／はたまらない
++ Aい（bỏ い） + くてはかなわない
+~ Than phiền vì mức độ quá đáng, muốn ngừng lại. Hay đi với こう, こんなに.
+- こう毎日[まいにち]暑[あつ]くてはかなわない。|Ngày nào cũng nóng thế này thì chịu không nổi.
+- 夜中[よなか]に何度[なんど]も電話[でんわ]されてはかなわない。|Nửa đêm bị gọi điện mấy lần thì chịu sao nổi.
+- 親切[しんせつ]で言[い]ったことで恨[うら]まれてはたまらない。|Nói vì ý tốt mà bị oán thì chịu sao nổi.
+
+## kagiri-da|〜限りだ|Thật là… vô cùng
++ Aい + 限りだ
++ Naな + 限りだ、Nの + 限りだ
+~ Chỉ cảm xúc của người nói: 嬉しい, 寂しい, 羨ましい, 心強い, 残念な.
+- 優勝[ゆうしょう]できて、嬉[うれ]しい限[かぎ]りだ。|Vô địch được, tôi vui vô cùng.
+- 若[わか]いのに成功[せいこう]して、羨[うらや]ましい限[かぎ]りだ。|Còn trẻ mà thành công, thật đáng ghen tị.
+- 多[おお]くの方[かた]に支[ささ]えられ、心強[こころづよ]い限[かぎ]りです。|Được nhiều người nâng đỡ, tôi thấy vững lòng vô cùng.
+
+## ni-shinobinai|〜に忍びない|Không nỡ, không đành lòng
++ V辞書形 + に忍びない
+~ Đi với 見る, 聞く, 捨てる, 断る. Văn viết.
+- 長年[ながねん]使[つか]った机[つくえ]なので、捨[す]てるに忍[しの]びない。|Cái bàn đã dùng nhiều năm nên tôi không nỡ vứt.
+- その光景[こうけい]は見[み]るに忍[しの]びなかった。|Cảnh tượng ấy tôi không đành lòng nhìn.
+- 彼[かれ]の苦労[くろう]を思[おも]うと、断[ことわ]るに忍[しの]びない。|Nghĩ đến nỗi vất vả của anh ấy, tôi không nỡ từ chối.
+
+## to-miru-ya|〜とみるや|Vừa thấy là… liền
++ 普通形 + とみるや
+~ Nhận ra tình hình rồi hành động ngay. Chủ ngữ là người khác, không phải người nói.
+- 勝[か]ち目[め]がないとみるや、彼[かれ]は逃[に]げ出[だ]した。|Vừa thấy không có cửa thắng là anh ta bỏ chạy.
+- 客[きゃく]が買[か]わないとみるや、店員[てんいん]は態度[たいど]を変[か]えた。|Vừa thấy khách không mua, nhân viên liền đổi thái độ.
+- 相手[あいて]が疲[つか]れたとみるや、一気[いっき]に攻[せ]めた。|Vừa thấy đối thủ mệt là họ dồn lên tấn công.
+
+## ni-matsuwaru|〜にまつわる|Gắn với, xoay quanh
++ N + にまつわる + N
+~ Chuyện kể, kỷ niệm, truyền thuyết gắn với vật hoặc nơi đó.
+- この湖[みずうみ]にまつわる伝説[でんせつ]は多[おお]い。|Có nhiều truyền thuyết gắn với cái hồ này.
+- お金[かね]にまつわる話[はなし]は慎重[しんちょう]にしたほうがいい。|Chuyện xoay quanh tiền bạc thì nên nói thận trọng.
+- 祖母[そぼ]から着物[きもの]にまつわる思[おも]い出[で]を聞[き]いた。|Tôi nghe bà kể kỷ niệm gắn với bộ kimono.
+
+## wo-hete|〜を経て|Trải qua, qua
++ N + を経て
+~ Quá trình, thời gian hoặc nơi đi qua trước khi đến kết quả.
+- 長[なが]い議論[ぎろん]を経[へ]て、ようやく結論[けつろん]が出[で]た。|Trải qua tranh luận dài, cuối cùng có kết luận.
+- 書類審査[しょるいしんさ]と面接[めんせつ]を経[へ]て、採用[さいよう]が決[き]まる。|Qua vòng hồ sơ và phỏng vấn mới quyết định tuyển.
+- この寺[てら]は千年[せんねん]の時[とき]を経[へ]て、今[いま]も残[のこ]っている。|Ngôi chùa này trải qua nghìn năm vẫn còn đến nay.
+
+## tokoro-wo|〜ところを|Trong lúc đang… mà; đáng lẽ
++ Aい + ところを
++ Vた形／V辞書形／〜べき + ところを
++ Nの + ところを
+~ Hay dùng khi cảm ơn, xin lỗi: お忙しいところを, お休みのところを.
+- お忙[いそが]しいところを、わざわざお越[こ]しいただき恐縮[きょうしゅく]です。|Anh/chị đang bận mà cất công đến, tôi thật áy náy.
+- 私[わたし]が伺[うかが]うべきところを、来[き]ていただいてすみません。|Đáng lẽ tôi phải đến, vậy mà để anh/chị đến, xin lỗi ạ.
+- 危[あぶ]ないところを助[たす]けていただきました。|Tôi đã được cứu giúp đúng lúc nguy hiểm.
+
+## to-itta-tokoro|〜といったところだ|Chừng, cỡ khoảng … thôi
++ N／V辞書形 + といったところだ
+~ Nêu mức tối đa hoặc ước chừng, thường không cao lắm.
+- 参加者[さんかしゃ]は、多[おお]くても二十人[にじゅうにん]といったところだ。|Người tham gia nhiều lắm cũng chừng hai mươi.
+- 時給[じきゅう]は千二百円[せんにひゃくえん]といったところでしょう。|Lương giờ chắc khoảng 1.200 yên.
+- 仕上[しあ]がりは八割[はちわり]といったところだ。|Mức hoàn thiện khoảng tám phần.
+
+## inamenai|〜は否めない|Không thể phủ nhận
++ N + は否めない
++ V普通形 + ことは否めない
+~ Thừa nhận điều không hay. Văn viết, phát biểu.
+- 準備不足[じゅんびぶそく]だったことは否[いな]めない。|Không thể phủ nhận là đã thiếu chuẩn bị.
+- 実力[じつりょく]の差[さ]は否[いな]めない。|Không thể phủ nhận sự chênh lệch thực lực.
+- 説明[せつめい]が足[た]りなかった感[かん]は否[いな]めない。|Không thể phủ nhận cảm giác là giải thích chưa đủ.
+
+## tomo|〜とも|Dù… đến đâu; … nhất
++ Aい（bỏ い） + くとも
++ V意向形 + とも
+~ 遅くとも (muộn nhất), 少なくとも (ít nhất), 多少なりとも (dù ít nhiều) là cụm cố định.
+- どんなに苦[くる]しくとも、諦[あきら]めない。|Dù khổ đến mấy cũng không bỏ cuộc.
+- 何[なに]があろうとも、約束[やくそく]は守[まも]る。|Dù có chuyện gì tôi cũng giữ lời hứa.
+- 遅[おそ]くとも五時[ごじ]までには戻[もど]ります。|Muộn nhất cũng sẽ về trước 5 giờ.
+
+## ga-dake-ni|〜が〜だけに|Vì… là như thế nên
++ N + が + N（lặp lại） + だけに
+~ Lặp lại cùng danh từ, người nghe tự hiểu là “đặc biệt như thế”.
+- 時期[じき]が時期[じき]だけに、旅行者[りょこうしゃ]は少[すく]ない。|Vì đang vào thời điểm như thế nên ít người du lịch.
+- 値段[ねだん]が値段[ねだん]だけに、すぐには決[き]められない。|Giá như thế nên không quyết ngay được.
+- 場所[ばしょ]が場所[ばしょ]だけに、大[おお]きな声[こえ]では話[はな]せなかった。|Ở chỗ như thế nên không nói to được.
+
+## zu-tomo|〜ずとも|Không… cũng
++ Vない形（bỏ ない） + ずとも（する → せずとも）
++ N + ならずとも
+~ Trang trọng, bằng 〜なくても.
+- 彼[かれ]の気持[きも]ちは言[い]わずとも分[わ]かる。|Lòng anh ấy không nói cũng hiểu.
+- わざわざ行[い]かずとも、電話[でんわ]で済[す]む話[はなし]だ。|Không cần cất công đi, gọi điện là xong.
+- 専門家[せんもんか]ならずとも、その危険[きけん]は理解[りかい]できる。|Không phải chuyên gia cũng hiểu được mối nguy đó.
+
+## seki-no-yama|〜が関の山だ|Cùng lắm chỉ, giỏi lắm là
++ N／Vの + が関の山だ
+~ Cố hết mức cũng chỉ đến đó; ý không cao.
+- 今[いま]の給料[きゅうりょう]では、毎月[まいつき]一万円[いちまんえん]貯[た]めるのが関[せき]の山[やま]だ。|Với lương bây giờ, mỗi tháng để dành được 10.000 yên là cùng.
+- この実力[じつりょく]では、二回戦[にかいせん]に進[すす]むのが関[せき]の山[やま]だろう。|Với thực lực này, vào được vòng hai là cùng.
+- 休[やす]みは一日[いちにち]だけなので、近[ちか]くの温泉[おんせん]に行[い]くのが関[せき]の山[やま]だ。|Chỉ nghỉ được một ngày nên đi suối nước nóng gần đây là cùng.
+
+## dano|〜だの〜だの|Nào là… nào là (giọng chê)
++ V普通形／Aい + だの
++ Naな（bỏ な）／N + だの
+~ Liệt kê có ý phàn nàn. Trung tính thì dùng 〜とか〜とか, 〜やら〜やら.
+- 彼[かれ]は給料[きゅうりょう]が安[やす]いだの、休[やす]みが少[すく]ないだのと文句[もんく]ばかり言[い]っている。|Anh ta cứ phàn nàn nào là lương thấp, nào là ít ngày nghỉ.
+- 部屋[へや]の中[なか]は、本[ほん]だの服[ふく]だので足[あし]の踏[ふ]み場[ば]もない。|Trong phòng nào sách nào áo, không có chỗ đặt chân.
+- 好[す]きだの嫌[きら]いだの言[い]わずに、全部[ぜんぶ]食[た]べなさい。|Đừng kêu thích với không thích, ăn hết đi.
+
+## wo-sakai-ni|〜を境に（して）|Từ mốc… trở đi (đổi khác)
++ N + を境に（して）
+~ Mốc thời gian hoặc ranh giới mà hai bên khác nhau.
+- その日[ひ]を境[さかい]に、二人[ふたり]は話[はな]さなくなった。|Từ ngày đó hai người không nói chuyện nữa.
+- 四十歳[よんじゅっさい]を境[さかい]に、体力[たいりょく]が落[お]ちてきた。|Qua mốc 40 tuổi, thể lực bắt đầu giảm.
+- この川[かわ]を境[さかい]にして、言葉[ことば]が少[すこ]し違[ちが]う。|Lấy con sông này làm ranh, tiếng nói hơi khác nhau.
+
+## kitte-no|〜きっての|Số một trong…
++ N（nơi, nhóm） + きっての + N
+~ N là phạm vi: 社内, 県内, 業界, 当代. Dùng để khen.
+- 彼[かれ]は社内[しゃない]きっての英語[えいご]の達人[たつじん]だ。|Anh ấy là cao thủ tiếng Anh số một công ty.
+- ここは県内[けんない]きっての桜[さくら]の名所[めいしょ]だ。|Đây là nơi ngắm hoa anh đào nổi tiếng nhất tỉnh.
+- 業界[ぎょうかい]きっての腕[うで]を持[も]つ職人[しょくにん]だ。|Ông ấy là người thợ có tay nghề số một trong ngành.
+
+## makuru|〜まくる|(Làm) lia lịa, tới tấp
++ Vます形（bỏ ます） + まくる
+~ Văn nói. Làm liên tục, quá mức.
+- 一晩中[ひとばんじゅう]カラオケで歌[うた]いまくった。|Chúng tôi hát karaoke lia lịa suốt đêm.
+- 資料[しりょう]を読[よ]みまくって、やっと答[こた]えを見[み]つけた。|Đọc ngấu nghiến tài liệu, cuối cùng tôi tìm ra câu trả lời.
+- セールで買[か]いまくってしまった。|Tôi lỡ mua lia lịa trong đợt giảm giá.
+
+## sokonau|〜損なう／〜損ねる／〜そびれる|Lỡ mất, chưa kịp
++ Vます形（bỏ ます） + 損なう／損ねる／そびれる
+~ 損なう, 損ねる: định làm mà lỡ hoặc làm hỏng. そびれる: bỏ lỡ dịp để làm.
+- 寝坊[ねぼう]して、朝[あさ]ご飯[はん]を食[た]べ損[そこ]なった。|Ngủ quên nên tôi lỡ bữa sáng.
+- 忙[いそが]しくて、お礼[れい]を言[い]いそびれてしまった。|Bận quá nên tôi lỡ chưa kịp nói cảm ơn.
+- 最終[さいしゅう]のバスに乗[の]り損[そこ]ねた。|Tôi lỡ chuyến xe buýt cuối.
+
+## naitomo-kagiranai|〜ないとも限らない|Biết đâu lại…
++ Vない形 + とも限らない
+~ Khả năng nhỏ nhưng nên đề phòng. Vế sau hay là lời khuyên chuẩn bị.
+- 途中[とちゅう]で道[みち]が混[こ]まないとも限[かぎ]らないから、早[はや]めに出[で]よう。|Biết đâu giữa đường kẹt xe, nên đi sớm đi.
+- 鍵[かぎ]をかけないと、泥棒[どろぼう]が入[はい]らないとも限[かぎ]らない。|Không khóa cửa thì biết đâu trộm vào.
+- 彼[かれ]の気[き]が変[か]わらないとも限[かぎ]らない。|Biết đâu anh ấy lại đổi ý.
+
+## sashitsukaenai|〜ても差し支えない|… cũng không sao, không trở ngại
++ Vて形 + も差し支えない
++ N + でも差し支えない
+~ Trang trọng hơn 〜てもかまわない. 〜と言っても差し支えない: có thể nói là.
+- 明日[あした]の会議[かいぎ]は欠席[けっせき]しても差[さ]し支[つか]えありません。|Cuộc họp ngày mai vắng mặt cũng không sao.
+- 差[さ]し支[つか]えなければ、理由[りゆう]をお聞[き]かせください。|Nếu không phiền, xin cho tôi biết lý do.
+- 彼[かれ]は日本一[にほんいち]の職人[しょくにん]と言[い]っても差[さ]し支[つか]えない。|Có thể nói ông ấy là người thợ giỏi nhất Nhật Bản.
+
+## ta-tokoro-ga|〜たところ（が）|Làm rồi thì hóa ra lại
++ Vた形 + ところ（が）
+~ たところ: làm rồi biết kết quả (trung tính). たところが: kết quả trái với điều mong đợi.
+- 電話[でんわ]で問[と]い合[あ]わせたところ、在庫[ざいこ]はあるとのことだった。|Tôi gọi điện hỏi thì được biết là còn hàng.
+- 親切[しんせつ]のつもりで言[い]ったところが、怒[おこ]らせてしまった。|Tôi nói vì ý tốt, hóa ra lại làm người ta giận.
+- 検査[けんさ]を受[う]けたところ、異常[いじょう]は見[み]つからなかった。|Đi kiểm tra thì không phát hiện bất thường gì.

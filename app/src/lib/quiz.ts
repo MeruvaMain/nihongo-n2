@@ -18,6 +18,8 @@ export interface Mcq {
   questionId?: string;
   /** Cấp JLPT của câu soạn sẵn. Câu sinh từ từ vựng không có, vì đã tính ở thẻ ôn. */
   level?: string;
+  /** Luyện chơi trong kho mở rộng: không ghi vào thống kê hay sổ lỗi sai. */
+  free?: boolean;
 }
 
 export function shuffle<T>(arr: T[], rnd = Math.random): T[] {

@@ -1,0 +1,159 @@
+# 1|Tháng một|睦月|むつき
+H 1/1|元日[がんじつ]|Ngày đầu năm
+H Thứ hai tuần 2|成人[せいじん]の日[ひ]|Ngày lễ thành nhân
+E 7/1|七草[ななくさ]がゆ|Ăn cháo bảy loại rau, mong khỏe mạnh cả năm
+W 初日の出|はつひので|bình minh đầu năm
+W 初詣|はつもうで|đi lễ đầu năm
+W 年賀状|ねんがじょう|thiệp chúc Tết
+W お年玉|おとしだま|tiền lì xì
+W お節料理|おせちりょうり|cỗ Tết đựng trong hộp nhiều tầng
+W 雑煮|ぞうに|canh bánh dày ngày Tết
+S 明[あ]けましておめでとうございます。今年[ことし]もよろしくお願[ねが]いします。|Chúc mừng năm mới. Năm nay cũng mong được giúp đỡ.
+S 初詣[はつもうで]に行[い]って、一年[いちねん]の健康[けんこう]を祈[いの]った。|Tôi đi lễ đầu năm, cầu cho cả năm khỏe mạnh.
+T Đến hết ngày 31/12 thì chúc よいお年[とし]を, sang ngày 1/1 mới nói 明[あ]けましておめでとうございます.
+# 2|Tháng hai|如月|きさらぎ
+H 11/2|建国記念[けんこくきねん]の日[ひ]|Ngày kỷ niệm lập quốc
+H 23/2|天皇誕生日[てんのうたんじょうび]|Sinh nhật Thiên hoàng
+E Khoảng 3/2|節分[せつぶん]|Ném đậu đuổi quỷ, hôm trước lập xuân
+E 14/2|バレンタインデー|Lễ tình nhân, nữ tặng sô-cô-la
+W 節分|せつぶん|ngày trước lập xuân (khoảng 3/2)
+W 豆まき|まめまき|ném đậu đuổi quỷ
+W 鬼|おに|con quỷ
+W 恵方巻き|えほうまき|cuộn sushi ăn ngày setsubun
+W 大雪|おおゆき|tuyết dày
+W 受験|じゅけん|thi vào trường
+S 節分[せつぶん]には「鬼[おに]は外[そと]、福[ふく]は内[うち]」と言[い]って豆[まめ]をまく。|Ngày setsubun người ta vừa ném đậu vừa hô “quỷ ra ngoài, phúc vào nhà”.
+S 大雪[おおゆき]で電車[でんしゃ]が止[と]まっている。|Tuyết dày nên tàu ngừng chạy.
+T Đường đóng băng rất trơn: bước ngắn, đặt cả bàn chân xuống.
+# 3|Tháng ba|弥生|やよい
+H 20 hoặc 21/3|春分[しゅんぶん]の日[ひ]|Ngày xuân phân
+E 3/3|ひな祭[まつ]り|Lễ búp bê, cầu cho bé gái khỏe mạnh
+E 14/3|ホワイトデー|Nam tặng quà đáp lại ngày 14/2
+W ひな祭り|ひなまつり|lễ búp bê cho bé gái (3/3)
+W 卒業式|そつぎょうしき|lễ tốt nghiệp
+W 年度末|ねんどまつ|cuối năm tài khóa
+W 花粉症|かふんしょう|dị ứng phấn hoa
+W 送別会|そうべつかい|tiệc chia tay
+W 引っ越し|ひっこし|chuyển nhà
+S 花粉症[かふんしょう]なので、春[はる]はマスクが欠[か]かせない。|Tôi bị dị ứng phấn hoa nên mùa xuân không thể thiếu khẩu trang.
+S 転勤[てんきん]する同僚[どうりょう]のために送別会[そうべつかい]を開[ひら]いた。|Chúng tôi mở tiệc chia tay đồng nghiệp chuyển công tác.
+T Tháng 3–4 là mùa chuyển nhà: xe tải đắt và kín lịch, nên đặt sớm.
+# 4|Tháng tư|卯月|うづき
+H 29/4|昭和[しょうわ]の日[ひ]|Ngày Chiêu Hòa
+E 1/4|入社式[にゅうしゃしき]|Lễ đón nhân viên mới, năm tài khóa mới bắt đầu
+W 花見|はなみ|ngắm hoa anh đào
+W 満開|まんかい|nở rộ
+W 入学式|にゅうがくしき|lễ nhập học
+W 入社式|にゅうしゃしき|lễ vào công ty
+W 新入社員|しんにゅうしゃいん|nhân viên mới
+W 歓迎会|かんげいかい|tiệc chào mừng
+S 桜[さくら]が満開[まんかい]なので、週末[しゅうまつ]に花見[はなみ]をしよう。|Hoa anh đào nở rộ rồi, cuối tuần đi ngắm hoa đi.
+S 四月[しがつ]から新[あたら]しい年度[ねんど]が始[はじ]まる。|Năm tài khóa mới bắt đầu từ tháng 4.
+T Ngắm hoa xong phải mang rác về; nhiều công viên cấm đốt lửa.
+# 5|Tháng năm|皐月|さつき
+H 3/5|憲法記念日[けんぽうきねんび]|Ngày kỷ niệm Hiến pháp
+H 4/5|みどりの日[ひ]|Ngày Cây xanh
+H 5/5|こどもの日[ひ]|Ngày Trẻ em
+E Chủ nhật tuần 2|母[はは]の日[ひ]|Ngày của Mẹ, thường tặng cẩm chướng
+W 大型連休|おおがたれんきゅう|kỳ nghỉ dài (Tuần lễ vàng)
+W こいのぼり||cờ cá chép
+W 渋滞|じゅうたい|kẹt xe
+W 田植え|たうえ|cấy lúa
+W 新緑|しんりょく|lá non xanh mướt
+W 五月病|ごがつびょう|uể oải sau kỳ nghỉ tháng 5
+S 連休中[れんきゅうちゅう]は高速道路[こうそくどうろ]が渋滞[じゅうたい]する。|Trong kỳ nghỉ dài đường cao tốc hay kẹt xe.
+S 連休明[れんきゅうあ]けは仕事[しごと]に行[い]きたくない。|Sau kỳ nghỉ chẳng muốn đi làm.
+T Vé tàu và khách sạn dịp cuối tháng 4 – đầu tháng 5 nên đặt trước cả tháng.
+# 6|Tháng sáu|水無月|みなづき
+E 1/6|衣替[ころもが]え|Đổi sang đồng phục mùa hè
+E Chủ nhật tuần 3|父[ちち]の日[ひ]|Ngày của Cha
+E Khoảng 21/6|夏至[げし]|Hạ chí, ngày dài nhất năm
+W 梅雨|つゆ|mùa mưa
+W 梅雨入り|つゆいり|vào mùa mưa
+W 梅雨明け|つゆあけ|hết mùa mưa
+W 湿気|しっけ|hơi ẩm
+W かび||mốc
+W 衣替え|ころもがえ|đổi quần áo theo mùa
+W 折り畳み傘|おりたたみがさ|ô gấp
+S 梅雨[つゆ]に入[はい]ってから、毎日[まいにち]雨[あめ]が続[つづ]いている。|Từ khi vào mùa mưa, ngày nào cũng mưa.
+S 湿気[しっけ]が多[おお]くて、洗濯物[せんたくもの]が乾[かわ]かない。|Ẩm quá nên đồ giặt không khô.
+T Tháng 6 không có ngày nghỉ lễ nào. Bật chế độ 除湿[じょしつ] của máy lạnh để chống mốc.
+# 7|Tháng bảy|文月|ふみづき
+H Thứ hai tuần 3|海[うみ]の日[ひ]|Ngày của Biển
+E 7/7|七夕[たなばた]|Lễ Thất tịch, viết điều ước treo lên cành tre
+E Khoảng cuối tháng 7|土用[どよう]の丑[うし]の日[ひ]|Ngày ăn lươn cho khỏe giữa mùa nóng
+W 七夕|たなばた|lễ Thất tịch (7/7)
+W 花火大会|はなびたいかい|hội bắn pháo hoa
+W 熱中症|ねっちゅうしょう|say nắng, sốc nhiệt
+W お中元|おちゅうげん|quà biếu giữa năm
+W 猛暑日|もうしょび|ngày nóng từ 35 độ trở lên
+W かき氷|かきごおり|đá bào
+S 熱中症[ねっちゅうしょう]にならないように、こまめに水[みず]を飲[の]んでください。|Hãy uống nước thường xuyên để khỏi bị sốc nhiệt.
+S 週末[しゅうまつ]、川沿[かわぞ]いで花火大会[はなびたいかい]がある。|Cuối tuần có bắn pháo hoa ở bờ sông.
+T Hội pháo hoa rất đông: mua sẵn vé tàu chiều về trước khi xem.
+# 8|Tháng tám|葉月|はづき
+H 11/8|山[やま]の日[ひ]|Ngày của Núi
+E 13–16/8|お盆[ぼん]|Đón linh hồn tổ tiên về nhà, nhiều công ty cho nghỉ
+W お盆|おぼん|lễ Obon (giữa tháng 8), đón tổ tiên
+W 盆踊り|ぼんおどり|múa hội Obon
+W 帰省|きせい|về quê
+W 墓参り|はかまいり|đi viếng mộ
+W 夏祭り|なつまつり|lễ hội mùa hè
+W 夕立|ゆうだち|mưa rào buổi chiều
+S お盆[ぼん]には家族[かぞく]で墓参[はかまい]りをする。|Dịp Obon cả nhà đi viếng mộ.
+S 帰省[きせい]する人[ひと]で新幹線[しんかんせん]は満席[まんせき]だ。|Shinkansen kín chỗ vì người về quê.
+T Nhiều công ty nghỉ khoảng 13–16/8; nhà máy, phòng khám nhỏ cũng nghỉ, nên hỏi trước.
+# 9|Tháng chín|長月|ながつき
+H Thứ hai tuần 3|敬老[けいろう]の日[ひ]|Ngày kính lão
+H 22 hoặc 23/9|秋分[しゅうぶん]の日[ひ]|Ngày thu phân
+E 1/9|防災[ぼうさい]の日[ひ]|Ngày phòng chống thiên tai, hay có diễn tập
+E Rằm tháng 8 âm lịch|十五夜[じゅうごや]|Đêm ngắm trăng tròn mùa thu
+W 台風|たいふう|bão
+W 避難訓練|ひなんくんれん|diễn tập sơ tán
+W 月見|つきみ|ngắm trăng
+W 残暑|ざんしょ|cái nóng cuối hè
+W 暴風警報|ぼうふうけいほう|cảnh báo gió mạnh
+W 停電|ていでん|mất điện
+S 台風[たいふう]が近[ちか]づいているので、早[はや]めに帰[かえ]りましょう。|Bão đang đến gần, ta về sớm thôi.
+S 停電[ていでん]に備[そな]えて、懐中電灯[かいちゅうでんとう]を用意[ようい]した。|Tôi chuẩn bị đèn pin phòng khi mất điện.
+T 1/9 là 防災[ぼうさい]の日[ひ] (ngày phòng chống thiên tai): dịp tốt để xem lại đồ dự phòng và đường sơ tán.
+# 10|Tháng mười|神無月|かんなづき
+H Thứ hai tuần 2|スポーツの日[ひ]|Ngày Thể thao
+E 1/10|衣替[ころもが]え|Đổi sang đồng phục mùa đông
+E 31/10|ハロウィン|Halloween
+W 運動会|うんどうかい|hội thao
+W 紅葉|こうよう|lá đổi màu
+W 秋晴れ|あきばれ|trời thu trong xanh
+W 食欲の秋|しょくよくのあき|mùa thu ăn ngon miệng
+W 新米|しんまい|gạo mới
+W きのこ||nấm
+S 秋[あき]は新米[しんまい]がおいしい季節[きせつ]だ。|Mùa thu là mùa gạo mới ngon.
+S 天気[てんき]がよくて、絶好[ぜっこう]の運動会日和[うんどうかいびより]だ。|Trời đẹp, quá hợp cho hội thao.
+T Từ tháng 10 nhiều nơi đổi sang đồng phục mùa đông (衣替え).
+# 11|Tháng mười một|霜月|しもつき
+H 3/11|文化[ぶんか]の日[ひ]|Ngày Văn hóa
+H 23/11|勤労感謝[きんろうかんしゃ]の日[ひ]|Ngày tạ ơn người lao động
+E 15/11|七五三[しちごさん]|Lễ mừng trẻ lên 3, 5, 7 tuổi
+W 紅葉狩り|もみじがり|đi ngắm lá đỏ
+W 七五三|しちごさん|lễ mừng trẻ 3, 5, 7 tuổi (15/11)
+W 落ち葉|おちば|lá rụng
+W 年末調整|ねんまつちょうせい|quyết toán thuế cuối năm (công ty làm)
+W 鍋料理|なべりょうり|món lẩu
+W 乾燥|かんそう|khô hanh
+S 京都[きょうと]へ紅葉狩[もみじが]りに行[い]く。|Đi Kyoto ngắm lá đỏ.
+S 年末調整[ねんまつちょうせい]の書類[しょるい]を会社[かいしゃ]に提出[ていしゅつ]した。|Tôi đã nộp giấy quyết toán thuế cho công ty.
+T Nuôi người thân, đóng bảo hiểm nhân thọ thì chuẩn bị giấy chứng nhận để nộp khi 年末調整.
+# 12|Tháng mười hai|師走|しわす
+E Khoảng 22/12|冬至[とうじ]|Đông chí, ăn bí đỏ và tắm nước thả quả yuzu
+E 25/12|クリスマス|Giáng sinh, không phải ngày nghỉ
+E 31/12|大晦日[おおみそか]|Đêm giao thừa
+W 忘年会|ぼうねんかい|tiệc tất niên
+W 大掃除|おおそうじ|tổng vệ sinh
+W お歳暮|おせいぼ|quà biếu cuối năm
+W 大晦日|おおみそか|ngày 31/12
+W 年越しそば|としこしそば|mì soba ăn đêm giao thừa
+W 除夜の鐘|じょやのかね|tiếng chuông đêm giao thừa
+W 仕事納め|しごとおさめ|ngày làm việc cuối năm
+S よいお年[とし]をお迎[むか]えください。|Chúc anh/chị đón năm mới tốt lành.
+S 大晦日[おおみそか]に年越[としこ]しそばを食[た]べる。|Đêm 31/12 ăn mì soba giao thừa.
+T Cơ quan nhà nước nghỉ 29/12–3/1, ngân hàng nghỉ 31/12–3/1, nhiều phòng khám cũng nghỉ: rút tiền, mua thuốc trước.

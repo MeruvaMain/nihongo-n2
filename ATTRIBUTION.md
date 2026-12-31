@@ -10,6 +10,7 @@
 | Cấp độ JLPT + nghĩa Kanji | davidluzgouveia/kanji-data (gốc KANJIDIC2, nhãn JLPT của tanos) | MIT / CC BY-SA 4.0 | kho Kanji bulk |
 | Âm Hán Việt | tự soạn (data/curated/hanviet.txt) | CC BY-SA 4.0 | |
 | Nghĩa tiếng Việt, ngữ pháp, bài đọc, câu hỏi | Tự biên soạn (AI soạn nháp, người học duyệt) | CC BY-SA 4.0 | nội dung học chính |
+| Kho mở rộng: đời sống, bộ từ, nhóm dễ nhầm, mẫu ngữ pháp thêm | tự soạn (data/curated/extra) – AI soạn nháp, đã đối chiếu cách đọc với JMdict và KANJIDIC2, chưa có giáo viên duyệt | CC BY-SA 4.0 | |
 | Từ điển Trung–Anh | [CC-CEDICT](https://cc-cedict.org/) – MDBG | CC BY-SA 4.0 | tra từ tiếng Trung (`data/zh/dict.txt`, đã rút gọn định dạng) và đối chiếu phiên âm |
 | Nét chữ Trung giản thể | [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), qua [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) 2.0.1, gốc font Arphic PL KaitiM GB / UKai | Arphic Public License (`data/zh/ARPHICPL.TXT`) | tập viết (chỉ lấy đường giữa nét của các chữ trong bài, đã đổi hệ tọa độ) |
 | Bài học tiếng Trung mức HSK 1 | tự soạn (data/curated/zh) – AI soạn nháp, không phải danh sách chính thức | CC BY-SA 4.0 | từ, mẫu câu, hội thoại, nghĩa tiếng Việt, âm Hán Việt |

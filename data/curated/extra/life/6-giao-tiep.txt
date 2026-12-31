@@ -1,0 +1,205 @@
+# greeting|😊|Giao tiếp|Chào hỏi hằng ngày|毎日のあいさつ
+W 久しぶり|ひさしぶり|lâu rồi mới gặp
+W 元気|げんき|khỏe
+W お世話|おせわ|sự giúp đỡ, chăm lo
+W お陰様で|おかげさまで|nhờ trời, nhờ anh/chị
+W 天気|てんき|thời tiết
+W 蒸し暑い|むしあつい|oi bức
+W 冷える|ひえる|lạnh, trở lạnh
+W 相変わらず|あいかわらず|vẫn như mọi khi
+W 週末|しゅうまつ|cuối tuần
+W 気を付ける|きをつける|cẩn thận, giữ gìn
+> お久[ひさ]しぶりです。お元気[げんき]でしたか。|Lâu quá không gặp. Anh/chị khỏe không?
+> おかげさまで、元気[げんき]にしております。|Nhờ trời tôi vẫn khỏe.
+> 今日[きょう]は蒸[む]し暑[あつ]いですね。|Hôm nay oi bức nhỉ.
+> 先日[せんじつ]はありがとうございました。|Cảm ơn anh/chị hôm trước.
+> お邪魔[じゃま]します。|Tôi xin phép vào nhà.
+> それでは、また来週[らいしゅう]。|Vậy hẹn tuần sau.
+< 最近[さいきん]、どうですか。|Dạo này thế nào?
+< 週末[しゅうまつ]は何[なに]かしましたか。|Cuối tuần anh/chị có làm gì không?
+< お出[で]かけですか。|Anh/chị đi đâu đấy ạ?
+D 近所の人|おはようございます。今朝[けさ]は冷[ひ]えますね。|Chào buổi sáng. Sáng nay lạnh nhỉ.
+D グエン|おはようございます。本当[ほんとう]に寒[さむ]いですね。|Chào bác. Lạnh thật ạ.
+D 近所の人|お出[で]かけですか。|Cậu/cô đi đâu đấy?
+D グエン|ええ、ちょっとそこまで。|Vâng, cháu ra ngoài một chút ạ.
+D 近所の人|行[い]ってらっしゃい。気[き]をつけて。|Đi nhé. Cẩn thận nhé.
+T Câu 「お出かけですか」 là lời chào, không phải hỏi thật; đáp 「ええ、ちょっとそこまで」 là đủ. Mở chuyện bằng thời tiết luôn an toàn. Tránh hỏi ngay tuổi, lương, chuyện chồng con.
+
+# invite|🎫|Giao tiếp|Rủ đi chơi, từ chối khéo|誘う・断る
+W 誘う|さそう|rủ, mời
+W 断る|ことわる|từ chối
+W 都合|つごう|sự tiện, lịch riêng
+W 予定|よてい|dự định, lịch
+W 用事|ようじ|việc bận
+W 待ち合わせ|まちあわせ|hẹn gặp
+W 遠慮|えんりょ|ngại, giữ ý
+W 残念|ざんねん|tiếc
+W 今度|こんど|lần tới
+W 集合|しゅうごう|tập trung
+> よかったら、一緒[いっしょ]に花見[はなみ]に行[い]きませんか。|Nếu được thì cùng đi ngắm hoa nhé?
+> 土曜日[どようび]のご都合[つごう]はいかがですか。|Thứ Bảy anh/chị có tiện không?
+> 行[い]きたいんですが、その日[ひ]はちょっと……。|Tôi muốn đi lắm nhưng hôm đó thì hơi…
+> すみません、先約[せんやく]があるんです。|Xin lỗi, tôi có hẹn trước rồi.
+> また今度[こんど]、ぜひ誘[さそ]ってください。|Lần sau nhất định rủ tôi nhé.
+> 少[すこ]し遅[おく]れそうです。先[さき]に入[はい]っていてください。|Chắc tôi đến muộn một chút. Mọi người vào trước nhé.
+< 何時[なんじ]にどこで待[ま]ち合[あ]わせましょうか。|Mấy giờ, gặp nhau ở đâu nhỉ?
+< 無理[むり]しないでくださいね。|Đừng cố quá nhé.
+D 山田|今度[こんど]の日曜日[にちようび]、みんなでバーベキューをするんですが、グエンさんもいかがですか。|Chủ nhật này mọi người nướng thịt ngoài trời, Nguyễn đi cùng không?
+D グエン|誘[さそ]ってくれてありがとうございます。でも、日曜日[にちようび]はちょっと用事[ようじ]があって……。|Cảm ơn anh/chị đã rủ. Nhưng Chủ nhật tôi hơi bận…
+D 山田|そうですか。残念[ざんねん]ですが、また今度[こんど]。|Vậy à. Tiếc quá, để lần sau nhé.
+D グエン|はい、次[つぎ]はぜひ参加[さんか]させてください。|Vâng, lần sau nhất định cho tôi tham gia ạ.
+T Người Nhật ít nói thẳng 「いいえ」. 「ちょっと……」 bỏ lửng đã là từ chối, không cần gặng hỏi lý do. Từ chối thì nêu: cảm ơn → tiếc → lần sau.
+
+# school|🏫|Giao tiếp|Trường học, con cái|学校・子育て
+W 保育園|ほいくえん|nhà trẻ (cho bố mẹ đi làm)
+W 幼稚園|ようちえん|trường mẫu giáo
+W 小学校|しょうがっこう|trường tiểu học
+W 担任|たんにん|giáo viên chủ nhiệm
+W 欠席|けっせき|vắng mặt
+W 遠足|えんそく|đi dã ngoại của trường
+W 給食|きゅうしょく|bữa trưa ở trường
+W 宿題|しゅくだい|bài tập về nhà
+W 保護者|ほごしゃ|phụ huynh
+W 運動会|うんどうかい|hội thao
+W 持ち物|もちもの|đồ cần mang theo
+W 迎え|むかえ|đón
+> 一年二組[いちねんにくみ]のグエン・ミンの母[はは]です。|Tôi là mẹ của Nguyễn Minh, lớp 1-2.
+> 子[こ]どもが熱[ねつ]を出[だ]したので、今日[きょう]は休[やす]ませます。|Con tôi bị sốt nên hôm nay cho cháu nghỉ.
+> 今日[きょう]は迎[むか]えが少[すこ]し遅[おそ]くなります。|Hôm nay tôi đón cháu hơi muộn.
+> プリントの内容[ないよう]がよく分[わ]からないんですが。|Tôi không hiểu rõ nội dung tờ thông báo.
+< 明日[あした]の持[も]ち物[もの]は、お弁当[べんとう]と水筒[すいとう]です。|Đồ cần mang ngày mai là cơm hộp và bình nước.
+< 三者面談[さんしゃめんだん]の希望日[きぼうび]を教[おし]えてください。|Xin cho biết ngày muốn họp ba bên.
+< お友達[ともだち]と仲良[なかよ]く遊[あそ]んでいますよ。|Cháu chơi rất thân với các bạn đấy ạ.
+D 母|おはようございます。グエン・ミンの母[はは]ですが、熱[ねつ]があるので今日[きょう]は欠席[けっせき]させます。|Chào thầy/cô. Tôi là mẹ của Nguyễn Minh, cháu bị sốt nên hôm nay xin nghỉ.
+D 先生|分[わ]かりました。お大事[だいじ]になさってください。宿題[しゅくだい]は明日[あした]お渡[わた]しします。|Tôi hiểu rồi. Chúc cháu mau khỏe. Bài tập mai tôi sẽ đưa.
+D 母|ありがとうございます。明日[あした]の遠足[えんそく]に行[い]けるか、夕方[ゆうがた]にご連絡[れんらく]します。|Cảm ơn thầy/cô. Mai cháu có đi dã ngoại được không, chiều tôi sẽ báo.
+D 先生|はい、お待[ま]ちしています。|Vâng, tôi chờ tin.
+T Trường Nhật gửi rất nhiều giấy thông báo; tìm trước ba chỗ: 日時 (ngày giờ), 持ち物 (đồ mang), 締め切り (hạn nộp). Nhà trẻ thường yêu cầu đón ngay khi trẻ sốt từ 37,5 độ.
+
+# hair|💇|Giao tiếp|Cắt tóc|美容院で
+W 美容院|びよういん|tiệm làm tóc
+W 床屋|とこや|tiệm cắt tóc nam
+W 前髪|まえがみ|tóc mái
+W 髪型|かみがた|kiểu tóc
+W 切る|きる|cắt
+W 染める|そめる|nhuộm
+W 短い|みじかい|ngắn
+W 揃える|そろえる|cắt cho đều; gom đủ
+W 予約|よやく|đặt trước
+W 担当|たんとう|phụ trách
+< 今日[きょう]はどうなさいますか。|Hôm nay anh/chị muốn làm thế nào ạ?
+< 長[なが]さはどのくらいにしますか。|Để dài khoảng chừng nào ạ?
+< 流[なが]し足[た]りないところはございませんか。|Có chỗ nào chưa xả sạch không ạ?
+> 三[さん]センチぐらい切[き]ってください。|Cắt khoảng 3 cm giúp tôi.
+> この写真[しゃしん]みたいにしてください。|Làm giống ảnh này giúp tôi.
+> 前髪[まえがみ]は眉毛[まゆげ]にかかるくらいでお願[ねが]いします。|Tóc mái để chừng chạm lông mày.
+> 横[よこ]と後[うし]ろを短[みじか]く刈[か]り上[あ]げてください。|Hai bên và phía sau cạo ngắn giúp tôi.
+D 美容師|今日[きょう]はカットだけでよろしいですか。|Hôm nay chỉ cắt thôi đúng không ạ?
+D 客|はい。全体[ぜんたい]を少[すこ]し短[みじか]くして、量[りょう]も減[へ]らしてください。|Vâng. Cắt ngắn toàn bộ một chút và tỉa bớt cho mỏng.
+D 美容師|前髪[まえがみ]はどうしましょうか。|Tóc mái thì sao ạ?
+D 客|伸[の]ばしているので、毛先[けさき]だけ揃[そろ]えてください。|Tôi đang để dài nên chỉ tỉa cho đều phần ngọn.
+T Đưa ảnh là cách chắc nhất. 「短めに」 (ngắn hơn chút) và 「短く」 (ngắn) khác nhau nhiều, nên nói rõ số cm. Cắt xong thợ thường đưa gương hỏi, nếu ưng thì nói 「大丈夫です」.
+
+# feelings|💬|Giao tiếp|Nói cảm xúc, đáp lời|気持ち・あいづち
+W 嬉しい|うれしい|vui
+W 悔しい|くやしい|tức, tiếc vì thua
+W 寂しい|さびしい|buồn, cô đơn
+W 恥ずかしい|はずかしい|xấu hổ
+W 安心|あんしん|yên tâm
+W 緊張|きんちょう|căng thẳng, hồi hộp
+W 感動|かんどう|xúc động
+W 羨ましい|うらやましい|ghen tị (nhẹ, khen)
+W 面倒くさい|めんどうくさい|phiền, lười làm
+W 落ち込む|おちこむ|buồn, xuống tinh thần
+> なるほど、そういうことですか。|À ra vậy.
+> それは大変[たいへん]でしたね。|Vất vả cho anh/chị quá.
+> 本当[ほんとう]ですか。おめでとうございます。|Thật ạ? Chúc mừng anh/chị.
+> 気[き]にしないでください。|Đừng bận tâm.
+> 緊張[きんちょう]して、うまく話[はな]せませんでした。|Tôi hồi hộp nên nói không tốt.
+> おかげで気[き]が楽[らく]になりました。|Nhờ anh/chị mà tôi thấy nhẹ lòng.
+< 元気[げんき]がないですね。何[なに]かあったんですか。|Trông anh/chị không vui. Có chuyện gì à?
+< 誰[だれ]にでも失敗[しっぱい]はありますよ。|Ai cũng có lúc thất bại mà.
+D 友達|どうしたの？元気[げんき]ないね。|Sao thế? Trông không vui nhỉ.
+D グエン|昨日[きのう]の試験[しけん]、うまくいかなくて落[お]ち込[こ]んでるんだ。|Bài thi hôm qua không tốt nên mình đang buồn.
+D 友達|そっか。あんなに頑張[がんば]ってたのにね。|Thế à. Cậu đã cố gắng thế mà.
+D グエン|うん。でも、話[はな]したらちょっと楽[らく]になった。ありがとう。|Ừ. Nhưng nói ra thì nhẹ hơn rồi. Cảm ơn cậu.
+T Người Nhật hay đáp lời giữa chừng (あいづち): 「はい」「ええ」「なるほど」「そうなんですか」. Những tiếng đó nghĩa là “tôi đang nghe”, chưa chắc là “tôi đồng ý”. Với cấp trên nên dùng 「おっしゃる通りです」 thay cho 「なるほど」.
+
+# festival|🎆|Giao tiếp|Lễ tết trong năm|年中行事
+W 正月|しょうがつ|Tết (đầu tháng 1)
+W 初詣|はつもうで|đi lễ đầu năm
+W お年玉|おとしだま|tiền mừng tuổi
+W 年賀状|ねんがじょう|thiệp chúc Tết
+W 花見|はなみ|ngắm hoa anh đào
+W 花火大会|はなびたいかい|lễ hội pháo hoa
+W お盆|おぼん|lễ Obon (giữa tháng 8)
+W 紅葉|こうよう|lá đỏ mùa thu
+W 大晦日|おおみそか|đêm 31 tháng 12
+W 忘年会|ぼうねんかい|tiệc cuối năm
+W 新年会|しんねんかい|tiệc đầu năm
+W 屋台|やたい|quầy hàng rong
+> 明[あ]けましておめでとうございます。|Chúc mừng năm mới.
+> 今年[ことし]もよろしくお願[ねが]いします。|Năm nay cũng mong được giúp đỡ.
+> よいお年[とし]をお迎[むか]えください。|Chúc anh/chị đón năm mới vui vẻ. (nói trước Tết)
+> お盆休[ぼんやす]みは国[くに]に帰[かえ]りますか。|Nghỉ Obon anh/chị có về nước không?
+< お正月[しょうがつ]はどう過[す]ごしましたか。|Tết anh/chị làm gì?
+< 屋台[やたい]でたこ焼[や]きを買[か]いましょう。|Mua bánh bạch tuộc ở quầy hàng rong đi.
+D 同僚|今年[ことし]も一年間[いちねんかん]、お世話[せわ]になりました。|Suốt một năm qua cảm ơn anh/chị đã giúp đỡ.
+D グエン|こちらこそ、お世話[せわ]になりました。よいお年[とし]を。|Tôi cũng vậy ạ. Chúc anh/chị năm mới vui vẻ.
+D 同僚|よいお年[とし]を。お正月[しょうがつ]はどこか行[い]くんですか。|Chúc năm mới vui vẻ. Tết anh/chị có đi đâu không?
+D グエン|浅草[あさくさ]へ初詣[はつもうで]に行[い]くつもりです。|Tôi định đi lễ đầu năm ở Asakusa.
+T 「よいお年を」 chỉ nói trước giao thừa, sang năm mới thì nói 「明けましておめでとうございます」. Ở đền thần đạo thường cúi đầu hai lần, vỗ tay hai cái, cúi thêm một lần; ở chùa thì chắp tay, không vỗ. Nhà có tang trong năm thì không gửi thiệp Tết.
+
+# visit|🎁|Giao tiếp|Đến nhà người khác chơi|お宅にお邪魔する
+W 招待|しょうたい|mời
+W 手土産|てみやげ|quà mang đến
+W 玄関|げんかん|cửa vào, thềm nhà
+W 上がる|あがる|vào nhà
+W お茶|おちゃ|trà
+W 座布団|ざぶとん|đệm ngồi
+W 遠慮|えんりょ|khách sáo, giữ ý
+W 失礼|しつれい|xin phép; thất lễ
+W ごちそう||món ngon, bữa thết đãi
+W 気持ち|きもち|tấm lòng; cảm giác
+> 本日[ほんじつ]はお招[まね]きいただき、ありがとうございます。|Cảm ơn anh/chị hôm nay đã mời tôi.
+> つまらないものですが、どうぞ。|Chút quà nhỏ, mời anh/chị nhận cho.
+> どうぞお構[かま]いなく。|Xin đừng bận tâm ạ.
+> お手洗[てあら]いをお借[か]りしてもいいですか。|Cho tôi dùng nhờ nhà vệ sinh được không ạ?
+> とてもおいしかったです。ごちそうさまでした。|Ngon lắm ạ. Cảm ơn vì bữa ăn.
+> そろそろ失礼[しつれい]します。今日[きょう]は楽[たの]しかったです。|Tôi xin phép về. Hôm nay vui lắm ạ.
+< どうぞ、お上[あ]がりください。|Mời vào nhà.
+< どうぞ、楽[らく]にしてください。|Cứ tự nhiên nhé.
+< もう少[すこ]しゆっくりしていってください。|Ở chơi thêm chút nữa đi.
+< お口[くち]に合[あ]うかどうか分[わ]かりませんが、どうぞ。|Không biết có hợp khẩu vị không, mời anh/chị dùng.
+D 先輩|いらっしゃい。どうぞ上[あ]がって。|Đến rồi à. Vào đi.
+D 後輩|お邪魔[じゃま]します。これ、ベトナムのコーヒーです。|Em xin phép ạ. Cái này là cà phê Việt Nam.
+D 先輩|わあ、ありがとう。気[き]を使[つか]わなくてよかったのに。|Ôi, cảm ơn em. Đâu cần khách sáo thế.
+D 後輩|いえ、ほんの気持[きも]ちです。|Không ạ, chút lòng thành thôi.
+D 先輩|じゃ、さっそくいれて、みんなで飲[の]もう。|Thế thì pha luôn, mọi người cùng uống.
+T Cởi giày ở thềm rồi quay mũi giày ra phía cửa. Đừng đến sớm: đúng giờ hoặc muộn vài phút là vừa. Quà khoảng 1.000–3.000 yên, lấy ra khỏi túi giấy rồi đưa bằng hai tay. Hôm sau nhắn thêm một câu cảm ơn.
+
+# ceremony|💐|Giao tiếp|Đám cưới, đám tang|結婚式・お葬式
+W 結婚式|けっこんしき|đám cưới
+W 披露宴|ひろうえん|tiệc cưới
+W ご祝儀|ごしゅうぎ|tiền mừng
+W 招待状|しょうたいじょう|thiệp mời
+W お祝い|おいわい|lời chúc, quà mừng
+W 葬式|そうしき|đám tang
+W お通夜|おつや|đêm viếng
+W 香典|こうでん|tiền phúng điếu
+W 喪服|もふく|đồ tang
+W お悔やみ|おくやみ|lời chia buồn
+> ご結婚[けっこん]おめでとうございます。末永[すえなが]くお幸[しあわ]せに。|Chúc mừng đám cưới. Chúc hai bạn hạnh phúc dài lâu.
+> 喜[よろこ]んで出席[しゅっせき]させていただきます。|Tôi rất vui được đến dự ạ.
+> この度[たび]はご愁傷様[しゅうしょうさま]でございます。|Tôi xin chia buồn cùng gia đình.
+> 心[こころ]ばかりですが、お納[おさ]めください。|Chút tấm lòng, mong anh/chị nhận cho.
+> お葬式[そうしき]に出[で]るので、明日[あした]は休[やす]ませてください。|Tôi phải dự đám tang, ngày mai xin cho tôi nghỉ.
+< こちらにお名前[なまえ]とご住所[じゅうしょ]をお書[か]きください。|Xin ghi tên và địa chỉ vào đây ạ.
+< 本日[ほんじつ]はお忙[いそが]しい中[なか]、ありがとうございます。|Cảm ơn anh/chị đã bớt thời gian đến hôm nay.
+< 平服[へいふく]でお越[こ]しください。|Xin đến với trang phục lịch sự bình thường.
+D 後輩|佐藤[さとう]さんの結婚式[けっこんしき]、ご祝儀[しゅうぎ]はいくら包[つつ]めばいいですか。|Đám cưới anh/chị Sato, em nên mừng bao nhiêu ạ?
+D 先輩|友人[ゆうじん]なら三万円[さんまんえん]が多[おお]いですよ。|Bạn bè thì phần nhiều là 30.000 yên đấy.
+D 後輩|新[あたら]しいお札[さつ]のほうがいいんですか。|Nên dùng tiền mới ạ?
+D 先輩|ええ。反対[はんたい]に、お香典[こうでん]には新札[しんさつ]を使[つか]いません。|Ừ. Ngược lại, tiền phúng điếu thì không dùng tiền mới.
+D 後輩|なるほど、勉強[べんきょう]になります。|Ra vậy, em học thêm được một điều.
+T Tiền mừng cưới thường là 30.000 hoặc 50.000 yên; tránh số 4 và số 9 vì đồng âm với “chết” và “khổ”. 「平服[へいふく]」 trong thiệp mời không phải là mặc tùy ý: vẫn mặc vest hoặc váy lịch sự. Đám tang mặc đồ đen, trang sức chỉ đeo nhẫn cưới và ngọc trai.
