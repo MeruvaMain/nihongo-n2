@@ -1,0 +1,3901 @@
+[
+ {
+  "id": "g-n5-011",
+  "pattern": "N1は N2です",
+  "level": "N5",
+  "connection": [
+   "N1 + は + N2 + です"
+  ],
+  "meaningVi": "N1 là N2",
+  "nuance": "は đọc là \"wa\", đánh dấu chủ đề đang nói tới. です đứng cuối câu, làm câu lịch sự.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "私[わたし]は 会社員[かいしゃいん]です。",
+    "vi": "Tôi là nhân viên công ty.",
+    "source": "curated"
+   },
+   {
+    "ja": "ナムさんは ベトナム人[じん]です。",
+    "vi": "Nam là người Việt Nam.",
+    "source": "curated"
+   },
+   {
+    "ja": "石井[いしい]さんは 先生[せんせい]です。",
+    "vi": "Anh Ishii là giáo viên.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-012",
+  "pattern": "N1は N2じゃありません",
+  "level": "N5",
+  "connection": [
+   "N1 + は + N2 + じゃありません／ではありません"
+  ],
+  "meaningVi": "N1 không phải là N2",
+  "nuance": "Thể phủ định của です. Văn viết và nói trang trọng dùng ではありません.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "私[わたし]は 学生[がくせい]じゃありません。会社員[かいしゃいん]です。",
+    "vi": "Tôi không phải là sinh viên. Tôi là nhân viên công ty.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの人[ひと]は 先生[せんせい]じゃありません。",
+    "vi": "Người kia không phải là giáo viên.",
+    "source": "curated"
+   },
+   {
+    "ja": "ランさんは 医者[いしゃ]ではありません。",
+    "vi": "Lan không phải là bác sĩ.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-013",
+  "pattern": "N1は N2ですか",
+  "level": "N5",
+  "connection": [
+   "Câu + か"
+  ],
+  "meaningVi": "N1 có phải là N2 không?",
+  "nuance": "Thêm か vào cuối câu để hỏi, không đảo trật tự từ. Lên giọng ở か. Trả lời bằng はい hoặc いいえ.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "リンさんは 学生[がくせい]ですか。…はい、学生[がくせい]です。",
+    "vi": "Linh là sinh viên à? …Vâng, tôi là sinh viên.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの人[ひと]は どなたですか。…森[もり]さんです。",
+    "vi": "Vị kia là ai ạ? …Là chị Mori.",
+    "source": "curated"
+   },
+   {
+    "ja": "あなたは 日本人[にほんじん]ですか。…いいえ、日本人[にほんじん]じゃありません。",
+    "vi": "Bạn là người Nhật à? …Không, tôi không phải người Nhật.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-014",
+  "pattern": "N1も N2です",
+  "level": "N5",
+  "connection": [
+   "N1 + も + N2 + です"
+  ],
+  "meaningVi": "N1 cũng là N2",
+  "nuance": "も thay cho は khi điều nói ra giống với điều vừa nói trước đó.",
+  "confusedWith": [
+   "g-n5-011"
+  ],
+  "examples": [
+   {
+    "ja": "ナムさんは ベトナム人[じん]です。私[わたし]も ベトナム人[じん]です。",
+    "vi": "Nam là người Việt Nam. Tôi cũng là người Việt Nam.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんは 会社員[かいしゃいん]です。青木[あおき]さんも 会社員[かいしゃいん]です。",
+    "vi": "Chị Mori là nhân viên công ty. Anh Aoki cũng là nhân viên công ty.",
+    "source": "curated"
+   },
+   {
+    "ja": "ランさんも 留学生[りゅうがくせい]ですか。",
+    "vi": "Lan cũng là du học sinh à?",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-015",
+  "pattern": "N1の N2",
+  "level": "N5",
+  "connection": [
+   "N1 + の + N2"
+  ],
+  "meaningVi": "N2 của N1, N2 thuộc N1",
+  "nuance": "の nối hai danh từ. Danh từ đứng trước bổ nghĩa cho danh từ đứng sau, ngược thứ tự tiếng Việt.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "私[わたし]は さくら大学[だいがく]の 学生[がくせい]です。",
+    "vi": "Tôi là sinh viên của trường đại học Sakura.",
+    "source": "curated"
+   },
+   {
+    "ja": "石井[いしい]さんは 日本語[にほんご]の 先生[せんせい]です。",
+    "vi": "Anh Ishii là giáo viên tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "こちらは 銀行[ぎんこう]の 森[もり]さんです。",
+    "vi": "Đây là chị Mori ở ngân hàng.",
+    "source": "curated"
+   }
+  ],
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-021",
+  "pattern": "これ／それ／あれ",
+  "level": "N5",
+  "connection": [
+   "これ／それ／あれ + は + N + です"
+  ],
+  "meaningVi": "Cái này / cái đó / cái kia",
+  "nuance": "これ: gần người nói. それ: gần người nghe. あれ: xa cả hai người. Đứng một mình, không đứng trước danh từ.",
+  "confusedWith": [
+   "g-n5-022"
+  ],
+  "examples": [
+   {
+    "ja": "これは 辞書[じしょ]です。",
+    "vi": "Đây là từ điển.",
+    "source": "curated"
+   },
+   {
+    "ja": "それは 私[わたし]の かばんです。",
+    "vi": "Đó là cặp của tôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "あれは 何[なん]ですか。…銀行[ぎんこう]です。",
+    "vi": "Kia là cái gì? …Là ngân hàng.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-022",
+  "pattern": "この N／その N／あの N",
+  "level": "N5",
+  "connection": [
+   "この／その／あの + N"
+  ],
+  "meaningVi": "(Danh từ) này / đó / kia",
+  "nuance": "Luôn đi kèm danh từ ngay phía sau. Muốn đứng một mình thì dùng これ, それ, あれ.",
+  "confusedWith": [
+   "g-n5-021"
+  ],
+  "examples": [
+   {
+    "ja": "この本[ほん]は 私[わたし]のです。",
+    "vi": "Quyển sách này là của tôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "その傘[かさ]は 森[もり]さんのです。",
+    "vi": "Cái ô đó là của chị Mori.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの人[ひと]は どなたですか。",
+    "vi": "Vị kia là ai ạ?",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-023",
+  "pattern": "N1の N2（内容・持ち主）",
+  "level": "N5",
+  "connection": [
+   "N1 + の + N2",
+   "N（người） + の + です"
+  ],
+  "meaningVi": "N2 về N1; N2 của ai",
+  "nuance": "の nói sách, báo về nội dung gì (日本語の本), hoặc đồ vật của ai (私の本). Đã rõ là vật gì thì bỏ danh từ sau: 私のです = \"là của tôi\".",
+  "confusedWith": [
+   "g-n5-015"
+  ],
+  "examples": [
+   {
+    "ja": "これは コンピューターの 雑誌[ざっし]です。",
+    "vi": "Đây là tạp chí về máy tính.",
+    "source": "curated"
+   },
+   {
+    "ja": "これは だれの 傘[かさ]ですか。…ランさんのです。",
+    "vi": "Đây là ô của ai? …Của Lan.",
+    "source": "curated"
+   },
+   {
+    "ja": "その鍵[かぎ]は 私[わたし]のじゃありません。",
+    "vi": "Chìa khóa đó không phải của tôi.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-024",
+  "pattern": "そうです／そうじゃありません",
+  "level": "N5",
+  "connection": [
+   "はい、そうです",
+   "いいえ、そうじゃありません／違[ちが]います"
+  ],
+  "meaningVi": "Đúng vậy / Không phải vậy",
+  "nuance": "Trả lời ngắn cho câu hỏi \"là … phải không?\" kết thúc bằng danh từ + ですか. Khi sai có thể nói 違います.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "それは 辞書[じしょ]ですか。…はい、そうです。",
+    "vi": "Đó là từ điển à? …Vâng, đúng vậy.",
+    "source": "curated"
+   },
+   {
+    "ja": "これは あなたの ペンですか。…いいえ、違[ちが]います。",
+    "vi": "Đây là bút của bạn à? …Không, không phải.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの人[ひと]は 先生[せんせい]ですか。…いいえ、そうじゃありません。学生[がくせい]です。",
+    "vi": "Người kia là giáo viên à? …Không phải. Là sinh viên.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-025",
+  "pattern": "N1ですか、N2ですか",
+  "level": "N5",
+  "connection": [
+   "N1 + ですか、N2 + ですか"
+  ],
+  "meaningVi": "Là N1 hay là N2?",
+  "nuance": "Hỏi để người nghe chọn một trong hai. Trả lời thẳng vào ý đúng, không dùng はい hay いいえ.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "これは「シ」ですか、「ツ」ですか。…「シ」です。",
+    "vi": "Đây là chữ \"シ\" hay chữ \"ツ\"? …Là chữ \"シ\".",
+    "source": "curated"
+   },
+   {
+    "ja": "それは 本[ほん]ですか、雑誌[ざっし]ですか。…本[ほん]です。",
+    "vi": "Đó là sách hay tạp chí? …Là sách.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの人[ひと]は 学生[がくせい]ですか、先生[せんせい]ですか。…先生[せんせい]です。",
+    "vi": "Người kia là sinh viên hay giáo viên? …Là giáo viên.",
+    "source": "curated"
+   }
+  ],
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-031",
+  "pattern": "ここ／そこ／あそこは N（場所）です",
+  "level": "N5",
+  "connection": [
+   "ここ／そこ／あそこ + は + N（nơi chốn） + です"
+  ],
+  "meaningVi": "Chỗ này / đó / kia là (nơi)",
+  "nuance": "Chỉ chỗ, cùng hệ với これ, それ, あれ. Cách nói lịch sự là こちら, そちら, あちら.",
+  "confusedWith": [
+   "g-n5-021"
+  ],
+  "examples": [
+   {
+    "ja": "ここは 食堂[しょくどう]です。",
+    "vi": "Đây là nhà ăn.",
+    "source": "curated"
+   },
+   {
+    "ja": "あそこは 図書館[としょかん]です。",
+    "vi": "Đằng kia là thư viện.",
+    "source": "curated"
+   },
+   {
+    "ja": "こちらは 会議室[かいぎしつ]です。",
+    "vi": "Đây là phòng họp ạ.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-032",
+  "pattern": "Nは （場所）です",
+  "level": "N5",
+  "connection": [
+   "N + は + ここ／nơi chốn + です"
+  ],
+  "meaningVi": "N ở (đâu)",
+  "nuance": "Nói vị trí của đồ vật, người, nơi chốn khi đã biết đang nói về cái gì.",
+  "confusedWith": [
+   "g-n5-031"
+  ],
+  "examples": [
+   {
+    "ja": "トイレは あそこです。",
+    "vi": "Nhà vệ sinh ở đằng kia.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]は 教室[きょうしつ]です。",
+    "vi": "Thầy ở phòng học.",
+    "source": "curated"
+   },
+   {
+    "ja": "電話[でんわ]は 二階[にかい]です。",
+    "vi": "Điện thoại ở tầng 2.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-033",
+  "pattern": "どこ／どちら",
+  "level": "N5",
+  "connection": [
+   "N + は + どこ／どちら + ですか"
+  ],
+  "meaningVi": "Ở đâu; phía nào",
+  "nuance": "どちら là cách hỏi lịch sự của どこ. Hỏi nước, công ty, trường của ai thì dùng どちら (お国はどちらですか) và người nghe trả lời bằng tên.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "お国[くに]は どちらですか。…ベトナムです。",
+    "vi": "Anh chị người nước nào ạ? …Việt Nam.",
+    "source": "curated"
+   },
+   {
+    "ja": "会社[かいしゃ]は どちらですか。…さくら銀行[ぎんこう]です。",
+    "vi": "Anh làm ở công ty nào ạ? …Ngân hàng Sakura.",
+    "source": "curated"
+   },
+   {
+    "ja": "エレベーターは どちらですか。…あちらです。",
+    "vi": "Thang máy ở phía nào ạ? …Ở phía kia ạ.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-034",
+  "pattern": "N1の N2（産地・会社）",
+  "level": "N5",
+  "connection": [
+   "Nước／hãng + の + N"
+  ],
+  "meaningVi": "N2 của nước N1; N2 do hãng N1 làm",
+  "nuance": "Nói đồ làm ở nước nào hoặc hãng nào. Để hỏi: どこの N ですか.",
+  "confusedWith": [
+   "g-n5-023"
+  ],
+  "examples": [
+   {
+    "ja": "これは 日本[にほん]の 時計[とけい]です。",
+    "vi": "Đây là đồng hồ của Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "それは どこの ネクタイですか。…イタリアのです。",
+    "vi": "Đó là cà vạt của nước nào? …Của Ý.",
+    "source": "curated"
+   },
+   {
+    "ja": "あれは ベトナムの コーヒーです。",
+    "vi": "Kia là cà phê của Việt Nam.",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-035",
+  "pattern": "Nは いくらですか",
+  "level": "N5",
+  "connection": [
+   "N + は + いくらですか"
+  ],
+  "meaningVi": "N bao nhiêu tiền?",
+  "nuance": "Hỏi giá. Số đọc theo hàng vạn: 10.000 là 一万 (いちまん). Chú ý biến âm: 三百 (さんびゃく), 六百 (ろっぴゃく), 八百 (はっぴゃく), 三千 (さんぜん).",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "このかばんは いくらですか。…八千円[はっせんえん]です。",
+    "vi": "Cái cặp này bao nhiêu tiền? …8.000 yên.",
+    "source": "curated"
+   },
+   {
+    "ja": "その靴[くつ]は 三千円[さんぜんえん]です。",
+    "vi": "Đôi giày đó 3.000 yên.",
+    "source": "curated"
+   },
+   {
+    "ja": "この本[ほん]は 六百円[ろっぴゃくえん]ですか。",
+    "vi": "Quyển sách này 600 yên à?",
+    "source": "curated"
+   }
+  ],
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-041",
+  "pattern": "今 〜時〜分です",
+  "level": "N5",
+  "connection": [
+   "Số + 時 + số + 分 + です"
+  ],
+  "meaningVi": "Bây giờ là … giờ … phút",
+  "nuance": "Giờ dùng 時 (じ), phút dùng 分 (ふん／ぷん). Nhớ ba giờ đọc đặc biệt: 四時 (よじ), 七時 (しちじ), 九時 (くじ).",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "今[いま]、何時[なんじ]ですか。…七時[しちじ]十分[じゅっぷん]です。",
+    "vi": "Bây giờ là mấy giờ? …7 giờ 10 phút.",
+    "source": "curated"
+   },
+   {
+    "ja": "今[いま]、四時半[よじはん]です。",
+    "vi": "Bây giờ là 4 giờ rưỡi.",
+    "source": "curated"
+   },
+   {
+    "ja": "ハノイは 今[いま]、午前[ごぜん]九時[くじ]です。",
+    "vi": "Ở Hà Nội bây giờ là 9 giờ sáng.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-042",
+  "pattern": "Vます／Vません",
+  "level": "N5",
+  "connection": [
+   "V（gốc ます） + ます／ません"
+  ],
+  "meaningVi": "Làm / không làm (thường xuyên hoặc sắp tới)",
+  "nuance": "Thể lịch sự của động từ. Dùng cho thói quen, việc hiển nhiên và cả việc sẽ làm. Tiếng Nhật không có thì tương lai riêng.",
+  "confusedWith": [
+   "g-n5-043"
+  ],
+  "examples": [
+   {
+    "ja": "毎朝[まいあさ]、六時[ろくじ]に 起[お]きます。",
+    "vi": "Mỗi sáng tôi dậy lúc 6 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "日曜日[にちようび]は 働[はたら]きません。",
+    "vi": "Chủ nhật tôi không làm việc.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]、勉強[べんきょう]しますか。…はい、勉強[べんきょう]します。",
+    "vi": "Ngày mai bạn có học không? …Có, tôi học.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-043",
+  "pattern": "Vました／Vませんでした",
+  "level": "N5",
+  "connection": [
+   "V（gốc ます） + ました／ませんでした"
+  ],
+  "meaningVi": "Đã làm / đã không làm",
+  "nuance": "Thể quá khứ của ます và ません.",
+  "confusedWith": [
+   "g-n5-042"
+  ],
+  "examples": [
+   {
+    "ja": "昨日[きのう]、十時[じゅうじ]に 寝[ね]ました。",
+    "vi": "Hôm qua tôi đi ngủ lúc 10 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "一昨日[おととい]、働[はたら]きませんでした。",
+    "vi": "Hôm kia tôi không làm việc.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]の 晩[ばん]、勉強[べんきょう]しましたか。…いいえ、勉強[べんきょう]しませんでした。",
+    "vi": "Tối qua bạn có học không? …Không, tôi không học.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-044",
+  "pattern": "N（時）に V",
+  "level": "N5",
+  "connection": [
+   "Giờ／ngày cụ thể + に + V"
+  ],
+  "meaningVi": "Làm vào lúc N",
+  "nuance": "に gắn sau giờ, ngày, thứ cụ thể. Không dùng に với 今日, 明日, 毎朝, 今, いつ.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "毎晩[まいばん]、十一時[じゅういちじ]に 寝[ね]ます。",
+    "vi": "Mỗi tối tôi đi ngủ lúc 11 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "会議[かいぎ]は 三時[さんじ]に 終[お]わります。",
+    "vi": "Cuộc họp kết thúc lúc 3 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "日曜日[にちようび]に 勉強[べんきょう]します。",
+    "vi": "Tôi học vào Chủ nhật.",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-045",
+  "pattern": "N1から N2まで",
+  "level": "N5",
+  "connection": [
+   "N1 + から + N2 + まで"
+  ],
+  "meaningVi": "Từ N1 đến N2",
+  "nuance": "から là điểm bắt đầu, まで là điểm kết thúc, dùng cho cả thời gian và nơi chốn. Có thể dùng riêng từng từ.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "九時[くじ]から 五時[ごじ]まで 働[はたら]きます。",
+    "vi": "Tôi làm việc từ 9 giờ đến 5 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "昼休[ひるやす]みは 十二時[じゅうにじ]から 一時[いちじ]までです。",
+    "vi": "Nghỉ trưa từ 12 giờ đến 1 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "会議[かいぎ]は 何時[なんじ]からですか。",
+    "vi": "Cuộc họp bắt đầu từ mấy giờ?",
+    "source": "curated"
+   }
+  ],
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-051",
+  "pattern": "N（場所）へ 行きます／来ます／帰ります",
+  "level": "N5",
+  "connection": [
+   "N（nơi chốn） + へ + 行きます／来ます／帰ります"
+  ],
+  "meaningVi": "Đi / đến / về (đâu)",
+  "nuance": "へ đọc là \"e\", chỉ hướng di chuyển. 帰ります là về nơi mình thuộc về: nhà, quê, nước mình.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "明日[あした]、大阪[おおさか]へ 行[い]きます。",
+    "vi": "Ngày mai tôi đi Osaka.",
+    "source": "curated"
+   },
+   {
+    "ja": "去年[きょねん]、日本[にほん]へ 来[き]ました。",
+    "vi": "Năm ngoái tôi đã đến Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "七時[しちじ]に うちへ 帰[かえ]ります。",
+    "vi": "Tôi về nhà lúc 7 giờ.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-052",
+  "pattern": "どこ（へ）も 行きません",
+  "level": "N5",
+  "connection": [
+   "Từ để hỏi + （trợ từ） + も + Vません"
+  ],
+  "meaningVi": "Không đi đâu cả",
+  "nuance": "Từ để hỏi + も + phủ định = phủ định hoàn toàn: どこへも (không đâu cả), 何も (không gì cả), だれも (không ai cả).",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "日曜日[にちようび]は どこへも 行[い]きませんでした。",
+    "vi": "Chủ nhật tôi không đi đâu cả.",
+    "source": "curated"
+   },
+   {
+    "ja": "今日[きょう]は どこも 行[い]きません。",
+    "vi": "Hôm nay tôi không đi đâu hết.",
+    "source": "curated"
+   },
+   {
+    "ja": "朝[あさ]、何[なに]も 食[た]べません。",
+    "vi": "Buổi sáng tôi không ăn gì cả.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-053",
+  "pattern": "N（乗り物）で V",
+  "level": "N5",
+  "connection": [
+   "Phương tiện + で + 行きます／来ます／帰ります"
+  ],
+  "meaningVi": "Bằng (phương tiện)",
+  "nuance": "で chỉ phương tiện đi lại. Đi bộ thì nói 歩いて行きます, không dùng で.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "電車[でんしゃ]で 会社[かいしゃ]へ 行[い]きます。",
+    "vi": "Tôi đi làm bằng tàu điện.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]で 来[き]ましたか。…バスで 来[き]ました。",
+    "vi": "Bạn đến bằng gì? …Tôi đến bằng xe buýt.",
+    "source": "curated"
+   },
+   {
+    "ja": "駅[えき]から 歩[ある]いて 帰[かえ]りました。",
+    "vi": "Tôi đi bộ từ ga về.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-054",
+  "pattern": "N（人）と V",
+  "level": "N5",
+  "connection": [
+   "N（người） + と + V"
+  ],
+  "meaningVi": "Cùng với (ai)",
+  "nuance": "と đi với người hoặc con vật làm cùng. Làm một mình thì nói 一人で, không dùng と.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "家族[かぞく]と 日本[にほん]へ 来[き]ました。",
+    "vi": "Tôi đến Nhật cùng gia đình.",
+    "source": "curated"
+   },
+   {
+    "ja": "だれと 行[い]きますか。…友達[ともだち]と 行[い]きます。",
+    "vi": "Bạn đi với ai? …Tôi đi với bạn.",
+    "source": "curated"
+   },
+   {
+    "ja": "一人[ひとり]で 帰[かえ]りました。",
+    "vi": "Tôi về một mình.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-055",
+  "pattern": "いつ",
+  "level": "N5",
+  "connection": [
+   "いつ + V か"
+  ],
+  "meaningVi": "Khi nào",
+  "nuance": "Hỏi thời điểm. Không thêm に sau いつ. Hỏi giờ, ngày, thứ cụ thể thì dùng 何時に, 何日に, 何曜日に.",
+  "confusedWith": [
+   "g-n5-044"
+  ],
+  "examples": [
+   {
+    "ja": "いつ 国[くに]へ 帰[かえ]りますか。…来月[らいげつ] 帰[かえ]ります。",
+    "vi": "Khi nào bạn về nước? …Tháng sau tôi về.",
+    "source": "curated"
+   },
+   {
+    "ja": "誕生日[たんじょうび]は いつですか。…六月[ろくがつ]十三日[じゅうさんにち]です。",
+    "vi": "Sinh nhật bạn khi nào? …Ngày 13 tháng 6.",
+    "source": "curated"
+   },
+   {
+    "ja": "何月[なんがつ]何日[なんにち]に 行[い]きますか。",
+    "vi": "Bạn đi vào ngày mấy tháng mấy?",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-056",
+  "pattern": "〜よ／〜ね",
+  "level": "N5",
+  "connection": [
+   "Câu + よ／ね"
+  ],
+  "meaningVi": "…đấy / …nhỉ",
+  "nuance": "よ báo cho người nghe điều họ chưa biết. ね rủ người nghe đồng tình hoặc hỏi lại cho chắc.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "この電車[でんしゃ]は 京都[きょうと]へ 行[い]きますか。…いいえ、行[い]きませんよ。次[つぎ]の 電車[でんしゃ]ですよ。",
+    "vi": "Tàu này có đi Kyoto không? …Không đi đâu. Chuyến sau cơ.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]は 休[やす]みですね。…ええ、そうですね。",
+    "vi": "Mai là ngày nghỉ nhỉ. …Ừ, đúng rồi nhỉ.",
+    "source": "curated"
+   },
+   {
+    "ja": "会議[かいぎ]は 二時[にじ]からですね。…はい、そうです。",
+    "vi": "Họp từ 2 giờ đúng không nhỉ? …Vâng, đúng vậy.",
+    "source": "curated"
+   }
+  ],
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-061",
+  "pattern": "Nを V",
+  "level": "N5",
+  "connection": [
+   "N + を + V"
+  ],
+  "meaningVi": "Làm (gì) với N",
+  "nuance": "を đánh dấu cái mà hành động tác động vào. Đọc là \"o\", chỉ dùng làm trợ từ.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "パンを 食[た]べます。",
+    "vi": "Tôi ăn bánh mì.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]、映画[えいが]を 見[み]ました。",
+    "vi": "Hôm qua tôi đã xem phim.",
+    "source": "curated"
+   },
+   {
+    "ja": "朝[あさ]、何[なに]を 飲[の]みますか。…牛乳[ぎゅうにゅう]を 飲[の]みます。",
+    "vi": "Buổi sáng bạn uống gì? …Tôi uống sữa.",
+    "source": "curated"
+   }
+  ],
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-062",
+  "pattern": "Nを します",
+  "level": "N5",
+  "connection": [
+   "N + を + します"
+  ],
+  "meaningVi": "Làm, chơi, tổ chức (N)",
+  "nuance": "します ghép được với nhiều danh từ: thể thao, bài tập, công việc, bữa tiệc. Hỏi \"làm gì\": 何をしますか.",
+  "confusedWith": [
+   "g-n5-061"
+  ],
+  "examples": [
+   {
+    "ja": "日曜日[にちようび]に サッカーを します。",
+    "vi": "Chủ nhật tôi chơi bóng đá.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]、何[なに]を しましたか。…宿題[しゅくだい]を しました。",
+    "vi": "Hôm qua bạn làm gì? …Tôi làm bài tập.",
+    "source": "curated"
+   },
+   {
+    "ja": "土曜日[どようび]に パーティーを します。",
+    "vi": "Thứ Bảy tôi tổ chức tiệc.",
+    "source": "curated"
+   }
+  ],
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-063",
+  "pattern": "N（場所）で V",
+  "level": "N5",
+  "connection": [
+   "N（nơi chốn） + で + V"
+  ],
+  "meaningVi": "Làm ở (đâu)",
+  "nuance": "で chỉ nơi xảy ra hành động. Nơi đi tới thì dùng へ.",
+  "confusedWith": [
+   "g-n5-051",
+   "g-n5-053"
+  ],
+  "examples": [
+   {
+    "ja": "駅[えき]で 新聞[しんぶん]を 買[か]います。",
+    "vi": "Tôi mua báo ở ga.",
+    "source": "curated"
+   },
+   {
+    "ja": "図書館[としょかん]で 勉強[べんきょう]します。",
+    "vi": "Tôi học ở thư viện.",
+    "source": "curated"
+   },
+   {
+    "ja": "どこで 昼[ひる]ご飯[はん]を 食[た]べますか。",
+    "vi": "Bạn ăn trưa ở đâu?",
+    "source": "curated"
+   }
+  ],
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-064",
+  "pattern": "Vませんか",
+  "level": "N5",
+  "connection": [
+   "（一緒に） + V（gốc ます） + ませんか"
+  ],
+  "meaningVi": "Bạn cùng … không?",
+  "nuance": "Lời mời, rủ lịch sự, để người nghe tự quyết định. Hay đi với 一緒に.",
+  "confusedWith": [
+   "g-n5-065"
+  ],
+  "examples": [
+   {
+    "ja": "一緒[いっしょ]に 映画[えいが]を 見[み]ませんか。",
+    "vi": "Cùng xem phim không?",
+    "source": "curated"
+   },
+   {
+    "ja": "日曜日[にちようび]、京都[きょうと]へ 行[い]きませんか。…ええ、いいですね。",
+    "vi": "Chủ nhật đi Kyoto không? …Ừ, hay đấy.",
+    "source": "curated"
+   },
+   {
+    "ja": "少[すこ]し 休[やす]みませんか。",
+    "vi": "Nghỉ một chút không?",
+    "source": "curated"
+   }
+  ],
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-065",
+  "pattern": "Vましょう",
+  "level": "N5",
+  "connection": [
+   "V（gốc ます） + ましょう"
+  ],
+  "meaningVi": "Cùng … nào",
+  "nuance": "Rủ mạnh hơn ませんか, dùng khi biết người nghe cũng muốn, hoặc để đồng ý lời rủ.",
+  "confusedWith": [
+   "g-n5-064"
+  ],
+  "examples": [
+   {
+    "ja": "ちょっと 休[やす]みましょう。",
+    "vi": "Nghỉ một chút nào.",
+    "source": "curated"
+   },
+   {
+    "ja": "五時[ごじ]に 駅[えき]で 会[あ]いましょう。",
+    "vi": "Gặp nhau ở ga lúc 5 giờ nhé.",
+    "source": "curated"
+   },
+   {
+    "ja": "一緒[いっしょ]に 食[た]べませんか。…ええ、食[た]べましょう。",
+    "vi": "Cùng ăn không? …Ừ, ăn đi.",
+    "source": "curated"
+   }
+  ],
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-071",
+  "pattern": "N（道具）で V",
+  "level": "N5",
+  "connection": [
+   "N（dụng cụ） + で + V"
+  ],
+  "meaningVi": "Bằng (dụng cụ, ngôn ngữ)",
+  "nuance": "で chỉ dụng cụ, cách thức hoặc ngôn ngữ dùng để làm.",
+  "confusedWith": [
+   "g-n5-053",
+   "g-n5-063"
+  ],
+  "examples": [
+   {
+    "ja": "箸[はし]で 食[た]べます。",
+    "vi": "Tôi ăn bằng đũa.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本語[にほんご]で 手紙[てがみ]を 書[か]きます。",
+    "vi": "Tôi viết thư bằng tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]で 肉[にく]を 切[き]りますか。…ナイフで 切[き]ります。",
+    "vi": "Bạn cắt thịt bằng gì? …Bằng dao.",
+    "source": "curated"
+   }
+  ],
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-072",
+  "pattern": "「〜」は 〜語で 何ですか",
+  "level": "N5",
+  "connection": [
+   "「từ」 + は + 〜語で + 何ですか"
+  ],
+  "meaningVi": "\"…\" tiếng … nói thế nào?",
+  "nuance": "Hỏi cách nói một từ trong ngôn ngữ khác.",
+  "confusedWith": [
+   "g-n5-071"
+  ],
+  "examples": [
+   {
+    "ja": "「cảm ơn」は 日本語[にほんご]で 何[なん]ですか。…「ありがとう」です。",
+    "vi": "\"Cảm ơn\" tiếng Nhật là gì? …Là \"ありがとう\".",
+    "source": "curated"
+   },
+   {
+    "ja": "「水[みず]」は ベトナム語[ご]で 何[なん]ですか。",
+    "vi": "\"水\" tiếng Việt là gì?",
+    "source": "curated"
+   },
+   {
+    "ja": "これは 英語[えいご]で 何[なん]ですか。",
+    "vi": "Cái này tiếng Anh là gì?",
+    "source": "curated"
+   }
+  ],
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-073",
+  "pattern": "N（人）に Vます（あげる・貸す・教える）",
+  "level": "N5",
+  "connection": [
+   "N1（người） + に + N2 + を + あげます"
+  ],
+  "meaningVi": "Cho, cho mượn, dạy (ai)",
+  "nuance": "に chỉ người nhận. Đi với あげます (tặng), 貸します (cho mượn), 教えます (dạy), 書きます (viết cho), かけます (gọi cho). Tặng cho mình hoặc người nhà mình thì không dùng あげます.",
+  "confusedWith": [
+   "g-n5-074"
+  ],
+  "examples": [
+   {
+    "ja": "友達[ともだち]に プレゼントを あげました。",
+    "vi": "Tôi đã tặng quà cho bạn.",
+    "source": "curated"
+   },
+   {
+    "ja": "弟[おとうと]に 自転車[じてんしゃ]を 貸[か]しました。",
+    "vi": "Tôi cho em trai mượn xe đạp.",
+    "source": "curated"
+   },
+   {
+    "ja": "学生[がくせい]に 英語[えいご]を 教[おし]えます。",
+    "vi": "Tôi dạy tiếng Anh cho sinh viên.",
+    "source": "curated"
+   }
+  ],
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-074",
+  "pattern": "N（人）に Vます（もらう・借りる・習う）",
+  "level": "N5",
+  "connection": [
+   "N1（người） + に／から + N2 + を + もらいます"
+  ],
+  "meaningVi": "Nhận, mượn, học (từ ai)",
+  "nuance": "Với もらいます (nhận), 借ります (mượn), 習います (học), に chỉ người cho, nghĩa là \"từ\". Có thể thay に bằng から; từ công ty, trường học thì phải dùng から.",
+  "confusedWith": [
+   "g-n5-073"
+  ],
+  "examples": [
+   {
+    "ja": "父[ちち]に 時計[とけい]を もらいました。",
+    "vi": "Tôi được bố tặng đồng hồ.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんに 本[ほん]を 借[か]りました。",
+    "vi": "Tôi mượn sách của chị Mori.",
+    "source": "curated"
+   },
+   {
+    "ja": "会社[かいしゃ]から カメラを 借[か]りました。",
+    "vi": "Tôi mượn máy ảnh của công ty.",
+    "source": "curated"
+   }
+  ],
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-075",
+  "pattern": "もう Vました／まだです",
+  "level": "N5",
+  "connection": [
+   "もう + Vました",
+   "いいえ、まだです"
+  ],
+  "meaningVi": "Đã … rồi / Chưa",
+  "nuance": "もう + ました: việc đã xong. Chưa làm thì trả lời いいえ、まだです, không nói 食べませんでした.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "もう 宿題[しゅくだい]を しましたか。…はい、もう しました。",
+    "vi": "Bạn làm bài tập chưa? …Vâng, làm rồi.",
+    "source": "curated"
+   },
+   {
+    "ja": "もう 切符[きっぷ]を 買[か]いましたか。…いいえ、まだです。",
+    "vi": "Bạn mua vé chưa? …Chưa.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんは もう 帰[かえ]りました。",
+    "vi": "Chị Mori đã về rồi.",
+    "source": "curated"
+   }
+  ],
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-081",
+  "pattern": "い形容詞・な形容詞 です",
+  "level": "N5",
+  "connection": [
+   "い-adj（〜い） + です",
+   "な-adj（bỏ な） + です"
+  ],
+  "meaningVi": "Tính từ đuôi い và đuôi な",
+  "nuance": "Có hai loại tính từ. Loại い kết thúc bằng い (高い). Loại な bỏ な khi đứng trước です (静かです). Chú ý きれい và 有名 là loại な.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "この山[やま]は 高[たか]いです。",
+    "vi": "Ngọn núi này cao.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの店[みせ]は 有名[ゆうめい]です。",
+    "vi": "Cửa hàng kia nổi tiếng.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんは 元気[げんき]ですか。",
+    "vi": "Chị Mori có khỏe không?",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-082",
+  "pattern": "〜くないです／〜じゃありません",
+  "level": "N5",
+  "connection": [
+   "い-adj（bỏ い） + くないです",
+   "な-adj + じゃありません"
+  ],
+  "meaningVi": "Không … (phủ định của tính từ)",
+  "nuance": "Loại い: đổi い thành くない. Loại な: thêm じゃありません. いい đổi thành よくない.",
+  "confusedWith": [
+   "g-n5-081"
+  ],
+  "examples": [
+   {
+    "ja": "この本[ほん]は 高[たか]くないです。",
+    "vi": "Quyển sách này không đắt.",
+    "source": "curated"
+   },
+   {
+    "ja": "今日[きょう]は 暇[ひま]じゃありません。",
+    "vi": "Hôm nay tôi không rảnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "天気[てんき]が よくないです。",
+    "vi": "Thời tiết không tốt.",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-083",
+  "pattern": "い-adj N／な-adj な N",
+  "level": "N5",
+  "connection": [
+   "い-adj + N",
+   "な-adj + な + N"
+  ],
+  "meaningVi": "(Danh từ) … (tính từ bổ nghĩa)",
+  "nuance": "Tính từ đứng trước danh từ, ngược với tiếng Việt. Loại い giữ nguyên い, loại な phải có な.",
+  "confusedWith": [
+   "g-n5-081"
+  ],
+  "examples": [
+   {
+    "ja": "これは 新[あたら]しい 辞書[じしょ]です。",
+    "vi": "Đây là từ điển mới.",
+    "source": "curated"
+   },
+   {
+    "ja": "京都[きょうと]は 有名[ゆうめい]な 町[まち]です。",
+    "vi": "Kyoto là thành phố nổi tiếng.",
+    "source": "curated"
+   },
+   {
+    "ja": "いい 映画[えいが]を 見[み]ました。",
+    "vi": "Tôi đã xem một bộ phim hay.",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-084",
+  "pattern": "とても／あまり",
+  "level": "N5",
+  "connection": [
+   "とても + adj（khẳng định）",
+   "あまり + adj（phủ định）"
+  ],
+  "meaningVi": "Rất / không … lắm",
+  "nuance": "とても đi với câu khẳng định. あまり luôn đi với câu phủ định.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "北海道[ほっかいどう]の 冬[ふゆ]は とても 寒[さむ]いです。",
+    "vi": "Mùa đông Hokkaido rất lạnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "この映画[えいが]は あまり 面白[おもしろ]くないです。",
+    "vi": "Bộ phim này không hay lắm.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの町[まち]は あまり にぎやかじゃありません。",
+    "vi": "Thị trấn kia không nhộn nhịp lắm.",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-085",
+  "pattern": "どうですか／どんな N ですか",
+  "level": "N5",
+  "connection": [
+   "N + は + どうですか",
+   "N1 + は + どんな + N2 + ですか"
+  ],
+  "meaningVi": "Thế nào? / … như thế nào?",
+  "nuance": "どうですか hỏi cảm tưởng. どんな đứng trước danh từ để hỏi tính chất của người, vật, nơi chốn.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "日本[にほん]の 食[た]べ物[もの]は どうですか。…おいしいですが、高[たか]いです。",
+    "vi": "Đồ ăn Nhật thế nào? …Ngon nhưng đắt.",
+    "source": "curated"
+   },
+   {
+    "ja": "ハノイは どんな 町[まち]ですか。…にぎやかな 町[まち]です。",
+    "vi": "Hà Nội là thành phố thế nào? …Là thành phố nhộn nhịp.",
+    "source": "curated"
+   },
+   {
+    "ja": "仕事[しごと]は どうですか。…忙[いそが]しいです。でも、面白[おもしろ]いです。",
+    "vi": "Công việc thế nào? …Bận. Nhưng thú vị.",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-086",
+  "pattern": "S1が、S2",
+  "level": "N5",
+  "connection": [
+   "S1（です／ます） + が、 + S2"
+  ],
+  "meaningVi": "S1 nhưng S2",
+  "nuance": "が nối hai câu có ý trái nhau. Để cộng thêm ý cùng chiều thì mở câu mới bằng そして.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "このかばんは いいですが、高[たか]いです。",
+    "vi": "Cái cặp này tốt nhưng đắt.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本語[にほんご]は 難[むずか]しいですが、面白[おもしろ]いです。",
+    "vi": "Tiếng Nhật khó nhưng thú vị.",
+    "source": "curated"
+   },
+   {
+    "ja": "この町[まち]は 静[しず]かです。そして、きれいです。",
+    "vi": "Thị trấn này yên tĩnh. Và đẹp nữa.",
+    "source": "curated"
+   }
+  ],
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-091",
+  "pattern": "Nが あります／分かります",
+  "level": "N5",
+  "connection": [
+   "N + が + あります／分かります"
+  ],
+  "meaningVi": "Có N / hiểu N",
+  "nuance": "Hai động từ này đi với が, không dùng を.",
+  "confusedWith": [
+   "g-n5-061"
+  ],
+  "examples": [
+   {
+    "ja": "車[くるま]が ありますか。…いいえ、ありません。",
+    "vi": "Bạn có xe không? …Không, tôi không có.",
+    "source": "curated"
+   },
+   {
+    "ja": "英語[えいご]が 分[わ]かりますか。…はい、少[すこ]し 分[わ]かります。",
+    "vi": "Bạn hiểu tiếng Anh không? …Vâng, hiểu một chút.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]、用事[ようじ]が あります。",
+    "vi": "Ngày mai tôi có việc.",
+    "source": "curated"
+   }
+  ],
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-092",
+  "pattern": "Nが 好きです／嫌いです／上手です／下手です",
+  "level": "N5",
+  "connection": [
+   "N + が + 好き／嫌い／上手／下手 + です"
+  ],
+  "meaningVi": "Thích / ghét / giỏi / kém N",
+  "nuance": "Đây là tính từ な nên cái được thích hay giỏi đi với が, không dùng を. 上手 không dùng để tự khen mình.",
+  "confusedWith": [
+   "g-n5-091"
+  ],
+  "examples": [
+   {
+    "ja": "私[わたし]は 日本[にほん]の 映画[えいが]が 好[す]きです。",
+    "vi": "Tôi thích phim Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "ランさんは 絵[え]が とても 上手[じょうず]です。",
+    "vi": "Lan vẽ rất giỏi.",
+    "source": "curated"
+   },
+   {
+    "ja": "私[わたし]は 歌[うた]が あまり 好[す]きじゃありません。",
+    "vi": "Tôi không thích hát lắm.",
+    "source": "curated"
+   }
+  ],
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-093",
+  "pattern": "どんな N が 〜か",
+  "level": "N5",
+  "connection": [
+   "どんな + N + が + 好きですか"
+  ],
+  "meaningVi": "(Thích, giỏi) loại N nào?",
+  "nuance": "どんな N hỏi chủng loại. Trả lời bằng tên cụ thể: サッカーが好きです.",
+  "confusedWith": [
+   "g-n5-085"
+  ],
+  "examples": [
+   {
+    "ja": "どんな スポーツが 好[す]きですか。…サッカーが 好[す]きです。",
+    "vi": "Bạn thích môn thể thao nào? …Tôi thích bóng đá.",
+    "source": "curated"
+   },
+   {
+    "ja": "どんな 料理[りょうり]が 好[す]きですか。…魚[さかな]の 料理[りょうり]が 好[す]きです。",
+    "vi": "Bạn thích món nào? …Tôi thích món cá.",
+    "source": "curated"
+   },
+   {
+    "ja": "どんな 音楽[おんがく]を よく 聞[き]きますか。",
+    "vi": "Bạn hay nghe loại nhạc nào?",
+    "source": "curated"
+   }
+  ],
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-094",
+  "pattern": "よく／大体／たくさん／少し／あまり／全然",
+  "level": "N5",
+  "connection": [
+   "よく／大体／たくさん／少し + V（khẳng định）",
+   "あまり／全然 + V（phủ định）"
+  ],
+  "meaningVi": "Kỹ, đại khái, nhiều, ít, không … lắm, hoàn toàn không",
+  "nuance": "Phó từ chỉ mức độ, đứng trước động từ. あまり và 全然 đi với phủ định.",
+  "confusedWith": [
+   "g-n5-084"
+  ],
+  "examples": [
+   {
+    "ja": "英語[えいご]が よく 分[わ]かります。",
+    "vi": "Tôi hiểu rõ tiếng Anh.",
+    "source": "curated"
+   },
+   {
+    "ja": "お金[かね]が あまり ありません。",
+    "vi": "Tôi không có nhiều tiền.",
+    "source": "curated"
+   },
+   {
+    "ja": "片仮名[かたかな]が 全然[ぜんぜん] 分[わ]かりません。",
+    "vi": "Tôi hoàn toàn không biết katakana.",
+    "source": "curated"
+   }
+  ],
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-095",
+  "pattern": "S1から、S2／どうして",
+  "level": "N5",
+  "connection": [
+   "S1 + から、 + S2",
+   "どうして 〜か。…〜から。"
+  ],
+  "meaningVi": "Vì S1 nên S2 / Tại sao",
+  "nuance": "から đứng cuối câu nêu lý do, lý do nói trước. Trả lời câu hỏi どうして cũng kết thúc bằng から.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "時間[じかん]が ありませんから、タクシーで 行[い]きます。",
+    "vi": "Vì không có thời gian nên tôi đi taxi.",
+    "source": "curated"
+   },
+   {
+    "ja": "どうして 早[はや]く 帰[かえ]りますか。…子供[こども]の 誕生日[たんじょうび]ですから。",
+    "vi": "Sao bạn về sớm? …Vì là sinh nhật con tôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "今日[きょう]は 暑[あつ]いですから、冷[つめ]たい お茶[ちゃ]を 飲[の]みましょう。",
+    "vi": "Hôm nay nóng nên uống trà lạnh đi.",
+    "source": "curated"
+   }
+  ],
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-101",
+  "pattern": "N（場所）に Nが あります／います",
+  "level": "N5",
+  "connection": [
+   "Nơi chốn + に + N + が + あります／います"
+  ],
+  "meaningVi": "Ở (đâu) có N",
+  "nuance": "あります dùng cho đồ vật, cây cối. います dùng cho người, động vật. に chỉ nơi tồn tại.",
+  "confusedWith": [
+   "g-n5-091",
+   "g-n5-102"
+  ],
+  "examples": [
+   {
+    "ja": "あそこに 森[もり]さんが います。",
+    "vi": "Chị Mori ở đằng kia kìa.",
+    "source": "curated"
+   },
+   {
+    "ja": "机[つくえ]の 上[うえ]に 時計[とけい]が あります。",
+    "vi": "Trên bàn có đồng hồ.",
+    "source": "curated"
+   },
+   {
+    "ja": "部屋[へや]に だれが いますか。…だれも いません。",
+    "vi": "Trong phòng có ai? …Không có ai cả.",
+    "source": "curated"
+   }
+  ],
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-102",
+  "pattern": "Nは N（場所）に あります／います",
+  "level": "N5",
+  "connection": [
+   "N + は + nơi chốn + に + あります／います"
+  ],
+  "meaningVi": "N ở (đâu)",
+  "nuance": "Đã biết đang nói về cái gì, giờ nói nó ở đâu. Có thể nói gọn: N は (nơi chốn) です.",
+  "confusedWith": [
+   "g-n5-101"
+  ],
+  "examples": [
+   {
+    "ja": "本屋[ほんや]は 駅[えき]の 前[まえ]に あります。",
+    "vi": "Hiệu sách ở trước ga.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]は 教室[きょうしつ]に います。",
+    "vi": "Thầy ở trong phòng học.",
+    "source": "curated"
+   },
+   {
+    "ja": "猫[ねこ]は どこに いますか。…ベッドの 下[した]に います。",
+    "vi": "Con mèo ở đâu? …Ở dưới giường.",
+    "source": "curated"
+   }
+  ],
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-103",
+  "pattern": "N1の 上／下／中／前／後ろ／隣…",
+  "level": "N5",
+  "connection": [
+   "N1 + の + 上／下／中／外／前／後ろ／右／左／隣／間"
+  ],
+  "meaningVi": "Trên, dưới, trong, trước, sau, bên cạnh… N1",
+  "nuance": "Từ chỉ vị trí đứng sau の, ngược thứ tự tiếng Việt: 机の上 = trên bàn.",
+  "confusedWith": [
+   "g-n5-015"
+  ],
+  "examples": [
+   {
+    "ja": "箱[はこ]の 中[なか]に 写真[しゃしん]が あります。",
+    "vi": "Trong hộp có ảnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "ナムさんは ランさんの 後[うし]ろに います。",
+    "vi": "Nam ở phía sau Lan.",
+    "source": "curated"
+   },
+   {
+    "ja": "花屋[はなや]は 銀行[ぎんこう]と 本屋[ほんや]の 間[あいだ]です。",
+    "vi": "Tiệm hoa ở giữa ngân hàng và hiệu sách.",
+    "source": "curated"
+   }
+  ],
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-104",
+  "pattern": "N1や N2（など）",
+  "level": "N5",
+  "connection": [
+   "N1 + や + N2 + （など）"
+  ],
+  "meaningVi": "N1, N2 và những thứ khác",
+  "nuance": "や chỉ kể vài thứ tiêu biểu, còn thứ khác nữa. と thì kể hết. Thêm など ở cuối để nhấn \"vân vân\".",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "冷蔵庫[れいぞうこ]に 肉[にく]や 野菜[やさい]などが あります。",
+    "vi": "Trong tủ lạnh có thịt, rau và vài thứ nữa.",
+    "source": "curated"
+   },
+   {
+    "ja": "机[つくえ]の 上[うえ]に 本[ほん]や ノートが あります。",
+    "vi": "Trên bàn có sách, vở…",
+    "source": "curated"
+   },
+   {
+    "ja": "駅[えき]の 近[ちか]くに 銀行[ぎんこう]や スーパーが あります。",
+    "vi": "Gần ga có ngân hàng, siêu thị…",
+    "source": "curated"
+   }
+  ],
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-111",
+  "pattern": "Nを （数）V",
+  "level": "N5",
+  "connection": [
+   "N + を／が + số lượng + V"
+  ],
+  "meaningVi": "Làm N với số lượng …",
+  "nuance": "Số lượng đứng ngay trước động từ, sau を hoặc が, không thêm trợ từ. Đếm chung dùng 一つ, 二つ…; vật mỏng 枚, máy móc 台, quyển 冊, con vật 匹, người 人.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "りんごを 四[よっ]つ 買[か]いました。",
+    "vi": "Tôi đã mua bốn quả táo.",
+    "source": "curated"
+   },
+   {
+    "ja": "切手[きって]を 三枚[さんまい] ください。",
+    "vi": "Cho tôi ba con tem.",
+    "source": "curated"
+   },
+   {
+    "ja": "教室[きょうしつ]に 学生[がくせい]が 十人[じゅうにん] います。",
+    "vi": "Trong phòng học có mười học sinh.",
+    "source": "curated"
+   }
+  ],
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-112",
+  "pattern": "（期間）に 〜回",
+  "level": "N5",
+  "connection": [
+   "Khoảng thời gian + に + số lần + V"
+  ],
+  "meaningVi": "… lần trong (khoảng thời gian)",
+  "nuance": "に chỉ khung thời gian để đếm số lần: một tuần, một tháng, một năm.",
+  "confusedWith": [
+   "g-n5-044"
+  ],
+  "examples": [
+   {
+    "ja": "一週間[いっしゅうかん]に 三回[さんかい] 日本語[にほんご]を 習[なら]います。",
+    "vi": "Tôi học tiếng Nhật ba lần một tuần.",
+    "source": "curated"
+   },
+   {
+    "ja": "一[いっ]か月[げつ]に 一回[いっかい] 映画[えいが]を 見[み]ます。",
+    "vi": "Mỗi tháng tôi xem phim một lần.",
+    "source": "curated"
+   },
+   {
+    "ja": "一日[いちにち]に 何杯[なんばい] コーヒーを 飲[の]みますか。",
+    "vi": "Một ngày bạn uống mấy cốc cà phê?",
+    "source": "curated"
+   }
+  ],
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-113",
+  "pattern": "どのくらい／〜ぐらい",
+  "level": "N5",
+  "connection": [
+   "どのくらい + かかりますか／V か",
+   "Số lượng + ぐらい"
+  ],
+  "meaningVi": "Bao lâu, bao nhiêu / khoảng …",
+  "nuance": "どのくらい hỏi độ dài thời gian hoặc mức độ. ぐらい (くらい) đứng sau số lượng, nghĩa là \"khoảng\".",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "うちから 会社[かいしゃ]まで どのくらい かかりますか。…一時間[いちじかん]ぐらい かかります。",
+    "vi": "Từ nhà đến công ty mất bao lâu? …Mất khoảng một tiếng.",
+    "source": "curated"
+   },
+   {
+    "ja": "どのくらい 日本語[にほんご]を 勉強[べんきょう]しましたか。…二年[にねん] 勉強[べんきょう]しました。",
+    "vi": "Bạn học tiếng Nhật bao lâu rồi? …Tôi học hai năm.",
+    "source": "curated"
+   },
+   {
+    "ja": "学生[がくせい]は 三十人[さんじゅうにん]ぐらい います。",
+    "vi": "Có khoảng ba mươi sinh viên.",
+    "source": "curated"
+   }
+  ],
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-114",
+  "pattern": "〜だけ",
+  "level": "N5",
+  "connection": [
+   "N／số lượng + だけ"
+  ],
+  "meaningVi": "Chỉ …",
+  "nuance": "Đứng ngay sau danh từ hoặc số lượng, giới hạn ở mức đó. Dùng với câu khẳng định bình thường.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "外国人[がいこくじん]は 一人[ひとり]だけです。",
+    "vi": "Người nước ngoài chỉ có một người.",
+    "source": "curated"
+   },
+   {
+    "ja": "五分[ごふん]だけ 休[やす]みましょう。",
+    "vi": "Nghỉ đúng năm phút thôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "会社[かいしゃ]の 休[やす]みは 日曜日[にちようび]だけです。",
+    "vi": "Công ty chỉ nghỉ Chủ nhật.",
+    "source": "curated"
+   }
+  ],
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-121",
+  "pattern": "Nでした／な-adj でした",
+  "level": "N5",
+  "connection": [
+   "N／な-adj + でした",
+   "N／な-adj + じゃありませんでした"
+  ],
+  "meaningVi": "Đã là N / đã … (tính từ な)",
+  "nuance": "Quá khứ của danh từ và tính từ な. Phủ định: じゃありませんでした.",
+  "confusedWith": [
+   "g-n5-043"
+  ],
+  "examples": [
+   {
+    "ja": "昨日[きのう]は 雨[あめ]でした。",
+    "vi": "Hôm qua trời mưa.",
+    "source": "curated"
+   },
+   {
+    "ja": "町[まち]は とても 静[しず]かでした。",
+    "vi": "Thị trấn rất yên tĩnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "テストは 簡単[かんたん]じゃありませんでした。",
+    "vi": "Bài kiểm tra không đơn giản.",
+    "source": "curated"
+   }
+  ],
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-122",
+  "pattern": "い-adj かったです",
+  "level": "N5",
+  "connection": [
+   "い-adj（bỏ い） + かったです",
+   "い-adj（bỏ い） + くなかったです"
+  ],
+  "meaningVi": "Đã … (tính từ い)",
+  "nuance": "Đổi い thành かった. Phủ định: くなかったです. いい thành よかった. Không nói 暑いでした.",
+  "confusedWith": [
+   "g-n5-082"
+  ],
+  "examples": [
+   {
+    "ja": "昨日[きのう]は 寒[さむ]かったです。",
+    "vi": "Hôm qua trời lạnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "旅行[りょこう]は どうでしたか。…楽[たの]しかったです。",
+    "vi": "Chuyến du lịch thế nào? …Vui lắm.",
+    "source": "curated"
+   },
+   {
+    "ja": "映画[えいが]は あまり よくなかったです。",
+    "vi": "Bộ phim không hay lắm.",
+    "source": "curated"
+   }
+  ],
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-123",
+  "pattern": "N1は N2より adj",
+  "level": "N5",
+  "connection": [
+   "N1 + は + N2 + より + adj + です"
+  ],
+  "meaningVi": "N1 … hơn N2",
+  "nuance": "より đứng sau thứ dùng để so. Muốn nói hơn nhiều thì thêm ずっと.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "東京[とうきょう]は 大阪[おおさか]より 大[おお]きいです。",
+    "vi": "Tokyo lớn hơn Osaka.",
+    "source": "curated"
+   },
+   {
+    "ja": "今日[きょう]は 昨日[きのう]より 暖[あたた]かいです。",
+    "vi": "Hôm nay ấm hơn hôm qua.",
+    "source": "curated"
+   },
+   {
+    "ja": "この道[みち]は あの道[みち]より ずっと 近[ちか]いです。",
+    "vi": "Đường này gần hơn đường kia nhiều.",
+    "source": "curated"
+   }
+  ],
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-124",
+  "pattern": "N1と N2と どちらが adj ですか",
+  "level": "N5",
+  "connection": [
+   "N1 + と + N2 + と + どちらが + adj + ですか",
+   "N1 + の ほうが + adj + です"
+  ],
+  "meaningVi": "N1 và N2, cái nào … hơn?",
+  "nuance": "Hỏi khi chọn một trong hai, dù là người, vật hay nơi chốn đều dùng どちら. Trả lời: N のほうが … . Cả hai như nhau: どちらも.",
+  "confusedWith": [
+   "g-n5-123",
+   "g-n5-125"
+  ],
+  "examples": [
+   {
+    "ja": "肉[にく]と 魚[さかな]と どちらが 好[す]きですか。…魚[さかな]の ほうが 好[す]きです。",
+    "vi": "Thịt và cá, bạn thích cái nào hơn? …Tôi thích cá hơn.",
+    "source": "curated"
+   },
+   {
+    "ja": "春[はる]と 秋[あき]と どちらが いいですか。…どちらも いいです。",
+    "vi": "Mùa xuân và mùa thu, mùa nào hơn? …Mùa nào cũng thích.",
+    "source": "curated"
+   },
+   {
+    "ja": "バスと 電車[でんしゃ]と どちらが 安[やす]いですか。…バスの ほうが 安[やす]いです。",
+    "vi": "Xe buýt và tàu điện, cái nào rẻ hơn? …Xe buýt rẻ hơn.",
+    "source": "curated"
+   }
+  ],
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-125",
+  "pattern": "N（の中）で 〜が 一番 adj",
+  "level": "N5",
+  "connection": [
+   "N + （の中） + で + 何／だれ／どこ／いつ + が + 一番 + adj + ですか"
+  ],
+  "meaningVi": "Trong N, … là … nhất",
+  "nuance": "Chọn từ ba thứ trở lên. Từ để hỏi đổi theo loại: 何, だれ, どこ, いつ, どれ.",
+  "confusedWith": [
+   "g-n5-124"
+  ],
+  "examples": [
+   {
+    "ja": "スポーツで 何[なに]が 一番[いちばん] 好[す]きですか。…サッカーが 一番[いちばん] 好[す]きです。",
+    "vi": "Trong các môn thể thao bạn thích gì nhất? …Tôi thích bóng đá nhất.",
+    "source": "curated"
+   },
+   {
+    "ja": "家族[かぞく]で だれが 一番[いちばん] 背[せ]が 高[たか]いですか。",
+    "vi": "Trong nhà ai cao nhất?",
+    "source": "curated"
+   },
+   {
+    "ja": "一年[いちねん]で 八月[はちがつ]が 一番[いちばん] 暑[あつ]いです。",
+    "vi": "Trong một năm tháng 8 nóng nhất.",
+    "source": "curated"
+   }
+  ],
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-131",
+  "pattern": "Nが 欲しいです",
+  "level": "N5",
+  "connection": [
+   "N + が + 欲しいです"
+  ],
+  "meaningVi": "Muốn có N",
+  "nuance": "Ý muốn có một vật của người nói (hoặc hỏi người nghe). 欲しい là tính từ い: 欲しくないです. Không dùng để hỏi ý khách hay bề trên.",
+  "confusedWith": [
+   "g-n5-132"
+  ],
+  "examples": [
+   {
+    "ja": "新[あたら]しい 車[くるま]が 欲[ほ]しいです。",
+    "vi": "Tôi muốn có xe mới.",
+    "source": "curated"
+   },
+   {
+    "ja": "今[いま]、何[なに]が 一番[いちばん] 欲[ほ]しいですか。…時間[じかん]が 欲[ほ]しいです。",
+    "vi": "Bây giờ bạn muốn có gì nhất? …Tôi muốn có thời gian.",
+    "source": "curated"
+   },
+   {
+    "ja": "お金[かね]は あまり 欲[ほ]しくないです。",
+    "vi": "Tôi không muốn có tiền lắm.",
+    "source": "curated"
+   }
+  ],
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-132",
+  "pattern": "Vたいです",
+  "level": "N5",
+  "connection": [
+   "V（gốc ます） + たいです"
+  ],
+  "meaningVi": "Muốn làm V",
+  "nuance": "Bỏ ます thêm たい. Biến đổi như tính từ い: 行きたくないです, 行きたかったです. Trợ từ を có thể đổi thành が.",
+  "confusedWith": [
+   "g-n5-131"
+  ],
+  "examples": [
+   {
+    "ja": "日本[にほん]で 働[はたら]きたいです。",
+    "vi": "Tôi muốn làm việc ở Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]が 食[た]べたいですか。…すしが 食[た]べたいです。",
+    "vi": "Bạn muốn ăn gì? …Tôi muốn ăn sushi.",
+    "source": "curated"
+   },
+   {
+    "ja": "疲[つか]れましたから、どこも 行[い]きたくないです。",
+    "vi": "Mệt rồi nên tôi không muốn đi đâu cả.",
+    "source": "curated"
+   }
+  ],
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-133",
+  "pattern": "N（場所）へ Vに 行きます",
+  "level": "N5",
+  "connection": [
+   "Nơi chốn + へ + V（gốc ます）／N + に + 行きます／来ます／帰ります"
+  ],
+  "meaningVi": "Đi đến … để làm V",
+  "nuance": "に chỉ mục đích của việc đi, đến, về. Với danh từ chỉ hoạt động (買い物, 食事, 旅行) thì đặt に ngay sau danh từ.",
+  "confusedWith": [
+   "g-n5-051"
+  ],
+  "examples": [
+   {
+    "ja": "デパートへ 靴[くつ]を 買[か]いに 行[い]きます。",
+    "vi": "Tôi đi trung tâm thương mại để mua giày.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本[にほん]へ 日本語[にほんご]を 勉強[べんきょう]しに 来[き]ました。",
+    "vi": "Tôi đến Nhật để học tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "晩[ばん]、レストランへ 食事[しょくじ]に 行[い]きませんか。",
+    "vi": "Tối đi nhà hàng ăn không?",
+    "source": "curated"
+   }
+  ],
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-134",
+  "pattern": "どこか／何か／だれか",
+  "level": "N5",
+  "connection": [
+   "どこか（へ）／何か／だれか + V"
+  ],
+  "meaningVi": "Đâu đó / cái gì đó / ai đó",
+  "nuance": "Từ để hỏi + か chỉ một nơi, vật, người không xác định. Câu hỏi có どこか trả lời bằng はい hoặc いいえ trước.",
+  "confusedWith": [
+   "g-n5-052"
+  ],
+  "examples": [
+   {
+    "ja": "週末[しゅうまつ]、どこかへ 行[い]きましたか。…はい、海[うみ]へ 行[い]きました。",
+    "vi": "Cuối tuần bạn có đi đâu không? …Có, tôi đi biển.",
+    "source": "curated"
+   },
+   {
+    "ja": "何[なに]か 食[た]べませんか。",
+    "vi": "Ăn gì đó không?",
+    "source": "curated"
+   },
+   {
+    "ja": "だれか いますか。…いいえ、だれも いません。",
+    "vi": "Có ai không? …Không, không có ai.",
+    "source": "curated"
+   }
+  ],
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-141",
+  "pattern": "V て形",
+  "level": "N5",
+  "connection": [
+   "Nhóm 1: 書きます → 書いて ／ 飲みます → 飲んで ／ 待ちます → 待って ／ 話します → 話して",
+   "Nhóm 2: 食べます → 食べて",
+   "Nhóm 3: 来ます → 来て ／ します → して"
+  ],
+  "meaningVi": "Thể て của động từ",
+  "nuance": "Nhóm 1 đổi theo âm trước ます: い・ち・り → って; び・み・に → んで; き → いて (行き → 行って); ぎ → いで; し → して. Nhóm 2: bỏ ます thêm て. Nhóm 3: 来て, して.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "名前[なまえ]を 書[か]いて ください。",
+    "vi": "Hãy viết tên.",
+    "source": "curated"
+   },
+   {
+    "ja": "早[はや]く 食[た]べて ください。",
+    "vi": "Ăn nhanh lên.",
+    "source": "curated"
+   },
+   {
+    "ja": "うちへ 来[き]て ください。",
+    "vi": "Hãy đến nhà tôi.",
+    "source": "curated"
+   }
+  ],
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-142",
+  "pattern": "Vて ください",
+  "level": "N5",
+  "connection": [
+   "V て + ください"
+  ],
+  "meaningVi": "Hãy …, xin hãy …",
+  "nuance": "Nhờ, chỉ dẫn hoặc mời. Với người trên nên thêm すみませんが ở trước.",
+  "confusedWith": [
+   "g-n5-144"
+  ],
+  "examples": [
+   {
+    "ja": "すみませんが、この漢字[かんじ]の 読[よ]み方[かた]を 教[おし]えて ください。",
+    "vi": "Xin lỗi, hãy chỉ giúp tôi cách đọc chữ này.",
+    "source": "curated"
+   },
+   {
+    "ja": "ここに 住所[じゅうしょ]を 書[か]いて ください。",
+    "vi": "Xin hãy viết địa chỉ vào đây.",
+    "source": "curated"
+   },
+   {
+    "ja": "どうぞ たくさん 食[た]べて ください。",
+    "vi": "Mời ăn nhiều vào nhé.",
+    "source": "curated"
+   }
+  ],
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-143",
+  "pattern": "Vて います（進行）",
+  "level": "N5",
+  "connection": [
+   "V て + います"
+  ],
+  "meaningVi": "Đang làm V",
+  "nuance": "Hành động đang diễn ra ngay lúc nói. Hỏi: 今、何をしていますか.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "今[いま]、何[なに]を して いますか。…手紙[てがみ]を 書[か]いて います。",
+    "vi": "Bây giờ bạn đang làm gì? …Tôi đang viết thư.",
+    "source": "curated"
+   },
+   {
+    "ja": "ランさんは 今[いま] 電話[でんわ]で 話[はな]して います。",
+    "vi": "Lan đang nói chuyện điện thoại.",
+    "source": "curated"
+   },
+   {
+    "ja": "雨[あめ]が 降[ふ]って いますか。…いいえ、降[ふ]って いません。",
+    "vi": "Trời có đang mưa không? …Không, không mưa.",
+    "source": "curated"
+   }
+  ],
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-144",
+  "pattern": "Vましょうか",
+  "level": "N5",
+  "connection": [
+   "V（gốc ます） + ましょうか"
+  ],
+  "meaningVi": "Để tôi … nhé?",
+  "nuance": "Đề nghị giúp người nghe. Đồng ý: お願いします. Từ chối: いいえ、大丈夫です.",
+  "confusedWith": [
+   "g-n5-065",
+   "g-n5-142"
+  ],
+  "examples": [
+   {
+    "ja": "荷物[にもつ]を 持[も]ちましょうか。…ありがとう ございます。お願[ねが]いします。",
+    "vi": "Để tôi cầm đồ cho nhé? …Cảm ơn. Nhờ anh.",
+    "source": "curated"
+   },
+   {
+    "ja": "寒[さむ]いですね。窓[まど]を 閉[し]めましょうか。",
+    "vi": "Lạnh nhỉ. Để tôi đóng cửa sổ nhé?",
+    "source": "curated"
+   },
+   {
+    "ja": "手伝[てつだ]いましょうか。…いいえ、大丈夫[だいじょうぶ]です。",
+    "vi": "Để tôi giúp nhé? …Không, tôi ổn.",
+    "source": "curated"
+   }
+  ],
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-151",
+  "pattern": "Vても いいです",
+  "level": "N5",
+  "connection": [
+   "V て + も いいです（か）"
+  ],
+  "meaningVi": "Được phép V; V cũng được",
+  "nuance": "Cho phép. Xin phép: Vてもいいですか. Đồng ý: ええ、いいですよ／どうぞ. Từ chối nhẹ: すみません、ちょっと….",
+  "confusedWith": [
+   "g-n5-152"
+  ],
+  "examples": [
+   {
+    "ja": "写真[しゃしん]を 撮[と]っても いいですか。…ええ、いいですよ。",
+    "vi": "Tôi chụp ảnh được không? …Vâng, được chứ.",
+    "source": "curated"
+   },
+   {
+    "ja": "ここで 食[た]べても いいです。",
+    "vi": "Ăn ở đây cũng được.",
+    "source": "curated"
+   },
+   {
+    "ja": "この辞書[じしょ]を 使[つか]っても いいですか。…すみません、ちょっと…。",
+    "vi": "Tôi dùng từ điển này được không? …Xin lỗi, hơi…",
+    "source": "curated"
+   }
+  ],
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-152",
+  "pattern": "Vては いけません",
+  "level": "N5",
+  "connection": [
+   "V て + は いけません"
+  ],
+  "meaningVi": "Không được V",
+  "nuance": "Cấm làm. Nghe khá mạnh, thường dùng cho quy định, thầy với trò, bố mẹ với con.",
+  "confusedWith": [
+   "g-n5-151"
+  ],
+  "examples": [
+   {
+    "ja": "ここで たばこを 吸[す]っては いけません。",
+    "vi": "Không được hút thuốc ở đây.",
+    "source": "curated"
+   },
+   {
+    "ja": "病院[びょういん]で 大[おお]きい 声[こえ]で 話[はな]しては いけません。",
+    "vi": "Không được nói to trong bệnh viện.",
+    "source": "curated"
+   },
+   {
+    "ja": "この川[かわ]で 泳[およ]いでは いけません。",
+    "vi": "Không được bơi ở sông này.",
+    "source": "curated"
+   }
+  ],
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-153",
+  "pattern": "Vて います（状態）",
+  "level": "N5",
+  "connection": [
+   "V て + います"
+  ],
+  "meaningVi": "(Trạng thái đang có)",
+  "nuance": "Kết quả còn giữ đến bây giờ: 結婚しています (đã kết hôn), 住んでいます (sống ở), 知っています (biết), 持っています (có). Phủ định của 知っています là 知りません.",
+  "confusedWith": [
+   "g-n5-143"
+  ],
+  "examples": [
+   {
+    "ja": "姉[あね]は 結婚[けっこん]して います。",
+    "vi": "Chị tôi đã có gia đình.",
+    "source": "curated"
+   },
+   {
+    "ja": "ナムさんは 車[くるま]を 持[も]って います。",
+    "vi": "Nam có xe ô tô.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんの 住所[じゅうしょ]を 知[し]って いますか。…いいえ、知[し]りません。",
+    "vi": "Bạn có biết địa chỉ chị Mori không? …Không, tôi không biết.",
+    "source": "curated"
+   }
+  ],
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-154",
+  "pattern": "Vて います（仕事・習慣）",
+  "level": "N5",
+  "connection": [
+   "V て + います"
+  ],
+  "meaningVi": "Làm (nghề), (công ty) sản xuất, bán …",
+  "nuance": "Việc làm thường xuyên, nghề nghiệp, thân phận: 働いています, 教えています, 作っています.",
+  "confusedWith": [
+   "g-n5-153"
+  ],
+  "examples": [
+   {
+    "ja": "兄[あに]は 銀行[ぎんこう]で 働[はたら]いて います。",
+    "vi": "Anh tôi làm ở ngân hàng.",
+    "source": "curated"
+   },
+   {
+    "ja": "あの会社[かいしゃ]は コンピューターを 作[つく]って います。",
+    "vi": "Công ty kia sản xuất máy tính.",
+    "source": "curated"
+   },
+   {
+    "ja": "母[はは]は 高校[こうこう]で 英語[えいご]を 教[おし]えて います。",
+    "vi": "Mẹ tôi dạy tiếng Anh ở trường cấp ba.",
+    "source": "curated"
+   }
+  ],
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-161",
+  "pattern": "V1て、V2て、V3",
+  "level": "N5",
+  "connection": [
+   "V1 て、 + （V2 て、） + V3"
+  ],
+  "meaningVi": "Làm V1, rồi V2, rồi V3",
+  "nuance": "Nối các việc xảy ra lần lượt. Thì của cả câu do động từ cuối quyết định.",
+  "confusedWith": [
+   "g-n5-141",
+   "g-n5-163"
+  ],
+  "examples": [
+   {
+    "ja": "朝[あさ] 起[お]きて、顔[かお]を 洗[あら]って、パンを 食[た]べます。",
+    "vi": "Sáng tôi dậy, rửa mặt rồi ăn bánh mì.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]、京都[きょうと]へ 行[い]って、お寺[てら]を 見[み]て、写真[しゃしん]を 撮[と]りました。",
+    "vi": "Hôm qua tôi đi Kyoto, thăm chùa rồi chụp ảnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "次[つぎ]の 駅[えき]で 降[お]りて、バスに 乗[の]って ください。",
+    "vi": "Hãy xuống ở ga tiếp theo rồi lên xe buýt.",
+    "source": "curated"
+   }
+  ],
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-162",
+  "pattern": "〜くて、／〜で、（形容詞・名詞）",
+  "level": "N5",
+  "connection": [
+   "い-adj（bỏ い） + くて",
+   "な-adj／N + で"
+  ],
+  "meaningVi": "… và … (nối tính từ, danh từ)",
+  "nuance": "Tính từ い: bỏ い thêm くて. Tính từ な và danh từ: thêm で. いい → よくて. Hai ý trái nhau thì không nối kiểu này mà dùng が.",
+  "confusedWith": [
+   "g-n5-086"
+  ],
+  "examples": [
+   {
+    "ja": "この部屋[へや]は 広[ひろ]くて、明[あか]るいです。",
+    "vi": "Phòng này rộng và sáng.",
+    "source": "curated"
+   },
+   {
+    "ja": "京都[きょうと]は 静[しず]かで、きれいな 町[まち]です。",
+    "vi": "Kyoto là thành phố yên tĩnh và đẹp.",
+    "source": "curated"
+   },
+   {
+    "ja": "兄[あに]は 三十歳[さんじゅっさい]で、独身[どくしん]です。",
+    "vi": "Anh tôi 30 tuổi và còn độc thân.",
+    "source": "curated"
+   }
+  ],
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-163",
+  "pattern": "V1てから、V2",
+  "level": "N5",
+  "connection": [
+   "V1 て + から、 + V2"
+  ],
+  "meaningVi": "Sau khi V1 thì V2",
+  "nuance": "Nhấn mạnh V1 xong rồi mới tới V2. Chủ ngữ của V1 trong câu ghép đi với が.",
+  "confusedWith": [
+   "g-n5-161",
+   "g-n5-095"
+  ],
+  "examples": [
+   {
+    "ja": "仕事[しごと]が 終[お]わってから、泳[およ]ぎに 行[い]きます。",
+    "vi": "Xong việc tôi đi bơi.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本[にほん]へ 来[き]てから、日本語[にほんご]を 習[なら]いました。",
+    "vi": "Sau khi đến Nhật tôi mới học tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "手[て]を 洗[あら]ってから、食[た]べて ください。",
+    "vi": "Rửa tay xong hãy ăn.",
+    "source": "curated"
+   }
+  ],
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-164",
+  "pattern": "N1は N2が adj",
+  "level": "N5",
+  "connection": [
+   "N1 + は + N2 + が + adj + です"
+  ],
+  "meaningVi": "N1 có N2 …",
+  "nuance": "Tả đặc điểm một phần của N1 (người, nơi chốn). N1 là chủ đề đi với は, N2 là bộ phận đi với が.",
+  "confusedWith": [
+   "g-n5-092"
+  ],
+  "examples": [
+   {
+    "ja": "ランさんは 髪[かみ]が 長[なが]いです。",
+    "vi": "Lan tóc dài.",
+    "source": "curated"
+   },
+   {
+    "ja": "東京[とうきょう]は 人[ひと]が 多[おお]いです。",
+    "vi": "Tokyo đông người.",
+    "source": "curated"
+   },
+   {
+    "ja": "弟[おとうと]は 背[せ]が 高[たか]くて、足[あし]が 速[はや]いです。",
+    "vi": "Em trai tôi cao và chạy nhanh.",
+    "source": "curated"
+   }
+  ],
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-165",
+  "pattern": "どうやって Vますか",
+  "level": "N5",
+  "connection": [
+   "どうやって + V か"
+  ],
+  "meaningVi": "Làm V bằng cách nào?",
+  "nuance": "Hỏi cách đi hoặc trình tự làm. Trả lời bằng chuỗi V て.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "大学[だいがく]まで どうやって 行[い]きますか。…京都駅[きょうとえき]から 十六番[じゅうろくばん]の バスに 乗[の]って ください。",
+    "vi": "Đi đến trường đại học thế nào? …Hãy lên xe buýt số 16 từ ga Kyoto.",
+    "source": "curated"
+   },
+   {
+    "ja": "この料理[りょうり]は どうやって 作[つく]りますか。",
+    "vi": "Món này làm thế nào?",
+    "source": "curated"
+   },
+   {
+    "ja": "切符[きっぷ]は どうやって 買[か]いますか。…お金[かね]を 入[い]れて、ボタンを 押[お]します。",
+    "vi": "Mua vé thế nào? …Bỏ tiền vào rồi bấm nút.",
+    "source": "curated"
+   }
+  ],
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-171",
+  "pattern": "V ない形",
+  "level": "N5",
+  "connection": [
+   "Nhóm 1: 飲みます → 飲まない ／ 買います → 買わない",
+   "Nhóm 2: 食べます → 食べない",
+   "Nhóm 3: 来ます → 来ない ／ します → しない"
+  ],
+  "meaningVi": "Thể ない (phủ định ngắn)",
+  "nuance": "Nhóm 1: âm trước ます đổi sang hàng a + ない (書きます → 書かない); い → わ (買います → 買わない). Nhóm 2: bỏ ます thêm ない. Nhóm 3: 来ない (こない), しない. Ngoại lệ: ある → ない.",
+  "confusedWith": [
+   "g-n5-141"
+  ],
+  "examples": [
+   {
+    "ja": "ここに 入[はい]らないで ください。",
+    "vi": "Đừng vào đây.",
+    "source": "curated"
+   },
+   {
+    "ja": "時計[とけい]を 見[み]ないで ください。",
+    "vi": "Đừng nhìn đồng hồ.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした]は 来[こ]なくても いいです。",
+    "vi": "Ngày mai không cần đến.",
+    "source": "curated"
+   }
+  ],
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-172",
+  "pattern": "Vないで ください",
+  "level": "N5",
+  "connection": [
+   "V ない + で ください"
+  ],
+  "meaningVi": "Đừng V, xin đừng V",
+  "nuance": "Nhờ hoặc nhắc người khác không làm. Nhẹ hơn てはいけません.",
+  "confusedWith": [
+   "g-n5-142",
+   "g-n5-152"
+  ],
+  "examples": [
+   {
+    "ja": "心配[しんぱい]しないで ください。",
+    "vi": "Đừng lo.",
+    "source": "curated"
+   },
+   {
+    "ja": "ここに 車[くるま]を 止[と]めないで ください。",
+    "vi": "Xin đừng đỗ xe ở đây.",
+    "source": "curated"
+   },
+   {
+    "ja": "病院[びょういん]ですから、たばこを 吸[す]わないで ください。",
+    "vi": "Đây là bệnh viện nên xin đừng hút thuốc.",
+    "source": "curated"
+   }
+  ],
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-173",
+  "pattern": "Vなければ なりません",
+  "level": "N5",
+  "connection": [
+   "V ない（bỏ い） + ければ なりません"
+  ],
+  "meaningVi": "Phải V",
+  "nuance": "Nghĩa vụ, việc bắt buộc. Đổi ない thành なければなりません. Khi nói có thể gặp なくてはいけません.",
+  "confusedWith": [
+   "g-n5-174"
+  ],
+  "examples": [
+   {
+    "ja": "明日[あした] 六時[ろくじ]に 起[お]きなければ なりません。",
+    "vi": "Ngày mai tôi phải dậy lúc 6 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "薬[くすり]を 飲[の]まなければ なりません。",
+    "vi": "Tôi phải uống thuốc.",
+    "source": "curated"
+   },
+   {
+    "ja": "金曜日[きんようび]までに 本[ほん]を 返[かえ]さなければ なりません。",
+    "vi": "Phải trả sách trước thứ Sáu.",
+    "source": "curated"
+   }
+  ],
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-174",
+  "pattern": "Vなくても いいです",
+  "level": "N5",
+  "connection": [
+   "V ない（bỏ い） + くても いいです"
+  ],
+  "meaningVi": "Không cần V, không V cũng được",
+  "nuance": "Không bắt buộc. Trái nghĩa với なければなりません.",
+  "confusedWith": [
+   "g-n5-173"
+  ],
+  "examples": [
+   {
+    "ja": "明日[あした]は 休[やす]みですから、来[こ]なくても いいです。",
+    "vi": "Mai nghỉ nên không cần đến.",
+    "source": "curated"
+   },
+   {
+    "ja": "靴[くつ]を 脱[ぬ]がなくても いいです。",
+    "vi": "Không cần cởi giày.",
+    "source": "curated"
+   },
+   {
+    "ja": "名前[なまえ]を 書[か]かなくても いいですか。…はい、いいです。",
+    "vi": "Không viết tên có được không? …Vâng, được.",
+    "source": "curated"
+   }
+  ],
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-175",
+  "pattern": "N（時）までに V",
+  "level": "N5",
+  "connection": [
+   "Thời điểm + までに + V"
+  ],
+  "meaningVi": "Trước N, muộn nhất là N",
+  "nuance": "Hạn chót cho một việc xong một lần. まで là làm liên tục đến lúc đó: 五時まで働きます.",
+  "confusedWith": [
+   "g-n5-045"
+  ],
+  "examples": [
+   {
+    "ja": "会議[かいぎ]は 五時[ごじ]までに 終[お]わります。",
+    "vi": "Cuộc họp sẽ kết thúc trước 5 giờ.",
+    "source": "curated"
+   },
+   {
+    "ja": "土曜日[どようび]までに 本[ほん]を 返[かえ]して ください。",
+    "vi": "Hãy trả sách trước thứ Bảy.",
+    "source": "curated"
+   },
+   {
+    "ja": "何時[なんじ]までに 行[い]かなければ なりませんか。",
+    "vi": "Phải đến trước mấy giờ?",
+    "source": "curated"
+   }
+  ],
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-181",
+  "pattern": "V 辞書形",
+  "level": "N5",
+  "connection": [
+   "Nhóm 1: 話します → 話す ／ 待ちます → 待つ",
+   "Nhóm 2: 寝ます → 寝る",
+   "Nhóm 3: 来ます → 来る ／ します → する"
+  ],
+  "meaningVi": "Thể từ điển",
+  "nuance": "Nhóm 1: âm trước ます đổi sang hàng u (書きます → 書く, 飲みます → 飲む). Nhóm 2: bỏ ます thêm る. Nhóm 3: 来る (くる), する. Đây là dạng ghi trong từ điển.",
+  "confusedWith": [
+   "g-n5-141",
+   "g-n5-171"
+  ],
+  "examples": [
+   {
+    "ja": "漢字[かんじ]を 読[よ]むことが できます。",
+    "vi": "Tôi đọc được chữ Hán.",
+    "source": "curated"
+   },
+   {
+    "ja": "趣味[しゅみ]は 本[ほん]を 読[よ]むことです。",
+    "vi": "Sở thích của tôi là đọc sách.",
+    "source": "curated"
+   },
+   {
+    "ja": "寝[ね]る 前[まえ]に、歯[は]を 磨[みが]きます。",
+    "vi": "Trước khi ngủ tôi đánh răng.",
+    "source": "curated"
+   }
+  ],
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-182",
+  "pattern": "N／Vことが できます",
+  "level": "N5",
+  "connection": [
+   "N + が できます",
+   "V る + ことが できます"
+  ],
+  "meaningVi": "Có thể V, biết V",
+  "nuance": "Hai nghĩa: có năng lực (biết bơi) hoặc điều kiện cho phép (ở đây đổi tiền được). Danh từ chỉ hoạt động thì ghép thẳng: 運転ができます.",
+  "confusedWith": [
+   "g-n5-151"
+  ],
+  "examples": [
+   {
+    "ja": "ナムさんは 日本語[にほんご]が できます。",
+    "vi": "Nam biết tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "私[わたし]は 泳[およ]ぐことが できません。",
+    "vi": "Tôi không biết bơi.",
+    "source": "curated"
+   },
+   {
+    "ja": "現金[げんきん]で 払[はら]うことが できますか。",
+    "vi": "Trả bằng tiền mặt được không?",
+    "source": "curated"
+   }
+  ],
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-183",
+  "pattern": "趣味は N／Vことです",
+  "level": "N5",
+  "connection": [
+   "趣味は + N + です",
+   "趣味は + V る + ことです"
+  ],
+  "meaningVi": "Sở thích của tôi là N / là V",
+  "nuance": "Động từ phải thêm こと để thành danh từ: 本を読むことです. Không nói 趣味は読みますです.",
+  "confusedWith": [
+   "g-n5-182"
+  ],
+  "examples": [
+   {
+    "ja": "趣味[しゅみ]は 音楽[おんがく]です。",
+    "vi": "Sở thích của tôi là âm nhạc.",
+    "source": "curated"
+   },
+   {
+    "ja": "趣味[しゅみ]は 写真[しゃしん]を 撮[と]ることです。",
+    "vi": "Sở thích của tôi là chụp ảnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "父[ちち]の 趣味[しゅみ]は 古[ふる]い 時計[とけい]を 集[あつ]めることです。",
+    "vi": "Sở thích của bố tôi là sưu tầm đồng hồ cổ.",
+    "source": "curated"
+   }
+  ],
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-184",
+  "pattern": "Vる／Nの／（期間）前に",
+  "level": "N5",
+  "connection": [
+   "V る + 前に",
+   "N + の + 前に",
+   "Khoảng thời gian + 前に"
+  ],
+  "meaningVi": "Trước khi V, trước N",
+  "nuance": "Việc sau 前に luôn ở thể từ điển, dù cả câu là quá khứ. Khoảng thời gian thì ghép thẳng: 三年前に.",
+  "confusedWith": [
+   "g-n5-163"
+  ],
+  "examples": [
+   {
+    "ja": "日本[にほん]へ 来[く]る 前[まえ]に、日本語[にほんご]を 勉強[べんきょう]しました。",
+    "vi": "Trước khi đến Nhật tôi đã học tiếng Nhật.",
+    "source": "curated"
+   },
+   {
+    "ja": "食事[しょくじ]の 前[まえ]に、手[て]を 洗[あら]います。",
+    "vi": "Trước bữa ăn tôi rửa tay.",
+    "source": "curated"
+   },
+   {
+    "ja": "三年[さんねん] 前[まえ]に 結婚[けっこん]しました。",
+    "vi": "Tôi kết hôn ba năm trước.",
+    "source": "curated"
+   }
+  ],
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-191",
+  "pattern": "V た形",
+  "level": "N5",
+  "connection": [
+   "Nhóm 1: 書いて → 書いた ／ 飲んで → 飲んだ",
+   "Nhóm 2: 食べて → 食べた",
+   "Nhóm 3: 来て → 来た ／ して → した"
+  ],
+  "meaningVi": "Thể た (quá khứ ngắn)",
+  "nuance": "Cách chia giống hệt thể て, chỉ đổi て thành た, で thành だ: 行って → 行った, 飲んで → 飲んだ.",
+  "confusedWith": [
+   "g-n5-141"
+  ],
+  "examples": [
+   {
+    "ja": "馬[うま]に 乗[の]ったことが あります。",
+    "vi": "Tôi đã từng cưỡi ngựa.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]は 本[ほん]を 読[よ]んだり、テレビを 見[み]たり しました。",
+    "vi": "Hôm qua tôi đọc sách, xem ti vi…",
+    "source": "curated"
+   },
+   {
+    "ja": "この映画[えいが]は 見[み]たことが ありません。",
+    "vi": "Phim này tôi chưa xem bao giờ.",
+    "source": "curated"
+   }
+  ],
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-192",
+  "pattern": "Vた ことが あります",
+  "level": "N5",
+  "connection": [
+   "V た + ことが あります／ありません"
+  ],
+  "meaningVi": "Đã từng V",
+  "nuance": "Nói kinh nghiệm. Chưa từng: ことがありません, nhấn mạnh thêm 一度も. Không dùng cho việc mới xảy ra có thời điểm rõ như 昨日.",
+  "confusedWith": [
+   "g-n5-182"
+  ],
+  "examples": [
+   {
+    "ja": "日本[にほん]の 料理[りょうり]を 食[た]べたことが ありますか。",
+    "vi": "Bạn đã từng ăn món Nhật chưa?",
+    "source": "curated"
+   },
+   {
+    "ja": "北海道[ほっかいどう]へ 一度[いちど]も 行[い]ったことが ありません。",
+    "vi": "Tôi chưa từng đi Hokkaido lần nào.",
+    "source": "curated"
+   },
+   {
+    "ja": "相撲[すもう]を 見[み]たことが あります。",
+    "vi": "Tôi đã từng xem sumo.",
+    "source": "curated"
+   }
+  ],
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-193",
+  "pattern": "V1たり、V2たり します",
+  "level": "N5",
+  "connection": [
+   "V1 た + り、 + V2 た + り + します"
+  ],
+  "meaningVi": "Nào là V1, nào là V2 …",
+  "nuance": "Kể vài việc tiêu biểu, không theo thứ tự. Thì nằm ở します cuối câu.",
+  "confusedWith": [
+   "g-n5-161"
+  ],
+  "examples": [
+   {
+    "ja": "日曜日[にちようび]は 掃除[そうじ]したり、洗濯[せんたく]したり します。",
+    "vi": "Chủ nhật tôi dọn dẹp, giặt giũ…",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう]は 友達[ともだち]と 歌[うた]ったり、食[た]べたり しました。",
+    "vi": "Hôm qua tôi hát hò, ăn uống với bạn.",
+    "source": "curated"
+   },
+   {
+    "ja": "夏休[なつやす]みは 海[うみ]で 泳[およ]いだり、山[やま]に 登[のぼ]ったり したいです。",
+    "vi": "Nghỉ hè tôi muốn đi bơi biển, leo núi…",
+    "source": "curated"
+   }
+  ],
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-194",
+  "pattern": "〜く／〜に なります",
+  "level": "N5",
+  "connection": [
+   "い-adj（bỏ い） + く なります",
+   "な-adj／N + に なります"
+  ],
+  "meaningVi": "Trở nên …, trở thành …",
+  "nuance": "Nói sự thay đổi. い-adj: bỏ い thêm くなります. な-adj và danh từ: thêm になります. いい → よくなります.",
+  "confusedWith": [],
+  "examples": [
+   {
+    "ja": "だんだん 暑[あつ]く なります。",
+    "vi": "Trời dần nóng lên.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本語[にほんご]が 上手[じょうず]に なりましたね。",
+    "vi": "Tiếng Nhật của bạn giỏi lên rồi nhỉ.",
+    "source": "curated"
+   },
+   {
+    "ja": "弟[おとうと]は 医者[いしゃ]に なりました。",
+    "vi": "Em trai tôi đã trở thành bác sĩ.",
+    "source": "curated"
+   }
+  ],
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-201",
+  "pattern": "普通形（ふつうけい）",
+  "level": "N5",
+  "connection": [
+   "V: 書く ／ 書かない ／ 書いた ／ 書かなかった",
+   "い-adj: 高い ／ 高くない ／ 高かった ／ 高くなかった",
+   "な-adj・N: 暇だ ／ 暇じゃない ／ 暇だった ／ 暇じゃなかった"
+  ],
+  "meaningVi": "Thể thông thường (thể ngắn)",
+  "nuance": "Dạng ngắn của です, ます. Động từ: 行く, 行かない, 行った, 行かなかった. い-adj: bỏ です. な-adj và danh từ: だ, じゃない, だった, じゃなかった.",
+  "confusedWith": [
+   "g-n5-171",
+   "g-n5-181",
+   "g-n5-191"
+  ],
+  "examples": [
+   {
+    "ja": "昨日[きのう]は 雨[あめ]だった。",
+    "vi": "Hôm qua trời mưa.",
+    "source": "curated"
+   },
+   {
+    "ja": "この本[ほん]は あまり 面白[おもしろ]くなかった。",
+    "vi": "Quyển sách này không hay lắm.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした] 会社[かいしゃ]へ 行[い]かない。",
+    "vi": "Mai tôi không đến công ty.",
+    "source": "curated"
+   }
+  ],
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-202",
+  "pattern": "普通体の会話",
+  "level": "N5",
+  "connection": [
+   "V（普通形） + ？",
+   "N／な-adj（bỏ だ） + ？"
+  ],
+  "meaningVi": "Hội thoại thân mật",
+  "nuance": "Nói với bạn thân, gia đình. Câu hỏi bỏ か và lên giọng, thường lược は, を. Danh từ và tính từ な khi hỏi bỏ luôn だ: 暇？",
+  "confusedWith": [
+   "g-n5-201"
+  ],
+  "examples": [
+   {
+    "ja": "コーヒー、飲[の]む？ …うん、飲[の]む。",
+    "vi": "Uống cà phê không? …Ừ, uống.",
+    "source": "curated"
+   },
+   {
+    "ja": "今[いま]、暇[ひま]？ …ううん、忙[いそが]しい。",
+    "vi": "Giờ rảnh không? …Không, đang bận.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう] どこか 行[い]った？ …ううん、どこも 行[い]かなかった。",
+    "vi": "Hôm qua cậu có đi đâu không? …Không, chẳng đi đâu.",
+    "source": "curated"
+   }
+  ],
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-203",
+  "pattern": "Vて いる／Vて（普通体）",
+  "level": "N5",
+  "connection": [
+   "V て + いる／いない",
+   "V て （= Vてください）"
+  ],
+  "meaningVi": "Đang V / V đi (thân mật)",
+  "nuance": "Các mẫu với て cũng có dạng ngắn: ています → ている, てください → て, なければなりません → なければならない, てもいいです → てもいい.",
+  "confusedWith": [
+   "g-n5-143",
+   "g-n5-142"
+  ],
+  "examples": [
+   {
+    "ja": "今[いま]、何[なに]して いる？ …宿題[しゅくだい]を して いる。",
+    "vi": "Giờ cậu đang làm gì? …Đang làm bài tập.",
+    "source": "curated"
+   },
+   {
+    "ja": "ちょっと 待[ま]って。",
+    "vi": "Đợi chút.",
+    "source": "curated"
+   },
+   {
+    "ja": "もう 帰[かえ]らなければ ならない。",
+    "vi": "Tôi phải về rồi.",
+    "source": "curated"
+   }
+  ],
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-204",
+  "pattern": "S1けど、S2",
+  "level": "N5",
+  "connection": [
+   "普通形 + けど、 + S2"
+  ],
+  "meaningVi": "S1 nhưng S2 (văn nói)",
+  "nuance": "Giống が nhưng thân mật hơn. Cũng dùng để mở lời nhẹ nhàng.",
+  "confusedWith": [
+   "g-n5-086"
+  ],
+  "examples": [
+   {
+    "ja": "この店[みせ]は 高[たか]いけど、おいしい。",
+    "vi": "Quán này đắt nhưng ngon.",
+    "source": "curated"
+   },
+   {
+    "ja": "行[い]きたいけど、時間[じかん]が ない。",
+    "vi": "Muốn đi nhưng không có thời gian.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本語[にほんご]は 難[むずか]しいけど、面白[おもしろ]い。",
+    "vi": "Tiếng Nhật khó nhưng thú vị.",
+    "source": "curated"
+   }
+  ],
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-211",
+  "pattern": "普通形 と 思います",
+  "level": "N5",
+  "connection": [
+   "普通形 + と 思います",
+   "N／な-adj + だ + と 思います"
+  ],
+  "meaningVi": "Tôi nghĩ là …",
+  "nuance": "Nêu suy đoán hoặc ý kiến. Trước と là thể thông thường; danh từ và tính từ な giữ だ. Phủ định đặt ở phần trước と: 来ないと思います.",
+  "confusedWith": [
+   "g-n5-201"
+  ],
+  "examples": [
+   {
+    "ja": "明日[あした]は 晴[は]れると 思[おも]います。",
+    "vi": "Tôi nghĩ ngày mai trời nắng.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんは もう 帰[かえ]ったと 思[おも]います。",
+    "vi": "Tôi nghĩ chị Mori về rồi.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本[にほん]の 交通[こうつう]は 便利[べんり]だと 思[おも]います。",
+    "vi": "Tôi thấy giao thông Nhật tiện lợi.",
+    "source": "curated"
+   }
+  ],
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-212",
+  "pattern": "N／Nについて どう 思いますか",
+  "level": "N5",
+  "connection": [
+   "N + に ついて + どう 思いますか"
+  ],
+  "meaningVi": "Bạn nghĩ thế nào về …?",
+  "nuance": "Hỏi ý kiến. Đồng ý với ý người khác: 私もそう思います.",
+  "confusedWith": [
+   "g-n5-211"
+  ],
+  "examples": [
+   {
+    "ja": "日本[にほん]の 食[た]べ物[もの]に ついて どう 思[おも]いますか。…おいしいですが、高[たか]いと 思[おも]います。",
+    "vi": "Bạn nghĩ sao về đồ ăn Nhật? …Ngon nhưng tôi thấy đắt.",
+    "source": "curated"
+   },
+   {
+    "ja": "新[あたら]しい 駅[えき]に ついて どう 思[おも]いますか。…便利[べんり]だと 思[おも]います。",
+    "vi": "Bạn nghĩ sao về nhà ga mới? …Tôi thấy tiện.",
+    "source": "curated"
+   },
+   {
+    "ja": "この 意見[いけん]は いいですね。…私[わたし]も そう 思[おも]います。",
+    "vi": "Ý kiến này hay nhỉ. …Tôi cũng nghĩ vậy.",
+    "source": "curated"
+   }
+  ],
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-213",
+  "pattern": "「文」／普通形 と 言います",
+  "level": "N5",
+  "connection": [
+   "「…」 + と 言います",
+   "普通形 + と 言いました"
+  ],
+  "meaningVi": "Nói rằng …",
+  "nuance": "Trích nguyên lời thì đặt trong 「 」. Thuật lại ý thì dùng thể thông thường + と. Người nghe đi với に.",
+  "confusedWith": [
+   "g-n5-211"
+  ],
+  "examples": [
+   {
+    "ja": "寝[ね]る 前[まえ]に「おやすみなさい」と 言[い]います。",
+    "vi": "Trước khi ngủ người ta nói \"おやすみなさい\".",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんは 明日[あした] 来[こ]ないと 言[い]いました。",
+    "vi": "Chị Mori nói ngày mai không đến.",
+    "source": "curated"
+   },
+   {
+    "ja": "先生[せんせい]は 私[わたし]に「もっと 本[ほん]を 読[よ]んで ください」と 言[い]いました。",
+    "vi": "Thầy nói với tôi \"Hãy đọc sách nhiều hơn\".",
+    "source": "curated"
+   }
+  ],
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-214",
+  "pattern": "普通形 でしょう？",
+  "level": "N5",
+  "connection": [
+   "普通形（N・な-adj không có だ） + でしょう？"
+  ],
+  "meaningVi": "… phải không nào?",
+  "nuance": "Lên giọng, chờ người nghe đồng ý. Danh từ và tính từ な không có だ. Khá thân, không dùng với người trên.",
+  "confusedWith": [
+   "g-n5-056"
+  ],
+  "examples": [
+   {
+    "ja": "日曜日[にちようび]も 働[はたら]いて いますね。大変[たいへん]でしょう？ …ええ、少[すこ]し。",
+    "vi": "Chủ nhật cũng làm nhỉ. Vất vả lắm phải không? …Vâng, một chút.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした] パーティーに 行[い]くでしょう？ …うん、行[い]く。",
+    "vi": "Mai cậu đi tiệc chứ? …Ừ, đi.",
+    "source": "curated"
+   },
+   {
+    "ja": "この料理[りょうり]、おいしいでしょう？",
+    "vi": "Món này ngon đúng không?",
+    "source": "curated"
+   }
+  ],
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-215",
+  "pattern": "N1（場所）で N2（行事）が あります",
+  "level": "N5",
+  "connection": [
+   "Nơi chốn + で + sự kiện + が あります"
+  ],
+  "meaningVi": "Ở N1 có (sự kiện) N2",
+  "nuance": "Với sự kiện như tiệc, trận đấu, lễ hội, động đất thì nơi chốn dùng で, không dùng に.",
+  "confusedWith": [
+   "g-n5-101"
+  ],
+  "examples": [
+   {
+    "ja": "京都[きょうと]で お祭[まつ]りが あります。",
+    "vi": "Ở Kyoto có lễ hội.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう] 会議室[かいぎしつ]で パーティーが ありました。",
+    "vi": "Hôm qua có tiệc ở phòng họp.",
+    "source": "curated"
+   },
+   {
+    "ja": "日本[にほん]で 大[おお]きい 地震[じしん]が ありました。",
+    "vi": "Ở Nhật đã có động đất lớn.",
+    "source": "curated"
+   }
+  ],
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-221",
+  "pattern": "V（普通形） + N",
+  "level": "N5",
+  "connection": [
+   "Vる／Vない／Vた／Vている + N"
+  ],
+  "meaningVi": "N mà … (mệnh đề bổ nghĩa danh từ)",
+  "nuance": "Cả cụm động từ đứng ngay trước danh từ, không cần từ nối như \"mà\". Động từ để ở thể thông thường.",
+  "confusedWith": [
+   "g-n5-083"
+  ],
+  "examples": [
+   {
+    "ja": "これは 母[はは]が 作[つく]った ケーキです。",
+    "vi": "Đây là bánh mẹ tôi làm.",
+    "source": "curated"
+   },
+   {
+    "ja": "眼鏡[めがね]を かけて いる 人[ひと]は だれですか。",
+    "vi": "Người đeo kính là ai?",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした] 来[こ]ない 人[ひと]は 手[て]を 上[あ]げて ください。",
+    "vi": "Ai mai không đến thì giơ tay.",
+    "source": "curated"
+   }
+  ],
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-222",
+  "pattern": "N1が V N2（主語は「が」）",
+  "level": "N5",
+  "connection": [
+   "N1 + が + V（普通形） + N2"
+  ],
+  "meaningVi": "N2 mà N1 làm",
+  "nuance": "Chủ ngữ bên trong mệnh đề bổ nghĩa đi với が (hoặc の), không dùng は.",
+  "confusedWith": [
+   "g-n5-221"
+  ],
+  "examples": [
+   {
+    "ja": "これは 父[ちち]が 使[つか]って いる 時計[とけい]です。",
+    "vi": "Đây là đồng hồ bố tôi dùng.",
+    "source": "curated"
+   },
+   {
+    "ja": "私[わたし]が 住[す]んで いる 町[まち]は 静[しず]かです。",
+    "vi": "Thị trấn tôi đang sống yên tĩnh.",
+    "source": "curated"
+   },
+   {
+    "ja": "ランさんが 読[よ]んで いる 本[ほん]は 何[なん]ですか。",
+    "vi": "Quyển sách Lan đang đọc là gì?",
+    "source": "curated"
+   }
+  ],
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-223",
+  "pattern": "〜N を／が／に …（文の中）",
+  "level": "N5",
+  "connection": [
+   "[Mệnh đề + N] + は／が／を／に／で …"
+  ],
+  "meaningVi": "Danh từ có mệnh đề bổ nghĩa làm thành phần câu",
+  "nuance": "Cả cụm \"mệnh đề + danh từ\" được dùng như một danh từ, theo sau là trợ từ bình thường.",
+  "confusedWith": [
+   "g-n5-221"
+  ],
+  "examples": [
+   {
+    "ja": "森[もり]さんは 私[わたし]が 作[つく]った 料理[りょうり]を 食[た]べました。",
+    "vi": "Chị Mori đã ăn món tôi nấu.",
+    "source": "curated"
+   },
+   {
+    "ja": "庭[にわ]が ある 家[いえ]に 住[す]みたいです。",
+    "vi": "Tôi muốn sống trong ngôi nhà có vườn.",
+    "source": "curated"
+   },
+   {
+    "ja": "昨日[きのう] 会[あ]った 人[ひと]の 名前[なまえ]を 忘[わす]れました。",
+    "vi": "Tôi quên tên người gặp hôm qua.",
+    "source": "curated"
+   }
+  ],
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-224",
+  "pattern": "Vる 時間／約束／用事",
+  "level": "N5",
+  "connection": [
+   "V る + 時間／約束／用事 + が あります"
+  ],
+  "meaningVi": "Thời gian, cuộc hẹn, việc … để V",
+  "nuance": "Danh từ như 時間, 約束, 用事, お金 có thể được bổ nghĩa bằng việc sẽ làm.",
+  "confusedWith": [
+   "g-n5-091"
+  ],
+  "examples": [
+   {
+    "ja": "朝[あさ]ご飯[はん]を 食[た]べる 時間[じかん]が ありません。",
+    "vi": "Tôi không có thời gian ăn sáng.",
+    "source": "curated"
+   },
+   {
+    "ja": "友達[ともだち]と 映画[えいが]を 見[み]る 約束[やくそく]が あります。",
+    "vi": "Tôi có hẹn đi xem phim với bạn.",
+    "source": "curated"
+   },
+   {
+    "ja": "今日[きょう]は 病院[びょういん]へ 行[い]く 用事[ようじ]が あります。",
+    "vi": "Hôm nay tôi có việc phải đi bệnh viện.",
+    "source": "curated"
+   }
+  ],
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-231",
+  "pattern": "Vる／Vない とき、",
+  "level": "N5",
+  "connection": [
+   "Vる／Vない + とき",
+   "い-adj + とき ／ な-adj + な + とき ／ N + の + とき"
+  ],
+  "meaningVi": "Khi V, khi không V",
+  "nuance": "Hai mệnh đề nối bằng とき \"khi\". Trước とき là dạng bổ nghĩa danh từ: Vる, Vない, い-adj, な-adjな, Nの.",
+  "confusedWith": [
+   "g-n5-221"
+  ],
+  "examples": [
+   {
+    "ja": "道[みち]が 分[わ]からない とき、警官[けいかん]に 聞[き]きます。",
+    "vi": "Khi không biết đường tôi hỏi cảnh sát.",
+    "source": "curated"
+   },
+   {
+    "ja": "暇[ひま]な とき、うちへ 遊[あそ]びに 来[き]て ください。",
+    "vi": "Khi rảnh hãy đến nhà tôi chơi.",
+    "source": "curated"
+   },
+   {
+    "ja": "子供[こども]の とき、川[かわ]で よく 泳[およ]ぎました。",
+    "vi": "Hồi nhỏ tôi hay bơi ở sông.",
+    "source": "curated"
+   }
+  ],
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-232",
+  "pattern": "Vる とき と Vた とき",
+  "level": "N5",
+  "connection": [
+   "Vる + とき、… （chưa V）",
+   "Vた + とき、… （đã V）"
+  ],
+  "meaningVi": "Lúc sắp V và lúc đã V",
+  "nuance": "Vる とき: việc trước とき chưa xong. Vた とき: đã xong. うちへ帰るとき (trên đường về), うちへ帰ったとき (về đến nhà rồi).",
+  "confusedWith": [
+   "g-n5-231"
+  ],
+  "examples": [
+   {
+    "ja": "国[くに]へ 帰[かえ]る とき、かばんを 買[か]いました。",
+    "vi": "Lúc sắp về nước tôi mua cái cặp (ở đây).",
+    "source": "curated"
+   },
+   {
+    "ja": "国[くに]へ 帰[かえ]った とき、かばんを 買[か]いました。",
+    "vi": "Lúc về nước tôi mua cái cặp (ở quê).",
+    "source": "curated"
+   },
+   {
+    "ja": "うちへ 帰[かえ]った とき、「ただいま」と 言[い]います。",
+    "vi": "Khi về đến nhà người ta nói \"ただいま\".",
+    "source": "curated"
+   }
+  ],
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-233",
+  "pattern": "Vると、",
+  "level": "N5",
+  "connection": [
+   "V る／V ない + と、 + kết quả"
+  ],
+  "meaningVi": "Hễ V thì …",
+  "nuance": "Kết quả luôn xảy ra: máy móc, đường đi, thiên nhiên. Vế sau không được là ý muốn, lời mời hay nhờ vả.",
+  "confusedWith": [
+   "g-n5-231"
+  ],
+  "examples": [
+   {
+    "ja": "このボタンを 押[お]すと、お釣[つ]りが 出[で]ます。",
+    "vi": "Bấm nút này thì tiền thừa ra.",
+    "source": "curated"
+   },
+   {
+    "ja": "春[はる]に なると、桜[さくら]が 咲[さ]きます。",
+    "vi": "Hễ đến xuân là hoa anh đào nở.",
+    "source": "curated"
+   },
+   {
+    "ja": "右[みぎ]へ 曲[ま]がると、交番[こうばん]が あります。",
+    "vi": "Rẽ phải là có đồn cảnh sát.",
+    "source": "curated"
+   }
+  ],
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-234",
+  "pattern": "N（場所）を 渡ります／歩きます／曲がります",
+  "level": "N5",
+  "connection": [
+   "N（nơi đi qua） + を + 渡る／歩く／曲がる／散歩する"
+  ],
+  "meaningVi": "Đi qua, đi trên, rời N",
+  "nuance": "Với 渡る, 歩く, 曲がる, 出る, 散歩する, nơi chốn mà mình đi qua hoặc rời khỏi đi với を.",
+  "confusedWith": [
+   "g-n5-063"
+  ],
+  "examples": [
+   {
+    "ja": "公園[こうえん]を 散歩[さんぽ]します。",
+    "vi": "Tôi đi dạo trong công viên.",
+    "source": "curated"
+   },
+   {
+    "ja": "橋[はし]を 渡[わた]って、真[ま]っすぐ 行[い]って ください。",
+    "vi": "Hãy qua cầu rồi đi thẳng.",
+    "source": "curated"
+   },
+   {
+    "ja": "交差点[こうさてん]を 左[ひだり]へ 曲[ま]がります。",
+    "vi": "Rẽ trái ở ngã tư.",
+    "source": "curated"
+   }
+  ],
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-241",
+  "pattern": "（人）が（私に）Nを くれます",
+  "level": "N5",
+  "connection": [
+   "Người cho + が／は + （私に） + N + を くれます"
+  ],
+  "meaningVi": "(Ai) cho tôi N",
+  "nuance": "Chỉ dùng khi người khác cho mình hoặc người nhà mình. Người cho đi với が. Mình cho người khác thì dùng あげます.",
+  "confusedWith": [
+   "g-n5-073",
+   "g-n5-074"
+  ],
+  "examples": [
+   {
+    "ja": "森[もり]さんが 本[ほん]を くれました。",
+    "vi": "Chị Mori cho tôi quyển sách.",
+    "source": "curated"
+   },
+   {
+    "ja": "祖母[そぼ]は 妹[いもうと]に 人形[にんぎょう]を くれました。",
+    "vi": "Bà cho em gái tôi con búp bê.",
+    "source": "curated"
+   },
+   {
+    "ja": "その時計[とけい]、いいですね。…ええ、父[ちち]が くれました。",
+    "vi": "Đồng hồ đẹp nhỉ. …Vâng, bố tôi cho.",
+    "source": "curated"
+   }
+  ],
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-242",
+  "pattern": "Vて あげます",
+  "level": "N5",
+  "connection": [
+   "Người nhận + に + V て + あげます"
+  ],
+  "meaningVi": "Làm V giúp (ai)",
+  "nuance": "Mình làm giúp người khác. Nói thẳng với người trên dễ thành kể công; khi đề nghị giúp thì dùng ましょうか.",
+  "confusedWith": [
+   "g-n5-241"
+  ],
+  "examples": [
+   {
+    "ja": "友達[ともだち]に 日本語[にほんご]を 教[おし]えて あげました。",
+    "vi": "Tôi đã dạy tiếng Nhật giúp bạn.",
+    "source": "curated"
+   },
+   {
+    "ja": "妹[いもうと]に 本[ほん]を 読[よ]んで あげました。",
+    "vi": "Tôi đọc sách cho em gái.",
+    "source": "curated"
+   },
+   {
+    "ja": "荷物[にもつ]が 重[おも]い お婆[ばあ]さんを 手伝[てつだ]って あげました。",
+    "vi": "Tôi đã giúp bà cụ xách đồ nặng.",
+    "source": "curated"
+   }
+  ],
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-243",
+  "pattern": "Vて もらいます",
+  "level": "N5",
+  "connection": [
+   "（私は） + người giúp + に + V て + もらいます"
+  ],
+  "meaningVi": "Được (ai) làm V cho",
+  "nuance": "Chủ ngữ là người được giúp, người giúp đi với に. Có ý biết ơn.",
+  "confusedWith": [
+   "g-n5-244"
+  ],
+  "examples": [
+   {
+    "ja": "私[わたし]は 森[もり]さんに 漢字[かんじ]を 教[おし]えて もらいました。",
+    "vi": "Tôi được chị Mori dạy chữ Hán.",
+    "source": "curated"
+   },
+   {
+    "ja": "友達[ともだち]に 写真[しゃしん]を 撮[と]って もらいました。",
+    "vi": "Tôi được bạn chụp ảnh cho.",
+    "source": "curated"
+   },
+   {
+    "ja": "だれに 直[なお]して もらいましたか。…父[ちち]に 直[なお]して もらいました。",
+    "vi": "Bạn được ai sửa cho? …Tôi được bố sửa cho.",
+    "source": "curated"
+   }
+  ],
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-244",
+  "pattern": "Vて くれます",
+  "level": "N5",
+  "connection": [
+   "Người giúp + が + V て + くれます"
+  ],
+  "meaningVi": "(Ai) làm V cho tôi",
+  "nuance": "Chủ ngữ là người giúp, đi với が. Cùng một việc: 森さんが教えてくれました = 森さんに教えてもらいました.",
+  "confusedWith": [
+   "g-n5-243"
+  ],
+  "examples": [
+   {
+    "ja": "母[はは]が セーターを 送[おく]って くれました。",
+    "vi": "Mẹ gửi áo len cho tôi.",
+    "source": "curated"
+   },
+   {
+    "ja": "森[もり]さんが 駅[えき]まで 連[つ]れて 行[い]って くれました。",
+    "vi": "Chị Mori đưa tôi đến ga.",
+    "source": "curated"
+   },
+   {
+    "ja": "だれが 手伝[てつだ]って くれましたか。…石井[いしい]さんが 手伝[てつだ]って くれました。",
+    "vi": "Ai đã giúp bạn? …Anh Ishii đã giúp tôi.",
+    "source": "curated"
+   }
+  ],
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-251",
+  "pattern": "〜たら、",
+  "level": "N5",
+  "connection": [
+   "V た + ら ／ い-adj かった + ら ／ な-adj・N だった + ら"
+  ],
+  "meaningVi": "Nếu …; khi … xong",
+  "nuance": "Lấy thể た + ら. Hai nghĩa: điều kiện chưa chắc (もし) hoặc việc chắc chắn xảy ra rồi mới làm việc sau (駅に着いたら). Vế sau có thể là ý muốn, lời nhờ.",
+  "confusedWith": [
+   "g-n5-233",
+   "g-n5-191"
+  ],
+  "examples": [
+   {
+    "ja": "雨[あめ]が 降[ふ]ったら、出[で]かけません。",
+    "vi": "Nếu trời mưa tôi không ra ngoài.",
+    "source": "curated"
+   },
+   {
+    "ja": "安[やす]かったら、買[か]いたいです。",
+    "vi": "Nếu rẻ tôi muốn mua.",
+    "source": "curated"
+   },
+   {
+    "ja": "十時[じゅうじ]に なったら、出[で]かけましょう。",
+    "vi": "Đến 10 giờ thì đi nhé.",
+    "source": "curated"
+   }
+  ],
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-252",
+  "pattern": "〜なかったら、",
+  "level": "N5",
+  "connection": [
+   "V なかった + ら",
+   "い-adj くなかった + ら ／ な-adj・N じゃなかった + ら"
+  ],
+  "meaningVi": "Nếu không …",
+  "nuance": "Dạng phủ định của たら: ない → なかった + ら. Dùng được với động từ, tính từ, danh từ.",
+  "confusedWith": [
+   "g-n5-251"
+  ],
+  "examples": [
+   {
+    "ja": "時間[じかん]が なかったら、テレビを 見[み]ません。",
+    "vi": "Nếu không có thời gian tôi không xem ti vi.",
+    "source": "curated"
+   },
+   {
+    "ja": "分[わ]からなかったら、聞[き]いて ください。",
+    "vi": "Nếu không hiểu thì hãy hỏi.",
+    "source": "curated"
+   },
+   {
+    "ja": "明日[あした] 暇[ひま]じゃなかったら、来週[らいしゅう] 会[あ]いましょう。",
+    "vi": "Nếu mai không rảnh thì tuần sau gặp nhé.",
+    "source": "curated"
+   }
+  ],
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-253",
+  "pattern": "〜ても、",
+  "level": "N5",
+  "connection": [
+   "V て + も ／ い-adj くて + も ／ な-adj・N で + も"
+  ],
+  "meaningVi": "Dù … cũng",
+  "nuance": "Trái với điều người ta chờ đợi. Lấy thể て + も. Hay đi với いくら \"bao nhiêu đi nữa\".",
+  "confusedWith": [
+   "g-n5-251"
+  ],
+  "examples": [
+   {
+    "ja": "雨[あめ]が 降[ふ]っても、洗濯[せんたく]します。",
+    "vi": "Dù mưa tôi vẫn giặt đồ.",
+    "source": "curated"
+   },
+   {
+    "ja": "安[やす]くても、買[か]いません。",
+    "vi": "Dù rẻ tôi cũng không mua.",
+    "source": "curated"
+   },
+   {
+    "ja": "日曜日[にちようび]でも、働[はたら]きます。",
+    "vi": "Dù Chủ nhật tôi cũng làm việc.",
+    "source": "curated"
+   }
+  ],
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "g-n5-254",
+  "pattern": "もし 〜たら／いくら 〜ても",
+  "level": "N5",
+  "connection": [
+   "もし + 〜たら",
+   "いくら + 〜ても"
+  ],
+  "meaningVi": "Nếu lỡ … / dù bao nhiêu …",
+  "nuance": "もし báo trước câu có điều kiện, nhấn vào giả định. いくら báo trước câu \"dù …\", nhấn vào mức độ.",
+  "confusedWith": [
+   "g-n5-251",
+   "g-n5-253"
+  ],
+  "examples": [
+   {
+    "ja": "もし 一億円[いちおくえん] あったら、大[おお]きい 家[いえ]を 買[か]います。",
+    "vi": "Nếu có 100 triệu yên tôi sẽ mua nhà to.",
+    "source": "curated"
+   },
+   {
+    "ja": "いくら 高[たか]くても、この本[ほん]が 欲[ほ]しいです。",
+    "vi": "Dù đắt mấy tôi cũng muốn quyển sách này.",
+    "source": "curated"
+   },
+   {
+    "ja": "もし 会場[かいじょう]が 分[わ]からなかったら、電話[でんわ]して ください。",
+    "vi": "Nếu không tìm ra hội trường thì gọi cho tôi.",
+    "source": "curated"
+   }
+  ],
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ }
+]

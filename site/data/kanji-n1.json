@@ -83,7 +83,9 @@
    "v-n3-6630",
    "v-n3-6775",
    "v-n3-6776",
-   "v-n3-0142"
+   "v-n3-0142",
+   "v-n4-1446",
+   "v-n5-0584"
   ],
   "basicWords": [],
   "week": 30,
@@ -147,20 +149,13 @@
    "v-n3-5695",
    "v-n3-5699",
    "v-n3-5861",
-   "v-n3-0065"
+   "v-n3-0065",
+   "v-n4-1124",
+   "v-n5-0430",
+   "v-n5-0502",
+   "v-n5-0709"
   ],
-  "basicWords": [
-   {
-    "word": "結構",
-    "reading": "けっこう",
-    "meaningVi": "khá; được rồi, không cần"
-   },
-   {
-    "word": "結婚",
-    "reading": "けっこん",
-    "meaningVi": "kết hôn"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -182,7 +177,8 @@
    "v-n1-5422",
    "v-n1-6560",
    "v-n1-7277",
-   "v-n3-6497"
+   "v-n3-6497",
+   "v-n5-0696"
   ],
   "basicWords": [],
   "week": 30,
@@ -213,7 +209,9 @@
    "v-n3-5287",
    "v-n3-5288",
    "v-n3-6315",
-   "v-n3-0185"
+   "v-n3-0185",
+   "v-n4-1101",
+   "v-n5-0779"
   ],
   "basicWords": [],
   "week": 30,
@@ -465,15 +463,10 @@
   "strokeSvg": "kanjivg/06ca2.svg",
   "words": [
    "v-n1-5048",
-   "v-n3-5222"
+   "v-n3-5222",
+   "v-n5-0307"
   ],
-  "basicWords": [
-   {
-    "word": "沢山",
-    "reading": "たくさん",
-    "meaningVi": "nhiều"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -602,18 +595,15 @@
    "v-n1-5720",
    "v-n1-6778",
    "v-n1-7063",
-   "v-n3-6775"
+   "v-n3-6775",
+   "v-n4-1152",
+   "v-n4-1386"
   ],
   "basicWords": [
    {
     "word": "看護師",
     "reading": "かんごし",
     "meaningVi": "y tá"
-   },
-   {
-    "word": "看護婦",
-    "reading": "かんごふ",
-    "meaningVi": "y tá (nữ)"
    }
   ],
   "week": 30,
@@ -638,15 +628,10 @@
    "v-n1-5919",
    "v-n1-6137",
    "v-n2-5945",
-   "v-n3-6494"
+   "v-n3-6494",
+   "v-n4-1014"
   ],
-  "basicWords": [
-   {
-    "word": "展覧会",
-    "reading": "てんらんかい",
-    "meaningVi": "triển lãm"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -875,15 +860,11 @@
    "v-n3-5089",
    "v-n3-6531",
    "v-n3-0122",
-   "v-n3-0179"
+   "v-n3-0179",
+   "v-n4-1509",
+   "v-n5-0812"
   ],
-  "basicWords": [
-   {
-    "word": "頑張る",
-    "reading": "がんばる",
-    "meaningVi": "cố gắng"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -956,15 +937,10 @@
    "v-n1-6475",
    "v-n2-5072",
    "v-n3-5086",
-   "v-n3-5595"
+   "v-n3-5595",
+   "v-n4-1100"
   ],
-  "basicWords": [
-   {
-    "word": "講義",
-    "reading": "こうぎ",
-    "meaningVi": "bài giảng"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -1314,15 +1290,10 @@
    "v-n2-0035",
    "v-n2-5496",
    "v-n2-5722",
-   "v-n3-0116"
+   "v-n3-0116",
+   "v-n4-1394"
   ],
-  "basicWords": [
-   {
-    "word": "製",
-    "reading": "せい",
-    "meaningVi": "sản xuất tại"
-   }
-  ],
+  "basicWords": [],
   "week": 30,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -1514,7 +1485,8 @@
    "v-n1-6764",
    "v-n2-6189",
    "v-n3-6464",
-   "v-n3-6745"
+   "v-n3-6745",
+   "v-n4-1386"
   ],
   "basicWords": [],
   "week": 30,
@@ -1636,15 +1608,10 @@
   "words": [
    "v-n1-5158",
    "v-n2-5639",
-   "v-n3-5615"
+   "v-n3-5615",
+   "v-n5-0513"
   ],
-  "basicWords": [
-   {
-    "word": "授業",
-    "reading": "じゅぎょう",
-    "meaningVi": "giờ học, tiết học"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -1748,7 +1715,8 @@
    "v-n1-6758",
    "v-n3-5965",
    "v-n3-6499",
-   "v-n3-6501"
+   "v-n3-6501",
+   "v-n4-1326"
   ],
   "basicWords": [],
   "week": 31,
@@ -1956,7 +1924,8 @@
    "v-n2-5585",
    "v-n3-5078",
    "v-n3-5085",
-   "v-n3-6919"
+   "v-n3-6919",
+   "v-n5-0658"
   ],
   "basicWords": [],
   "week": 31,
@@ -2063,20 +2032,11 @@
   "words": [
    "v-n1-7231",
    "v-n3-5757",
-   "v-n3-6071"
+   "v-n3-6071",
+   "v-n4-1314",
+   "v-n5-0762"
   ],
-  "basicWords": [
-   {
-    "word": "故障",
-    "reading": "こしょう",
-    "meaningVi": "hỏng hóc"
-   },
-   {
-    "word": "事故",
-    "reading": "じこ",
-    "meaningVi": "tai nạn"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2144,15 +2104,11 @@
    "v-n1-6780",
    "v-n1-6784",
    "v-n2-5028",
-   "v-n3-6613"
+   "v-n3-6613",
+   "v-n4-1386",
+   "v-n5-0722"
   ],
-  "basicWords": [
-   {
-    "word": "お弁当",
-    "reading": "おべんとう",
-    "meaningVi": "cơm hộp"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2266,15 +2222,10 @@
   "words": [
    "v-n1-5009",
    "v-n1-5558",
-   "v-n2-5398"
+   "v-n2-5398",
+   "v-n4-1172"
   ],
-  "basicWords": [
-   {
-    "word": "厳しい",
-    "reading": "きびしい",
-    "meaningVi": "nghiêm khắc"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2426,15 +2377,10 @@
    "v-n2-5786",
    "v-n3-5016",
    "v-n3-5893",
-   "v-n3-5939"
+   "v-n3-5939",
+   "v-n4-1032"
   ],
-  "basicWords": [
-   {
-    "word": "素晴らしい",
-    "reading": "すばらしい",
-    "meaningVi": "tuyệt vời"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2568,7 +2514,8 @@
   "strokeSvg": "kanjivg/07dca.svg",
   "words": [
    "v-n1-5856",
-   "v-n3-0179"
+   "v-n3-0179",
+   "v-n4-1509"
   ],
   "basicWords": [],
   "week": 31,
@@ -2767,15 +2714,10 @@
    "v-n1-7170",
    "v-n1-7462",
    "v-n2-6374",
-   "v-n3-5806"
+   "v-n3-5806",
+   "v-n4-1421"
   ],
-  "basicWords": [
-   {
-    "word": "盛ん",
-    "reading": "さかん",
-    "meaningVi": "thịnh vượng, sôi nổi"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2846,15 +2788,10 @@
   "words": [
    "v-n1-6729",
    "v-n1-7534",
-   "v-n2-6201"
+   "v-n2-6201",
+   "v-n4-1257"
   ],
-  "basicWords": [
-   {
-    "word": "踏む",
-    "reading": "ふむ",
-    "meaningVi": "giẫm"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2879,20 +2816,11 @@
   "strokeSvg": "kanjivg/058ca.svg",
   "words": [
    "v-n1-5445",
-   "v-n1-6792"
+   "v-n1-6792",
+   "v-n4-1066",
+   "v-n4-1079"
   ],
-  "basicWords": [
-   {
-    "word": "壊す",
-    "reading": "こわす",
-    "meaningVi": "làm hỏng"
-   },
-   {
-    "word": "壊れる",
-    "reading": "こわれる",
-    "meaningVi": "bị hỏng"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -2921,15 +2849,10 @@
    "v-n1-7590",
    "v-n3-6068",
    "v-n3-6698",
-   "v-n3-6699"
+   "v-n3-6699",
+   "v-n4-1011"
   ],
-  "basicWords": [
-   {
-    "word": "興味",
-    "reading": "きょうみ",
-    "meaningVi": "hứng thú"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -3009,15 +2932,10 @@
    "v-n1-5770",
    "v-n2-5620",
    "v-n3-5105",
-   "v-n3-6776"
+   "v-n3-6776",
+   "v-n5-0762"
   ],
-  "basicWords": [
-   {
-    "word": "故障",
-    "reading": "こしょう",
-    "meaningVi": "hỏng hóc"
-   }
-  ],
+  "basicWords": [],
   "week": 31,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -3378,15 +3296,10 @@
    "v-n1-6341",
    "v-n1-6342",
    "v-n1-6344",
-   "v-n2-5826"
+   "v-n2-5826",
+   "v-n5-0565"
   ],
-  "basicWords": [
-   {
-    "word": "脱ぐ",
-    "reading": "ぬぐ",
-    "meaningVi": "cởi"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -3498,7 +3411,8 @@
    "v-n1-5810",
    "v-n1-6154",
    "v-n3-5183",
-   "v-n3-5607"
+   "v-n3-5607",
+   "v-n4-1440"
   ],
   "basicWords": [],
   "week": 32,
@@ -3547,20 +3461,11 @@
   "strokeSvg": "kanjivg/0623f.svg",
   "words": [
    "v-n2-6040",
-   "v-n2-6225"
+   "v-n2-6225",
+   "v-n4-1143",
+   "v-n4-1144"
   ],
-  "basicWords": [
-   {
-    "word": "冷房",
-    "reading": "れいぼう",
-    "meaningVi": "điều hòa (làm mát)"
-   },
-   {
-    "word": "暖房",
-    "reading": "だんぼう",
-    "meaningVi": "lò sưởi"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -3766,7 +3671,8 @@
    "v-n2-6462",
    "v-n3-5997",
    "v-n3-0070",
-   "v-n3-0237"
+   "v-n3-0237",
+   "v-n4-1142"
   ],
   "basicWords": [],
   "week": 32,
@@ -3796,15 +3702,10 @@
    "v-n2-0011",
    "v-n2-6011",
    "v-n3-5204",
-   "v-n3-5210"
+   "v-n3-5210",
+   "v-n4-1384"
   ],
-  "basicWords": [
-   {
-    "word": "為",
-    "reading": "ため",
-    "meaningVi": "vì, để"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -4008,15 +3909,10 @@
    "v-n1-6379",
    "v-n1-6553",
    "v-n1-6566",
-   "v-n3-6184"
+   "v-n3-6184",
+   "v-n5-0592"
   ],
-  "basicWords": [
-   {
-    "word": "弾く",
-    "reading": "ひく",
-    "meaningVi": "chơi (đàn)"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -4064,7 +3960,8 @@
   "strokeSvg": "kanjivg/0529f.svg",
   "words": [
    "v-n2-5423",
-   "v-n3-0161"
+   "v-n3-0161",
+   "v-n4-1136"
   ],
   "basicWords": [],
   "week": 32,
@@ -4428,15 +4325,10 @@
   "strokeSvg": "kanjivg/061f8.svg",
   "words": [
    "v-n1-5240",
-   "v-n2-5404"
+   "v-n2-5404",
+   "v-n4-1380"
   ],
-  "basicWords": [
-   {
-    "word": "一生懸命",
-    "reading": "いっしょうけんめい",
-    "meaningVi": "chăm chỉ hết sức"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -4693,15 +4585,11 @@
   "strokeSvg": "kanjivg/0616e.svg",
   "words": [
    "v-n1-5443",
-   "v-n3-5746"
+   "v-n3-5746",
+   "v-n4-1322",
+   "v-n4-1504"
   ],
-  "basicWords": [
-   {
-    "word": "遠慮",
-    "reading": "えんりょ",
-    "meaningVi": "ngại, khách sáo"
-   }
-  ],
+  "basicWords": [],
   "week": 32,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -4860,7 +4748,8 @@
    "v-n2-5873",
    "v-n3-6571",
    "v-n3-0110",
-   "v-n3-0224"
+   "v-n3-0224",
+   "v-n4-1430"
   ],
   "basicWords": [],
   "week": 33,
@@ -4911,15 +4800,10 @@
    "v-n1-6800",
    "v-n1-7169",
    "v-n3-5819",
-   "v-n3-6491"
+   "v-n3-6491",
+   "v-n4-1141"
   ],
-  "basicWords": [
-   {
-    "word": "注射",
-    "reading": "ちゅうしゃ",
-    "meaningVi": "tiêm"
-   }
-  ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -5971,15 +5855,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/064ae.svg",
   "words": [
-   "v-n2-5505"
+   "v-n2-5505",
+   "v-n5-0178"
   ],
-  "basicWords": [
-   {
-    "word": "撮る",
-    "reading": "とる",
-    "meaningVi": "chụp (ảnh)"
-   }
-  ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -5998,15 +5877,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08a95.svg",
   "words": [
-   "v-n3-6199"
+   "v-n3-6199",
+   "v-n5-0168"
   ],
-  "basicWords": [
-   {
-    "word": "誕生日",
-    "reading": "たんじょうび",
-    "meaningVi": "sinh nhật"
-   }
-  ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6078,15 +5952,10 @@
   "words": [
    "v-n1-5216",
    "v-n1-7529",
-   "v-n3-5547"
+   "v-n3-5547",
+   "v-n4-1328"
   ],
-  "basicWords": [
-   {
-    "word": "謝る",
-    "reading": "あやまる",
-    "meaningVi": "xin lỗi"
-   }
-  ],
+  "basicWords": [],
   "week": 33,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6182,14 +6051,10 @@
   "meaningVi": "bức tường; vách",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/058c1.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "壁",
-    "reading": "かべ",
-    "meaningVi": "bức tường"
-   }
+  "words": [
+   "v-n5-0792"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6241,20 +6106,11 @@
    "v-n2-5262",
    "v-n2-5263",
    "v-n2-6208",
-   "v-n3-5513"
+   "v-n3-5513",
+   "v-n5-0235",
+   "v-n5-0236"
   ],
-  "basicWords": [
-   {
-    "word": "片仮名",
-    "reading": "かたかな",
-    "meaningVi": "chữ katakana"
-   },
-   {
-    "word": "平仮名",
-    "reading": "ひらがな",
-    "meaningVi": "chữ hiragana"
-   }
-  ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6431,20 +6287,12 @@
    "v-n3-5883",
    "v-n3-5904",
    "v-n3-6249",
-   "v-n4-0038"
+   "v-n4-0038",
+   "v-n4-1020",
+   "v-n4-1262",
+   "v-n4-1263"
   ],
-  "basicWords": [
-   {
-    "word": "訳",
-    "reading": "わけ",
-    "meaningVi": "lý do"
-   },
-   {
-    "word": "翻訳",
-    "reading": "ほんやく",
-    "meaningVi": "biên dịch"
-   }
-  ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6516,15 +6364,10 @@
    "v-n1-7229",
    "v-n2-5461",
    "v-n2-6156",
-   "v-n3-6306"
+   "v-n3-6306",
+   "v-n4-1111"
   ],
-  "basicWords": [
-   {
-    "word": "辞典",
-    "reading": "じてん",
-    "meaningVi": "từ điển"
-   }
-  ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6622,18 +6465,14 @@
   "words": [
    "v-n1-5720",
    "v-n2-5296",
-   "v-n2-5297"
+   "v-n2-5297",
+   "v-n4-1152"
   ],
   "basicWords": [
    {
     "word": "看護師",
     "reading": "かんごし",
     "meaningVi": "y tá"
-   },
-   {
-    "word": "看護婦",
-    "reading": "かんごふ",
-    "meaningVi": "y tá (nữ)"
    }
   ],
   "week": 34,
@@ -6826,15 +6665,10 @@
    "v-n2-5773",
    "v-n2-6195",
    "v-n3-5012",
-   "v-n3-6097"
+   "v-n3-6097",
+   "v-n4-1162"
   ],
-  "basicWords": [
-   {
-    "word": "騒ぐ",
-    "reading": "さわぐ",
-    "meaningVi": "làm ồn"
-   }
-  ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -6955,15 +6789,10 @@
   "words": [
    "v-n1-7050",
    "v-n1-7056",
-   "v-n3-6748"
+   "v-n3-6748",
+   "v-n4-1317"
   ],
-  "basicWords": [
-   {
-    "word": "揺れる",
-    "reading": "ゆれる",
-    "meaningVi": "rung, lắc"
-   }
-  ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -7059,14 +6888,10 @@
   "meaningVi": "bên cạnh, láng giềng",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/096a3.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "隣",
-    "reading": "となり",
-    "meaningVi": "bên cạnh"
-   }
+  "words": [
+   "v-n5-0350"
   ],
+  "basicWords": [],
   "week": 34,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -7263,7 +7088,8 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05df1.svg",
   "words": [
-   "v-n3-6680"
+   "v-n3-6680",
+   "v-n4-1511"
   ],
   "basicWords": [],
   "week": 34,
@@ -7816,15 +7642,10 @@
   "words": [
    "v-n1-5816",
    "v-n2-5174",
-   "v-n3-6021"
+   "v-n3-6021",
+   "v-n4-1319"
   ],
-  "basicWords": [
-   {
-    "word": "驚く",
-    "reading": "おどろく",
-    "meaningVi": "ngạc nhiên"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -7922,15 +7743,10 @@
   "strokeSvg": "kanjivg/08da3.svg",
   "words": [
    "v-n1-5587",
-   "v-n1-6654"
+   "v-n1-6654",
+   "v-n5-0602"
   ],
-  "basicWords": [
-   {
-    "word": "趣味",
-    "reading": "しゅみ",
-    "meaningVi": "sở thích"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -8245,15 +8061,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0820e.svg",
   "words": [
-   "v-n3-5736"
+   "v-n3-5736",
+   "v-n5-0814"
   ],
-  "basicWords": [
-   {
-    "word": "田舎",
-    "reading": "いなか",
-    "meaningVi": "nông thôn, quê"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -8345,15 +8156,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/062b5.svg",
   "words": [
-   "v-n3-6284"
+   "v-n3-6284",
+   "v-n4-1058"
   ],
-  "basicWords": [
-   {
-    "word": "大抵",
-    "reading": "たいてい",
-    "meaningVi": "thường thì, phần lớn"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -8519,15 +8325,10 @@
    "v-n1-5877",
    "v-n1-6257",
    "v-n3-5491",
-   "v-n3-6919"
+   "v-n3-6919",
+   "v-n4-1093"
   ],
-  "basicWords": [
-   {
-    "word": "飾る",
-    "reading": "かざる",
-    "meaningVi": "trang trí"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -8745,20 +8546,11 @@
    "v-n2-5094",
    "v-n2-5693",
    "v-n3-5569",
-   "v-n3-5625"
+   "v-n3-5625",
+   "v-n5-0286",
+   "v-n5-0288"
   ],
-  "basicWords": [
-   {
-    "word": "嫌",
-    "reading": "いや",
-    "meaningVi": "ghét, không thích"
-   },
-   {
-    "word": "嫌い",
-    "reading": "きらい",
-    "meaningVi": "ghét"
-   }
-  ],
+  "basicWords": [],
   "week": 35,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9119,14 +8911,10 @@
   "meaningVi": "tôi (nam giới dùng); bộc, đầy tớ",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/050d5.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "僕",
-    "reading": "ぼく",
-    "meaningVi": "tôi (nam)"
-   }
+  "words": [
+   "v-n5-0663"
   ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9175,15 +8963,10 @@
   "words": [
    "v-n1-5092",
    "v-n1-5347",
-   "v-n1-5527"
+   "v-n1-5527",
+   "v-n4-1413"
   ],
-  "basicWords": [
-   {
-    "word": "滑る",
-    "reading": "すべる",
-    "meaningVi": "trượt"
-   }
-  ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9320,15 +9103,10 @@
   "strokeSvg": "kanjivg/09811.svg",
   "words": [
    "v-n1-5722",
-   "v-n1-5730"
+   "v-n1-5730",
+   "v-n5-0812"
   ],
-  "basicWords": [
-   {
-    "word": "頑張る",
-    "reading": "がんばる",
-    "meaningVi": "cố gắng"
-   }
-  ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -9451,7 +9229,8 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07e26.svg",
   "words": [
-   "v-n3-6722"
+   "v-n3-6722",
+   "v-n5-0774"
   ],
   "basicWords": [],
   "week": 36,
@@ -9545,7 +9324,8 @@
   "strokeSvg": "kanjivg/05de1.svg",
   "words": [
    "v-n2-5605",
-   "v-n2-6344"
+   "v-n2-6344",
+   "v-n5-0711"
   ],
   "basicWords": [],
   "week": 36,
@@ -10286,20 +10066,11 @@
   "strokeSvg": "kanjivg/04e01.svg",
   "words": [
    "v-n2-5020",
-   "v-n2-6255"
+   "v-n2-6255",
+   "v-n4-1414",
+   "v-n5-0769"
   ],
-  "basicWords": [
-   {
-    "word": "丁度",
-    "reading": "ちょうど",
-    "meaningVi": "vừa đúng"
-   },
-   {
-    "word": "丁寧",
-    "reading": "ていねい",
-    "meaningVi": "lịch sự; cẩn thận"
-   }
-  ],
+  "basicWords": [],
   "week": 36,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -10790,14 +10561,10 @@
   "meaningVi": "hẹp",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/072ed.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "狭い",
-    "reading": "せまい",
-    "meaningVi": "hẹp, chật"
-   }
+  "words": [
+   "v-n5-0446"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11027,15 +10794,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08f29.svg",
   "words": [
-   "v-n3-5742"
+   "v-n3-5742",
+   "v-n4-1489"
   ],
-  "basicWords": [
-   {
-    "word": "先輩",
-    "reading": "せんぱい",
-    "meaningVi": "đàn anh, đàn chị"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11180,20 +10942,11 @@
    "v-n3-5258",
    "v-n3-5260",
    "v-n3-5436",
-   "v-n3-0221"
+   "v-n3-0221",
+   "v-n4-1144",
+   "v-n5-0413"
   ],
-  "basicWords": [
-   {
-    "word": "暖かい",
-    "reading": "あたたかい",
-    "meaningVi": "ấm áp"
-   },
-   {
-    "word": "暖房",
-    "reading": "だんぼう",
-    "meaningVi": "lò sưởi"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11334,14 +11087,10 @@
   "meaningVi": "khóc",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06ce3.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "泣く",
-    "reading": "なく",
-    "meaningVi": "khóc"
-   }
+  "words": [
+   "v-n4-1412"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11442,15 +11191,10 @@
   "strokeSvg": "kanjivg/06687.svg",
   "words": [
    "v-n1-7072",
-   "v-n3-5603"
+   "v-n3-5603",
+   "v-n5-0272"
   ],
-  "basicWords": [
-   {
-    "word": "暇",
-    "reading": "ひま",
-    "meaningVi": "rảnh rỗi"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11567,15 +11311,10 @@
   "words": [
    "v-n1-5475",
    "v-n2-6117",
-   "v-n3-5482"
+   "v-n3-5482",
+   "v-n4-1369"
   ],
-  "basicWords": [
-   {
-    "word": "お陰",
-    "reading": "おかげ",
-    "meaningVi": "nhờ có"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11618,15 +11357,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0968f.svg",
   "words": [
-   "v-n2-5680"
+   "v-n2-5680",
+   "v-n4-1007"
   ],
-  "basicWords": [
-   {
-    "word": "随分",
-    "reading": "ずいぶん",
-    "meaningVi": "khá là, rất"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11671,14 +11405,10 @@
   "meaningVi": "hỏi, tìm kiếm",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05c0b.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "尋ねる",
-    "reading": "たずねる",
-    "meaningVi": "hỏi"
-   }
+  "words": [
+   "v-n4-1183"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11837,14 +11567,10 @@
   "meaningVi": "truyện tranh; tràn lan, tản mạn",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06f2b.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "漫画",
-    "reading": "まんが",
-    "meaningVi": "truyện tranh"
-   }
+  "words": [
+   "v-n4-1021"
   ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -11866,15 +11592,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07384.svg",
   "words": [
-   "v-n1-5883"
+   "v-n1-5883",
+   "v-n5-0767"
   ],
-  "basicWords": [
-   {
-    "word": "玄関",
-    "reading": "げんかん",
-    "meaningVi": "lối vào nhà, tiền sảnh"
-   }
-  ],
+  "basicWords": [],
   "week": 37,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -12474,15 +12195,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06691.svg",
   "words": [
-   "v-n3-5857"
+   "v-n3-5857",
+   "v-n5-0251"
   ],
-  "basicWords": [
-   {
-    "word": "暑い",
-    "reading": "あつい",
-    "meaningVi": "nóng (thời tiết)"
-   }
-  ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -12815,14 +12531,11 @@
   "meaningVi": "lật, phiên dịch, phấp phới",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07ffb.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "翻訳",
-    "reading": "ほんやく",
-    "meaningVi": "biên dịch"
-   }
+  "words": [
+   "v-n4-1262",
+   "v-n4-1263"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -12960,14 +12673,10 @@
   "meaningVi": "đường (ăn)",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07cd6.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "砂糖",
-    "reading": "さとう",
-    "meaningVi": "đường"
-   }
+  "words": [
+   "v-n5-0479"
   ],
+  "basicWords": [],
   "week": 38,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -13388,7 +13097,8 @@
    "v-n1-6953",
    "v-n1-7484",
    "v-n2-5383",
-   "v-n3-0246"
+   "v-n3-0246",
+   "v-n4-1169"
   ],
   "basicWords": [],
   "week": 39,
@@ -13488,20 +13198,11 @@
   "strokeSvg": "kanjivg/093e1.svg",
   "words": [
    "v-n2-5403",
-   "v-n2-6246"
+   "v-n2-6246",
+   "v-n4-1102",
+   "v-n5-0063"
   ],
-  "basicWords": [
-   {
-    "word": "眼鏡",
-    "reading": "めがね",
-    "meaningVi": "kính mắt"
-   },
-   {
-    "word": "鏡",
-    "reading": "かがみ",
-    "meaningVi": "gương"
-   }
-  ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -13568,15 +13269,10 @@
    "v-n1-5637",
    "v-n1-5749",
    "v-n2-5467",
-   "v-n4-0004"
+   "v-n4-0004",
+   "v-n4-1014"
   ],
-  "basicWords": [
-   {
-    "word": "展覧会",
-    "reading": "てんらんかい",
-    "meaningVi": "triển lãm"
-   }
-  ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -13662,15 +13358,10 @@
   "strokeSvg": "kanjivg/09b54.svg",
   "words": [
    "v-n2-5167",
-   "v-n3-5251"
+   "v-n3-5251",
+   "v-n4-1310"
   ],
-  "basicWords": [
-   {
-    "word": "邪魔",
-    "reading": "じゃま",
-    "meaningVi": "làm phiền, cản trở"
-   }
-  ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -13905,15 +13596,10 @@
   "words": [
    "v-n1-5717",
    "v-n1-5855",
-   "v-n1-7370"
+   "v-n1-7370",
+   "v-n5-0063"
   ],
-  "basicWords": [
-   {
-    "word": "眼鏡",
-    "reading": "めがね",
-    "meaningVi": "kính mắt"
-   }
-  ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -14151,15 +13837,11 @@
   "words": [
    "v-n1-7507",
    "v-n2-5910",
-   "v-n3-6277"
+   "v-n3-6277",
+   "v-n4-1287",
+   "v-n5-0763"
   ],
-  "basicWords": [
-   {
-    "word": "釣る",
-    "reading": "つる",
-    "meaningVi": "câu (cá)"
-   }
-  ],
+  "basicWords": [],
   "week": 39,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -14928,20 +14610,11 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/068da.svg",
   "words": [
-   "v-n2-5989"
+   "v-n2-5989",
+   "v-n5-0330",
+   "v-n5-0331"
   ],
-  "basicWords": [
-   {
-    "word": "本棚",
-    "reading": "ほんだな",
-    "meaningVi": "giá sách"
-   },
-   {
-    "word": "棚",
-    "reading": "たな",
-    "meaningVi": "kệ, giá"
-   }
-  ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -15027,14 +14700,10 @@
   "meaningVi": "hành lang",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05eca.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "廊下",
-    "reading": "ろうか",
-    "meaningVi": "hành lang"
-   }
+  "words": [
+   "v-n5-0586"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -15058,14 +14727,10 @@
   "meaningVi": "tịch mịch, cô đơn",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05bc2.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "寂しい",
-    "reading": "さびしい",
-    "meaningVi": "cô đơn, buồn"
-   }
+  "words": [
+   "v-n4-1399"
   ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -15178,20 +14843,11 @@
   "strokeSvg": "kanjivg/090aa.svg",
   "words": [
    "v-n1-6948",
-   "v-n2-5167"
+   "v-n2-5167",
+   "v-n4-1310",
+   "v-n5-0578"
   ],
-  "basicWords": [
-   {
-    "word": "風邪",
-    "reading": "かぜ",
-    "meaningVi": "cảm lạnh"
-   },
-   {
-    "word": "邪魔",
-    "reading": "じゃま",
-    "meaningVi": "làm phiền, cản trở"
-   }
-  ],
+  "basicWords": [],
   "week": 40,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -15301,7 +14957,8 @@
   "strokeSvg": "kanjivg/05c65.svg",
   "words": [
    "v-n1-7124",
-   "v-n2-5777"
+   "v-n2-5777",
+   "v-n5-0719"
   ],
   "basicWords": [],
   "week": 40,
@@ -15519,7 +15176,8 @@
   "words": [
    "v-n1-5616",
    "v-n2-5060",
-   "v-n3-0237"
+   "v-n3-0237",
+   "v-n4-1142"
   ],
   "basicWords": [],
   "week": 40,
@@ -16456,14 +16114,10 @@
   "meaningVi": "cái ô",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05098.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "傘",
-    "reading": "かさ",
-    "meaningVi": "cái ô"
-   }
+  "words": [
+   "v-n5-0051"
   ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -16503,15 +16157,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05be7.svg",
   "words": [
-   "v-n3-5859"
+   "v-n3-5859",
+   "v-n4-1414"
   ],
-  "basicWords": [
-   {
-    "word": "丁寧",
-    "reading": "ていねい",
-    "meaningVi": "lịch sự; cẩn thận"
-   }
-  ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -16646,15 +16295,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/0925b.svg",
   "words": [
-   "v-n1-5346"
+   "v-n1-5346",
+   "v-n5-0047"
   ],
-  "basicWords": [
-   {
-    "word": "鉛筆",
-    "reading": "えんぴつ",
-    "meaningVi": "bút chì"
-   }
-  ],
+  "basicWords": [],
   "week": 41,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -17042,7 +16686,8 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/061a9.svg",
   "words": [
-   "v-n3-5604"
+   "v-n3-5604",
+   "v-n4-1117"
   ],
   "basicWords": [],
   "week": 41,
@@ -19078,14 +18723,10 @@
   "meaningVi": "con lợn",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08c5a.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "豚肉",
-    "reading": "ぶたにく",
-    "meaningVi": "thịt lợn"
-   }
+  "words": [
+   "v-n5-0453"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -19690,14 +19331,10 @@
   "meaningVi": "con gà",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/09d8f.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "鶏肉",
-    "reading": "とりにく",
-    "meaningVi": "thịt gà"
-   }
+  "words": [
+   "v-n5-0454"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -19874,14 +19511,10 @@
   "meaningVi": "lụa",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/07d79.svg",
-  "words": [],
-  "basicWords": [
-   {
-    "word": "絹",
-    "reading": "きぬ",
-    "meaningVi": "lụa"
-   }
+  "words": [
+   "v-n4-1265"
   ],
+  "basicWords": [],
   "week": 43,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -20319,15 +19952,10 @@
   "words": [
    "v-n2-5165",
    "v-n2-5178",
-   "v-n2-6542"
+   "v-n2-6542",
+   "v-n5-0742"
   ],
-  "basicWords": [
-   {
-    "word": "叔母さん",
-    "reading": "おばさん",
-    "meaningVi": "cô, dì (em của bố mẹ)"
-   }
-  ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -21105,15 +20733,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/06c7d.svg",
   "words": [
-   "v-n1-5780"
+   "v-n1-5780",
+   "v-n4-1225"
   ],
-  "basicWords": [
-   {
-    "word": "汽車",
-    "reading": "きしゃ",
-    "meaningVi": "tàu hỏa (hơi nước)"
-   }
-  ],
+  "basicWords": [],
   "week": 44,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -21408,15 +21031,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05442.svg",
   "words": [
-   "v-n2-6215"
+   "v-n2-6215",
+   "v-n5-0529"
   ],
-  "basicWords": [
-   {
-    "word": "お風呂",
-    "reading": "おふろ",
-    "meaningVi": "bồn tắm, tắm"
-   }
-  ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -21456,15 +21074,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05b22.svg",
   "words": [
-   "v-n1-6066"
+   "v-n1-6066",
+   "v-n4-1362"
   ],
-  "basicWords": [
-   {
-    "word": "お嬢さん",
-    "reading": "おじょうさん",
-    "meaningVi": "con gái (người khác); cô gái"
-   }
-  ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -21640,15 +21253,10 @@
   "jlpt": "N1",
   "strokeSvg": "kanjivg/08912.svg",
   "words": [
-   "v-n1-6811"
+   "v-n1-6811",
+   "v-n4-1252"
   ],
-  "basicWords": [
-   {
-    "word": "褒める",
-    "reading": "ほめる",
-    "meaningVi": "khen"
-   }
-  ],
+  "basicWords": [],
   "week": 45,
   "source": "kanjidic+vi",
   "license": "CC BY-SA 4.0",
@@ -23103,7 +22711,9 @@
   "meaningVi": "bà lão",
   "jlpt": "N1",
   "strokeSvg": "kanjivg/05a46.svg",
-  "words": [],
+  "words": [
+   "v-n5-0741"
+  ],
   "basicWords": [],
   "week": 46,
   "source": "kanjidic+vi",

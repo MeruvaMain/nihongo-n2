@@ -1,0 +1,5930 @@
+[
+ {
+  "id": "q-b01-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]（　）ランです。",
+  "options": [
+   "は",
+   "の",
+   "も",
+   "か"
+  ],
+  "answer": 0,
+  "explanationVi": "Giới thiệu \"tôi là Lan\": は đánh dấu chủ đề \"tôi\".",
+  "refId": "g-n5-011",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ナムさんは 学生[がくせい]（　）。会社員[かいしゃいん]です。",
+  "options": [
+   "じゃありません",
+   "です",
+   "ですか",
+   "じゃ"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu sau nói Nam là nhân viên công ty, nên câu trước phải phủ định.",
+  "refId": "g-n5-012",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "あの人[ひと]は だれです（　）。…青木[あおき]さんです。",
+  "options": [
+   "か",
+   "は",
+   "も",
+   "の"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu có người trả lời là câu hỏi, nên kết thúc bằng か.",
+  "refId": "g-n5-013",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ランさんは 学生[がくせい]です。リンさん（　）学生[がくせい]です。",
+  "options": [
+   "も",
+   "か",
+   "の",
+   "ですか"
+  ],
+  "answer": 0,
+  "explanationVi": "Hai người giống nhau nên dùng も (cũng).",
+  "refId": "g-n5-014",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]は さくら大学[だいがく]（　）学生[がくせい]です。",
+  "options": [
+   "の",
+   "は",
+   "も",
+   "か"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Sinh viên của đại học Sakura\": nối hai danh từ bằng の.",
+  "refId": "g-n5-015",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-06",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "あの人[ひと]は＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "さくら大学[だいがく]の",
+   "日本語[にほんご]の",
+   "先生[せんせい]",
+   "です"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: あの人はさくら大学の 日本語の 先生 です。 → ô ★ là 日本語の. \"Giáo viên tiếng Nhật của đại học Sakura\": trường đứng trước, môn đứng sát 先生.",
+  "refId": "g-n5-015",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "私[わたし]は ｛学生｝です。",
+  "options": [
+   "がくせい",
+   "がっせい",
+   "がくしょう",
+   "がっこう"
+  ],
+  "answer": 0,
+  "explanationVi": "学生 đọc là がくせい: học sinh, sinh viên.",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "あの ｛ひと｝は だれですか。",
+  "options": [
+   "人",
+   "入",
+   "大",
+   "八"
+  ],
+  "answer": 0,
+  "explanationVi": "ひと (người) viết là 人. 入 là \"vào\", nét phải dài hơn.",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "はじめまして。ランです。どうぞ （　） おねがいします。",
+  "options": [
+   "よろしく",
+   "ありがとう",
+   "すみません",
+   "しつれい"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu chào khi mới gặp: どうぞよろしくおねがいします.",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ナムさんは 学生[がくせい]ですか。",
+  "options": [
+   "いいえ、会社員[かいしゃいん]です。",
+   "はい、学生[がくせい]です。",
+   "いいえ、先生[せんせい]です。",
+   "いいえ、医者[いしゃ]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Nam tự giới thiệu là 会社員. Người là sinh viên là em gái.",
+  "refId": "r-n5-001",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ランさんは だれですか。",
+  "options": [
+   "ナムさんの 妹[いもうと]です。",
+   "ナムさんの 友達[ともだち]です。",
+   "ナムさんの 先生[せんせい]です。",
+   "銀行[ぎんこう]の 人[ひと]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "妹の名前はランです: Lan là em gái của Nam.",
+  "refId": "r-n5-001",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]は 学生[がくせい]ですか。",
+  "options": [
+   "いいえ、日本語[にほんご]の先生[せんせい]です。",
+   "はい、大学生[だいがくせい]です。",
+   "いいえ、会社員[かいしゃいん]です。",
+   "いいえ、医者[いしゃ]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ nói 学生じゃありません。日本語の先生です.",
+  "script": "男：はじめまして。青木です。会社員です。\n女：はじめまして。森です。どうぞよろしく。\n男：森さんは学生ですか。\n女：いいえ、学生じゃありません。日本語の先生です。",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b01-n5-13",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "はじめて 会[あ]った人[ひと]に 名前[なまえ]を 言[い]います。何[なん]と 言[い]いますか。",
+  "options": [
+   "はじめまして。ナムです。",
+   "さようなら。ナムです。",
+   "いただきます。ナムです。",
+   "おやすみなさい。ナムです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Lần đầu gặp nhau thì nói はじめまして rồi xưng tên.",
+  "script": "はじめて 会った人に 名前を 言います。何と 言いますか。",
+  "week": 1,
+  "unit": 1,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）は 何[なん]ですか。…これは 時計[とけい]です。",
+  "options": [
+   "それ",
+   "この",
+   "だれ",
+   "その"
+  ],
+  "answer": 0,
+  "explanationVi": "Người trả lời nói これ (gần mình), nên với người hỏi nó là それ (gần người nghe).",
+  "refId": "g-n5-021",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）かばんは だれのですか。",
+  "options": [
+   "あの",
+   "あれ",
+   "それ",
+   "だれ"
+  ],
+  "answer": 0,
+  "explanationVi": "Sau chỗ trống có danh từ かばん nên phải dùng あの.",
+  "refId": "g-n5-022",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この本[ほん]は だれのですか。…森[もり]さん（　）です。",
+  "options": [
+   "の",
+   "は",
+   "も",
+   "か"
+  ],
+  "answer": 0,
+  "explanationVi": "森さんの(本)です: \"là của chị Mori\".",
+  "refId": "g-n5-023",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "それは＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "私[わたし]の",
+   "日本語[にほんご]の",
+   "本[ほん]",
+   "です"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: それは私の 日本語の 本 です。 → ô ★ là 本. \"Sách tiếng Nhật của tôi\": người sở hữu đứng trước, nội dung đứng sát 本.",
+  "refId": "g-n5-023",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "それは テレビですか。…はい、（　）です。",
+  "options": [
+   "そう",
+   "これ",
+   "あれ",
+   "どう"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời \"đúng vậy\" là はい、そうです.",
+  "refId": "g-n5-024",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "それは ボールペンですか、鉛筆[えんぴつ]ですか。…（　）。",
+  "options": [
+   "鉛筆[えんぴつ]です",
+   "はい、鉛筆[えんぴつ]です",
+   "いいえ、鉛筆[えんぴつ]です",
+   "はい、そうです"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu hỏi chọn một trong hai thì trả lời thẳng, không dùng はい hay いいえ.",
+  "refId": "g-n5-025",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "これは 私[わたし]の ｛車｝です。",
+  "options": [
+   "くるま",
+   "つくえ",
+   "かばん",
+   "かさ"
+  ],
+  "answer": 0,
+  "explanationVi": "車 đọc là くるま: xe ô tô.",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "これは 日本語[にほんご]の ｛ほん｝です。",
+  "options": [
+   "本",
+   "木",
+   "大",
+   "人"
+  ],
+  "answer": 0,
+  "explanationVi": "ほん (sách) viết là 本: chữ 木 thêm một gạch ở gốc.",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "雨[あめ]です。（　）を どうぞ。",
+  "options": [
+   "傘[かさ]",
+   "机[つくえ]",
+   "時計[とけい]",
+   "椅子[いす]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trời mưa thì đưa cho người ta cái ô (傘).",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "リンさんのは どれですか。",
+  "options": [
+   "雑誌[ざっし]と 傘[かさ]",
+   "辞書[じしょ]と ノート",
+   "机[つくえ]と 雑誌[ざっし]",
+   "ノートと 傘[かさ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Tạp chí là của Linh, あの傘も リンさんのです: cái ô cũng của Linh.",
+  "refId": "r-n5-002",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "雑誌[ざっし]は 何[なん]の 雑誌[ざっし]ですか。",
+  "options": [
+   "車[くるま]の 雑誌[ざっし]",
+   "日本語[にほんご]の 雑誌[ざっし]",
+   "カメラの 雑誌[ざっし]",
+   "時計[とけい]の 雑誌[ざっし]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trong bài có câu 車の雑誌です.",
+  "refId": "r-n5-002",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "傘[かさ]は だれのですか。",
+  "options": [
+   "先生[せんせい]の",
+   "男[おとこ]の人[ひと]の",
+   "女[おんな]の人[ひと]の",
+   "ナムさんの"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam nói không phải của mình, là của thầy (先生のです).",
+  "script": "女：この傘は青木さんのですか。\n男：いいえ、違います。私のじゃありません。\n女：じゃあ、ナムさんのですか。\n男：いいえ、先生のです。",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b02-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "いいえ、違[ちが]います。",
+   "はい、ノートですか。",
+   "はい、私[わたし]も そうです。",
+   "いいえ、これは だれですか。"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Đây là vở của chị à?\" → \"Không, không phải\".",
+  "script": "男：これは、森さんのノートですか。",
+  "week": 2,
+  "unit": 2,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）は 教室[きょうしつ]です。",
+  "options": [
+   "ここ",
+   "この",
+   "これの",
+   "その"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Chỗ này là phòng học\": ここ đứng một mình, còn この phải có danh từ theo sau.",
+  "refId": "g-n5-031",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "すみません、受付[うけつけ]は （　）ですか。…一階[いっかい]です。",
+  "options": [
+   "どこ",
+   "だれ",
+   "何[なん]",
+   "いくら"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời \"tầng 1\" nên câu hỏi là \"ở đâu\".",
+  "refId": "g-n5-032",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "すみません、＿＿ ＿＿ ★ ＿＿か。",
+  "options": [
+   "日本語[にほんご]の",
+   "教室[きょうしつ]は",
+   "どこ",
+   "です"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: すみません、日本語の 教室は どこ ですか。 → ô ★ là どこ. Chủ đề \"phòng học tiếng Nhật\" đứng trước は, từ để hỏi どこ đứng trước です.",
+  "refId": "g-n5-032",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お国[くに]は （　）ですか。…ベトナムです。",
+  "options": [
+   "どちら",
+   "だれ",
+   "いくら",
+   "何歳[なんさい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi lịch sự người nước nào: お国はどちらですか.",
+  "refId": "g-n5-033",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "これは （　）の 靴[くつ]ですか。…イタリアの 靴[くつ]です。",
+  "options": [
+   "どこ",
+   "だれ",
+   "いくら",
+   "何歳[なんさい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời tên nước nên câu hỏi là どこの \"của nước nào\".",
+  "refId": "g-n5-034",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この傘[かさ]は （　）ですか。…五百円[ごひゃくえん]です。",
+  "options": [
+   "いくら",
+   "どこ",
+   "だれ",
+   "何[なん]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời giá tiền nên hỏi いくら.",
+  "refId": "g-n5-035",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "この本[ほん]は ｛八百円｝です。",
+  "options": [
+   "はっぴゃくえん",
+   "はちひゃくえん",
+   "はちびゃくえん",
+   "ろっぴゃくえん"
+  ],
+  "answer": 0,
+  "explanationVi": "八百 biến âm thành はっぴゃく. ろっぴゃく là 600.",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "この時計[とけい]は ｛きゅうせんえん｝です。",
+  "options": [
+   "九千円",
+   "七千円",
+   "丸千円",
+   "九十円"
+  ],
+  "answer": 0,
+  "explanationVi": "きゅう = 九, せん = 千: 9.000 yên.",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "（　）は どこですか。…あちらの 階段[かいだん]の となりです。",
+  "options": [
+   "エレベーター",
+   "いくら",
+   "どちら",
+   "だれ"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi chỗ của thang máy ở tòa nhà. だれ và いくら không hỏi vị trí.",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "時計[とけい]は 何階[なんがい]ですか。",
+  "options": [
+   "三階[さんがい]です。",
+   "一階[いっかい]です。",
+   "二階[にかい]です。",
+   "五階[ごかい]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "ネクタイと時計は三階です: cà vạt và đồng hồ ở tầng 3.",
+  "refId": "r-n5-003",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "五階[ごかい]は 何[なん]ですか。",
+  "options": [
+   "食堂[しょくどう]と トイレです。",
+   "受付[うけつけ]と 食堂[しょくどう]です。",
+   "靴[くつ]と かばんです。",
+   "トイレと 受付[うけつけ]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Tầng 5 có nhà ăn, và nhà vệ sinh ở tầng 2 và tầng 5.",
+  "refId": "r-n5-003",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-12",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "女[おんな]の人[ひと]は いくら 払[はら]いますか。",
+  "options": [
+   "三千円[さんぜんえん]",
+   "二千円[にせんえん]",
+   "五千円[ごせんえん]",
+   "千円[せんえん]"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ chọn cái ô đó (その傘), giá 3.000 yên.",
+  "script": "女：すみません。この傘はいくらですか。\n男：それは五千円です。\n女：五千円ですか。じゃあ、その傘はいくらですか。\n男：これは三千円です。\n女：じゃあ、それをください。",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b03-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "二階[にかい]です。",
+   "三千円[さんぜんえん]です。",
+   "はい、お手洗[てあら]いです。",
+   "お手洗[てあら]いじゃありません。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi nhà vệ sinh ở đâu thì trả lời chỗ: tầng 2.",
+  "script": "男：すみません、お手洗いはどこですか。",
+  "week": 3,
+  "unit": 3,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "今[いま]、（　）ですか。…八時[はちじ]です。",
+  "options": [
+   "何時[なんじ]",
+   "何[なん]",
+   "どこ",
+   "いくら"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời là 8 giờ nên hỏi 何時 \"mấy giờ\".",
+  "refId": "g-n5-041",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "日曜日[にちようび]は 休[やす]みです。働[はたら]き（　）。",
+  "options": [
+   "ません",
+   "ます",
+   "ました",
+   "でした"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngày nghỉ nên \"không làm việc\": 働きません.",
+  "refId": "g-n5-042",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]は 夜[よる]十時[じゅうじ]まで 働[はたら]き（　）。",
+  "options": [
+   "ました",
+   "ます",
+   "ません",
+   "です"
+  ],
+  "answer": 0,
+  "explanationVi": "昨日 là quá khứ nên dùng ました.",
+  "refId": "g-n5-043",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "毎朝[まいあさ] 六時[ろくじ]（　）起[お]きます。",
+  "options": [
+   "に",
+   "は",
+   "の",
+   "も"
+  ],
+  "answer": 0,
+  "explanationVi": "Giờ cụ thể + に.",
+  "refId": "g-n5-044",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-05",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "毎晩[まいばん]",
+   "十一時半[じゅういちじはん]",
+   "に",
+   "寝[ね]ます"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 私は毎晩 十一時半 に 寝ます。 → ô ★ là 十一時半. 毎晩 không cần に; に đứng ngay sau giờ cụ thể.",
+  "refId": "g-n5-044",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "銀行[ぎんこう]は 九時[くじ]（　）三時[さんじ]までです。",
+  "options": [
+   "から",
+   "に",
+   "まで",
+   "と"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Từ 9 giờ đến 3 giờ\": から … まで.",
+  "refId": "g-n5-045",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "今[いま]、｛四時｝です。",
+  "options": [
+   "よじ",
+   "よんじ",
+   "しじ",
+   "ようじ"
+  ],
+  "answer": 0,
+  "explanationVi": "四時 đọc đặc biệt là よじ.",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "今日[きょう]は ｛げつようび｝です。",
+  "options": [
+   "月曜日",
+   "日曜日",
+   "目曜日",
+   "火曜日"
+  ],
+  "answer": 0,
+  "explanationVi": "げつ = 月 (mặt trăng): thứ Hai.",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "毎晩[まいばん] 十一時[じゅういちじ]に （　）。",
+  "options": [
+   "寝[ね]ます",
+   "起[お]きます",
+   "終[お]わります",
+   "休[やす]みです"
+  ],
+  "answer": 0,
+  "explanationVi": "11 giờ mỗi tối thì đi ngủ: 寝ます.",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ランさんの 仕事[しごと]は 何時[なんじ]に 終[お]わりますか。",
+  "options": [
+   "五時半[ごじはん]に 終[お]わります。",
+   "八時半[はちじはん]に 終[お]わります。",
+   "一時[いちじ]に 終[お]わります。",
+   "十一時[じゅういちじ]に 終[お]わります。"
+  ],
+  "answer": 0,
+  "explanationVi": "八時半から五時半まで: làm đến 5 giờ rưỡi.",
+  "refId": "r-n5-004",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ランさんは いつ 日本語[にほんご]を 勉強[べんきょう]しますか。",
+  "options": [
+   "月曜日[げつようび]と 水曜日[すいようび]の 晩[ばん]",
+   "土曜日[どようび]と 日曜日[にちようび]",
+   "毎晩[まいばん] 十一時[じゅういちじ]",
+   "毎朝[まいあさ] 六時[ろくじ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Lan học vào tối thứ Hai và tối thứ Tư.",
+  "refId": "r-n5-004",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "図書館[としょかん]は 今日[きょう] 何時[なんじ]までですか。",
+  "options": [
+   "五時[ごじ]まで",
+   "九時[くじ]まで",
+   "七時[しちじ]まで",
+   "八時[はちじ]まで"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngày thường đến 8 giờ, nhưng hôm nay là thứ Bảy nên đến 5 giờ.",
+  "script": "男：すみません、図書館は何時までですか。\n女：月曜日から金曜日までは八時までです。\n男：今日は土曜日ですね。\n女：はい。土曜日は五時までです。\n男：わかりました。ありがとうございます。",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b04-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "六時半[ろくじはん]です。",
+   "月曜日[げつようび]です。",
+   "はい、六時[ろくじ]です。",
+   "三百円[さんびゃくえん]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi \"bây giờ mấy giờ\" thì trả lời giờ. はい không đi với câu hỏi có từ để hỏi.",
+  "script": "女：すみません、今、何時ですか。",
+  "week": 4,
+  "unit": 4,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "来週[らいしゅう]、京都[きょうと]（　）行[い]きます。",
+  "options": [
+   "へ",
+   "で",
+   "は",
+   "の"
+  ],
+  "answer": 0,
+  "explanationVi": "Hướng di chuyển dùng へ.",
+  "refId": "g-n5-051",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]は どこへ（　）行[い]きませんでした。",
+  "options": [
+   "も",
+   "は",
+   "の",
+   "か"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Không đi đâu cả\": どこへも + phủ định.",
+  "refId": "g-n5-052",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "地下鉄[ちかてつ]（　）学校[がっこう]へ 行[い]きます。",
+  "options": [
+   "で",
+   "へ",
+   "に",
+   "を"
+  ],
+  "answer": 0,
+  "explanationVi": "Phương tiện đi lại + で.",
+  "refId": "g-n5-053",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "ナムさんは＿＿ ★ ＿＿ ＿＿行[い]きます。",
+  "options": [
+   "毎朝[まいあさ]",
+   "自転車[じてんしゃ]で",
+   "会社[かいしゃ]",
+   "へ"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: ナムさんは毎朝 自転車で 会社 へ行きます。 → ô ★ là 自転車で. Thời gian → phương tiện + で → nơi đến + へ.",
+  "refId": "g-n5-053",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "友達[ともだち]（　）東京[とうきょう]へ 行[い]きます。",
+  "options": [
+   "と",
+   "で",
+   "へ",
+   "を"
+  ],
+  "answer": 0,
+  "explanationVi": "Đi cùng ai thì dùng と.",
+  "refId": "g-n5-054",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）日本[にほん]へ 来[き]ましたか。…去年[きょねん]の 九月[くがつ]です。",
+  "options": [
+   "いつ",
+   "どこ",
+   "だれ",
+   "何[なに]で"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời thời gian nên hỏi いつ.",
+  "refId": "g-n5-055",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-07",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "あ、そのバスは 駅[えき]へ 行[い]きません（　）。",
+  "options": [
+   "よ",
+   "ね",
+   "か",
+   "の"
+  ],
+  "answer": 0,
+  "explanationVi": "Báo cho người khác điều họ chưa biết thì dùng よ.",
+  "refId": "g-n5-056",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-08",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "｛七日｝に 国[くに]へ 帰[かえ]ります。",
+  "options": [
+   "なのか",
+   "しちにち",
+   "ななか",
+   "ようか"
+  ],
+  "answer": 0,
+  "explanationVi": "七日 đọc đặc biệt là なのか. ようか là mùng 8.",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-09",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "｛すいようび｝に 友達[ともだち]と 会[あ]います。",
+  "options": [
+   "水曜日",
+   "木曜日",
+   "氷曜日",
+   "火曜日"
+  ],
+  "answer": 0,
+  "explanationVi": "すい = 水 (nước): thứ Tư.",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-10",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "学校[がっこう]は うちから 近[ちか]いです。だから （　） 行[い]きます。",
+  "options": [
+   "歩[ある]いて",
+   "飛行機[ひこうき]で",
+   "一人[ひとり]と",
+   "タクシーを"
+  ],
+  "answer": 0,
+  "explanationVi": "Trường gần nhà nên đi bộ: 歩いて行きます.",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "東京[とうきょう]から 京都[きょうと]まで 何[なに]で 行[い]きましたか。",
+  "options": [
+   "新幹線[しんかんせん]で",
+   "バスで",
+   "自転車[じてんしゃ]で",
+   "飛行機[ひこうき]で"
+  ],
+  "answer": 0,
+  "explanationVi": "東京から京都まで新幹線で行きました. Xe buýt và xe đạp là ở trong Kyoto.",
+  "refId": "r-n5-005",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-12",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "大阪[おおさか]へ だれが 行[い]きましたか。",
+  "options": [
+   "「私[わたし]」だけ",
+   "リンさんだけ",
+   "「私[わたし]」と リンさん",
+   "だれも 行[い]きませんでした"
+  ],
+  "answer": 0,
+  "explanationVi": "私は一人で大阪へ行きました: chỉ mình \"tôi\" đi.",
+  "refId": "r-n5-005",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-13",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "女[おんな]の人[ひと]は 何[なに]で 行[い]きますか。",
+  "options": [
+   "バス",
+   "電車[でんしゃ]",
+   "タクシー",
+   "自転車[じてんしゃ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Bệnh viện xa ga nên người nam khuyên đi xe buýt, người nữ nghe theo.",
+  "script": "女：すみません、さくら病院へ行きたいんですが、電車で行きますか。\n男：いいえ、病院は駅から遠いですよ。バスで行きます。\n女：何番のバスですか。\n男：七番のバスです。\n女：そうですか。じゃあ、それで行きます。",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b05-n5-14",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "家族[かぞく]と 行[い]きます。",
+   "電車[でんしゃ]で 行[い]きます。",
+   "来週[らいしゅう] 行[い]きます。",
+   "京都[きょうと]へ 行[い]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "だれと: đi với ai → với gia đình.",
+  "script": "男：だれと行きますか。",
+  "week": 5,
+  "unit": 5,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "毎晩[まいばん]、本[ほん]（　）読[よ]みます。",
+  "options": [
+   "を",
+   "へ",
+   "に",
+   "が"
+  ],
+  "answer": 0,
+  "explanationVi": "Vật chịu tác động của 読みます đi với を.",
+  "refId": "g-n5-061",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]、何[なに]を （　）か。…サッカーを しました。",
+  "options": [
+   "しました",
+   "します",
+   "食[た]べました",
+   "行[い]きました"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời サッカーをしました nên câu hỏi là 何をしましたか.",
+  "refId": "g-n5-062",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "食堂[しょくどう]（　）昼[ひる]ご飯[はん]を 食[た]べます。",
+  "options": [
+   "で",
+   "へ",
+   "を",
+   "も"
+  ],
+  "answer": 0,
+  "explanationVi": "Nơi làm hành động ăn: で.",
+  "refId": "g-n5-063",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "公園[こうえん]で",
+   "写真[しゃしん]",
+   "を",
+   "撮[と]りました"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 私は公園で 写真 を 撮りました。 → ô ★ là を. Nơi chốn + で đứng trước, vật + を đứng sát động từ.",
+  "refId": "g-n5-063",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "一緒[いっしょ]に お茶[ちゃ]を （　）。…ええ、飲[の]みましょう。",
+  "options": [
+   "飲[の]みませんか",
+   "飲[の]みました",
+   "飲[の]みません",
+   "飲[の]みませんでした"
+  ],
+  "answer": 0,
+  "explanationVi": "Người kia đáp \"ừ, uống đi\" nên câu trước là lời rủ: 飲みませんか.",
+  "refId": "g-n5-064",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "十二時[じゅうにじ]ですね。昼[ひる]ご飯[はん]を 食[た]べ（　）。…ええ、そうですね。",
+  "options": [
+   "ましょう",
+   "ました",
+   "ません",
+   "ませんでした"
+  ],
+  "answer": 0,
+  "explanationVi": "Rủ cùng ăn vì đã 12 giờ: 食べましょう.",
+  "refId": "g-n5-065",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "図書館[としょかん]で 本[ほん]を ｛読みます｝。",
+  "options": [
+   "よみます",
+   "のみます",
+   "やすみます",
+   "すみます"
+  ],
+  "answer": 0,
+  "explanationVi": "読む đọc là よむ: đọc sách.",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "晩[ばん]、テレビを ｛みます｝。",
+  "options": [
+   "見ます",
+   "買ます",
+   "目ます",
+   "貝ます"
+  ],
+  "answer": 0,
+  "explanationVi": "みます (xem) viết là 見ます.",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "毎朝[まいあさ]、コーヒーを （　）。",
+  "options": [
+   "飲[の]みます",
+   "食[た]べます",
+   "読[よ]みます",
+   "吸[す]います"
+  ],
+  "answer": 0,
+  "explanationVi": "Cà phê thì \"uống\": 飲みます.",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "公園[こうえん]で 何[なに]を しましたか。",
+  "options": [
+   "写真[しゃしん]を 撮[と]りました。",
+   "パンを 食[た]べました。",
+   "映画[えいが]を 見[み]ました。",
+   "魚[さかな]を 買[か]いました。"
+  ],
+  "answer": 0,
+  "explanationVi": "Ở công viên, người viết chụp ảnh hoa cùng bạn.",
+  "refId": "r-n5-006",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "昼[ひる]ご飯[はん]は どこで 食[た]べましたか。",
+  "options": [
+   "レストラン",
+   "うち",
+   "公園[こうえん]",
+   "友達[ともだち]の うち"
+  ],
+  "answer": 0,
+  "explanationVi": "12 giờ ăn cá ở nhà hàng.",
+  "refId": "r-n5-006",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-12",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "二人[ふたり]は 土曜日[どようび]に 何[なに]を しますか。",
+  "options": [
+   "サッカーを します。",
+   "映画[えいが]を 見[み]ます。",
+   "勉強[べんきょう]を します。",
+   "買[か]い物[もの]を します。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ không đi xem phim, rủ chơi bóng đá, người nam đồng ý.",
+  "script": "男：土曜日、一緒に映画を見ませんか。\n女：映画ですか。先週見ましたから、ちょっと。\n男：そうですか。\n女：公園でサッカーをしませんか。リンさんも来ますよ。\n男：サッカーですか。いいですね。しましょう。",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b06-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "ええ、いいですね。",
+   "はい、飲[の]みました。",
+   "いいえ、紅茶[こうちゃ]です。",
+   "ええ、コーヒーでした。"
+  ],
+  "answer": 0,
+  "explanationVi": "Được rủ uống cà phê thì đồng ý bằng ええ、いいですね.",
+  "script": "女：一緒にコーヒーを飲みませんか。",
+  "week": 6,
+  "unit": 6,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "スプーン（　）カレーを 食[た]べます。",
+  "options": [
+   "で",
+   "を",
+   "に",
+   "と"
+  ],
+  "answer": 0,
+  "explanationVi": "Dụng cụ + で.",
+  "refId": "g-n5-071",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "「xe đạp」は 日本語[にほんご]（　）何[なん]ですか。…「自転車[じてんしゃ]」です。",
+  "options": [
+   "で",
+   "を",
+   "に",
+   "は"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Bằng tiếng Nhật\": 日本語で.",
+  "refId": "g-n5-072",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "母[はは]（　）花[はな]を あげました。",
+  "options": [
+   "に",
+   "を",
+   "で",
+   "へも"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nhận quà đi với に.",
+  "refId": "g-n5-073",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "友達[ともだち]",
+   "に",
+   "辞書[じしょ]を",
+   "貸[か]しました"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 私は友達 に 辞書を 貸しました。 → ô ★ là に. Người nhận + に đứng trước, vật + を đứng sát động từ.",
+  "refId": "g-n5-073",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "先生[せんせい]に 本[ほん]を （　）。明日[あした] 返[かえ]します。",
+  "options": [
+   "借[か]りました",
+   "貸[か]しました",
+   "あげました",
+   "教[おし]えました"
+  ],
+  "answer": 0,
+  "explanationVi": "Mai trả lại, nên là \"mượn của thầy\": 借りました.",
+  "refId": "g-n5-074",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "もう 晩[ばん]ご飯[はん]を 食[た]べましたか。…いいえ、（　）です。",
+  "options": [
+   "まだ",
+   "もう",
+   "いつも",
+   "また"
+  ],
+  "answer": 0,
+  "explanationVi": "Chưa làm thì trả lời いいえ、まだです.",
+  "refId": "g-n5-075",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "｛お母さん｝に 花[はな]を あげます。",
+  "options": [
+   "おかあさん",
+   "おとうさん",
+   "おばあさん",
+   "おねえさん"
+  ],
+  "answer": 0,
+  "explanationVi": "お母さん là おかあさん: mẹ. お父さん là bố.",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "私[わたし]の ｛ちち｝は 医者[いしゃ]です。",
+  "options": [
+   "父",
+   "母",
+   "交",
+   "文"
+  ],
+  "answer": 0,
+  "explanationVi": "ちち (bố) viết là 父.",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "図書館[としょかん]で 本[ほん]を 三冊[さんさつ] （　）。",
+  "options": [
+   "借[か]りました",
+   "貸[か]しました",
+   "送[おく]りました",
+   "習[なら]いました"
+  ],
+  "answer": 0,
+  "explanationVi": "Đến thư viện thì \"mượn\" sách: 借りました.",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "セーターを あげた 人[ひと]は だれですか。",
+  "options": [
+   "お母[かあ]さん",
+   "お父[とう]さん",
+   "リンさん",
+   "「私[わたし]」"
+  ],
+  "answer": 0,
+  "explanationVi": "母にセーターをもらいました: mẹ là người tặng áo len.",
+  "refId": "r-n5-007",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "来月[らいげつ]、「私[わたし]」は 何[なに]を しますか。",
+  "options": [
+   "母[はは]に 花[はな]を あげます。",
+   "母[はは]に 花[はな]を もらいます。",
+   "リンさんに 本[ほん]を 借[か]ります。",
+   "父[ちち]に かばんを あげます。"
+  ],
+  "answer": 0,
+  "explanationVi": "Tháng sau sinh nhật mẹ, người viết tặng mẹ hoa và thư.",
+  "refId": "r-n5-007",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]は だれに 時計[とけい]を もらいましたか。",
+  "options": [
+   "おばあさん",
+   "お父[とう]さん",
+   "お母[かあ]さん",
+   "友達[ともだち]"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam nói おばあさんにもらいました (được bà tặng).",
+  "script": "女：いい時計ですね。お父さんのプレゼントですか。\n男：いいえ、父にはかばんをもらいました。\n女：じゃあ、お母さんですか。\n男：いいえ、おばあさんにもらいました。二十歳の誕生日のプレゼントです。",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b07-n5-13",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "友達[ともだち]が うちへ 来[き]ました。お茶[ちゃ]を あげます。何[なん]と 言[い]いますか。",
+  "options": [
+   "お茶[ちゃ]を どうぞ。",
+   "お茶[ちゃ]を ください。",
+   "お茶[ちゃ]を もらいました。",
+   "お茶[ちゃ]は いくらですか。"
+  ],
+  "answer": 0,
+  "explanationVi": "Mời khách dùng thì nói 〜をどうぞ. 〜をください là mình xin.",
+  "script": "友達が うちへ 来ました。お茶を あげます。何と 言いますか。",
+  "week": 7,
+  "unit": 7,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この町[まち]は とても （　）です。",
+  "options": [
+   "静[しず]か",
+   "静[しず]かな",
+   "静[しず]かい",
+   "静[しず]かだ"
+  ],
+  "answer": 0,
+  "explanationVi": "Tính từ な bỏ な trước です.",
+  "refId": "g-n5-081",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "このテストは （　）。易[やさ]しいです。",
+  "options": [
+   "難[むずか]しくないです",
+   "難[むずか]しいです",
+   "難[むずか]しいじゃありません",
+   "難[むずか]しいくないです"
+  ],
+  "answer": 0,
+  "explanationVi": "難しい là tính từ い: bỏ い thêm くない.",
+  "refId": "g-n5-082",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "森[もり]さんは 親切[しんせつ]（　）人[ひと]です。",
+  "options": [
+   "な",
+   "の",
+   "い",
+   "で"
+  ],
+  "answer": 0,
+  "explanationVi": "親切 là tính từ な: thêm な trước danh từ.",
+  "refId": "g-n5-083",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "京都[きょうと]は＿＿ ＿＿ ★ ＿＿です。",
+  "options": [
+   "とても",
+   "きれい",
+   "な",
+   "町[まち]"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 京都はとても きれい な 町です。 → ô ★ là な. とても bổ nghĩa cho きれいな, rồi tới danh từ 町.",
+  "refId": "g-n5-083",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この部屋[へや]は （　）大[おお]きくないです。",
+  "options": [
+   "あまり",
+   "とても",
+   "もう",
+   "いつも"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu phủ định 大きくない đi với あまり \"không … lắm\".",
+  "refId": "g-n5-084",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "森[もり]さんは （　）人[ひと]ですか。…親切[しんせつ]な 人[ひと]です。",
+  "options": [
+   "どんな",
+   "どう",
+   "何[なに]",
+   "どれ"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước danh từ 人 dùng どんな. どう chỉ đứng trước です.",
+  "refId": "g-n5-085",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-07",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この店[みせ]は おいしいです（　）、とても 高[たか]いです。",
+  "options": [
+   "が",
+   "か",
+   "も",
+   "の"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngon nhưng đắt, hai ý trái nhau: が.",
+  "refId": "g-n5-086",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-08",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "この山[やま]は ｛高い｝です。",
+  "options": [
+   "たかい",
+   "ひくい",
+   "おおきい",
+   "ながい"
+  ],
+  "answer": 0,
+  "explanationVi": "高い đọc là たかい: cao; đắt.",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-09",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "私[わたし]の 部屋[へや]は ｛ちいさい｝です。",
+  "options": [
+   "小さい",
+   "少さい",
+   "大きい",
+   "小い"
+  ],
+  "answer": 0,
+  "explanationVi": "ちいさい viết là 小さい, phần kana là さい.",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-10",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "冬[ふゆ]は （　）です。セーターを 着[き]ます。",
+  "options": [
+   "寒[さむ]い",
+   "暑[あつ]い",
+   "安[やす]い",
+   "易[やさ]しい"
+  ],
+  "answer": 0,
+  "explanationVi": "Mùa đông mặc áo len vì lạnh: 寒い.",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "どんな 町[まち]ですか。",
+  "options": [
+   "小[ちい]さくて、きれいな 町[まち]です。",
+   "大[おお]きくて、にぎやかな 町[まち]です。",
+   "夏[なつ]が とても 暑[あつ]い 町[まち]です。",
+   "新[あたら]しい お寺[てら]が 有名[ゆうめい]な 町[まち]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "小さい, とてもきれいな町. Chùa thì cổ, mùa hè thì mát.",
+  "refId": "r-n5-008",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-12",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "食[た]べ物[もの]は どうですか。",
+  "options": [
+   "安[やす]くて、おいしいです。",
+   "高[たか]いですが、おいしいです。",
+   "安[やす]いですが、おいしくないです。",
+   "有名[ゆうめい]ですが、高[たか]いです。"
+  ],
+  "answer": 0,
+  "explanationVi": "食べ物も安いです。そして、おいしいです.",
+  "refId": "r-n5-008",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-13",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]の 新[あたら]しい 部屋[へや]は どうですか。",
+  "options": [
+   "小[ちい]さいですが、静[しず]かです。",
+   "大[おお]きいですが、高[たか]いです。",
+   "新[あたら]しいですが、高[たか]いです。",
+   "小[ちい]さいですが、にぎやかです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ nói phòng 小さい nhưng とても静か.",
+  "script": "男：新しい部屋はどうですか。大きいですか。\n女：いいえ、あまり大きくないです。小さいです。\n男：そうですか。\n女：でも、とても静かですよ。\n男：高いですか。\n女：いいえ、安いです。",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b08-n5-14",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "とても おいしいです。",
+   "日本[にほん]の 料理[りょうり]です。",
+   "はい、食[た]べました。",
+   "箸[はし]で 食[た]べます。"
+  ],
+  "answer": 0,
+  "explanationVi": "どうですか hỏi cảm tưởng: rất ngon.",
+  "script": "女：この料理はどうですか。",
+  "week": 8,
+  "unit": 8,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]は 漢字[かんじ]（　）分[わ]かりません。",
+  "options": [
+   "が",
+   "を",
+   "へ",
+   "で"
+  ],
+  "answer": 0,
+  "explanationVi": "分かります đi với が.",
+  "refId": "g-n5-091",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "兄[あに]は 料理[りょうり]（　）上手[じょうず]です。",
+  "options": [
+   "が",
+   "を",
+   "に",
+   "へ"
+  ],
+  "answer": 0,
+  "explanationVi": "上手です là tính từ nên đi với が.",
+  "refId": "g-n5-092",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は＿＿ ＿＿ ★ ＿＿です。",
+  "options": [
+   "日本[にほん]の",
+   "音楽[おんがく]",
+   "が",
+   "好[す]き"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 私は日本の 音楽 が 好きです。 → ô ★ là が. \"Tôi thích nhạc Nhật\": 日本の音楽が好きです.",
+  "refId": "g-n5-092",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）スポーツが 好[す]きですか。…テニスが 好[す]きです。",
+  "options": [
+   "どんな",
+   "どう",
+   "どれ",
+   "どこ"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi loại nào, trước danh từ: どんな.",
+  "refId": "g-n5-093",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "時間[じかん]が （　）ありません。すぐ 行[い]きます。",
+  "options": [
+   "全然[ぜんぜん]",
+   "たくさん",
+   "少[すこ]し",
+   "よく"
+  ],
+  "answer": 0,
+  "explanationVi": "Phủ định ありません đi với 全然.",
+  "refId": "g-n5-094",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "明日[あした]は 休[やす]みです（　）、うちに います。",
+  "options": [
+   "から",
+   "が",
+   "か",
+   "ね"
+  ],
+  "answer": 0,
+  "explanationVi": "Vì mai nghỉ nên ở nhà: から.",
+  "refId": "g-n5-095",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "ナムさんの ｛話｝は 面白[おもしろ]いです。",
+  "options": [
+   "はなし",
+   "ことば",
+   "こえ",
+   "うた"
+  ],
+  "answer": 0,
+  "explanationVi": "話 đọc là はなし: câu chuyện.",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "毎晩[まいばん]、音楽[おんがく]を ｛ききます｝。",
+  "options": [
+   "聞きます",
+   "間きます",
+   "開きます",
+   "問きます"
+  ],
+  "answer": 0,
+  "explanationVi": "きく (nghe) viết là 聞: chữ 耳 (tai) trong 門 (cổng).",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "弟[おとうと]は 野菜[やさい]が （　）です。全然[ぜんぜん] 食[た]べません。",
+  "options": [
+   "嫌[きら]い",
+   "好[す]き",
+   "上手[じょうず]",
+   "元気[げんき]"
+  ],
+  "answer": 0,
+  "explanationVi": "Hoàn toàn không ăn rau vì ghét: 嫌い.",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "リンさんは 何[なに]が 上手[じょうず]ですか。",
+  "options": [
+   "ギター",
+   "スポーツ",
+   "料理[りょうり]",
+   "絵[え]"
+  ],
+  "answer": 0,
+  "explanationVi": "ギターがとても上手です.",
+  "refId": "r-n5-009",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "「私[わたし]」は どうして 歌[うた]いませんか。",
+  "options": [
+   "歌[うた]が 下手[へた]ですから",
+   "歌[うた]が 嫌[きら]いですから",
+   "時間[じかん]が ありませんから",
+   "日本語[にほんご]が 分[わ]かりませんから"
+  ],
+  "answer": 0,
+  "explanationVi": "歌が下手ですから: vì hát kém.",
+  "refId": "r-n5-009",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]は どうして パーティーに 行[い]きませんか。",
+  "options": [
+   "仕事[しごと]が ありますから",
+   "お酒[さけ]が 嫌[きら]いですから",
+   "病気[びょうき]ですから",
+   "お金[かね]が ありませんから"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam nói mai có việc phải làm nên không đi được.",
+  "script": "女：今晩、パーティーに行きますか。\n男：いいえ、行きません。\n女：どうしてですか。お酒が嫌いですか。\n男：いいえ、お酒は好きですよ。でも、今晩は仕事がありますから。\n女：そうですか。大変ですね。",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b09-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "はい、大好[だいす]きです。",
+   "はい、上手[じょうず]に 書[か]きます。",
+   "いいえ、犬[いぬ]じゃありません。",
+   "はい、犬[いぬ]は あそこです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi \"có thích chó không\" thì trả lời thích hay không.",
+  "script": "男：犬が好きですか。",
+  "week": 9,
+  "unit": 9,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "庭[にわ]に 犬[いぬ]が （　）。",
+  "options": [
+   "います",
+   "あります",
+   "です",
+   "します"
+  ],
+  "answer": 0,
+  "explanationVi": "Con chó là động vật nên dùng います.",
+  "refId": "g-n5-101",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "財布[さいふ]は かばんの 中[なか]（　）あります。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "explanationVi": "Nơi có, nơi ở dùng に. で dùng cho nơi làm hành động.",
+  "refId": "g-n5-102",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "図書館[としょかん]は＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "学校[がっこう]の",
+   "隣[となり]",
+   "に",
+   "あります"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 図書館は学校の 隣 に あります。 → ô ★ là 隣. \"Thư viện ở cạnh trường\": 学校の隣にあります.",
+  "refId": "g-n5-102",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ノートは テーブル（　）下[した]に あります。",
+  "options": [
+   "の",
+   "に",
+   "は",
+   "で"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Dưới bàn\" là テーブルの下.",
+  "refId": "g-n5-103",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "かばんの 中[なか]に 本[ほん]（　）ペンなどが あります。",
+  "options": [
+   "や",
+   "に",
+   "が",
+   "も"
+  ],
+  "answer": 0,
+  "explanationVi": "Có など ở cuối nên nối bằng や.",
+  "refId": "g-n5-104",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "机[つくえ]の ｛上｝に 本[ほん]が あります。",
+  "options": [
+   "うえ",
+   "した",
+   "なか",
+   "よこ"
+  ],
+  "answer": 0,
+  "explanationVi": "上 đọc là うえ: trên. した là 下.",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "かばんの ｛なか｝に 鍵[かぎ]が あります。",
+  "options": [
+   "中",
+   "申",
+   "虫",
+   "口"
+  ],
+  "answer": 0,
+  "explanationVi": "なか (bên trong) viết là 中.",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "本屋[ほんや]と 花屋[はなや]の （　）に 銀行[ぎんこう]が あります。",
+  "options": [
+   "間[あいだ]",
+   "上[うえ]",
+   "中[なか]",
+   "下[した]"
+  ],
+  "answer": 0,
+  "explanationVi": "Có \"A と B の\" nên là \"ở giữa\": 間.",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "古[ふる]い 写真[しゃしん]は どこに ありますか。",
+  "options": [
+   "箱[はこ]の 中[なか]",
+   "机[つくえ]の 上[うえ]",
+   "本棚[ほんだな]",
+   "ベッドの 上[うえ]"
+  ],
+  "answer": 0,
+  "explanationVi": "箱の中に古い写真があります. Cái hộp ở dưới giường.",
+  "refId": "r-n5-010",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "猫[ねこ]は どこに いますか。",
+  "options": [
+   "ベッドの 上[うえ]",
+   "ベッドの 下[した]",
+   "机[つくえ]の 上[うえ]",
+   "窓[まど]の 前[まえ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu cuối: ベッドの上に猫がいます.",
+  "refId": "r-n5-010",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-11",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]は どこへ 行[い]きますか。",
+  "options": [
+   "駅[えき]の 中[なか]の 本屋[ほんや]",
+   "銀行[ぎんこう]の 隣[となり]の 本屋[ほんや]",
+   "学校[がっこう]の 前[まえ]の 本屋[ほんや]",
+   "デパートの 中[なか]の 本屋[ほんや]"
+  ],
+  "answer": 0,
+  "explanationVi": "Hiệu sách cạnh ngân hàng hôm nay nghỉ nên người nam đến hiệu sách trong ga.",
+  "script": "男：すみません、この近くに本屋がありますか。\n女：ええ、銀行の隣にあります。でも、今日は休みですよ。\n男：そうですか。ほかにありますか。\n女：駅の中にもありますよ。小さいですが。\n男：じゃあ、そこへ行きます。ありがとうございます。",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b10-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "机[つくえ]の 上[うえ]に あります。",
+   "私[わたし]の 辞書[じしょ]です。",
+   "はい、辞書[じしょ]が あります。",
+   "新[あたら]しい 辞書[じしょ]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi \"ở đâu\" thì trả lời vị trí.",
+  "script": "女：辞書はどこですか。",
+  "week": 10,
+  "unit": 10,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "紙[かみ]を 五[ご]（　）ください。",
+  "options": [
+   "枚[まい]",
+   "台[だい]",
+   "冊[さつ]",
+   "匹[ひき]"
+  ],
+  "answer": 0,
+  "explanationVi": "Giấy là vật mỏng nên đếm bằng 枚.",
+  "refId": "g-n5-111",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-02",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "庭[にわ]に＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "犬[いぬ]",
+   "が",
+   "二匹[にひき]",
+   "います"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 庭に犬 が 二匹 います。 → ô ★ là が. Số lượng đứng sau が, ngay trước động từ.",
+  "refId": "g-n5-111",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "一[いっ]か月[げつ]（　）二回[にかい] 母[はは]に 電話[でんわ]を かけます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "から"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Hai lần trong một tháng\": khoảng thời gian + に.",
+  "refId": "g-n5-112",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "東京[とうきょう]から 大阪[おおさか]まで （　）かかりますか。…二時間半[にじかんはん]ぐらいです。",
+  "options": [
+   "どのくらい",
+   "いくつ",
+   "いつ",
+   "何時[なんじ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời độ dài thời gian nên hỏi どのくらい.",
+  "refId": "g-n5-113",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お金[かね]が 百円[ひゃくえん]（　）あります。",
+  "options": [
+   "だけ",
+   "ごろ",
+   "まで",
+   "から"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Chỉ có 100 yên\": だけ đứng sau số lượng.",
+  "refId": "g-n5-114",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "日本[にほん]に ｛三年間｝ いました。",
+  "options": [
+   "さんねんかん",
+   "みとしかん",
+   "さんねんま",
+   "さんとしあいだ"
+  ],
+  "answer": 0,
+  "explanationVi": "三年間 đọc là さんねんかん: trong ba năm.",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "仕事[しごと]は ｛ごご｝ 五時[ごじ]に 終[お]わります。",
+  "options": [
+   "午後",
+   "牛後",
+   "午前",
+   "五後"
+  ],
+  "answer": 0,
+  "explanationVi": "ごご (buổi chiều) viết là 午後. 午 không có đầu nhô lên như 牛 (bò).",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "切符[きっぷ]を 二[に]（　）買[か]いました。",
+  "options": [
+   "枚[まい]",
+   "台[だい]",
+   "冊[さつ]",
+   "杯[はい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Vé là vật mỏng: 二枚.",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "日本[にほん]に いる 人[ひと]は だれですか。",
+  "options": [
+   "「私[わたし]」と 兄[あに]",
+   "「私[わたし]」だけ",
+   "両親[りょうしん]と 妹[いもうと]",
+   "家族[かぞく] 全部[ぜんぶ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Bố mẹ và hai em gái ở Việt Nam, anh ở Osaka, còn \"tôi\" ở Tokyo.",
+  "refId": "r-n5-011",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "「私[わたし]」は 一年[いちねん]に 何回[なんかい] 兄[あに]に 会[あ]いますか。",
+  "options": [
+   "六回[ろっかい]ぐらい",
+   "二回[にかい]ぐらい",
+   "一回[いっかい]",
+   "十二回[じゅうにかい]ぐらい"
+  ],
+  "answer": 0,
+  "explanationVi": "Hai tháng một lần thì một năm khoảng sáu lần.",
+  "refId": "r-n5-011",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-11",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]は 何[なに]を いくつ 買[か]いますか。",
+  "options": [
+   "りんごを 三[みっ]つと みかんを 五[いつ]つ",
+   "りんごを 五[いつ]つと みかんを 三[みっ]つ",
+   "りんごを 三[みっ]つ",
+   "みかんを 五[いつ]つ"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam mua ba quả táo, rồi thêm năm quả quýt.",
+  "script": "女：いらっしゃいませ。\n男：りんごを三つください。\n女：はい。みかんもおいしいですよ。\n男：そうですか。じゃあ、みかんを五つお願いします。\n女：全部で九百円です。",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b11-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "四人[よにん]です。",
+   "四[よっ]つです。",
+   "四枚[よんまい]です。",
+   "四階[よんかい]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi số người trong gia đình nên đếm bằng 人: 四人 (よにん).",
+  "script": "女：ご家族は何人ですか。",
+  "week": 11,
+  "unit": 11,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "一昨日[おととい]は いい 天気[てんき]（　）。",
+  "options": [
+   "でした",
+   "です",
+   "かったです",
+   "ました"
+  ],
+  "answer": 0,
+  "explanationVi": "一昨日 là quá khứ, 天気 là danh từ nên dùng でした.",
+  "refId": "g-n5-121",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]の パーティーは とても （　）。",
+  "options": [
+   "楽[たの]しかったです",
+   "楽[たの]しいでした",
+   "楽[たの]しくないです",
+   "楽[たの]しいかったです"
+  ],
+  "answer": 0,
+  "explanationVi": "楽しい → 楽しかったです.",
+  "refId": "g-n5-122",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "電車[でんしゃ]は バス（　）速[はや]いです。",
+  "options": [
+   "より",
+   "から",
+   "まで",
+   "ほど"
+  ],
+  "answer": 0,
+  "explanationVi": "So sánh hơn: thứ đem ra so + より.",
+  "refId": "g-n5-123",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "日本[にほん]は＿＿ ＿＿ ★ ＿＿です。",
+  "options": [
+   "ベトナム",
+   "より",
+   "寒[さむ]",
+   "い"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 日本はベトナム より 寒 いです。 → ô ★ là 寒. \"Lạnh hơn Việt Nam\": ベトナムより寒い.",
+  "refId": "g-n5-123",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "夏[なつ]と 冬[ふゆ]と （　）が 好[す]きですか。…夏[なつ]の ほうが 好[す]きです。",
+  "options": [
+   "どちら",
+   "何[なに]",
+   "どれ",
+   "いつ"
+  ],
+  "answer": 0,
+  "explanationVi": "Chọn một trong hai thì dùng どちら.",
+  "refId": "g-n5-124",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "日本[にほん]の 食[た]べ物[もの]で 何[なに]が （　）好[す]きですか。",
+  "options": [
+   "一番[いちばん]",
+   "とても",
+   "ずっと",
+   "どちら"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi thích nhất trong một nhóm: 一番.",
+  "refId": "g-n5-125",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "今日[きょう]は 人[ひと]が ｛多い｝です。",
+  "options": [
+   "おおい",
+   "おおきい",
+   "すくない",
+   "おもい"
+  ],
+  "answer": 0,
+  "explanationVi": "多い đọc là おおい: nhiều, đông.",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "明日[あした]の ｛てんき｝は いいですか。",
+  "options": [
+   "天気",
+   "大気",
+   "天木",
+   "夫気"
+  ],
+  "answer": 0,
+  "explanationVi": "てんき (thời tiết) viết là 天気.",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "昨日[きのう]は （　）でしたから、傘[かさ]を 買[か]いました。",
+  "options": [
+   "雨[あめ]",
+   "晴[は]れ",
+   "春[はる]",
+   "空[そら]"
+  ],
+  "answer": 0,
+  "explanationVi": "Mua ô vì trời mưa: 雨.",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "北海道[ほっかいどう]は どうでしたか。",
+  "options": [
+   "寒[さむ]かったですが、雪[ゆき]が きれいでした。",
+   "暖[あたた]かくて、海[うみ]が きれいでした。",
+   "東京[とうきょう]と 同[おな]じでした。",
+   "雪[ゆき]が ありませんでした。"
+  ],
+  "answer": 0,
+  "explanationVi": "Lạnh hơn Tokyo nhiều nhưng tuyết rất đẹp.",
+  "refId": "r-n5-012",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ホテルは どうでしたか。",
+  "options": [
+   "古[ふる]かったですが、静[しず]かでした。",
+   "新[あたら]しくて、静[しず]かでした。",
+   "新[あたら]しかったですが、うるさかったです。",
+   "古[ふる]くて、にぎやかでした。"
+  ],
+  "answer": 0,
+  "explanationVi": "あまり新しくなかったですが、静かでした: không mới lắm nhưng yên tĩnh.",
+  "refId": "r-n5-012",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]は 季節[きせつ]で いつが 一番[いちばん] 好[す]きですか。",
+  "options": [
+   "秋[あき]",
+   "春[はる]",
+   "夏[なつ]",
+   "冬[ふゆ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Mùa xuân đẹp nhưng người nữ thích mùa thu nhất vì đồ ăn ngon.",
+  "script": "男：森さんは春が好きですか。\n女：春はきれいですね。でも、一番好きな季節は秋です。\n男：どうしてですか。\n女：涼しいですから。それに、食べ物もおいしいです。\n男：私は夏が好きです。海へ行きますから。",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b12-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "コーヒーの ほうが 好[す]きです。",
+   "はい、好[す]きです。",
+   "いいえ、好[す]きじゃありません。",
+   "一番[いちばん] おいしいです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi chọn một trong hai thì trả lời 〜のほうが好きです.",
+  "script": "男：コーヒーと紅茶とどちらが好きですか。",
+  "week": 12,
+  "unit": 12,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "新[あたら]しい カメラ（　）欲[ほ]しいです。",
+  "options": [
+   "が",
+   "を",
+   "に",
+   "で"
+  ],
+  "answer": 0,
+  "explanationVi": "欲しい là tính từ nên vật muốn có đi với が.",
+  "refId": "g-n5-131",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "喉[のど]が かわきました。水[みず]が （　）です。",
+  "options": [
+   "飲[の]みたい",
+   "飲[の]みます",
+   "飲[の]みましょう",
+   "飲[の]むたい"
+  ],
+  "answer": 0,
+  "explanationVi": "飲みます bỏ ます thêm たい: 飲みたい.",
+  "refId": "g-n5-132",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "夏休[なつやす]みに＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "国[くに]へ",
+   "帰[かえ]り",
+   "たい",
+   "です"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 夏休みに国へ 帰り たい です。 → ô ★ là たい. 帰ります bỏ ます + たいです.",
+  "refId": "g-n5-132",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "図書館[としょかん]へ 本[ほん]を 借[か]り（　）行[い]きます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "explanationVi": "Mục đích của việc đi: 借り + に行きます.",
+  "refId": "g-n5-133",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お腹[なか]が すきましたね。（　）食[た]べましょう。",
+  "options": [
+   "何[なに]か",
+   "何[なに]も",
+   "何[なに]が",
+   "何[なん]の"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Ăn cái gì đó đi\": 何か.",
+  "refId": "g-n5-134",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "日曜日[にちようび]に ｛川｝へ 行[い]きました。",
+  "options": [
+   "かわ",
+   "やま",
+   "うみ",
+   "いけ"
+  ],
+  "answer": 0,
+  "explanationVi": "川 đọc là かわ: sông.",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "スーパーで 魚[さかな]を ｛かいます｝。",
+  "options": [
+   "買います",
+   "員います",
+   "貝います",
+   "売います"
+  ],
+  "answer": 0,
+  "explanationVi": "かう (mua) viết là 買う.",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "朝[あさ]から 働[はたら]きました。とても （　）ました。",
+  "options": [
+   "疲[つか]れ",
+   "遊[あそ]び",
+   "泳[およ]ぎ",
+   "迎[むか]え"
+  ],
+  "answer": 0,
+  "explanationVi": "Làm từ sáng nên mệt: 疲れました.",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "土曜日[どようび]は 何[なに]を したいですか。",
+  "options": [
+   "うちで 本[ほん]を 読[よ]みたいです。",
+   "海[うみ]へ 行[い]きたいです。",
+   "夜[よる]まで 働[はたら]きたいです。",
+   "友達[ともだち]に 会[あ]いたいです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Thứ Bảy không muốn đi đâu, chỉ muốn ở nhà đọc sách.",
+  "refId": "r-n5-013",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "日曜日[にちようび]の 晩[ばん]、何[なに]を しますか。",
+  "options": [
+   "レストランで 食[た]べます。",
+   "海[うみ]で 泳[およ]ぎます。",
+   "うちで 料理[りょうり]を します。",
+   "会社[かいしゃ]へ 行[い]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "晩はレストランへ食事に行きます.",
+  "refId": "r-n5-013",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-11",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "二人[ふたり]は これから 何[なに]を しますか。",
+  "options": [
+   "喫茶店[きっさてん]で 休[やす]みます。",
+   "昼[ひる]ご飯[はん]を 食[た]べます。",
+   "絵[え]を 見[み]ます。",
+   "うちへ 帰[かえ]ります。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ không đói, chỉ khát, nên hai người đi quán cà phê.",
+  "script": "男：この美術館は大きいですね。ちょっと疲れました。\n女：そうですね。私も。\n男：何か食べに行きませんか。\n女：おなかはすいていません。でも、のどがかわきました。\n男：じゃあ、あそこの喫茶店でちょっと休みましょう。\n女：ええ、そうしましょう。",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b13-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "広[ひろ]い 家[いえ]が 欲[ほ]しいです。",
+   "はい、欲[ほ]しいです。",
+   "家[いえ]に います。",
+   "家[いえ]へ 帰[かえ]ります。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi \"muốn có gì nhất\" thì nêu tên thứ mình muốn.",
+  "script": "女：今、何が一番欲しいですか。",
+  "week": 13,
+  "unit": 13,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ちょっと （　）ください。すぐ 行[い]きます。",
+  "options": [
+   "待[ま]って",
+   "待[ま]ちて",
+   "待[ま]んで",
+   "待[ま]いて"
+  ],
+  "answer": 0,
+  "explanationVi": "待ちます: ち → って, thành 待って.",
+  "refId": "g-n5-141",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "すみませんが、塩[しお]を 取[と]（　）ください。",
+  "options": [
+   "って",
+   "りて",
+   "んで",
+   "いて"
+  ],
+  "answer": 0,
+  "explanationVi": "取ります: り → って, thành 取って.",
+  "refId": "g-n5-142",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "すみませんが、＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "この漢字[かんじ]の",
+   "読[よ]み方[かた]を",
+   "教[おし]えて",
+   "ください"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: すみませんが、この漢字の 読み方を 教えて ください。 → ô ★ là 読み方を. \"Cách đọc của chữ này\" + を + 教えて + ください.",
+  "refId": "g-n5-142",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "今[いま]、晩[ばん]ご飯[はん]を 作[つく]って （　）。",
+  "options": [
+   "います",
+   "あります",
+   "ください",
+   "しました"
+  ],
+  "answer": 0,
+  "explanationVi": "Đang làm ngay lúc nói: 作っています.",
+  "refId": "g-n5-143",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "暑[あつ]いですね。窓[まど]を （　）。…ええ、お願[ねが]いします。",
+  "options": [
+   "開[あ]けましょうか",
+   "開[あ]けましたか",
+   "開[あ]けたいです",
+   "開[あ]けていますか"
+  ],
+  "answer": 0,
+  "explanationVi": "Người kia nhờ \"vâng, làm ơn\" nên đây là lời đề nghị giúp: 開けましょうか.",
+  "refId": "g-n5-144",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "電車[でんしゃ]の ｛入口｝は あちらです。",
+  "options": [
+   "いりぐち",
+   "でぐち",
+   "まどぐち",
+   "にゅうこう"
+  ],
+  "answer": 0,
+  "explanationVi": "入口 đọc là いりぐち: lối vào.",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "毎朝[まいあさ] 七時[しちじ]に うちを ｛でます｝。",
+  "options": [
+   "出ます",
+   "山ます",
+   "田ます",
+   "中ます"
+  ],
+  "answer": 0,
+  "explanationVi": "でる (ra) viết là 出る.",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "部屋[へや]が 暗[くら]いです。電気[でんき]を （　）ください。",
+  "options": [
+   "つけて",
+   "消[け]して",
+   "閉[し]めて",
+   "洗[あら]って"
+  ],
+  "answer": 0,
+  "explanationVi": "Phòng tối thì bật đèn: つけて.",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "リンさんは 今[いま] どこへ 行[い]って いますか。",
+  "options": [
+   "駅[えき]",
+   "ナムさんの うち",
+   "スーパー",
+   "会社[かいしゃ]"
+  ],
+  "answer": 0,
+  "explanationVi": "駅へ友達を迎えに行っています.",
+  "refId": "r-n5-014",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ナムさんは 何[なに]を しますか。",
+  "options": [
+   "窓[まど]を 閉[し]めます。そして、エアコンを つけます。",
+   "窓[まど]を 開[あ]けます。そして、エアコンを 消[け]します。",
+   "飲[の]み物[もの]を 買[か]いに 行[い]きます。",
+   "駅[えき]へ 友達[ともだち]を 迎[むか]えに 行[い]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "窓を閉めてください。それから、エアコンをつけてください.",
+  "refId": "r-n5-014",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-11",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]は まず 何[なに]を しますか。",
+  "options": [
+   "コピーを します。",
+   "電話[でんわ]を かけます。",
+   "部屋[へや]の 電気[でんき]を つけます。",
+   "会議[かいぎ]を 始[はじ]めます。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam định bật đèn trước, nhưng người nữ bảo phô tô trước.",
+  "script": "女：すみません、ちょっと手伝ってください。二時から会議がありますから。\n男：はい。会議室の電気をつけましょうか。\n女：それは後でいいです。先にこの紙を十枚コピーしてください。\n男：わかりました。十枚ですね。",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b14-n5-12",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "友達[ともだち]の 荷物[にもつ]が 重[おも]いです。手伝[てつだ]いたいです。何[なん]と 言[い]いますか。",
+  "options": [
+   "荷物[にもつ]を 持[も]ちましょうか。",
+   "荷物[にもつ]を 持[も]って ください。",
+   "荷物[にもつ]が 欲[ほ]しいです。",
+   "荷物[にもつ]は どこですか。"
+  ],
+  "answer": 0,
+  "explanationVi": "Đề nghị giúp: 持ちましょうか. 持ってください là nhờ người kia cầm.",
+  "script": "友達の 荷物が 重いです。手伝いたいです。何と 言いますか。",
+  "week": 14,
+  "unit": 14,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "すみません、ここに 座[すわ]っても （　）か。…ええ、どうぞ。",
+  "options": [
+   "いいです",
+   "いけません",
+   "ください",
+   "います"
+  ],
+  "answer": 0,
+  "explanationVi": "Người kia mời ngồi, nên đây là câu xin phép: 〜てもいいですか.",
+  "refId": "g-n5-151",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ここは 図書館[としょかん]です。食[た]べては （　）。",
+  "options": [
+   "いけません",
+   "いいです",
+   "ください",
+   "います"
+  ],
+  "answer": 0,
+  "explanationVi": "Trong thư viện không được ăn: 〜てはいけません.",
+  "refId": "g-n5-152",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "この部屋[へや]に＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "入[はい]っ",
+   "て",
+   "は",
+   "いけません"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: この部屋に入っ て は いけません。 → ô ★ là は. Cấm: V て + は + いけません.",
+  "refId": "g-n5-152",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "市役所[しやくしょ]の 電話番号[でんわばんごう]を 知[し]って いますか。…いいえ、（　）。",
+  "options": [
+   "知[し]りません",
+   "知[し]って いません",
+   "知[し]りました",
+   "知[し]って います"
+  ],
+  "answer": 0,
+  "explanationVi": "Phủ định của 知っています là 知りません, không nói 知っていません.",
+  "refId": "g-n5-153",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お仕事[しごと]は 何[なん]ですか。…大学[だいがく]で 英語[えいご]を （　）。",
+  "options": [
+   "教[おし]えて います",
+   "教[おし]えて ください",
+   "教[おし]えましょう",
+   "教[おし]えては いけません"
+  ],
+  "answer": 0,
+  "explanationVi": "Nói nghề nghiệp: 〜ています.",
+  "refId": "g-n5-154",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "駅[えき]の ｛東｝に 銀行[ぎんこう]が あります。",
+  "options": [
+   "ひがし",
+   "にし",
+   "みなみ",
+   "きた"
+  ],
+  "answer": 0,
+  "explanationVi": "東 đọc là ひがし: phía đông.",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "ドアの 前[まえ]に ｛たって｝ ください。",
+  "options": [
+   "立って",
+   "建って",
+   "出って",
+   "位って"
+  ],
+  "answer": 0,
+  "explanationVi": "たつ (đứng) viết là 立つ.",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "姉[あね]は 結婚[けっこん]して いますが、兄[あに]は （　）です。",
+  "options": [
+   "独身[どくしん]",
+   "高校生[こうこうせい]",
+   "外国人[がいこくじん]",
+   "大人[おとな]"
+  ],
+  "answer": 0,
+  "explanationVi": "Trái với đã kết hôn là độc thân: 独身.",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "図書館[としょかん]で して いい ことは どれですか。",
+  "options": [
+   "お茶[ちゃ]を 飲[の]むこと",
+   "パンを 食[た]べること",
+   "写真[しゃしん]を 撮[と]ること",
+   "辞書[じしょ]を 借[か]りること"
+  ],
+  "answer": 0,
+  "explanationVi": "水やお茶は飲んでもいいです. Ba việc còn lại đều bị cấm.",
+  "refId": "r-n5-015",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "雑誌[ざっし]は どうしますか。",
+  "options": [
+   "図書館[としょかん]の 中[なか]で 読[よ]みます。",
+   "二週間[にしゅうかん] 借[か]ります。",
+   "うちで 読[よ]みます。",
+   "コピーしては いけません。"
+  ],
+  "answer": 0,
+  "explanationVi": "Tạp chí không cho mượn, đọc trong thư viện.",
+  "refId": "r-n5-015",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-11",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]の お姉[ねえ]さんは 今[いま] 何[なに]を して いますか。",
+  "options": [
+   "高校[こうこう]で 教[おし]えて います。",
+   "銀行[ぎんこう]で 働[はたら]いて います。",
+   "大学[だいがく]で 勉強[べんきょう]して います。",
+   "病院[びょういん]で 働[はたら]いて います。"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước làm ngân hàng, bây giờ (今は) dạy tiếng Anh ở trường cấp ba.",
+  "script": "女：ご兄弟がいますか。\n男：はい、姉が一人います。大阪に住んでいます。\n女：お姉さんは働いていますか。\n男：はい。去年まで銀行で働きましたが、今は高校で英語を教えています。",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b15-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "ええ、いいですよ。",
+   "いいえ、開[あ]けません。",
+   "はい、開[あ]けました。",
+   "窓[まど]は あそこです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Xin phép mở cửa sổ → đồng ý: ええ、いいですよ.",
+  "script": "女：窓を開けてもいいですか。",
+  "week": 15,
+  "unit": 15,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "図書館[としょかん]へ （　）、本[ほん]を 借[か]りました。",
+  "options": [
+   "行[い]って",
+   "行[い]きて",
+   "行[い]きました",
+   "行[い]く"
+  ],
+  "answer": 0,
+  "explanationVi": "Nối việc liên tiếp bằng thể て: 行きます → 行って.",
+  "refId": "g-n5-161",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "森[もり]さんは 親切[しんせつ]（　）、元気[げんき]な 人[ひと]です。",
+  "options": [
+   "で",
+   "くて",
+   "な",
+   "が"
+  ],
+  "answer": 0,
+  "explanationVi": "親切 là tính từ な nên nối bằng で.",
+  "refId": "g-n5-162",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お金[かね]を （　）、ボタンを 押[お]して ください。",
+  "options": [
+   "入[い]れてから",
+   "入[い]れるから",
+   "入[い]れましたから",
+   "入[い]れて いますから"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Sau khi bỏ tiền vào\": 入れてから.",
+  "refId": "g-n5-163",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "歯[は]を＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "磨[みが]い",
+   "て",
+   "から",
+   "寝[ね]ます"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 歯を磨い て から 寝ます。 → ô ★ là から. V て + から + việc tiếp theo.",
+  "refId": "g-n5-163",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "象[ぞう]は 鼻[はな]（　）長[なが]いです。",
+  "options": [
+   "が",
+   "を",
+   "に",
+   "の"
+  ],
+  "answer": 0,
+  "explanationVi": "N1 は N2 が + tính từ.",
+  "refId": "g-n5-164",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）行[い]きますか。…ここから 地下鉄[ちかてつ]に 乗[の]って、次[つぎ]の 駅[えき]で 降[お]ります。",
+  "options": [
+   "どうやって",
+   "どうして",
+   "どのくらい",
+   "いつ"
+  ],
+  "answer": 0,
+  "explanationVi": "Trả lời là cách đi nên hỏi どうやって. どうして hỏi lý do.",
+  "refId": "g-n5-165",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "弟[おとうと]は ｛電車｝が 好[す]きです。",
+  "options": [
+   "でんしゃ",
+   "じどうしゃ",
+   "じてんしゃ",
+   "でんわ"
+  ],
+  "answer": 0,
+  "explanationVi": "電車 đọc là でんしゃ: tàu điện.",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "あの ｛おんな｝の 人[ひと]は 森[もり]さんです。",
+  "options": [
+   "女",
+   "男",
+   "母",
+   "文"
+  ],
+  "answer": 0,
+  "explanationVi": "おんな (phụ nữ) viết là 女.",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "駅[えき]で バスを 降[お]りて、電車[でんしゃ]に （　）。",
+  "options": [
+   "乗[の]り換[か]えます",
+   "浴[あ]びます",
+   "入[はい]ります",
+   "会[あ]います"
+  ],
+  "answer": 0,
+  "explanationVi": "Xuống xe buýt rồi \"chuyển sang\" tàu: 乗り換えます.",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "シャワーの 前[まえ]に 何[なに]を しますか。",
+  "options": [
+   "散歩[さんぽ]を します。",
+   "朝[あさ]ご飯[はん]を 食[た]べます。",
+   "電車[でんしゃ]に 乗[の]ります。",
+   "うちを 出[で]ます。"
+  ],
+  "answer": 0,
+  "explanationVi": "散歩をしてから、シャワーを浴びて: đi dạo xong mới tắm.",
+  "refId": "r-n5-016",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "どんな 会社[かいしゃ]ですか。",
+  "options": [
+   "駅[えき]に 近[ちか]くて、若[わか]い 人[ひと]が 多[おお]いです。",
+   "古[ふる]くて、大[おお]きいです。",
+   "駅[えき]から 遠[とお]いですが、静[しず]かです。",
+   "人[ひと]が 少[すく]なくて、暗[くら]いです。"
+  ],
+  "answer": 0,
+  "explanationVi": "近くて便利, 新しい会社で若い人が多い.",
+  "refId": "r-n5-016",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-12",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "男[おとこ]の人[ひと]は どうやって 美術館[びじゅつかん]へ 行[い]きますか。",
+  "options": [
+   "地下鉄[ちかてつ]に 乗[の]って、歩[ある]いて 行[い]きます。",
+   "バスに 乗[の]って、歩[ある]いて 行[い]きます。",
+   "地下鉄[ちかてつ]に 乗[の]って、バスに 乗[の]り換[か]えます。",
+   "タクシーで 行[い]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ nói đi tàu điện ngầm, xuống ga さくら rồi đi bộ 5 phút.",
+  "script": "男：すみません、美術館までどうやって行きますか。\n女：地下鉄に乗って、さくら駅で降りてください。\n男：駅からバスに乗りますか。\n女：いいえ、歩いて五分ぐらいです。\n男：わかりました。ありがとうございます。",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b16-n5-13",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "ランさんは どの人[ひと]ですか。",
+  "options": [
+   "髪[かみ]が 短[みじか]くて、背[せ]が 高[たか]い 人[ひと]",
+   "髪[かみ]が 長[なが]くて、背[せ]が 高[たか]い 人[ひと]",
+   "髪[かみ]が 短[みじか]くて、背[せ]が 低[ひく]い 人[ひと]",
+   "髪[かみ]が 長[なが]くて、背[せ]が 低[ひく]い 人[ひと]"
+  ],
+  "answer": 0,
+  "explanationVi": "Người tóc dài là em gái. Lan tóc ngắn và cao.",
+  "script": "男：ランさんはどの人ですか。あの髪が長い人ですか。\n女：いいえ、あの人はランさんの妹さんです。\n男：じゃあ、ランさんは？\n女：隣の、髪が短くて、背が高い人です。",
+  "week": 16,
+  "unit": 16,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ここで 写真[しゃしん]を （　）ないで ください。",
+  "options": [
+   "撮[と]ら",
+   "撮[と]り",
+   "撮[と]る",
+   "撮[と]れ"
+  ],
+  "answer": 0,
+  "explanationVi": "撮ります (nhóm 1): り → ら, thành 撮らない.",
+  "refId": "g-n5-171",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "危[あぶ]ないですから、この機械[きかい]に （　）ください。",
+  "options": [
+   "触[さわ]らないで",
+   "触[さわ]って",
+   "触[さわ]らなくて",
+   "触[さわ]りません"
+  ],
+  "answer": 0,
+  "explanationVi": "Nguy hiểm nên nhắc đừng chạm vào: 触らないでください.",
+  "refId": "g-n5-172",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "明日[あした] テストが ありますから、今晩[こんばん] 勉強[べんきょう]し（　）。",
+  "options": [
+   "なければ なりません",
+   "なくても いいです",
+   "ないで ください",
+   "ては いけません"
+  ],
+  "answer": 0,
+  "explanationVi": "Có bài kiểm tra nên phải học: なければなりません.",
+  "refId": "g-n5-173",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "今日[きょう]は 五時[ごじ]までに＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "うちへ",
+   "帰[かえ]ら",
+   "なければ",
+   "なりません"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 今日は 五時までにうちへ 帰ら なければ なりません。 → ô ★ là 帰ら. V ない bỏ い + ければなりません.",
+  "refId": "g-n5-173",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "熱[ねつ]が もう ありませんから、薬[くすり]を 飲[の]ま（　）。",
+  "options": [
+   "なくても いいです",
+   "なければ なりません",
+   "ないで ください",
+   "ないです"
+  ],
+  "answer": 0,
+  "explanationVi": "Hết sốt nên không cần uống thuốc: なくてもいいです.",
+  "refId": "g-n5-174",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "宿題[しゅくだい]は 月曜日[げつようび]（　）出[だ]して ください。",
+  "options": [
+   "までに",
+   "まで",
+   "から",
+   "も"
+  ],
+  "answer": 0,
+  "explanationVi": "Nộp là việc làm một lần trước hạn: までに.",
+  "refId": "g-n5-175",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "｛毎週｝ 日本語[にほんご]を 習[なら]います。",
+  "options": [
+   "まいしゅう",
+   "まいにち",
+   "まいつき",
+   "まいあさ"
+  ],
+  "answer": 0,
+  "explanationVi": "毎週 đọc là まいしゅう: hằng tuần.",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "熱[ねつ]が ありますから、会社[かいしゃ]を ｛やすみます｝。",
+  "options": [
+   "休みます",
+   "体みます",
+   "木みます",
+   "保みます"
+  ],
+  "answer": 0,
+  "explanationVi": "やすむ (nghỉ) viết là 休む: người (亻) dựa gốc cây (木).",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "風邪[かぜ]です。病院[びょういん]で （　）を もらいました。",
+  "options": [
+   "薬[くすり]",
+   "答[こた]え",
+   "靴下[くつした]",
+   "問題[もんだい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Bị cảm, đến bệnh viện nhận thuốc: 薬.",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "学生[がくせい]は 何時[なんじ]までに 教室[きょうしつ]に 入[はい]らなければ なりませんか。",
+  "options": [
+   "八時五十分[はちじごじゅっぷん]",
+   "八時[はちじ]",
+   "九時[くじ]",
+   "九時十分[くじじゅっぷん]"
+  ],
+  "answer": 0,
+  "explanationVi": "八時五十分までに教室に入ってください.",
+  "refId": "r-n5-017",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "学生[がくせい]は 何[なに]を 持[も]って 来[き]ますか。",
+  "options": [
+   "鉛筆[えんぴつ]",
+   "辞書[じしょ]",
+   "鉛筆[えんぴつ]と 辞書[じしょ]",
+   "本[ほん]"
+  ],
+  "answer": 0,
+  "explanationVi": "Phải mang bút chì, từ điển không được dùng nên không cần mang.",
+  "refId": "r-n5-017",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "男[おとこ]の人[ひと]は 薬[くすり]を いつ 飲[の]まなければ なりませんか。",
+  "options": [
+   "朝[あさ]と 晩[ばん]",
+   "朝[あさ]と 昼[ひる]と 晩[ばん]",
+   "晩[ばん]だけ",
+   "熱[ねつ]が ある 時[とき]だけ"
+  ],
+  "answer": 0,
+  "explanationVi": "Bác sĩ nói sáng và tối, buổi trưa không cần uống.",
+  "script": "女：この薬を三日飲んでください。\n男：一日に三回ですか。\n女：いいえ、朝と晩に飲んでください。昼は飲まなくてもいいです。\n男：わかりました。お風呂に入ってもいいですか。\n女：今日は入らないでください。",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b17-n5-13",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "友達[ともだち]が 重[おも]い 病気[びょうき]じゃ ありませんが、とても 心配[しんぱい]して います。何[なん]と 言[い]いますか。",
+  "options": [
+   "大丈夫[だいじょうぶ]ですよ。心配[しんぱい]しないで ください。",
+   "大丈夫[だいじょうぶ]ですか。心配[しんぱい]して ください。",
+   "病気[びょうき]に ならなければ なりません。",
+   "薬[くすり]を 飲[の]んでは いけません。"
+  ],
+  "answer": 0,
+  "explanationVi": "Trấn an bạn: \"không sao đâu, đừng lo\".",
+  "script": "友達が 重い 病気じゃ ありませんが、とても 心配して います。何と 言いますか。",
+  "week": 17,
+  "unit": 17,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "兄[あに]は 車[くるま]の 写真[しゃしん]を （　）ことが 好[す]きです。",
+  "options": [
+   "撮[と]る",
+   "撮[と]ります",
+   "撮[と]って",
+   "撮[と]り"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước こと phải dùng thể từ điển: 撮る.",
+  "refId": "g-n5-181",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "森[もり]さんは ピアノを 弾[ひ]く（　）が できます。",
+  "options": [
+   "こと",
+   "の人[ひと]",
+   "とき",
+   "もの"
+  ],
+  "answer": 0,
+  "explanationVi": "V thể từ điển + ことができます.",
+  "refId": "g-n5-182",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "図書館[としょかん]で 本[ほん]を＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "五冊[ごさつ]まで",
+   "借[か]りる",
+   "ことが",
+   "できます"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 図書館で 本を五冊まで 借りる ことが できます。 → ô ★ là 借りる. 借りる + ことができます, số lượng đứng trước động từ.",
+  "refId": "g-n5-182",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]の 趣味[しゅみ]は 山[やま]に 登[のぼ]る（　）です。",
+  "options": [
+   "こと",
+   "の人[ひと]",
+   "から",
+   "まで"
+  ],
+  "answer": 0,
+  "explanationVi": "Động từ thêm こと để thành danh từ.",
+  "refId": "g-n5-183",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]、（　）前[まえ]に、日記[にっき]を 書[か]きました。",
+  "options": [
+   "寝[ね]る",
+   "寝[ね]た",
+   "寝[ね]て",
+   "寝[ね]ました"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước 前に luôn là thể từ điển, dù việc đã qua.",
+  "refId": "g-n5-184",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "次[つぎ]の 角[かど]を ｛左｝へ 曲[ま]がって ください。",
+  "options": [
+   "ひだり",
+   "みぎ",
+   "ひがし",
+   "まえ"
+  ],
+  "answer": 0,
+  "explanationVi": "左 đọc là ひだり: bên trái. 右 là みぎ.",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "ここに ｛なまえ｝を 書[か]いて ください。",
+  "options": [
+   "名前",
+   "各前",
+   "名後",
+   "多前"
+  ],
+  "answer": 0,
+  "explanationVi": "なまえ (tên) viết là 名前.",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "ピアノを 五年[ごねん] （　）しましたから、上手[じょうず]に 弾[ひ]くことが できます。",
+  "options": [
+   "練習[れんしゅう]",
+   "洗濯[せんたく]",
+   "予約[よやく]",
+   "掃除[そうじ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Luyện tập năm năm nên giỏi: 練習.",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "この人[ひと]は 今[いま] 何[なに]が できますか。",
+  "options": [
+   "ベトナムの 料理[りょうり]を 作[つく]ること",
+   "日本[にほん]の 料理[りょうり]を 作[つく]ること",
+   "料理[りょうり]を 教[おし]えること",
+   "レストランを 予約[よやく]すること"
+  ],
+  "answer": 0,
+  "explanationVi": "Làm được phở và nem, còn món Nhật thì chưa biết.",
+  "refId": "r-n5-018",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "この人[ひと]は 来月[らいげつ]から 何[なに]を しますか。",
+  "options": [
+   "日本[にほん]の 料理[りょうり]を 習[なら]います。",
+   "ベトナムの 料理[りょうり]を 習[なら]います。",
+   "レストランで 働[はたら]きます。",
+   "国[くに]へ 帰[かえ]ります。"
+  ],
+  "answer": 0,
+  "explanationVi": "Món Nhật chưa biết nên tháng sau đi học ở trường nấu ăn.",
+  "refId": "r-n5-018",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-11",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]の 趣味[しゅみ]は 何[なん]ですか。",
+  "options": [
+   "山[やま]の 写真[しゃしん]を 撮[と]ること",
+   "山[やま]に 登[のぼ]ること",
+   "絵[え]を かくこと",
+   "カメラを 集[あつ]めること"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ không leo núi, chỉ chụp ảnh núi.",
+  "script": "男：きれいな山の写真ですね。森さんが撮りましたか。\n女：はい。私の趣味は山の写真を撮ることです。\n男：へえ、山に登りますか。\n女：いいえ、登りません。いつも電車から撮ります。",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b18-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "はい、少[すこ]し できます。",
+   "はい、できましょう。",
+   "いいえ、車[くるま]じゃありません。",
+   "はい、車[くるま]で 来[き]ました。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi có biết lái xe không → \"vâng, một chút\".",
+  "script": "男：車の運転ができますか。",
+  "week": 18,
+  "unit": 18,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "お酒[さけ]を （　）ことが ありません。",
+  "options": [
+   "飲[の]んだ",
+   "飲[の]みた",
+   "飲[の]った",
+   "飲[の]いた"
+  ],
+  "answer": 0,
+  "explanationVi": "飲みます → 飲んで → 飲んだ.",
+  "refId": "g-n5-191",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "飛行機[ひこうき]に （　）ことが ありますか。…いいえ、一度[いちど]も ありません。",
+  "options": [
+   "乗[の]った",
+   "乗[の]る",
+   "乗[の]って",
+   "乗[の]ります"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi kinh nghiệm: V た + ことがあります.",
+  "refId": "g-n5-192",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は 富士山[ふじさん]に＿＿ ＿＿ ★ ＿＿。",
+  "options": [
+   "一度[いちど]も",
+   "登[のぼ]った",
+   "ことが",
+   "ありません"
+  ],
+  "answer": 2,
+  "explanationVi": "Thứ tự đúng: 私は 富士山に一度も 登った ことが ありません。 → ô ★ là ことが. 一度も đứng trước động từ, câu kết thúc bằng phủ định.",
+  "refId": "g-n5-192",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "晩[ばん]は 本[ほん]を 読[よ]んだり、音楽[おんがく]を （　）します。",
+  "options": [
+   "聞[き]いたり",
+   "聞[き]いて",
+   "聞[き]くたり",
+   "聞[き]きたり"
+  ],
+  "answer": 0,
+  "explanationVi": "V た + り: 聞いた → 聞いたり.",
+  "refId": "g-n5-193",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "薬[くすり]を 飲[の]みましたから、元気[げんき]（　）なりました。",
+  "options": [
+   "に",
+   "く",
+   "で",
+   "が"
+  ],
+  "answer": 0,
+  "explanationVi": "元気 là tính từ な: 元気になりました.",
+  "refId": "g-n5-194",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "姉[あね]は 髪[かみ]が ｛長い｝です。",
+  "options": [
+   "ながい",
+   "みじかい",
+   "ふかい",
+   "たかい"
+  ],
+  "answer": 0,
+  "explanationVi": "長い đọc là ながい: dài.",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "山[やま]の 上[うえ]は 雪[ゆき]で ｛しろい｝です。",
+  "options": [
+   "白い",
+   "百い",
+   "自い",
+   "目い"
+  ],
+  "answer": 0,
+  "explanationVi": "しろい (trắng) viết là 白い.",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "昨日[きのう] 二時間[にじかん]だけ 寝[ね]ましたから、（　）です。",
+  "options": [
+   "眠[ねむ]い",
+   "白[しろ]い",
+   "若[わか]い",
+   "長[なが]い"
+  ],
+  "answer": 0,
+  "explanationVi": "Ngủ ít nên buồn ngủ: 眠い.",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "この人[ひと]は 日本[にほん]へ 来[く]る 前[まえ]に、桜[さくら]を 見[み]たことが ありましたか。",
+  "options": [
+   "写真[しゃしん]だけ 見[み]ました。",
+   "国[くに]の 公園[こうえん]で 見[み]ました。",
+   "何回[なんかい]も 日本[にほん]で 見[み]ました。",
+   "写真[しゃしん]も 見[み]たことが ありませんでした。"
+  ],
+  "answer": 0,
+  "explanationVi": "Ở quê chỉ xem ảnh, hoa thật thì là lần đầu.",
+  "refId": "r-n5-019",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "四月[しがつ]に 何[なに]を しましたか。",
+  "options": [
+   "友達[ともだち]と 桜[さくら]の 下[した]で 食[た]べたり しました。",
+   "国[くに]へ 帰[かえ]りました。",
+   "一人[ひとり]で 山[やま]に 登[のぼ]りました。",
+   "桜[さくら]の 絵[え]を かきました。"
+  ],
+  "answer": 0,
+  "explanationVi": "桜の木の下で友達と食べたり、歌ったりしました.",
+  "refId": "r-n5-019",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-11",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "女[おんな]の人[ひと]は 何回[なんかい] 温泉[おんせん]に 入[はい]ったことが ありますか。",
+  "options": [
+   "二回[にかい]",
+   "一回[いっかい]",
+   "三回[さんかい]",
+   "一度[いちど]も ありません"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ đi năm ngoái một lần, tháng trước một lần, tổng cộng hai lần.",
+  "script": "女：週末、温泉に行きませんか。\n男：温泉ですか。いいですね。私は一度も入ったことがありません。\n女：そうですか。私は去年一回と、先月一回行きました。とてもよかったですよ。\n男：じゃあ、ぜひ行きましょう。",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b19-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "本[ほん]を 読[よ]んだり、散歩[さんぽ]したり します。",
+   "はい、毎週[まいしゅう] 日曜日[にちようび]が 休[やす]みです。",
+   "いいえ、まだ 休[やす]みに なりません。",
+   "昨日[きのう]は とても 忙[いそが]しかったです。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi ngày nghỉ làm gì thì kể vài việc: 〜たり〜たりします.",
+  "script": "男：休みの日は何をしますか。",
+  "week": 19,
+  "unit": 19,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう]は とても （　）。",
+  "options": [
+   "暑[あつ]かった",
+   "暑[あつ]いだった",
+   "暑[あつ]いかった",
+   "暑[あつ]くだった"
+  ],
+  "answer": 0,
+  "explanationVi": "Quá khứ ngắn của tính từ い: 暑かった.",
+  "refId": "g-n5-201",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "明日[あした]、（　）？ …ううん、暇[ひま]じゃない。",
+  "options": [
+   "暇[ひま]",
+   "暇[ひま]だか",
+   "暇[ひま]な",
+   "暇[ひま]です"
+  ],
+  "answer": 0,
+  "explanationVi": "Câu hỏi thân mật với tính từ な bỏ luôn だ: 暇？",
+  "refId": "g-n5-202",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "もう 昼[ひる]ご飯[はん]を 食[た]べた？ …ううん、まだ 食[た]べて （　）。",
+  "options": [
+   "いない",
+   "ない",
+   "いる",
+   "ある"
+  ],
+  "answer": 0,
+  "explanationVi": "Chưa làm: まだ〜ていない.",
+  "refId": "g-n5-203",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "昨日[きのう] パーティーに 行[い]った（　）、面白[おもしろ]くなかった。",
+  "options": [
+   "けど",
+   "から",
+   "だけ",
+   "まで"
+  ],
+  "answer": 0,
+  "explanationVi": "Hai ý trái nhau: けど \"nhưng\".",
+  "refId": "g-n5-204",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-05",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "新[あたら]しい 辞書[じしょ]が＿＿ ★ ＿＿ ＿＿ない。",
+  "options": [
+   "欲[ほ]しい",
+   "けど",
+   "お金[かね]",
+   "が"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 新しい 辞書が欲しい けど お金 がない。 → ô ★ là けど. \"Muốn nhưng không có tiền\": 欲しいけど、お金がない.",
+  "refId": "g-n5-204",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "｛先月｝ 国[くに]へ 帰[かえ]った。",
+  "options": [
+   "せんげつ",
+   "せんしゅう",
+   "らいげつ",
+   "こんげつ"
+  ],
+  "answer": 0,
+  "explanationVi": "先月 đọc là せんげつ: tháng trước.",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "日曜日[にちようび] ｛ともだち｝と 遊[あそ]んだ。",
+  "options": [
+   "友達",
+   "反達",
+   "左達",
+   "有達"
+  ],
+  "answer": 0,
+  "explanationVi": "とも trong ともだち (bạn bè) viết là 友.",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "雨[あめ]が 降[ふ]って いるけど、傘[かさ]が ない。（　）な。",
+  "options": [
+   "困[こま]った",
+   "開[あ]いた",
+   "始[はじ]まった",
+   "勤[つと]めた"
+  ],
+  "answer": 0,
+  "explanationVi": "Không có ô nên \"gay rồi\": 困ったな.",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ナムさんは 大阪[おおさか]で どこに 泊[と]まりましたか。",
+  "options": [
+   "友達[ともだち]の うち",
+   "ホテル",
+   "リンさんの うち",
+   "会社[かいしゃ]"
+  ],
+  "answer": 0,
+  "explanationVi": "友達のうちに泊まって.",
+  "refId": "r-n5-020",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "ナムさんは リンさんに 何[なに]を 聞[き]きたいですか。",
+  "options": [
+   "時間[じかん]が ある 日[ひ]",
+   "大阪[おおさか]の 食[た]べ物[もの]の 店[みせ]",
+   "友達[ともだち]の 住所[じゅうしょ]",
+   "リンさんの 仕事[しごと]"
+  ],
+  "answer": 0,
+  "explanationVi": "時間がある日を教えて: Nam muốn biết ngày nào Linh rảnh.",
+  "refId": "r-n5-020",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-11",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "女[おんな]の人[ひと]は 日曜日[にちようび]に どうしますか。",
+  "options": [
+   "買[か]い物[もの]に 行[い]く。",
+   "うちで 寝[ね]て いる。",
+   "友達[ともだち]と 映画[えいが]を 見[み]る。",
+   "仕事[しごと]を する。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ không xem phim được vì phải đi mua quà với mẹ.",
+  "script": "男：日曜日、映画見ない？\n女：ごめん。日曜日はちょっと。\n男：仕事？\n女：ううん、母と買い物に行く。来週、父の誕生日だから。\n男：そう。じゃあ、また今度。",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b20-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "うん、飲[の]む。",
+   "うん、お茶[ちゃ]だ。",
+   "ううん、飲[の]んだ。",
+   "ううん、おいしい。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi thân mật \"uống trà không?\" → うん、飲む.",
+  "script": "女：お茶、飲む？",
+  "week": 20,
+  "unit": 20,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この町[まち]は とても （　）と 思[おも]います。",
+  "options": [
+   "きれいだ",
+   "きれい",
+   "きれいな",
+   "きれいです"
+  ],
+  "answer": 0,
+  "explanationVi": "Tính từ な trước と思います phải có だ.",
+  "refId": "g-n5-211",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "日本[にほん]の 交通[こうつう]に ついて （　）思[おも]いますか。…とても 便利[べんり]だと 思[おも]います。",
+  "options": [
+   "どう",
+   "何[なに]を",
+   "どんな",
+   "どれ"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi ý kiến: どう思いますか.",
+  "refId": "g-n5-212",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "ナムさんは 来月[らいげつ] 国[くに]へ （　）と 言[い]いました。",
+  "options": [
+   "帰[かえ]る",
+   "帰[かえ]り",
+   "帰[かえ]って",
+   "帰[かえ]りましょう"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước と言いました là thể thông thường: 帰る.",
+  "refId": "g-n5-213",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "石井[いしい]さんは＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "仕事[しごと]が",
+   "忙[いそが]しい",
+   "と",
+   "言[い]いました"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 石井さんは仕事が 忙しい と 言いました。 → ô ★ là 忙しい. Nội dung ở thể thông thường + と + 言いました.",
+  "refId": "g-n5-213",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "北海道[ほっかいどう]は 寒[さむ]かった（　）？ …ええ、とても 寒[さむ]かったです。",
+  "options": [
+   "でしょう",
+   "ましょう",
+   "ください",
+   "と 思[おも]う"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi để người nghe xác nhận: 〜でしょう？.",
+  "refId": "g-n5-214",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-06",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "大阪[おおさか]（　）サッカーの 試合[しあい]が あります。",
+  "options": [
+   "で",
+   "に",
+   "を",
+   "へ"
+  ],
+  "answer": 0,
+  "explanationVi": "Trận đấu là sự kiện nên nơi chốn dùng で.",
+  "refId": "g-n5-215",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-07",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "弟[おとうと]は ｛高校｝の 先生[せんせい]です。",
+  "options": [
+   "こうこう",
+   "がっこう",
+   "たかこう",
+   "こうがく"
+  ],
+  "answer": 0,
+  "explanationVi": "高校 đọc là こうこう: trường cấp ba.",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-08",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "来年[らいねん] ｛くに｝へ 帰[かえ]ります。",
+  "options": [
+   "国",
+   "困",
+   "回",
+   "図"
+  ],
+  "answer": 0,
+  "explanationVi": "くに (nước) viết là 国: chữ 玉 trong khung.",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-09",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "この駅[えき]には 電車[でんしゃ]が 一日[いちにち]に 三回[さんかい]だけ 来[き]ます。とても （　）だと 思[おも]います。",
+  "options": [
+   "不便[ふべん]",
+   "便利[べんり]",
+   "立派[りっぱ]",
+   "丈夫[じょうぶ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Mỗi ngày chỉ ba chuyến tàu nên bất tiện: 不便.",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "お母[かあ]さんは どうして 心配[しんぱい]して いますか。",
+  "options": [
+   "勉強[べんきょう]の 時間[じかん]が 少[すく]なく なりますから",
+   "お金[かね]が 足[た]りませんから",
+   "色々[いろいろ]な 人[ひと]に 会[あ]いますから",
+   "アルバイトが 遠[とお]いですから"
+  ],
+  "answer": 0,
+  "explanationVi": "Mẹ nói giờ học sẽ ít đi.",
+  "refId": "r-n5-021",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "この人[ひと]の 意見[いけん]は どれですか。",
+  "options": [
+   "アルバイトは いいですが、勉強[べんきょう]が 一番[いちばん] 大切[たいせつ]です。",
+   "学生[がくせい]は アルバイトを しては いけません。",
+   "毎日[まいにち] アルバイトを したいです。",
+   "アルバイトは 時間[じかん]の 無駄[むだ]です。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người viết thấy làm thêm tốt nhưng học là quan trọng nhất.",
+  "refId": "r-n5-021",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-12",
+  "skill": "listening",
+  "format": "listen-gist",
+  "stem": "男[おとこ]の人[ひと]は この町[まち]に ついて どう 思[おも]って いますか。",
+  "options": [
+   "不便[ふべん]だが、好[す]きだ。",
+   "便利[べんり]で、好[す]きだ。",
+   "うるさくて、嫌[きら]いだ。",
+   "便利[べんり]だが、つまらない。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nam nói bất tiện nhưng yên tĩnh, người tốt nên thích.",
+  "script": "女：この町の生活はどうですか。\n男：そうですね。電車が少ないですから、ちょっと不便だと思います。\n女：じゃあ、大きい町のほうがいいですか。\n男：いいえ。ここは静かで、人も親切です。私はこの町が好きです。",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b21-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "ええ、私[わたし]も そう 思[おも]います。",
+   "ええ、私[わたし]も 言[い]いました。",
+   "いいえ、思[おも]い出[だ]しません。",
+   "はい、地震[じしん]が ありました。"
+  ],
+  "answer": 0,
+  "explanationVi": "Nghe ý kiến rồi đồng tình: 私もそう思います.",
+  "script": "女：この歌はとてもいいと思います。",
+  "week": 21,
+  "unit": 21,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "これは 京都[きょうと]で （　）写真[しゃしん]です。",
+  "options": [
+   "撮[と]った",
+   "撮[と]りました",
+   "撮[と]って",
+   "撮[と]ったの"
+  ],
+  "answer": 0,
+  "explanationVi": "Trước danh từ dùng thể thông thường, không thêm の.",
+  "refId": "g-n5-221",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "これは 姉[あね]（　）作[つく]った お弁当[べんとう]です。",
+  "options": [
+   "が",
+   "は",
+   "を",
+   "に"
+  ],
+  "answer": 0,
+  "explanationVi": "Chủ ngữ trong mệnh đề bổ nghĩa đi với が.",
+  "refId": "g-n5-222",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-03",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "これは＿＿ ★ ＿＿ ＿＿です。",
+  "options": [
+   "友達[ともだち]に",
+   "もらった",
+   "日本語[にほんご]の",
+   "本[ほん]"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: これは友達に もらった 日本語の 本です。 → ô ★ là もらった. \"Quyển sách tiếng Nhật được bạn tặng\": mệnh đề đứng trước cả cụm danh từ.",
+  "refId": "g-n5-222",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "仕事[しごと]で （　）辞書[じしょ]を 買[か]いました。",
+  "options": [
+   "使[つか]う",
+   "使[つか]い",
+   "使[つか]います",
+   "使[つか]って"
+  ],
+  "answer": 0,
+  "explanationVi": "Bổ nghĩa cho 辞書 nên dùng thể thông thường: 使う辞書.",
+  "refId": "g-n5-223",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "忙[いそが]しくて、本[ほん]を （　）時間[じかん]が ありません。",
+  "options": [
+   "読[よ]む",
+   "読[よ]んで",
+   "読[よ]んだ",
+   "読[よ]み"
+  ],
+  "answer": 0,
+  "explanationVi": "Việc chưa làm nên dùng thể từ điển: 読む時間.",
+  "refId": "g-n5-224",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "姉[あね]は 新[あたら]しい ｛服｝を 買[か]いました。",
+  "options": [
+   "ふく",
+   "くつ",
+   "かさ",
+   "かみ"
+  ],
+  "answer": 0,
+  "explanationVi": "服 đọc là ふく: quần áo.",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "白[しろ]い シャツを ｛きて｝ いる 人[ひと]は だれですか。",
+  "options": [
+   "着て",
+   "来て",
+   "切て",
+   "服て"
+  ],
+  "answer": 0,
+  "explanationVi": "きる (mặc) viết là 着る. 来て là \"đến\".",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "雨[あめ]の 日[ひ]に （　）コートを 買[か]いました。",
+  "options": [
+   "着[き]る",
+   "履[は]く",
+   "被[かぶ]る",
+   "入[はい]る"
+  ],
+  "answer": 0,
+  "explanationVi": "Áo khoác thì 着る, giày và quần 履く, mũ 被る.",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "野菜[やさい]は だれが 作[つく]りましたか。",
+  "options": [
+   "隣[となり]の お婆[ばあ]さん",
+   "「私[わたし]」",
+   "「私[わたし]」の 母[はは]",
+   "アパートの 前[まえ]の 店[みせ]"
+  ],
+  "answer": 0,
+  "explanationVi": "Rau do bà cụ hàng xóm trồng trong vườn rồi cho.",
+  "refId": "r-n5-022",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "「私[わたし]」の アパートは どんな アパートですか。",
+  "options": [
+   "駅[えき]から 遠[とお]いですが、静[しず]かな アパート",
+   "駅[えき]に 近[ちか]くて、家賃[やちん]が 高[たか]い アパート",
+   "新[あたら]しくて、うるさい アパート",
+   "庭[にわ]が ある、高[たか]い アパート"
+  ],
+  "answer": 0,
+  "explanationVi": "駅から遠いですが、家賃が安くて、静かです.",
+  "refId": "r-n5-022",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-11",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "石井[いしい]さんは どの人[ひと]ですか。",
+  "options": [
+   "帽子[ぼうし]を 被[かぶ]って、本[ほん]を 読[よ]んで いる 人[ひと]",
+   "眼鏡[めがね]を かけて、本[ほん]を 読[よ]んで いる 人[ひと]",
+   "帽子[ぼうし]を 被[かぶ]って、写真[しゃしん]を 撮[と]って いる 人[ひと]",
+   "眼鏡[めがね]を かけて、話[はな]して いる 人[ひと]"
+  ],
+  "answer": 0,
+  "explanationVi": "Người đọc sách đeo kính là anh Aoki, còn anh Ishii đội mũ và đang đọc sách.",
+  "script": "女：石井さんはどの人ですか。あの眼鏡をかけている人ですか。\n男：いいえ、あの人は青木さんです。\n女：じゃあ、写真を撮っている人ですか。\n男：いいえ。あそこで本を読んでいる人です。帽子をかぶっているでしょう？\n女：ああ、あの人ですね。",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b22-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "父[ちち]が 使[つか]って いた 時計[とけい]です。",
+   "母[はは]に あげました。",
+   "時計屋[とけいや]に いる 人[ひと]です。",
+   "時計[とけい]を 見[み]て います。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi đồng hồ của ai → \"đồng hồ bố tôi từng dùng\".",
+  "script": "男：いい時計ですね。だれの時計ですか。",
+  "week": 22,
+  "unit": 22,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "体[からだ]の 調子[ちょうし]が （　）とき、会社[かいしゃ]を 休[やす]みます。",
+  "options": [
+   "悪[わる]い",
+   "悪[わる]くて",
+   "悪[わる]いの",
+   "悪[わる]く"
+  ],
+  "answer": 0,
+  "explanationVi": "Tính từ い đứng thẳng trước とき.",
+  "refId": "g-n5-231",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "朝[あさ]、友達[ともだち]に （　）とき、「おはよう」と 言[い]います。",
+  "options": [
+   "会[あ]った",
+   "会[あ]わない",
+   "会[あ]って",
+   "会[あ]い"
+  ],
+  "answer": 0,
+  "explanationVi": "Gặp rồi mới chào: 会ったとき.",
+  "refId": "g-n5-232",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "これを 左[ひだり]に （　）と、音[おと]が 小[ちい]さく なります。",
+  "options": [
+   "回[まわ]す",
+   "回[まわ]した",
+   "回[まわ]して",
+   "回[まわ]します"
+  ],
+  "answer": 0,
+  "explanationVi": "と \"hễ\" đi với thể từ điển: 回すと.",
+  "refId": "g-n5-233",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "あの角[かど]を＿＿ ★ ＿＿ ＿＿あります。",
+  "options": [
+   "右[みぎ]へ",
+   "曲[ま]がる",
+   "と",
+   "銀行[ぎんこう]が"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: あの角を右へ 曲がる と 銀行があります。 → ô ★ là 曲がる. Vる + と + kết quả \"có ngân hàng\".",
+  "refId": "g-n5-233",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "この道[みち]（　）真[ま]っすぐ 歩[ある]いて ください。",
+  "options": [
+   "を",
+   "に",
+   "が",
+   "へ"
+  ],
+  "answer": 0,
+  "explanationVi": "Nơi đi qua dùng を.",
+  "refId": "g-n5-234",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "ここに 車[くるま]を ｛止めて｝は いけません。",
+  "options": [
+   "とめて",
+   "しめて",
+   "やめて",
+   "さめて"
+  ],
+  "answer": 0,
+  "explanationVi": "止める đọc là とめる: dừng, đỗ.",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "この｛みち｝を 真[ま]っすぐ 行[い]って ください。",
+  "options": [
+   "道",
+   "通",
+   "首",
+   "週"
+  ],
+  "answer": 0,
+  "explanationVi": "みち (đường) viết là 道.",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "次[つぎ]の （　）を 渡[わた]ると、左[ひだり]に 病院[びょういん]が あります。",
+  "options": [
+   "橋[はし]",
+   "音[おと]",
+   "駐車場[ちゅうしゃじょう]",
+   "機械[きかい]"
+  ],
+  "answer": 0,
+  "explanationVi": "Cái \"qua\" được là cây cầu: 橋を渡る.",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "最初[さいしょ]に 何[なに]を しますか。",
+  "options": [
+   "お金[かね]を 入[い]れます。",
+   "駅[えき]の ボタンを 押[お]します。",
+   "赤[あか]い ボタンを 押[お]します。",
+   "駅[えき]の 人[ひと]に 聞[き]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "まず、お金を入れてください: trước hết bỏ tiền vào.",
+  "refId": "r-n5-023",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "赤[あか]い ボタンは いつ 押[お]しますか。",
+  "options": [
+   "間違[まちが]えた とき",
+   "お釣[つ]りが 欲[ほ]しい とき",
+   "切符[きっぷ]を 二枚[にまい] 買[か]う とき",
+   "使[つか]い方[かた]が 分[わ]からない とき"
+  ],
+  "answer": 0,
+  "explanationVi": "間違えたとき、左の赤いボタンを押すと、お金が出ます.",
+  "refId": "r-n5-023",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-11",
+  "skill": "listening",
+  "format": "listen-task",
+  "stem": "女[おんな]の人[ひと]は どう 行[い]きますか。",
+  "options": [
+   "信号[しんごう]を 右[みぎ]へ 曲[ま]がって、橋[はし]を 渡[わた]ります。",
+   "信号[しんごう]を 左[ひだり]へ 曲[ま]がって、橋[はし]を 渡[わた]ります。",
+   "真[ま]っすぐ 行[い]って、橋[はし]を 渡[わた]ります。",
+   "橋[はし]を 渡[わた]って、右[みぎ]へ 曲[ま]がります。"
+  ],
+  "answer": 0,
+  "explanationVi": "Đi thẳng, rẽ phải ở đèn giao thông, qua cầu là tới.",
+  "script": "女：すみません、市役所へ行きたいんですが。\n男：この道をまっすぐ行くと、信号があります。信号を右へ曲がってください。\n女：信号を右ですね。\n男：はい。それから、橋を渡ると、左に市役所があります。\n女：ありがとうございます。",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b23-n5-12",
+  "skill": "listening",
+  "format": "listen-say",
+  "stem": "うちへ 帰[かえ]りました。家族[かぞく]に 何[なん]と 言[い]いますか。",
+  "options": [
+   "ただいま。",
+   "お帰[かえ]りなさい。",
+   "行[い]って きます。",
+   "お邪魔[じゃま]します。"
+  ],
+  "answer": 0,
+  "explanationVi": "Người về nhà nói ただいま, người ở nhà đáp お帰りなさい.",
+  "script": "うちへ 帰りました。家族に 何と 言いますか。",
+  "week": 23,
+  "unit": 23,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "誕生日[たんじょうび]に 兄[あに]が 私[わたし]に 靴[くつ]を （　）。",
+  "options": [
+   "くれました",
+   "あげました",
+   "もらいました",
+   "やりました"
+  ],
+  "answer": 0,
+  "explanationVi": "Người khác cho mình: くれました.",
+  "refId": "g-n5-241",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]は 弟[おとうと]に カレーを 作[つく]って （　）。",
+  "options": [
+   "あげました",
+   "くれました",
+   "もらいました",
+   "ください"
+  ],
+  "answer": 0,
+  "explanationVi": "Mình làm cho em: 〜てあげました.",
+  "refId": "g-n5-242",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "私[わたし]は ランさん（　）京都[きょうと]を 案内[あんない]して もらいました。",
+  "options": [
+   "に",
+   "が",
+   "を",
+   "は"
+  ],
+  "answer": 0,
+  "explanationVi": "Với てもらいます, người giúp đi với に.",
+  "refId": "g-n5-243",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-04",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "雨[あめ]の 日[ひ]に、知[し]らない 人[ひと]が 傘[かさ]を 貸[か]して （　）。",
+  "options": [
+   "くれました",
+   "もらいました",
+   "あげました",
+   "ください"
+  ],
+  "answer": 0,
+  "explanationVi": "Chủ ngữ là người lạ, làm việc tốt cho mình: 〜てくれました.",
+  "refId": "g-n5-244",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-05",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "私[わたし]は＿＿ ★ ＿＿ ＿＿。",
+  "options": [
+   "友達[ともだち]に",
+   "引[ひ]っ越[こ]しを",
+   "手伝[てつだ]って",
+   "もらいました"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 私は友達に 引っ越しを 手伝って もらいました。 → ô ★ là 引っ越しを. Người giúp + に, việc + を, rồi 手伝ってもらいました.",
+  "refId": "g-n5-244",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "｛妹｝は 今年[ことし] 大学[だいがく]に 入[はい]りました。",
+  "options": [
+   "いもうと",
+   "あね",
+   "おとうと",
+   "あに"
+  ],
+  "answer": 0,
+  "explanationVi": "妹 đọc là いもうと: em gái.",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "｛あに｝が 車[くるま]で 駅[えき]まで 送[おく]って くれました。",
+  "options": [
+   "兄",
+   "弟",
+   "見",
+   "元"
+  ],
+  "answer": 0,
+  "explanationVi": "あに (anh trai) viết là 兄.",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "先生[せんせい]は 難[むずか]しい 言葉[ことば]の 意味[いみ]を （　）して くれました。",
+  "options": [
+   "説明[せつめい]",
+   "準備[じゅんび]",
+   "洗濯[せんたく]",
+   "予約[よやく]"
+  ],
+  "answer": 0,
+  "explanationVi": "Ý nghĩa của từ thì \"giải thích\": 説明.",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-09",
+  "skill": "vocab",
+  "format": "paraphrase",
+  "stem": "<u>兄[あに]が 自転車[じてんしゃ]を 直[なお]して くれました</u>。",
+  "options": [
+   "私[わたし]は 兄[あに]に 自転車[じてんしゃ]を 直[なお]して もらいました。",
+   "私[わたし]は 兄[あに]の 自転車[じてんしゃ]を 直[なお]して あげました。",
+   "兄[あに]は 私[わたし]に 自転車[じてんしゃ]を 買[か]って くれました。",
+   "私[わたし]は 兄[あに]に 自転車[じてんしゃ]を 貸[か]して もらいました。"
+  ],
+  "answer": 0,
+  "explanationVi": "Anh sửa cho tôi = tôi được anh sửa cho: 兄に直してもらいました.",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "台所[だいどころ]を 掃除[そうじ]した 人[ひと]は だれですか。",
+  "options": [
+   "ランさん",
+   "リンさん",
+   "石井[いしい]さん",
+   "「私[わたし]」"
+  ],
+  "answer": 0,
+  "explanationVi": "ランさんには台所を掃除してもらいました: Lan dọn bếp.",
+  "refId": "r-n5-024",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-11",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "「私[わたし]」は みんなに 何[なに]を しましたか。",
+  "options": [
+   "料理[りょうり]を 作[つく]りました。",
+   "お弁当[べんとう]を 買[か]いました。",
+   "荷物[にもつ]を 運[はこ]びました。",
+   "車[くるま]を 貸[か]しました。"
+  ],
+  "answer": 0,
+  "explanationVi": "みんなにベトナム料理を作ってあげました.",
+  "refId": "r-n5-024",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-12",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "だれが ケーキを 作[つく]りましたか。",
+  "options": [
+   "女[おんな]の人[ひと]の お姉[ねえ]さん",
+   "女[おんな]の人[ひと]の お母[かあ]さん",
+   "女[おんな]の人[ひと]",
+   "男[おとこ]の人[ひと]"
+  ],
+  "answer": 0,
+  "explanationVi": "Người nữ nói 姉が作ってくれました. Mẹ chỉ mua hoa quả.",
+  "script": "男：おいしいケーキですね。自分で作りましたか。\n女：いいえ、姉が作ってくれました。\n男：お姉さんは上手ですね。この果物も？\n女：果物は母がスーパーで買ってくれました。",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b24-n5-13",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "ええ、友達[ともだち]が 手伝[てつだ]って くれました。",
+   "ええ、友達[ともだち]に あげました。",
+   "いいえ、手伝[てつだ]いましょう。",
+   "はい、準備[じゅんび]して ください。"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Chuẩn bị một mình vất vả nhỉ\" → \"được bạn giúp\".",
+  "script": "男：パーティーの準備は大変だったでしょう？",
+  "week": 24,
+  "unit": 24,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-01",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "駅[えき]に （　）、電話[でんわ]して ください。",
+  "options": [
+   "着[つ]いたら",
+   "着[つ]くと",
+   "着[つ]いて",
+   "着[つ]いても"
+  ],
+  "answer": 0,
+  "explanationVi": "Vế sau là lời nhờ nên dùng たら, không dùng と.",
+  "refId": "g-n5-251",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-02",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "バスが （　）、タクシーで 行[い]きます。",
+  "options": [
+   "来[こ]なかったら",
+   "来[き]たら",
+   "来[こ]なくて",
+   "来[こ]ないから"
+  ],
+  "answer": 0,
+  "explanationVi": "\"Nếu xe buýt không đến\": 来なかったら.",
+  "refId": "g-n5-252",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-03",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "いくら （　）、分[わ]かりません。",
+  "options": [
+   "考[かんが]えても",
+   "考[かんが]えたら",
+   "考[かんが]えると",
+   "考[かんが]えて"
+  ],
+  "answer": 0,
+  "explanationVi": "いくら〜ても: dù nghĩ bao nhiêu cũng không hiểu.",
+  "refId": "g-n5-253",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-04",
+  "skill": "grammar",
+  "format": "grammar-order",
+  "stem": "薬[くすり]を＿＿ ★ ＿＿ ＿＿ません。",
+  "options": [
+   "飲[の]んで",
+   "も",
+   "熱[ねつ]が",
+   "下[さ]がり"
+  ],
+  "answer": 1,
+  "explanationVi": "Thứ tự đúng: 薬を飲んで も 熱が 下がりません。 → ô ★ là も. \"Dù uống thuốc sốt vẫn không hạ\": 飲んでも + phủ định.",
+  "refId": "g-n5-253",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-05",
+  "skill": "grammar",
+  "format": "grammar-select",
+  "stem": "（　）時間[じかん]が あったら、うちへ 来[き]て ください。",
+  "options": [
+   "もし",
+   "いくら",
+   "どうして",
+   "あまり"
+  ],
+  "answer": 0,
+  "explanationVi": "〜たら đi với もし.",
+  "refId": "g-n5-254",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-06",
+  "skill": "kanji",
+  "format": "kanji-reading",
+  "stem": "将来[しょうらい]の ことを ｛考えて｝ います。",
+  "options": [
+   "かんがえて",
+   "おしえて",
+   "おぼえて",
+   "こたえて"
+  ],
+  "answer": 0,
+  "explanationVi": "考える đọc là かんがえる: suy nghĩ.",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-07",
+  "skill": "kanji",
+  "format": "kanji-write",
+  "stem": "道[みち]が 分[わ]からなかったら、人[ひと]に ｛きいて｝ ください。",
+  "options": [
+   "聞いて",
+   "間いて",
+   "問いて",
+   "開いて"
+  ],
+  "answer": 0,
+  "explanationVi": "きく (hỏi, nghe) viết là 聞く.",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-08",
+  "skill": "vocab",
+  "format": "context",
+  "stem": "急[いそ]いで ください。電車[でんしゃ]に （　）ませんよ。",
+  "options": [
+   "間[ま]に合[あ]い",
+   "集[あつ]まり",
+   "別[わか]れ",
+   "頑張[がんば]り"
+  ],
+  "answer": 0,
+  "explanationVi": "Không nhanh thì không kịp tàu: 間に合いません.",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-09",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "この人[ひと]は いつ 店[みせ]を 開[ひら]きたいですか。",
+  "options": [
+   "五年[ごねん]ぐらい 働[はたら]いてから",
+   "来年[らいねん]",
+   "お母[かあ]さんが 日本[にほん]へ 来[き]てから",
+   "国[くに]へ 帰[かえ]ってから"
+  ],
+  "answer": 0,
+  "explanationVi": "五年働いたら、小さい店を持つことができる.",
+  "refId": "r-n5-025",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-10",
+  "skill": "reading",
+  "format": "reading-short",
+  "stem": "どうして お母[かあ]さんを 呼[よ]びたいですか。",
+  "options": [
+   "料理[りょうり]が 上手[じょうず]ですから",
+   "お金[かね]が ありますから",
+   "日本語[にほんご]が できますから",
+   "一人[ひとり]で 住[す]んで いますから"
+  ],
+  "answer": 0,
+  "explanationVi": "母の料理はとてもおいしいですから.",
+  "refId": "r-n5-025",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-11",
+  "skill": "listening",
+  "format": "listen-point",
+  "stem": "明日[あした] 雨[あめ]が 降[ふ]ったら、二人[ふたり]は どうしますか。",
+  "options": [
+   "美術館[びじゅつかん]へ 行[い]きます。",
+   "山[やま]へ 行[い]きます。",
+   "うちに います。",
+   "来週[らいしゅう] 行[い]きます。"
+  ],
+  "answer": 0,
+  "explanationVi": "Trời đẹp thì đi núi, còn mưa thì đi bảo tàng.",
+  "script": "男：明日、いい天気だったら、山へ行きませんか。\n女：いいですね。でも、雨が降ったら、どうしますか。\n男：雨だったら、うちにいますか。\n女：それはつまらないですよ。駅の近くの美術館へ行きましょう。\n男：ええ、そうしましょう。",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ },
+ {
+  "id": "q-b25-n5-12",
+  "skill": "listening",
+  "format": "listen-reply",
+  "stem": "最[もっと]もよい返事[へんじ]を選[えら]んでください。",
+  "options": [
+   "世界[せかい]を 旅行[りょこう]したいです。",
+   "一億円[いちおくえん] ありました。",
+   "はい、欲[ほ]しいです。",
+   "いいえ、お金[かね]じゃありません。"
+  ],
+  "answer": 0,
+  "explanationVi": "Hỏi \"nếu có 100 triệu yên thì làm gì\" → nói điều muốn làm.",
+  "script": "女：もし一億円あったら、何をしますか。",
+  "week": 25,
+  "unit": 25,
+  "source": "curated",
+  "reviewed": true
+ }
+]
