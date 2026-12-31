@@ -44,14 +44,15 @@ export function StrokeWriter({ k, size = 150 }: { k: Kanji; size?: number }) {
   const [run, setRun] = useState(0);
   useEffect(() => {
     let live = true;
-    setFailed(false);
+    setFailed(!k.strokeSvg);
+    if (!k.strokeSvg) return;
     loadStrokes(k.strokeSvg).then(
       (d) => live && setPaths(d),
       () => live && setFailed(true)
     );
     return () => void (live = false);
   }, [k.strokeSvg]);
-  if (!settings.pictures || failed)
+  if (!settings.pictures || failed || !k.strokeSvg)
     return (
       <div className="ja kanji-plain" style={{ fontSize: size * 0.72, height: size }}>
         {k.char}

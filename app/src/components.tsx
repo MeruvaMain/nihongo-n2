@@ -97,7 +97,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
       questionId: q.questionId,
       format: q.level ? `${q.level}:${q.format}` : /^(conj|keigo)-/.test(q.format) ? `v:${q.format}` : undefined,
       label: plain(q.stem).slice(0, 80),
-      detail: `Đáp án: ${q.options[q.answer]} – ${q.explanationVi}`
+      detail: `Đáp án: ${plain(q.options[q.answer])} – ${q.explanationVi}`
     });
   };
 
@@ -128,7 +128,7 @@ export function McqView({ q, onDone }: { q: Mcq; onDone: (correct: boolean) => v
       {noVoice && <div className="warn small">Máy chưa có giọng tiếng Nhật – cài thêm giọng "Japanese" trong cài đặt hệ điều hành.</div>}
       {q.passage && (
         <details className="passage" open>
-          <summary>{q.passage.title}</summary>
+          <summary><Ja text={q.passage.title} furigana={settings.furigana} /></summary>
           <div className="passage-body">
             <Ja text={q.passage.body} furigana={settings.furigana} />
           </div>

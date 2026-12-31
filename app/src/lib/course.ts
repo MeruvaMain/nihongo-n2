@@ -1,45 +1,101 @@
 // Giáo trình theo cấp: chia toàn bộ từ, Kanji, ngữ pháp, bài đọc và câu hỏi JLPT của một cấp thành các bài học nối tiếp.
+// N5 và N4 có sẵn danh sách bài (50 bài, xem scripts/basic-source.ts); N3–N1 thì app tự chia.
 // Hàm thuần, không đụng tới tiến độ: bài nào xong hay chưa được suy từ thẻ đã có và lượt làm bài.
 import { addDays } from './dates';
 import type { ContentStore } from './data-loader';
 import type { AttemptRow } from './db';
 import { questionLevel } from './quiz';
 import { byStudyOrder } from './scheduler';
-import type { Question } from './types';
+import type { BasicUnit, Level, Question } from './types';
 
-export const COURSE_LEVELS = ['N3', 'N2', 'N1'] as const;
-export type CourseLevel = (typeof COURSE_LEVELS)[number];
+export const COURSE_LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const;
+export type CourseLevel = Level;
+/** Bài 1–25 là N5, 26–50 là N4. */
+export const N5_UNITS = 25;
+export const isBasic = (level: string) => level === 'N5' || level === 'N4';
 
 export const WORDS_PER_LESSON = 10;
-/** Mỗi bài ba phần, mỗi phần khoảng 5–8 phút: hai phần từ + Kanji, một phần ngữ pháp và luyện đề. */
-export const PARTS = 3;
+const WORDS_PER_PART = 8;
+const PATTERNS_PER_PART = 2;
 
-export interface Lesson {
-  id: string; // vd 'n2-14'
-  level: CourseLevel;
-  no: number;
-  /** Từ và Kanji của phần 1 và phần 2. */
-  study: { vocab: string[]; kanji: string[] }[];
+/** Một phần khoảng 5–8 phút. 'exam' = luyện đề, có thể kèm mẫu ngữ pháp mới. */
+export interface LessonPart {
+  kind: 'words' | 'grammar' | 'exam';
+  vocab: string[];
+  kanji: string[];
   grammar: string[];
   /** Câu hỏi soạn sẵn theo dạng đề JLPT (không lấy câu của đề thi thử). */
   questions: string[];
 }
+export interface Lesson {
+  id: string; // vd 'n2-14'
+  level: CourseLevel;
+  no: number;
+  /** Số bài hiện cho người học. N4 đếm tiếp từ N5 (26–50) cho khớp sách. */
+  label: number;
+  /** Bài N5–N4 có tên riêng. */
+  title?: { vi: string; ja: string };
+  /** N3–N1: hai phần từ + Kanji, một phần ngữ pháp và luyện đề. N5–N4: từ và ngữ pháp xen kẽ, phần cuối luyện đề. */
+  parts: LessonPart[];
+}
+export const itemsIn = (l: Lesson, k: 'vocab' | 'kanji' | 'grammar' | 'questions') => l.parts.flatMap((p) => p[k]);
 export interface Course {
   level: CourseLevel;
   lessons: Lesson[];
   totals: { vocab: number; kanji: number; grammar: number; questions: number };
 }
 
-/** N4 trong kho là phần kính ngữ, học cùng N3. */
-export const inLevel = (jlpt: string, level: CourseLevel) => jlpt === level || (level === 'N3' && jlpt === 'N4');
+type Leveled = Pick<Question, 'id' | 'set' | 'refId'> & { unit?: number; jlpt?: Level; level?: Level };
+/** Mục thuộc giáo trình cấp nào. Mục N4 không có số bài là phần kính ngữ soạn trước đây, học cùng N3. */
+export function courseLevelOf(x: Leveled): CourseLevel {
+  if (x.unit) return x.unit <= N5_UNITS ? 'N5' : 'N4';
+  const l = x.jlpt ?? x.level ?? (`N${questionLevel(x)}` as Level);
+  return l === 'N4' ? 'N3' : l;
+}
+export const inLevel = (x: Leveled, level: CourseLevel) => courseLevelOf(x) === level;
 
 /** Chia `xs` đều cho n bài, giữ thứ tự. */
 const spread = <T>(xs: T[], n: number, i: number) => xs.slice(Math.round((xs.length * i) / n), Math.round((xs.length * (i + 1)) / n));
 
-export function buildCourse(store: Pick<ContentStore, 'vocab' | 'kanji' | 'grammar' | 'questions'>, level: CourseLevel, usable: (x: { reviewed: boolean }) => boolean = () => true): Course {
-  const vocab = [...store.vocab.values()].filter((v) => inLevel(v.jlpt, level) && usable(v)).sort(byStudyOrder);
-  const kanji = [...store.kanji.values()].filter((k) => inLevel(k.jlpt, level) && usable(k)).sort(byStudyOrder);
-  const grammar = [...store.grammar.values()].filter((g) => inLevel(g.level, level) && usable(g)).sort(byStudyOrder);
+/** Bài N5–N4: từ và ngữ pháp xen kẽ để học tới đâu dùng tới đó, cuối bài làm vài câu theo dạng đề, đọc và nghe. */
+function basicLesson(u: BasicUnit, no: number, level: CourseLevel, store: Pick<ContentStore, 'vocab' | 'kanji' | 'questions'>): Lesson {
+  const n = Math.max(1, Math.ceil(u.vocab.length / WORDS_PER_PART));
+  const words = Array.from({ length: n }, (_, i): LessonPart => ({ kind: 'words', vocab: spread(u.vocab, n, i), kanji: [], grammar: [], questions: [] }));
+  // Kanji đi cùng phần có từ chứa chữ đó, chia đều các phần
+  const cap = Math.ceil(u.kanji.length / n);
+  for (const id of u.kanji) {
+    const char = store.kanji.get(id)?.char ?? '';
+    const free = words.filter((w) => w.kanji.length < cap);
+    (free.find((w) => w.vocab.some((v) => store.vocab.get(v)?.word.includes(char))) ?? free[0]).kanji.push(id);
+  }
+  const g = Math.ceil(u.grammar.length / PATTERNS_PER_PART);
+  const seen = new Set<string>();
+  const about = (ids: string[]) => u.questions.filter((q) => ids.includes(store.questions.get(q)?.refId ?? '') && !seen.has(q) && seen.add(q));
+  const patterns = Array.from({ length: g }, (_, i): LessonPart => {
+    const ids = spread(u.grammar, g, i);
+    return { kind: 'grammar', vocab: [], kanji: [], grammar: ids, questions: about(ids) };
+  });
+  const parts: LessonPart[] = [];
+  words.forEach((w, i) => {
+    parts.push(w);
+    patterns.forEach((p, j) => Math.ceil(((j + 1) * n) / g) === i + 1 && parts.push(p));
+  });
+  parts.push({ kind: 'exam', vocab: [], kanji: [], grammar: [], questions: u.questions.filter((q) => !seen.has(q)) });
+  return { id: `${level.toLowerCase()}-${no}`, level, no, label: u.unit, title: { vi: u.vi, ja: u.ja }, parts };
+}
+function buildBasic(store: Pick<ContentStore, 'vocab' | 'kanji' | 'questions'>, units: BasicUnit[], level: CourseLevel): Course {
+  const mine = units.filter((u) => u.unit <= N5_UNITS === (level === 'N5'));
+  const has = (m: ReadonlyMap<string, unknown>) => (id: string) => m.has(id);
+  const lessons = mine.map((u, i) => basicLesson({ ...u, vocab: u.vocab.filter(has(store.vocab)), kanji: u.kanji.filter(has(store.kanji)), questions: u.questions.filter(has(store.questions)) }, i + 1, level, store));
+  const sum = (k: 'vocab' | 'kanji' | 'grammar' | 'questions') => lessons.reduce((n, l) => n + itemsIn(l, k).length, 0);
+  return { level, lessons, totals: { vocab: sum('vocab'), kanji: sum('kanji'), grammar: sum('grammar'), questions: sum('questions') } };
+}
+
+export function buildCourse(store: Pick<ContentStore, 'vocab' | 'kanji' | 'grammar' | 'questions'> & { curriculum?: Pick<ContentStore['curriculum'], 'basic'> }, level: CourseLevel, usable: (x: { reviewed: boolean }) => boolean = () => true): Course {
+  if (isBasic(level)) return buildBasic(store, store.curriculum?.basic ?? [], level);
+  const vocab = [...store.vocab.values()].filter((v) => inLevel(v, level) && usable(v)).sort(byStudyOrder);
+  const kanji = [...store.kanji.values()].filter((k) => inLevel(k, level) && usable(k)).sort(byStudyOrder);
+  const grammar = [...store.grammar.values()].filter((g) => inLevel(g, level) && usable(g)).sort(byStudyOrder);
   const n = Math.ceil(vocab.length / WORDS_PER_LESSON);
   const lessons: Lesson[] = [];
 
@@ -67,19 +123,19 @@ export function buildCourse(store: Pick<ContentStore, 'vocab' | 'kanji' | 'gramm
       id: `${level.toLowerCase()}-${i + 1}`,
       level,
       no: i + 1,
-      study: [
-        { vocab: words.slice(0, half).map((v) => v.id), kanji: picked.slice(0, halfK) },
-        { vocab: words.slice(half).map((v) => v.id), kanji: picked.slice(halfK) }
-      ],
-      grammar: gs.map((g) => g.id),
-      questions: []
+      label: i + 1,
+      parts: [
+        { kind: 'words', vocab: words.slice(0, half).map((v) => v.id), kanji: picked.slice(0, halfK), grammar: [], questions: [] },
+        { kind: 'words', vocab: words.slice(half).map((v) => v.id), kanji: picked.slice(halfK), grammar: [], questions: [] },
+        { kind: 'exam', vocab: [], kanji: [], grammar: gs.map((g) => g.id), questions: [] }
+      ]
     });
   }
 
   // Câu hỏi: câu của cùng một bài đọc đi liền nhau; câu của mẫu ngữ pháp nào thì chỉ ra sau khi đã học mẫu đó
   const units = new Map<string, Question[]>();
   for (const q of store.questions.values()) {
-    if (q.set || !usable(q) || !inLevel(`N${questionLevel(q)}`, level)) continue;
+    if (q.set || !usable(q) || !inLevel(q, level)) continue;
     const key = (q.skill === 'reading' || q.format === 'grammar-passage') && q.refId ? q.refId : q.id;
     units.set(key, [...(units.get(key) ?? []), q]);
   }
@@ -95,7 +151,7 @@ export function buildCourse(store: Pick<ContentStore, 'vocab' | 'kanji' | 'gramm
     list.forEach((u, i) => {
       let at = Math.min(n - 1, Math.floor(((i + 0.5) * n) / list.length));
       if (kind === 'pattern') at = Math.max(at, grammarAt.get(u[0].refId!)!);
-      lessons[at]?.questions.push(...u.map((q) => q.id));
+      lessons[at]?.parts.at(-1)!.questions.push(...u.map((q) => q.id));
       total += u.length;
     });
   }
@@ -122,24 +178,23 @@ export function courseProgress(course: Course, have: ReadonlySet<string>, refs: 
   let next: CourseProgress['next'] = null;
   let doneLessons = 0;
   let doneParts = 0;
+  const allParts = course.lessons.reduce((n, l) => n + l.parts.length, 0);
   const parts = course.lessons.map((lesson) => {
-    const row = lesson.study.map((s, i) => {
-      const ids = [...s.vocab, ...s.kanji];
+    const row = lesson.parts.map((s, i) => {
+      const ids = [...s.vocab, ...s.kanji, ...s.grammar];
       const got = ids.filter((id) => have.has(id)).length;
       count.lang[0] += got;
       count.lang[1] += ids.length;
-      return got === ids.length || refs.has(partRef(lesson, i));
+      const done = refs.has(partRef(lesson, i));
+      for (const id of s.questions) {
+        const skill = questions.get(id)?.skill;
+        const c = skill === 'reading' ? count.read : skill === 'listening' ? count.listen : count.lang;
+        c[1]++;
+        if (done) c[0]++;
+      }
+      // phần từ: đã có đủ thẻ ôn thì coi như xong; phần có câu hỏi thì phải làm rồi mới tính
+      return done || (s.kind === 'words' && got === ids.length);
     });
-    const last = refs.has(partRef(lesson, PARTS - 1));
-    count.lang[1] += lesson.grammar.length;
-    count.lang[0] += lesson.grammar.filter((id) => have.has(id)).length;
-    for (const id of lesson.questions) {
-      const skill = questions.get(id)?.skill;
-      const c = skill === 'reading' ? count.read : skill === 'listening' ? count.listen : count.lang;
-      c[1]++;
-      if (last) c[0]++;
-    }
-    row.push(last);
     const open = row.indexOf(false);
     if (open < 0) doneLessons++;
     else next ??= { lesson, part: open };
@@ -147,7 +202,7 @@ export function courseProgress(course: Course, have: ReadonlySet<string>, refs: 
     return row;
   });
   const pct = ([a, b]: number[]) => (b ? a / b : 0);
-  return { parts, doneLessons, next, share: { lang: pct(count.lang), read: pct(count.read), listen: pct(count.listen), all: doneParts / Math.max(1, course.lessons.length * PARTS) } };
+  return { parts, doneLessons, next, share: { lang: pct(count.lang), read: pct(count.read), listen: pct(count.listen), all: doneParts / Math.max(1, allParts) } };
 }
 
 /** Ngày học xong nếu mỗi ngày học `perDay` phần. Mỗi tuần 5 ngày học bài mới, thứ 7 kiểm tra lại, Chủ nhật nghỉ. */

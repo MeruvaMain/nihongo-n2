@@ -28,7 +28,7 @@ export default function Choose() {
     <main className="choose">
       <h1>Hôm nay học tiếng gì?</h1>
       <div className="choose-cards">
-        {card('ja', '日本語', 'Tiếng Nhật', 'N3 → N1', <Scene id={landmarkOf(settings.landmark, todayKey()).id} />)}
+        {card('ja', '日本語', 'Tiếng Nhật', 'N5 → N1', <Scene id={landmarkOf(settings.landmark, todayKey()).id} />)}
         {card('zh', '中文', 'Tiếng Trung', 'HSK 1, từ số 0', <Scene id="greatwall" />)}
       </div>
       <label className="choose-always">

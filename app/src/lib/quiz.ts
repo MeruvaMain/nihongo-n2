@@ -88,13 +88,18 @@ export const fromQuestion = (q: Question): Mcq => ({
   level: questionLevel(q)
 });
 
-function distractors<T>(pool: T[], self: T, key: (t: T) => string, n = 3, rnd = Math.random): string[] {
+/** Các nghĩa rời của một mục, bỏ ghi chú trong ngoặc: "bố (mình)" và "bố" là một. */
+const senses = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,/]/).map((x) => x.trim()).filter(Boolean);
+/** Có nghĩa chung thì lựa chọn "sai" cũng đúng. */
+export const sameSense = (a: string, b: string) => { const x = new Set(senses(a)); return senses(b).some((s) => x.has(s)); };
+
+function distractors<T>(pool: T[], self: T, key: (t: T) => string, n = 3, rnd = Math.random, clash: (a: string, b: string) => boolean = () => false): string[] {
   const own = key(self);
   const seen = new Set([own]);
   const out: string[] = [];
   for (const t of shuffle(pool, rnd)) {
     const k = key(t);
-    if (!seen.has(k)) {
+    if (!seen.has(k) && !clash(own, k)) {
       seen.add(k);
       out.push(k);
       if (out.length === n) break;
@@ -113,11 +118,24 @@ const firstMeaning = (v: Vocab) => v.meaningVi.join('; ');
 const untranslated = (x: { source: string }) => x.source === 'tanos' || x.source === 'kanjidic-en';
 const sameLang = <T extends { source: string }>(pool: T[], self: T) => pool.filter((p) => untranslated(p) === untranslated(self));
 
+/** Mục của giáo trình N5–N4 chỉ trộn với nhau, không lấy lựa chọn từ N3–N1. */
+const sameTrack = <T extends { unit?: number }>(pool: T[], self: T) => (self.unit ? pool.filter((p) => p.unit) : pool);
+/** Lựa chọn cho câu hỏi cách đọc: không lấy cách đọc khác của chính từ đó, cùng đuôi kana, dài gần bằng nhau để không đoán được nhờ hình dạng. */
+function readingPool(pool: Vocab[], v: Vocab) {
+  const all = pool.filter((p) => p.kanji.length && p.word !== v.word);
+  const tail = v.word.match(/[ぁ-ゖ]$/)?.[0];
+  const enough = (list: Vocab[]) => new Set(list.map((p) => p.reading)).size > 3;
+  const same = tail ? all.filter((p) => p.reading.endsWith(tail)) : [];
+  const base = enough(same) ? same : all;
+  const near = base.filter((p) => Math.abs(p.reading.length - v.reading.length) < 2 && p.reading !== v.reading);
+  return enough(near) ? near : base;
+}
+
 export function vocabMeaningQ(v: Vocab, pool: Vocab[]): Mcq | null {
   return build(
     { id: `gen-vm-${v.id}`, skill: 'vocab', format: 'meaning', stem: withRuby(v.word, v.reading), prompt: 'Nghĩa của từ này là gì?', explanationVi: `${v.word}（${v.reading}）: ${firstMeaning(v)}${v.hanViet ? ` – ${v.hanViet}` : ''}`, refId: v.id },
     firstMeaning(v),
-    distractors(sameLang(pool, v), v, firstMeaning)
+    distractors(sameTrack(sameLang(pool, v), v), v, firstMeaning, 3, Math.random, sameSense)
   );
 }
 
@@ -126,7 +144,7 @@ export function vocabReadingQ(v: Vocab, pool: Vocab[]): Mcq | null {
   return build(
     { id: `gen-vr-${v.id}`, skill: 'vocab', format: 'kanji-reading', stem: v.word, prompt: 'Cách đọc đúng là?', explanationVi: `${v.word} đọc là ${v.reading} (${firstMeaning(v)}).`, refId: v.id },
     v.reading,
-    distractors(pool.filter((p) => p.kanji.length), v, (x) => x.reading)
+    distractors(readingPool(sameTrack(pool, v), v), v, (x) => x.reading)
   );
 }
 
@@ -135,7 +153,7 @@ export function kanjiQ(k: Kanji, pool: Kanji[]): Mcq | null {
   return build(
     { id: `gen-k-${k.id}`, skill: 'kanji', format: 'kanji-meaning', stem: k.char, prompt: 'Âm Hán Việt và nghĩa của chữ này?', explanationVi: `${k.char}: ${label(k)}. On: ${k.on.join('、') || '—'} / Kun: ${k.kun.join('、') || '—'}`, refId: k.id },
     label(k),
-    distractors(sameLang(pool, k), k, label)
+    distractors(sameTrack(sameLang(pool, k), k), k, label)
   );
 }
 
@@ -143,7 +161,7 @@ export function grammarMeaningQ(g: Grammar, pool: Grammar[]): Mcq | null {
   return build(
     { id: `gen-g-${g.id}`, skill: 'grammar', format: 'grammar-meaning', stem: g.pattern, prompt: 'Mẫu ngữ pháp này nghĩa là gì?', explanationVi: `${g.pattern}: ${g.meaningVi}. ${g.nuance}`, refId: g.id },
     g.meaningVi,
-    distractors(pool, g, (x) => x.meaningVi)
+    distractors(sameTrack(pool, g), g, (x) => x.meaningVi, 3, Math.random, sameSense)
   );
 }
 

@@ -1,6 +1,7 @@
 // Ghép Kanji: data/curated/kanji-vi/*.csv + liên kết từ vựng đã build → data/build/kanji-<level>.json
 import type { Kanji, Vocab } from '../app/src/lib/types';
 import { readFileSync } from 'node:fs';
+import { basicKanji } from './basic-source';
 import { DATA_LICENSE, levelFromId, listFiles, p, readCsv, readJson, splitList, writeJson } from './common';
 
 const vocab: Vocab[] = listFiles(p('data/build'), '.json')
@@ -45,6 +46,7 @@ for (const file of listFiles(p('data/curated/kanji-vi'), '.csv')) {
     });
   }
 }
+out.push(...basicKanji(out, vocab));
 const byLevel = Object.groupBy(out, (k) => k.jlpt.toLowerCase());
 for (const [lvl, items] of Object.entries(byLevel)) writeJson(p(`data/build/kanji-${lvl}.json`), items);
 console.log(`build-kanji: ${out.length} chữ`);

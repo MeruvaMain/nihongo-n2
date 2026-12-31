@@ -17,8 +17,9 @@ const { errors } = checkExtra(x, dict);
 if (errors.length) { console.error(`build-extra: ${errors.length} lỗi\n${errors.join('\n')}`); process.exit(1); }
 
 const pack = <T,>(re: RegExp) => listFiles(p('data/build'), '.json').filter((f) => re.test(f)).flatMap((f) => readJson<T[]>(f));
-const vocab = pack<Vocab>(/vocab-n\d\.json$/);
-const grammar = listFiles(p('data/build'), '.json').filter((f) => /grammar-n\d\.json$/.test(f)).flatMap((f) => readJson<Grammar[]>(f));
+// từ và mẫu của giáo trình N5–N4 (có unit) đã có ví dụ riêng, không ghép thêm
+const vocab = pack<Vocab>(/vocab-n\d\.json$/).filter((v) => !v.unit);
+const grammar = listFiles(p('data/build'), '.json').filter((f) => /grammar-n\d\.json$/.test(f)).flatMap((f) => readJson<Grammar[]>(f)).filter((g) => !g.unit);
 
 // Nguồn câu: kho mở rộng, ví dụ ngữ pháp, ví dụ của từ khác. Hai loại sau đã có sẵn trong app nên chỉ ghi chỗ tìm.
 const lines: (Line & { ref?: string })[] = [

@@ -1,4 +1,5 @@
 import type { AppCtx } from '../lib/app-context';
+import { isBasic } from '../lib/course';
 import { fromQuestion, grammarMeaningQ, kanjiQ, listeningQ, shuffle, shuffleOptions, vocabMeaningQ, vocabReadingQ, type Mcq } from '../lib/quiz';
 import type { Example, Skill } from '../lib/types';
 
@@ -14,8 +15,10 @@ export function mockReadingIds(store: AppCtx['store']) {
 /** Nội dung của tuần (đã lọc nháp). Nếu tuần chưa có dữ liệu thì dùng mọi mục tới tuần hiện tại. */
 export function weekItems(ctx: AppCtx, week = ctx.week) {
   const { store, usable } = ctx;
-  const pick = <T extends { week: number; reviewed: boolean }>(m: Map<string, T>) => {
-    const all = [...m.values()].filter(usable);
+  // số bài N5–N4 và số tuần N3–N1 là hai thang khác nhau
+  const basic = isBasic(ctx.settings.level);
+  const pick = <T extends { week: number; unit?: number; reviewed: boolean }>(m: Map<string, T>) => {
+    const all = [...m.values()].filter((x) => !!x.unit === basic && usable(x));
     const exact = all.filter((x) => x.week === week);
     return exact.length ? exact : all.filter((x) => x.week <= week);
   };

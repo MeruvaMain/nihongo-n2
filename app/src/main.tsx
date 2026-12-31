@@ -34,7 +34,7 @@ function Root() {
   const lang = langOf('#' + path);
   useEffect(() => {
     if (lang) enterLang(lang);
-    document.title = lang === 'zh' ? 'Tiếng Trung HSK 1' : lang ? 'Nihongo N3 → N1' : 'Học tiếng Nhật, tiếng Trung';
+    document.title = lang === 'zh' ? 'Tiếng Trung HSK 1' : lang ? 'Nihongo N5 → N1' : 'Học tiếng Nhật, tiếng Trung';
   }, [lang]);
   if (lang === 'ja') return <App />;
   return <Suspense fallback={<div className="splash" />}>{lang ? <ZhApp path={path.slice(3) || '/'} /> : <Choose />}</Suspense>;

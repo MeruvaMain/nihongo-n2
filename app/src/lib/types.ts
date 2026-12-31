@@ -1,6 +1,6 @@
 // Kiểu dữ liệu dùng chung cho app và script dữ liệu.
 
-export type Level = 'N4' | 'N3' | 'N2' | 'N1';
+export type Level = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 
 export interface Example {
   ja: string; // có thể chứa furigana dạng 漢字[かんじ]
@@ -26,6 +26,8 @@ export interface Vocab {
   examples: Example[];
   topics: string[];
   week: number;
+  /** Bài trong giáo trình N5–N4 (1–25: N5, 26–50: N4). Không có = nội dung N3–N1 và phần kính ngữ học cùng N3. */
+  unit?: number;
   source: string;
   license?: string;
   reviewed: boolean;
@@ -45,6 +47,8 @@ export interface Kanji {
   /** Từ cơ bản N5–N4 chứa chữ này (không thuộc kho từ vựng đang học) */
   basicWords?: { word: string; reading: string; meaningVi: string }[];
   week: number;
+  /** Bài trong giáo trình N5–N4 (1–25: N5, 26–50: N4). Không có = nội dung N3–N1 và phần kính ngữ học cùng N3. */
+  unit?: number;
   source: string;
   license?: string;
   reviewed: boolean;
@@ -60,6 +64,8 @@ export interface Grammar {
   confusedWith: string[];
   examples: Example[];
   week: number;
+  /** Bài trong giáo trình N5–N4 (1–25: N5, 26–50: N4). Không có = nội dung N3–N1 và phần kính ngữ học cùng N3. */
+  unit?: number;
   source: string;
   reviewed: boolean;
 }
@@ -83,6 +89,8 @@ export interface Reading {
   vocabIds: string[];
   glossary: GlossaryEntry[];
   week: number;
+  /** Bài trong giáo trình N5–N4 (1–25: N5, 26–50: N4). Không có = nội dung N3–N1 và phần kính ngữ học cùng N3. */
+  unit?: number;
   body: string;
   source: string;
   reviewed: boolean;
@@ -103,6 +111,8 @@ export interface Question {
   answer: number;
   explanationVi: string;
   week: number;
+  /** Bài trong giáo trình N5–N4 (1–25: N5, 26–50: N4). Không có = nội dung N3–N1 và phần kính ngữ học cùng N3. */
+  unit?: number;
   source: string;
   reviewed: boolean;
 }
@@ -117,11 +127,24 @@ export interface CurriculumWeek {
   mistakesReview?: boolean;
 }
 
+/** Một bài của giáo trình N5–N4. */
+export interface BasicUnit {
+  unit: number;
+  vi: string;
+  ja: string;
+  vocab: string[];
+  kanji: string[];
+  grammar: string[];
+  questions: string[];
+}
+
 export interface Curriculum {
   start: string;
   exam: string;
   phases: { phase: number; name: string; weeks: [number, number]; level: Level }[];
   weeks: CurriculumWeek[];
+  /** Danh sách bài N5–N4. Dữ liệu cũ còn lưu trong máy có thể chưa có. */
+  basic?: BasicUnit[];
 }
 
 export interface Manifest {

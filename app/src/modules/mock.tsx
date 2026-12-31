@@ -19,8 +19,21 @@ const SECTIONS: { key: SectionKey; title: string; vi: string }[] = [
 const sectionOf = (q: Question): SectionKey => (q.skill === 'reading' ? 'read' : q.skill === 'listening' ? 'listen' : 'lang');
 /** Phút gợi ý: ~1 phút/câu kiến thức, ~2,5 phút/câu đọc, ~2 phút/câu nghe. */
 const minutesFor = (qs: Question[]) => Math.round(qs.reduce((s, q) => s + (sectionOf(q) === 'read' ? 2.5 : sectionOf(q) === 'listen' ? 2 : 1), 0));
-/** Điểm đỗ theo cấp: tổng / tối thiểu mỗi phần (thang 180, 3 phần × 60). */
-const PASS: Record<string, { total: number; min: number }> = { N3: { total: 95, min: 19 }, N2: { total: 90, min: 19 }, N1: { total: 100, min: 19 } };
+/** Điểm đỗ theo cấp: tổng / tối thiểu mỗi phần thang 60. Đề N5, N4 gộp kiến thức ngôn ngữ và đọc thành một phần 120 điểm, cần 38. */
+const PASS: Record<string, { total: number; min: number; joined?: number }> = { N5: { total: 80, min: 19, joined: 38 }, N4: { total: 90, min: 19, joined: 38 }, N3: { total: 95, min: 19 }, N2: { total: 90, min: 19 }, N1: { total: 100, min: 19 } };
+
+type Score = Record<SectionKey, { ok: number; n: number }>;
+/** Quy điểm theo cách chia phần của đề thật. */
+function scale(level: string, score: Score) {
+  const row = (title: string, ok: number, n: number, max: number, min: number) => ({ title, ok, n, max, min, pts: n ? Math.round((max * ok) / n) : 0 });
+  const pass = PASS[level] ?? PASS.N3;
+  const { lang, read, listen } = score;
+  const rows = pass.joined
+    ? [row('言語知識・読解', lang.ok + read.ok, lang.n + read.n, 120, pass.joined), row(SECTIONS[2].title, listen.ok, listen.n, 60, pass.min)]
+    : SECTIONS.map((s) => row(s.title, score[s.key].ok, score[s.key].n, 60, pass.min));
+  const total = rows.reduce((a, r) => a + r.pts, 0);
+  return { rows, total, need: pass.total, passed: total >= pass.total && rows.every((r) => !r.n || r.pts >= r.min) };
+}
 
 /** Thứ tự dạng câu trong đề JLPT. */
 const FORMAT_ORDER = [
@@ -30,8 +43,20 @@ const FORMAT_ORDER = [
   'listen-task', 'listen-point', 'listen-gist', 'listen-say', 'listen-reply', 'listen-integrated'
 ];
 const fmtIndex = (f: string) => (FORMAT_ORDER.indexOf(f) + 1 || 99);
-/** Số câu mỗi dạng của đề JLPT (bản 2010–nay). */
+/** Số câu mỗi dạng của đề JLPT (bản 2010–nay). N5, N4 chưa có câu đoạn văn điền từ và tìm thông tin nên bù bằng dạng gần nhất. */
 const BLUEPRINT: Record<string, [string, number][]> = {
+  N5: [
+    ['kanji-reading', 7], ['kanji-write', 5], ['context', 8], ['paraphrase', 1],
+    ['grammar-select', 12], ['grammar-order', 5],
+    ['reading-short', 6],
+    ['listen-task', 7], ['listen-point', 6], ['listen-say', 5], ['listen-reply', 6]
+  ],
+  N4: [
+    ['kanji-reading', 8], ['kanji-write', 6], ['context', 10], ['paraphrase', 3],
+    ['grammar-select', 17], ['grammar-order', 5],
+    ['reading-short', 8],
+    ['listen-task', 8], ['listen-point', 7], ['listen-say', 4], ['listen-reply', 8]
+  ],
   N3: [
     ['kanji-reading', 8], ['kanji-write', 6], ['context', 11], ['paraphrase', 5], ['usage', 5],
     ['grammar-select', 13], ['grammar-order', 5], ['grammar-passage', 5],
@@ -52,7 +77,7 @@ const BLUEPRINT: Record<string, [string, number][]> = {
   ]
 };
 /** Số đề đầy đủ mỗi cấp; câu hỏi chia luân phiên giữa các đề để ít trùng nhau. N1 mới đủ câu cho một đề. */
-const FULL_COUNT: Record<string, number> = { N3: 2, N2: 2, N1: 1 };
+const FULL_COUNT: Record<string, number> = { N5: 1, N4: 1, N3: 2, N2: 2, N1: 1 };
 
 const hash = (s: string) => [...s].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
 /** Cấp của câu hỏi, cùng quy tắc với scripts/build-content.ts. */
@@ -101,18 +126,18 @@ const levelOf = (set: string) => (set.match(/-(n\d)-/)?.[1] ?? 'n3').toUpperCase
 const setTitle = (set: string) => `${set.startsWith('full-') ? 'Đề đầy đủ' : 'Đề rút gọn'} ${levelOf(set)} – số ${set.split('-').pop()}`;
 
 export function MockPage({ id }: { id?: string }) {
-  const { store } = useApp();
+  const { store, settings } = useApp();
   const sets = useMemo(() => mockSets(store), [store]);
   const attempts = useLiveQuery(() => db.attempts.where('kind').equals('mock').toArray(), []);
   if (id && sets.has(id)) return <MockRun set={id} questions={sets.get(id)!} />;
   return (
     <Page title="Thi thử" back="/more" wide>
       <p className="small muted">
-        "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (N3 khoảng 100 câu, N2 khoảng 107 câu, N1 khoảng 100 câu), ghép từ kho câu hỏi. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 60 điểm mỗi phần để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
+        "Đề đầy đủ" có đúng số câu từng dạng như đề JLPT thật (khoảng 100 câu), ghép từ kho câu hỏi; riêng N5 và N4 gần đúng số câu, chưa có dạng đoạn văn điền từ và tìm thông tin. "Đề rút gọn" khoảng 45 câu. Làm liền một lượt, không xem lại tài liệu. Điểm quy đổi về thang 180 để so với điểm đỗ. Phần nghe dùng giọng đọc của máy.
       </p>
       {!sets.size && <Empty>Chưa có đề thi thử.</Empty>}
       <ul className="list cols">
-        {[...sets.entries()].map(([set, qs]) => {
+        {[...sets.entries()].sort((a, b) => Number(levelOf(b[0]) === settings.level) - Number(levelOf(a[0]) === settings.level)).map(([set, qs]) => {
           const doing = loadSaved(set, qs.length);
           const last = attempts?.filter((a) => a.refId === set).sort((a, b) => b.ts - a.ts)[0];
           return (
@@ -131,7 +156,7 @@ export function MockPage({ id }: { id?: string }) {
 }
 
 /** Bài thi đang làm dở, để lỡ thoát ra vẫn làm tiếp được. */
-type Saved = { i: number; score: Record<SectionKey, { ok: number; n: number }>; sec: number };
+type Saved = { i: number; score: Score; sec: number };
 const savedKey = (set: string) => ownKey(`mock-progress:${set}`);
 function loadSaved(set: string, total: number): Saved | null {
   try {
@@ -163,34 +188,31 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
   }, [questions, store]);
   const [saved] = useState(() => loadSaved(set, questions.length));
   const [i, setI] = useState(saved?.i ?? 0);
-  const [score, setScore] = useState<Record<SectionKey, { ok: number; n: number }>>(saved?.score ?? { lang: { ok: 0, n: 0 }, read: { ok: 0, n: 0 }, listen: { ok: 0, n: 0 } });
+  const [score, setScore] = useState<Score>(saved?.score ?? { lang: { ok: 0, n: 0 }, read: { ok: 0, n: 0 }, listen: { ok: 0, n: 0 } });
   const [done, setDone] = useState(false);
   const clock = useStopwatch(!done);
   const base = saved?.sec ?? 0;
   const limit = minutesFor(questions) * 60;
 
   if (done) {
-    const scaled = SECTIONS.map((s) => ({ ...s, ...score[s.key], pts: score[s.key].n ? Math.round((60 * score[s.key].ok) / score[s.key].n) : 0 }));
-    const total = scaled.reduce((a, s) => a + s.pts, 0);
-    const pass = PASS[levelOf(set)] ?? PASS.N3;
-    const passed = total >= pass.total && scaled.every((s) => !s.n || s.pts >= pass.min);
+    const { rows, total, need, passed } = scale(levelOf(set), score);
     return (
       <Page title={setTitle(set)} back="/mock">
         <div className="card center">
           <div className="score">{total}/180</div>
           <p className={passed ? 'ok' : 'warn'}>
-            {passed ? 'Đạt' : 'Chưa đạt'} – cần tổng ≥ {pass.total} và mỗi phần ≥ {pass.min}. Thời gian: {mmss(base + clock.get())} / gợi ý {mmss(limit)}.
+            {passed ? 'Đạt' : 'Chưa đạt'} – cần tổng ≥ {need}{rows.length > 2 ? ` và mỗi phần ≥ ${rows[0].min}` : `, ngôn ngữ và đọc ≥ ${rows[0].min}, nghe ≥ ${rows[1].min}`}. Thời gian: {mmss(base + clock.get())} / gợi ý {mmss(limit)}.
           </p>
           <table className="mock-result">
             <tbody>
-              {scaled.map((s) => (
-                <tr key={s.key}>
+              {rows.map((s) => (
+                <tr key={s.title}>
                   <th lang="ja">{s.title}</th>
                   <td>
                     {s.ok}/{s.n} câu
                   </td>
                   <td>
-                    <b>{s.pts}</b>/60
+                    <b>{s.pts}</b>/{s.max}
                   </td>
                 </tr>
               ))}
@@ -233,8 +255,7 @@ function MockRun({ set, questions }: { set: string; questions: Question[] }) {
             setDone(true);
             localStorage.removeItem(savedKey(set));
             const correct = Object.values(next).reduce((a, s) => a + s.ok, 0);
-            const pts = SECTIONS.reduce((a, s) => a + (next[s.key].n ? Math.round((60 * next[s.key].ok) / next[s.key].n) : 0), 0);
-            void recordAttempt({ kind: 'mock', refId: set, correct, total: items.length, seconds: base + clock.get(), score: pts });
+            void recordAttempt({ kind: 'mock', refId: set, correct, total: items.length, seconds: base + clock.get(), score: scale(levelOf(set), next).total });
           } else {
             setI(i + 1);
             localStorage.setItem(savedKey(set), JSON.stringify({ i: i + 1, score: next, sec: base + clock.get() } satisfies Saved));

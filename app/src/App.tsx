@@ -8,11 +8,12 @@ import { db } from './lib/db';
 import { setFuzz } from './lib/fsrs';
 import { accentVars, landmarkOf } from './lib/landmarks';
 import { studyWeek, TOTAL_WEEKS, weekOf } from './lib/scheduler';
-import { useSettings, type Settings } from './lib/settings';
+import { applyStartLevel, useSettings, type Settings } from './lib/settings';
 import { AlikeDetail, AlikeList, LifeDetail, LifeList, MonthsPage, SetDetail, SetsList } from './modules/extra';
 import { GrammarDetail, GrammarList } from './modules/grammar';
 import { KanjiDetail, KanjiList, MorePage, SearchPage, VocabDetail, VocabList } from './modules/library';
-import { LearnHome, LearnPage, LessonsPage } from './modules/lesson';
+import { LearnHome, LearnPage, LessonPage, LessonsPage } from './modules/lesson';
+import { KanaPage } from './modules/kana';
 import { MistakesPage } from './modules/mistakes';
 import { KanjiPopup } from './lib/kanji-popup';
 import { DrillPage } from './modules/drill';
@@ -151,8 +152,12 @@ function Route({ path }: { path: string }) {
       return <LearnHome />;
     case 'lessons':
       return <LessonsPage />;
+    case 'lesson':
+      return <LessonPage key={b} id={b} />;
+    case 'kana':
+      return <KanaPage />;
     case 'learn':
-      return <LearnPage key={path} id={b} />;
+      return <LearnPage key={path} id={b} part={Number(path.split('/')[3]) || undefined} />;
     case 'more':
       return <MorePage />;
     case 'reading':
@@ -222,6 +227,7 @@ export function App() {
     addEventListener(REPLACED, f);
     return () => removeEventListener(REPLACED, f);
   }, [reload]);
+  useEffect(() => void applyStartLevel(), []);
   useEffect(() => {
     // chưa chọn khung: mở bảng 11 khung một lần, có nút để sau
     if (path === '/' && !memberId && !localStorage.getItem(TEAM_SEEN)) location.replace('#/team');
@@ -231,7 +237,7 @@ export function App() {
   const week = useLiveQuery(async () => {
     if (!store || !level) return undefined;
     const introduced = new Set((await db.cards.where('kind').equals('grammar').toArray()).map((c) => c.itemId));
-    return studyWeek([...store.grammar.values()].filter((g) => inLevel(g.level, level) && (g.reviewed || includeDraft)), introduced);
+    return studyWeek([...store.grammar.values()].filter((g) => inLevel(g, level) && (g.reviewed || includeDraft)), introduced);
   }, [store, includeDraft, level]);
   const course = useMemo(() => store && level && buildCourse(store, level, (x) => x.reviewed || includeDraft), [store, level, includeDraft]);
 
@@ -300,10 +306,10 @@ export function App() {
         <nav className="tabbar">
           <div className="brand" aria-hidden="true">
             <b className="ja">日本語</b>
-            <small>N3 → N1</small>
+            <small>N5 → N1</small>
           </div>
           {NAV.map(([to, icon, label]) => {
-            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/lessons', '/more', '/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write', '/life', '/alike', '/sets', '/months'].includes(tab));
+            const on = to === '/' ? tab === '/' : tab === to || (to === '/settings' && tab === '/places') || (to === '/library' && ['/lessons', '/lesson', '/kana', '/more', '/vocab', '/kanji', '/grammar', '/reading', '/mistakes', '/review', '/drill', '/mock', '/listen', '/verbs', '/weak', '/write', '/life', '/alike', '/sets', '/months'].includes(tab));
             return (
               <a key={to} href={`#${to}`} className={on ? 'on' : ''}>
                 <span className="ja">{icon}</span>

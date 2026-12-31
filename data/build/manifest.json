@@ -1,8 +1,25 @@
 {
- "dataVersion": "2026.12.31-51d3b817",
- "builtAt": "2026-12-31T06:08:13.309Z",
+ "dataVersion": "2026.12.31-65fc2522",
+ "builtAt": "2026-12-31T10:08:21.189Z",
  "curriculum": "curriculum.json",
  "packs": {
+  "n5": {
+   "level": "N5",
+   "files": {
+    "vocab": "vocab-n5.json",
+    "kanji": "kanji-n5.json",
+    "grammar": "grammar-n5.json",
+    "reading": "reading-n5.json",
+    "questions": "questions-n5.json"
+   },
+   "counts": {
+    "vocab": 833,
+    "kanji": 93,
+    "grammar": 115,
+    "reading": 25,
+    "questions": 316
+   }
+  },
   "n4": {
    "level": "N4",
    "files": {
@@ -13,11 +30,11 @@
     "questions": "questions-n4.json"
    },
    "counts": {
-    "vocab": 40,
-    "kanji": 0,
-    "grammar": 16,
-    "reading": 0,
-    "questions": 83
+    "vocab": 551,
+    "kanji": 121,
+    "grammar": 109,
+    "reading": 25,
+    "questions": 388
    }
   },
   "n3": {

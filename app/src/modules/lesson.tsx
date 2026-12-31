@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { Page, QuizRunner, SpeakButton, useStopwatch } from '../components';
 import { GrammarScenes } from '../grammar-scene';
 import { go, useApp, type AppCtx } from '../lib/app-context';
-import { COURSE_LEVELS, courseProgress, finishDate, partRef, PARTS, partsOn, type CourseLevel, type CourseProgress, type Lesson } from '../lib/course';
+import { COURSE_LEVELS, courseProgress, finishDate, isBasic, itemsIn, partRef, partsOn, type CourseLevel, type CourseProgress, type Lesson, type LessonPart } from '../lib/course';
 import { db } from '../lib/db';
 import type { CardKind } from '../lib/fsrs';
 import { addStudySeconds, closeEmptyReview, gradeNew, introduce, markKnown, recordAttempt } from '../lib/progress';
@@ -16,8 +16,8 @@ import { speak } from '../lib/tts';
 import { Daruma, Petals, Picture, StrokeWriter } from '../visuals';
 import { fileQuestions } from './content-helpers';
 
-export const PART_NAME = ['Từ mới', 'Từ mới', 'Luyện đề'];
-const STAGE = 10; // số bài mỗi chặng
+const KIND_NAME: Record<LessonPart['kind'], string> = { words: 'Từ mới', grammar: 'Ngữ pháp', exam: 'Luyện đề' };
+export const partName = (x: { lesson: Lesson; part: number }) => KIND_NAME[x.lesson.parts[x.part].kind];
 
 export interface CourseState extends CourseProgress {
   have: ReadonlySet<string>;
@@ -59,10 +59,10 @@ export function LevelPick() {
   );
 }
 
-/** Ba phần của một bài: phần đã xong, phần đang tới, phần còn lại. */
+/** Các phần của một bài: phần đã xong, phần đang tới, phần còn lại. */
 export function PartDots({ parts, at }: { parts: boolean[]; at?: number }) {
   return (
-    <span className="part-dots" aria-hidden="true">
+    <span className={`part-dots ${parts.length > 5 ? 'many' : ''}`} aria-hidden="true">
       {parts.map((d, i) => (
         <i key={i} className={i === at ? 'on' : d ? 'past' : ''} />
       ))}
@@ -71,16 +71,19 @@ export function PartDots({ parts, at }: { parts: boolean[]; at?: number }) {
 }
 
 const summary = (l: Lesson) =>
-  [
-    `${l.study[0].vocab.length + l.study[1].vocab.length} từ`,
-    l.study[0].kanji.length + l.study[1].kanji.length > 0 && `${l.study[0].kanji.length + l.study[1].kanji.length} Kanji`,
-    l.grammar.length > 0 && `${l.grammar.length} ngữ pháp`,
-    l.questions.length > 0 && `${l.questions.length} câu đề`
-  ]
+  (
+    [
+      ['vocab', 'từ'],
+      ['kanji', 'Kanji'],
+      ['grammar', 'ngữ pháp'],
+      ['questions', 'câu đề']
+    ] as const
+  )
+    .map(([k, name]) => itemsIn(l, k).length > 0 && `${itemsIn(l, k).length} ${name}`)
     .filter(Boolean)
     .join(' · ');
 
-const NEXT_LEVEL: Partial<Record<CourseLevel, CourseLevel>> = { N3: 'N2', N2: 'N1' };
+const NEXT_LEVEL: Partial<Record<CourseLevel, CourseLevel>> = { N5: 'N4', N4: 'N3', N3: 'N2', N2: 'N1' };
 
 export function LearnHome() {
   const { settings, course, today } = useApp();
@@ -102,15 +105,18 @@ export function LearnHome() {
           {c.next ? (
             <>
               <div className="lesson-no">
-                Bài <b>{c.next.lesson.no}</b>
-                <span className="muted">/{total}</span>
+                Bài <b>{c.next.lesson.label}</b>
+                <span className="muted">/{course.lessons[total - 1].label}</span>
               </div>
+              {c.next.lesson.title && <LessonTitle t={c.next.lesson.title} />}
               <PartDots parts={c.parts[c.next.lesson.no - 1]} at={c.next.part} />
               <p className="muted">{summary(c.next.lesson)}</p>
               <button className="btn primary block big-start" onClick={() => go('/learn')}>
                 {c.share.all > 0 ? 'Học tiếp' : 'Bắt đầu học'}
               </button>
             </>
+          ) : !total ? (
+            <p className="muted">Đang tải bài học {settings.level}. Lần đầu cần có mạng.</p>
           ) : (
             <>
               <div className="lesson-no">Đã học hết {settings.level}</div>
@@ -125,9 +131,10 @@ export function LearnHome() {
               )}
             </>
           )}
-          <a className="small" href="#/lessons">
-            Xem tất cả {total} bài
-          </a>
+          <div className="learn-links small">
+            <a href="#/lessons">Xem tất cả {total} bài</a>
+            {settings.level === 'N5' && <a href="#/kana">Bảng chữ cái</a>}
+          </div>
         </section>
 
         <section className="card goal">
@@ -176,6 +183,13 @@ export function LearnHome() {
   );
 }
 
+const LessonTitle = ({ t }: { t: NonNullable<Lesson['title']> }) => (
+  <div className="lesson-title">
+    <b>{t.vi}</b>
+    <span className="ja muted" lang="ja">{t.ja}</span>
+  </div>
+);
+
 export function LessonsPage() {
   const { settings, course } = useApp();
   const c = useCourse();
@@ -185,20 +199,31 @@ export function LessonsPage() {
     at.current?.scrollIntoView({ block: 'center' });
   }, [ready, course]);
   if (!c) return null;
-  const stages = Math.ceil(course.lessons.length / STAGE);
+  const basic = isBasic(settings.level);
+  const size = basic ? 5 : 10; // số bài mỗi chặng
+  const stages = Math.ceil(course.lessons.length / size);
   return (
     <Page title={`Giáo trình ${settings.level}`} back="/library" wide right={<span className="small muted">{c.doneLessons}/{course.lessons.length} bài</span>}>
-      <div className="stages">
+      {basic && <p className="small muted">Thứ tự bài khớp sách Minna no Nihongo Sơ cấp {settings.level === 'N5' ? 'I' : 'II (bài 26–50)'}. Câu, từ và hội thoại do app tự soạn, không lấy từ sách.</p>}
+      <div className={`stages ${basic ? 'named' : ''}`}>
         {Array.from({ length: stages }, (_, s) => {
-          const list = course.lessons.slice(s * STAGE, (s + 1) * STAGE);
+          const list = course.lessons.slice(s * size, (s + 1) * size);
           return (
             <section key={s}>
               <h3>Chặng {s + 1}</h3>
-              <div className="lesson-grid">
+              <div className={basic ? 'lesson-rows' : 'lesson-grid'}>
                 {list.map((l) => {
                   const p = c.parts[l.no - 1];
                   const done = p.every(Boolean);
                   const now = c.next?.lesson.id === l.id;
+                  if (l.title)
+                    return (
+                      <button key={l.id} ref={now ? at : undefined} className={`${done ? 'done' : ''} ${now ? 'now' : ''}`} onClick={() => go(`/lesson/${l.id}`)}>
+                        <span className={`no ${done ? 'ok' : ''}`}>{l.label}</span>
+                        <LessonTitle t={l.title} />
+                        {done ? <span className="ok" aria-label="Đã xong">✓</span> : p.some(Boolean) && <span className="small muted">{p.filter(Boolean).length}/{p.length}</span>}
+                      </button>
+                    );
                   return (
                     <button key={l.id} ref={now ? at : undefined} className={`${done ? 'done' : ''} ${now ? 'now' : ''}`} aria-label={`Bài ${l.no}${done ? ', đã xong' : now ? ', đang học' : ''}`} onClick={() => go(`/learn/${l.id}`)}>
                       {done ? '✓' : l.no}
@@ -215,10 +240,103 @@ export function LessonsPage() {
   );
 }
 
+/** Một bài N5–N4: các phần để học, rồi toàn bộ từ, chữ, mẫu câu và bài đọc để xem lại như lật sách. */
+export function LessonPage({ id }: { id: string }) {
+  const { course, store, settings } = useApp();
+  const c = useCourse();
+  if (!c) return null;
+  const lesson = course.lessons.find((l) => l.id === id);
+  if (!lesson) return <Page title="Không tìm thấy bài" back="/lessons">—</Page>;
+  const done = c.parts[lesson.no - 1];
+  const at = done.indexOf(false);
+  const words = itemsIn(lesson, 'vocab').flatMap((v) => store.vocab.get(v) ?? []);
+  const kanji = itemsIn(lesson, 'kanji').flatMap((k) => store.kanji.get(k) ?? []);
+  const grammar = itemsIn(lesson, 'grammar').flatMap((g) => store.grammar.get(g) ?? []);
+  const readings = [...new Set(itemsIn(lesson, 'questions').map((q) => store.questions.get(q)?.refId))].flatMap((r) => store.reading.get(r ?? '') ?? []);
+  const inside = (p: LessonPart) =>
+    p.kind === 'words' ? p.vocab.slice(0, 4).map((v) => store.vocab.get(v)?.word).join('、') + '…' : p.kind === 'grammar' ? p.grammar.map((g) => store.grammar.get(g)?.pattern).join(' · ') : `${p.questions.length} câu: chữ, đọc, nghe`;
+  return (
+    <Page title={`${settings.level} · Bài ${lesson.label}`} back="/lessons" wide>
+      <div className="lesson-page">
+        <section>
+          <div className="card learn-now">
+            {lesson.title && <LessonTitle t={lesson.title} />}
+            <p className="muted">{summary(lesson)}</p>
+            <button className="btn primary block big-start" onClick={() => go(`/learn/${id}`)}>
+              {at < 0 ? 'Học lại từ đầu' : at ? 'Học tiếp' : 'Bắt đầu học'}
+            </button>
+          </div>
+          <ul className="list part-list">
+            {lesson.parts.map((p, i) => (
+              <li key={i} className={i === at ? 'now' : ''} onClick={() => go(`/learn/${id}/${i + 1}`)}>
+                <span className={`no ${done[i] ? 'ok' : 'muted'}`}>{done[i] ? '✓' : i + 1}</span>
+                <span className="grow">
+                  {KIND_NAME[p.kind]}
+                  <span className="ja small muted hit-sub" lang={p.kind === 'exam' ? undefined : 'ja'}>{inside(p)}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className="lesson-book">
+          <details>
+            <summary>Từ mới · {words.length}</summary>
+            <ul className="list">
+              {words.map((v) => (
+                <li key={v.id} onClick={() => go(`/vocab/${v.id}`)}>
+                  <span className="grow">
+                    <span className="ja" lang="ja">{v.word}</span> {v.reading !== v.word && <span className="ja small muted" lang="ja">{v.reading}</span>}
+                    <span className="small muted hit-sub">{v.meaningVi.join('; ')}</span>
+                  </span>
+                  <SpeakButton text={v.reading} />
+                </li>
+              ))}
+            </ul>
+          </details>
+          <details>
+            <summary>Kanji · {kanji.length}</summary>
+            <div className="kanji-grid">
+              {kanji.map((k) => (
+                <button key={k.id} className="kanji-cell" onClick={() => go(`/kanji/${k.id}`)}>
+                  <span className="ja">{k.char}</span>
+                  <small>{k.hanViet}</small>
+                </button>
+              ))}
+            </div>
+          </details>
+          <details open>
+            <summary>Ngữ pháp · {grammar.length}</summary>
+            <ul className="list">
+              {grammar.map((g) => (
+                <li key={g.id} onClick={() => go(`/grammar/${g.id}`)}>
+                  <span className="grow">
+                    <span className="ja" lang="ja">{g.pattern}</span>
+                    <span className="small muted hit-sub">{g.meaningVi}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </details>
+          {readings.map((r) => (
+            <details key={r.id}>
+              <summary>Bài đọc</summary>
+              <div className="card">
+                <b className="ja" lang="ja"><Ja text={r.title} furigana={settings.furigana} /></b>
+                <div className="reading-body ja"><Ja text={r.body} furigana={settings.furigana} /></div>
+                <SpeakButton text={r.body} />
+              </div>
+            </details>
+          ))}
+        </section>
+      </div>
+    </Page>
+  );
+}
+
 // ----- Chạy bài -----
 
 /** Toàn màn hình. Không có `id` thì học tiếp chỗ đang dừng. */
-export function LearnPage({ id }: { id?: string }) {
+export function LearnPage({ id, part: from }: { id?: string; /** Phần muốn học, đếm từ 1. Không có thì tiếp phần chưa xong đầu tiên. */ part?: number }) {
   const { course, settings } = useApp();
   const c = useCourse();
   const [cur, setCur] = useState<{ lesson: Lesson; part: number } | null>(null);
@@ -242,7 +360,7 @@ export function LearnPage({ id }: { id?: string }) {
     // chốt bài lúc mở; tiến độ đổi trong lúc học thì không nhảy sang bài khác
     if (!c || cur) return;
     const lesson = id && course.lessons.find((l) => l.id === id);
-    if (lesson) setCur({ lesson, part: Math.max(0, c.parts[lesson.no - 1].indexOf(false)) });
+    if (lesson) setCur({ lesson, part: from && lesson.parts[from - 1] ? from - 1 : Math.max(0, c.parts[lesson.no - 1].indexOf(false)) });
     else if (c.next) setCur(c.next);
     else location.replace('#/library');
   }, [ready]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -255,7 +373,7 @@ export function LearnPage({ id }: { id?: string }) {
     void recordAttempt({ kind: 'lesson', refId: partRef(lesson, part), ...r, seconds });
     setEnded(r);
   };
-  const next = part + 1 < PARTS && id ? { lesson, part: part + 1 } : c.next;
+  const next = part + 1 < lesson.parts.length && id ? { lesson, part: part + 1 } : c.next;
   const cont = () => {
     if (!next) return go('/library');
     setCur(next);
@@ -264,25 +382,25 @@ export function LearnPage({ id }: { id?: string }) {
     scrollTo(0, 0);
   };
   const enough = c.today >= c.goal;
-  const whole = part === PARTS - 1;
+  const whole = parts.every(Boolean);
   return (
     <div className="page lesson-run">
       <header className="block-head">
-        <button className="btn icon ghost" onClick={() => go(id ? '/lessons' : '/')} aria-label="Thoát">
+        <button className="btn icon ghost" onClick={() => go(!id ? '/' : lesson.title ? `/lesson/${id}` : '/lessons')} aria-label="Thoát">
           ✕
         </button>
         <b className="grow">
-          {settings.level} · Bài {lesson.no}
+          {settings.level} · Bài {lesson.label}
         </b>
         <PartDots parts={parts} at={ended ? undefined : part} />
       </header>
       {!ended ? (
-        <LessonPart key={run} lesson={lesson} part={part} have={c.have} onFinish={finish} />
+        <PartRun key={run} part={lesson.parts[part]} have={c.have} onFinish={finish} />
       ) : (
         <div className="session-end center">
           <Petals />
           <Daruma done size={132} />
-          <h2>{enough ? 'Đủ bài hôm nay!' : whole ? `Xong bài ${lesson.no}!` : 'Xong một phần!'}</h2>
+          <h2>{enough ? 'Đủ bài hôm nay!' : whole ? `Xong bài ${lesson.label}!` : 'Xong một phần!'}</h2>
           {ended.total > 0 && (
             <p className="muted">
               Đúng {ended.correct}/{ended.total} câu.{ended.correct < ended.total && ' Câu sai sẽ được hỏi lại.'}
@@ -303,7 +421,7 @@ export function LearnPage({ id }: { id?: string }) {
             ) : (
               <>
                 <button className="btn primary block" autoFocus onClick={cont}>
-                  Học tiếp: {PART_NAME[next.part]}
+                  Học tiếp: {partName(next)}
                 </button>
                 <button className="btn ghost" onClick={() => go('/')}>
                   Nghỉ ở đây
@@ -319,11 +437,7 @@ export function LearnPage({ id }: { id?: string }) {
 
 type Item = { kind: CardKind; id: string };
 
-function itemsOf(l: Lesson, part: number): Item[] {
-  if (part === PARTS - 1) return l.grammar.map((id) => ({ kind: 'grammar', id }));
-  const s = l.study[part];
-  return [...s.vocab.map((id): Item => ({ kind: 'vocab', id })), ...s.kanji.map((id): Item => ({ kind: 'kanji', id }))];
-}
+const itemsOf = (p: LessonPart): Item[] => [...p.vocab.map((id): Item => ({ kind: 'vocab', id })), ...p.kanji.map((id): Item => ({ kind: 'kanji', id })), ...p.grammar.map((id): Item => ({ kind: 'grammar', id }))];
 
 /** Mỗi mục vừa học một câu hỏi. Từ có Kanji thì xen kẽ hỏi nghĩa và cách đọc. */
 function itemQuiz({ store }: AppCtx, items: Item[]): Mcq[] {
@@ -339,15 +453,15 @@ function itemQuiz({ store }: AppCtx, items: Item[]): Mcq[] {
   });
 }
 
-function LessonPart({ lesson, part, have, onFinish }: { lesson: Lesson; part: number; have: ReadonlySet<string>; onFinish: (r: { correct: number; total: number }) => void }) {
+function PartRun({ part, have, onFinish }: { part: LessonPart; have: ReadonlySet<string>; onFinish: (r: { correct: number; total: number }) => void }) {
   const ctx = useApp();
   const { store, settings } = ctx;
-  const all = useMemo(() => itemsOf(lesson, part), [lesson, part]);
+  const all = useMemo(() => itemsOf(part), [part]);
   // chốt lúc mở phần: mục đã có thẻ ôn thì không dạy lại
   const [teach] = useState(() => all.filter((it) => !have.has(it.id)));
   const exam = useMemo(() => {
-    if (part !== PARTS - 1) return [];
-    const at = new Map(lesson.questions.map((id, i) => [id, i]));
+    if (!part.questions.length) return [];
+    const at = new Map(part.questions.map((id, i) => [id, i]));
     const order = { vocab: 0, kanji: 0, grammar: 1, listening: 2, reading: 3 };
     return fileQuestions(ctx, (q) => at.has(q.id)).sort((a, b) => order[a.skill] - order[b.skill] || at.get(a.id)! - at.get(b.id)!);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -356,7 +470,7 @@ function LessonPart({ lesson, part, have, onFinish }: { lesson: Lesson; part: nu
   const learned = useRef<Item[]>([]);
   const busy = useRef(false);
   // học lại bài cũ: không còn gì để dạy thì hỏi lại cả phần
-  const [quiz, setQuiz] = useState<Mcq[] | null>(() => (teach.length ? null : [...itemQuiz(ctx, part === PARTS - 1 ? [] : all), ...exam]));
+  const [quiz, setQuiz] = useState<Mcq[] | null>(() => (teach.length ? null : [...itemQuiz(ctx, part.kind === 'exam' ? [] : all), ...exam]));
 
   useEffect(() => {
     if (quiz && !quiz.length) onFinish({ correct: 0, total: 0 });
@@ -509,6 +623,7 @@ function Teach({ item, near }: { item: Item; near: Item[] }) {
     );
   }
   const g = store.grammar.get(item.id)!;
+  const basic = isBasic(settings.level);
   return (
     <>
       <div className="teach-main">
@@ -523,10 +638,12 @@ function Teach({ item, near }: { item: Item; near: Item[] }) {
         </div>
       </div>
       <GrammarScenes id={g.id} />
-      {g.examples[0] && <Ex e={g.examples[0]} />}
+      {/* người mới cần lời giải thích ngay, cấp trên thì để trong "Xem thêm" */}
+      {basic && <p className="teach-note">{g.nuance}</p>}
+      {g.examples.slice(0, basic ? 2 : 1).map((e) => <Ex key={e.ja} e={e} />)}
       <More>
-        <div>{g.nuance}</div>
-        {g.examples.slice(1).map((e) => <Ex key={e.ja} e={e} />)}
+        {!basic && <div>{g.nuance}</div>}
+        {g.examples.slice(basic ? 2 : 1).map((e) => <Ex key={e.ja} e={e} />)}
       </More>
     </>
   );

@@ -31,7 +31,7 @@ export function loadDict(): Dict {
     for (const k of w.kanji) for (const r of w.kana) if (r.appliesToKanji.includes('*') || r.appliesToKanji.includes(k.text)) learn(k.text, r.text);
   }
   for (const f of listFiles(p('data/build'), '.json').filter((f) => /vocab-n\d\.json$/.test(f)))
-    for (const v of readJson<Vocab[]>(f)) { learn(v.word, v.reading); kana.add(hira(v.reading)); }
+    for (const v of readJson<Vocab[]>(f)) if (!(v.unit && /.する$/.test(v.word))) { learn(v.word, v.reading); kana.add(hira(v.reading)); }
   for (const [w, r] of FINE) learn(w, r);
   interface Kd { literal: string; readingMeaning?: { groups: { readings: { type: string; value: string }[] }[] } | null }
   const VOICE: Record<string, string> = Object.fromEntries([...'かがきぎくぐけげこごさざしじすずせぜそぞただちぢつづてでとどはばひびふぶへべほぼ'].reduce<[string, string][]>((a, c, i, s) => (i % 2 ? a : [...a, [c, s[i + 1]]]), []));

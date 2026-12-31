@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import type { CourseLevel } from './course';
+import { COURSE_LEVELS, type CourseLevel } from './course';
 import { db, zhDb, type AppDb } from './db';
 
 /** Nhịp học: quyết định độ dài phiên và số mục mới mỗi ngày. */
@@ -105,6 +105,15 @@ export async function getSettings(d: AppDb = db): Promise<Settings> {
 export async function updateSettings(patch: Partial<Settings>, d: AppDb = db) {
   const cur = await getSettings(d);
   await d.settings.put({ key: 'settings', value: { ...cur, ...patch } });
+}
+
+/** Người mới nhận khung: lần mở đầu tiên vào thẳng giáo trình của cấp đã chọn. */
+const START_LEVEL = 'start-level';
+export const setStartLevel = (level: CourseLevel | null) => (level ? localStorage.setItem(START_LEVEL, level) : localStorage.removeItem(START_LEVEL));
+export async function applyStartLevel() {
+  const level = COURSE_LEVELS.find((l) => l === localStorage.getItem(START_LEVEL));
+  if (level) await updateSettings({ level });
+  setStartLevel(null);
 }
 
 export const setPace = (pace: Pace) => updateSettings({ pace, ...PACES[pace].numbers });

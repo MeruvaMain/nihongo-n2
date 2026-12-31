@@ -21,7 +21,28 @@ q-m2d2-: office 1,2,7,9,10 street 3 food 4,6 talk 5 home 8
 q-l-n1-: office 1,4,7-9,11,13,14,17-19,21,26-29 school 2 food 3,23 talk 5,6,15,16,25 home 10,30 counter 12,20 phone 22 street 24
 `;
 
+/** Bài nghe của giáo trình N5–N4: `nơi: bài-số câu …`. */
+const BASIC = `
+office: 1-12 1-13 5-14 6-13 7-12 9-12 11-12 13-12 14-11 15-11 16-13 18-11 18-12 19-11 22-12 24-12 24-13 25-11 26-10 27-11 28-12 29-11 30-12 31-12 32-11 32-12 35-11 36-11 37-13 39-11 39-12 40-11 41-12 43-11 45-11 46-10 47-11 48-11 48-12
+school: 2-12 2-13 6-12 8-13 10-12 12-12 15-12 19-12 20-11 26-11 27-12 31-13 36-12 37-14 38-12 41-13 45-12
+home: 7-13 17-13 20-12 21-13 23-12 25-12 30-11 34-11 34-12 42-11 44-14 47-12
+shop: 3-12 3-13 11-11 40-12 44-13
+food: 8-14 12-13 28-11 43-12
+street: 4-13 5-13 9-13 10-11 14-12 16-12 21-12 22-11 23-11 29-12 33-12 46-11
+counter: 4-12 17-12 35-12 49-11 49-12 50-14
+train: 38-11
+phone: 33-11 50-13
+plain: 13-11 42-10
+`;
+
 const table = new Map<string, Place>();
+for (const line of BASIC.trim().split('\n')) {
+  const [place, ids] = line.split(': ');
+  for (const id of ids.split(' ')) {
+    const [unit, no] = id.split('-');
+    table.set(`q-b${unit.padStart(2, '0')}-${Number(unit) <= 25 ? 'n5' : 'n4'}-${no}`, place as Place);
+  }
+}
 for (const line of RAW.trim().split('\n')) {
   const [group, rest] = line.split(': ');
   const words = rest.split(' ');

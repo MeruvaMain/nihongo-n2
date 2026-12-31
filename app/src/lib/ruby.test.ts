@@ -15,7 +15,7 @@ describe('furigana cho từ có đuôi kana', () => {
   });
   it('mọi từ trong kho: chữ giữ nguyên, ghép lại đúng cách đọc', () => {
     const miss: string[] = [];
-    for (const l of ['n4', 'n3', 'n2', 'n1'])
+    for (const l of ['n5', 'n4', 'n3', 'n2', 'n1'])
       for (const v of JSON.parse(fs.readFileSync(`data/build/vocab-${l}.json`, 'utf8')) as { word: string; reading: string }[]) {
         const s = withRuby(v.word, v.reading);
         expect(plain(s)).toBe(v.word);

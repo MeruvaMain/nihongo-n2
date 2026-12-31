@@ -4,7 +4,7 @@ import { useApp } from './lib/app-context';
 import { chime } from './lib/chime';
 import { PLACE_VI, placeOf, type Place } from './lib/listen-places';
 import type { Mcq } from './lib/quiz';
-import { Ja } from './lib/text';
+import { Ja, plain } from './lib/text';
 import { onSpeaking, parseLine, speak, stopSpeaking } from './lib/tts';
 
 interface Person { who: string; male: boolean }
@@ -81,7 +81,7 @@ export function ListenStage({ q, answered, correct }: { q: Mcq; answered: boolea
           {narrated && <span className="stage-narr">🔊</span>}
           {reply && answered && (
             <div className={`stage-say ${people.length > 1 ? 'right' : ''}`} lang="ja">
-              {q.options[q.answer]}
+              {plain(q.options[q.answer])}
             </div>
           )}
         </div>

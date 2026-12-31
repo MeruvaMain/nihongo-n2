@@ -152,8 +152,8 @@ export function selectDue<T extends CardLike>(cards: T[], kinds: CardLike['kind'
     .slice(0, Math.max(0, limit));
 }
 
-// N4 kính ngữ học cùng N3; hết N3 mới sang N2, rồi N1.
-const LEVEL_RANK: Record<string, number> = { n4: 0, n3: 0, n2: 1, n1: 2 };
+// Kính ngữ N4 (không có số bài) học cùng N3; hết N3 mới sang N2, rồi N1. Trong giáo trình N5–N4 thì theo số bài.
+const LEVEL_RANK: Record<string, number> = { n5: 0, n4: 0, n3: 0, n2: 1, n1: 2 };
 const rankOf = (id: string) => LEVEL_RANK[id.match(/-(n\d)-/)?.[1] ?? 'n3'] ?? 0;
 export function byStudyOrder(a: { id: string; week: number }, b: { id: string; week: number }) {
   return rankOf(a.id) - rankOf(b.id) || a.week - b.week || a.id.localeCompare(b.id);

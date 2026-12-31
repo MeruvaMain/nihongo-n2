@@ -3,10 +3,11 @@ import { useMemo, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { DraftTag, Empty, Page, mmss, useStopwatch } from '../components';
 import { go, useApp } from '../lib/app-context';
+import { COURSE_LEVELS } from '../lib/course';
 import { db } from '../lib/db';
 import { addStudySeconds, introduce, logAnswer, recordAttempt } from '../lib/progress';
 import { fromQuestion, shuffleOptions } from '../lib/quiz';
-import { parseFurigana, plain } from '../lib/text';
+import { Ja, parseFurigana, plain } from '../lib/text';
 import type { GlossaryEntry, Reading } from '../lib/types';
 import { isMockQ, mockReadingIds } from './content-helpers';
 
@@ -80,7 +81,7 @@ export function ReadingView({ reading }: { reading: Reading }) {
     for (const q of questions) {
       const ok = picks[q.id] === q.answer;
       if (ok) correct++;
-      await logAnswer({ skill: 'reading', correct: ok, refId: reading.id, questionId: q.questionId, label: plain(q.stem), detail: `Đáp án: ${q.options[q.answer]} – ${q.explanationVi}` });
+      await logAnswer({ skill: 'reading', correct: ok, refId: reading.id, questionId: q.questionId, label: plain(q.stem), detail: `Đáp án: ${plain(q.options[q.answer])} – ${q.explanationVi}` });
     }
     await recordAttempt({ kind: 'reading', refId: reading.id, correct, total: questions.length, seconds, unknownWords: [...unknown] });
     await addStudySeconds(seconds);
@@ -113,8 +114,8 @@ export function ReadingView({ reading }: { reading: Reading }) {
           ⏱ {mmss(submitted ? result!.seconds : watch.sec)} / {reading.targetMinutes}:00
         </span>
       </div>
-      <h2 className="ja">{reading.title}</h2>
-      {!submitted && <p className="small muted">Chế độ "đoán trước, tra sau": chạm vào từ không hiểu để đánh dấu. Nghĩa chỉ hiện sau khi nộp bài.</p>}
+      <h2 className="ja"><Ja text={reading.title} furigana={settings.furigana} /></h2>
+      {!submitted && reading.glossary.length > 0 && <p className="small muted">Chế độ "đoán trước, tra sau": chạm vào từ không hiểu để đánh dấu. Nghĩa chỉ hiện sau khi nộp bài.</p>}
       <div className="reading-body ja" data-nopop={submitted ? undefined : ''}>
         {spans.map((para, pi) => (
           <p key={pi}>
@@ -153,14 +154,14 @@ export function ReadingView({ reading }: { reading: Reading }) {
       {questions.map((q, qi) => (
         <div key={q.id} className="card" data-nopop={submitted ? undefined : ''}>
           <div className="ja">
-            {qi + 1}. {plain(q.stem)}
+            {qi + 1}. <Ja text={q.stem} furigana={settings.furigana} />
           </div>
           <div className="options">
             {q.options.map((o, i) => {
               const cls = submitted ? (i === q.answer ? 'right' : picks[q.id] === i ? 'wrong' : '') : picks[q.id] === i ? 'picked' : '';
               return (
                 <button key={i} className={`option ${cls}`} aria-disabled={submitted} onClick={() => !submitted && setPicks((p) => ({ ...p, [q.id]: i }))}>
-                  <span className="num">{i + 1}</span> <span lang="ja">{o}</span>
+                  <span className="num">{i + 1}</span> <Ja text={o} furigana={settings.furigana} />
                 </button>
               );
             })}
@@ -182,7 +183,7 @@ export function ReadingView({ reading }: { reading: Reading }) {
               Thời gian {mmss(result!.seconds)} (mục tiêu {reading.targetMinutes} phút)
             </div>
           </div>
-          <h3>Từ trong bài</h3>
+          {reading.glossary.length > 0 && <h3>Từ trong bài</h3>}
           <ul className="list">
             {reading.glossary.map((g) => {
               const has = g.vocabId && added?.has(g.vocabId);
@@ -211,22 +212,31 @@ export function ReadingView({ reading }: { reading: Reading }) {
 }
 
 export function ReadingList() {
-  const { store, usable } = useApp();
+  const { store, usable, settings } = useApp();
   const mock = mockReadingIds(store);
   const list = [...store.reading.values()].filter((r) => !mock.has(r.id)).sort((a, b) => a.week - b.week);
+  // cấp đang học đứng đầu
+  const levels = [settings.level, ...COURSE_LEVELS.filter((l) => l !== settings.level)];
   return (
     <Page title="Đọc hiểu" back="/more" wide>
       {!list.length && <Empty>Chưa có bài đọc.</Empty>}
-      <ul className="list cols">
-        {list.map((r) => (
-          <li key={r.id} onClick={() => go(`/reading/${r.id}`)} className={usable(r) ? '' : 'dim'}>
-            <span className="ja grow">{r.title}</span>
-            <span className="tag">{READING_TYPE[r.type]}</span>
-            <span className="tag">{r.level}</span>
-            <DraftTag reviewed={r.reviewed} />
-          </li>
-        ))}
-      </ul>
+      {levels.map((lv) => {
+        const mine = list.filter((r) => r.level === lv);
+        return mine.length ? (
+          <section key={lv}>
+            <h3>{lv}</h3>
+            <ul className="list cols">
+              {mine.map((r) => (
+                <li key={r.id} onClick={() => go(`/reading/${r.id}`)} className={usable(r) ? '' : 'dim'}>
+                  <span className="ja grow"><Ja text={r.title} furigana={settings.furigana} /></span>
+                  <span className="tag">{READING_TYPE[r.type]}</span>
+                  <DraftTag reviewed={r.reviewed} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null;
+      })}
     </Page>
   );
 }

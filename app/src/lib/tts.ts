@@ -103,7 +103,8 @@ export function speak(text: string, rate = 1, { from = 0, only = false }: { from
   emit(null);
   const female = voices.find((x) => FEMALE.test(x.name)) ?? voices[0];
   const male = voices.find((x) => MALE.test(x.name));
-  const all = plain(text).split(/\n+/).map((s) => s.trim()).filter(Boolean);
+  // câu N5–N4 viết cách từ cho dễ đọc; đọc thành tiếng thì phải liền mạch
+  const all = plain(text).replace(/(?<=[ぁ-ヿ一-鿿、。]) +(?=[ぁ-ヿ一-鿿])/g, '').split(/\n+/).map((s) => s.trim()).filter(Boolean);
   for (let i = from; i < (only ? from + 1 : all.length); i++) {
     const line = all[i];
     const { who, text: words, male: isMale } = parseLine(line);

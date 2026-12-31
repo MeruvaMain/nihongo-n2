@@ -2,7 +2,8 @@
 import { cpSync, mkdirSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { load } from 'js-yaml';
-import type { Curriculum, Grammar, Manifest, Question, Reading } from '../app/src/lib/types';
+import type { Curriculum, Grammar, Kanji, Level, Manifest, Question, Reading, Vocab } from '../app/src/lib/types';
+import { basicContent } from './basic-source';
 import { levelFromId, listFiles, p, readJson, readText, readYaml, stripFurigana, writeJson } from './common';
 
 const grammar = listFiles(p('data/curated/grammar'), '.yaml').map((f) => readYaml<Grammar>(f));
@@ -22,14 +23,23 @@ const questions = listFiles(p('data/curated/questions'), '.yaml')
   .map((q) => (q.script && q.format.startsWith('listen') ? { ...q, script: stripFurigana(q.script) } : q));
 const curriculum = readYaml<Curriculum>(p('curriculum/plan.yaml'));
 
-const levels = ['n4', 'n3', 'n2', 'n1'];
+const levels = ['n5', 'n4', 'n3', 'n2', 'n1'];
+// Giáo trình N5–N4: ngữ pháp, bài đọc, câu hỏi và danh sách 50 bài (từ và Kanji đã ghép ở build-vocab, build-kanji)
+const basic = basicContent(
+  levels.flatMap((l) => safeRead(`vocab-${l}.json`) as Vocab[]),
+  levels.flatMap((l) => safeRead(`kanji-${l}.json`) as Kanji[])
+);
+grammar.push(...basic.grammar);
+reading.push(...basic.reading);
+questions.push(...basic.questions);
+curriculum.basic = basic.units;
 const manifest: Manifest = { dataVersion: '', builtAt: new Date().toISOString(), curriculum: 'curriculum.json', packs: {} };
 const hash = createHash('sha256');
 writeJson(p('data/build/curriculum.json'), curriculum);
 hash.update(JSON.stringify(curriculum));
 
 for (const lvl of levels) {
-  const L = lvl.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
+  const L = lvl.toUpperCase() as Level;
   const files = {
     vocab: `vocab-${lvl}.json`,
     kanji: `kanji-${lvl}.json`,
@@ -57,11 +67,11 @@ function safeRead(file: string): unknown[] {
   try { return readJson<unknown[]>(p('data/build', file)); } catch { return []; }
 }
 /** Cấp của câu hỏi: id có -n2-/-n3-, rồi đề thi thử (set mock-n2-…, id q-m2…), rồi mục được hỏi; mặc định N3. */
-function levelOfQuestion(q: Question): 'N4' | 'N3' | 'N2' | 'N1' {
+function levelOfQuestion(q: Question): Level {
   const fromId = q.id.match(/-(n\d)-/)?.[1];
-  if (fromId) return fromId.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
+  if (fromId) return fromId.toUpperCase() as Level;
   const mock = q.set?.match(/^mock-(n\d)/)?.[1] ?? q.id.match(/^q-m(\d)/)?.[1]?.replace(/^/, 'n');
-  if (mock) return mock.toUpperCase() as 'N4' | 'N3' | 'N2' | 'N1';
+  if (mock) return mock.toUpperCase() as Level;
   if (q.refId) return levelFromId(q.refId);
   return 'N3';
 }

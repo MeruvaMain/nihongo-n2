@@ -13,7 +13,7 @@ import { PACES, setPace, updateSettings } from '../lib/settings';
 import { plain } from '../lib/text';
 import { computeStreak, isStudied, tiktokLimit } from '../lib/stats';
 import { CheckBlock, ListeningBlock, MistakesBlock, WeekTestBlock } from './quizzes';
-import { PART_NAME, useCourse } from './lesson';
+import { partName, useCourse } from './lesson';
 import { SrsSession } from './srs';
 
 const SKILL_VI: Record<string, string> = { vocab: 'Từ vựng', kanji: 'Kanji', grammar: 'Ngữ pháp', reading: 'Đọc', listening: 'Nghe' };
@@ -110,9 +110,9 @@ export function TodayPage() {
           <div className="hero-now">
             <div className="grow">
               <div className="small muted">
-                {!next ? (studied.size ? `${studied.size} ngày đã học` : 'Đủ cho hôm nay') : next.type === 'lesson' ? `${settings.level} · Bài ${lesson!.lesson.no}/${course.lessons.length}` : `Còn ${Math.max(1, Math.round(total * (1 - progress)))} phút`}
+                {!next ? (studied.size ? `${studied.size} ngày đã học` : 'Đủ cho hôm nay') : next.type === 'lesson' ? `${settings.level} · Bài ${lesson!.lesson.label}/${course.lessons.at(-1)!.label}` : `Còn ${Math.max(1, Math.round(total * (1 - progress)))} phút`}
               </div>
-              <h2>{!next ? 'Hẹn gặp bạn ngày mai' : next.type === 'lesson' ? PART_NAME[lesson!.part] : next.type === 'due' ? `Ôn ${reviews} thẻ` : BLOCK_INFO[next.type].title}</h2>
+              <h2>{!next ? 'Hẹn gặp bạn ngày mai' : next.type === 'lesson' ? partName(lesson!) : next.type === 'due' ? `Ôn ${reviews} thẻ` : BLOCK_INFO[next.type].title}</h2>
               {(plan.comeback || plan.rest) && next && (
                 <div className="muted">{plan.comeback ? `Nghỉ ${away} ngày không sao cả, ôn vài thẻ là đủ.` : 'Chủ nhật là ngày nghỉ. Muốn thì nghe nhẹ một chút.'}</div>
               )}

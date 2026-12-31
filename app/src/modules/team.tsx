@@ -7,6 +7,7 @@ import { todayKey } from '../lib/dates';
 import { db, zhDb } from '../lib/db';
 import { HOME, TEAM, type Lang } from '../lib/lang';
 import { knownHere, memberId } from '../lib/member';
+import { setStartLevel } from '../lib/settings';
 import { isStudied } from '../lib/stats';
 import { claim, editMine, errorText, leaveMine, mySummary, myRow, openSlot, sync, useLink, useTeam } from '../lib/team';
 import { lastWeek, LEVELS, SLOTS, warmth, type Level, type MemberRow } from '../lib/team-logic';
@@ -261,7 +262,18 @@ function Claim({ slot, loose, lang }: { slot: number; loose: number; lang: Lang 
     <form
       onSubmit={(e) => {
         e.preventDefault();
-        if (ready) void run(() => claim(slot, name, level, adopt && loose > 0));
+        if (!ready) return;
+        // khung mới toanh thì bắt đầu ở cấp vừa chọn; đã có tiến độ thì giữ cấp đang học
+        const fresh = lang === 'ja' && !back && !(adopt && loose > 0);
+        void run(async () => {
+          setStartLevel(fresh ? level : null);
+          try {
+            await claim(slot, name, level, adopt && loose > 0);
+          } catch (e) {
+            setStartLevel(null);
+            throw e;
+          }
+        });
       }}
     >
       <Fields name={name} level={level} onName={setName} onLevel={lang === 'ja' ? setLevel : undefined} />

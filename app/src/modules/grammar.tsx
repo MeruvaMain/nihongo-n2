@@ -16,12 +16,15 @@ const FORMAT_LABEL: Record<string, string> = {
   'grammar-passage': 'Ngữ pháp trong đoạn văn'
 };
 
+/** Mẫu thêm N4 đã được dạy trong giáo trình N5–N4 thì không liệt kê lại; chỉ còn những mẫu giáo trình không có. */
+const N4_ONLY_EXTRA = ['x-n4-aida', 'x-n4-tekuru-teiku', 'x-n4-koto-ga-aru', 'x-n4-meirei'];
+
 export function GrammarList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const { x } = useExtra();
-  const { level, tabs } = useLevel('grammar-level', ['N4', 'N3', 'N2', 'N1'], 'N4');
-  const list = [...store.grammar.values()].filter((g) => g.level === level).sort((a, b) => a.week - b.week || a.id.localeCompare(b.id));
-  const more = x?.grammar.filter((g) => g.level === level) ?? [];
+  const { level, tabs } = useLevel('grammar-level');
+  const list = [...store.grammar.values()].filter((g) => g.level === level).sort((a, b) => (a.unit ?? 99) - (b.unit ?? 99) || a.week - b.week || a.id.localeCompare(b.id));
+  const more = x?.grammar.filter((g) => g.level === level && (level !== 'N4' || N4_ONLY_EXTRA.includes(g.id))) ?? [];
   const row = (g: Grammar, extra = false) => (
     <li key={g.id} onClick={() => go(`/grammar/${g.id}`)} className={`${extra || usable(g) ? '' : 'dim'} ${sel === `/grammar/${g.id}` ? 'sel' : ''}`}>
       <span className="grow">

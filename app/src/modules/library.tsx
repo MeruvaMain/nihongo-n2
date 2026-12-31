@@ -3,6 +3,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { DraftTag, Empty, Page, SaveButton, SpeakButton } from '../components';
 import { go, useApp } from '../lib/app-context';
+import { COURSE_LEVELS, isBasic, N5_UNITS } from '../lib/course';
 import { db } from '../lib/db';
 import { isMature } from '../lib/fsrs';
 import { loadLite, type Lite } from '../lib/lite';
@@ -13,6 +14,7 @@ import { looksLikeSentence, segment } from '../lib/segment';
 import { useExtra } from '../lib/extra';
 import { KanjiMore, VocabMore } from './extra';
 import { VocabBack } from './srs';
+import type { Vocab } from '../lib/types';
 import { StrokeWriter } from '../visuals';
 
 /** Kho học và các công cụ luyện thêm, ngoài giáo trình. */
@@ -80,14 +82,14 @@ function useCardMap() {
 const STATUS_VI = { learning: 'đang học', mature: 'đã thuộc', new: 'mới' };
 
 /** Chọn cấp cho danh sách; nhớ lựa chọn khi quay lại từ trang chi tiết. */
-export function useLevel(key: string, levels: string[], n4 = 'N4 kính ngữ') {
+export function useLevel(key: string) {
   const { settings } = useApp();
   const [level, setLevel] = useState<string>(() => sessionStorage.getItem(key) ?? settings.level);
   const tabs = (
     <div className="tabs">
-      {levels.map((l) => (
+      {COURSE_LEVELS.map((l) => (
         <button key={l} className={level === l ? 'on' : ''} onClick={() => (setLevel(l), sessionStorage.setItem(key, l))}>
-          {l === 'N4' ? n4 : l}
+          {l}
         </button>
       ))}
     </div>
@@ -98,16 +100,24 @@ export function useLevel(key: string, levels: string[], n4 = 'N4 kính ngữ') {
 export function VocabList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const cards = useCardMap();
-  const { level, tabs } = useLevel('vocab-level', ['N4', 'N3', 'N2', 'N1']);
-  const byWeek = useMemo(() => Object.groupBy([...store.vocab.values()].filter((v) => v.jlpt === level), (v) => v.week), [store, level]);
+  const { level, tabs } = useLevel('vocab-level');
+  const groups = useMemo(() => {
+    const byWeek = Object.values(Object.groupBy([...store.vocab.values()].filter((v) => v.jlpt === level && !v.unit), (v) => v.week)) as Vocab[][];
+    if (!isBasic(level)) return byWeek.map((list, i) => ({ title: `Bài ${i + 1}`, list }));
+    const units = (store.curriculum.basic ?? []).filter((u) => u.unit <= N5_UNITS === (level === 'N5'));
+    return [
+      ...units.map((u) => ({ title: `Bài ${u.unit} · ${u.vi}`, list: u.vocab.flatMap((id) => store.vocab.get(id) ?? []) })),
+      ...byWeek.map((list, i) => ({ title: `Kính ngữ ${i + 1}`, list }))
+    ];
+  }, [store, level]);
   return (
     <Page title="Từ vựng" back="/more">
       {tabs}
-      {Object.entries(byWeek).map(([w, list], i) => (
-        <section key={w} className="lazy">
-          <h3>Bài {i + 1}</h3>
+      {groups.map(({ title, list }) => (
+        <section key={title} className="lazy">
+          <h3>{title}</h3>
           <ul className="list cols">
-            {list!.map((v) => (
+            {list.map((v) => (
               <li key={v.id} onClick={() => go(`/vocab/${v.id}`)} className={`${usable(v) ? '' : 'dim'} ${sel === `/vocab/${v.id}` ? 'sel' : ''}`}>
                 <span className="ja">{v.word}</span>
                 <span className="ja muted small">{v.reading}</span>
@@ -186,7 +196,7 @@ export function VocabDetail({ id }: { id: string }) {
 export function KanjiList({ sel }: { sel: string }) {
   const { store, usable } = useApp();
   const cards = useCardMap();
-  const { level, tabs } = useLevel('kanji-level', ['N3', 'N2', 'N1']);
+  const { level, tabs } = useLevel('kanji-level');
   return (
     <Page title="Kanji" back="/more">
       {tabs}
@@ -228,13 +238,15 @@ export function KanjiDetail({ id }: { id: string }) {
           <AddToSrs kind="kanji" id={k.id} />
         </div>
       </div>
-      <div className="row center-v">
-        <h3 className="grow">Thứ tự nét</h3>
-        <button className="btn small" onClick={() => go(`/write/${k.id}`)}>
-          Luyện viết
-        </button>
-      </div>
-      {svgOk ? (
+      {k.strokeSvg && (
+        <div className="row center-v">
+          <h3 className="grow">Thứ tự nét</h3>
+          <button className="btn small" onClick={() => go(`/write/${k.id}`)}>
+            Luyện viết
+          </button>
+        </div>
+      )}
+      {!k.strokeSvg ? null : svgOk ? (
         <div className="stroke-row">
           <StrokeWriter k={k} size={150} />
           <img className="strokes" src={`./${k.strokeSvg}`} alt={`Thứ tự nét chữ ${k.char}`} onError={() => setSvgOk(false)} />

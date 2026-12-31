@@ -2,6 +2,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import type { Vocab } from '../app/src/lib/types';
 import { applyVocabFixes, guessTopics, plainExample } from './vocab-fixes';
+import { basicVocab } from './basic-source';
 import { DATA_LICENSE, KANJI_RE, levelFromId, listFiles, p, readCsv, readJson, splitList, writeJson } from './common';
 
 type JmdictWord = { id: string; kanji: { text: string }[]; kana: { text: string }[]; sense: { gloss: { text: string }[] }[] };
@@ -66,7 +67,8 @@ export function buildVocab(): Vocab[] {
   }
   const fixed = applyVocabFixes(out);
   for (const v of fixed) if (!v.topics.length && v.jlpt !== 'N1') v.topics = guessTopics(v);
-  return fixed;
+  // giáo trình N5–N4 (data/curated/basic): chỉ thêm từ chưa có trong các gói cũ
+  return [...fixed, ...basicVocab(fixed, guessTopics)];
 }
 
 const vocab = buildVocab();

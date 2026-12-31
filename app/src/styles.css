@@ -966,3 +966,31 @@ a.btn { display: block; text-align: center; text-decoration: none; }
   .tiles { grid-template-columns: repeat(4, 1fr); gap: 20px; }
   .split.two .pane-detail .cards2 { grid-template-columns: 1fr 1fr; }
 }
+
+/* Giáo trình N5–N4: bài có tên, trang từng bài, bảng chữ cái */
+.level-pick { grid-template-columns: repeat(5, 1fr); }
+.part-dots.many { gap: 4px; } .part-dots.many i { width: 18px; }
+.block-head .part-dots.many i { width: 9px; }
+.lesson-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .learn-now .lesson-title { gap: 4px; font-size: 1.15rem; margin-bottom: 4px; } .lesson-title .ja { font-size: 0.9rem; }
+.learn-links { display: flex; gap: 8px 20px; flex-wrap: wrap; justify-content: center; } .learn-links a { padding: 8px 6px; }
+.lesson-rows { display: grid; gap: 8px; }
+.lesson-rows button { display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.lesson-rows .lesson-title { flex: 1; } .lesson-rows .no { flex: none; width: 1.8em; text-align: center; font-size: 1.15rem; font-weight: 700; color: var(--muted); }
+.lesson-rows .done { background: var(--ok-soft); border-color: transparent; } .lesson-rows .done .no { color: var(--ok); }
+.lesson-rows .now { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); } .lesson-rows .now .no { color: var(--accent); }
+.part-list { margin-top: 14px; } .part-list .no { flex: none; width: 1.5em; text-align: center; font-weight: 700; } .part-list .now { box-shadow: inset 4px 0 0 var(--accent); }
+.part-list .hit-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .part-list .grow { min-width: 0; }
+.lesson-book { margin-top: 14px; } .lesson-book details { border-top: 1px solid var(--line); } .lesson-book > details > summary { padding: 14px 4px; font-weight: 700; cursor: pointer; }
+.lesson-book details[open] { padding-bottom: 14px; } .lesson-book .reading-body { margin: 10px 0; }
+.teach-note { margin: 0 0 12px; text-align: center; }
+.kana-grid { display: grid; gap: 6px; } .kana-groups > section { margin-bottom: 18px; }
+.kana-grid button { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 58px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--text); font: inherit; cursor: pointer; }
+.kana-grid .ja { font-size: 1.5rem; line-height: 1.2; } .kana-grid small { color: var(--muted); } .kana-grid button:active { background: var(--accent-soft); }
+@media (min-width: 720px) {
+  .lesson-page { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0 28px; align-items: start; } .lesson-book { margin-top: 0; }
+  .kana-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; } .kana-groups > section:first-child { grid-row: 1 / 3; }
+}
+@media (min-width: 1000px) {
+  .stages.named { grid-template-columns: 1fr 1fr; }
+  .kana-groups { grid-template-columns: repeat(3, 1fr); } .kana-groups > section:first-child { grid-row: auto; }
+}

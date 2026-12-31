@@ -1,0 +1,79 @@
+# 1|Giới thiệu bản thân|はじめまして|一二三人学生
+W 私/わたし|私[わたし]は ナムです。|Tôi là Nam.
+W あなた|あなたは 学生[がくせい]ですか。|Bạn là sinh viên à?
+W 人/ひと|あの人[ひと]は だれですか。|Người kia là ai?
+W 皆さん|皆[みな]さん、おはようございます。|Chào buổi sáng mọi người.
+W 誰/だれ|あの人[ひと]は 誰[だれ]ですか。|Người kia là ai?
+W どなた|失礼[しつれい]ですが、どなたですか。|Xin lỗi, ông (bà) là vị nào ạ?
+W 名前|私[わたし]の名前[なまえ]は ランです。|Tên tôi là Lan.
+W 国|お国[くに]は どちらですか。|Anh chị là người nước nào ạ?
+W 先生|石井[いしい]さんは 日本語[にほんご]の先生[せんせい]です。|Anh Ishii là giáo viên tiếng Nhật.
+W 学生|私[わたし]は 学生[がくせい]じゃありません。|Tôi không phải là sinh viên.
+W 留学生|ランさんは 留学生[りゅうがくせい]です。|Lan là du học sinh.
+W 会社員/かいしゃいん=nhân viên công ty|私[わたし]は 会社員[かいしゃいん]です。|Tôi là nhân viên công ty.
+W 医者|父[ちち]は 医者[いしゃ]です。|Bố tôi là bác sĩ.
+W 外国人|あの人[ひと]は 外国人[がいこくじん]です。|Người kia là người nước ngoài.
+W 会社|会社[かいしゃ]は どこですか。|Công ty ở đâu?
+W 大学|さくら大学[だいがく]の 学生[がくせい]です。|Tôi là sinh viên trường đại học Sakura.
+W 病院|森[もり]さんは 病院[びょういん]の 人[ひと]です。|Chị Mori là người của bệnh viện.
+W 銀行|石井[いしい]さんは 銀行[ぎんこう]の 人[ひと]です。|Anh Ishii là người của ngân hàng.
+W 友達|ナムさんは 私[わたし]の 友達[ともだち]です。|Nam là bạn của tôi.
+W 二十歳/はたち=hai mươi tuổi|妹[いもうと]は 二十歳[はたち]です。|Em gái tôi 20 tuổi.
+W 歳/さい=… tuổi|私[わたし]は 二十五歳[にじゅうごさい]です。|Tôi 25 tuổi.
+W はい=vâng, dạ|はい、学生[がくせい]です。|Vâng, tôi là sinh viên.
+W いいえ|いいえ、先生[せんせい]じゃありません。|Không, tôi không phải là giáo viên.
+W 一/いち=một|一[いち]、二[に]、三[さん]。|Một, hai, ba.
+W 二/に=hai|電話番号[でんわばんごう]は 二[に]から 始[はじ]まります。|Số điện thoại bắt đầu từ số 2.
+W 三/さん=ba|息子[むすこ]は 三歳[さんさい]です。|Con trai tôi 3 tuổi.
+W 四/よん=bốn|娘[むすめ]は 四歳[よんさい]です。|Con gái tôi 4 tuổi.
+W 五/ご=năm (số 5)|妹[いもうと]は 五歳[ごさい]です。|Em gái tôi 5 tuổi.
+W 六/ろく=sáu|弟[おとうと]は 六歳[ろくさい]です。|Em trai tôi 6 tuổi.
+W 七/なな=bảy (cũng đọc しち)|ランさんの 弟[おとうと]は 七歳[ななさい]です。|Em trai Lan 7 tuổi.
+W 八/はち=tám|兄[あに]は 二十八歳[にじゅうはっさい]です。|Anh trai tôi 28 tuổi.
+W 九/きゅう=chín (cũng đọc く)|姉[あね]は 二十九歳[にじゅうきゅうさい]です。|Chị gái tôi 29 tuổi.
+W 十/じゅう=mười|青木[あおき]さんの 息子[むすこ]さんは 十歳[じゅっさい]です。|Con trai anh Aoki 10 tuổi.
+G N1は N2です|N1 là N2|は đọc là "wa", đánh dấu chủ đề đang nói tới. です đứng cuối câu, làm câu lịch sự.
++ N1 + は + N2 + です
+- 私[わたし]は 会社員[かいしゃいん]です。|Tôi là nhân viên công ty.
+- ナムさんは ベトナム人[じん]です。|Nam là người Việt Nam.
+- 石井[いしい]さんは 先生[せんせい]です。|Anh Ishii là giáo viên.
+Q 私[わたし]（　）ランです。|は;の;も;か|Giới thiệu "tôi là Lan": は đánh dấu chủ đề "tôi".
+G N1は N2じゃありません|N1 không phải là N2|Thể phủ định của です. Văn viết và nói trang trọng dùng ではありません.
++ N1 + は + N2 + じゃありません／ではありません
+- 私[わたし]は 学生[がくせい]じゃありません。会社員[かいしゃいん]です。|Tôi không phải là sinh viên. Tôi là nhân viên công ty.
+- あの人[ひと]は 先生[せんせい]じゃありません。|Người kia không phải là giáo viên.
+- ランさんは 医者[いしゃ]ではありません。|Lan không phải là bác sĩ.
+Q ナムさんは 学生[がくせい]（　）。会社員[かいしゃいん]です。|じゃありません;です;ですか;じゃ|Câu sau nói Nam là nhân viên công ty, nên câu trước phải phủ định.
+G N1は N2ですか|N1 có phải là N2 không?|Thêm か vào cuối câu để hỏi, không đảo trật tự từ. Lên giọng ở か. Trả lời bằng はい hoặc いいえ.
++ Câu + か
+- リンさんは 学生[がくせい]ですか。…はい、学生[がくせい]です。|Linh là sinh viên à? …Vâng, tôi là sinh viên.
+- あの人[ひと]は どなたですか。…森[もり]さんです。|Vị kia là ai ạ? …Là chị Mori.
+- あなたは 日本人[にほんじん]ですか。…いいえ、日本人[にほんじん]じゃありません。|Bạn là người Nhật à? …Không, tôi không phải người Nhật.
+Q あの人[ひと]は だれです（　）。…青木[あおき]さんです。|か;は;も;の|Câu có người trả lời là câu hỏi, nên kết thúc bằng か.
+G N1も N2です|N1 cũng là N2|も thay cho は khi điều nói ra giống với điều vừa nói trước đó.
++ N1 + も + N2 + です
+- ナムさんは ベトナム人[じん]です。私[わたし]も ベトナム人[じん]です。|Nam là người Việt Nam. Tôi cũng là người Việt Nam.
+- 森[もり]さんは 会社員[かいしゃいん]です。青木[あおき]さんも 会社員[かいしゃいん]です。|Chị Mori là nhân viên công ty. Anh Aoki cũng là nhân viên công ty.
+- ランさんも 留学生[りゅうがくせい]ですか。|Lan cũng là du học sinh à?
+~ 1.1
+Q ランさんは 学生[がくせい]です。リンさん（　）学生[がくせい]です。|も;か;の;ですか|Hai người giống nhau nên dùng も (cũng).
+G N1の N2|N2 của N1, N2 thuộc N1|の nối hai danh từ. Danh từ đứng trước bổ nghĩa cho danh từ đứng sau, ngược thứ tự tiếng Việt.
++ N1 + の + N2
+- 私[わたし]は さくら大学[だいがく]の 学生[がくせい]です。|Tôi là sinh viên của trường đại học Sakura.
+- 石井[いしい]さんは 日本語[にほんご]の 先生[せんせい]です。|Anh Ishii là giáo viên tiếng Nhật.
+- こちらは 銀行[ぎんこう]の 森[もり]さんです。|Đây là chị Mori ở ngân hàng.
+Q 私[わたし]は さくら大学[だいがく]（　）学生[がくせい]です。|の;は;も;か|"Sinh viên của đại học Sakura": nối hai danh từ bằng の.
+O あの人[ひと]は |さくら大学[だいがく]の;日本語[にほんご]の;先生[せんせい];です|。|"Giáo viên tiếng Nhật của đại học Sakura": trường đứng trước, môn đứng sát 先生.
+K 私[わたし]は ｛学生｝です。|がくせい;がっせい;がくしょう;がっこう|学生 đọc là がくせい: học sinh, sinh viên.
+V あの ｛ひと｝は だれですか。|人;入;大;八|ひと (người) viết là 人. 入 là "vào", nét phải dài hơn.
+C はじめまして。ランです。どうぞ （　） おねがいします。|よろしく;ありがとう;すみません;しつれい|Câu chào khi mới gặp: どうぞよろしくおねがいします.
+R 自己紹介[じこしょうかい]
+> はじめまして。私[わたし]は ナムです。ベトナム人[じん]です。二十五歳[にじゅうごさい]です。さくら銀行[ぎんこう]の 会社員[かいしゃいん]です。妹[いもうと]は 学生[がくせい]です。妹[いもうと]の 名前[なまえ]は ランです。どうぞ よろしく お願[ねが]いします。
+A ナムさんは 学生[がくせい]ですか。|いいえ、会社員[かいしゃいん]です。;はい、学生[がくせい]です。;いいえ、先生[せんせい]です。;いいえ、医者[いしゃ]です。|Nam tự giới thiệu là 会社員. Người là sinh viên là em gái.
+A ランさんは だれですか。|ナムさんの 妹[いもうと]です。;ナムさんの 友達[ともだち]です。;ナムさんの 先生[せんせい]です。;銀行[ぎんこう]の 人[ひと]です。|妹の名前はランです: Lan là em gái của Nam.
+L point|女[おんな]の人[ひと]は 学生[がくせい]ですか。|いいえ、日本語[にほんご]の先生[せんせい]です。;はい、大学生[だいがくせい]です。;いいえ、会社員[かいしゃいん]です。;いいえ、医者[いしゃ]です。|Người nữ nói 学生じゃありません。日本語の先生です.
+: 男：はじめまして。青木です。会社員です。
+: 女：はじめまして。森です。どうぞよろしく。
+: 男：森さんは学生ですか。
+: 女：いいえ、学生じゃありません。日本語の先生です。
+L say|はじめて 会[あ]った人[ひと]に 名前[なまえ]を 言[い]います。何[なん]と 言[い]いますか。|はじめまして。ナムです。;さようなら。ナムです。;いただきます。ナムです。;おやすみなさい。ナムです。|Lần đầu gặp nhau thì nói はじめまして rồi xưng tên.

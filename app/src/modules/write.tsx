@@ -35,6 +35,8 @@ const kanjiItem = (k: Kanji): WriteItem => ({
   sub: [...k.on, ...k.kun].slice(0, 4).join('、'),
   lang: 'ja'
 });
+/** Có hình nét thì mới chấm được. */
+const drawable = (k: Kanji | undefined): k is Kanji => !!k?.strokeSvg;
 const saveKanji = (correct: number, total: number, seconds: number) => {
   void recordAttempt({ kind: 'write', correct, total, seconds });
   void addStudySeconds(seconds);
@@ -46,17 +48,17 @@ export function WritePage({ id }: { id?: string }) {
   const cards = useLiveQuery(async () => (await db.cards.where('kind').equals('kanji').toArray()).map((c) => ({ id: c.itemId, s: c.stability })), []);
   // chốt danh sách lúc vào trang, học thêm thẻ ở máy khác cũng không đổi giữa chừng
   const list = useMemo(() => {
-    if (id) return [store.kanji.get(id)].filter((k): k is Kanji => !!k).map(kanjiItem);
+    if (id) return [store.kanji.get(id)].filter(drawable).map(kanjiItem);
     if (!cards) return null;
-    const learned = [...new Map([...cards].sort((a, b) => b.s - a.s).map((c) => [c.id, c.s])).entries()].sort((a, b) => a[1] - b[1]).map(([x]) => store.kanji.get(x)).filter((k): k is Kanji => !!k);
+    const learned = [...new Map([...cards].sort((a, b) => b.s - a.s).map((c) => [c.id, c.s])).entries()].sort((a, b) => a[1] - b[1]).map(([x]) => store.kanji.get(x)).filter(drawable);
     // một nửa là chữ nhớ kém nhất, nửa kia lấy ngẫu nhiên trong các chữ đã học
     const weak = learned.slice(0, N / 2);
     const mine = [...weak, ...shuffle(learned.slice(N / 2)).slice(0, N - weak.length)];
-    const fill = [...store.kanji.values()].filter((k) => inLevel(k.jlpt, settings.level) && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
+    const fill = [...store.kanji.values()].filter((k) => inLevel(k, settings.level) && drawable(k) && usable(k) && !mine.includes(k)).sort((a, b) => a.week - b.week || a.strokes - b.strokes);
     return [...shuffle(mine), ...fill.slice(0, N - mine.length)].map(kanjiItem);
   }, [id, !cards, round, store]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!list) return null;
-  if (!list.length) return <Page title="Viết Kanji" back="/more"><Empty>Không tìm thấy chữ này.</Empty></Page>;
+  if (!list.length) return <Page title="Viết Kanji" back="/more"><Empty>{id ? 'Chưa có hình nét của chữ này.' : `Chưa có hình nét cho chữ ${settings.level}.`}</Empty></Page>;
   return (
     <Page title="Viết Kanji" back={id ? '' : '/more'}>
       <WriteRun key={round} list={list} single={!!id} onAgain={() => setRound(round + 1)} onSave={saveKanji} />

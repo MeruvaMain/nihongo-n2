@@ -7,7 +7,7 @@ import { search } from './search';
 const read = (f: string) => JSON.parse(readFileSync(`data/build/${f}.json`, 'utf8'));
 
 export function loadBuilt(): { store: ContentStore; lite: Lite } {
-  const all = (k: string) => new Map(['n4', 'n3', 'n2', 'n1'].flatMap((l) => read(`${k}-${l}`)).map((x: { id: string }) => [x.id, x]));
+  const all = (k: string) => new Map(['n5', 'n4', 'n3', 'n2', 'n1'].flatMap((l) => read(`${k}-${l}`)).map((x: { id: string }) => [x.id, x]));
   return {
     store: { vocab: all('vocab'), kanji: all('kanji'), grammar: all('grammar') } as unknown as ContentStore,
     lite: { all: read('dict-lite'), words: new Map(), stems: new Map(), kanji: read('kanji-lite') }

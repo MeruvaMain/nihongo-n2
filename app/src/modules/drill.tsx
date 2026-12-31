@@ -60,7 +60,7 @@ export function DrillPage() {
         Luyện riêng từng dạng câu của đề JLPT, mỗi lượt {N} câu (câu từng làm sai được đưa lên trước). Không lấy câu trong đề thi thử, nên đề thi thử vẫn giữ được giá trị đánh giá.
       </p>
       <div className="tabs">
-        {['4', '3', '2', '1'].filter((lv) => pool.some((q) => levelOf(q) === lv)).map((lv) => (
+        {['5', '4', '3', '2', '1'].filter((lv) => pool.some((q) => levelOf(q) === lv)).map((lv) => (
           <button key={lv} className={level === lv ? 'on' : ''} onClick={() => setLevel(lv)}>
             N{lv}
           </button>

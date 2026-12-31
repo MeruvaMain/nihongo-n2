@@ -1,4 +1,4 @@
-# Nihongo N3 → N1
+# Nihongo N5 → N1
 
 PWA cá nhân theo lộ trình 51 tuần: N2 (thi 04/07/2027) rồi N1 (thi 05/12/2027). Mặc định học 15 phút/ngày, đổi được sang 30 hoặc 60 phút; nội dung đi theo trình độ thật chứ không theo lịch. Chạy trên điện thoại và máy tính, học offline, tiến độ chỉ nằm trên máy (IndexedDB).
 
@@ -39,7 +39,7 @@ Chưa làm: N1 mới có một đề thi thử đầy đủ (N3, N2 mỗi cấp 
 - `app/src/visuals.tsx`: Kanji tự viết nét (KanjiVG), cảnh trang Hôm nay, Daruma.
 - `scripts/scenes/`: bộ dựng cảnh 3D tự viết, không dùng thư viện ngoài: `engine.js` hình khối, `kit.js` nhà phố và bảng hiệu, `places.js` + `streets.js` các cảnh, `pt.js` dò tia bằng WebGPU (nắng, đèn, phản chiếu, ánh sáng dội). `node scripts/scenes/render.mjs [tên…]` dựng lại ảnh ngày, đêm và bản đồ độ sâu vào `app/public/scenes/`; thêm `--draft` để xem nháp.
 - `app/src/scene.tsx` hiện cảnh có chiều sâu, nước, gió và cánh hoa; `app/src/lib/landmarks.ts`: 17 nơi ở Nhật (7 con đường, 10 danh thắng), mỗi nơi kèm một câu tiếng Nhật và tông màu của app. Mặc định mỗi ngày một nơi; đổi ở trang `#/places`.
-- `app/src/lib/course.ts`: chia từ, Kanji, ngữ pháp và câu hỏi của N3, N2, N1 thành các bài nối tiếp; `app/src/modules/lesson.tsx`: trang Học và màn chạy bài.
+- `app/src/lib/course.ts`: chia từ, Kanji, ngữ pháp và câu hỏi của từng cấp thành các bài nối tiếp (N5, N4 theo danh sách 50 bài có sẵn); `app/src/modules/lesson.tsx`: trang Học và màn chạy bài.
 - Tắt trong Cài đặt: "Hình minh họa", "Hoạt ảnh". App cũng theo chế độ giảm chuyển động của máy.
 
 ## Bố cục theo loại máy
@@ -89,6 +89,15 @@ curriculum/plan.yaml   lộ trình 51 tuần (id nội dung do npm run sync-plan
 - `npm run validate` kiểm tra schema, id trùng, tham chiếu id, ngữ pháp ≥ 3 ví dụ, câu hỏi có đúng 1 đáp án + giải thích, mọi mục có `source`.
 - Kho mở rộng (ngoài giáo trình, không tăng bài mỗi ngày): `data/curated/extra/` gồm tình huống đời sống (`life/`), bộ từ (`lists/`), nhóm từ, Kanji, mẫu ngữ pháp dễ nhầm, từ đồng âm, từ nhiều nghĩa. `scripts/build-extra.ts` gộp thành `data/build/extra.json`; `npx tsx scripts/check-extra.ts` đối chiếu cách đọc từng từ và furigana từng câu với JMdict và KANJIDIC2, phải ra 0 lỗi (thêm `--all` để xem những chỗ cần soát bằng mắt). Giao diện: `app/src/modules/extra.tsx`.
 - Thêm tuần mới: thêm dòng vào `data/curated/vocab-vi/weekNN.csv`, `kanji-vi/weekNN.csv`, file YAML ngữ pháp/câu hỏi, Markdown bài đọc, rồi liệt kê id trong `curriculum/plan.yaml`.
+
+### Giáo trình N5, N4 (50 bài)
+
+- Bài 1–25 là N5, 26–50 là N4. **Chỉ trình tự ngữ pháp** đi theo Minna no Nihongo Sơ cấp I, II để người học đối chiếu được; câu, hội thoại, danh sách từ, bài đọc, bài nghe và câu hỏi đều tự soạn, không chép từ sách.
+- Mỗi bài một file `data/curated/basic/NN.txt`: từ (`W`), mẫu ngữ pháp (`G`), câu hỏi theo dạng đề (`Q O K V C P`), bài đọc (`R`), bài nghe (`L`). Cách ghi xem đầu file `scripts/basic-source.ts`. `ids.csv` giữ id cố định của từng mục, script tự nối thêm; không sửa tay để khỏi mất tiến độ của người học.
+- `npx tsx scripts/check-basic.ts [từ bài] [đến bài]` đối chiếu cách đọc với JMdict, furigana, chữ chưa học và đáp án; phải ra 0 lỗi. Thêm `--miss` để xem chữ và từ của cấp còn thiếu.
+- Trang từng bài `#/lesson/n5-3`, bảng chữ cái `#/kana` (`app/src/lib/kana.ts`). Kính ngữ N4 soạn trước đó (mục không có `unit`) vẫn học cùng N3 nên bài N3–N1 không đổi.
+- Chữ N5, N4 chưa có file nét KanjiVG thì app hiện chữ in và ẩn phần luyện viết.
+- **Nội dung do AI soạn, đã soát tự động, chưa có giáo viên duyệt.**
 
 ### Mục tiếng Trung (`#/zh`)
 
